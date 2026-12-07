@@ -4,7 +4,9 @@ Reusable visual styles and motion recipes for AI-assisted filmmaking. Each skill
 
 [中文](README.zh-CN.md) · [Watch / download the film](https://github.com/LIghtJUNction/motion-skills/releases/latest) · [Add a skill](CONTRIBUTING.md)
 
-[![Watch the Motion Skills film](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-poster.png)](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4)
+https://github.com/user-attachments/assets/49b422c0-364d-483e-9b22-e76a08ba23ab
+
+[Download the full-resolution MP4](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4)
 
 **36 seconds · 1080p · 60 fps.** The film uses the same modules included below. Edit its [storyboard](promo/storyboard.json), inspect the scene code, or render it locally.
 

@@ -4,7 +4,9 @@
 
 [English](README.md) · [观看 / 下载宣传片](https://github.com/LIghtJUNction/motion-skills/releases/latest) · [添加技能](CONTRIBUTING.md)
 
-[![观看 Motion Skills 宣传片](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-poster.png)](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4)
+https://github.com/user-attachments/assets/49b422c0-364d-483e-9b22-e76a08ba23ab
+
+[下载高清 MP4 原片](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4)
 
 **36 秒 · 1080p · 60fps。** 宣传片直接使用仓库中的动效模块制作，可以修改[分镜](promo/storyboard.json)、查看场景代码并自行渲染。
 
