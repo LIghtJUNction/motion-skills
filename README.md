@@ -4,7 +4,9 @@ Reusable visual styles and motion recipes for AI-assisted filmmaking. Each skill
 
 [中文](README.zh-CN.md) · [Watch / download the film](https://github.com/LIghtJUNction/motion-skills/releases/latest) · [Add a skill](CONTRIBUTING.md)
 
-![Point-cloud composition template](skills/cinematic-point-cloud/assets/templates/reference.svg)
+[![Watch the Motion Skills film](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-poster.png)](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4)
+
+**36 seconds · 1080p · 60 fps.** The film uses the same modules included below. Edit its [storyboard](promo/storyboard.json), inspect the scene code, or render it locally.
 
 ## Skills
 
@@ -15,6 +17,10 @@ Reusable visual styles and motion recipes for AI-assisted filmmaking. Each skill
 | [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | Blur-to-sharp text, small position changes, line staggering, and reading time |
 
 Use a skill on its own or combine several. The skill instructions are renderer-independent; the included film renderer is one concrete implementation.
+
+| Point geometry template | Spatial layout template | Typography timing template |
+| --- | --- | --- |
+| ![Neutral point geometry](skills/cinematic-point-cloud/assets/templates/reference.svg) | ![Neutral panel layers](skills/spatial-interface-motion/assets/templates/layers.svg) | ![Neutral reveal timing](skills/soft-type-reveals/assets/templates/timing.svg) |
 
 ## Use a skill
 

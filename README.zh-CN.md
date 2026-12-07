@@ -4,7 +4,9 @@
 
 [English](README.md) · [观看 / 下载宣传片](https://github.com/LIghtJUNction/motion-skills/releases/latest) · [添加技能](CONTRIBUTING.md)
 
-![点云构图模板](skills/cinematic-point-cloud/assets/templates/reference.svg)
+[![观看 Motion Skills 宣传片](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-poster.png)](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4)
+
+**36 秒 · 1080p · 60fps。** 宣传片直接使用仓库中的动效模块制作，可以修改[分镜](promo/storyboard.json)、查看场景代码并自行渲染。
 
 ## 技能目录
 
@@ -15,6 +17,10 @@
 | [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | 文字由虚到实、小幅位移、逐行错峰与阅读时间 |
 
 每个技能都能独立使用，也能组合。技能描述不依赖特定渲染器；仓库附带的宣传片渲染器展示了一种具体实现。
+
+| 点云构图模板 | 空间面板模板 | 文字时序模板 |
+| --- | --- | --- |
+| ![中性点云构图](skills/cinematic-point-cloud/assets/templates/reference.svg) | ![中性分层面板](skills/spatial-interface-motion/assets/templates/layers.svg) | ![中性文字时序](skills/soft-type-reveals/assets/templates/timing.svg) |
 
 ## 使用技能
 
