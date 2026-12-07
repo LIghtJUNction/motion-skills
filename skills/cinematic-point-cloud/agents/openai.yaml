@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cinematic Point Cloud"
+  short_description: "Coherent point morphs on a restrained cinematic stage"
+  default_prompt: "Use $cinematic-point-cloud to compose a cinematic point-cloud sequence for the supplied content."

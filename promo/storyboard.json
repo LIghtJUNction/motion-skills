@@ -1,0 +1,15 @@
+{
+  "title": "Motion Skills",
+  "duration": 36,
+  "fps": 60,
+  "canvas": [1920, 1080],
+  "shots": [
+    {"start":0,"end":5,"visual":"A wide folded point surface contracts into a quiet sphere.","text":["Good motion starts here.","Motion Skills","A reusable language for motion."]},
+    {"start":5,"end":8.75,"visual":"The hero reframes to the left; three skill rows enter; the camera approaches the surface.","text":["Three skills. One visual language."]},
+    {"start":8.12,"end":11.8,"visual":"The camera travels through a curved field of generic template cards.","text":["A collection designed to grow."]},
+    {"start":11.2,"end":17.3,"visual":"Three floating planes assemble with measured connector pulses.","text":["Shape. Space. Timing.","Every detail is editable."]},
+    {"start":17,"end":25,"visual":"A stable point lattice folds through a sphere, torus, ribbon, and wave.","text":["Keep the motion. Change the form.","Make it yours."]},
+    {"start":25,"end":29.35,"visual":"A coherent directional dispersion settles while editable motion controls surround the hero.","text":["One toolkit. Your next visual language."]},
+    {"start":29.35,"end":36,"visual":"The sphere resolves into a point-built M and holds the project link.","text":["Motion Skills","Open source. Made to move.","github.com/LIghtJUNction/motion-skills","Choose a skill. Create something new."]}
+  ]
+}

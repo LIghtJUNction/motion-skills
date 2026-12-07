@@ -1,0 +1,95 @@
+# Motion Skills
+
+Reusable visual styles and motion recipes for AI-assisted filmmaking. Each skill defines a visual language, timing rules, and neutral reference templates that can be applied to new content.
+
+[中文](README.zh-CN.md) · [Watch / download the film](https://github.com/LIghtJUNction/motion-skills/releases/latest) · [Add a skill](CONTRIBUTING.md)
+
+![Point-cloud composition template](skills/cinematic-point-cloud/assets/templates/reference.svg)
+
+## Skills
+
+| Skill | What it controls |
+| --- | --- |
+| [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | Coherent point morphs, sparse mesh, restrained lighting, and a charcoal stage |
+| [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | Curved card fields, layered panels, perspective, and camera continuity |
+| [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | Blur-to-sharp text, small position changes, line staggering, and reading time |
+
+Use a skill on its own or combine several. The skill instructions are renderer-independent; the included film renderer is one concrete implementation.
+
+## Use a skill
+
+Clone the repository, then copy the desired directory from `skills/` into your agent's skill directory. Keep its `SKILL.md`, `references/`, `scripts/`, `agents/`, and `assets/` together. Each package includes its own reusable Canvas2D module.
+
+```bash
+git clone https://github.com/LIghtJUNction/motion-skills.git
+```
+
+Invoke the chosen skill by its name and supply your content, duration, aspect ratio, and delivery format. For agents supporting explicit skill invocation, use `$cinematic-point-cloud`, `$spatial-interface-motion`, or `$soft-type-reveals`.
+
+The instructions contain recommended production ranges, rather than a fixed script. Change the copy and geometry while retaining the selected hierarchy, motion relationships, and contrast.
+
+## Render the project film
+
+Requirements: Node.js 20 or newer, FFmpeg on `PATH`, and DejaVu Sans or a supplied TTF/OTF font. The renderer uses one pinned Node package, `@napi-rs/canvas`.
+
+On Debian or Ubuntu, install `ffmpeg` and `fonts-dejavu-core`; on Arch Linux, install `ffmpeg` and `ttf-dejavu`. Font files remain outside the repository.
+
+```bash
+cd motion-skills
+npm ci
+npm run validate
+npm run check:motion
+node tools/soundtrack.mjs dist/soundtrack.wav
+npm run render -- --audio dist/soundtrack.wav --output dist/motion-skills-promo.mp4
+```
+
+The default export is 1920 × 1080 at 60 fps, with a 36-second timeline. The release film uses the original synthesized score produced by `tools/soundtrack.mjs`; the renderer exports silent video when `--audio` is omitted. Animation state is calculated from time, so a still frame and the matching video frame share the same composition.
+
+```bash
+# Render a lighter preview.
+npm run render -- --width 960 --height 540 --fps 30 --output dist/preview.mp4
+
+# Export one frame at 12 seconds.
+npm run render -- --poster 12 --output dist/poster.png
+
+# Supply an optional audio track.
+npm run render -- --audio path/to/audio.wav --output dist/film-with-audio.mp4
+
+# Supply a TTF or OTF font, registered under the renderer's font alias.
+npm run render -- --font path/to/font.ttf --output dist/custom-font.mp4
+
+# Open the local preview.
+npm run preview
+
+# Regenerate the editable SVG reference templates.
+npm run templates
+```
+
+The local preview is available at `http://127.0.0.1:4173`. `FONT_PATH` also selects a custom font for native rendering and motion checks. The film's own name and copy live in its presentation implementation, with shot timing in [promo/storyboard.json](promo/storyboard.json).
+
+## Repository layout
+
+```text
+skills/             Independent skill packages
+catalog.json        Machine-readable skill list
+studio/             Project film implementation
+promo/              Film storyboard and shot timing
+tools/              Rendering, preview, and validation commands
+docs/               Production and extension notes
+```
+
+Each skill contains a concise `SKILL.md`, focused reference notes, a reusable drawing module, agent metadata, and neutral SVG templates. Add a new style as a sibling directory and register it in `catalog.json`; existing skills remain independently usable.
+
+## Design principles
+
+- Keep the composition readable before adding motion.
+- Express timing in seconds and geometry in scalable coordinates.
+- Preserve identity and direction across continuous transformations.
+- Give each visual event a clear arrival and a readable hold.
+- Store editable templates and code in Git; distribute rendered media through releases.
+
+See [production notes](docs/production.md) for implementation details, [release notes](docs/release-v0.1.0.md) for the first release, and [CONTRIBUTING.md](CONTRIBUTING.md) for the skill contract.
+
+## License
+
+Code, skill instructions, and authored vector templates are available under the [MIT License](LICENSE). External fonts and audio supplied during rendering retain their own licenses.

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "name": "Motion Skills",
+  "skills": [
+    {
+      "id": "cinematic-point-cloud",
+      "name": "Cinematic Point Cloud",
+      "version": "0.1.0",
+      "path": "skills/cinematic-point-cloud",
+      "description": "Coherent point-cloud morphs, sparse mesh geometry, and restrained cinematic composition.",
+      "tags": ["point-cloud", "morph", "geometry", "cinematic"],
+      "preview": "skills/cinematic-point-cloud/assets/templates/reference.svg"
+    },
+    {
+      "id": "spatial-interface-motion",
+      "name": "Spatial Interface Motion",
+      "version": "0.1.0",
+      "path": "skills/spatial-interface-motion",
+      "description": "Curved card fields and layered interface panels with coherent perspective and camera motion.",
+      "tags": ["interface", "panels", "perspective", "camera"],
+      "preview": "skills/spatial-interface-motion/assets/templates/reference.svg"
+    },
+    {
+      "id": "soft-type-reveals",
+      "name": "Soft Type Reveals",
+      "version": "0.1.0",
+      "path": "skills/soft-type-reveals",
+      "description": "Brief blur-to-sharp typography with small movement, line staggering, and readable holds.",
+      "tags": ["typography", "blur", "timing", "titles"],
+      "preview": "skills/soft-type-reveals/assets/templates/reference.svg"
+    }
+  ]
+}

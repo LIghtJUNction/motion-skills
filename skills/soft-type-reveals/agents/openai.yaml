@@ -1,0 +1,4 @@
+interface:
+  display_name: "Soft Type Reveals"
+  short_description: "Quiet blur-to-sharp titles with readable timing"
+  default_prompt: "Use $soft-type-reveals to animate the supplied text with soft entrances and deliberate reading intervals."

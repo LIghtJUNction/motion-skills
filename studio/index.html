@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Motion Skills — film studio</title>
+<style>html,body{margin:0;background:#171717;color:#eee;font:14px Arial,sans-serif}body{display:grid;min-height:100vh;place-content:center;gap:20px}canvas{display:block;width:min(100vw,1440px);aspect-ratio:16/9}nav{display:flex;align-items:center;gap:16px;padding:0 24px}button{background:transparent;border:1px solid #555;border-radius:24px;color:#eee;padding:8px 20px;cursor:pointer}input{flex:1;accent-color:#cbd4dc}output{font-variant-numeric:tabular-nums}</style>
+</head><body><canvas id="screen" width="1920" height="1080" aria-label="Motion Skills promotional film"></canvas>
+<nav><button id="play">Play</button><input id="seek" aria-label="Timeline" type="range" min="0" max="36" step="0.0166667" value="0"><output id="time">0.0 / 36.0</output></nav>
+<script type="module">
+import {render,DURATION} from './film.mjs';
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d');
+const seek=document.querySelector('#seek'),play=document.querySelector('#play'),out=document.querySelector('#time');
+let playing=false,t=0,last=0;
+window.renderFrame=time=>{t=time;render(ctx,time,canvas.width,canvas.height);seek.value=time;out.textContent=`${time.toFixed(1)} / ${DURATION.toFixed(1)}`;};
+play.onclick=()=>{playing=!playing;play.textContent=playing?'Pause':'Play';last=performance.now();};
+seek.oninput=()=>{window.renderFrame(Number(seek.value));};
+function frame(now){if(playing){t+=(now-last)/1000;if(t>DURATION)t=0;window.renderFrame(t);}last=now;requestAnimationFrame(frame);}
+window.renderFrame(0);requestAnimationFrame(frame);
+</script></body></html>

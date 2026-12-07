@@ -1,0 +1,21 @@
+node_modules/
+dist/
+renders/
+coverage/
+.DS_Store
+*.log
+*.part-*.mp4
+*.part-*.png
+
+# Rendered media belongs in release assets, not Git history.
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.flac
+*.zip
+*.tar.gz
+
+# Keep authored SVG reference templates tracked.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spatial Interface Motion"
+  short_description: "Curved card fields and layered spatial interfaces"
+  default_prompt: "Use $spatial-interface-motion to animate the supplied interface content with coherent depth and camera motion."

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-label="Editable motion template">
+<title>{{TITLE}}</title>
+<defs><filter id="blur-wide" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="8"/></filter><filter id="blur-small" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="2.4"/></filter></defs>
+<rect width="1920" height="1080" fill="#171717"/>
+<g fill="#eff1f3" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle" font-weight="400">
+<text x="380" y="357" font-size="58" opacity="0.22" filter="url(#blur-wide)">{{TITLE}}</text>
+<text x="960" y="345" font-size="58" opacity="0.58" filter="url(#blur-small)">{{TITLE}}</text>
+<text x="1540" y="340" font-size="58" opacity="0.95" >{{TITLE}}</text>
+<text x="380" y="445" font-size="25" opacity="0.38" >{{ITEM}}</text>
+<text x="960" y="445" font-size="25" opacity="0.38" >{{ITEM}}</text>
+<text x="1540" y="445" font-size="25" opacity="0.38" >{{ITEM}}</text>
+<path d="M300 823L1620 823" stroke="#e6e9ed" stroke-opacity="0.13" fill="none" />
+<path d="M300 590L300 823" stroke="#e6e9ed" stroke-opacity="0.13" fill="none" />
+<path d="M300 823C476 823 515 590 960 590C1240 590 1410 590 1620 590" fill="none" stroke="#d4dbe2" stroke-width="2" stroke-opacity=".62"/>
+<path d="M380 418L380 823" stroke="#e6e9ed" stroke-opacity="0.08" fill="none" stroke-dasharray="3 10"/>
+<path d="M960 418L960 823" stroke="#e6e9ed" stroke-opacity="0.08" fill="none" stroke-dasharray="3 10"/>
+<path d="M1540 418L1540 823" stroke="#e6e9ed" stroke-opacity="0.08" fill="none" stroke-dasharray="3 10"/>
+<circle cx="300" cy="823" r="5" fill="#edf0f3" fill-opacity="0.52"/>
+<circle cx="960" cy="590" r="5" fill="#edf0f3" fill-opacity="0.8"/>
+<circle cx="1620" cy="590" r="5" fill="#edf0f3" fill-opacity="0.8"/>
+<text x="960" y="967" font-size="30" opacity="0.5" >{{CAPTION}}</text>
+</g>
+</svg>

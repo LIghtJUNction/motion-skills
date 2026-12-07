@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-label="Editable motion template">
+<title>{{TITLE}}</title>
+<defs></defs>
+<rect width="1920" height="1080" fill="#171717"/>
+<g fill="#eff1f3" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle" font-weight="400">
+<g transform="matrix(.9 .12 -.57 .37 960 730)" opacity="0.5">
+<rect x="-460" y="-190" width="920" height="380" rx="18" fill="#202020" stroke="#e7ebef" stroke-opacity="0.25"/>
+<text x="-398" y="-125" font-size="32" opacity="0.78" text-anchor="start">{{TITLE}}</text>
+<rect x="-404" y="-64" width="244" height="180" rx="12" fill="#292929" stroke="#e7ebef" stroke-opacity="0.2"/><text x="-282" y="-5" font-size="25" opacity="0.8" >{{ITEM}}</text><path d="M-369 37L-200 37" stroke="#e6e9ed" stroke-opacity="0.22" fill="none" /><path d="M-369 61L-250 61" stroke="#e6e9ed" stroke-opacity="0.14" fill="none" /><rect x="-122" y="-64" width="244" height="180" rx="12" fill="#292929" stroke="#e7ebef" stroke-opacity="0.2"/><text x="0" y="-5" font-size="25" opacity="0.8" >{{ITEM}}</text><path d="M-87 37L82 37" stroke="#e6e9ed" stroke-opacity="0.22" fill="none" /><path d="M-87 61L32 61" stroke="#e6e9ed" stroke-opacity="0.14" fill="none" /><rect x="160" y="-64" width="244" height="180" rx="12" fill="#292929" stroke="#e7ebef" stroke-opacity="0.2"/><text x="282" y="-5" font-size="25" opacity="0.8" >{{ITEM}}</text><path d="M195 37L364 37" stroke="#e6e9ed" stroke-opacity="0.22" fill="none" /><path d="M195 61L314 61" stroke="#e6e9ed" stroke-opacity="0.14" fill="none" />
+</g>
+<g transform="matrix(.9 .12 -.57 .37 960 510)" opacity="0.72">
+<rect x="-460" y="-190" width="920" height="380" rx="18" fill="#202020" stroke="#e7ebef" stroke-opacity="0.25"/>
+<text x="-398" y="-125" font-size="32" opacity="0.78" text-anchor="start">{{TITLE}}</text>
+<rect x="-404" y="-64" width="244" height="180" rx="12" fill="#292929" stroke="#e7ebef" stroke-opacity="0.2"/><text x="-282" y="-5" font-size="25" opacity="0.8" >{{ITEM}}</text><path d="M-369 37L-200 37" stroke="#e6e9ed" stroke-opacity="0.22" fill="none" /><path d="M-369 61L-250 61" stroke="#e6e9ed" stroke-opacity="0.14" fill="none" /><rect x="-122" y="-64" width="244" height="180" rx="12" fill="#292929" stroke="#e7ebef" stroke-opacity="0.2"/><text x="0" y="-5" font-size="25" opacity="0.8" >{{ITEM}}</text><path d="M-87 37L82 37" stroke="#e6e9ed" stroke-opacity="0.22" fill="none" /><path d="M-87 61L32 61" stroke="#e6e9ed" stroke-opacity="0.14" fill="none" /><rect x="160" y="-64" width="244" height="180" rx="12" fill="#292929" stroke="#e7ebef" stroke-opacity="0.2"/><text x="282" y="-5" font-size="25" opacity="0.8" >{{ITEM}}</text><path d="M195 37L364 37" stroke="#e6e9ed" stroke-opacity="0.22" fill="none" /><path d="M195 61L314 61" stroke="#e6e9ed" stroke-opacity="0.14" fill="none" />
+</g>
+<path d="M730.5 699.4L730.5 479.4" stroke="#e6e9ed" stroke-opacity="0.3" fill="none" />
+<circle cx="730.5" cy="591.4" r="3" fill="#edf0f3" fill-opacity="0.6"/>
+<path d="M960 730L960 510" stroke="#e6e9ed" stroke-opacity="0.3" fill="none" />
+<circle cx="960" cy="622" r="3" fill="#edf0f3" fill-opacity="0.6"/>
+<path d="M1189.5 760.6L1189.5 540.6" stroke="#e6e9ed" stroke-opacity="0.3" fill="none" />
+<circle cx="1189.5" cy="652.6" r="3" fill="#edf0f3" fill-opacity="0.6"/>
+<g transform="matrix(.9 .12 -.57 .37 960 290)" opacity="0.98">
+<rect x="-460" y="-190" width="920" height="380" rx="18" fill="#202020" stroke="#e7ebef" stroke-opacity="0.25"/>
+<text x="-398" y="-125" font-size="32" opacity="0.78" text-anchor="start">{{TITLE}}</text>
+<rect x="-404" y="-64" width="244" height="180" rx="12" fill="#292929" stroke="#e7ebef" stroke-opacity="0.2"/><text x="-282" y="-5" font-size="25" opacity="0.8" >{{ITEM}}</text><path d="M-369 37L-200 37" stroke="#e6e9ed" stroke-opacity="0.22" fill="none" /><path d="M-369 61L-250 61" stroke="#e6e9ed" stroke-opacity="0.14" fill="none" /><rect x="-122" y="-64" width="244" height="180" rx="12" fill="#292929" stroke="#e7ebef" stroke-opacity="0.2"/><text x="0" y="-5" font-size="25" opacity="0.8" >{{ITEM}}</text><path d="M-87 37L82 37" stroke="#e6e9ed" stroke-opacity="0.22" fill="none" /><path d="M-87 61L32 61" stroke="#e6e9ed" stroke-opacity="0.14" fill="none" /><rect x="160" y="-64" width="244" height="180" rx="12" fill="#292929" stroke="#e7ebef" stroke-opacity="0.2"/><text x="282" y="-5" font-size="25" opacity="0.8" >{{ITEM}}</text><path d="M195 37L364 37" stroke="#e6e9ed" stroke-opacity="0.22" fill="none" /><path d="M195 61L314 61" stroke="#e6e9ed" stroke-opacity="0.14" fill="none" />
+</g>
+<path d="M730.5 479.4L730.5 259.4" stroke="#e6e9ed" stroke-opacity="0.3" fill="none" />
+<circle cx="730.5" cy="369.4" r="3" fill="#edf0f3" fill-opacity="0.66"/>
+<path d="M960 510L960 290" stroke="#e6e9ed" stroke-opacity="0.3" fill="none" />
+<circle cx="960" cy="400" r="3" fill="#edf0f3" fill-opacity="0.66"/>
+<path d="M1189.5 540.6L1189.5 320.6" stroke="#e6e9ed" stroke-opacity="0.3" fill="none" />
+<circle cx="1189.5" cy="430.6" r="3" fill="#edf0f3" fill-opacity="0.66"/>
+<text x="960" y="973" font-size="32" opacity="0.64" >{{CAPTION}}</text>
+</g>
+</svg>
