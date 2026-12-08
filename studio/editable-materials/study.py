@@ -340,7 +340,8 @@ def label(args):
     cylinder("Tab rivet", (0, -0.025, 3.10), 0.045, 0.025, lid_mat, root)
     surface = E.cylinder_surface(0.742)
     label_text = E.SurfaceText("Editable can title", "MIST", ink, surface, width=None,
-                              height=0.53, offset=(-0.45, 1.82), font_path=FONT, parent=root,
+                              height=None, font_size=0.9750167169641945, align_y="BASELINE",
+                              offset=(-0.45, 1.5620525618713375), font_path=FONT, parent=root,
                               segment_length=0.045, align="LEFT", bounds=(-2.32, 2.32, 0.24, 2.70))
     E.SurfaceText("Small label", "SPARKLING", dark_ink, surface, width=None, height=0.095,
                   offset=(0, 1.37), font_path=FONT, parent=root, segment_length=0.06)
@@ -367,7 +368,7 @@ def label(args):
         t = seconds * 3 / args.duration
         text = "MIST" if t < 0.75 else "MIS" if t < 0.95 else "MI" if t < 1.15 else "MIN" if t < 1.40 else "MINT"
         label_text.update(text=text)
-        return {"text": text, "cap_height": 0.53, "anchor": "LEFT",
+        return {"text": text, "font_size": label_text.font_size, "anchor": "LEFT", "vertical_anchor": "BASELINE",
                 "surface_offset": list(label_text.offset), "object_euler": list(root.rotation_euler)}
     return update
 

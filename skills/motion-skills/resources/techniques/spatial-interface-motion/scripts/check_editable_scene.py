@@ -110,6 +110,35 @@ class EditableSceneChecks(unittest.TestCase):
         with self.assertRaises(ValueError):
             scene.pose_at(0.1, [(0.0, 0), (0.0, 1)])
 
+    def test_fixed_font_size_preserves_existing_glyph_and_baseline(self):
+        label = self.label(text="M", height=None, font_size=0.97,
+                           align_y="BASELINE", offset=(-0.2, 1.1))
+        limit = max(v.co.x for v in label.object.data.vertices)
+        def first_glyph_vertical_bounds():
+            vertices = [v.co for v in label.object.data.vertices if v.co.x < limit - 0.01]
+            return min(v.z for v in vertices), max(v.z for v in vertices)
+        expected = first_glyph_vertical_bounds()
+        for text in ["MS", "Mg", "MI", "M"]:
+            label.update(text=text)
+            observed = first_glyph_vertical_bounds()
+            self.assertAlmostEqual(observed[0], expected[0], places=6)
+            self.assertAlmostEqual(observed[1], expected[1], places=6)
+        label.update(font_size=1.1)
+        enlarged = first_glyph_vertical_bounds()
+        self.assertAlmostEqual(enlarged[1] - enlarged[0],
+                               (expected[1] - expected[0]) * 1.1 / 0.97, places=6)
+
+    def test_rejected_edit_leaves_source_and_geometry_consistent(self):
+        label = self.label(text="M", height=None, font_size=0.97, align_y="BASELINE")
+        before = [tuple(v.co) for v in label.object.data.vertices]
+        with self.assertRaises(ValueError):
+            label.update(text="NEW", font_size=0.0)
+        self.assertEqual(label.text, "M")
+        self.assertEqual(before, [tuple(v.co) for v in label.object.data.vertices])
+        label.update(text="NEW", font_size=1.0)
+        self.assertEqual(label.text, "NEW")
+        self.assertTrue(label.object.data.vertices)
+
     def test_small_valid_surface_derivatives_are_not_degenerate(self):
         surface = scene.parametric_surface(lambda u, v: (0.005 * u, 0.0, 0.004 * v))
         point, normal = surface(0.1, 0.2)

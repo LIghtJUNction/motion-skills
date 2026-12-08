@@ -87,13 +87,15 @@ Test a distinctive letter passing through two dissimilar creases, then moving ba
 | `cylinder_surface(radius)` | Return a cylindrical surface; `u` is arc length in scene units and `v` is height. |
 | `parametric_surface(position_fn, epsilon=1e-4)` | Derive a surface normal from finite differences of the caller's position function. |
 | `make_surface_mesh(name, surface, u_range, v_range, segments=(96,96), material=None, parent=None)` | Build the sampled receiving surface. Choose sampling for its curvature and delivery size. |
-| `SurfaceText(...)` | Create native shaped text on a supplied surface. Set material, width/height, design offset, normal offset, tessellation length, font, parent, horizontal `align` and optional UV `bounds`. |
-| `label.update(text=..., offset=..., width=..., height=...)` | Update specified fields and preserve omitted fields; explicit `width=None` removes the width cap. `label.object` exposes the scene object. Empty text clears its mesh. |
+| `SurfaceText(...)` | Create native shaped text on a supplied surface. Set material, width/height caps or fixed `font_size`, design offset, normal offset, tessellation length, font, parent, horizontal `align`, vertical `align_y` and optional UV `bounds`. |
+| `label.update(text=..., offset=..., width=..., height=..., font_size=...)` | Update specified fields and preserve omitted fields; explicit `width=None` removes the width cap. `label.object` exposes the scene object. Empty text clears its mesh. |
 | `clip_polygon_to_bounds(points, bounds)` | Clip design-space polygons to `(u_min, u_max, v_min, v_max)` before surface projection. |
 | `parent_local(child, parent, location=None)` | Assign a local parent relationship for content or fixture components. |
 | `smoothstep`, `pose_at(seconds, keyframes)` | Evaluate deterministic interpolation for the caller's scene state. |
 
-Set `align` to `LEFT`, `CENTER` or `RIGHT` for the horizontal glyph-bounds anchor; the vertical anchor is centered. `width` alone refits each string uniformly, so text height can change. Use `width=None` with a declared `height` to hold its bounding height, or give both dimensions to fit uniformly within that box. Supply `bounds` for a finite receiver; without them, keep design offsets inside the valid surface domain.
+Set `align` to `LEFT`, `CENTER` or `RIGHT` for the horizontal glyph-bounds anchor. For typing that preserves the font size and baseline, use `width=None, height=None, font_size=<scale>, align_y="BASELINE"`. The size scales the native size-1 font geometry uniformly; `offset[1]` locates its baseline. Width and height, when supplied, remain upper fitting caps and can shrink longer strings.
+
+The default `align_y="CENTER"` centers the glyph bounds. Use `width` and/or `height` for text designed to fit a box; this can resize letters when round caps or descenders change the bounds. A fixed bounding height is a different layout policy from fixed font size. Supply `bounds` for a finite receiver; without them, keep design offsets inside the valid surface domain.
 
 The helper maps through caller-defined parametric surfaces. Import or author an appropriate mapping for another mesh; it does not automatically unwrap arbitrary assets. Inspect self-overlap, normal orientation and the chosen normal offset. Native font availability and glyph coverage remain the caller's responsibility; inspect the actual language and font rather than assuming the default font covers it.
 

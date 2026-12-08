@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "5a01544ddd54decfd57a6d1b549646845944badee09f350de4efd2c769f6a130",
+  "catalogDigest": "bde07298feb7f49d3871e6870f2abb13644c6c804a170a49b5f965abca3dbcc6",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -193,7 +193,7 @@
     },
     {
       "id": "spatial-interface-motion",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "entry": "techniques/spatial-interface-motion/REFERENCE.md",
       "files": [
         {
@@ -210,9 +210,9 @@
         },
         {
           "path": "references/editable-material-scenes.md",
-          "sha256": "3e19f206f9e1bc307d7ce06fdb2b7df3aef48d765b46d5c621d07ee164579eb4",
+          "sha256": "b58e50bddb2bc3f547031fe526f67b0cff2e1f624607dac8c527b521d4bb14b8",
           "source": "references/editable-material-scenes.md",
-          "sourceSha256": "3e19f206f9e1bc307d7ce06fdb2b7df3aef48d765b46d5c621d07ee164579eb4"
+          "sourceSha256": "b58e50bddb2bc3f547031fe526f67b0cff2e1f624607dac8c527b521d4bb14b8"
         },
         {
           "path": "references/layout.md",
@@ -234,15 +234,15 @@
         },
         {
           "path": "scripts/check_editable_scene.py",
-          "sha256": "fcb5001fef55f3efbcc666cfac75dd207058dc4f4239d9d3e9df8a64a61ef77d",
+          "sha256": "d842715dd9b7f2fe7ae038f87f9b015490704040c8839fc53d55c81f69242b69",
           "source": "scripts/check_editable_scene.py",
-          "sourceSha256": "fcb5001fef55f3efbcc666cfac75dd207058dc4f4239d9d3e9df8a64a61ef77d"
+          "sourceSha256": "d842715dd9b7f2fe7ae038f87f9b015490704040c8839fc53d55c81f69242b69"
         },
         {
           "path": "scripts/editable_scene.py",
-          "sha256": "3049a486c2bf5c99fbb3934bf3a26c9f4bd9736d1a6c6bbb46c4d5ce354d99ba",
+          "sha256": "c4ad292c45467e094b5b257723f0a9a6b8beae81e638072898a434286a1e4a32",
           "source": "scripts/editable_scene.py",
-          "sourceSha256": "3049a486c2bf5c99fbb3934bf3a26c9f4bd9736d1a6c6bbb46c4d5ce354d99ba"
+          "sourceSha256": "c4ad292c45467e094b5b257723f0a9a6b8beae81e638072898a434286a1e4a32"
         },
         {
           "path": "scripts/spatial-motion.mjs",

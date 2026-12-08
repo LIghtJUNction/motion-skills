@@ -149,32 +149,41 @@ class SurfaceText:
     """Editable text projected to a stable caller-defined surface.
 
     Native font geometry is triangulated and subdivided before mapping.
-    Width/height, offset, and segment_length use surface units. height=None
-    preserves the font's aspect ratio at the requested width. When height is set,
-    width is an optional upper bound; fitting always preserves aspect. normal_offset
-    separates coplanar ink slightly; the renderer still shades its material.
+    Width/height fit the current string's glyph bounds with one uniform scale;
+    those bounds can change when letters are edited. For stable typing, supply
+    font_size, width=None, height=None and align_y="BASELINE". font_size scales
+    native size-1 geometry; any width/height supplied remain upper fit bounds.
+    CENTER preserves the existing glyph-bounds centering. BASELINE preserves
+    the native font baseline. Offsets, fit bounds and segment_length use surface
+    units. normal_offset separates coplanar ink while retaining surface shading.
     """
 
     def __init__(self, name, text, material, surface, width=1.0, height=None,
                  offset=(0.0, 0.0), normal_offset=0.002, segment_length=0.07,
-                 font_path=None, parent=None, align="CENTER", bounds=None):
-        if width is None and height is None:
-            raise ValueError("text needs width, height, or both")
-        if (width is not None and width <= 0) or (height is not None and height <= 0):
-            raise ValueError("text dimensions must be positive")
+                 font_path=None, parent=None, align="CENTER", bounds=None,
+                 font_size=None, align_y="CENTER"):
+        width, height, font_size = self._size_policy(width, height, font_size)
         if align not in {"LEFT", "CENTER", "RIGHT"}:
             raise ValueError("text alignment must be LEFT, CENTER, or RIGHT")
-        if segment_length <= 0:
-            raise ValueError("segment_length must be positive")
+        if align_y not in {"CENTER", "BASELINE"}:
+            raise ValueError("vertical alignment must be CENTER or BASELINE")
+        offset = self._valid_offset(offset)
+        if not math.isfinite(segment_length) or segment_length <= 0:
+            raise ValueError("segment_length must be finite and positive")
+        if not math.isfinite(normal_offset):
+            raise ValueError("normal_offset must be finite")
         if bounds is not None:
-            if len(bounds) != 4 or bounds[1] <= bounds[0] or bounds[3] <= bounds[2]:
-                raise ValueError("bounds must be u_min,u_max,v_min,v_max")
+            if (len(bounds) != 4 or any(not math.isfinite(v) for v in bounds)
+                    or bounds[1] <= bounds[0] or bounds[3] <= bounds[2]):
+                raise ValueError("bounds must be finite u_min,u_max,v_min,v_max")
         self.bounds = bounds
         self.name = name
         self.material = material
         self.surface = surface
         self.width = None if width is None else float(width)
         self.align = align
+        self.align_y = align_y
+        self.font_size = font_size
         self.height = None if height is None else float(height)
         self.offset = tuple(offset)
         self.normal_offset = float(normal_offset)
@@ -190,11 +199,29 @@ class SurfaceText:
             parent_local(self.object, parent)
         self.update(text=text)
 
+    @staticmethod
+    def _size_policy(width, height, font_size):
+        values = tuple(None if value is None else float(value)
+                       for value in (width, height, font_size))
+        if all(value is None for value in values):
+            raise ValueError("text needs width, height, or font_size")
+        if any(value is not None and (not math.isfinite(value) or value <= 0)
+               for value in values):
+            raise ValueError("text dimensions and font_size must be finite and positive")
+        return values
+
+    @staticmethod
+    def _valid_offset(offset):
+        values = tuple(float(value) for value in offset)
+        if len(values) != 2 or any(not math.isfinite(value) for value in values):
+            raise ValueError("text offset must contain finite u and v")
+        return values
+
     def _build_planar(self):
         curve = bpy.data.curves.new(self.name + " editable font", type="FONT")
         curve.body = self.text
         curve.align_x = "CENTER"
-        curve.align_y = "CENTER"
+        curve.align_y = "BOTTOM_BASELINE" if self.align_y == "BASELINE" else "CENTER"
         curve.size = 1.0
         curve.resolution_u = 12
         curve.fill_mode = "BOTH"
@@ -217,8 +244,10 @@ class SurfaceText:
             if xspan < 1e-9 or yspan < 1e-9:
                 return
             xcenter = min(xs) if self.align == "LEFT" else max(xs) if self.align == "RIGHT" else (max(xs) + min(xs)) / 2
-            ycenter = (max(ys) + min(ys)) / 2
+            ycenter = 0.0 if self.align_y == "BASELINE" else (max(ys) + min(ys)) / 2
             scales = []
+            if self.font_size is not None:
+                scales.append(self.font_size)
             if self.width is not None:
                 scales.append(self.width / xspan)
             if self.height is not None:
@@ -245,32 +274,28 @@ class SurfaceText:
         finally:
             bpy.data.meshes.remove(mesh)
 
-    def update(self, text=None, offset=None, width=_UNSET, height=_UNSET):
-        """Apply an edit safely in any frame order.
+    def update(self, text=None, offset=None, width=_UNSET, height=_UNSET,
+               font_size=_UNSET):
+        """Apply a validated edit safely in any frame order.
 
-        Omitted dimensions preserve their policies; explicit None removes a bound.
-        Empty text clears the geometry. width=None and a fixed height retain
-        cap-height during editing. The chosen horizontal anchor remains fixed.
+        Omitted sizing arguments preserve policy; explicit None removes a bound
+        or fixed font size. Invalid arguments leave the previous source state
+        intact. Empty text clears geometry. Fixed font_size with BASELINE
+        alignment retains native glyph size and baseline through typing; active
+        fit bounds can still reduce the whole string to fit.
         """
-        changed = False
-        if text is not None and text != self.text:
-            self.text = str(text)
-            changed = True
+        new_text = self.text if text is None else str(text)
         new_width = self.width if width is _UNSET else width
         new_height = self.height if height is _UNSET else height
-        if new_width is None and new_height is None:
-            raise ValueError("text needs width, height, or both")
-        for value in (new_width, new_height):
-            if value is not None and value <= 0:
-                raise ValueError("text dimensions must be positive")
-        if new_width != self.width or new_height != self.height:
-            self.width = None if new_width is None else float(new_width)
-            self.height = None if new_height is None else float(new_height)
-            changed = True
-        if offset is not None:
-            if len(offset) != 2:
-                raise ValueError("text offset must contain u and v")
-            self.offset = tuple(offset)
+        new_font_size = self.font_size if font_size is _UNSET else font_size
+        new_width, new_height, new_font_size = self._size_policy(
+            new_width, new_height, new_font_size)
+        new_offset = self.offset if offset is None else self._valid_offset(offset)
+        changed = (new_text != self.text or new_width != self.width
+                   or new_height != self.height or new_font_size != self.font_size)
+        self.text = new_text
+        self.width, self.height, self.font_size = new_width, new_height, new_font_size
+        self.offset = new_offset
         if changed:
             self._build_planar()
         coordinates = [(u + self.offset[0], v + self.offset[1]) for u, v in self._planar]

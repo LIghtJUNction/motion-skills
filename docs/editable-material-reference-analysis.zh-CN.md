@@ -45,3 +45,26 @@
 画面验收检查真实影响观感的细节：清晰的雕塑轮廓、玻璃厚度、金属边缘、纺织物质感、花瓣与细茎、塑料或纸面的细小褶皱，以及文字与表面的接触。参考的精致程度依赖这些资产和材质细节。简化几何的机制样例适合说明依赖是否成立；高完成度作品还要通过对应主体的材质、造型、构图和连续运动检查。
 
 具体命令、能力边界和逐项检查见 [可编辑材质场景方法](../skills/spatial-interface-motion/references/editable-material-scenes.md)。渲染器运行记录、取样帧检查、完整播放和声音检查各自记录；只对实际执行的范围作结论。
+
+## 复现验证预览
+
+五个场景分别输出 3 秒、24 fps 的帧序列，再顺序合成 15 秒无声预览。下例在仓库根目录运行；输出目录和字体路径替换为本机的绝对路径。
+
+```bash
+for shot in optics label light shadow wrap; do
+  blender --background --factory-startup --threads 4 --python-exit-code 1 \
+    --python studio/editable-materials/study.py -- \
+    --shot "$shot" --output "/absolute/render/$shot" \
+    --width 768 --height 432 --fps 24 --duration 3 --samples 48 --threads 4 \
+    --font /absolute/font.ttf
+done
+python3 studio/editable-materials/encode.py \
+  --input /absolute/render \
+  --output /absolute/motion-skills-editable-materials-preview.mp4
+```
+
+每帧按绝对时间更新场景。一次运行中，完整可见状态完全相同的停留帧复用已经渲染的图像；状态变化的帧重新计算。每段的 `render-report.json` 记录输出帧数、实际渲染次数、复用次数和逐帧状态。复用范围仅限当前运行，不读取以前运行的缓存。
+
+罐身文字使用固定原生字号和基线。删除、替换或加入带圆弧及下伸笔画的字符时，已有字母保持大小与基线；文字盒的宽高自适应是另一种可选排版策略。有限表面的裁切发生在曲面映射之前。
+
+编码脚本要求五段帧号连续、尺寸及帧率一致，并检查最终帧数和时长。它对 AgX 后的 sRGB 帧进行空间降噪和明确的 BT.709 转换，再输出 H.264。空间降噪不混合相邻时刻；画面中的运动来自逐帧场景状态。本次验证使用 Blender 4.3.2、Cycles CPU、48 samples 和固定随机种子；当前构建不含 OpenImageDenoise，因此原生降噪保持关闭。

@@ -130,7 +130,7 @@
     {
       "id": "spatial-interface-motion",
       "name": "Spatial Interface Motion",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "path": "skills/spatial-interface-motion",
       "description": "Explain spatial relationships and editable material scenes with shared object, text, surface, lighting and shadow state; render refraction, curved labels and fixed-surface graphic mapping from inspected geometry.",
       "tags": [
