@@ -1,6 +1,6 @@
 ---
 name: soft-type-reveals
-description: Design product-specific typographic motion from the message, audience, language and viewing context. Use restrained blur-to-sharp reveals only when they support the content; rebuild hierarchy, composition and rhythm instead of applying one title template throughout. Use for titles, captions, interface labels and presentation text with deliberate, readable timing, or expressive clear/diffuse type with protected reading layers. Use bounded pixel resolves, stable semantic slots and moving text lenses with exact readable endpoints.
+description: Design product-specific typographic motion from the message, audience, language and viewing context. Use restrained blur-to-sharp reveals only when they support the content; rebuild hierarchy, composition and rhythm instead of applying one title template throughout. Use for titles, captions, interface labels and presentation text with deliberate, readable timing, expressive clear/diffuse type, or procedural text material with local refraction, temporal outline echoes and coherent strip displacement. Protect required reading layers. Use bounded pixel resolves, stable semantic slots and moving text lenses with exact readable endpoints.
 ---
 
 # Soft Type Reveals
@@ -74,6 +74,8 @@ Read [localized distortion and crisp handoff](references/localized-warp.md) when
 For bounded pixel reveals, changing word blocks or a moving text lens, read [local text fields](references/local-text-fields.md). Use its WebGL2 helper when actual per-pixel coverage or displacement is needed. Keep cell identities in layout coordinates, share an event clock, preserve unchanged context, and restore exact endpoint images. The same reference separates a persistent subject, scrolling document text and a viewport effect layer; those three layers have independent coordinate owners.
 
 For expressive type, read [clear and diffuse type](references/focus-counterpoint.md). Separate the sharp language layer from the sampled graphic layer, assign reading roles before cropping or splitting, and count essential holds only after complete restoration. Whole-layout nesting may turn an outgoing composition into a new detail; keep necessary captions outside that transform.
+
+For typography or code used as a material, read [procedural type materials](references/procedural-type-materials.md). Use its inverse sampling maps, temporal outlines and restoration envelope only for the chosen passage. It also routes shared character/dot fields and growing ink contours to their existing owners. Inspect the neutral [material relationships](assets/templates/type-materials.svg); recompose the actual subject rather than filling a preset montage.
 
 ## Reference assets
 

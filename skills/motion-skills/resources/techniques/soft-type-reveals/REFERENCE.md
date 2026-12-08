@@ -72,6 +72,8 @@ For bounded pixel reveals, changing word blocks or a moving text lens, read [loc
 
 For expressive type, read [clear and diffuse type](references/focus-counterpoint.md). Separate the sharp language layer from the sampled graphic layer, assign reading roles before cropping or splitting, and count essential holds only after complete restoration. Whole-layout nesting may turn an outgoing composition into a new detail; keep necessary captions outside that transform.
 
+For typography or code used as a material, read [procedural type materials](references/procedural-type-materials.md). Use its inverse sampling maps, temporal outlines and restoration envelope only for the chosen passage. It also routes shared character/dot fields and growing ink contours to their existing owners. Inspect the neutral [material relationships](assets/templates/type-materials.svg); recompose the actual subject rather than filling a preset montage.
+
 ## Reference assets
 
 Inspect the neutral [text composition](assets/templates/reference.svg) and [timing template](assets/templates/timing.svg) to understand spacing, sharpness and property timing. They demonstrate techniques, not finished layouts to refill. Rebuild hierarchy, placement and rhythm around the actual message and product imagery.

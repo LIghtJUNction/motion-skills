@@ -1,6 +1,6 @@
 ---
 name: cinematic-point-cloud
-description: Design product-specific point-cloud motion when sampled forms or continuous transformations help explain the supplied subject. Derive geometry, composition, color, camera and pacing from the product or visual brief; reject template reskins and omit point clouds when they add no meaning. Use for justified point-based identities, technical sequences or original abstract motion studies.
+description: Design product-specific point-cloud motion when sampled forms or continuous transformations help explain the supplied subject. Derive geometry, composition, color, camera and pacing from the product or visual brief; reject template reskins and omit point clouds when they add no meaning. Use for justified point-based identities, technical sequences, character-density or shared dot fields, or original abstract motion studies.
 ---
 
 # Cinematic Point Cloud
@@ -64,6 +64,8 @@ Render dense regions with alpha-aware accumulation. Reduce point count, diameter
 An optional raster material pass may use dots or stable row bands without changing geometric point identity; see [surface treatment](references/style.md). A separate spatial visibility field can reveal fixed geometry without morphing it; see [visibility passes](references/motion.md). Keep both treatments subordinate to the product and preserve a clean reading layer.
 
 For colored sample scenes, finite repeated units or glyph material, read [discrete samples and instances](references/discrete-samples.md). Its cellwise marks can use a two-dimensional lattice; shaped text needs a glyph-capable renderer. Its depth-staging branch separates foreground scale cues, a readable middle focus and a sparse distant field, including declared scale cuts and near-plane checks. Preserve the same point identities while choosing world samples, camera-facing splats or bounded meshes deliberately. Use the pixel-world skill when the intended mechanism is a discrete screen grid and staged pixel scene rather than sampled spatial geometry.
+
+For character-density images, persistent dot-grid lettering or granular density with a designed void, read [sampled graphic fields](references/sampled-graphic-fields.md). Keep source coverage and stable cell identities distinct; choose a two-dimensional field when depth adds no meaning.
 
 ## Reference assets
 

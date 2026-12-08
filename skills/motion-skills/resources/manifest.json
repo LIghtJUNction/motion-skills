@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "0596acb7a475077f83b41984566de24015e32c0361e5d552d50091f6cfaea428",
+  "catalogDigest": "2484ff011b51492b078b7813586e8fb5fedcbd9e63bd4fcea0464595e54a1a3d",
   "techniques": [
     {
       "id": "fable-promo",
@@ -59,7 +59,7 @@
     },
     {
       "id": "cinematic-point-cloud",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "entry": "techniques/cinematic-point-cloud/REFERENCE.md",
       "files": [
         {
@@ -87,6 +87,12 @@
           "sourceSha256": "63fa75944c223b9e497db52111a2f1b2ce036e13e6d03a4f2808f22cd7bc7630"
         },
         {
+          "path": "references/sampled-graphic-fields.md",
+          "sha256": "d4e11f8dfdf593c32d8a445d43ad4d2887161ab05a184a4e67cdcd6db4a045d0",
+          "source": "references/sampled-graphic-fields.md",
+          "sourceSha256": "d4e11f8dfdf593c32d8a445d43ad4d2887161ab05a184a4e67cdcd6db4a045d0"
+        },
+        {
           "path": "references/style.md",
           "sha256": "a62d69963549928a2a7db19422f6ce50bb5ef4406ffd357c4c66b33491752831",
           "source": "references/style.md",
@@ -106,9 +112,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "2914f8b816d73fecbaefba3507db10c20e5eb553977c2730e901995f68670983",
+          "sha256": "2f1288e2156bb77c387ae5a5cd791b33b80d67853c81da47f78c29ab610e69a0",
           "source": "SKILL.md",
-          "sourceSha256": "96c66cc140f15669c0483c7b38cdfe07aa5fabe203535efbc2f894b118783979"
+          "sourceSha256": "fb305141b4cb4219d86d3d9d84282ad8562871de8d7f5ff0ffc012435a745316"
         }
       ]
     },
@@ -185,6 +191,12 @@
           "sourceSha256": "023fac11b0f2388a0c112a30397a37a5016ca45c1c9c8865f68ce414e66c00ee"
         },
         {
+          "path": "assets/templates/type-materials.svg",
+          "sha256": "0f7b98244e2965269bc3cd785bf46e066a38daabb2fe5cba1fc4ba3215d3d90b",
+          "source": "assets/templates/type-materials.svg",
+          "sourceSha256": "0f7b98244e2965269bc3cd785bf46e066a38daabb2fe5cba1fc4ba3215d3d90b"
+        },
+        {
           "path": "assets/text-field-study.html",
           "sha256": "760628ed4807cfc62b0fe11f9a41434d77af88f308045b7a99727288621faaff",
           "source": "assets/text-field-study.html",
@@ -209,6 +221,12 @@
           "sourceSha256": "5f19c7f1dd20cf87e254f45127ebc3121832a4d86e3a83216a0b39ca809538c8"
         },
         {
+          "path": "references/procedural-type-materials.md",
+          "sha256": "d43df06bc57eca8f41740caa6ae227b6e8ff39e8d51a3c79bdbb6ec12fac796c",
+          "source": "references/procedural-type-materials.md",
+          "sourceSha256": "d43df06bc57eca8f41740caa6ae227b6e8ff39e8d51a3c79bdbb6ec12fac796c"
+        },
+        {
           "path": "references/timing.md",
           "sha256": "bed8466806079c7db278242bad7f62439fedb70d1f646ae1245aa74c02b06f38",
           "source": "references/timing.md",
@@ -227,6 +245,24 @@
           "sourceSha256": "87cf0e3440875041000fb2b6582d472e9f6849d2c24294142d83f11080365f7e"
         },
         {
+          "path": "scripts/type-field-webgl.test.mjs",
+          "sha256": "020fe0b28af116b6952b0ce2386deb0123ba9d368a540fba257bc00af4b11be6",
+          "source": "scripts/type-field-webgl.test.mjs",
+          "sourceSha256": "020fe0b28af116b6952b0ce2386deb0123ba9d368a540fba257bc00af4b11be6"
+        },
+        {
+          "path": "scripts/type-field.mjs",
+          "sha256": "0e2e006568428b9ac2b61f1f11cf077765b8325978a28147aca1eeceddc3a0fa",
+          "source": "scripts/type-field.mjs",
+          "sourceSha256": "0e2e006568428b9ac2b61f1f11cf077765b8325978a28147aca1eeceddc3a0fa"
+        },
+        {
+          "path": "scripts/type-field.test.mjs",
+          "sha256": "bd4118534c27b228caf4f63ebd7a25c62aa357fdcffdf49e36a923f9b2a8810a",
+          "source": "scripts/type-field.test.mjs",
+          "sourceSha256": "bd4118534c27b228caf4f63ebd7a25c62aa357fdcffdf49e36a923f9b2a8810a"
+        },
+        {
           "path": "scripts/type-motion.mjs",
           "sha256": "310c1132ce8152821fa5add1d0a94b7c8cefa7111c1cff2cc14b6b7e0c37ba9e",
           "source": "scripts/type-motion.mjs",
@@ -234,9 +270,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "bf6333c2f7803d15f5dad6751f43fe37d2b2d00ba8c2d42325f2c9cee67ae742",
+          "sha256": "75bcb967d3e69523deb5fba4181ef141ec665d765d46910d9ff949d89919c1c7",
           "source": "SKILL.md",
-          "sourceSha256": "f0b9ee6813ee9841a74e7d31a9c65801015ce22a9acda2e4f045f5b1ef1de7ba"
+          "sourceSha256": "bf90347288a358bc17f2dc99be59a1d254205ebf0a4057f2145171eaa32aaf80"
         }
       ]
     },
@@ -826,7 +862,7 @@
     },
     {
       "id": "ink-fluid-type",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "entry": "techniques/ink-fluid-type/REFERENCE.md",
       "files": [
         {
@@ -836,6 +872,12 @@
           "sourceSha256": "8ca89f6e6433f2993bb25cc8bad70565ef6fe88859b78bf81a73ffcce8c050bc"
         },
         {
+          "path": "references/contour-growth.md",
+          "sha256": "719db7f3d574d2897ec47ce304ea435c4d437579fe2009f5bb0d37135a23da63",
+          "source": "references/contour-growth.md",
+          "sourceSha256": "719db7f3d574d2897ec47ce304ea435c4d437579fe2009f5bb0d37135a23da63"
+        },
+        {
           "path": "references/production.md",
           "sha256": "20e3e3477a5067535e165f9ec9c45477cfd49aec00d4d14008a2065975dc1429",
           "source": "references/production.md",
@@ -843,9 +885,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "fd051f6682ea1662f7921cdc611ed27112689583bb4fde069085843cefd74375",
+          "sha256": "805d536295a1b54d6d988c8ef776690e445904171fddf8edfa912397b687c15b",
           "source": "SKILL.md",
-          "sourceSha256": "590ddca7cc69283d4ea95776b5dc176884960236d76a62ac314adf35efd19917"
+          "sourceSha256": "bb1b542409cf1bb4c52ceee78ded0cbad2e5d9da38ced11ab45c2092e0afbf83"
         }
       ]
     },

@@ -62,6 +62,8 @@ An optional raster material pass may use dots or stable row bands without changi
 
 For colored sample scenes, finite repeated units or glyph material, read [discrete samples and instances](references/discrete-samples.md). Its cellwise marks can use a two-dimensional lattice; shaped text needs a glyph-capable renderer. Its depth-staging branch separates foreground scale cues, a readable middle focus and a sparse distant field, including declared scale cuts and near-plane checks. Preserve the same point identities while choosing world samples, camera-facing splats or bounded meshes deliberately. Use the pixel-world skill when the intended mechanism is a discrete screen grid and staged pixel scene rather than sampled spatial geometry.
 
+For character-density images, persistent dot-grid lettering or granular density with a designed void, read [sampled graphic fields](references/sampled-graphic-fields.md). Keep source coverage and stable cell identities distinct; choose a two-dimensional field when depth adds no meaning.
+
 ## Reference assets
 
 Inspect the neutral [composition](assets/templates/reference.svg) and [morph stages](assets/templates/morph-stages.svg) to understand silhouette, contrast and correspondence. They demonstrate principles, not layouts to fill in. Rebuild the product's geometry, composition and sequence; replacing their content slots is not an acceptable final design.

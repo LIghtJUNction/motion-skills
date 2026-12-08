@@ -1,4 +1,4 @@
 interface:
   display_name: "Soft Type Reveals"
-  short_description: "Typography paced for the product, message and audience"
-  default_prompt: "Use $soft-type-reveals to design the hierarchy, composition and reading rhythm for my actual product message and audience. Consider distinct treatments, reject template word swaps, and use blur or movement only where justified. Choose static or different typography when clearer; verify product fit and readability before export."
+  short_description: "Readable type and procedural material motion"
+  default_prompt: "Use $soft-type-reveals to design the hierarchy, composition and reading rhythm for my actual product message and audience. Consider distinct treatments, reject template word swaps, and use blur or movement only where justified. Choose static or different typography when clearer; verify product fit and readability before export. When lettering or code is the visual material, use the procedural type reference and protect the restored reading state."

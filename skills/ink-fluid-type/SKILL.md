@@ -1,6 +1,6 @@
 ---
 name: ink-fluid-type
-description: Shape product-specific lettering or vector motifs with bounded ink flow, pooling, edge diffusion and deliberate settling. Use when emergence, transformation or a drawn material voice serves the message. Preserve readable final forms and author new flow fields for each brief; avoid generic smoky titles, copied brush compositions and invented fluid-physics claims.
+description: Shape product-specific lettering or vector motifs with bounded ink flow, pooling, contour growth, edge diffusion and deliberate settling. Use when emergence, transformation or a drawn material voice serves the message. Preserve readable final forms and author new flow fields for each brief; avoid generic smoky titles, copied brush compositions and invented fluid-physics claims.
 ---
 
 # Ink Fluid Type
@@ -14,7 +14,7 @@ Let a moving ink field organize into a meaningful mark. Keep the final glyph or 
 3. Compare a stroke-led arrival, a pooled form and a dispersed-to-coherent mark when useful. Choose the direction from the message. The mark need not appear on a beige paper background or within decorative scenery.
 4. Author the composition, flow direction, density range and reading hold. Require a new argument and motion cause for a different product; changing the word inside a fixed ink reveal is insufficient.
 
-Read [field construction and readability](references/production.md) before implementing the animation.
+Read [field construction and readability](references/production.md) before implementing the animation. For swelling, merging or eroding lettering, read [contour growth and granular edges](references/contour-growth.md). Couple contour and grain to one event, then restore the approved mask for required reading.
 
 ## Separate fluid and target
 
