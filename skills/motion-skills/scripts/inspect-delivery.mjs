@@ -189,7 +189,14 @@ async function sampleFrames(opts, compiled, report, inputs) {
     catch (error) { if (error.code !== 'ENOENT') throw error; }
   }
   report.sampling = { status: 'running', requested: numbered.length, completed: 0, scale: 'native (no resampling)', samples: [] };
-  const selection = sorted.map(sample => `eq(n\\,${sample.frame})`).join('+');
+  // A flat sum exceeds FFmpeg's expression parser depth on dense plans.
+  // Balance the same predicates so depth grows logarithmically, not per sample.
+  function selectRange(start, end) {
+    if (end - start === 1) return `eq(n\\,${sorted[start].frame})`;
+    const middle = start + Math.floor((end - start) / 2);
+    return `(${selectRange(start, middle)}+${selectRange(middle, end)})`;
+  }
+  const selection = selectRange(0, sorted.length);
   const streamIndex = report.technical.actual.video_index;
   await runTool(process.env.FFMPEG_PATH || 'ffmpeg', ['-hide_banner', '-loglevel', 'error', '-nostdin', '-n',
     '-i', opts.video, '-map', Number.isInteger(streamIndex) ? `0:${streamIndex}` : '0:v:0', '-an',

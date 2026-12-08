@@ -184,6 +184,46 @@ test('real frame extraction completes the plan and generates an escaped contact 
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 
+test('a dense production plan extracts every declared frame in order with the correct pixels', { skip: !hasFFmpeg }, () => {
+  const dir = mkdtempSync(join(tmpdir(), 'motion delivery dense frames '));
+  try {
+    const video = join(dir, 'changing frames.mp4');
+    const encoded = spawnSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-nostdin', '-y',
+      '-f', 'lavfi', '-i', 'testsrc2=size=64x64:rate=24:duration=12',
+      '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-threads', '1', video], { encoding: 'utf8' });
+    assert.equal(encoded.status, 0, encoded.stderr);
+    const inputPlan = plan({ fps: 24, duration: 12, audio: 'forbidden' });
+    inputPlan.events = Array.from({ length: 48 }, (_, i) => ({
+      id: `cut-${i + 1}`, at: (i + 1) * 5 / 24, kind: 'match-cut',
+    }));
+    const compiled = compilePlan(inputPlan);
+    assert(compiled.samples.length > 130, 'Exercise a dense, non-contiguous production sampling plan.');
+    const result = runCLI(dir, 'dense', video, inputPlan, { probeOnly: false });
+    assert.equal(result.status, 0, result.stderr);
+    assert.equal(result.report.sampling.status, 'passed');
+    assert.equal(result.report.sampling.completed, compiled.samples.length);
+    assert.deepEqual(result.report.sampling.samples.map(({ file, ...sample }) => sample), compiled.samples,
+      'Frame numbers, times and all reasons must survive extraction.');
+
+    // Decode the complete source independently, without a select expression.
+    // Compare pixels rather than accepting files that are merely numbered correctly.
+    const decode = input => spawnSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-nostdin',
+      '-i', input, '-an', '-vsync', '0', '-pix_fmt', 'rgb24', '-threads', '1', '-f', 'rawvideo', 'pipe:1'],
+    { maxBuffer: 8 * 1024 * 1024 });
+    const sourcePixels = decode(video), samplePixels = decode(join(result.out, 'frame-%06d.png'));
+    assert.equal(sourcePixels.status, 0, String(sourcePixels.stderr));
+    assert.equal(samplePixels.status, 0, String(samplePixels.stderr));
+    const bytesPerFrame = 64 * 64 * 3;
+    assert.equal(sourcePixels.stdout.length, compiled.frameCount * bytesPerFrame);
+    assert.equal(samplePixels.stdout.length, compiled.samples.length * bytesPerFrame);
+    compiled.samples.forEach((sample, index) => {
+      const expected = sourcePixels.stdout.subarray(sample.frame * bytesPerFrame, (sample.frame + 1) * bytesPerFrame);
+      const actual = samplePixels.stdout.subarray(index * bytesPerFrame, (index + 1) * bytesPerFrame);
+      assert(actual.equals(expected), `Sample ${index + 1} must contain source frame ${sample.frame}.`);
+    });
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
 test('bad contracts, absent tools and invalid probe JSON are failures recorded in report.json', { skip: !hasFFmpeg }, () => {
   const dir = mkdtempSync(join(tmpdir(), 'motion delivery failures '));
   try {

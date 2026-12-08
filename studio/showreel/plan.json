@@ -1,0 +1,805 @@
+{
+  "schema_version": 1,
+  "title": "Open Frame — Motion Skills",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 72,
+    "audio": "required",
+    "codec": "h264",
+    "pixel_format": "yuv420p"
+  },
+  "shots": [
+    {
+      "id": "open",
+      "start": 0,
+      "end": 4.2,
+      "style": "assembly",
+      "purpose": "The editable frame opens from six fitted components.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "mechanical-assembly-choreography",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "invoke",
+      "start": 4.2,
+      "end": 9.6,
+      "style": "invocation",
+      "purpose": "Show the actual manual entry point and a short film brief.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "soft-type-reveals",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "interfaces",
+      "start": 9.6,
+      "end": 12,
+      "style": "assembly",
+      "purpose": "Expose the authored bracket interfaces before changing materials.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "mechanical-assembly-choreography",
+      "supports": [
+        "archival-schematic"
+      ],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "fold",
+      "start": 12,
+      "end": 15.6,
+      "style": "paper",
+      "purpose": "Build the same frame using attached folds.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "paper-fold-engineering",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "press",
+      "start": 15.6,
+      "end": 18.6,
+      "style": "clay",
+      "purpose": "Re-form the frame with deliberate held replacement poses.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "clay-stop-motion",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "deposit",
+      "start": 18.6,
+      "end": 21,
+      "style": "ink",
+      "purpose": "Deposit ink on the same authored contour.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "ink-fluid-type",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "weave",
+      "start": 21,
+      "end": 23.4,
+      "style": "fiber",
+      "purpose": "Grow connected loops along the frame beams.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "fiber-macro-worlds",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "grid",
+      "start": 23.4,
+      "end": 24.6,
+      "style": "pixel",
+      "purpose": "Resolve the continuous frame on a declared discrete grid.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "pixel-world-cinema",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "drawing",
+      "start": 24.6,
+      "end": 26.4,
+      "style": "schematic",
+      "purpose": "Expose the assembly joints as attached engineering linework.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "archival-schematic",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "space-to-think",
+      "start": 26.4,
+      "end": 31.2,
+      "style": "sculpture",
+      "purpose": "Give the eye a quiet dimensional view of the editable boundary.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "abstract-field-sculpture",
+      "supports": [
+        "soft-type-reveals"
+      ],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "layer-ownership",
+      "start": 31.2,
+      "end": 33.6,
+      "style": "spatial",
+      "purpose": "Separate geometry, material and timing layers without changing their alignment.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "spatial-interface-motion",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "transmit",
+      "start": 33.6,
+      "end": 35.4,
+      "style": "fabric",
+      "purpose": "A fixed-boundary membrane changes its transmitted light.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "fabric-light-sculpture",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "negative",
+      "start": 35.4,
+      "end": 36.6,
+      "style": "inversion",
+      "purpose": "Carry the frame through complementary figure and ground.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "figure-ground-inversion",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "samples",
+      "start": 36.6,
+      "end": 38.4,
+      "style": "points",
+      "purpose": "Hold sample identities while the same surface becomes a point representation.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "cinematic-point-cloud",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "pigment",
+      "start": 38.4,
+      "end": 39.6,
+      "style": "paint",
+      "purpose": "Bind pigment strokes to the same surface.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "painterly-scene-motion",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "open-window",
+      "start": 39.6,
+      "end": 41.4,
+      "style": "masks",
+      "purpose": "Use the negative space as a registered view into layered material.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "layered-mask-reveal",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "grid-return",
+      "start": 41.4,
+      "end": 42.6,
+      "style": "pixel",
+      "purpose": "Return to the discrete interpretation with the same contour.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "pixel-world-cinema",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "fiber-return",
+      "start": 42.6,
+      "end": 44.4,
+      "style": "fiber",
+      "purpose": "Show the loop construction at a stable completed state.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "fiber-macro-worlds",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "all-fit",
+      "start": 44.4,
+      "end": 46.2,
+      "style": "assembly",
+      "purpose": "Resolve modular components before explaining their real skill owners.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Preserve frame landmarks across materials.",
+      "primary": "mechanical-assembly-choreography",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "choose",
+      "start": 46.2,
+      "end": 52.8,
+      "style": "routing",
+      "purpose": "Show the real director and selected technique IDs grouped by their actual ownership.",
+      "focal_subject": "motion-skills-authoring",
+      "camera_reason": "Expose declared method relationships while keeping copy in screen coordinates.",
+      "primary": "semantic-atlas-camera",
+      "supports": [
+        "soft-type-reveals"
+      ],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "compose",
+      "start": 52.8,
+      "end": 55.2,
+      "style": "composition",
+      "purpose": "Show one shared timeline controlling the actual scene layers.",
+      "focal_subject": "motion-skills-authoring",
+      "camera_reason": "Expose declared method relationships while keeping copy in screen coordinates.",
+      "primary": "spatial-interface-motion",
+      "supports": [
+        "causal-scan-trace"
+      ],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "edit",
+      "start": 55.2,
+      "end": 61.2,
+      "style": "comparison",
+      "purpose": "Show two authored depth settings evaluated at the same presentation time.",
+      "focal_subject": "motion-skills-authoring",
+      "camera_reason": "Expose declared method relationships while keeping copy in screen coordinates.",
+      "primary": "synchronized-comparison",
+      "supports": [
+        "soft-type-reveals"
+      ],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "clay-reprise",
+      "start": 61.2,
+      "end": 62.4,
+      "style": "clay",
+      "purpose": "Recall the tactile interpretation at its registered pose.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Expose declared method relationships while keeping copy in screen coordinates.",
+      "primary": "clay-stop-motion",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "ink-reprise",
+      "start": 62.4,
+      "end": 63.6,
+      "style": "ink",
+      "purpose": "Recall the graphic interpretation at its registered pose.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Expose declared method relationships while keeping copy in screen coordinates.",
+      "primary": "ink-fluid-type",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "paper-reprise",
+      "start": 63.6,
+      "end": 64.8,
+      "style": "paper",
+      "purpose": "Recall the structural interpretation at its registered pose.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Expose declared method relationships while keeping copy in screen coordinates.",
+      "primary": "paper-fold-engineering",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "resolve",
+      "start": 64.8,
+      "end": 66,
+      "style": "resolution",
+      "purpose": "Resolve the open frame into the film signature.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Expose declared method relationships while keeping copy in screen coordinates.",
+      "primary": "fable-promo",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    },
+    {
+      "id": "end",
+      "start": 66,
+      "end": 72,
+      "style": "end",
+      "purpose": "Leave the project and actual manual invocation fully readable.",
+      "focal_subject": "open-frame",
+      "camera_reason": "Expose declared method relationships while keeping copy in screen coordinates.",
+      "primary": "soft-type-reveals",
+      "supports": [],
+      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+    }
+  ],
+  "events": [
+    {
+      "id": "open-contact",
+      "at": 2.4,
+      "kind": "assembly"
+    },
+    {
+      "id": "invoke-ready",
+      "at": 5.4,
+      "kind": "invocation"
+    },
+    {
+      "id": "interfaces-close",
+      "at": 11.4,
+      "kind": "assembly"
+    },
+    {
+      "id": "paper-fold",
+      "at": 13.2,
+      "kind": "fold"
+    },
+    {
+      "id": "clay-contact",
+      "at": 16.8,
+      "kind": "press"
+    },
+    {
+      "id": "ink-settle",
+      "at": 19.8,
+      "kind": "deposit"
+    },
+    {
+      "id": "fiber-join",
+      "at": 22.2,
+      "kind": "weave"
+    },
+    {
+      "id": "grid-ready",
+      "at": 24,
+      "kind": "grid"
+    },
+    {
+      "id": "space-hold",
+      "at": 27.6,
+      "kind": "breath"
+    },
+    {
+      "id": "layers-fit",
+      "at": 32.4,
+      "kind": "compose"
+    },
+    {
+      "id": "cloth-light",
+      "at": 34.2,
+      "kind": "fabric"
+    },
+    {
+      "id": "polarity-cross",
+      "at": 36,
+      "kind": "polarity"
+    },
+    {
+      "id": "sample-settle",
+      "at": 37.8,
+      "kind": "sample"
+    },
+    {
+      "id": "window-open",
+      "at": 40.2,
+      "kind": "reveal"
+    },
+    {
+      "id": "assembly-fit",
+      "at": 45.6,
+      "kind": "assembly"
+    },
+    {
+      "id": "route-selected",
+      "at": 48,
+      "kind": "selection"
+    },
+    {
+      "id": "compose-shared",
+      "at": 53.4,
+      "kind": "compose"
+    },
+    {
+      "id": "depth-change",
+      "at": 57.6,
+      "kind": "parameter"
+    },
+    {
+      "id": "resolution",
+      "at": 65.4,
+      "kind": "resolve"
+    }
+  ],
+  "sound_cues": [
+    {
+      "id": "open-contact-sound",
+      "event": "open-contact",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "clay"
+    },
+    {
+      "id": "invoke-ready-sound",
+      "event": "invoke-ready",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "click"
+    },
+    {
+      "id": "interfaces-close-sound",
+      "event": "interfaces-close",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "click"
+    },
+    {
+      "id": "paper-fold-sound",
+      "event": "paper-fold",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "paper"
+    },
+    {
+      "id": "clay-contact-sound",
+      "event": "clay-contact",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "clay"
+    },
+    {
+      "id": "ink-settle-sound",
+      "event": "ink-settle",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "ink"
+    },
+    {
+      "id": "fiber-join-sound",
+      "event": "fiber-join",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "fiber"
+    },
+    {
+      "id": "grid-ready-sound",
+      "event": "grid-ready",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "click"
+    },
+    {
+      "id": "space-hold-sound",
+      "event": "space-hold",
+      "offset": 0,
+      "duration": 1.2,
+      "voice": "resolve"
+    },
+    {
+      "id": "layers-fit-sound",
+      "event": "layers-fit",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "paper"
+    },
+    {
+      "id": "cloth-light-sound",
+      "event": "cloth-light",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "paper"
+    },
+    {
+      "id": "polarity-cross-sound",
+      "event": "polarity-cross",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "ink"
+    },
+    {
+      "id": "sample-settle-sound",
+      "event": "sample-settle",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "fiber"
+    },
+    {
+      "id": "window-open-sound",
+      "event": "window-open",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "paper"
+    },
+    {
+      "id": "assembly-fit-sound",
+      "event": "assembly-fit",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "clay"
+    },
+    {
+      "id": "route-selected-sound",
+      "event": "route-selected",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "click"
+    },
+    {
+      "id": "compose-shared-sound",
+      "event": "compose-shared",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "click"
+    },
+    {
+      "id": "depth-change-sound",
+      "event": "depth-change",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "click"
+    },
+    {
+      "id": "resolution-sound",
+      "event": "resolution",
+      "offset": 0,
+      "duration": 1.2,
+      "voice": "resolve"
+    }
+  ],
+  "text": [
+    {
+      "id": "opening",
+      "text": "Make room.",
+      "enter": 0,
+      "readable_from": 0.6,
+      "readable_until": 3.6,
+      "exit": 4.2,
+      "min_hold": 2.5,
+      "bounds": {
+        "x": 120,
+        "y": 70,
+        "width": 1680,
+        "height": 240
+      }
+    },
+    {
+      "id": "invocation",
+      "text": "$motion-skills",
+      "enter": 4.2,
+      "readable_from": 5.4,
+      "readable_until": 9.3,
+      "exit": 9.6,
+      "min_hold": 3,
+      "bounds": {
+        "x": 180,
+        "y": 370,
+        "width": 1560,
+        "height": 180
+      }
+    },
+    {
+      "id": "brief",
+      "text": "A longer film. In the Fable style.",
+      "enter": 4.8,
+      "readable_from": 5.4,
+      "readable_until": 9.3,
+      "exit": 9.6,
+      "min_hold": 3,
+      "bounds": {
+        "x": 180,
+        "y": 735,
+        "width": 1560,
+        "height": 100
+      }
+    },
+    {
+      "id": "breath",
+      "text": "One frame. Every possibility.",
+      "enter": 26.4,
+      "readable_from": 27.8,
+      "readable_until": 30.9,
+      "exit": 31.2,
+      "min_hold": 3,
+      "bounds": {
+        "x": 130,
+        "y": 330,
+        "width": 740,
+        "height": 400
+      }
+    },
+    {
+      "id": "routing",
+      "text": "One call. The right methods.",
+      "enter": 46.2,
+      "readable_from": 47.1,
+      "readable_until": 52.5,
+      "exit": 52.8,
+      "min_hold": 4,
+      "bounds": {
+        "x": 150,
+        "y": 90,
+        "width": 1620,
+        "height": 130
+      }
+    },
+    {
+      "id": "routing-methods",
+      "text": "fable-promo / paper-fold-engineering / fiber-macro-worlds / clay-stop-motion / pixel-world-cinema / soft-type-reveals",
+      "enter": 46.2,
+      "readable_from": 48,
+      "readable_until": 52.5,
+      "exit": 52.8,
+      "min_hold": 4,
+      "bounds": {
+        "x": 150,
+        "y": 300,
+        "width": 1620,
+        "height": 620
+      }
+    },
+    {
+      "id": "composition",
+      "text": "One shared timeline.",
+      "enter": 52.8,
+      "readable_from": 53.2,
+      "readable_until": 55,
+      "exit": 55.2,
+      "min_hold": 1.6,
+      "bounds": {
+        "x": 150,
+        "y": 95,
+        "width": 1620,
+        "height": 100
+      }
+    },
+    {
+      "id": "editable",
+      "text": "Change a parameter. Keep the composition.",
+      "enter": 55.2,
+      "readable_from": 55.8,
+      "readable_until": 60.9,
+      "exit": 61.2,
+      "min_hold": 4,
+      "bounds": {
+        "x": 150,
+        "y": 95,
+        "width": 1620,
+        "height": 100
+      }
+    },
+    {
+      "id": "depth",
+      "text": "Same clock / depth = 0.15 / depth = 1.00",
+      "enter": 55.2,
+      "readable_from": 58.2,
+      "readable_until": 60.9,
+      "exit": 61.2,
+      "min_hold": 2.4,
+      "bounds": {
+        "x": 180,
+        "y": 820,
+        "width": 1560,
+        "height": 190
+      }
+    },
+    {
+      "id": "title",
+      "text": "Motion Skills",
+      "enter": 66,
+      "readable_from": 66.6,
+      "readable_until": 71.966,
+      "exit": 72,
+      "min_hold": 5,
+      "bounds": {
+        "x": 150,
+        "y": 310,
+        "width": 1620,
+        "height": 240
+      }
+    },
+    {
+      "id": "call",
+      "text": "$motion-skills",
+      "enter": 66,
+      "readable_from": 66.6,
+      "readable_until": 71.966,
+      "exit": 72,
+      "min_hold": 5,
+      "bounds": {
+        "x": 180,
+        "y": 600,
+        "width": 1560,
+        "height": 90
+      }
+    },
+    {
+      "id": "closing",
+      "text": "Describe your film. Let the skills compose.",
+      "enter": 66,
+      "readable_from": 66.6,
+      "readable_until": 71.966,
+      "exit": 72,
+      "min_hold": 5,
+      "bounds": {
+        "x": 180,
+        "y": 755,
+        "width": 1560,
+        "height": 80
+      }
+    }
+  ],
+  "creative": {
+    "concept": "An editable frame is built, interpreted in different materials, composed by real technique owners, and changed by a real scene parameter.",
+    "invariant": "Left and right bracket contours at common design coordinates; shared inner corners and center.",
+    "evidence": "Material scenes are original visual illustrations, not measurements. Invocation, method IDs and source editability are repository facts.",
+    "palette": {
+      "paper": "#f5f2e9",
+      "ink": "#172126",
+      "blue": "#254edb",
+      "coral": "#ef5939",
+      "lemon": "#e8ef71"
+    },
+    "comparison": {
+      "parameter": "depth",
+      "values": [
+        0.15,
+        1
+      ],
+      "clock": "shared scene seconds"
+    },
+    "selected_skills": [
+      "abstract-field-sculpture",
+      "archival-schematic",
+      "causal-scan-trace",
+      "cinematic-point-cloud",
+      "clay-stop-motion",
+      "fable-promo",
+      "fabric-light-sculpture",
+      "fiber-macro-worlds",
+      "figure-ground-inversion",
+      "ink-fluid-type",
+      "layered-mask-reveal",
+      "mechanical-assembly-choreography",
+      "painterly-scene-motion",
+      "palette-led-montage",
+      "paper-fold-engineering",
+      "pixel-world-cinema",
+      "semantic-atlas-camera",
+      "soft-type-reveals",
+      "spatial-interface-motion",
+      "synchronized-comparison"
+    ]
+  }
+}

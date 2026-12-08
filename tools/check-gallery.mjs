@@ -9,6 +9,35 @@ const m=JSON.parse(await readFile(join(root,'studio/gallery/manifest.json'),'utf
 const args=process.argv.slice(2), errors=[];
 const check=(ok,msg)=>{if(!ok)errors.push(msg);};
 const expected='https://github.com/'+m.repository+'/releases/download/'+m.release+'/';
+const heroBudget=20*1024*1024;
+const localize=(href,file)=> {
+  if(file==='README.zh-CN.md' && href==='docs/guide.md') return 'docs/guide.zh-CN.md';
+  if(file==='README.zh-CN.md' && href?.startsWith('docs/guide.md#install')) return 'docs/guide.zh-CN.md#安装主技能';
+  if(file==='README.zh-CN.md' && (href==='docs/showreel.md' || href?.startsWith('docs/showreel.md#'))) return href.replace('docs/showreel.md','docs/showreel.zh-CN.md');
+  return href;
+};
+let hero=null;
+if(m.hero!==undefined) {
+  const h=m.hero;
+  const format=h && typeof h==='object' && !Array.isArray(h)
+    && typeof h.release==='string' && /^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(h.release)
+    && h.release.toLowerCase()!=='latest' && !h.release.startsWith('untagged-')
+    && typeof h.asset==='string' && /^[a-z0-9][a-z0-9._-]*\.gif$/.test(h.asset)
+    && typeof h.alt==='string' && h.alt.trim().length>30 && !/[\x00-\x1f\x7f]/.test(h.alt);
+  check(format,'Hero requires an explicit fixed Release, safe GIF filename and meaningful single-line alt text.');
+  const link=typeof h?.href==='string' && Boolean(h.href)
+    && !/[\s\x00-\x1f\x7f\\?:%]/.test(h.href) && !h.href.startsWith('/')
+    && !h.href.split('#')[0].split('/').some(p=>!p || p==='.' || p==='..');
+  check(link,'Hero destination must be a repository-relative path without traversal, encoding or query parameters.');
+  if(link) {
+    for(const file of ['README.md','README.zh-CN.md']) {
+      const target=resolve(root,localize(h.href,file).split('#')[0]);
+      check(target.startsWith(root+sep),'Hero destination escapes the repository.');
+      try {await access(target);} catch {errors.push('Missing hero target: '+localize(h.href,file));}
+    }
+  }
+  if(format && link) hero={...h,id:'showreel-hero',source:'https://github.com/'+m.repository+'/releases/download/'+h.release+'/'+h.asset};
+}
 const seen=new Set();
 for(const p of m.panels) {
   check(/^[a-z][a-z0-9-]*$/.test(p.id)&&!seen.has(p.id),'Invalid or duplicate panel ID: '+p.id);seen.add(p.id);
@@ -23,28 +52,40 @@ for(const p of m.panels) {
   } catch(e) {errors.push(p.id+': '+e.message);}
 }
 if(args.includes('--readme')) {
+  const entries=[...(hero?[hero]:[]),...m.panels.map(p=>({...p,source:expected+p.id+'.gif'}))];
   for(const file of ['README.md','README.zh-CN.md']) {
     const html=await readFile(join(root,file),'utf8');
     check(!/<video\b|user-attachments\/assets|\.mp4(?:["\s<]|$)/i.test(html),file+': embedded video is forbidden.');
     const images=[...html.matchAll(/<img\s+([^>]+)>/g)];
-    check(images.length===m.panels.length,file+': gallery count differs from manifest.');
+    check(images.length===entries.length,file+': gallery count differs from manifest.');
     for(let i=0;i<images.length;i++) {
       const attrs=images[i][1];
       check(/\bwidth="100%"/.test(attrs),file+': every image must fill the content width.');
       check(/\balt="[^"]+"/.test(attrs),file+': image alternative text is missing.');
-      check(attrs.includes('src="'+expected+m.panels[i]?.id+'.gif"'),file+': fixed Release GIF identity differs.');
+      check(attrs.includes('src="'+entries[i]?.source+'"'),file+': fixed Release GIF identity differs.');
     }
     const anchors=[...html.matchAll(/<a href="([^"]+)">\s*<img\s+[^>]+>\s*<\/a>/g)];
-    check(anchors.length===m.panels.length,file+': each panel must have exactly one real link.');
+    check(anchors.length===entries.length,file+': each panel must have exactly one real link.');
     anchors.forEach((anchor,i)=>{
-      let target=m.panels[i]?.href;
-      if(file==='README.zh-CN.md' && target==='docs/guide.md') target='docs/guide.zh-CN.md';
-      if(file==='README.zh-CN.md' && target?.startsWith('docs/guide.md#install')) target='docs/guide.zh-CN.md#安装主技能';
-      check(anchor[1]===target,file+': navigation target differs for panel '+m.panels[i]?.id);
-      check(anchor[0].includes('src="'+expected+m.panels[i]?.id+'.gif"'),file+': navigation wraps the wrong panel.');
+      const target=localize(entries[i]?.href,file);
+      check(anchor[1]===target,file+': navigation target differs for panel '+entries[i]?.id);
+      check(anchor[0].includes('src="'+entries[i]?.source+'"'),file+': navigation wraps the wrong panel.');
     });
     const visible=html.replace(/<!--[\s\S]*?-->/g,'').replace(/<[^>]+>/g,'').trim();
     check(!visible,file+': visible copy belongs in the GIF or its linked guide.');
+  }
+}
+const hi=args.indexOf('--hero-assets');
+if(hi>=0) {
+  if(!hero) errors.push('--hero-assets requires a valid manifest.hero.');
+  else {
+    try {
+      const file=join(resolve(args[hi+1]||'dist/showreel'),hero.asset);
+      const inspected=JSON.parse(execFileSync('python3',[join(root,'skills/github-video-embed/scripts/video-embed.py'),'inspect',file,'--max-bytes',String(heroBudget)],{encoding:'utf8'}));
+      check(inspected.frames>1&&inspected.infinite_loop,'Hero must be a looping animation.');
+      execFileSync('ffmpeg',['-v','error','-xerror','-i',file,'-f','null','-'],{stdio:['ignore','ignore','pipe']});
+      console.log('Showreel hero: '+inspected.frames+' decoded frames, '+(inspected.size/1048576).toFixed(2)+' MiB');
+    } catch(e) {errors.push('Showreel hero: '+e.message);}
   }
 }
 const ai=args.indexOf('--assets');
