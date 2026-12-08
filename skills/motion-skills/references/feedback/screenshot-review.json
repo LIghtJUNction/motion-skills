@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "screenshot-review-2026-12-09",
+  "classification": "negative-example",
+  "status": "rejected-pictured-treatments",
+  "recommendation_eligible": false,
+  "feedback_date": "2026-12-09",
+  "timezone": "Asia/Taipei",
+  "owner_feedback": {
+    "quote": "按截图给你的反馈，改进motion skills，避免下次做成这样。",
+    "scope": "The ten numbered artwork panels and the accompanying critique in the supplied image.",
+    "requested_action": "Improve the existing motion-skills instructions so these failure mechanisms are reviewed in future work."
+  },
+  "evidence": {
+    "kind": "owner-supplied-critique-collage",
+    "name": "1000044027.png",
+    "sha256": "f02d94cd0eb6a96bc77a4684645c407cb83d17ceb117de7e7304c02f7e4fbf3e",
+    "delivery": "conversation",
+    "binary_in_repository": false,
+    "original_film_mapping": "not-established"
+  },
+  "analysis_attribution": "Panel names are transcribed from the supplied collage. Failure mechanisms and corrective checks are assistant analysis of that feedback, not additional owner quotations.",
+  "review_scope": {
+    "completed": [
+      "Inspection of the supplied static collage and its critique text"
+    ],
+    "not_performed": [
+      "Identification of each original encoded film and timestamp",
+      "Full motion playback",
+      "Listening review"
+    ],
+    "annotation_boundary": "Orange numbers, arrows and editorial notes are critique annotations; do not assume they are part of the source film."
+  },
+  "panels": [
+    {
+      "panel": "01",
+      "name": "碎片拼合",
+      "failure": "Scattered parts lack a clear whole and the copy does not establish a compelling connection.",
+      "correction": "Make the recognizable subject and the consequence of assembly visible."
+    },
+    {
+      "panel": "02",
+      "name": "线性形体",
+      "failure": "A decorative line volume lacks a clear contribution and focal hierarchy.",
+      "correction": "Choose a specific shape or material event, preserve contour contrast, and review its result."
+    },
+    {
+      "panel": "03",
+      "name": "流程示意",
+      "failure": "Concept labels, icons and arrows do not establish a coherent process.",
+      "correction": "Show a traceable subject, operation and consequence with consistent spatial relationships."
+    },
+    {
+      "panel": "04",
+      "name": "旅行路径",
+      "failure": "Travel and sparse space do not establish a clear destination or changed state.",
+      "correction": "Make the journey reveal or change something, and use empty space to support that event."
+    },
+    {
+      "panel": "05",
+      "name": "折射效果",
+      "failure": "Dense texture and distortion compete with the subject while technical labels supply little meaning.",
+      "correction": "Clarify foreground, background and optical relationship; remove unnecessary method labels."
+    },
+    {
+      "panel": "06",
+      "name": "结尾标题",
+      "failure": "A generic title, slogan and footer do not visibly resolve the preceding subject.",
+      "correction": "Complete or transform the established event, with branding or action text only when needed."
+    },
+    {
+      "panel": "07",
+      "name": "概念封面",
+      "failure": "A line-volume motif resembles panel 02 and bilingual typography lacks a clear relationship.",
+      "correction": "Give a returning motif a new role and unify optical hierarchy across scripts."
+    },
+    {
+      "panel": "08",
+      "name": "符号图形",
+      "failure": "A single symbol and method tag do not establish a distinctive event in the pictured treatment.",
+      "correction": "Judge the silhouette, intended identity or behavior; do not add clutter merely to increase complexity."
+    },
+    {
+      "panel": "09",
+      "name": "角色化 M",
+      "failure": "A face and soft material carry the concept without a visible acting intention in the still.",
+      "correction": "Design body-led intention and response, then verify performance and material in motion."
+    },
+    {
+      "panel": "10",
+      "name": "对话场景",
+      "failure": "The same question appears in two places and the still provides little interaction context.",
+      "correction": "Make each exchange cause a reaction or choice, remove redundant wording, and inspect the full reaction chain."
+    }
+  ],
+  "disposition": [
+    "Exclude the pictured treatments from positive references; do not extend rejection to unidentified whole films.",
+    "Do not repair weak meaning by automatically adding titles, narration or subtitles.",
+    "Keep abstract, minimal, 3D, text-free and sensory work available when it serves the brief.",
+    "Require new rendered observations for a replacement and keep unperformed playback or listening pending."
+  ]
+}

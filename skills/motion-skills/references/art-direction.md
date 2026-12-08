@@ -15,6 +15,8 @@ Record a short visual system with four parts:
 
 Keep these rules separate from a demonstration's shot order, subject and duration. A mechanism may survive while every scene changes. Match the requested brand or named style where appropriate; derive new subjects and scene logic from the current project.
 
+Use [the expression review](expression-review.md) to separate the intended meaning, the image's hierarchy and typography's role. Resolve a weak visible event through staging and relationships before adding explanatory copy. Choose a clear attention center, purposeful empty space and material detail that survives the target viewing size; recompose after removing labels.
+
 ## Assign attention and camera ownership
 
 Identify the subject, its necessary context and any ambient detail in each shot. Give the subject enough contrast, size and quiet space to make the intended action observable. Let supporting detail wait when it competes with evidence or reading.

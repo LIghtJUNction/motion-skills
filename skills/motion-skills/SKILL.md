@@ -71,6 +71,14 @@ Within this director, when the user says “做一个 fable 宣传片风格的�
 
 For the optional routing helper, pass the exact request in `prompt`, a style alias in `style`, or `fable-promo` in `requested_skills`. A product merely named Fable does not request this style. Respect explicit exclusions; delivery-only requests continue to bypass production.
 
+## Review expression before effects
+
+Read [meaning, picture and type](references/expression-review.md) before choosing the storyboard and again before keeping shots in the encoded candidate. Use the ten failure mechanisms to diagnose empty copy, weak composition and disconnected typography. State each shot's visible change in the production notes; keep those notes out of the picture.
+
+Default visual promos to no explanatory narration, subtitle layer or recurring corner technique labels. Retain necessary UI, factual labels, requested access information and text that is the visual subject. When the image lacks a purpose, redesign its event and composition before adding words. Abstract, minimal and sensory films remain valid.
+
+Record a separate observation about meaning/copy, picture and type in every included shot's existing curation evidence. Delete redundant lines, compare a passage with its weakest element removed, and rework failed scenes before delivery. A static collage supplies composition evidence; complete motion and sound need their own review.
+
 ## Product before style
 
 1. Inspect the actual product materials. Identify the audience's question, the product's specific mechanism, the visible object that can carry the story, and the evidence supporting each claim. Separate observed, measured, simulated, and illustrative material.

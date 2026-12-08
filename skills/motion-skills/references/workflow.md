@@ -18,6 +18,10 @@ Define the visual system's stable relationships, subject-specific decisions and 
 
 For a visually driven showreel, apply [spectacle promo standards](spectacle-promos.md) before expanding the timeline. Keep skill coverage in the project notes, remove recurring corner labels and explanatory overlays, and default to no narration. Pilot the hardest handoff and a representative dense passage at normal speed; a beautiful still does not establish the requested fast, fluid rhythm. A longer requested runtime needs evolving passages and contrast, not uniformly stretched demonstrations.
 
+## Meaning, picture and type
+
+Read [expression-review.md](expression-review.md) before the storyboard. Write each shot's visible change in its existing purpose notes, then decide what copy is necessary and how the composition makes that change readable. Keep technique coverage and direction notes off screen. At rough-cut review, record separate observations for meaning/copy, picture and type in the existing curation evidence; recompose after removing redundant wording. Apply the ten failure comparisons without imposing one palette, subject, shot count or compulsory subtitle layer.
+
 ## Shared timeline
 
 Record each shot's start, end, communication purpose, actual product action or evidence, focal subject, composition, transition cause, settled hold, and text. Choose rhythm from the information and intended feeling. Reusing a previous shot order, geometric progression, camera path, or audio arc with new labels is prohibited. For an explicit style request, preserve its requested cadence and transition grammar while deriving the subject, media interpretations and narrative from the current product.

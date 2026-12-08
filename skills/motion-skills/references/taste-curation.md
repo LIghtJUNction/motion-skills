@@ -22,6 +22,12 @@ Bind explicit owner feedback to the exact encoded artifact and preserve the orig
 
 For a rejected gallery range, identify its inclusive starting image against the displayed order and enumerate every affected asset. Bind each file to its version and hash; do not silently extend the feedback to preceding works or the techniques behind it. Rebuild the composition as a whole. Deleting headlines, enlarging a small diagram or recoloring the same layout is not evidence that the visual problem is resolved. Review both each replacement and the sequence at the intended mobile width; repeated staging, weak contrast or decorative motion may survive a reduction in copy.
 
+## Review meaning, picture and type
+
+Apply [the expression review](expression-review.md) to each included shot. In the existing reason, sample observations and issues, address its contribution, focal hierarchy and the purpose of every retained text layer; record deliberate text absence as well. Remove empty slogans, repeated technical labels and redundant dialogue. Recompose after deletion, and let a failed dimension trigger rework even when the other dimensions are polished.
+
+The [ten-panel feedback record](feedback/screenshot-review.json) applies to the pictured treatments. Do not infer whole-film identities, timestamps, motion quality or listening findings from that collage. Preserve abstract and sensory expression when the actual event earns its place.
+
 ## Make decisions on pictures
 
 Render the uncertain action, its settled pose and the handoff to the next shot. Review the encoded result at its intended display size. Use these questions to locate a problem and choose a concrete response.
