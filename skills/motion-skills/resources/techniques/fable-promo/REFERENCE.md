@@ -49,6 +49,8 @@ The neutral [registration study](assets/templates/reference.svg) explains corres
 
 ## Review, export and deliver
 
+For an open-source or personal showcase, read the [OPEN / JUNCTION v2 negative example](../../../references/feedback/open-junction-v2.json). Test whether the subject changes the material and action, or merely labels a reusable backdrop. Compare the repeated layout sequence, competing foreground decoration and duplicated names. More generated textures, shorter cuts and successful encoding do not establish a stronger film; keep decisions need picture-specific observations. Preserve any explicitly requested arc text while giving it a clear supporting role.
+
 1. Compare the full preview with the requested rhythm: recognition, acceleration, short discoveries and release must be perceptible at playback speed. Exact duration and shot count follow the current message.
 2. Inspect the last frame before and first frame after every hard cut. Check silhouette registration, focal identity, material contrast and continuity of the idea. Inspect consecutive frames through local movement as well as static poses. For a brief that requests changing backgrounds, compare a film strip as well: the environment and subject must establish the promised world changes without language labels explaining them.
 3. Compare subject, narrative, spatial design, copy and sound against references and accessible prior films. Reusing the requested rhythm is allowed; reusing their content sequence with new labels fails. Revise failed scenes before export.

@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "id": "open-junction-v2-2026-12-09",
+  "title": "OPEN / JUNCTION v2",
+  "classification": "negative-example",
+  "status": "rejected",
+  "recommendation_eligible": false,
+  "promotional_publication_eligible": false,
+  "feedback_date": "2026-12-09",
+  "timezone": "Asia/Taipei",
+  "owner_feedback": {
+    "quote": "他妈的丑爆了，这个纳入反面教材",
+    "scope": "The delivered 120-second OPEN / JUNCTION v2 remake, its 16-second excerpt and associated presentation assets.",
+    "requested_action": "Add this film to the negative examples.",
+    "specific_reasons_supplied": false,
+    "numeric_rating": null
+  },
+  "artifacts": [
+    {
+      "role": "rejected-film",
+      "name": "lightjunction-open-junction-v2-120s.mp4",
+      "bytes": 112130805,
+      "sha256": "1bd83e9ec3176d0177bd2504a7e95f58d38415274928a5e6c23be1061b62f530",
+      "duration_seconds": 120,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30
+    },
+    {
+      "role": "derived-preview-of-rejected-film",
+      "name": "lightjunction-open-junction-v2-preview.mp4",
+      "bytes": 6753791,
+      "sha256": "e558b4b8947632028f5a8be24b794e16c6c2b89d93bbced67760a09b4329490a",
+      "duration_seconds": 16,
+      "source_range_seconds": [
+        89.6,
+        105.6
+      ],
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "role": "poster-of-rejected-film",
+      "name": "lightjunction-open-junction-v2-poster.png",
+      "bytes": 3172211,
+      "sha256": "6a0a9118d52b136f3cb5c93919188be9e80e49a4f5fc7daf9298cbc482196e25"
+    },
+    {
+      "role": "historical-delivered-source-package",
+      "name": "lightjunction-open-junction-v2-project.zip",
+      "bytes": 141733236,
+      "sha256": "c8aedc0fa3b4ede8cc6c07c339c8b389ca7a70b9cd1e3a6be19a11b9f38cda8b",
+      "note": "Predates this owner rejection. Internal Keep decisions and ready_for_owner_review status are historical and superseded as taste evidence by this record."
+    }
+  ],
+  "retention": {
+    "existing_delivery": "Owner conversation attachments retained and labeled as rejected examples.",
+    "git_policy": "Commit this text record; do not add film, poster, source ZIP or generated textures to Git.",
+    "public_media_publication_authorized": false
+  },
+  "analysis_attribution": "All findings below are assistant analysis from encoded stills and renderer inspection. The owner supplied an overall rejection, not these individual diagnoses.",
+  "review_scope": {
+    "completed": [
+      "Final MP4 and derivative SHA-256 verification",
+      "Encoded contact sheets midpoints-04, midpoints-08 and midpoints-12",
+      "Encoded opening, closing and poster frame inspection",
+      "scene.mjs implementation review"
+    ],
+    "not_performed": [
+      "Complete normal-speed playback",
+      "Complete audio listening"
+    ],
+    "scope_limit": "Stills and source expose layout and repetition; they do not establish perceived full-speed rhythm or music quality."
+  },
+  "findings": [
+    {
+      "id": "repeated-layouts",
+      "evidence": {
+        "shots": [
+          "s063",
+          "s067",
+          "s071",
+          "s075",
+          "s221",
+          "s222",
+          "s223",
+          "s224"
+        ],
+        "seconds": [
+          [
+            26.2,
+            26.8
+          ],
+          [
+            28,
+            28.4
+          ],
+          [
+            29.8,
+            30
+          ],
+          [
+            31,
+            31.6
+          ],
+          [
+            95,
+            96.8
+          ]
+        ],
+        "renderer": [
+          "plate()",
+          "drawType()",
+          "mode dispatch"
+        ]
+      },
+      "observation": "同一光纤环与黑色中心反复出现，变化主要来自裁切、名称和 variant；后段仍重复大字、工具带、CRT 的排列。项目名称更换后仍可沿用大部分画面。",
+      "lesson": "先为内容设计不同的可见动作与对象关系；检查相邻段落的构图和事件，不能以更多裁切或更短镜头替代镜头设计。"
+    },
+    {
+      "id": "decorative-materials",
+      "evidence": {
+        "shots": [
+          "s068",
+          "s232",
+          "s236"
+        ],
+        "seconds": [
+          [
+            28.4,
+            28.8
+          ],
+          [
+            99.4,
+            99.6
+          ],
+          [
+            101,
+            101.4
+          ]
+        ],
+        "renderer": [
+          "drawOfficial()",
+          "drawSource()"
+        ]
+      },
+      "observation": "Meter 是带名称和地址的大纸面，接线板没有参与表达；WeightLang 与 MagicNet 都是浮在芯片照片上的方形标志。材质没有随项目行为发生变化。",
+      "lesson": "让题材决定材质、结构、尺度和动作。生成图必须承担可见作用；只把标志放上去的通用背景不构成完整视觉概念。"
+    },
+    {
+      "id": "competing-cover-elements",
+      "evidence": {
+        "shots": [
+          "s004"
+        ],
+        "seconds": [
+          [
+            1.8,
+            2.4
+          ]
+        ],
+        "artifact": "lightjunction-open-junction-v2-poster.png",
+        "renderer": [
+          "drawPortrait()",
+          "foil overlay"
+        ]
+      },
+      "observation": "玻璃高光、红色反射、头像相纸和金属弧同时争夺注意；金属弧遮住头像，几层材料的光线与空间关系没有统一。",
+      "lesson": "先建立观看顺序，再添加装饰。每个前景物都要说明它帮助识别或完成了什么动作；移除后没有损失的层不应靠材质精细度获得保留。"
+    },
+    {
+      "id": "short-copy-heavy-typography",
+      "evidence": {
+        "shots": [
+          "s004",
+          "s144",
+          "s148",
+          "s150"
+        ],
+        "seconds": [
+          [
+            1.8,
+            2.4
+          ],
+          [
+            64.6,
+            64.8
+          ],
+          [
+            65.8,
+            66.4
+          ],
+          [
+            66.8,
+            67.2
+          ]
+        ],
+        "renderer": [
+          "arcTitle()",
+          "drawToolBands()",
+          "drawType()"
+        ]
+      },
+      "observation": "弧线标题、工具带和大字重复项目名，名单被边界截断；斜条遮过标题。弧线姓名的描边和光晕与主体争夺层次。字数少，视觉负担仍重。",
+      "lesson": "保留用户要求的弧线逐字进入，同时确定每一时刻的主文字层；让字形、空间和主体动作协作，删除重复呈现。不要据此禁止弧线文字本身。"
+    },
+    {
+      "id": "unmotivated-material-changes",
+      "evidence": {
+        "shots": [
+          "s072",
+          "s147",
+          "s225",
+          "s226",
+          "s227"
+        ],
+        "seconds": [
+          [
+            30,
+            30.4
+          ],
+          [
+            65.6,
+            65.8
+          ],
+          [
+            96.8,
+            97.8
+          ]
+        ],
+        "renderer": [
+          "aperture()",
+          "material/secondary/variant selection"
+        ]
+      },
+      "observation": "曲边擦除主要负责更换底图；手机、标点样片、印花纸和金属弧的相邻抽帧中缺少明确的共同对象或操作结果。代码未定义前一镜头的什么成为后一镜头的什么。",
+      "lesson": "在切换前定义被延续的对象、方向、形态或结果，并核查实际切点和完整播放。快切数量不能证明视觉连续性。"
+    }
+  ],
+  "process_failure": {
+    "observation": "The prior response foregrounded 12 generated textures, 265 shots, 41 names, 150 BPM and technical fixes as evidence of improvement. The shot record assigned Keep from authored purposes; engineering regression approval did not establish the aesthetic direction.",
+    "lesson": "Report counts as inventory only. Derive each keep decision from an actual picture observation and comparison; do not turn a plan purpose into aesthetic evidence or treat a repaired blank frame as a successful scene."
+  },
+  "disposition": [
+    "The owner's rejection overrides earlier internal Keep decisions as evidence of acceptance.",
+    "Exclude this exact film, its excerpt and poster from recommendations and positive showcases; any retention is a negative example.",
+    "Do not propose the same scene sequence with extra textures, more cuts, a new palette or another soundtrack as an established improvement.",
+    "Do not invent a numeric score, owner approval, playback review or listening approval.",
+    "Retain separately useful techniques only after independent evidence in their new context. This does not reject Fable rhythm, generated images, metal, arcs, original avatars, or the separately accepted Beyond the Period source film."
+  ],
+  "future_review": "Before extending a comparable treatment, inspect a short passage containing the principal transformation and its joins. Compare distinct compositions and remove dispensable layers. Continue authorized production without adding a routine user-approval gate; keep any unperformed playback/listening scope explicit."
+}
