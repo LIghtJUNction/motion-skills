@@ -12,6 +12,16 @@ https://github.com/user-attachments/assets/adb30190-b0c1-4f99-9421-ee3ded08f22a
 
 [First demonstration film (36 seconds)](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4) remains available.
 
+## Three product previews
+
+Independent creative regression studies for SSMCP, ztty and LMM API. The same palette and typeface reveal distinct permission boundaries, terminal interactions, and model routing with usage records.
+
+[![SSMCP, ztty and LMM API contact sheet](docs/creativity/contact-sheet.svg)](docs/creativity/contact-sheet.svg)
+
+[Full contact sheet](docs/creativity/contact-sheet.svg) · [Download synchronized playback report](https://github.com/LIghtJUNction/motion-skills/actions/runs/47965051269/artifacts/16125208609) (extract and open `report.html`) · [Detection and scoring results](#creative-diversity-regression)
+
+These are renderable regression studies, not product recordings or three standalone MP4s. If the mobile app shows the promotional film attachment as a link instead of a player, [open the video in your browser](https://github.com/user-attachments/assets/adb30190-b0c1-4f99-9421-ee3ded08f22a).
+
 ## Skills
 
 | Skill | Choose it to communicate |
@@ -129,7 +139,7 @@ The scene can use selected child modules or another renderer entirely. A custom 
 
 SSMCP, ztty and LMM API have independent, renderable regression studies. All three use the **same monochrome palette and font**. The detector compares their story annotations, rendered composition, shape structure, camera transforms and relative rhythm, alongside the existing `check:motion` geometry and determinism checks.
 
-![Three product mechanisms in the same palette](docs/creativity/contact-sheet.svg)
+[View the three product contact sheet](#three-product-previews)
 
 | Product | Mechanism that determines the scenes |
 | --- | --- |
