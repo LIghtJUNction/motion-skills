@@ -45,6 +45,7 @@ $motion-skills list
 每幅 GIF 都可以整体点击，进入对应技能；安装展区链接到可复制命令。图片提供完整的替代文本。本页是展厅的纯文字阅读入口。
 
 - [全部技能目录](../catalog.json)：以这里的当前内容为准。
+- [双语风格图谱](style-atlas.md)：探索新增的 16 种方向，包括材质、图形、空间和角色表演。
 - [技能说明与场景选择](guide.md#explore-the-collection)：逐项查看每种方法的作用。
 - [主技能](../skills/motion-skills/SKILL.md)：创意判断、路由和组合。
 - [制作与渲染](guide.md#produce-a-new-scene)：自定义场景与命令。

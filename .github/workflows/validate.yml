@@ -29,4 +29,5 @@ jobs:
       - run: npm run check:production
       - run: npm run check:queue
       - run: npm run check:skills
+      - run: node tools/check-gallery.mjs --readme
       - run: npm run check:motion

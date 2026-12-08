@@ -45,6 +45,8 @@ The director compares distinct concepts before producing scenes. Renaming a demo
 
 ## Explore the collection
 
+Open the [bilingual style atlas](style-atlas.md) for sixteen additional directions in materials, graphics, space and character performance. The animated exhibition is a curated entrance; the atlas explains the mechanisms behind these additional studies.
+
 The [machine-readable catalog](../catalog.json) is the complete, current index. The exhibition is a curated path through these mechanisms:
 
 | What you want to communicate | Technique |
