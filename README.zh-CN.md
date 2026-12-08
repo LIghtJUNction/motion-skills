@@ -26,7 +26,7 @@
 </a>
 
 <a href="skills/semantic-atlas-camera/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/semantic-atlas.gif" alt="Find the relationship — a stable map connects motion capabilities as the camera changes focus. 在稳定地图中寻找关系。Explore Semantic Atlas Camera. The guide covers nested regions and registered inspection views. 方法包括嵌套区域与配准检查窗口。" width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/semantic-atlas.gif" alt="Find the relationship — a stable map connects motion capabilities as the camera changes focus. 在稳定地图中寻找关系。Explore Semantic Atlas Camera. The guide covers nested regions and registered inspection views. 方法包括嵌套区域与配准检查窗口。 Relief methods register imagery and height with separate evidence. 浮雕方法要求配准图像与高程，并分别记录证据。" width="100%" />
 </a>
 
 <a href="skills/palette-led-montage/SKILL.md">

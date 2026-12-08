@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "200a6a8206e76102e894f9f5fba5f99818789974592fb1e07b656176ac12672e",
+  "catalogDigest": "01a0f220f16f3ea02689bf5f1039880ad0d18d73c93f6675c3016d1ef78b71cd",
   "techniques": [
     {
       "id": "fable-promo",
@@ -342,7 +342,7 @@
     },
     {
       "id": "semantic-atlas-camera",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "entry": "techniques/semantic-atlas-camera/REFERENCE.md",
       "files": [
         {
@@ -382,6 +382,12 @@
           "sourceSha256": "124e1d60347a453bc8f784278963d9b4be6d015df8dd3713a6b81665ca0404a0"
         },
         {
+          "path": "references/registered-relief-map.md",
+          "sha256": "6c94d5cb192c4b4681f8cb876164e811370126990e7dc2bd64da88c19d454cc8",
+          "source": "references/registered-relief-map.md",
+          "sourceSha256": "4f5898914805f4cdd71cbf13cb314ad33676a2945b93480ad7380f04b7848d8f"
+        },
+        {
           "path": "scripts/atlas-camera.mjs",
           "sha256": "2c9a5a2755f04eade644ff1e8acefc4de0a63bcab1a41905bbaf0c392193d87c",
           "source": "scripts/atlas-camera.mjs",
@@ -389,9 +395,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "1ed4b7e69fefdb4066265de490a8d77620ca891c5318992add35f1019e6ed0be",
+          "sha256": "fa3debde3cdc6cb0b239ebc091f879a84afe7d850d68d28e436b7122400fddbe",
           "source": "SKILL.md",
-          "sourceSha256": "8bfddaca682f763f88224b3c287fd286cfd2ae063e81c5f94c356bbc7ab8cab3"
+          "sourceSha256": "8d219b9c1333db995443064bd4f4db7c1f6bc5def7d2e2f5d28ee44524add2c2"
         }
       ]
     },
@@ -465,7 +471,7 @@
     },
     {
       "id": "layered-mask-reveal",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "entry": "techniques/layered-mask-reveal/REFERENCE.md",
       "files": [
         {
@@ -493,6 +499,12 @@
           "sourceSha256": "e1dc681ad21be28e46791c13d2f8fa2e4a83fff82df080c64efa51cc35a175b6"
         },
         {
+          "path": "references/structured-coverage.md",
+          "sha256": "72c39cb950ba298d198625bc9e46f921fcdf76974ce02f87e2c35e433625c113",
+          "source": "references/structured-coverage.md",
+          "sourceSha256": "72c39cb950ba298d198625bc9e46f921fcdf76974ce02f87e2c35e433625c113"
+        },
+        {
           "path": "scripts/coverage.mjs",
           "sha256": "eecdf7dc543a5551fc41bd03f3dbc3c176c13ec51f74f0a775b9869a80997956",
           "source": "scripts/coverage.mjs",
@@ -500,9 +512,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "e8bda4a6fb9e32f145ef204f215827398311bff5c6b09fa3fbc8a5678a16a56a",
+          "sha256": "d9156cb8861cad202b095f3e74d0db7082a702de2b29ce60b2cd2e47634490dd",
           "source": "SKILL.md",
-          "sourceSha256": "ee12407eaf0a02fb24c067b721ece0c8e9fd5dc666d18990104d95c4761c8ca9"
+          "sourceSha256": "5e5494be215f8dccad5c8217079563d4c83778628c8bd39d0e0bd253a78976e1"
         }
       ]
     },
@@ -864,7 +876,7 @@
     },
     {
       "id": "painterly-scene-motion",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "entry": "techniques/painterly-scene-motion/REFERENCE.md",
       "files": [
         {
@@ -881,9 +893,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "6877c5e336edfec3a7014a513c6284f0572118a50f1974cd8980a857618ca6e3",
+          "sha256": "b6e7e34e1ad61eb590cbf409604175b854c04f6e9b6f3b77b3f343d567f6db02",
           "source": "SKILL.md",
-          "sourceSha256": "e763642bd64024f92c672f4884f8f7154f279af2d08b809059dcbdfec4a3a659"
+          "sourceSha256": "d5d197e093fbebf0409484612ffabc5e339414acc73209ed8a986a05a0636cbc"
         }
       ]
     },

@@ -48,6 +48,8 @@ These are conditional relationships, not ready-made scene orders.
 | UI emphasis + editorial transition | Read the real result, then release a matching decorative copy to the edit owner | A travelling highlight presented as task completion or data transfer |
 | Local type distortion + semantic text | Preserve final shaping, bound sampling displacement, and match the crisp reading layer at handoff | Duplicate accessible text, cropped strokes or a one-frame layout reset |
 | Paired scalar views + field surface | Share sample values, model time, interpolation and missing-data policy; declare color and height mappings | Independent smoothing or per-frame normalization that changes the apparent relationship |
+| Map imagery + relief | Register imagery and elevation to one ground location; preserve map, edition and height identities | Treating a new image edition or brighter pixel as evidence of changed terrain |
+| Image treatment + selection | Blend registered treatments before aperture clipping; keep the actual selected ID separate from coverage lifetime | Multiplying the treatment weight twice or rewriting real input timing to fit an effect |
 | Glyph material + reading layer | Separate sample identity, shaped text state and essential copy; retain one clock and camera owner | Treating decorative microtext as readable evidence or clipping only its sample center |
 | Geometry + type | Preserve the product shape while the main message becomes readable | A generic shape loop competing with a long paragraph |
 
@@ -66,6 +68,18 @@ Assign ownership before stacking treatments. A paper, cloth, clay, pigment or pi
 | Macro scene + calibrated field overlay | Subject transforms, units and data clock | Distinguish an illustrative material surface from measured values |
 
 One skill owns geometry, one owns any material treatment, and one owns camera movement. These may be the same skill. Explicitly resolve a conflict before production; do not average two cameras, two contact models or two unrelated time samplers.
+
+## Local motion within a held scene
+
+Use local movement when it helps sustain a meaningful scene relationship. Keep that relationship readable as a still, then choose which regions need movement. A painted appearance belongs to the material owner; contact and deformation belong to the geometry owner. A quiet scene does not require a new style or a compulsory cycle.
+
+Name the contact, alignment or containment that must persist. Drive connected regions from one shared anchor or trajectory, and check their projected relationship after camera motion. Choose an error tolerance from the feature and delivery size. Independently keyframing both sides can introduce separation even when each path looks smooth.
+
+Separate movement inside a surface from changes to its coverage. A reflection or texture can move while the silhouette stays fixed. If an edge moves, prepare the background it exposes and remove the obsolete foreground from that backplate. When the hidden content is unavailable, retain the boundary or reduce excursion. Feathering does not reconstruct missing content.
+
+Inspect the intended still regions as well as the animated ones. Compare maximum excursion, contact, mask edges and exposed background at delivery size. Use the selected material skill's attachment rules instead of reseeding texture to manufacture movement.
+
+Choose the exit explicitly. A held result must stop every intended motion channel, including texture and lighting; a continuous loop must join those channels at the actual boundary. Similar endpoint poses prove neither. A static reduced-motion version can preserve the entire relationship.
 
 ## Attention, rhythm and sound
 

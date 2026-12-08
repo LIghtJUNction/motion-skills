@@ -31,7 +31,7 @@ Use quieter texture or a clean backdrop around copy. When changing materials, re
 
 Receive subject IDs, evidence status, geometry/layer transforms, brush space, palette roles, light direction, camera owner and timing. Yield settled pose, stable brush state, light groups and next focal anchor.
 
-This skill owns appearance. An assembly or character skill can own geometry; a travel skill can own the camera. Preserve each coordinate space and use one clock.
+This skill owns appearance. An assembly or character skill can own geometry; a travel skill can own the camera. Preserve each coordinate space and use one clock. For bounded movement in a largely held scene, use the director's [contact, coverage and exit rules](../../../references/composition.md#local-motion-within-a-held-scene).
 
 For reduced motion, use a held composition or restrained drift. Remove texture boil and repeated high-contrast contour changes while retaining the painted hierarchy.
 

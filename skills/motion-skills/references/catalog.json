@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "path": "skills/motion-skills",
       "description": "Install one manual director with offline technique resources, named style routing, shared geometry/material/camera ownership and production timing; inspect encoded output and prepare new methods for human review.",
       "tags": [
@@ -242,9 +242,9 @@
     {
       "id": "semantic-atlas-camera",
       "name": "Semantic Atlas Camera",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "path": "skills/semantic-atlas-camera",
-      "description": "Preserve entity identity through nested maps, perspective views and registered inspection windows; separate camera, visibility and semantic focus.",
+      "description": "Preserve identity through nested maps, perspective views, inspection windows and registered relief; distinguish map imagery, height evidence and semantic focus.",
       "tags": [
         "map",
         "camera",
@@ -321,9 +321,9 @@
     {
       "id": "layered-mask-reveal",
       "name": "Layered Mask Reveal",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "skills/layered-mask-reveal",
-      "description": "Expose meaningful content through stable apertures or a moving cover with explicit coverage, deformation and camera ownership.",
+      "description": "Expose meaningful content through stable apertures, moving covers or registered image treatments; separate alpha coverage, selection state and camera ownership.",
       "tags": [
         "mask",
         "reveal",
@@ -801,7 +801,7 @@
     {
       "id": "painterly-scene-motion",
       "name": "Painterly Scene Motion",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "skills/painterly-scene-motion",
       "description": "Create product-specific dimensional scenes with broad pigment planes, surface-bound brush marks and deliberate graphic silhouettes. Use when an expressive painted treatment supports the subject, character or authored world. Derive brush scale, palette, lighting, camera and pacing from the brief; avoid generic paint filters, per-frame texture flicker and template reskins.",
       "tags": [
