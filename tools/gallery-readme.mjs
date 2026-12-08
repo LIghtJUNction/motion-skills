@@ -12,11 +12,10 @@ const localize=(href,lang)=> {
   if(lang==='zh' && href==='docs/guide.md') return 'docs/guide.zh-CN.md';
   if(lang==='zh' && href.startsWith('docs/guide.md#install')) return 'docs/guide.zh-CN.md#安装主技能';
   if(lang==='zh' && (href==='docs/showreel.md' || href.startsWith('docs/showreel.md#'))) return href.replace('docs/showreel.md','docs/showreel.zh-CN.md');
+  if(lang==='zh' && (href==='docs/math-film.md' || href.startsWith('docs/math-film.md#'))) return href.replace('docs/math-film.md','docs/math-film.zh-CN.md');
   return href;
 };
-async function heroAsset() {
-  if(manifest.hero===undefined) return null;
-  const h=manifest.hero;
+async function filmAsset(h, release) {
   if(!h || typeof h!=='object' || Array.isArray(h)
     || typeof h.release!=='string' || !/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(h.release)
     || h.release.toLowerCase()==='latest' || h.release.startsWith('untagged-')
@@ -33,17 +32,32 @@ async function heroAsset() {
     if(!target.startsWith(root+sep)) throw new Error('The hero destination escapes the repository.');
     await access(target);
   }
-  const index=args.indexOf('--hero-assets');
-  if(index<0 || !args[index+1]) throw new Error('Pass --hero-assets /path/to/the/published-showreel-release.json.');
-  const release=JSON.parse(await readFile(resolve(args[index+1]),'utf8'));
   const source='https://github.com/'+manifest.repository+'/releases/download/'+h.release+'/'+h.asset;
-  const matching=(release.assets||[]).filter(asset=>asset.name===h.asset);
-  if(release.draft!==false || release.tag_name!==h.release || matching.length!==1) throw new Error('A published hero Release with one matching GIF is required.');
+  const matching=(release?.assets||[]).filter(asset=>asset.name===h.asset);
+  if(release?.draft!==false || release.tag_name!==h.release || matching.length!==1) throw new Error('A published hero Release with one matching GIF is required.');
   const asset=matching[0];
   if(asset.browser_download_url!==source || asset.size<20 || asset.content_type!=='image/gif' || asset.state!=='uploaded') throw new Error('The published hero GIF is missing or invalid.');
   return asset;
 }
-const hero=await heroAsset();
+// --featured-assets accepts one published Release object or an array of Release objects.
+async function releaseInput(flag) {
+  const index=args.indexOf(flag);
+  if(index<0 || !args[index+1]) throw new Error('Pass '+flag+' /path/to/published-release.json.');
+  return JSON.parse(await readFile(resolve(args[index+1]),'utf8'));
+}
+const films=[];
+if(manifest.hero!==undefined) films.push({film:manifest.hero,asset:await filmAsset(manifest.hero,await releaseInput('--hero-assets'))});
+const featured=manifest.featured??[];
+if(!Array.isArray(featured)) throw new Error('featured must be an array.');
+if(featured.length) {
+  const input=await releaseInput('--featured-assets');
+  const releases=Array.isArray(input)?input:[input];
+  for(const film of featured) {
+    const matches=releases.filter(r=>r.tag_name===film.release);
+    if(matches.length!==1) throw new Error('Exactly one published Release is required for '+film.release);
+    films.push({film,asset:await filmAsset(film,matches[0])});
+  }
+}
 if(pathArg<0 || !args[pathArg+1]) throw new Error('Pass --assets /path/to/published-release.json from the GitHub Releases API.');
 const published=JSON.parse(await readFile(resolve(args[pathArg+1]),'utf8'));
 if(published.draft || published.tag_name!==manifest.release) throw new Error('A published Release matching the manifest is required.');
@@ -59,7 +73,7 @@ for(const [name,lang] of [['README.md','en'],['README.zh-CN.md','zh']]) {
     const href=localize(panel.href,lang);
     return '<a href="'+escape(href)+'">\n  <img src="'+escape(assets.get(panel.id+'.gif').browser_download_url)+'" alt="'+escape(panel.alt)+'" width="100%" />\n</a>';
   });
-  if(hero) blocks.unshift('<a href="'+escape(localize(manifest.hero.href,lang))+'">\n  <img src="'+escape(hero.browser_download_url)+'" alt="'+escape(manifest.hero.alt)+'" width="100%" />\n</a>');
+  blocks.unshift(...films.map(({film,asset})=>'<a href="'+escape(localize(film.href,lang))+'">\n  <img src="'+escape(asset.browser_download_url)+'" alt="'+escape(film.alt)+'" width="100%" />\n</a>'));
   const body='<!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->\n\n<!-- github-gif-gallery:start -->\n'+blocks.join('\n\n')+'\n<!-- github-gif-gallery:end -->\n';
   await writeFile(join(root,name),body);
   console.log('Generated '+name+': '+blocks.length+' full-width GIF links.');

@@ -14,11 +14,15 @@ const localize=(href,file)=> {
   if(file==='README.zh-CN.md' && href==='docs/guide.md') return 'docs/guide.zh-CN.md';
   if(file==='README.zh-CN.md' && href?.startsWith('docs/guide.md#install')) return 'docs/guide.zh-CN.md#安装主技能';
   if(file==='README.zh-CN.md' && (href==='docs/showreel.md' || href?.startsWith('docs/showreel.md#'))) return href.replace('docs/showreel.md','docs/showreel.zh-CN.md');
+  if(file==='README.zh-CN.md' && (href==='docs/math-film.md' || href?.startsWith('docs/math-film.md#'))) return href.replace('docs/math-film.md','docs/math-film.zh-CN.md');
   return href;
 };
 let hero=null;
-if(m.hero!==undefined) {
-  const h=m.hero;
+const films=[];
+const featured=m.featured??[];
+check(Array.isArray(featured),'featured must be an array.');
+const filmConfigs=[...(m.hero!==undefined?[m.hero]:[]),...(Array.isArray(featured)?featured:[])];
+for(const [index,h] of filmConfigs.entries()) {
   const format=h && typeof h==='object' && !Array.isArray(h)
     && typeof h.release==='string' && /^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(h.release)
     && h.release.toLowerCase()!=='latest' && !h.release.startsWith('untagged-')
@@ -36,7 +40,12 @@ if(m.hero!==undefined) {
       try {await access(target);} catch {errors.push('Missing hero target: '+localize(h.href,file));}
     }
   }
-  if(format && link) hero={...h,id:'showreel-hero',source:'https://github.com/'+m.repository+'/releases/download/'+h.release+'/'+h.asset};
+  if(format && link) {
+    const entry={...h,id:m.hero!==undefined&&index===0?'showreel-hero':'featured-'+index,source:'https://github.com/'+m.repository+'/releases/download/'+h.release+'/'+h.asset};
+    check(!films.some(f=>f.source===entry.source),'Duplicate featured film: '+entry.source);
+    films.push(entry);
+    if(entry.id==='showreel-hero') hero=entry;
+  }
 }
 const seen=new Set();
 for(const p of m.panels) {
@@ -52,7 +61,7 @@ for(const p of m.panels) {
   } catch(e) {errors.push(p.id+': '+e.message);}
 }
 if(args.includes('--readme')) {
-  const entries=[...(hero?[hero]:[]),...m.panels.map(p=>({...p,source:expected+p.id+'.gif'}))];
+  const entries=[...films,...m.panels.map(p=>({...p,source:expected+p.id+'.gif'}))];
   for(const file of ['README.md','README.zh-CN.md']) {
     const html=await readFile(join(root,file),'utf8');
     check(!/<video\b|user-attachments\/assets|\.mp4(?:["\s<]|$)/i.test(html),file+': embedded video is forbidden.');

@@ -5,6 +5,10 @@
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v2/motion-skills-film.gif" alt="One Form, Every Motion — 144 visual constructions of one abstract loop, covering all 30 visual skills with accelerating cuts. This text-free 12-second preview links to the full 86-second film with original sound. 点击观看完整快闪影片。" width="100%" />
 </a>
 
+<a href="docs/math-film.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/math-film-2026-12-08/one-function-many-forms-preview.gif" alt="One Function, Many Forms — x ↦ x² + 1 becomes mathematical notation, code and logic through 27 glyph constructions. A silent 12-second preview of the complete 60-second film with sound. 同一个函数，27 种字形构造，点击观看完整影片。" width="100%" />
+</a>
+
 <a href="docs/guide.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/motion-skills.gif" alt="Motion Skills — a collection of creative possibilities. 让每个想法找到自己的运动方式。Open the collection and its accessible text guide." width="100%" />
 </a>
