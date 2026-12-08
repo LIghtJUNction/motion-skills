@@ -131,6 +131,8 @@ export function causality(c,seconds){
 export function director(c,seconds){
  const t=clock(seconds),join=envelope(t,.25,1.85,3.65,1.85);
  begin(c,'#f0f1ed');
+ // Frame the released paths and their cast shadows with a 60 px vertical margin.
+ c.translate(600,330);c.scale(.84,.84);c.translate(-600,-350);
  const parts=[],colors=[['#1c53ee','#102f8c','#799cff'],['#ee7546','#9d3c24','#ffb68a'],['#26333d','#111a23','#677987']];
  for(let i=0;i<3;i++){
   const a=-Math.PI/2+i*TAU/3,b=a+TAU/3,mid=(a+b)/2;

@@ -1133,7 +1133,7 @@
     {
       "id": "github-video-embed",
       "name": "GitHub GIF Gallery",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "path": "skills/github-video-embed",
       "description": "Publish authorized GIFs to a fixed GitHub Release, embed full-width linked README images, and verify delivery without tracking rendered media in Git.",
       "tags": [

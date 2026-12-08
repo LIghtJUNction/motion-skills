@@ -156,6 +156,23 @@ class ReleaseLookupTests(unittest.TestCase):
 
 
 class UploadTests(unittest.TestCase):
+    def test_created_draft_upload_uses_returned_identity_without_tag_rediscovery(self):
+        info = {"file": "/tmp/point-cloud.gif", "size": 100, "sha256": "a"*64, "infinite_loop": True}
+        asset = {"id": 3, "name": "point-cloud.gif", "size": 100, "digest": "sha256:"+"a"*64,
+                 "browser_download_url": ASSET}
+        draft = {"id": 42, "tag_name": "v1.2.0", "assets": [], "draft": True,
+                 "html_url": "https://github.com/owner/repo/releases/tag/v1.2.0",
+                 "upload_url": "https://uploads.github.com/repos/owner/repo/releases/42/assets{?name,label}"}
+        with patch.object(m, "inspect_gif", return_value=info), patch.object(m, "release_info") as lookup, \
+             patch.object(m, "run", return_value=json.dumps(asset)) as run:
+            result = m.upload("owner/repo", "v1.2.0", "point-cloud.gif", True, release=draft)
+        lookup.assert_not_called()
+        self.assertFalse(result["ready_for_embed"])
+        self.assertEqual(result["asset_id"], 3)
+        self.assertEqual(run.call_args.args, ("gh", "api", "--method", "POST",
+                         "https://uploads.github.com/repos/owner/repo/releases/42/assets?name=point-cloud.gif",
+                         "-H", "Content-Type: image/gif", "--input", "/tmp/point-cloud.gif"))
+
     def test_explicit_mutation_flag_required(self):
         with patch.object(m, "inspect_gif") as inspect:
             with self.assertRaises(ValueError):

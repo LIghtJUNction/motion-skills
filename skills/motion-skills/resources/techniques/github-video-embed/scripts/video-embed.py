@@ -218,7 +218,7 @@ def matching_asset(repo, tag, release, info):
     return asset
 
 
-def upload(repo, tag, file, publish, max_bytes=MAX_BYTES):
+def upload(repo, tag, file, publish, max_bytes=MAX_BYTES, *, release=None):
     repo_name(repo)
     tag_name(tag)
     if not publish:
@@ -228,12 +228,22 @@ def upload(repo, tag, file, publish, max_bytes=MAX_BYTES):
         raise ValueError("Export a looping gallery GIF with a NETSCAPE loop count of 0.")
     if "#" in info["file"]:
         raise ValueError("Rename the local path to avoid #, which gh interprets as asset label syntax.")
-    release = release_info(repo, tag)
+    if release is None:
+        release = release_info(repo, tag)
+    elif release.get("tag_name") != tag:
+        raise RuntimeError("Release tag mismatch.")
     reused = any(a["name"] == Path(info["file"]).name for a in release["assets"])
     if not reused:
-        # No --clobber: a concurrent upload must fail safely rather than overwrite.
-        run("gh", "release", "upload", tag, info["file"], "--repo", repo)
-        release = release_info(repo, tag)
+        # Keep the resolved identity: a newly created draft may not be indexed
+        # by tag yet. The upload response is also the verification receipt.
+        endpoint = release.get("upload_url", "").split("{")[0]
+        expected = f"https://uploads.github.com/repos/{repo}/releases/{release['id']}/assets"
+        if endpoint != expected:
+            raise RuntimeError("Release returned an unexpected upload destination.")
+        asset = json.loads(run("gh", "api", "--method", "POST",
+                               endpoint + "?name=" + quote(Path(info["file"]).name, safe=""),
+                               "-H", "Content-Type: image/gif", "--input", info["file"]))
+        release["assets"].append(asset)
     asset = matching_asset(repo, tag, release, info)
     return {"release": release["html_url"], "draft": release["draft"],
             "asset": asset["browser_download_url"], "asset_id": asset["id"],

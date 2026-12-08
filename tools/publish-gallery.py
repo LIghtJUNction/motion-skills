@@ -11,8 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 
-def gh(*args):
-    return subprocess.check_output(["gh", *args], text=True)
+def gh(*args, input=None):
+    return subprocess.check_output(["gh", *args], input=input, text=True)
 
 
 def tag_commit(repo, tag):
@@ -66,9 +66,14 @@ def main():
         existing_commit = tag_commit(repo, tag)
         if existing_commit is not None and existing_commit != report["source"]:
             raise ValueError("The existing release tag points to different source; choose a new tag.")
-        gh("release", "create", tag, "--repo", repo, "--target", report["source"], "--draft", "--latest=false",
-           "--title", config.get("title", "Motion Skills — The animated exhibition"), "--notes-file", str(ROOT / "docs/gallery-release.md"))
-        release = delivery.release_info(repo, tag)
+        release = json.loads(gh("api", "--method", "POST", "repos/" + repo + "/releases", "--input", "-",
+                                input=json.dumps({"tag_name": tag, "target_commitish": report["source"],
+                                    "name": config.get("title", "Motion Skills — The animated exhibition"),
+                                    "body": (ROOT / "docs/gallery-release.md").read_text(),
+                                    "draft": True, "make_latest": "false"})))
+    if release["tag_name"] != tag:
+        raise ValueError("Release identity differs from the configured tag.")
+    release_endpoint = "repos/" + repo + "/releases/" + str(release["id"])
     existing_manifest = next((a for a in release["assets"] if a["name"] == "manifest.json"), None)
     prior = None
     if existing_manifest:
@@ -85,15 +90,21 @@ def main():
         raise ValueError("The draft must explicitly target the recorded source commit.")
     receipts = []
     for panel in config["panels"]:
-        receipt = delivery.upload(repo, tag, str(folder / (panel["id"] + ".gif")), True, config["max_asset_bytes"])
+        receipt = delivery.upload(repo, tag, str(folder / (panel["id"] + ".gif")), True, config["max_asset_bytes"], release=release)
         receipts.append(receipt)
         print(("Reused " if receipt["reused"] else "Uploaded ") + panel["id"] + ".gif", flush=True)
-    release = delivery.release_info(repo, tag)
     if not existing_manifest:
-        gh("release", "upload", tag, str(folder / "manifest.json"), "--repo", repo)
+        endpoint = release["upload_url"].split("{")[0]
+        expected = "https://uploads.github.com/" + release_endpoint + "/assets"
+        if endpoint != expected:
+            raise RuntimeError("Release returned an unexpected upload destination.")
+        gh("api", "--method", "POST", endpoint + "?name=manifest.json",
+           "-H", "Content-Type: application/json", "--input", str(folder / "manifest.json"))
     if release["draft"]:
-        gh("release", "edit", tag, "--repo", repo, "--draft=false", "--latest=false")
-    published = delivery.release_info(repo, tag)
+        gh("api", "--method", "PATCH", release_endpoint, "-F", "draft=false", "-f", "make_latest=false")
+    published = json.loads(gh("api", release_endpoint))
+    if published["tag_name"] != tag:
+        raise RuntimeError("Published release identity changed.")
     if published["draft"]:
         raise RuntimeError("Release is still a draft.")
     if tag_commit(repo, tag) != source:

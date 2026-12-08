@@ -13,7 +13,7 @@
     "count": 13
   },
   "source_files": {
-    "entrance.mjs": "28f0903ddde3e6e3b9414fd6c81e1668905600d7f5d81126386616afaaa0ef76",
+    "entrance.mjs": "8ac31c6a75a52bf26196a7082b82d500343f7ba04c65acb1df48f27331a4c929",
     "graphic.mjs": "b040ed620c31ba43580ba9e7b27e18bb61ff60560f0f358b29782d4c32722898",
     "sculptures.mjs": "2e0ebf781ffccffe9005a93a87318319c2fbdc0ca7234bdd08ab6839fa03ebd4"
   },
@@ -25,10 +25,31 @@
       4.5
     ],
     "display_width_pixels": 360,
-    "critical_sequence": "Contact-chain frames at0.95,1.2,1.35,1.5,1.65,1.8,2.0,3.6,4.3seconds and the fully seated insert were inspected. The atlas camera transition from2.15to2.4seconds was inspected in consecutive encoded frames.",
-    "continuity": "Source frames at0and6seconds match for all scenes. Encoded cyclic frame differences are measured separately.",
-    "full_normal_speed_playback": "Not claimed by the selected-frame review.",
-    "audio": "Silent GIFs; not applicable."
+    "critical_sequence": "Contact-chain frames at 0.95, 1.2, 1.35, 1.5, 1.65, 1.8, 2.0, 3.6 and 4.3 seconds and the fully seated insert were inspected. The atlas camera transition from 2.15 to 2.4 seconds was inspected in consecutive encoded frames. The director framing was corrected and checked on an extended canvas over all 120 frames.",
+    "continuity": "Source frames at 0 and 6 seconds match for all scenes. Encoded cyclic frame differences are measured separately.",
+    "full_normal_speed_playback": "Not claimed. Review covers complete decoded frame sequences and selected larger views.",
+    "audio": "Silent GIFs; not applicable.",
+    "complete_encoded_sequence": {
+      "frames_per_panel": 120,
+      "fps": 20,
+      "method": "All timestamped decoded frames inspected in sequence, with larger mobile-size contacts for detail.",
+      "scope_completed": [
+        "motion-skills",
+        "install",
+        "point-cloud",
+        "spatial-layers",
+        "kinetic-type",
+        "flow-field",
+        "semantic-atlas",
+        "color-montage",
+        "mask-reveal",
+        "interaction",
+        "causal-trace",
+        "director",
+        "open-studio"
+      ],
+      "normal_speed_playback_claimed": false
+    }
   },
   "panels": [
     {
@@ -188,11 +209,11 @@
     {
       "id": "director",
       "decision": "keep",
-      "reason": "Three curved material paths change position and curvature to resolve into one continuous silhouette.",
+      "reason": "Three curved material paths change position and curvature to resolve into one continuous silhouette. The entire form and its shadows retain at least 62 pixels of vertical margin across the cycle.",
       "candidate_asset": {
         "name": "director.gif",
-        "size": 1289924,
-        "sha256": "ae71839da62ec75b80d310b94f68ed1d971b19a602f33d985f11f5be95db8064",
+        "size": 1061391,
+        "sha256": "3d82554252919bb220a6530526ee0cdc98843542107f7fdce538032246b4b78a",
         "width": 1200,
         "height": 720,
         "frames": 120,
@@ -218,7 +239,7 @@
     "verified": false
   },
   "technical_metrics": {
-    "total_bytes": 25692838,
+    "total_bytes": 25464305,
     "contact_chain": {
       "frames_checked": 120,
       "polygon_pairs_checked": 5400,
@@ -240,8 +261,8 @@
       {
         "name": "director.gif",
         "loop_step_mae": 0.0,
-        "max_internal_step_mae": 3.023,
-        "maximum_mean_luminance_step": 0.084
+        "max_internal_step_mae": 2.174,
+        "maximum_mean_luminance_step": 0.059
       },
       {
         "name": "flow-field.gif",
@@ -303,6 +324,17 @@
         "max_internal_step_mae": 2.523,
         "maximum_mean_luminance_step": 0.479
       }
-    ]
+    ],
+    "director_framing": {
+      "frames_checked": 120,
+      "visible_bounds_including_shadows": [
+        335,
+        63,
+        932,
+        657
+      ],
+      "minimum_vertical_margin_pixels": 62,
+      "out_of_bounds_frames": 0
+    }
   }
 }
