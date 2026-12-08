@@ -116,6 +116,12 @@
   },
   "featured": [
     {
+      "release": "zijian-2026-12-09",
+      "asset": "zijian-preview.gif",
+      "href": "studio/zijian/README.md",
+      "alt": "字间 · Between Glyphs — 问、间、闷、闻 transform through optical distortion, sliced lettering and a dense typographic wall. Click for the complete 20-second film with original sound. 点击观看完整有声影片。"
+    },
+    {
       "release": "yubikey-material-2026-12-08",
       "asset": "yubikey-material-preview.gif",
       "href": "studio/yubikey-material/README.md",

@@ -1,5 +1,11 @@
 # 字间
 
+[观看完整有声影片 / Watch the film](https://github.com/LIghtJUNction/motion-skills/releases/download/zijian-2026-12-09/zijian-1080p60.mp4) · [Release](https://github.com/LIghtJUNction/motion-skills/releases/tag/zijian-2026-12-09)
+
+[![字间 · Between Glyphs — silent preview](https://github.com/LIghtJUNction/motion-skills/releases/download/zijian-2026-12-09/zijian-preview.gif)](https://github.com/LIghtJUNction/motion-skills/releases/download/zijian-2026-12-09/zijian-1080p60.mp4)
+
+README preview: 6.58 seconds, 640 × 360, silent loop.
+
 A 20-second original typography film, made for a Fable-style pure-text flash
 brief. The shared 门 radical provides the visual anchor while 问、间、闷、闻
 change their internal structure and material. The final 字间 title has a fully

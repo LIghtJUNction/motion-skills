@@ -9,6 +9,10 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/type-shift-2026-12-09/type-shift-preview.gif" alt="TYPE / SHIFT — large letterforms resolve from pixels, bend through optical fields and leave delayed outlines. Open the complete 32-second film with original sound and editable source. 字形变奏：点击观看完整有声影片与制作方法。" width="100%" />
 </a>
 
+<a href="studio/zijian/README.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/zijian-2026-12-09/zijian-preview.gif" alt="字间 · Between Glyphs — 问、间、闷、闻 transform through optical distortion, sliced lettering and a dense typographic wall. Click for the complete 20-second film with original sound. 点击观看完整有声影片。" width="100%" />
+</a>
+
 <a href="studio/yubikey-material/README.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/yubikey-material-2026-12-08/yubikey-material-preview.gif" alt="YubiKey — Material / 01: a 3D product study in tethered material separation and macro cinematography. Click for the complete film with original sound." width="100%" />
 </a>
