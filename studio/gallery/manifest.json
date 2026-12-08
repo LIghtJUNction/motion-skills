@@ -94,7 +94,7 @@
       "module": "entrance.mjs",
       "export": "director",
       "href": "skills/motion-skills/SKILL.md",
-      "alt": "One brief. Your film. Manually invoke $motion-skills with your product brief, then select and combine suitable available techniques. 一个入口，按内容选择与组合。Explore the director."
+      "alt": "One brief. Your film. Manually invoke $motion-skills with your product brief, then select and combine suitable available techniques. 一个入口，按内容选择与组合。Explore the director. The guide also separates material and background models. 方法区分材质模型与背景状态。"
     },
     {
       "id": "open-studio",

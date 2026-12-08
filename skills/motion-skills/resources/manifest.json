@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "01a0f220f16f3ea02689bf5f1039880ad0d18d73c93f6675c3016d1ef78b71cd",
+  "catalogDigest": "14e07a3d4d4803f569f7eecd45ee30902c7e07d2d5d9d49dfba89d405b00a67c",
   "techniques": [
     {
       "id": "fable-promo",
@@ -951,7 +951,7 @@
     },
     {
       "id": "abstract-field-sculpture",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "entry": "techniques/abstract-field-sculpture/REFERENCE.md",
       "files": [
         {
@@ -962,15 +962,15 @@
         },
         {
           "path": "references/field-construction.md",
-          "sha256": "60f4a6ca9828e870bb8294ff242422023c55abd158f67e407fcd1d6187c25877",
+          "sha256": "7353f8627a64b2011c8803d804d9183ca323e53f7cd200d41ffe1a5afc915144",
           "source": "references/field-construction.md",
-          "sourceSha256": "60f4a6ca9828e870bb8294ff242422023c55abd158f67e407fcd1d6187c25877"
+          "sourceSha256": "7353f8627a64b2011c8803d804d9183ca323e53f7cd200d41ffe1a5afc915144"
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "1c69e2dc8b07c0ef49a9b6c2d9ca91433beae3aacb2107a62ad8307b072a0b78",
+          "sha256": "3398fa0c8c9c26ebb0694ff2d30053a173934ea30acdcd29d76ba61def303955",
           "source": "SKILL.md",
-          "sourceSha256": "b63c0368382fb21d9738285e12b77c729ae653aa87966d79c23396a45a4ba7bc"
+          "sourceSha256": "7413fc7f6f092c43475f6d201294c83d4dd12b0ccc7cc6bd4f065be77fecb2d6"
         }
       ]
     },

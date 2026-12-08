@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.4.3",
+      "version": "0.4.4",
       "path": "skills/motion-skills",
       "description": "Install one manual director with offline technique resources, named style routing, shared geometry/material/camera ownership and production timing; inspect encoded output and prepare new methods for human review.",
       "tags": [
@@ -902,7 +902,7 @@
     {
       "id": "abstract-field-sculpture",
       "name": "Abstract Field Sculpture",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "path": "skills/abstract-field-sculpture",
       "description": "Make an original continuous field the visual subject through coherent surfaces, contours, flow paths and controlled light. Use for a justified metaphor of connection, tension, emergence or transformation, or for supplied field geometry. Tie form and motion to the product's meaning, label illustrative fields honestly, and reject arbitrary liquid-metal backgrounds or reused attractor scenes.",
       "tags": [

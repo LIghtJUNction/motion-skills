@@ -21,11 +21,11 @@ The [neutral study](assets/templates/reference.svg) depicts a continuous boundar
 | `field` | Scalar/vector function or sampled data, time units, parameters, seed and validity limits |
 | `representation` | Surface, contour, density or trajectory; mapping from field values to visible form |
 | `motion` | Which parameter/event causes deformation and what must remain invariant |
-| `material` | Roughness/opacity/light roles and how highlights reveal rather than obscure geometry |
+| `material` | Roughness, coverage and light roles; optical model and environment/background roles when used |
 | `clock` | Display seconds, model-time map and sampling or integration step |
 | `entryState` | Focal region id, field parameters/state, camera, material roles and shared time |
 
-Treat color as semantic only when there is an explicit mapping. Otherwise identify it as an aesthetic choice. Do not place measured-looking throughput, heat, gravity or concentration labels on an arbitrary field. Read [field construction notes](references/field-construction.md) before implementing sampling, normals, temporal coherence or geometry handoffs.
+Treat color as semantic only when there is an explicit mapping. Otherwise identify it as an aesthetic choice. Do not place measured-looking throughput, heat, gravity or concentration labels on an arbitrary field. Read [field construction notes](references/field-construction.md) before implementing sampling, normals, temporal coherence or geometry handoffs. For transparent surfaces or changing environment imagery, use the conditional [material and background models](references/field-construction.md#separate-material-and-background-models).
 
 ## Stage continuous change
 

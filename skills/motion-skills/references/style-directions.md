@@ -21,7 +21,7 @@ Choose a mechanism that helps the viewer understand this product. A style contro
 | Painterly Scene Motion / 笔触场景 (`painterly-scene-motion`) | `painted-surface` | `subject-model` or `layered-artwork` | Keep pigment planes and brush marks attached to moving dimensional surfaces. |
 | Pixel World Cinema / 像素世界 (`pixel-world-cinema`) | `pixel-world` | `sprite-set` or `pixel-scene-model` or `custom-geometry` | Use a declared grid, readable silhouettes, stepped poses and layered depth. |
 | Scientific Macro Cinema / 科学微距 (`scientific-macro-cinema`) | `macro-mechanism` | `subject-model` or `scientific-model` or `custom-geometry` | Inspect small structures with stable focus, honest scale and explicit evidence. |
-| Abstract Field Sculpture / 抽象场雕塑 (`abstract-field-sculpture`) | `continuous-form` | `scalar-field` or `vector-field` or `custom-geometry` | Make a continuous surface or contour the subject of a meaningful transformation. |
+| Abstract Field Sculpture / 抽象场雕塑 (`abstract-field-sculpture`) | `continuous-form` | `scalar-field` or `vector-field` or `custom-geometry` | Make a continuous surface or contour the subject of a meaningful transformation; declare material and background models when imagery carries the form. |
 
 A production input may be authored from the brief. A planned fold plan, pose design or model becomes `available` only after it exists and its topology, meaning and relevant constraints have been inspected. An illustrative model remains illustrative even when its geometry is correct. Scientific measurements and physical claims require their own evidence.
 

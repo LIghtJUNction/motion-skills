@@ -24,6 +24,20 @@ Use broad highlights to expose curvature and controlled contrast to preserve bou
 
 Compare the same geometry and camera states under a simple diffuse material and the intended reflective material; use the diffuse version to separate silhouette or intersection failures from highlight-driven apparent changes. Track identity with a stable surface coordinate or geometric feature, since a specular highlight can cross material points and must not become the persistent anchor.
 
+## Separate material and background models
+
+Use this branch when transmitted or environment imagery carries the intended relationship. Appearance does not identify the source's optical model. Choose an opaque reflection, thin-surface transmission, a closed volume or an explicitly authored image treatment. Opaque reflection can use the lighting guidance above.
+
+Keep alpha coverage separate from transmission. Reducing coverage removes surface contribution; transmission can pass light while retaining surface reflections. For a continuous transparent surface, keep full coverage unless coverage itself changes. Thin-surface transmission does not model a traversed interior volume.
+
+When choosing a volume, declare its closed manifold boundary, thickness or traced-path representation, length units, transform scaling and attenuation. In glTF, thickness uses mesh coordinates and attenuation distance uses world coordinates; a baked thickness map approximates path length. Check the target renderer's conventions. Record IOR as supplied material data or an authored value; do not infer it from reference appearance.
+
+Give the lighting/reflection environment and camera-visible background distinct roles. Record each source, sampling space and map from presentation seconds. Sharing a source or clock must be deliberate. Carry the required source selection, orientation/crop, phase and optical state through entry and exit. A screen-fixed background is not automatically the environment seen by the material.
+
+For screen-space UV distortion, name the sampled buffer. A captured composite or front-depth buffer omits occluded and offscreen scene information. A separate clean background texture may supply pixels behind the foreground, but still supplies no volumetric light path. Bound offsets, define edge behavior and inspect border crossings and overlaps; clamping can smear edges. Extend the background, provide an environment fallback or simplify the treatment when information is missing. For reduced motion, settle background/environment travel and internal distortion while retaining a useful readable state.
+
+Technical references: [transmission](https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_transmission/README.md), [volume](https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_volume/README.md), [IOR](https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_ior/README.md), and [screen-space limitations](https://docs.blender.org/manual/en/4.5/render/eevee/limitations/limitations.html).
+
 ## Carry identity across a cut
 
 Track a focal region with a stable parameter coordinate, material landmark or explicitly selected domain location. When a form transforms into an unrelated object, define the correspondence or use a motivated cut. Do not promise conservation of count, volume, connectivity or physical energy unless the actual model enforces it and the claim needs it.

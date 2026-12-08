@@ -51,6 +51,7 @@ These are conditional relationships, not ready-made scene orders.
 | Map imagery + relief | Register imagery and elevation to one ground location; preserve map, edition and height identities | Treating a new image edition or brighter pixel as evidence of changed terrain |
 | Image treatment + selection | Blend registered treatments before aperture clipping; keep the actual selected ID separate from coverage lifetime | Multiplying the treatment weight twice or rewriting real input timing to fit an effect |
 | Glyph material + reading layer | Separate sample identity, shaped text state and essential copy; retain one clock and camera owner | Treating decorative microtext as readable evidence or clipping only its sample center |
+| Continuous surface + moving imagery | Separate material, lighting environment and visible background roles; carry required source maps, sampling spaces and clock phase | Treating alpha coverage as transmission, or assuming a screen background supplies the material environment |
 | Geometry + type | Preserve the product shape while the main message becomes readable | A generic shape loop competing with a long paragraph |
 
 ## Combining style with an explanatory action

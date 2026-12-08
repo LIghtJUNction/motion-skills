@@ -46,7 +46,7 @@
 </a>
 
 <a href="skills/motion-skills/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/director.gif" alt="One brief. Your film. Manually invoke $motion-skills with your product brief, then select and combine suitable available techniques. 一个入口，按内容选择与组合。Explore the director." width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/director.gif" alt="One brief. Your film. Manually invoke $motion-skills with your product brief, then select and combine suitable available techniques. 一个入口，按内容选择与组合。Explore the director. The guide also separates material and background models. 方法区分材质模型与背景状态。" width="100%" />
 </a>
 
 <a href="CONTRIBUTING.md">
