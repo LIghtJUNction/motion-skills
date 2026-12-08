@@ -35,6 +35,10 @@ Text used artistically, captions explicitly requested or otherwise required by t
 
 Read [material actions and optional voice](references/material-action-voice.md) for removal, tension, closure and contact passages with distinct material envelopes and optional narration. Read [voiceover](references/voiceover.md) for spoken delivery, [short phrases and rhythmic voice](references/rhythmic-voice.md) for selecting a vocal role and editing original recordings, [sound design](references/sound-design.md) for action cues and continuous passages, [the reference-audio report](references/reference-audio.md) for local level, spectral and stereo measurements, [the audio-plan contract](references/audio-plan.md) for cue rendering, and [listening review](references/listening-review.md) for acceptance. The [neutral timing study](assets/templates/reference.svg) illustrates event and audio-anchor relationships; it prescribes no film structure.
 
+## Voice characters in a scene
+
+Read [character dialogue](references/character-dialogue.md) for playful exchanges, fictional conversations and comic reversals. Direct each line as an intention toward another actor, select actual takes before locking picture, and share line IDs and measured speech intervals with character performance. Preserve purposeful reply gaps, readable captions and listener reactions; keep music and effects clear of the words carrying the joke. Requested dialogue is part of the performance and is distinct from explanatory showcase narration.
+
 ## Narration and captions for an explanation
 
 Read [explainer voice direction](references/explainer-voice.md) when speech carries scientific, educational or evidence-led reasoning. Pilot the hardest terminology, direct complete thoughts, select the take and verify its phrase boundaries and semantic stresses before locking picture. Keep useful sentence pauses available for a camera handoff or a comprehension hold.

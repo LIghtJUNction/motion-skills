@@ -54,6 +54,8 @@ The authoring child decides what reference material and validations the new tech
 | `gesture-response` | `gesture-field`, `scalar-field`, `vector-field` or `custom-geometry` | Map inputs into material coordinates and preserve independent decaying histories |
 | `soundtrack` | `production-plan`, `event-timeline`, `edited-video`, `finished-video` or `animatic` | Compose original music and synthesized effects from the shared event clock |
 | `character-response`, `character-action`, `character-in-scene`, `performance-transfer` | `character-plan`, `character-rig` or `performance-contract` | Preserve actor identity while solving supports, reach, manipulation and the visible task outcome; inspect scene/action inputs separately from this readiness declaration |
+| `character-dialogue` | `character-plan`, `character-rig` or `performance-contract` | Direct the speaker and listener through an original comic exchange; use with `dialogue-voice` and actual selected-take timing |
+| `dialogue-voice` | `production-plan`, `edited-video`, `finished-video` or `animatic` | Cast and direct audible character dialogue, preserve reply gaps and align reactions, mouth activity and captions; use with `character-dialogue` during new-film production |
 | `typography` | Final copy in the brief | Support a message without becoming the film's universal main effect |
 | `voiceover`, `sound-design` or `captions` | `production-plan`, `edited-video`, `finished-video` or `animatic` | Design spoken phrasing, action-linked sounds, music and deliberate quiet from semantic events; choose only the layers the brief needs |
 
@@ -64,6 +66,12 @@ A resolved style is selected before supporting goals. The helper matches explici
 The single-entry installation bundles these directions as offline resources. Follow [installation](installation.md), load each resolver result's `path` and resolve resources from `package_root`. Installed siblings and bundled references share the same prerequisite and exclusion checks; no additional global skill installation is required.
 
 The route output contains proposals in requested goal order, blocked goals, explicit requests, excluded packages, and unresolved production requirements. Select the relevant candidates per shot. Do not assemble the catalog table top to bottom. The helper may return several primary candidates for different goals; it never means that all should animate at once.
+
+## Voiced character comedy
+
+For cute cartoon conversations, playful exchanges or a spoken reversal, derive both `character-dialogue` and `dialogue-voice`. The first selects `elastic-character-performance`; the second selects `motion-sound-design`. Supply an inspected character plan and production plan, then audition the hardest exchange before locking the film. These declarations make the methods available; they do not certify voice quality, body performance or lip synchronization.
+
+Share stable line IDs, selected takes and measured speech intervals with reactions and captions. Keep waveform-driven mouth opening labeled as stylized speech activity unless actual phoneme alignment has been produced and inspected. A brief asking only to rescore existing picture uses `score-existing` with `dialogue-voice`; publication still belongs to the delivery stage.
 
 ## Science and educational explanations
 

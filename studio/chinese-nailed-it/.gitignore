@@ -1,0 +1,13 @@
+*.mp4
+*.png
+*.wav
+*.mp3
+stills/
+audio/auditions/
+audio/phrases/
+audio/dialogue-manifest.json
+audio/mix-report.json
+audio/stem-balance.json
+audio/premaster.wav
+__pycache__/
+.venv/

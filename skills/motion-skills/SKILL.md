@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Manually invoke this director to create a product-specific promotional video, transform ordinary footage into an artwork with a custom algorithm, create a science or educational explainer, explain a technical mechanism, demonstrate real interactions, design voiceover, captions and sound, create a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; prohibit template substitution and decorative effects without a purpose.
+description: Manually invoke this director to create a product-specific promotional video, transform ordinary footage into an artwork with a custom algorithm, create a science or educational explainer, direct voiced character comedy, explain a technical mechanism, demonstrate real interactions, design voiceover, captions and sound, create a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; prohibit template substitution and decorative effects without a purpose.
 disable-model-invocation: true
 ---
 
@@ -21,6 +21,7 @@ Accept natural language after the skill name. The user can provide a product or 
 - For video 配音, 旁白, sound design or soundtrack work, select `motion-sound-design`. Use `score-existing` with inspected picture when the task changes only sound; during new-film production, compose audio and visual methods through their shared event clock. GIF delivery remains silent; retain an audio-capable film for listening.
 - For 科普、解说 or educational video work, read [the narrated-explanation method](references/explainer-production.md). Map claims to inspected evidence and visible mechanisms, choose a topic-specific visual treatment, then align the chosen voice, display copy and full caption track.
 - For an explicitly requested making-of passage, 制作过程入片, 制作花絮 or 从灰模到成品, select `process-to-film` and follow its stage-capture, camera and final-reveal method. Available source files alone do not request this passage.
+- For 可爱卡通对话, 好听配声, 反转短剧 or voiced character comedy, compose `elastic-character-performance` with `motion-sound-design`. Derive both `character-dialogue` and `dialogue-voice` goals; inspect a character plan and production timeline, audition the hardest exchange, then share selected-take timing across acting, mouth activity, reactions and captions.
 - A direct child invocation can pin a technique. Adapt the story and composition to the product and explain any missing input that prevents its use.
 
 Read [references/catalog.json](references/catalog.json). Run `node scripts/list-skills.mjs` from this package for availability. Installing only this entry point includes an offline technique resource library; its children are not registered as additional global skills. Load the returned `path` for each selected technique, then only its relevant linked references. Resolve helper and asset paths relative to `package_root`. Do not assume that a child is a sibling or that its instruction file is named `SKILL.md`.
@@ -83,6 +84,8 @@ Within this director, when the user says “做一个 fable 宣传片风格的�
 For the optional routing helper, pass the exact request in `prompt`, a style alias in `style`, or `fable-promo` in `requested_skills`. A product merely named Fable does not request this style. Respect explicit exclusions; delivery-only requests continue to bypass production.
 
 ## Direct virtual characters
+
+For a voiced comic scene, read the character package's dialogue-comedy reference and the audio package's character-dialogue reference. Transfer an inspected reference's expectation and response pattern while inventing the cast and situation. Keep visual observations, timing measurements and heard performance separate. Static reference avatars do not establish articulated acting; select and verify the degree of character performance the current brief needs. Use `character-dialogue` together with `dialogue-voice`, and keep both visual and audio prerequisites explicit.
 
 For 虚拟角色、角色替换、同一角色换场景做不同事情, avatar acting or performance transfer, select `elastic-character-performance`. Its character-direction, action-grammar and performance-review references cover articulated, rigid, drawn and nonhuman actors; elasticity remains optional. Lock the identity specification, inspect the scene's supports and interaction geometry, then turn the requested verb into timed contacts and a changed world state. Keep the camera, retained prop paths and contact landmarks when transferring an existing performance, and re-solve reach for the new proportions.
 

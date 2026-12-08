@@ -1,6 +1,6 @@
 ---
 name: elastic-character-performance
-description: Direct a consistent virtual character performing a new task in a new scene, or transfer an inspected performance to a different character. Use for character animation, avatars, mascots, human or nonhuman actors, prop interaction and expressive elastic acting. Lock identity, solve reach and moving-support contacts, preserve object ownership, and review rendered motion. Design the cast, action and scene for the brief; elasticity is optional.
+description: Direct a consistent virtual character performing a new task in a new scene, or transfer an inspected performance to a different character. Use for character animation, voiced conversations, comic reactions, avatars, mascots, human or nonhuman actors, prop interaction and expressive elastic acting. Lock identity, solve reach and moving-support contacts, preserve object ownership, and review rendered motion. Design the cast, action and scene for the brief; elasticity is optional.
 ---
 
 # Character Performance
@@ -12,6 +12,10 @@ Direct a recognizable actor through an observable action and changed world state
 Before choosing an implementation, identify the visible qualities required by the brief and inspected references: character design, spatial integration, material treatment, body performance and framing. Preserve that level of finish while inventing the content. A route is suitable only after its actual rendered images support those qualities; convenient drawing primitives or an available contact solver do not justify lowering the target.
 
 Render representative intention, difficult-contact and result poses with the intended character and environment, then a short passage of the hardest action. Review the whole image at delivery size before contact crops. Rework weak design, composition or acting before extending the film. These are internal production decisions, not an extra user-approval ceremony.
+
+## Direct a voiced exchange
+
+For cute cartoon conversations, character comedy or a spoken reversal, read [dialogue comedy](references/dialogue-comedy.md) and compose with `motion-sound-design`. Establish opposing intentions, audition the hardest exchange, then let the chosen takes drive mouth activity, listener reactions and captions on one clock. Distinguish amplitude-driven speech activity from phoneme-aligned articulation. Preserve the listener's changed state and deliberate silence; a bouncing portrait alone does not demonstrate body performance.
 
 ## Build a transferable performance
 

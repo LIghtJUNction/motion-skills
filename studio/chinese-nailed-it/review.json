@@ -1,0 +1,19 @@
+{
+  "status": "review_copy",
+  "title": "中文？拿捏！",
+  "video": {"duration": 32.6, "width": 1080, "height": 1440, "fps": 30, "frames": 978, "codec": "h264", "pixel_format": "yuv420p"},
+  "audio": {"codec": "aac", "sample_rate": 48000, "channels": 2, "integrated_lufs": -16.03, "true_peak_dbtp": -1.88, "dialogue_takes": 11, "voice_cloning": false, "reference_audio_reused": false},
+  "captions": {"language": "zh-CN", "segments": 21, "visible": true, "selectable_track": true},
+  "visual_review": {
+    "status": "passed_for_sampled_visual_scope",
+    "evidence": "Actual encoded frame samples and original rendered contact sheets.",
+    "independent_review": true,
+    "sampled_intervals_seconds": [[0, 5.75], [6, 17], [17.5, 23.25], [25.5, 32.25]],
+    "sample_spacing_seconds": [0.25, 0.5],
+    "checks": ["character identity", "Chinese glyph rendering", "caption readability", "visible story progression", "listener reactions", "closing caption background"]
+  },
+  "real_time_playback": "not_performed",
+  "listening_review": "not_performed",
+  "mouth_method": "Measured amplitude envelope; not phoneme alignment",
+  "publication": "Source example only; media delivered privately for user review"
+}

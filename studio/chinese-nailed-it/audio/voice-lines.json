@@ -1,0 +1,18 @@
+{
+  "title": "中文？拿捏！",
+  "provider": "Microsoft Edge Read Aloud neural service presets",
+  "voice_identity": "stock_synthetic_voices_not_cloned",
+  "lines": [
+    {"id":"01","speaker":"A","voice":"zh-CN-XiaoyiNeural","text":"中文？我已经拿捏了。","rate":"+3%","pitch":"+3Hz","intent":"bright confidence, small upward question then proud statement"},
+    {"id":"02","speaker":"B","voice":"zh-CN-XiaoxiaoNeural","text":"好呀。那跟我读。","rate":"-2%","pitch":"+0Hz","intent":"gentle invitation, sly patience"},
+    {"id":"03","speaker":"B","voice":"zh-CN-XiaoxiaoNeural","text":"四是四，十是十。","rate":"-5%","pitch":"+0Hz","intent":"clear easy demonstration"},
+    {"id":"04","speaker":"A","voice":"zh-CN-XiaoyiNeural","text":"四是四，十是十。就这？","rate":"+8%","pitch":"+3Hz","intent":"confident repetition, teasing challenge at the end"},
+    {"id":"05","speaker":"B","voice":"zh-CN-XiaoxiaoNeural","text":"十四是十四，四十是四十。四十四只石狮子，吃了四十四颗涩柿子。","rate":"+18%","pitch":"+0Hz","intent":"sudden fast escalation but articulate consonants"},
+    {"id":"06","speaker":"A","voice":"zh-CN-XiaoyiNeural","text":"十四……四十……狮子吃柿子？","rate":"-10%","pitch":"+2Hz","intent":"hesitant reconstruction, puzzled question"},
+    {"id":"07","speaker":"A","voice":"zh-CN-XiaoyiNeural","text":"等一下，我舌头打结了！","rate":"+10%","pitch":"+4Hz","intent":"surprised stop, comic exasperation"},
+    {"id":"08","speaker":"B","voice":"zh-CN-XiaoxiaoNeural","text":"那你先当个表情包吧。","rate":"-2%","pitch":"+0Hz","intent":"warm teasing, understated punchline setup"},
+    {"id":"09","speaker":"A","voice":"zh-CN-XiaoyiNeural","text":"这个我会！","rate":"+8%","pitch":"+3Hz","intent":"quick delighted recovery"},
+    {"id":"10","speaker":"A","voice":"zh-CN-XiaoyiNeural","text":"啊？","rate":"-3%","pitch":"+5Hz","intent":"single surprised rising reaction"},
+    {"id":"11","speaker":"B","voice":"zh-CN-XiaoxiaoNeural","text":"满分。","rate":"-5%","pitch":"+0Hz","intent":"soft dry final judgement"}
+  ]
+}
