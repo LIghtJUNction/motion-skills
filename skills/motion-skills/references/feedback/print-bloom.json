@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "print-bloom-2026-12-09",
+  "classification": "negative-example",
+  "status": "rejected",
+  "recommendation_eligible": false,
+  "feedback_date": "2026-12-09",
+  "timezone": "Asia/Taipei",
+  "owner_feedback": {
+    "quote": "好丑，背景不要固定，然后你这也不是fable风格，有点怪。不是很酷",
+    "scope": "The delivered print-bloom film; the preview is a derivative of that rejected film, not a separate owner rating.",
+    "numeric_rating": null,
+    "requested_action": "Rework the appearance, change the backgrounds and fulfill the requested Fable direction.",
+    "source": "Current conversation: owner reply following the delivered print-bloom film and preview."
+  },
+  "source_version": {
+    "repository": "https://github.com/LIghtJUNction/motion-skills",
+    "branch": "main",
+    "commit": "2c109333908f4f12869217e85743875c7a5c4c7c",
+    "directory": "studio/print-bloom"
+  },
+  "artifacts": [
+    {
+      "role": "rejected-film",
+      "name": "print-bloom.mp4",
+      "bytes": 14901433,
+      "sha256": "a214a5e639b123618f45473b8ebf85069b8d0008373520bbc564850792f5c4f5",
+      "duration_seconds": 42,
+      "width": 1080,
+      "height": 1440,
+      "fps": 60,
+      "delivery": "conversation"
+    },
+    {
+      "role": "derived-preview-of-rejected-film",
+      "name": "print-bloom-preview.gif",
+      "bytes": 1914154,
+      "sha256": "a832cd07a09557aebb522bf9c461d9dc843924351f5eda0170861e921536b2a5",
+      "duration_seconds": 6,
+      "source_start_seconds": 2.5,
+      "width": 360,
+      "height": 480,
+      "fps": 12,
+      "delivery": "conversation",
+      "owner_feedback_scope": "Derivative of the rejected film; not independently rated."
+    }
+  ],
+  "analysis_attribution": "The implementation findings and corrections below are assistant analysis. The owner's exact wording is preserved separately; no numeric rating or universal technique ban is inferred.",
+  "review_scope": {
+    "reviewer": "Assistant",
+    "completed": [
+      "Renderer inspection",
+      "Selected encoded-frame contact-sheet inspection",
+      "Artifact SHA-256 verification"
+    ],
+    "not_performed": [
+      "Complete normal-speed playback",
+      "Complete listening review"
+    ]
+  },
+  "findings": [
+    {
+      "id": "persistent-visual-world",
+      "evidence": "studio/print-bloom/scene.mjs calls background(ctx,t) before every section. That function preserves the same blue gradient palette throughout; its slight animated shifts do not change the environment. The selected encoded-frame contact sheet confirms the persistent blue field behind code, formulas, architecture examples and the ending.",
+      "correction": "For the requested changing worlds, author environment and subject together. Establish visible changes in their material, depth, scale, viewpoint or negative-space relationship while preserving the chosen cut landmarks."
+    },
+    {
+      "id": "repeated-decorative-folds",
+      "evidence": "The renderer calls swarm(ctx,...) in the intro, high-level syntax, circle, assembly and WAT sections. The contact sheet shows the same folded fan and tether vocabulary recurring behind distinct code and formulas.",
+      "correction": "Use a fold where it constructs the current subject or develops a meaningful relation. Recompose other worlds around their own actions instead of retaining the same ornamental layer throughout."
+    },
+    {
+      "id": "text-changes-within-one-staging-system",
+      "evidence": "polyglot() cycles layout = index % 4 while retaining the shared background and swarm; architecture() cycles three layouts under the same background. This source structure and the reviewed frames establish recurring staging, not a complete playback judgment.",
+      "correction": "Route the explicit Fable correction to fable-promo. Rebuild contrasting original visual worlds with a trackable invariant, then inspect actual cut pairs and normal-speed progression before judging the replacement."
+    }
+  ],
+  "disposition": [
+    "The explicit owner rejection supersedes the earlier assistant frame findings as evidence of creative acceptance.",
+    "Keep the unchanged full film and its derivative preview out of positive recommendations and promotional placements; retain the source only as a clearly labeled negative example and reproducibility record.",
+    "No public media release is recorded for this version. Its private delivery does not authorize publication.",
+    "The folding helper's geometry checks and exact-output code checks retain only their own verified scopes; they do not establish owner approval of this film or its Fable interpretation.",
+    "Do not infer a universal ban on blue, two-dimensional rendering, stable viewpoints, folds or mathematical typography from this local feedback.",
+    "A replacement requires new rendered evidence and separate playback and listening findings; this rejection record does not approve a new version."
+  ]
+}

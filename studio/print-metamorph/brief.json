@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "id": "print-metamorph",
+  "title": "PRINT / metamorph",
+  "date": "2026-12-09",
+  "timezone": "Asia/Taipei",
+  "status": "production-source; owner acceptance not claimed",
+  "duration_seconds": 36,
+  "delivery": {
+    "width": 1080,
+    "height": 1440,
+    "fps": 60,
+    "frame_count": 2160
+  },
+  "runtime_role": "Documentation snapshot. scene.mjs exports the actual shot boundaries; the renderer does not read this brief.",
+  "revision_basis": {
+    "previous_film": "print-bloom.mp4",
+    "previous_sha256": "a214a5e639b123618f45473b8ebf85069b8d0008373520bbc564850792f5c4f5",
+    "owner_quote": "好丑，背景不要固定，然后你这也不是fable风格，有点怪。不是很酷",
+    "record": "../../skills/motion-skills/references/feedback/print-bloom.json",
+    "response": "Replace the persistent blue environment and recurring decorative swarm with distinct subject/environment constructions under the requested Fable direction.",
+    "acceptance": "The changed construction is documented here; improvement and owner acceptance are not established by this source brief."
+  },
+  "visual_direction": {
+    "invariant": "The visible contour, characters and common output of print.",
+    "continuity": "Author material, figure-ground and scale changes around the repeated word; inspect actual cut registration separately.",
+    "background_role": "Paper, reflective studio ground, printed fields, mathematical space, folded surface, raster and memory enclosure belong to their local actions.",
+    "reference_scope": "The earlier fold influence is confined to a constructed syntax sheet and its reprise; no shared decorative swarm spans the film."
+  },
+  "content": {
+    "high_level_forms": 28,
+    "assembly_environments": [
+      "Linux x86-64",
+      "Linux i386",
+      "Linux AArch64",
+      "Linux ARMv7",
+      "Linux RISC-V",
+      "MIPS SPIM simulator"
+    ],
+    "webassembly": "One WAT module with explicit env.print(ptr, len) host import.",
+    "byte_contract": {
+      "encoding": "UTF-8",
+      "text": "print\n",
+      "hex": "70 72 69 6e 74 0a",
+      "newline_scope": "POSIX/Linux LF"
+    },
+    "catalog": "catalog.json",
+    "verification": "code-verification.json",
+    "verification_scope": "Inherited exact-output evidence: 8 executed examples, 1 assembly/link-only example; remaining entries are source/documentation-reviewed. This remake does not imply 35 new executions."
+  },
+  "native_3d": {
+    "builder": "three-d/build_typography.py",
+    "engine": "Blender 4.3.2 / EEVEE",
+    "world_arguments": {
+      "chrome": "chrome",
+      "lacquer": "orange"
+    },
+    "sequence_count": 2,
+    "per_sequence": {
+      "width": 720,
+      "height": 960,
+      "fps": 24,
+      "frame_count": 48,
+      "duration_seconds": 2,
+      "frame_range": [
+        0,
+        47
+      ]
+    },
+    "cache_environment": "PRINT_3D_CACHE",
+    "cache_default": "cache relative to scene.mjs",
+    "cache_paths": [
+      "chrome/frame_%04d.png",
+      "lacquer/frame_%04d.png"
+    ],
+    "sampling": "Main 3D passages use floor(local_seconds * 24), clamped to 0..47. Frames are enlarged to 1080x1440 and repeated in the 60 fps composite; no optical-flow interpolation or native 60 fps claim.",
+    "reprise_sampling": "Reprise source time advances at half the local shot-time rate."
+  },
+  "audio": {
+    "source": "audio/compose.py",
+    "output": "print-metamorph-score.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "sample_format": "24-bit PCM WAV",
+    "construction": "Original deterministic procedural score using NumPy, SciPy and FFmpeg; no sampled or downloaded audio.",
+    "clock_scope": "WORLD_CUES and REPRISE_CUTS are explicit in the score source. Compare their current values with scene.mjs when editing; this brief does not drive either source.",
+    "review_scope": "Signal metrics do not establish listening quality or audiovisual synchronisation."
+  },
+  "shots": [
+    {
+      "id": "pressure",
+      "start_seconds": 0,
+      "end_seconds": 2.6,
+      "purpose": "Compressed type opens on a near-black field.",
+      "construction": "Sliced two-dimensional letter mask; vertical release and horizontal offsets."
+    },
+    {
+      "id": "ink",
+      "start_seconds": 2.6,
+      "end_seconds": 4.5,
+      "purpose": "Four language expressions on moving paper stock.",
+      "construction": "Ivory paper texture, black print impression, coral sweep and a lower fold."
+    },
+    {
+      "id": "chrome",
+      "start_seconds": 4.5,
+      "end_seconds": 6.5,
+      "purpose": "Extruded print resolves from a close angled view.",
+      "construction": "Native Blender chrome, ivory ground, moving reflection and perspective camera pull."
+    },
+    {
+      "id": "lime",
+      "start_seconds": 6.5,
+      "end_seconds": 8,
+      "purpose": "Six language expressions cross a deforming printed field.",
+      "construction": "Lime ground, sliced black letters and a moving dark syntax band."
+    },
+    {
+      "id": "euler",
+      "start_seconds": 8,
+      "end_seconds": 9.8,
+      "purpose": "A rotating point connects the unit circle to Euler's identity.",
+      "construction": "Near-black field, lime arc, radius and projections; exact formula SVG paths."
+    },
+    {
+      "id": "coral",
+      "start_seconds": 9.8,
+      "end_seconds": 11.4,
+      "purpose": "Eight language expressions cross cropped print forms.",
+      "construction": "Coral and black divided fields with angled ivory syntax strips."
+    },
+    {
+      "id": "lacquer",
+      "start_seconds": 11.4,
+      "end_seconds": 13.4,
+      "purpose": "Glossy orange letters resolve into print.",
+      "construction": "Native Blender lacquer, graphite ground, staggered rotations and perspective camera pull."
+    },
+    {
+      "id": "fold",
+      "start_seconds": 13.4,
+      "end_seconds": 15,
+      "purpose": "Printed syntax opens across one folded sheet.",
+      "construction": "Projected textured paper facets on a short cobalt passage."
+    },
+    {
+      "id": "raster",
+      "start_seconds": 15,
+      "end_seconds": 17,
+      "purpose": "Ten language expressions become raster construction.",
+      "construction": "Black and lilac split field, pixel/glyph word mask and a scan line."
+    },
+    {
+      "id": "bezier",
+      "start_seconds": 17,
+      "end_seconds": 19,
+      "purpose": "The five letters follow a computed cubic curve.",
+      "construction": "Ivory paper, lilac curve, brief control polygon and matching Bernstein formula."
+    },
+    {
+      "id": "x86-64",
+      "start_seconds": 19,
+      "end_seconds": 19.9,
+      "purpose": "Linux x86-64 write via syscall.",
+      "construction": "Black and ivory horizontal split; large syscall and supporting register setup."
+    },
+    {
+      "id": "x86-32",
+      "start_seconds": 19.9,
+      "end_seconds": 20.8,
+      "purpose": "Linux i386 write via int 0x80.",
+      "construction": "Coral stage and dark lower band; cropped 0x80."
+    },
+    {
+      "id": "aarch64",
+      "start_seconds": 20.8,
+      "end_seconds": 21.7,
+      "purpose": "Linux AArch64 write via svc #0.",
+      "construction": "Orange field, large svc / #0 and a vertical register strip."
+    },
+    {
+      "id": "armv7",
+      "start_seconds": 21.7,
+      "end_seconds": 22.6,
+      "purpose": "Linux ARMv7 write via svc #0.",
+      "construction": "Near-black and lime diagonal split; vertical operation and register rows."
+    },
+    {
+      "id": "riscv",
+      "start_seconds": 22.6,
+      "end_seconds": 23.5,
+      "purpose": "Linux RISC-V write via ecall.",
+      "construction": "Ivory field, blue sliced mnemonic and upper/lower register setup."
+    },
+    {
+      "id": "mips-spim",
+      "start_seconds": 23.5,
+      "end_seconds": 24.4,
+      "purpose": "SPIM simulator string output via syscall.",
+      "construction": "Near-black field, lilac register endpoints and a connecting path."
+    },
+    {
+      "id": "wat",
+      "start_seconds": 24.4,
+      "end_seconds": 28.4,
+      "purpose": "Module and host import become arguments, bytes and output.",
+      "construction": "Ivory parentheses, lilac memory cells, then a dark call/output stage."
+    },
+    {
+      "id": "reprises",
+      "start_seconds": 28.4,
+      "end_seconds": 32.2,
+      "purpose": "Revisit established worlds with unequal cut lengths.",
+      "construction": "Eight reused constructions; native 3D portions advance at half local-time rate."
+    },
+    {
+      "id": "output",
+      "start_seconds": 32.2,
+      "end_seconds": 36,
+      "purpose": "Letters and the byte string settle into print.",
+      "construction": "Warm ivory paper; final line MANY FORMS. ONE OUTPUT."
+    }
+  ],
+  "reprises": [
+    {
+      "world": "ink",
+      "start_seconds": 28.4,
+      "end_seconds": 29.08,
+      "source_start_seconds": 0.65,
+      "source_time_scale": 0.5
+    },
+    {
+      "world": "chrome",
+      "start_seconds": 29.08,
+      "end_seconds": 29.62,
+      "source_start_seconds": 1.2,
+      "source_time_scale": 0.5
+    },
+    {
+      "world": "lime",
+      "start_seconds": 29.62,
+      "end_seconds": 30.08,
+      "source_start_seconds": 0.42,
+      "source_time_scale": 0.5
+    },
+    {
+      "world": "lacquer",
+      "start_seconds": 30.08,
+      "end_seconds": 30.48,
+      "source_start_seconds": 1.5,
+      "source_time_scale": 0.5
+    },
+    {
+      "world": "raster",
+      "start_seconds": 30.48,
+      "end_seconds": 30.82,
+      "source_start_seconds": 1.1,
+      "source_time_scale": 0.5
+    },
+    {
+      "world": "fold",
+      "start_seconds": 30.82,
+      "end_seconds": 31.12,
+      "source_start_seconds": 1.18,
+      "source_time_scale": 0.5
+    },
+    {
+      "world": "coral",
+      "start_seconds": 31.12,
+      "end_seconds": 31.4,
+      "source_start_seconds": 0.82,
+      "source_time_scale": 0.5
+    },
+    {
+      "world": "pressure",
+      "start_seconds": 31.4,
+      "end_seconds": 32.2,
+      "source_start_seconds": 1.9,
+      "source_time_scale": 0.5
+    }
+  ],
+  "review_scope": {
+    "source_inspection": "documented",
+    "owner_acceptance": "not_claimed",
+    "complete_normal_speed_playback": "not_performed",
+    "complete_listening": "not_performed",
+    "final_artifact_binding": "Record the encoded file hash and actual review separately."
+  },
+  "storage": "Commit text source and SVG paths only. Keep PNG sequences, WAV, MP4, GIF, .blend, compiled WASM and other generated binaries under ignored dist/."
+}

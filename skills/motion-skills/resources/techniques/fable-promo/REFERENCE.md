@@ -29,6 +29,8 @@ For a mathematical or scientific spectacle, follow [mathematical spectacle](../.
 
 Read [rhythm and continuity](references/rhythm-and-continuity.md). Author an explicit shot plan in seconds with a purpose, focal invariant, media treatment, cut condition, internal motion and readable hold for every shot.
 
+Plan the environment with the subject using [whole-world composition](references/rhythm-and-continuity.md#compose-the-whole-visual-world). If the brief asks for changing backgrounds, show distinct spatial or material relationships across the worlds; a shifting tint behind repeated foreground layouts is insufficient. A stable viewpoint remains available when it serves registration.
+
 - Begin with enough time to recognize the invariant. Tighten shot lengths through a bridge into a shorter, varied middle. Release into a substantially longer final resolution.
 - Use hard match cuts for most changes of visual world. Check the paired frames and their surrounding motion: preserve focal attention, direction and perceived momentum where continuity is intended. Solve registration and unplanned motion resets instead of hiding them under a long dissolve.
 - Prefer a mostly stable viewpoint with local motion. Use camera travel only when it communicates product structure and returns to the intended cut landmarks.
@@ -48,7 +50,7 @@ The neutral [registration study](assets/templates/reference.svg) explains corres
 ## Review, export and deliver
 
 1. Compare the full preview with the requested rhythm: recognition, acceleration, short discoveries and release must be perceptible at playback speed. Exact duration and shot count follow the current message.
-2. Inspect the last frame before and first frame after every hard cut. Check silhouette registration, focal identity, material contrast and continuity of the idea. Inspect consecutive frames through local movement as well as static poses.
+2. Inspect the last frame before and first frame after every hard cut. Check silhouette registration, focal identity, material contrast and continuity of the idea. Inspect consecutive frames through local movement as well as static poses. For a brief that requests changing backgrounds, compare a film strip as well: the environment and subject must establish the promised world changes without language labels explaining them.
 3. Compare subject, narrative, spatial design, copy and sound against references and accessible prior films. Reusing the requested rhythm is allowed; reusing their content sequence with new labels fails. Revise failed scenes before export.
 4. Inspect the final sharp text at the intended viewing size. For reduced motion, preserve material changes and longer held poses, slow the dense passage and remove fast camera or high-luminance changes. Treat this as an explicit adaptation of the energetic style.
 5. Export and inspect the actual video, audio, duration, dimensions, frame rate and codec. Keep rendered media and private analysis outside Git; preserve editable scene source with the project. Report the file, selected skills and checks actually performed. Use the delivery workflow only for an authorized publication request.

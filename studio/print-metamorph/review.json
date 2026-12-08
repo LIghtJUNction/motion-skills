@@ -1,0 +1,87 @@
+{
+  "review_date": "2026-12-09",
+  "timezone": "Asia/Taipei",
+  "status": "private-review-delivery",
+  "owner_acceptance": "not_claimed",
+  "artifact": {
+    "artifact": "print-metamorph.mp4",
+    "sha256": "c7db115f7a1ed64abd2a19e83b632c5641b7e6736e585d701275d5de0267c6cd",
+    "bytes": 6987650,
+    "duration": 36.0,
+    "width": 1080,
+    "height": 1440,
+    "fps": "60/1",
+    "frames": "2160"
+  },
+  "preview": {
+    "file": "print-metamorph-preview.gif",
+    "sha256": "47210f19db08dacee6e32276c2c4bbcb36188a31cc03faa7c345f90926d41ca0",
+    "bytes": 1408993,
+    "source_start_seconds": 9.8,
+    "source_duration_seconds": 7.2,
+    "width": 360,
+    "height": 480,
+    "fps": 12
+  },
+  "encoded_frame_review": {
+    "scope": "114 encoded frames extracted across all 35 language/architecture/module states, representative worlds, final resolution, and paired cut frames. Contact sheets and selected enlarged frames inspected; this is not full normal-speed playback.",
+    "changes_verified": [
+      "Ivory paper, reflective chrome, lime, coral, dark lacquer, folded blue sheet, raster, mathematical curves and memory have distinct constructions.",
+      "Both native 3D worlds contain macro-to-full perspective motion, letter rotations, extrusion and reflection changes.",
+      "All 28 high-level featured expressions, six assembly environments and WAT appear.",
+      "0x80 is legible across the split background; assembly platforms distinguish Linux from SPIM.",
+      "WAT preserves env.print import and shows pointer 0, length 6 and the six LF-terminated bytes.",
+      "WAT and final print assembly use measured glyph advances and a shared baseline.",
+      "The final word is fully assembled before 34.4 seconds and held through the ending."
+    ],
+    "blocking_findings_in_sampled_frames": []
+  },
+  "complete_normal_speed_playback": {
+    "status": "not_performed",
+    "reason": "No video perception capability was available in this execution context."
+  },
+  "complete_audio_listening": {
+    "status": "not_performed",
+    "reason": "No audio perception capability was available; signal metrics were measured separately."
+  },
+  "encoded_audio": {
+    "codec": "AAC",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -15.6,
+    "true_peak_dbtp": -1.87,
+    "loudness_range_lu": 3.1
+  },
+  "timing": {
+    "duration_seconds": 36,
+    "frames": 2160,
+    "container_fps": 60,
+    "native_3d_fps": 24,
+    "native_3d_resolution": [
+      720,
+      960
+    ],
+    "native_3d_frames_per_world": 48,
+    "native_compositing": "Repeated frames, no optical-flow interpolation.",
+    "score_anchor_review": "World cues, WAT phases and eight reprise accents compared with actual scene times; aligned after correction."
+  },
+  "code_verification": {
+    "scope": "Inherited checks of unchanged source examples, not a claim of 35 new executions.",
+    "exact_output_executions": 8,
+    "assembly_link_only": 1,
+    "record": "code-verification.json",
+    "catalog_unchanged_from": "../print-bloom/catalog.json"
+  },
+  "publication": {
+    "public_media_release": false,
+    "repository": "Text source and exact SVG paths only."
+  },
+  "prior_rejection": "../../skills/motion-skills/references/feedback/print-bloom.json",
+  "independent_sampled_review": {
+    "artifact_hash_verified": true,
+    "checks": "Language coverage, paired cuts, worlds and exact final frame 2159.",
+    "blocking_findings": [],
+    "normal_speed_playback": false,
+    "audio_listening": false
+  }
+}

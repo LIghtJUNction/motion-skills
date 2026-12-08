@@ -1,0 +1,1049 @@
+{
+  "schema_version": 1,
+  "title": "PRINT — one output, many representations",
+  "subject": "print",
+  "reference_date": "2026-12-09",
+  "semantic_contract": {
+    "text": "print",
+    "trailing_newline": true,
+    "utf8_hex": "70 72 69 6e 74 0a",
+    "platform_note": "CLI examples use Linux where line endings matter. PowerShell is a pipeline API before host rendering."
+  },
+  "display_contract": {
+    "hero": "A short recognizable excerpt, not necessarily a complete program.",
+    "supporting": "Companion lines to keep fragments meaningful.",
+    "code": "Complete source for the specified runtime; a WAT host import is an explicit external requirement.",
+    "assembly_label": "Always retain ISA and OS or simulator label. Do not present syscall, svc, or ecall alone as a print operation.",
+    "math": "Math identities are visual bridges, not claims that all programming languages compile through those equations."
+  },
+  "entries": [
+    {
+      "id": "python",
+      "label": "PYTHON",
+      "language": "PYTHON",
+      "platform": "Python 3 / Linux CLI",
+      "family": "high-level",
+      "hero": "print(\"print\")",
+      "supporting": [
+        "print(\"print\")"
+      ],
+      "code": "print(\"print\")\n",
+      "classification": "complete",
+      "display_classification": "complete",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://docs.python.org/3/library/functions.html#print"
+      ],
+      "verification": {
+        "status": "executed-exact-output",
+        "executed": true,
+        "exit_code": 0,
+        "stdout_hex": "70 72 69 6e 74 0a"
+      }
+    },
+    {
+      "id": "javascript",
+      "label": "JAVASCRIPT",
+      "language": "JAVASCRIPT",
+      "platform": "Node.js / Linux",
+      "family": "high-level",
+      "hero": "console.log(\"print\");",
+      "supporting": [
+        "console.log(\"print\");"
+      ],
+      "code": "console.log(\"print\");\n",
+      "classification": "complete",
+      "display_classification": "complete",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://nodejs.org/api/console.html#consolelogdata-args"
+      ],
+      "verification": {
+        "status": "executed-exact-output",
+        "executed": true,
+        "exit_code": 0,
+        "stdout_hex": "70 72 69 6e 74 0a"
+      }
+    },
+    {
+      "id": "typescript",
+      "label": "TYPESCRIPT",
+      "language": "TYPESCRIPT",
+      "platform": "TypeScript / Node.js / Linux",
+      "family": "high-level",
+      "hero": "console.log(\"print\");",
+      "supporting": [
+        "console.log(\"print\");"
+      ],
+      "code": "console.log(\"print\");\n",
+      "classification": "complete",
+      "display_classification": "complete",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "JavaScript syntax is also valid TypeScript; this example deliberately uses their common syntax. Compile with console types available.",
+      "source_urls": [
+        "https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "rust",
+      "label": "RUST",
+      "language": "RUST",
+      "platform": "Rust std / Linux",
+      "family": "high-level",
+      "hero": "println!(\"print\");",
+      "supporting": [
+        "fn main() {",
+        "    println!(\"print\");",
+        "}"
+      ],
+      "code": "fn main() {\n    println!(\"print\");\n}\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://doc.rust-lang.org/std/macro.println.html"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "go",
+      "label": "GO",
+      "language": "GO",
+      "platform": "Go / Linux",
+      "family": "high-level",
+      "hero": "fmt.Println(\"print\")",
+      "supporting": [
+        "package main",
+        "import \"fmt\"",
+        "func main() {",
+        "    fmt.Println(\"print\")",
+        "}"
+      ],
+      "code": "package main\nimport \"fmt\"\nfunc main() {\n    fmt.Println(\"print\")\n}\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://pkg.go.dev/fmt#Println"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "language": "C",
+      "platform": "C99 or newer / Linux libc",
+      "family": "high-level",
+      "hero": "printf(\"print\\n\");",
+      "supporting": [
+        "#include <stdio.h>",
+        "int main(void) {",
+        "    printf(\"print\\n\");",
+        "    return 0;",
+        "}"
+      ],
+      "code": "#include <stdio.h>\nint main(void) {\n    printf(\"print\\n\");\n    return 0;\n}\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf"
+      ],
+      "verification": {
+        "status": "executed-exact-output",
+        "executed": true,
+        "exit_code": 0,
+        "stdout_hex": "70 72 69 6e 74 0a"
+      }
+    },
+    {
+      "id": "cpp",
+      "label": "C++",
+      "language": "C++",
+      "platform": "ISO C++ / Linux",
+      "family": "high-level",
+      "hero": "std::cout << \"print\\n\";",
+      "supporting": [
+        "#include <iostream>",
+        "int main() {",
+        "    std::cout << \"print\\n\";",
+        "}"
+      ],
+      "code": "#include <iostream>\nint main() {\n    std::cout << \"print\\n\";\n}\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://eel.is/c++draft/iostream.objects.overview"
+      ],
+      "verification": {
+        "status": "executed-exact-output",
+        "executed": true,
+        "exit_code": 0,
+        "stdout_hex": "70 72 69 6e 74 0a"
+      }
+    },
+    {
+      "id": "java",
+      "label": "JAVA",
+      "language": "JAVA",
+      "platform": "JVM / Linux; Main.java",
+      "family": "high-level",
+      "hero": "System.out.println(\"print\");",
+      "supporting": [
+        "public class Main {",
+        "    public static void main(String[] args) {",
+        "        System.out.println(\"print\");",
+        "    }",
+        "}"
+      ],
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(\"print\");\n    }\n}\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/io/PrintStream.html#println(java.lang.String)"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "kotlin",
+      "label": "KOTLIN",
+      "language": "KOTLIN",
+      "platform": "Kotlin JVM / Linux",
+      "family": "high-level",
+      "hero": "println(\"print\")",
+      "supporting": [
+        "fun main() {",
+        "    println(\"print\")",
+        "}"
+      ],
+      "code": "fun main() {\n    println(\"print\")\n}\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.io/println.html"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "swift",
+      "label": "SWIFT",
+      "language": "SWIFT",
+      "platform": "Swift / Linux CLI",
+      "family": "high-level",
+      "hero": "print(\"print\")",
+      "supporting": [
+        "print(\"print\")"
+      ],
+      "code": "print(\"print\")\n",
+      "classification": "complete",
+      "display_classification": "complete",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour/"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "ruby",
+      "label": "RUBY",
+      "language": "RUBY",
+      "platform": "Ruby / Linux CLI",
+      "family": "high-level",
+      "hero": "puts \"print\"",
+      "supporting": [
+        "puts \"print\""
+      ],
+      "code": "puts \"print\"\n",
+      "classification": "complete",
+      "display_classification": "complete",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://docs.ruby-lang.org/en/master/Kernel.html#method-i-puts"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "php",
+      "label": "PHP",
+      "language": "PHP",
+      "platform": "PHP CLI / Linux",
+      "family": "high-level",
+      "hero": "echo \"print\\n\";",
+      "supporting": [
+        "<?php",
+        "echo \"print\\n\";"
+      ],
+      "code": "<?php\necho \"print\\n\";\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://www.php.net/manual/en/function.echo.php"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "lua",
+      "label": "LUA",
+      "language": "LUA",
+      "platform": "Lua 5.x / Linux CLI",
+      "family": "high-level",
+      "hero": "print(\"print\")",
+      "supporting": [
+        "print(\"print\")"
+      ],
+      "code": "print(\"print\")\n",
+      "classification": "complete",
+      "display_classification": "complete",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://www.lua.org/manual/5.4/manual.html#pdf-print"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "perl",
+      "label": "PERL",
+      "language": "PERL",
+      "platform": "Perl 5 / Linux CLI",
+      "family": "high-level",
+      "hero": "print \"print\\n\";",
+      "supporting": [
+        "print \"print\\n\";"
+      ],
+      "code": "print \"print\\n\";\n",
+      "classification": "complete",
+      "display_classification": "complete",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://perldoc.perl.org/functions/print"
+      ],
+      "verification": {
+        "status": "executed-exact-output",
+        "executed": true,
+        "exit_code": 0,
+        "stdout_hex": "70 72 69 6e 74 0a"
+      }
+    },
+    {
+      "id": "r",
+      "label": "R",
+      "language": "R",
+      "platform": "Rscript / Linux",
+      "family": "high-level",
+      "hero": "cat(\"print\\n\")",
+      "supporting": [
+        "cat(\"print\\n\")"
+      ],
+      "code": "cat(\"print\\n\")\n",
+      "classification": "complete",
+      "display_classification": "complete",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "cat emits the bare string; print(\"print\") would add display metadata such as [1] and quotes.",
+      "source_urls": [
+        "https://stat.ethz.ch/R-manual/R-devel/library/base/html/cat.html"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "julia",
+      "label": "JULIA",
+      "language": "JULIA",
+      "platform": "Julia / Linux",
+      "family": "high-level",
+      "hero": "println(\"print\")",
+      "supporting": [
+        "println(\"print\")"
+      ],
+      "code": "println(\"print\")\n",
+      "classification": "complete",
+      "display_classification": "complete",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://docs.julialang.org/en/v1/base/io-network/#Base.println"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "haskell",
+      "label": "HASKELL",
+      "language": "HASKELL",
+      "platform": "Haskell / GHC / Linux",
+      "family": "high-level",
+      "hero": "putStrLn \"print\"",
+      "supporting": [
+        "main :: IO ()",
+        "main = putStrLn \"print\""
+      ],
+      "code": "main :: IO ()\nmain = putStrLn \"print\"\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://hackage.haskell.org/package/base/docs/Prelude.html#v:putStrLn"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "ocaml",
+      "label": "OCAML",
+      "language": "OCAML",
+      "platform": "OCaml / Linux",
+      "family": "high-level",
+      "hero": "print_endline \"print\"",
+      "supporting": [
+        "print_endline \"print\""
+      ],
+      "code": "print_endline \"print\"\n",
+      "classification": "complete",
+      "display_classification": "complete",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://ocaml.org/manual/5.3/api/Stdlib.html#VALprint_endline"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "clojure",
+      "label": "CLOJURE",
+      "language": "CLOJURE",
+      "platform": "Clojure JVM / Linux",
+      "family": "high-level",
+      "hero": "(println \"print\")",
+      "supporting": [
+        "(println \"print\")"
+      ],
+      "code": "(println \"print\")\n",
+      "classification": "complete",
+      "display_classification": "complete",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://clojure.github.io/clojure/clojure.core-api.html#clojure.core/println"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "elixir",
+      "label": "ELIXIR",
+      "language": "ELIXIR",
+      "platform": "Elixir / Linux",
+      "family": "high-level",
+      "hero": "IO.puts(\"print\")",
+      "supporting": [
+        "IO.puts(\"print\")"
+      ],
+      "code": "IO.puts(\"print\")\n",
+      "classification": "complete",
+      "display_classification": "complete",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://hexdocs.pm/elixir/IO.html#puts/2"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "erlang",
+      "label": "ERLANG",
+      "language": "ERLANG",
+      "platform": "Erlang escript / Linux",
+      "family": "high-level",
+      "hero": "io:format(\"print~n\").",
+      "supporting": [
+        "#!/usr/bin/env escript",
+        "main(_) ->",
+        "    io:format(\"print~n\")."
+      ],
+      "code": "#!/usr/bin/env escript\nmain(_) ->\n    io:format(\"print~n\").\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://www.erlang.org/doc/apps/stdlib/io.html#format/1"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "dart",
+      "label": "DART",
+      "language": "DART",
+      "platform": "Dart VM / Linux CLI",
+      "family": "high-level",
+      "hero": "print(\"print\");",
+      "supporting": [
+        "void main() {",
+        "    print(\"print\");",
+        "}"
+      ],
+      "code": "void main() {\n    print(\"print\");\n}\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://api.dart.dev/dart-core/print.html"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "scala",
+      "label": "SCALA",
+      "language": "SCALA",
+      "platform": "Scala 2 / JVM / Linux",
+      "family": "high-level",
+      "hero": "println(\"print\")",
+      "supporting": [
+        "object Main extends App {",
+        "    println(\"print\")",
+        "}"
+      ],
+      "code": "object Main extends App {\n    println(\"print\")\n}\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://www.scala-lang.org/api/2.13.16/scala/Predef$.html"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "bash",
+      "label": "BASH",
+      "language": "BASH",
+      "platform": "Bash / Linux",
+      "family": "high-level",
+      "hero": "printf '%s\\n' print",
+      "supporting": [
+        "printf '%s\\n' print"
+      ],
+      "code": "printf '%s\\n' print\n",
+      "classification": "complete",
+      "display_classification": "complete",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://www.gnu.org/software/bash/manual/html_node/Bash-Builtins.html"
+      ],
+      "verification": {
+        "status": "executed-exact-output",
+        "executed": true,
+        "exit_code": 0,
+        "stdout_hex": "70 72 69 6e 74 0a"
+      }
+    },
+    {
+      "id": "powershell",
+      "label": "POWERSHELL",
+      "language": "POWERSHELL",
+      "platform": "PowerShell 7 / Linux CLI",
+      "family": "high-level",
+      "hero": "Write-Output \"print\"",
+      "supporting": [
+        "Write-Output \"print\""
+      ],
+      "code": "Write-Output \"print\"\n",
+      "classification": "complete",
+      "display_classification": "complete",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "Writes a string to the success pipeline; the terminal host renders the line. The LF byte expectation assumes Linux CLI rendering.",
+      "source_urls": [
+        "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/write-output"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "fortran",
+      "label": "FORTRAN",
+      "language": "FORTRAN",
+      "platform": "Fortran 90 or newer / Linux",
+      "family": "high-level",
+      "hero": "print '(A)', 'print'",
+      "supporting": [
+        "program main",
+        "    print '(A)', 'print'",
+        "end program main"
+      ],
+      "code": "program main\n    print '(A)', 'print'\nend program main\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "An explicit A format avoids the leading blank commonly introduced by list-directed PRINT *.",
+      "source_urls": [
+        "https://gcc.gnu.org/onlinedocs/gfortran/"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "fsharp",
+      "label": "F#",
+      "language": "F#",
+      "platform": "F# script / .NET / Linux",
+      "family": "high-level",
+      "hero": "printfn \"print\"",
+      "supporting": [
+        "printfn \"print\""
+      ],
+      "code": "printfn \"print\"\n",
+      "classification": "complete",
+      "display_classification": "complete",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://fsharp.github.io/fsharp-core-docs/reference/fsharp-core-extratopleveloperators.html#printfn"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "common-lisp",
+      "label": "COMMON LISP",
+      "language": "COMMON LISP",
+      "platform": "Common Lisp / Linux",
+      "family": "high-level",
+      "hero": "(write-line \"print\")",
+      "supporting": [
+        "(write-line \"print\")"
+      ],
+      "code": "(write-line \"print\")\n",
+      "classification": "complete",
+      "display_classification": "complete",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "",
+      "source_urls": [
+        "https://www.lispworks.com/documentation/HyperSpec/Body/f_wr_stg.htm"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "asm-x86-64",
+      "label": "x86-64",
+      "language": "x86-64",
+      "platform": "Linux x86-64 / GNU as Intel syntax",
+      "family": "assembly",
+      "hero": "syscall",
+      "supporting": [
+        "mov eax, 1",
+        "mov edi, 1",
+        "lea rsi, [rip + msg]",
+        "mov edx, 6",
+        "syscall"
+      ],
+      "code": ".intel_syntax noprefix\n.section .rodata\nmsg: .ascii \"print\\n\"\n.section .text\n.global _start\n_start:\n    mov eax, 1\n    mov edi, 1\n    lea rsi, [rip + msg]\n    mov edx, 6\n    syscall\n    mov eax, 60\n    xor edi, edi\n    syscall\n.section .note.GNU-stack,\"\",@progbits\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "Linux write(1, msg, 6); write number 1 in eax, arguments in rdi/rsi/rdx. The hero is only the final instruction of this setup.",
+      "source_urls": [
+        "https://man7.org/linux/man-pages/man2/syscall.2.html",
+        "https://github.com/torvalds/linux/blob/master/arch/x86/entry/syscalls/syscall_64.tbl"
+      ],
+      "verification": {
+        "status": "executed-exact-output",
+        "executed": true,
+        "exit_code": 0,
+        "stdout_hex": "70 72 69 6e 74 0a"
+      }
+    },
+    {
+      "id": "asm-x86-32",
+      "label": "x86-32",
+      "language": "x86-32",
+      "platform": "Linux i386 / GNU as Intel syntax / ELF32",
+      "family": "assembly",
+      "hero": "int 0x80",
+      "supporting": [
+        "mov eax, 4",
+        "mov ebx, 1",
+        "mov ecx, OFFSET FLAT:msg",
+        "mov edx, 6",
+        "int 0x80"
+      ],
+      "code": ".intel_syntax noprefix\n.section .rodata\nmsg: .ascii \"print\\n\"\n.section .text\n.global _start\n_start:\n    mov eax, 4\n    mov ebx, 1\n    mov ecx, OFFSET FLAT:msg\n    mov edx, 6\n    int 0x80\n    mov eax, 1\n    xor ebx, ebx\n    int 0x80\n.section .note.GNU-stack,\"\",@progbits\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "Assemble using as --32; link using ld -m elf_i386. Linux write number 4. This is i386, not x86-64 syscall numbering.",
+      "source_urls": [
+        "https://man7.org/linux/man-pages/man2/syscall.2.html",
+        "https://github.com/torvalds/linux/blob/master/arch/x86/entry/syscalls/syscall_32.tbl"
+      ],
+      "verification": {
+        "status": "assembled-or-compiled",
+        "executed": false
+      }
+    },
+    {
+      "id": "asm-aarch64",
+      "label": "AARCH64",
+      "language": "AARCH64",
+      "platform": "Linux AArch64 / GNU as",
+      "family": "assembly",
+      "hero": "svc #0",
+      "supporting": [
+        "mov x0, #1",
+        "adr x1, msg",
+        "mov x2, #6",
+        "mov x8, #64",
+        "svc #0"
+      ],
+      "code": ".section .rodata\nmsg: .ascii \"print\\n\"\n.section .text\n.global _start\n_start:\n    mov x0, #1\n    adr x1, msg\n    mov x2, #6\n    mov x8, #64\n    svc #0\n    mov x0, #0\n    mov x8, #93\n    svc #0\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "Linux write number 64, exit 93. ADR requires the tiny demonstration sections to stay within its +/-1 MiB range; ordinary default linking of this tiny source satisfies it.",
+      "source_urls": [
+        "https://man7.org/linux/man-pages/man2/syscall.2.html",
+        "https://github.com/torvalds/linux/blob/master/include/uapi/asm-generic/unistd.h"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "asm-armv7",
+      "label": "ARMv7",
+      "language": "ARMv7",
+      "platform": "Linux ARM EABI / GNU as / ARM state",
+      "family": "assembly",
+      "hero": "svc #0",
+      "supporting": [
+        "mov r0, #1",
+        "ldr r1, =msg",
+        "mov r2, #6",
+        "mov r7, #4",
+        "svc #0"
+      ],
+      "code": ".syntax unified\n.arm\n.section .rodata\nmsg: .ascii \"print\\n\"\n.section .text\n.global _start\n_start:\n    mov r0, #1\n    ldr r1, =msg\n    mov r2, #6\n    mov r7, #4\n    svc #0\n    mov r0, #0\n    mov r7, #1\n    svc #0\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "Linux ARM EABI: syscall number in r7; write=4, exit=1. SVC is the modern mnemonic for the SWI instruction shown in some ABI tables.",
+      "source_urls": [
+        "https://man7.org/linux/man-pages/man2/syscall.2.html",
+        "https://github.com/torvalds/linux/blob/master/arch/arm/tools/syscall.tbl"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "asm-riscv",
+      "label": "RISC-V",
+      "language": "RISC-V",
+      "platform": "Linux RV64 / GNU as",
+      "family": "assembly",
+      "hero": "ecall",
+      "supporting": [
+        "li a0, 1",
+        "la a1, msg",
+        "li a2, 6",
+        "li a7, 64",
+        "ecall"
+      ],
+      "code": ".option norelax\n.section .rodata\nmsg: .ascii \"print\\n\"\n.section .text\n.global _start\n_start:\n    li a0, 1\n    la a1, msg\n    li a2, 6\n    li a7, 64\n    ecall\n    li a0, 0\n    li a7, 93\n    ecall\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "Linux write=64, exit=93. .option norelax avoids linking the tiny bare-entry example to an uninitialized global pointer.",
+      "source_urls": [
+        "https://man7.org/linux/man-pages/man2/syscall.2.html",
+        "https://github.com/torvalds/linux/blob/master/include/uapi/asm-generic/unistd.h"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "asm-mips-spim",
+      "label": "MIPS / SPIM",
+      "language": "MIPS / SPIM",
+      "platform": "SPIM MIPS32 simulator services",
+      "family": "assembly",
+      "hero": "syscall",
+      "supporting": [
+        "li $v0, 4",
+        "la $a0, msg",
+        "syscall"
+      ],
+      "code": ".data\nmsg: .asciiz \"print\\n\"\n.text\n.globl main\nmain:\n    li $v0, 4\n    la $a0, msg\n    syscall\n    li $v0, 10\n    syscall\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "Show SPIM in the on-screen label. Service 4 prints a null-terminated string; service 10 exits. These service numbers are not Linux MIPS syscalls.",
+      "source_urls": [
+        "https://spimsimulator.sourceforge.net/",
+        "https://spimsimulator.sourceforge.net/HP_AppA.pdf"
+      ],
+      "verification": {
+        "status": "source-reviewed",
+        "executed": false
+      }
+    },
+    {
+      "id": "wasm-wat",
+      "label": "WASM / WAT",
+      "language": "WASM / WAT",
+      "platform": "WebAssembly text format / explicit host import",
+      "family": "webassembly",
+      "hero": "call $print",
+      "supporting": [
+        "(import \"env\" \"print\"",
+        "  (func $print (param i32 i32)))",
+        "(data (i32.const 0) \"print\\0a\")",
+        "i32.const 0",
+        "i32.const 6",
+        "call $print"
+      ],
+      "code": "(module\n  (import \"env\" \"print\"\n    (func $print (param i32 i32)))\n  (memory (export \"memory\") 1)\n  (data (i32.const 0) \"print\\0a\")\n  (func (export \"main\")\n    i32.const 0\n    i32.const 6\n    call $print))\n",
+      "classification": "complete",
+      "display_classification": "fragment",
+      "expected_output": "print\n",
+      "expected_output_hex": "70 72 69 6e 74 0a",
+      "notes": "A complete module, but execution requires a host-provided env.print(ptr, len). Core WebAssembly has no built-in terminal print. The data contains six bytes including LF. Call main only after host instance initialization; no start function is present.",
+      "source_urls": [
+        "https://webassembly.github.io/spec/core/text/modules.html",
+        "https://webassembly.github.io/spec/core/syntax/instructions.html"
+      ],
+      "verification": {
+        "status": "executed",
+        "executed": true,
+        "compiler": "wasmtime.wat2wasm",
+        "runtime": "Node.js WebAssembly.instantiate with explicit env.print import",
+        "exit_code": 0,
+        "output_hex": "70 72 69 6e 74 0a"
+      },
+      "host_code": "import { readFile } from \"node:fs/promises\";\nconst wasmBytes = await readFile(\"print.wasm\");\nlet instance;\nconst imports = {\n  env: {\n    print(ptr, len) {\n      const bytes = new Uint8Array(instance.exports.memory.buffer, ptr, len);\n      process.stdout.write(bytes);\n    }\n  }\n};\n({ instance } = await WebAssembly.instantiate(wasmBytes, imports));\ninstance.exports.main();\n"
+    }
+  ],
+  "math": [
+    {
+      "id": "euler",
+      "latex": "e^{i\\pi}+1=0",
+      "display": "exp(iπ) + 1 = 0",
+      "domain": "Complex numbers; i² = −1.",
+      "visual": "A full rotation collapses to one black dot."
+    },
+    {
+      "id": "unit-circle",
+      "latex": "z(\\theta)=e^{i\\theta}=\\cos\\theta+i\\sin\\theta",
+      "display": "exp(iθ) = cos θ + i sin θ",
+      "domain": "Real θ.",
+      "visual": "A moving dot draws the circle that becomes the round counter of the p."
+    },
+    {
+      "id": "derivative",
+      "latex": "\\frac{d}{dx}x^2=2x",
+      "display": "d(x²)/dx = 2x",
+      "domain": "Real x.",
+      "visual": "A curve becomes a tangent line, then the print baseline."
+    },
+    {
+      "id": "sum",
+      "latex": "\\sum_{k=1}^{n}k=\\frac{n(n+1)}{2}",
+      "display": "Σ(k=1…n) k = n(n+1)/2",
+      "domain": "Sum index k = 1…n; nonnegative integer n.",
+      "visual": "Stacked counters line up into one equation.",
+      "render_note": "Use LaTeX or add explicit k=1 and n limits; the short display is not self-contained."
+    },
+    {
+      "id": "fourier",
+      "latex": "\\widehat f(\\omega)=\\int_{-\\infty}^{\\infty}f(t)e^{-i\\omega t}\\,dt",
+      "display": "f̂(ω) = ∫[−∞,∞] f(t) exp(−iωt) dt",
+      "domain": "Definition with this Fourier convention, for integrable f; integral over all real t.",
+      "visual": "Letter strokes break into waves then reconstruct.",
+      "render_note": "Use LaTeX integral limits when displaying as a standalone equality."
+    },
+    {
+      "id": "golden-ratio",
+      "latex": "\\varphi=\\frac{1+\\sqrt5}{2}",
+      "display": "φ = (1 + √5) / 2",
+      "domain": "Definition of the positive golden ratio.",
+      "visual": "A rectilinear crop expands, revealing the next print statement."
+    },
+    {
+      "id": "bezier",
+      "latex": "B(t)=(1-t)^3P_0+3(1-t)^2tP_1+3(1-t)t^2P_2+t^3P_3",
+      "display": "B(t) = (1−t)³P₀ + 3(1−t)²tP₁ + 3(1−t)t²P₂ + t³P₃",
+      "domain": "t in [0,1]; P₀…P₃ are points or vectors in the same space.",
+      "visual": "The formula draws the arc on which letters appear.",
+      "render_note": "Long formula: split into two rows; keep the cubic coefficients."
+    },
+    {
+      "id": "determinant",
+      "latex": "\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc",
+      "display": "det([a b; c d]) = ad − bc",
+      "domain": "A 2 × 2 matrix over a commutative field.",
+      "visual": "Four glyphs stretch a grid, which snaps into a terminal cell."
+    },
+    {
+      "id": "integral",
+      "latex": "\\int_0^1 3t^2\\,dt=1",
+      "display": "∫₀¹ 3t² dt = 1",
+      "domain": "Real integration variable t.",
+      "visual": "Area sweeps in under a curve, leaving one full bar."
+    },
+    {
+      "id": "identity",
+      "latex": "(\\lambda x.\\,x)\\;y\\;\\longrightarrow_\\beta\\;y",
+      "display": "(λx. x) y → y",
+      "domain": "Untyped lambda calculus; β-reduction.",
+      "visual": "Parentheses close, leaving the unchanged semantic payload."
+    },
+    {
+      "id": "bytes",
+      "latex": "\\operatorname{UTF8}(\\texttt{print}+\\mathrm{LF})=(112,114,105,110,116,10)",
+      "display": "print\\n → 70 72 69 6E 74 0A",
+      "domain": "ASCII subset of UTF-8; hexadecimal byte display.",
+      "visual": "The word becomes six byte blocks before entering assembly."
+    },
+    {
+      "id": "boolean",
+      "latex": "\\neg(A\\land B)=(\\neg A)\\lor(\\neg B)",
+      "display": "¬(A ∧ B) = ¬A ∨ ¬B",
+      "domain": "Classical Boolean logic.",
+      "visual": "Two masks invert while preserving the same white shape."
+    }
+  ],
+  "source_verification": {
+    "retrieved_primary_sources": [
+      "https://man7.org/linux/man-pages/man2/syscall.2.html",
+      "https://github.com/torvalds/linux/blob/master/arch/x86/entry/syscalls/syscall_64.tbl",
+      "https://github.com/torvalds/linux/blob/master/arch/x86/entry/syscalls/syscall_32.tbl",
+      "https://github.com/torvalds/linux/blob/master/arch/arm/tools/syscall.tbl",
+      "https://github.com/torvalds/linux/blob/master/include/uapi/asm-generic/unistd.h",
+      "https://spimsimulator.sourceforge.net/HP_AppA.pdf",
+      "https://webassembly.github.io/spec/core/text/modules.html",
+      "https://docs.python.org/3/library/functions.html#print",
+      "https://doc.rust-lang.org/std/macro.println.html",
+      "https://pkg.go.dev/fmt#Println",
+      "https://www.lua.org/manual/5.4/manual.html#pdf-print"
+    ],
+    "note": "Other source_urls are official API reference links for the authored minimal examples; execution coverage is reported individually and in verification.json."
+  },
+  "byte_contract_environment": "POSIX/Linux runtime conventions, UTF-8 and LF; Windows text-mode newline translation is outside the exact-byte comparison."
+}

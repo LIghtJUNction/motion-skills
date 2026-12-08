@@ -18,6 +18,8 @@ Check speed through the sequence's progression and fluidity through actual joins
 
 The [2026-12-09 owner feedback record](feedback/grammar-of-light.json) binds the rejected five-minute film and its derivative preview to their hashes and exact feedback. It supersedes the earlier author's keep decisions as evidence of taste acceptance. Its specific criticisms inform comparable visual showcases; no numeric score or rejection of every constituent technique is inferred.
 
+The [print-bloom feedback record](feedback/print-bloom.json) binds the owner's rejection of its appearance, persistent background and missed Fable direction to the full film and derived preview. For comparable requests for changing visual worlds, compose the environment with the subject and inspect their material, scale and spatial relationships at each transition. Replacing code over the same decorated backdrop does not establish the requested contrast. The folding helper retains only its separately verified geometry scope; neither that result nor exact-output checks approve this film.
+
 ## Act on explicit rejection
 
 Bind explicit owner feedback to the exact encoded artifact and preserve the original wording separately from reviewer explanations. Remove a rejected complete film from recommended and promotional placements; keep an authorized archive clearly labeled as a negative example when useful. Do not relabel the unchanged artifact as accepted because its rendering, geometry, encoding or delivery checks pass. A replacement needs new rendered evidence and a new review. Publication authorization and aesthetic judgment remain separate. Rejection of one film does not invalidate every tool, medium, palette or composition it uses.

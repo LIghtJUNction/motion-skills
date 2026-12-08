@@ -6,6 +6,14 @@ The defining mechanism is a matched visual invariant across mixed media. The eye
 
 Maintain negative space and a stable focal region when they help the chosen subject. The original reference's particular contour, objects and composition are not requirements. Choose the visual invariant from the product and author its media treatments afresh.
 
+## Compose the whole visual world
+
+A visual world includes the environment as well as the focal object. When the brief requests changing backgrounds, give each environment a role in the subject's action and plan their relationship together. Changes in material, depth, scale, lighting, viewpoint or negative-space structure can establish a new world. A camera move is optional; a matched hard cut can reveal the difference from a stable viewpoint. Moving the same gradient or cycling its hue alone does not satisfy a request for changing worlds.
+
+Let recurring geometry contribute to the subject in the shot where it appears. A fold can construct a glyph or expose a mathematical relation; repeatedly placing the same fan, tether or particle layer behind unrelated code preserves the old staging. Retain a recurring element when it carries identity or develops the action, and otherwise remove it or author an environment that responds to the new subject. Keep each transformation and environment original to the current film.
+
+Compare a strip of representative frames for visible world contrast, then inspect the outgoing and incoming frames for registration. Name what changed in the environment and its relationship to the subject without relying on a language label or chapter title. Review the sequence at normal speed to establish whether those discoveries carry the requested rhythm. The [print-bloom rejection](../../motion-skills/references/feedback/print-bloom.json) records the narrow case behind this check; it does not reject blue, two-dimensional rendering, stable cameras or folding geometry in other briefs.
+
 ## Cadence envelope
 
 The following ranges are practical starting estimates for a short film around 15–25 seconds. They describe relative pace, not a fixed edit, cut list, mandatory shot count or automatic timeline generator.

@@ -1,10 +1,16 @@
-# print
+# print (rejected film)
 
-A 42-second blue-and-white typographic film. One output travels through 28 high-level language forms, six assembly environments and a WebAssembly text module. Folded strokes open into curved surfaces; exact formulas produce a circle, a series-driven fan and a cubic Bézier path. The closing language swarm converges into `print`.
+**Status: owner-rejected negative example.** The owner rejected the delivered film on 2026-12-09:
 
-The reference contributes coordinated opening, long diagonal tethers, phase offsets and blue negative space. The code, mathematical progression, geometry, edit and synthesized music are authored for this film. The supplied footage and soundtrack are not reused.
+> 好丑，背景不要固定，然后你这也不是fable风格，有点怪。不是很酷
 
-## Render
+The [feedback record](../../skills/motion-skills/references/feedback/print-bloom.json) binds that judgment to the full MP4 and its derived GIF by SHA-256. Keep both out of positive recommendations and promotional placements. This source is retained for diagnosis and reproduction of the rejected version.
+
+The rejected version is a 42-second blue-and-white typographic film. One output travels through 28 high-level language forms, six assembly environments and a WebAssembly text module. Folded strokes open into curved surfaces; exact formulas produce a circle, a series-driven fan and a cubic Bézier path. The closing language swarm converges into `print`.
+
+The earlier production drew coordinated opening, long diagonal tethers, phase offsets and blue negative space from its reference. The code, mathematical progression, geometry, edit and synthesized music are authored for this film. The supplied footage and soundtrack are not reused.
+
+## Reproduce this rejected version
 
 Use the repository's Node dependencies and FFmpeg. Install DejaVu fonts. Python production tools use NumPy, SciPy and Matplotlib; rendered formula paths are already included as text SVG assets.
 
@@ -31,6 +37,6 @@ The circle uses the same angle for the complex-exponential formula and the plott
 
 ## Review and delivery
 
-The production includes encoded-frame review, code checks and audio signal measurements. Full normal-speed visual playback and subjective listening are separate review scopes and are recorded honestly in `review.json`. This source entry does not assert owner taste approval or authorize public media publication.
+The owner's creative rejection is recorded in `review.json` alongside the earlier production checks. Encoded-frame inspection, code execution, geometry tests and audio measurements retain only their stated scopes. The folding helper can be reused for its verified construction; those results do not make this film a positive Fable example. Full normal-speed visual playback and subjective listening remain separate, uncompleted review scopes. No public media release is recorded or authorized by this source entry.
 
 Keep MP4, GIF, WAV, compiled WASM and audio stems under `dist/`; generated binary media is excluded from Git. The source scene, formula paths, catalog, score and reusable skill methods remain editable.

@@ -1,0 +1,110 @@
+[
+  {
+    "world": "chrome",
+    "engine": "Blender 4.3.2 / EEVEE",
+    "resolution": [
+      720,
+      960
+    ],
+    "fps": 24,
+    "frame_count": 48,
+    "sampling": 12,
+    "registration": [
+      {
+        "frame": 0,
+        "bbox_normalized_top_left": [
+          -0.36032792925834656,
+          0.005520820617675781,
+          1.5451674461364746,
+          0.7527460306882858
+        ],
+        "center_normalized": [
+          0.592419758439064,
+          0.3791334256529808
+        ],
+        "width_normalized": 1.9054953753948212,
+        "height_normalized": 0.74722521007061,
+        "camera_location": [
+          0.0,
+          -1.2625389099121094,
+          2.92254376411438
+        ]
+      },
+      {
+        "frame": 47,
+        "bbox_normalized_top_left": [
+          0.06411876529455185,
+          0.3709809184074402,
+          0.9351556897163391,
+          0.6275495886802673
+        ],
+        "center_normalized": [
+          0.4996372275054455,
+          0.49926525354385376
+        ],
+        "width_normalized": 0.8710369244217873,
+        "height_normalized": 0.25656867027282715,
+        "camera_location": [
+          0.0,
+          -0.05845087766647339,
+          4.870906352996826
+        ]
+      }
+    ],
+    "motion": "Macro, staggered character rotations, perspective camera pull to frontal word, moving rim light"
+  },
+  {
+    "world": "orange",
+    "engine": "Blender 4.3.2 / EEVEE",
+    "resolution": [
+      720,
+      960
+    ],
+    "fps": 24,
+    "frame_count": 48,
+    "sampling": 12,
+    "registration": [
+      {
+        "frame": 0,
+        "bbox_normalized_top_left": [
+          -0.3623403310775757,
+          0.00024312734603881836,
+          1.550523042678833,
+          0.754747599363327
+        ],
+        "center_normalized": [
+          0.5940913558006287,
+          0.3774953633546829
+        ],
+        "width_normalized": 1.9128633737564087,
+        "height_normalized": 0.7545044720172882,
+        "camera_location": [
+          0.0,
+          -1.248876929283142,
+          2.890918731689453
+        ]
+      },
+      {
+        "frame": 47,
+        "bbox_normalized_top_left": [
+          0.06415141373872757,
+          0.37024807929992676,
+          0.9351140856742859,
+          0.6282883882522583
+        ],
+        "center_normalized": [
+          0.49963274970650673,
+          0.49926823377609253
+        ],
+        "width_normalized": 0.8709626719355583,
+        "height_normalized": 0.25804030895233154,
+        "camera_location": [
+          0.0,
+          -0.057818375527858734,
+          4.818197727203369
+        ]
+      }
+    ],
+    "motion": "Macro, staggered character rotations, perspective camera pull to frontal word, moving rim light"
+  }
+]
