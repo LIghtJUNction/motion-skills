@@ -61,6 +61,8 @@ Render dense regions with alpha-aware accumulation. Reduce point count, diameter
 - Use shared geometry or direction for continuity when the story benefits from it. Do not turn this into a mandatory transition between every shot.
 - Resolve the final action and leave essential information readable. Choose the ending from the brief; a fade or logo morph is optional.
 
+An optional raster material pass may use dots or stable row bands without changing geometric point identity; see [surface treatment](references/style.md). A separate spatial visibility field can reveal fixed geometry without morphing it; see [visibility passes](references/motion.md). Keep both treatments subordinate to the product and preserve a clean reading layer.
+
 ## Reference assets
 
 Inspect the neutral [composition](assets/templates/reference.svg) and [morph stages](assets/templates/morph-stages.svg) to understand silhouette, contrast and correspondence. They demonstrate principles, not layouts to fill in. Rebuild the product's geometry, composition and sequence; replacing their content slots is not an acceptable final design.

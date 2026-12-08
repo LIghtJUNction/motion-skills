@@ -35,6 +35,8 @@ These are conditional relationships, not ready-made scene orders.
 | Reveal + feature annotation | Use the same subject transform; introduce the callout only when its feature is visible | A label tracking the cover instead of the exposed feature |
 | Flexible cover + aperture | Drive coverage and foreground deformation from one separation edge; preserve final occlusion | Exposed content leaking through a curled foreground |
 | Categorical comparison + type | Hold the fully revealed verified chart before stating its scoped conclusion | Presentation order treated as observation time |
+| Persistent sentence + montage | Retain sharp text and its anchor while imagery changes; schedule new language from meaning | Replaying the full text entrance or accidental wrapping at every cut |
+| Local feedback + state views | Derive auxiliary readouts from the same event state; use causal traces when an operation must explain dependent history | Unrelated numbers, an unverified waveform or decorative material motion presented as measurement |
 | Geometry + type | Preserve the product shape while the main message becomes readable | A generic shape loop competing with a long paragraph |
 
 ## Attention, rhythm and sound

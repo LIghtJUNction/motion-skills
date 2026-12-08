@@ -33,10 +33,10 @@ These are renderable regression studies, not product recordings or three standal
 | [Causal Scan Trace](skills/causal-scan-trace/SKILL.md) | How one operation drives output histories or several derived views with explicit units and transforms |
 | [Field Flow Overlay](skills/field-flow-overlay/SKILL.md) | Spatial quantities and data-derived direction |
 | [Semantic Atlas Camera](skills/semantic-atlas-camera/SKILL.md) | Relationships in a stable map through purposeful camera movement |
-| [Reactive Icon Field](skills/reactive-icon-field/SKILL.md) | An action's local response and its propagation through surrounding state |
-| [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | Product-specific geometry with stable point identity and controlled morphs |
+| [Reactive Icon Field](skills/reactive-icon-field/SKILL.md) | Verified event feedback, bounded material response and auxiliary views driven by shared state |
+| [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | Coherent product geometry with optional raster materials and independent visibility passes |
 | [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | Meaningful interface layers, hierarchy and perspective |
-| [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | Readable text arrivals that support a scene |
+| [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | Readable text arrivals, local semantic replacements and sentence continuity across cuts |
 | [Palette-led Montage](skills/palette-led-montage/SKILL.md) | Meaningful media views connected by palette, framing and deliberate cuts |
 | [Layered Mask Reveal](skills/layered-mask-reveal/SKILL.md) | Meaningful hidden content exposed through stable openings or a coherent moving cover |
 | [Subject Registered Overlays](skills/subject-registered-overlays/SKILL.md) | Feature callouts and masks that remain attached to a moving subject |

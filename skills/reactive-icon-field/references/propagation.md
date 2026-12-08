@@ -59,3 +59,13 @@ Use `feedback.selected` to drive a shape or label as well as color. Use `intensi
 Compute the latest wave end as `eventTime + farthestDistance/speed + attack + decay`. For multiple retained events, use the maximum. End the scene after that time, or explicitly fade and remove the ambient layer before handing off. Retain the selected ID, coordinate mapping, and state. Do not cut while a decorative wave is still implying a new event unless that continuation is intentional.
 
 For reduced motion, omit the field and settle local feedback immediately or with a short fade. Check that selection remains visible through shape/label and that the quiet state conveys the same meaning.
+
+## Optional deformable local response
+
+When material deformation helps communicate a press, selection or release, attach it to a stable semantic target and the verified event state. Keep the logical state and interaction bounds independent of the decorative silhouette. A stretched edge or soft highlight must not make the active target ambiguous.
+
+Drive translation, deformation and shading from one local response state. Bound the displacement and preserve the target's readable anchor. Keyed shapes or a lightweight spring are sufficient when the story does not require physical material accuracy. Keep glow, reflections and color subordinate to a persistent shape, position or label that conveys the state without color.
+
+On a repeated or reversed event, continue from the current pose under the declared replacement or queuing policy; avoid snapping to an old rest pose. Settle the material before handoff while retaining the correct selected state. A local squash or wobble must not extend a success cue beyond its actual lifetime or report a pending action as complete.
+
+Choose material, shape and motion from the product. No liquid knob, switch track, glow palette or repeated activation cycle is required. For reduced motion, keep the same immediate state cue and omit deformation.

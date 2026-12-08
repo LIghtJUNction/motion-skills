@@ -35,6 +35,10 @@ As tunable starting ranges, try local feedback around 60–140 ms, a compact res
 
 For reduced motion, retain the same immediate state feedback and omit traveling waves and particles. A brief local opacity change is enough. Avoid full-frame brightness alternation in all modes.
 
+When a local feedback event needs auxiliary spatial or signal views, read [coupled feedback views](references/state-inspector.md). Bind the subject, parameter marker and signal head to one declared event state, and retain evidence labels and coordinate mappings.
+
+A deforming local material can acknowledge an event while the semantic target and hit bounds remain stable. Follow the bounded-response and interruption rules in [propagation and state](references/propagation.md). Deformation never establishes physical accuracy or successful completion.
+
 ## Resources
 
 - [Propagation and state](references/propagation.md): causal timing, concurrency, helper API, and handoff checks.

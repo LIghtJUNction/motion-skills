@@ -47,9 +47,9 @@
     {
       "id": "cinematic-point-cloud",
       "name": "Cinematic Point Cloud",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "path": "skills/cinematic-point-cloud",
-      "description": "Adapt stable point identities and coherent morphs to actual product forms or mechanisms. Design subjects, composition, and pacing for the brief; prohibit direct template reuse and omit point clouds when they add no meaning.",
+      "description": "Adapt coherent point geometry to the product, with optional stable raster materials and independent visibility fields; keep image texture separate from geometric identity.",
       "tags": [
         "point-cloud",
         "morph",
@@ -99,9 +99,9 @@
     {
       "id": "soft-type-reveals",
       "name": "Soft Type Reveals",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "path": "skills/soft-type-reveals",
-      "description": "Design selective text motion for the actual message, context, and reading load. Rework layout and rhythm for each brief; prohibit repeated template reveals and use static text when clearer.",
+      "description": "Design readable text arrivals, meaningful local replacements and sentence continuity from the actual message and language; preserve stable context and reading holds.",
       "tags": [
         "typography",
         "blur",
@@ -256,9 +256,9 @@
     {
       "id": "reactive-icon-field",
       "name": "Reactive Icon Field",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "skills/reactive-icon-field",
-      "description": "Connect semantic input events to local feedback and restrained surrounding propagation.",
+      "description": "Connect verified events to bounded local and surrounding feedback, optional material response and auxiliary views derived from shared event state.",
       "tags": [
         "interaction",
         "feedback",

@@ -33,10 +33,10 @@ SSMCP、ztty、LMM API 的独立创意回归场景。相同配色与字体，分
 | [Causal Scan Trace](skills/causal-scan-trace/SKILL.md) | 由同一处理状态驱动累积输出或多个派生视图，明确各自单位与坐标映射 |
 | [Field Flow Overlay](skills/field-flow-overlay/SKILL.md) | 用明确的颜色标尺和方向表达空间数据 |
 | [Semantic Atlas Camera](skills/semantic-atlas-camera/SKILL.md) | 在稳定的系统地图中聚焦、巡视并交代各部分关系 |
-| [Reactive Icon Field](skills/reactive-icon-field/SKILL.md) | 将一次操作与局部反馈、周围状态传播联系起来 |
-| [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | 根据产品设计几何形态，保持点身份并连续变形 |
+| [Reactive Icon Field](skills/reactive-icon-field/SKILL.md) | 真实事件的局部反馈、有限材质响应，以及共享状态驱动的辅助视图 |
+| [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | 以稳定点身份组织产品几何，按需加入栅格材质与独立的可见性扫过 |
 | [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | 展示具有实际含义的界面层级、空间与透视 |
-| [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | 为当前镜头提供清晰、可读的文字入场 |
+| [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | 清晰的文字入场、局部语义替换，以及跨镜头保持稳定的句子 |
 | [Palette-led Montage](skills/palette-led-montage/SKILL.md) | 用配色角色、取景关系和剪辑节奏组织有意义的素材 |
 | [分层遮罩揭示](skills/layered-mask-reveal/SKILL.md) | 用稳定开孔或一致的覆盖层运动，逐步呈现有意义的隐藏内容 |
 | [主体跟随标注](skills/subject-registered-overlays/SKILL.md) | 让特征标注与遮罩随主体运动，并正确处理遮挡和切镜 |

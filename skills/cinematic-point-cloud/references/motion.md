@@ -60,3 +60,11 @@ Inspect endpoint frames and evenly spaced frames across the morph. Track several
 Also review the complete storyboard with names and logos hidden. If the forms and progression remain interchangeable with an unrelated product, redesign the subject and choreography; correct interpolation alone does not make the sequence specific or original.
 
 Use temporal supersampling only when fast motion produces visible strobing. Average a small number of subframe evaluations within a short shutter interval; retain sharp settled poses. Render a lower-motion alternative when required by the delivery context.
+
+## Spatial visibility passes
+
+Use a visibility pass when the object should stay in place while attention travels through it. Keep sample identities and geometry fixed, then evaluate opacity or brightness from a separately defined field in object space or the declared screen space. For example, a band can depend on distance to a moving plane or path. A circular sweep is optional; choose the field from the structure being explained.
+
+Drive the field and any visible guide from the same position and presentation clock. Keep the guide registered through camera movement. Define the width, falloff, maximum intensity and visibility left behind the pass. Do not erase a feature before its reading interval is complete or brighten overlapping passes without a bound. Keep text in a separate stable reading layer.
+
+Distinguish revelation from transformation: a feature becoming visible has not changed shape, completed work or passed a test. Label an illustrative diagnostic-like sweep when it could be read as measured evidence. Verify leading edge, maximum overlap, trailing edge and settled endpoint; track several identities to confirm that the material pass did not recreate the geometry. Do not prescribe a central emblem, radial ring, pseudo-code backdrop or repeated scan cadence for every product.

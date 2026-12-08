@@ -35,3 +35,19 @@ Keep the title's visual center aligned with the hero's composition, not necessar
 ## Output treatment
 
 Preserve the chosen stage and material after encoding. Preview a compressed export, because low-contrast edges and near-black gradients can vanish or block up. Adjust local contrast where the subject needs support rather than imposing the sample's colors on the whole composition.
+
+## Raster texture and bounded breakup
+
+Keep image-space texture separate from geometric point identity. A visible dot pattern may be a finishing treatment rather than sampled geometry. If a raster or halftone finish supports the brief, choose its cell size at the final delivery scale and declare whether the pattern is anchored to the object or the screen. Keep that origin stable through motion; avoid per-frame random resampling and inspect for crawling edges or moire after encoding.
+
+Preserve enough value structure for the form to remain legible. Tune texture strength separately from silhouette, projection and lighting. Keep text outside the material pass, or provide an unmodified reading layer. Do not apply the same dark stage, centered form or two-color lighting to unrelated subjects.
+
+Use breakup or displacement only as a bounded, meaningful event. Record its affected region, onset, maximum displacement and explicit return to the unmodified geometry. Use stable seeds and one presentation clock so direct-seek renders reproduce the same state. Inspect the last clean frame, peak breakup and first fully restored frame. Omit the event when it hides a feature or suggests unverified physical damage, signal loss or performance behavior. A reduced-motion version can retain the raster material and a steady contour.
+
+### Row-band variant
+
+For a scanline or row-band finish, assign stable band IDs and sample the intended surface in a declared object- or screen-space grid. Keep the grid origin fixed during a shot. Treat short line length, spacing, color and visibility as rendering attributes of the sampled form, rather than regenerating unrelated geometry every frame.
+
+A temporary row displacement should use one declared event envelope and bounded offsets per stable band. Return the offsets to zero, or to another explicitly intended settled geometry, at the handoff. Keep masks, material sampling and affected geometry in compatible coordinates so displaced fragments do not reveal unintended content outside their bounds. Place essential captions and controls outside the disturbed material pass unless the story specifically changes them.
+
+Inspect the undisturbed silhouette, maximum band offset and exact settled endpoint. Preserve enough line density to read the form at delivery size; remove the disturbance when it makes the explanation harder. An illustrated scanline texture does not establish a physical scan, calibrated field or signal measurement.

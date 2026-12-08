@@ -45,3 +45,23 @@ Use a 0.15–0.25 s opacity entrance, no travel, and no blur when reduced motion
 Inspect a sharp title, the blur midpoint, the first frame of full opacity, and the exit endpoint. Check fine strokes after encoding. Confirm line breaks, font coverage, and safe margins in the actual exported dimensions.
 
 Review the sequence beyond individual titles: does its structure and relationship to the visuals explain the intended product task or result with the name and logo hidden? If unrelated copy could replace it without meaningful changes, revise the narrative, placement and rhythm. Passing timing calculations alone does not establish a distinct design.
+
+## Replace a meaningful token without moving its context
+
+Use a local replacement when one term or state changes and the surrounding sentence remains true. Identify the unchanged context, outgoing token, incoming token and the reason for the change. Replace a complete phrase instead when grammar, word order or text shaping makes an isolated slot misleading.
+
+Measure the final shaped text for each state. Give the variable slot a deliberate width policy: reserve the largest required width for stable context, or reflow the context once with an explicit transition. Keep the baseline and reading direction stable. Do not let changing glyph widths shake the whole sentence.
+
+A direct cut, restrained crossfade or masked vertical replacement may suit the change. If tokens travel, keep outgoing and incoming units in one local coordinate space, clip them with enough padding for accents and blur, and resolve the selected token sharply. Other alternatives may be hinted only when they explain a real choice. Prevent overlaps from producing an unintended third phrase.
+
+Start the new reading interval after the selected token is fully legible. When the phrase becomes an input, status or result view, carry its semantic identity through an explicit state mapping; visual similarity alone does not establish that a real operation ran. Keep illustrative UI labeled and bind recorded results to their actual evidence.
+
+Choose the replacement unit, direction and hold from the product, language and message. A rotating list, highlighted query, application icon or centered sentence is optional. For reduced motion, replace the token directly while preserving context and the same readable state.
+
+## Carry a sentence across cuts
+
+A phrase can remain a reading anchor while the imagery changes. Author the full sentence and its final line breaks first, then mark which words or clauses persist and which become newly visible. Choose cuts by the idea each image contributes; adding a word need not force a cut, and a cut need not restart the text entrance.
+
+Keep retained text sharp and spatially stable through the transition. Check contrast on both sides of the cut and throughout any background motion. Reserve enough width for the accumulated phrase so later words do not unexpectedly shift its anchor or wrap. If necessary, use a deliberate new text state rather than an accidental reflow.
+
+Let the full sentence reach a readable hold after the last required unit arrives. Do not inherit a reference's rapid cadence without checking the target language and delivery size. Keep essential language legible when image tokens are used; an unfamiliar object should not replace a word the audience needs to understand. Treat related footage as an editorial association unless its actual chronology or causality is established.
