@@ -69,6 +69,12 @@ $motion-skills 给这段剪好的视频配音，保留画面剪辑。
 
 学习参考片或给连续镜头设计声音时，先按[参考分析方法](../skills/motion-sound-design/references/reference-analysis.md)检查整段发展，再用[本地分段报告](../skills/motion-sound-design/references/reference-audio.md)分别查看音量、频谱与立体声变化。根据这些关系设计新片的配器、自动化曲线和少量动作重音。具体乐器、音乐主拍和听感仍由实际试听确认；分析只需现有的 Python 与 FFmpeg，无需服务账号。
 
+## 学习材质揭示与动作声音
+
+用[材质事件](../skills/material-event-cinema/references/shell-reveal.md)处理外壳、内腔、截面和下一主体的接力，用[重复材质动作声音](../skills/motion-sound-design/references/repeated-material-actions.md)分别设计预备声、释放重音、材质余响和留白。声音和画面读取同一组事件时间，材质变化同时体现在起音、质感与衰减上。
+
+[9.6 秒原创技术示例](shell-reveal-study.md)包含三次不同的材质释放，以及可独立修改的声音分轨。它演示共同时间轴、空心壳体和音频内部锚点的做法；制作自己的影片时，需按产品重新选择形体、开合机制、材质与节奏。方法和示例已随主技能打包，无需再安装多个全局技能。
+
 ## 从展厅继续探索
 
 每幅 GIF 都可以整体点击，进入对应技能；安装展区链接到可复制命令。图片提供完整的替代文本。本页是展厅的纯文字阅读入口。

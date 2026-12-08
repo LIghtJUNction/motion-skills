@@ -1,6 +1,6 @@
 ---
 name: motion-sound-design
-description: Design product-specific video voiceover, short vocal phrases, rhythmic voice material, music, foley, transitions and deliberate silence when asked to add sound, 配音, 旁白, 科普解说, 字幕, 音效, 配乐, align captions, study reference soundtracks, or improve audiovisual timing. Build sound around semantic events and the actual performance, align a clip's audible attack or spoken stress rather than its file boundary, develop continuous passages, mix separate stems, and distinguish measured output checks from listening review. Adapt every sound palette and rhythm to the subject; omit unnecessary narration and repeated transition effects.
+description: Design product-specific video voiceover, short vocal phrases, rhythmic voice material, aligned captions, music, foley, tactile material releases and deliberate silence when asked to add sound, 配音, 旁白, 科普解说, 字幕, 音效, 配乐, study reference soundtracks, or improve audiovisual timing. Build sound around semantic events and the actual performance, align an audible landmark rather than the file boundary, vary material envelopes, develop continuous passages, and mix separate stems. Distinguish measured output checks from listening review and adapt every sound palette and rhythm to the subject.
 ---
 
 # Motion Sound Design
@@ -37,6 +37,8 @@ Read [explainer voice direction](references/explainer-voice.md) when speech carr
 Use [narration captions](references/narration-captions.md) to export already-aligned complete speech as SRT and WebVTT, with separate display copy and readable intervals. It preserves supplied times and line breaks, checks invalid intervals and reports project-specific reading warnings. It does not generate speech, infer word times or perform listening review. Re-align after editing the voice.
 
 ## Share semantic events with the picture
+
+For repeated opening, peeling or release actions, read [repeated material actions](references/repeated-material-actions.md). Keep preparation, the dominant release, material residue and rest separately editable. Change attack shape, texture and decay with the action; an equal-interval picture sequence does not require a generic beat or a new impact on every cut. Supply an audio-capable study when sound is the learning target.
 
 Use the project's visual event IDs and clock as the timing source. Record the frame or timestamp of the actual contact, completed transformation, spoken key word or fully readable title. Avoid maintaining a second handwritten copy of the event times.
 

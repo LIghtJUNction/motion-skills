@@ -1,4 +1,4 @@
 interface:
   display_name: "Material Event Cinema"
   short_description: "Direct matter through deformation and release"
-  default_prompt: "Use $material-event-cinema to design one continuous material transformation with a coherent silhouette, inherited fragment motion and an original phase-based score."
+  default_prompt: "Use $material-event-cinema to design a subject-specific material transformation or shell reveal with a stable focal form, explicit phase timing, coherent geometry and material sound on the same event clock."

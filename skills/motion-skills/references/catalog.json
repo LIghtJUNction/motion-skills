@@ -5,9 +5,9 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.5.6",
+      "version": "0.5.7",
       "path": "skills/motion-skills",
-      "description": "Direct original product films and educational explanations with visible evidence, shared event timing, aligned narration and captions, and editable sound.",
+      "description": "Direct original films and educational explanations with visible evidence, aligned narration and captions, shared event timing, material handoffs and editable sound envelopes.",
       "tags": [
         "orchestrator",
         "manual",
@@ -1095,13 +1095,15 @@
     {
       "id": "material-event-cinema",
       "name": "Material Event Cinema",
-      "version": "0.1.0",
-      "description": "Direct a continuous material event with preparation, coherent detachment and a complete aftermath; preserve parent motion, phase timing and a subject-specific score.",
+      "version": "0.2.0",
+      "description": "Direct material events and shell reveals with explicit preparation, coherent geometry, focal handoffs and aftermath; share release events with material-specific sound.",
       "tags": [
         "material",
         "continuity",
         "release",
-        "slow-motion"
+        "slow-motion",
+        "shell-reveal",
+        "material-sound"
       ],
       "kind": "visual",
       "path": "skills/material-event-cinema",
@@ -1122,7 +1124,11 @@
       "style_aliases": [
         "material event",
         "材质事件",
-        "材质慢镜头"
+        "材质慢镜头",
+        "shell reveal",
+        "nested material reveal",
+        "材质壳体揭示",
+        "嵌套材质揭示"
       ]
     },
     {
@@ -1208,9 +1214,9 @@
     {
       "id": "motion-sound-design",
       "name": "Motion Sound Design",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "path": "skills/motion-sound-design",
-      "description": "Direct explanation voice, align complete captions separately from artistic copy, and mix vocal cues, action sound, music and quiet around semantic events.",
+      "description": "Direct explanation voice and aligned captions, material action envelopes, music and quiet on shared events; retain editable layers and distinguish measured from heard review.",
       "tags": [
         "audio",
         "voiceover",
@@ -1219,7 +1225,9 @@
         "mixing",
         "reference-analysis",
         "captions",
-        "narration"
+        "narration",
+        "material-envelopes",
+        "action-cadence"
       ],
       "preview": "skills/motion-sound-design/assets/templates/reference.svg",
       "kind": "audio",

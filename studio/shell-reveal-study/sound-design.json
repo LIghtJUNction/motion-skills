@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "sample_rate": 48000,
+  "seed": 49237,
+  "master_gain_db": 4,
+  "source": "Original deterministic procedural synthesis; no reference recording or extracted audio is reused.",
+  "purpose": "Three distinct material responses share the visible shell-release event. Preparation follows tension; a single release is foreground; tails resolve into deliberate quiet.",
+  "foreground": "action sound",
+  "music": false,
+  "voice": false,
+  "listening_review": "not-reviewed",
+  "anchor": {
+    "method": "center of the strongest 2 ms RMS window in the generated release source",
+    "window_ms": 2,
+    "status": "technical proxy; not a listening-confirmed perceptual anchor"
+  },
+  "materials": {
+    "porcelain": {
+      "preparation": "Fine dry seam friction with restrained irregular granulation.",
+      "release": "Compact bright fracture gesture with a very short attack.",
+      "tail": "Brief damped shell resonances; no falling-debris sequence.",
+      "preparation_peak_db": -20,
+      "release_peak_db": -5,
+      "tail_peak_db": -18,
+      "release_seconds": 0.115,
+      "attack_seconds": 0.001,
+      "tail_seconds": 0.29,
+      "tail_offset_seconds": 0.012,
+      "tail_pan": -0.12,
+      "modes": [
+        [
+          1730,
+          1,
+          0.044
+        ],
+        [
+          2975,
+          0.53,
+          0.029
+        ],
+        [
+          4310,
+          0.21,
+          0.017
+        ]
+      ]
+    },
+    "copper": {
+      "preparation": "Restrained metallic friction, increasing with the opening seam.",
+      "release": "A focused short strike with a softer top than porcelain.",
+      "tail": "Inharmonic resonances with different damping rates, resolving before the visual hold.",
+      "preparation_peak_db": -22,
+      "release_peak_db": -5.7,
+      "tail_peak_db": -17,
+      "release_seconds": 0.12,
+      "attack_seconds": 0.0018,
+      "tail_seconds": 0.66,
+      "tail_offset_seconds": 0.014,
+      "tail_pan": 0.13,
+      "modes": [
+        [
+          684,
+          1,
+          0.14
+        ],
+        [
+          1472,
+          0.47,
+          0.091
+        ],
+        [
+          2498,
+          0.26,
+          0.06
+        ],
+        [
+          3863,
+          0.09,
+          0.035
+        ]
+      ]
+    },
+    "rubber": {
+      "preparation": "A continuous rounded strain gesture rather than granular cracks.",
+      "release": "A soft low-mid pressure release with a broader attack and damped pitch movement.",
+      "tail": "Short filtered friction as the halves settle; no hard metallic ring or sub-bass hit.",
+      "preparation_peak_db": -23,
+      "release_peak_db": -7.5,
+      "tail_peak_db": -24,
+      "release_seconds": 0.3,
+      "attack_seconds": 0.014,
+      "tail_seconds": 0.34,
+      "tail_offset_seconds": 0.04,
+      "tail_pan": 0,
+      "modes": [
+        [
+          205,
+          1,
+          0.055
+        ],
+        [
+          397,
+          0.13,
+          0.035
+        ]
+      ]
+    }
+  }
+}

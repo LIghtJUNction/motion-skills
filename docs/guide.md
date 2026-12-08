@@ -74,6 +74,10 @@ The [machine-readable catalog](../catalog.json) is the complete, current index. 
 
 The delivery package retains the invocation `$github-video-embed`; its workflow now publishes GIFs to Releases and embeds full-width images. A finished film can supply a short GIF excerpt. README publication uses GIFs.
 
+## Study material actions and sound
+
+For tactile reveals, combine [Material Event Cinema](../skills/material-event-cinema/SKILL.md) with [Motion Sound Design](../skills/motion-sound-design/SKILL.md). The [material release study](shell-reveal-study.md) shares a single event clock between hollow-shell geometry and editable preparation, release and residue sounds. It explains how to vary material envelopes, retain quiet intervals and review an actual audio-capable export.
+
 ## Compare one mathematical input
 
 Use `科学小多图`, `参数联动`, or `parameter-linked panels` to request the expanded [Synchronized Comparison method](../skills/synchronized-comparison/references/parameter-linked-panels.md). State the equations and the question to explain; the director uses one computed input for every formula, geometric object and readout. Nonfocused panels keep moving on the same clock.

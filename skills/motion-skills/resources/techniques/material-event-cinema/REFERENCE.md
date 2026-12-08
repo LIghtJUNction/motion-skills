@@ -13,6 +13,8 @@ Give one changing form enough time to become the film. Keep its cause, silhouett
 
 Read [phase continuity](references/phase-continuity.md) when building the time map, detachment or soundtrack cues. For a removable layer or stock-to-part illustration, read [material removal](references/material-removal.md). Keep the finished part protected, derive the solid mask and fragment birth from the same removal field, and aggregate removal events into an editable material-sound passage.
 
+For an opening shell that reveals the next focal form, read [shell reveal](references/shell-reveal.md). Build the exterior, cavity and cut rim, preserve the incoming form's identity, and choose continuous opening or an explicit action cut. Pair it with [repeated material actions](../motion-sound-design/references/repeated-material-actions.md) so preparation, release, residue and rest share the same events. Adapt the enclosure, action, material and pacing to the subject; a sphere or fixed cycle length is optional.
+
 ## Keep the event connected
 
 Keep camera movement subordinate to the visible change. Separate the focal silhouette from its background, and use light to reveal thickness, folds or internal layers. Preserve thin highlights instead of hiding them behind bloom.
@@ -30,6 +32,8 @@ Give music and material effects separate tracks. Design an original or appropria
 Record selected picture landmarks and musical phrase changes in the same cue sheet. Let music extend through an event or answer it afterward when that serves the direction. Avoid treating every detected audio onset as a mandatory cut.
 
 Use motion-soundtrack for score construction and mix checks when available. Preserve room for voice when required, leave a purposeful tail and inspect the encoded audio. Report signal checks and actual listening separately.
+
+When action sound carries a repeated passage, load motion-sound-design first. Give each material a distinct attack, body and decay, then measure the actual sound landmark before placing it. Preserve low-density intervals and keep original or licensed effects separately editable. Music and speech are optional.
 
 ## Use the helper
 
@@ -65,6 +69,8 @@ Use [material-removal.mjs](scripts/material-removal.mjs) when the event removes 
 The repository's `studio/material-process-study/` contains an original surface-removal and insertion study. Its picture and synthesized sound read the same event plan. This is an illustrative surface treatment, with an explicit final shape under a temporary shell; it does not simulate machining or establish a product's manufacturing process. Run `node studio/material-process-study/score.mjs dist/material-process-study`, then `node studio/material-process-study/render.mjs`. Keep rendered media outside Git and record listening separately from stream and cue checks.
 
 ## Compose and hand off
+
+The repository's `studio/shell-reveal-study/` is an original finite study of three material releases. Picture and synthesized preparation, release and residue layers read its shared production plan. It demonstrates cue timing and shell construction; rendered evidence and listening approval are recorded separately. Follow `docs/shell-reveal-study.md` from the repository root to render and inspect it.
 
 Pass subject and fragment IDs, representation type, coordinate units, phase boundaries, source-time map, attachment state, camera, light, cue sheet and evidence status. Keep the final state stable when another skill takes ownership. Combine an appearance skill without replacing the event clock or motion cause.
 

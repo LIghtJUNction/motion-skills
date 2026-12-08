@@ -83,6 +83,10 @@ Keep the grid's period separate from its interpretation as beat or subdivision. 
 
 ## Transfer the useful relationship
 
+When a reference repeats one action, compare its cycles before assigning a music grid. Record each viewed release event, preparation interval, measured attack candidate, decay and subsequent low-energy interval. Use an explicit local threshold and analysis window; retain cycles that differ. Compare the concentration of energy around the release and the variation of the tails at matched settings. A whole-film average can conceal this structure.
+
+Use [repeated material actions](repeated-material-actions.md) to translate that evidence into a new sound design. Preserve the causal relationship while changing sources, materials, duration and progression for the new subject. Keep the measured waveform landmark distinct from the audible landmark selected through listening.
+
 Summarize the mechanism as a decision with an applicability limit: an action accent after a withdrawal, a continuous bed carrying microactions, a change of texture during a held shot, or a deliberate independence between image and pulse. These are options to test, not a mandatory sequence.
 
 Design a neutral study with new subjects and sound sources. Verify its shared timing and listen when possible. Keep the observed relationship, inferred recipe and new implementation separate in the review record. When playback cannot be auditioned, deliver the measured method and clearly identify the remaining listening review.

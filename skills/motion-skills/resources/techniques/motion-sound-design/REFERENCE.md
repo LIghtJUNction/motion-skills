@@ -35,6 +35,8 @@ Use [narration captions](references/narration-captions.md) to export already-ali
 
 ## Share semantic events with the picture
 
+For repeated opening, peeling or release actions, read [repeated material actions](references/repeated-material-actions.md). Keep preparation, the dominant release, material residue and rest separately editable. Change attack shape, texture and decay with the action; an equal-interval picture sequence does not require a generic beat or a new impact on every cut. Supply an audio-capable study when sound is the learning target.
+
 Use the project's visual event IDs and clock as the timing source. Record the frame or timestamp of the actual contact, completed transformation, spoken key word or fully readable title. Avoid maintaining a second handwritten copy of the event times.
 
 For each cue, identify its purpose, source, retained source interval, audible anchor, intentional lead or delay, destination layer, gain, fade and tail. Measure the anchor in the actual edited or generated audio. The file start may contain silence, breath or a buildup.

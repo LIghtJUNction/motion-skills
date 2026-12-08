@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "video": {
+    "width": 864,
+    "height": 1080,
+    "fps": 30,
+    "duration": 9.6,
+    "audio": "required",
+    "codec": "h264",
+    "pixel_format": "yuv420p"
+  },
+  "shots": [
+    {
+      "id": "material-handoff",
+      "start": 0,
+      "end": 9.6,
+      "purpose": "Compare three authored release gestures and their material sound envelopes while preserving one focal position.",
+      "focal_subject": "A hollow shell handing attention to its inner form",
+      "camera_reason": "A fixed camera makes opening direction, thickness, material and audible release easier to compare."
+    }
+  ],
+  "events": [
+    {
+      "id": "shell-release-1",
+      "at": 1.2,
+      "kind": "separation"
+    },
+    {
+      "id": "shell-release-2",
+      "at": 3.8,
+      "kind": "separation"
+    },
+    {
+      "id": "shell-release-3",
+      "at": 6.8,
+      "kind": "separation"
+    }
+  ],
+  "sound_cues": [
+    {
+      "id": "porcelain-release",
+      "event": "shell-release-1",
+      "offset": 0,
+      "duration": 0
+    },
+    {
+      "id": "copper-release",
+      "event": "shell-release-2",
+      "offset": 0,
+      "duration": 0
+    },
+    {
+      "id": "rubber-release",
+      "event": "shell-release-3",
+      "offset": 0,
+      "duration": 0
+    }
+  ],
+  "text": [],
+  "study": {
+    "description": "Original illustrative material study; the synthesized sounds do not represent captured physical recordings.",
+    "ending": "settled hold with complete sound decay",
+    "cycles": [
+      {
+        "id": "porcelain",
+        "event": "shell-release-1",
+        "prepare": 0.38,
+        "clear": 0.78,
+        "settle": 1.3,
+        "material": "porcelain",
+        "nextMaterial": "copper",
+        "axis": [
+          1,
+          0.24,
+          0.08
+        ]
+      },
+      {
+        "id": "copper",
+        "event": "shell-release-2",
+        "prepare": 0.46,
+        "clear": 0.92,
+        "settle": 1.55,
+        "material": "copper",
+        "nextMaterial": "rubber",
+        "axis": [
+          -0.28,
+          1,
+          0.12
+        ]
+      },
+      {
+        "id": "rubber",
+        "event": "shell-release-3",
+        "prepare": 0.55,
+        "clear": 1.05,
+        "settle": 1.65,
+        "material": "rubber",
+        "nextMaterial": "satin-ivory",
+        "axis": [
+          0.72,
+          -0.6,
+          0.16
+        ]
+      }
+    ]
+  }
+}

@@ -1,4 +1,4 @@
 interface:
   display_name: "Motion Sound Design"
-  short_description: "Voice, captions and sound timed to meaningful events"
-  default_prompt: "Use $motion-sound-design to direct a clear explanation, align its full captions to the chosen voice take and mix sound around its meaning."
+  short_description: "Voice, captions and material sound on shared events"
+  default_prompt: "Use $motion-sound-design to choose voice, action sound, music or quiet for my film, align captions to the actual take, shape distinct material envelopes on shared events, then inspect and audition the encoded export with separate review evidence."

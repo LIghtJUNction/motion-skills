@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "06f782c750a57236e5f1f9275533046e8b3ec5177feffe3d95745313329ca1cb",
+  "catalogDigest": "5cc7705929e9e2be2e777bccd117a5e1eafda259865da694481d46abf9f46cd8",
   "techniques": [
     {
       "id": "fable-promo",
@@ -1280,7 +1280,7 @@
     },
     {
       "id": "material-event-cinema",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "entry": "techniques/material-event-cinema/REFERENCE.md",
       "files": [
         {
@@ -1288,6 +1288,12 @@
           "sha256": "4bbaabdfff8783e04707725a1b744992bade425c6d8d788a8962a87cbae1fcfb",
           "source": "assets/templates/reference.svg",
           "sourceSha256": "4bbaabdfff8783e04707725a1b744992bade425c6d8d788a8962a87cbae1fcfb"
+        },
+        {
+          "path": "assets/templates/shell-reveal.svg",
+          "sha256": "d99dc9d74f518d3d0d3922650c086120f1e68a582c23d20fe200f213d9a70acf",
+          "source": "assets/templates/shell-reveal.svg",
+          "sourceSha256": "d99dc9d74f518d3d0d3922650c086120f1e68a582c23d20fe200f213d9a70acf"
         },
         {
           "path": "references/material-removal.md",
@@ -1300,6 +1306,12 @@
           "sha256": "6b5102dfe84d5dc71dae808027799eff9cd2b32400425c2fa947919139bc540b",
           "source": "references/phase-continuity.md",
           "sourceSha256": "6b5102dfe84d5dc71dae808027799eff9cd2b32400425c2fa947919139bc540b"
+        },
+        {
+          "path": "references/shell-reveal.md",
+          "sha256": "f05b9707b9088e8bb75ed3b2ce1b348118a14b81f806c03cbea0ed0af186e90a",
+          "source": "references/shell-reveal.md",
+          "sourceSha256": "5ea70a3684bc4d695144db85a1907ae3d68803a3de44b7922a89fb3b3b1fc3da"
         },
         {
           "path": "scripts/event-timeline.mjs",
@@ -1327,9 +1339,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "b7a0202924eeb7aadc8c08c59deb52d3c8f04dc0a1e849a0134cf0dce57f08e5",
+          "sha256": "a6cbeee7e25a8bf52d167ffe4cabc9e4710b7ddd9545bc0fc436658389b721e3",
           "source": "SKILL.md",
-          "sourceSha256": "587b745116f76725b84ea688010ff1a08f1a65765ea5f8d0901c1712f0235a8a"
+          "sourceSha256": "b4f55a4f6ceb1729e4b14ab50381d80980b0bb1b4d3c58e17b179b3903a0fac5"
         }
       ]
     },
@@ -1464,7 +1476,7 @@
     },
     {
       "id": "motion-sound-design",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "entry": "techniques/motion-sound-design/REFERENCE.md",
       "files": [
         {
@@ -1511,15 +1523,21 @@
         },
         {
           "path": "references/reference-analysis.md",
-          "sha256": "0f179b883a213f3b92e007942744cb973d38748fb89d8b73939a3ed9ebb32e17",
+          "sha256": "65c76353e4b9ddfaafd22b5946b63c6e88510b303163264ff4ebabc4a0706cca",
           "source": "references/reference-analysis.md",
-          "sourceSha256": "0f179b883a213f3b92e007942744cb973d38748fb89d8b73939a3ed9ebb32e17"
+          "sourceSha256": "65c76353e4b9ddfaafd22b5946b63c6e88510b303163264ff4ebabc4a0706cca"
         },
         {
           "path": "references/reference-audio.md",
           "sha256": "ccc5ed45d239e09008f79a082a284fc0d28cd760ad5a46852791202c22a479fb",
           "source": "references/reference-audio.md",
           "sourceSha256": "ccc5ed45d239e09008f79a082a284fc0d28cd760ad5a46852791202c22a479fb"
+        },
+        {
+          "path": "references/repeated-material-actions.md",
+          "sha256": "f1cbdb049e3fa8518c4ea4e5788c33e52e64d93a73715aa2347bc04ec57b0daf",
+          "source": "references/repeated-material-actions.md",
+          "sourceSha256": "f1cbdb049e3fa8518c4ea4e5788c33e52e64d93a73715aa2347bc04ec57b0daf"
         },
         {
           "path": "references/rhythmic-voice.md",
@@ -1577,9 +1595,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "af148d1a13e6c36b2db21f0af0b9e49959b9401c6487229717d491043fccd9ca",
+          "sha256": "2215fe3815b22092c982d7417e351d00d59d69b929eaa253c2f3cfd204c1b7ae",
           "source": "SKILL.md",
-          "sourceSha256": "1748eb2e79b626cc3c692f64362c8e5b9cf758d6491d10ac0b682dd424749e15"
+          "sourceSha256": "81b5ca847f4336acd92c871ce9627cd79a20231bf0ff564fbdcf558bd4aa21a9"
         }
       ]
     },

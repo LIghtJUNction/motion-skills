@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+  <defs>
+    <radialGradient id="shell" cx="30%" cy="25%" r="85%"><stop stop-color="#fbfbf6"/><stop offset=".6" stop-color="#d4d7d1"/><stop offset="1" stop-color="#69736d"/></radialGradient>
+    <radialGradient id="core" cx="28%" cy="24%" r="85%"><stop stop-color="#9fc6b4"/><stop offset="1" stop-color="#315c4f"/></radialGradient>
+    <linearGradient id="rim"><stop stop-color="#fbfbf6"/><stop offset="1" stop-color="#929b93"/></linearGradient>
+  </defs>
+  <rect width="1200" height="440" fill="#f5f5f0"/>
+  <g fill="#202a25" font-family="sans-serif"><text x="52" y="64" font-size="25">{{TITLE}}</text><text x="52" y="402" font-size="15">{{CAPTION}}</text></g>
+  <g transform="translate(215 228)"><circle r="101" fill="url(#shell)"/><path d="M-18-99Q5 0 18 99" fill="none" stroke="#35443b" stroke-width="3"/></g>
+  <g stroke="#9ba59d" stroke-width="2" fill="none"><path d="M357 228h65m-12-9 12 9-12 9"/><path d="M767 228h65m-12-9 12 9-12 9"/></g>
+  <g transform="translate(598 228)">
+    <circle r="66" fill="url(#core)"/>
+    <g transform="translate(-64 -6) rotate(-12)"><path d="M0-104A104 104 0 0 0 0 104Z" fill="url(#shell)"/><ellipse rx="28" ry="104" fill="url(#rim)"/><ellipse rx="22" ry="89" fill="#4a5a51"/></g>
+    <g transform="translate(72 7) rotate(12)"><path d="M0-104A104 104 0 0 1 0 104Z" fill="url(#shell)"/><ellipse rx="28" ry="104" fill="url(#rim)"/><ellipse rx="22" ry="89" fill="#4a5a51"/></g>
+  </g>
+  <g transform="translate(977 228)"><circle r="101" fill="url(#core)"/><path d="M-90-48Q0-35 95 34" fill="none" stroke="#203f35" stroke-width="2" opacity=".7"/></g>
+</svg>

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "artifact": "dist/shell-reveal-study/shell-reveal-study.mp4",
+  "kind": "original audiovisual technical study",
+  "reference_media_reused": false,
+  "visual_review": {
+    "status": "performed",
+    "scope": [
+      "Encoded event frames before, at and after each of the three releases",
+      "Authored cavity, cut rim, incoming form and three material states",
+      "Settled ending at 8.6 and 9.3 seconds"
+    ],
+    "observations": [
+      "The background changes on the shared release frame; separation becomes larger on the following frame.",
+      "Shell thickness and inner wall remain visible through the handoff.",
+      "Porcelain, copper and rubber use different reflection and deformation parameters."
+    ],
+    "full_speed_playback": "not-reviewed",
+    "human_acceptance": "not-reviewed"
+  },
+  "audio_review": {
+    "signal": "measured",
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "duration_seconds": 9.6,
+    "integrated_lufs": -20.67,
+    "true_peak_dbtp": -3.14,
+    "loudness_range_lu": 2.6,
+    "true_peak_over_zero": false,
+    "encoded_alignment": {
+      "method": "center of strongest 2ms mono-RMS window within 40ms of each shared event after AAC decoding",
+      "sample_rate": 48000,
+      "window_samples": 96,
+      "cues": [
+        {
+          "event": "shell-release-1",
+          "event_seconds": 1.2,
+          "encoded_anchor_seconds": 1.2000625,
+          "difference_ms": 0.0625
+        },
+        {
+          "event": "shell-release-2",
+          "event_seconds": 3.8,
+          "encoded_anchor_seconds": 3.8,
+          "difference_ms": 0.0
+        },
+        {
+          "event": "shell-release-3",
+          "event_seconds": 6.8,
+          "encoded_anchor_seconds": 6.8,
+          "difference_ms": 0.0
+        }
+      ],
+      "last_second_mono_sample_peak": 0.0,
+      "perceptual_alignment": "not-reviewed"
+    },
+    "listening": "not-reviewed",
+    "mix_balance": "not-reviewed",
+    "mono_mobile": "not-reviewed",
+    "human_acceptance": "not-reviewed"
+  },
+  "verification": {
+    "shared_plan_valid": true,
+    "frame_count": 288,
+    "retiming": {
+      "event": "shell-release-2",
+      "shift_seconds": 0.2,
+      "audio_anchor_shift_samples": 9600,
+      "sample_rate": 48000,
+      "other_release_anchors_unchanged": true
+    },
+    "declared_pcm_quiet_intervals": 4,
+    "encoded_delivery": "passed",
+    "critical_frames_sampled": 13,
+    "out_of_order_same_frame": true,
+    "settled_ending_identical_frames": [
+      8.6,
+      9.3
+    ],
+    "browser_errors": [],
+    "routing_tests": {
+      "passed": 31,
+      "failed": 0
+    },
+    "catalog_skills_validated": 42,
+    "offline_resource_files_validated": 231
+  },
+  "limitations": [
+    "Synthesis illustrates intended material responses; no physical recording or calibrated simulation is claimed.",
+    "A two-millisecond maximum-RMS window defines the technical audio anchor; perceptual alignment needs listening.",
+    "The finite study ends in a hold and does not claim a seamless audio loop."
+  ]
+}
