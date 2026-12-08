@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "last-change-at-dawn-2026-12-09",
+  "classification": "negative-example",
+  "status": "user_rejected",
+  "recommendation_eligible": false,
+  "feedback_date": "2026-12-09",
+  "timezone": "Asia/Taipei",
+  "owner_feedback": {
+    "quote": "不行不行，继续迭代!你要做2d，最好还能3d然后绑定骨骼做精美动画!而不是这样和放幻灯片一样!而且你这个也不可爱，嘴型也对不上。",
+    "scope": "The complete 27.6-second asset-based anime dialogue: slideshow-like portrait staging, insufficient character appeal and mouth shapes that do not match speech. The request calls for genuine 2D articulated performance, preferably also 3D skeletal animation; it does not reject anime or photographs as media.",
+    "numeric_rating": null,
+    "requested_action": "Continue with appealing characters, a real articulated or skeletal performance system, continuous acting and speech-aligned mouth animation."
+  },
+  "artifacts": [
+    {
+      "name": "last-change-at-dawn.mp4",
+      "bytes": 7413958,
+      "sha256": "0e3f2a8c77efe5f2845388acd36e3ad3b3415eb7f3192ce9a5270422fc45028b",
+      "role": "rejected-film",
+      "delivery": "Previously delivered privately for owner review; retained as an explicitly rejected reference.",
+      "duration_seconds": 27.6,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30
+    }
+  ],
+  "source": {
+    "repository": "LIghtJUNction/motion-skills",
+    "production_path": "studio/last-change-at-dawn",
+    "source_commit": "76e7355935abde29a38beef5e750cc8cf0eeeb10",
+    "local_reference": "Existing private video and source; do not create a public negative-example media release."
+  },
+  "analysis_attribution": "The owner's quotation is the rejection. The construction findings below come from the inspected scene and timeline; they are assistant analysis, not additional owner quotations or an audio audition.",
+  "review_scope": {
+    "completed": [
+      "Explicit owner feedback on the delivered video",
+      "Exact delivered MP4 SHA-256 verification",
+      "Source, timeline and prior encoded-frame review records"
+    ],
+    "not_performed": [
+      "Complete real-time audiovisual playback by assistant",
+      "Auditory review of the final dialogue and mix by assistant"
+    ]
+  },
+  "findings": [
+    {
+      "id": "slideshow-like-performance",
+      "evidence": "The implementation samples three authored portrait expressions per character, adds very small root motion, reframes the camera and cuts to photographic stills. It does not contain articulated limbs, a deforming character rig or continuous facial action. The owner explicitly describes the result as resembling a slideshow.",
+      "correction": "For the requested next iteration, author or obtain an actual 2D articulated or deforming rig; use a 3D skeletal character when it serves the brief and is available. Render continuous intention, preparation, body action and recovery. Show the deformation and acting in the encoded result; a bone hierarchy alone is not sufficient."
+    },
+    {
+      "id": "character-appeal",
+      "evidence": "The owner explicitly says the characters are not cute. Moving from juvenile animal drawings to adult-proportion anime portraits did not establish the desired appeal.",
+      "correction": "Review the actual character design in neutral, expressive and moving poses before extending the film. Develop appeal through silhouette, facial proportions, gaze, expression and personality while retaining the earlier rejection of childish cartoon styling. Do not infer approval from adult proportions or the anime category alone."
+    },
+    {
+      "id": "mouth-speech-mismatch",
+      "evidence": "The owner reports that the mouth shapes do not match the speech. The source uses expression swaps and does not implement speech-driven mouth articulation; the prior method description explicitly disclaimed phonetic lip synchronization.",
+      "correction": "Use the actual selected speech to drive timed mouth shapes, jaw motion and relevant closures. Derive phoneme or viseme timing from a supported aligner or carefully authored intervals, label estimates, and review coarticulation and rests in the final clip. Expression changes or an amplitude opening channel by themselves do not satisfy the requested lip matching."
+    },
+    {
+      "id": "medium-and-review-scope",
+      "evidence": "The feedback requests better character animation and mouth matching. It does not reject anime artwork, photographs, textures or the presence of real image assets. Prior technical and sampled-frame checks assessed narrower properties.",
+      "correction": "Retain suitable materials as inputs to the improved rigged production. Mark this video and its source user-rejected, preserve earlier checks as historical evidence and do not recommend the unchanged portrait treatment as polished character animation. Record complete playback, heard synchronization and user aesthetic acceptance separately."
+    }
+  ],
+  "disposition": [
+    "Archive this exact video and source as a negative example with recommendation_eligible=false.",
+    "Replace candidate_awaiting_user_review and pending acceptance with user_rejected and rejected; the owner's decision supersedes prior AI visual observations as taste evidence.",
+    "Keep useful provenance, texture, cropping and compositing procedures available for briefs that explicitly permit limited-motion portrait comics.",
+    "For this user's requested polished animation, do not deliver expression-sheet swaps, camera drift or still-image inserts as substitutes for continuous articulated acting and speech-aligned mouth animation.",
+    "Do not generalize this rejection into a ban on anime, real photographs or mixed-media scenes.",
+    "Do not characterize the voice timbre or soundtrack as newly rejected; the explicit audiovisual defect is mouth matching."
+  ]
+}

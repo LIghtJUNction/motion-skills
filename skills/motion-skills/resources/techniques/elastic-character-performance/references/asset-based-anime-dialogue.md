@@ -1,6 +1,8 @@
-# Asset-Based Anime Dialogue
+# Asset-Based Anime Dialogue — Limited-Motion Negative Example
 
-Use this workflow when the brief calls for adult-proportion anime characters, real image materials and a restrained conversational scene. Compose character artwork, photographs, textures, voice and editorial timing as separate inputs. Carry the user's visual preference from [dialogue comedy](dialogue-comedy.md#calibrate-the-characters-visual-age-and-medium) into the actual asset selection.
+Retain the asset organization and photographic-compositing procedures below for briefs that explicitly permit limited-motion portrait comics. The [owner rejected the executed example](../../../../references/feedback/last-change-at-dawn.json) for slideshow-like staging, insufficient character appeal and mouth/speech mismatch. Its status is `user_rejected`; do not recommend it as polished character animation.
+
+For the requested next iteration, use a genuine articulated or deforming 2D character, or a suitable 3D skeletal rig, with continuous acting and speech-aligned mouth animation. Keep anime artwork, photographs and textures as useful inputs when they fit the scene. Carry forward the earlier [visual-age preference](dialogue-comedy.md#calibrate-the-characters-visual-age-and-medium) without treating adult proportions or anime styling as automatic evidence of appeal.
 
 ## 1. Establish the media cast
 
@@ -16,7 +18,7 @@ Prepare only the expressions the exchange needs. Match head placement, pose, cro
 
 The executed example uses three expressions per character in a 1536 × 1024 transparent atlas, sampled as three 512 × 1024 cells. These dimensions describe that asset contract, not a universal format. Its single-character reverse shots retain a complete focal face and avoid unintended half-faces cut off at the frame edge; the two-shot establishes the relationship between the characters. Expression sampling preserves the authored character image.
 
-Keep motion within the available controls. Expression swaps, small root changes and camera reframing can support a dynamic comic. Add a full rig, articulated action or mouth animation only when those controls and matching artwork actually exist. Do not describe a three-expression atlas as a continuously animated face.
+Expression swaps, small root changes and camera reframing describe the limited method executed here. When the brief requires continuous character animation, obtain or author the necessary rig and artwork before extending production. Direct articulated body preparation, action and recovery, then align supported mouth shapes to the selected speech. Do not use the missing controls as a reason to deliver the same three-expression portrait treatment under a different name.
 
 ## 3. Integrate the photographs into one room
 
@@ -49,4 +51,4 @@ Describe the implemented performance as asset-based cutout compositing with auth
 
 Check encoded media, caption timing, asset continuity, source dimensions, alpha edges and reveal order. Review visual composition, complete real-time playback and actual listening as separate scopes. A valid file, matched timestamp or successful technical check does not decide whether the style, voice or humor suits the user.
 
-Record the example as `candidate_awaiting_user_review`. Its audio has not received auditory review in the production environment. Keep that limitation explicit and do not label the film accepted, pleasant-sounding or approved on the strength of signal measurements or sampled images. Preserve the earlier rejected film as a separate negative example; producing this replacement does not revise the owner's judgment of that film.
+Record this example as `user_rejected`, with `recommendation_eligible: false`. The owner has judged its movement, appeal and mouth matching; its audio still has not received auditory review in the production environment. Preserve technical measurements and sampled images as historical evidence only. A new candidate needs actual articulated performance, speech-driven mouth shapes, continuous playback and heard synchronization checks; no accepted status is assigned in advance. Both this film and the earlier childish-cartoon film remain separate negative examples.

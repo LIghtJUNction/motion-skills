@@ -1,8 +1,10 @@
-# 最后一处 / One Last Change
+# 最后一处 / One Last Change — 反面教材
 
 27.6 秒的中文动漫动态漫画。两位成年朋友在深夜聊“最后一处修改”，到说晚安时才发现窗外已经天亮。成片规格为 1920 × 1080、30 fps，带 9 段中文配音、原创合成配乐和硬字幕。
 
-**状态：candidate_awaiting_user_review。** 这是对用户否定幼儿卡通画风后的新尝试，不代表用户已接受。旧片保留为[反面教材](../chinese-nailed-it/README.md)；本片使用正常成年比例的细腻动漫立绘与真实摄影素材。
+**状态：user_rejected / negative-example。** 用户明确拒绝本片的幻灯片式立绘、缺乏可爱感和嘴型与语音不匹配，要求继续制作具有真实关节或骨骼驱动的连续表演，并加入语音驱动口型。2D 是当前要求，3D 骨骼动画是鼓励方向。完整原话与成片哈希见[反馈记录](../../skills/motion-skills/references/feedback/last-change-at-dawn.json)。
+
+本片保留为失败分析用源码，不作为精美角色动画推荐。用户仍允许动漫、照片和贴图；本次否定针对角色吸引力、实际表演和口型。此前[幼稚卡通负例](../chinese-nailed-it/README.md)的判断也保持有效。
 
 ## 画面与声音
 
@@ -46,6 +48,6 @@ Linux 默认字体位于 `/usr/share/fonts/opentype/noto/`。其他平台可通�
 
 ## 审阅范围
 
-`review.json` 记录最终成片的哈希、实际编解码检查、抽帧检查和审阅边界。已进行关键帧视觉检查及波形/响度测量；**未进行实际听觉审听，用户尚未反馈本片是否合意。** 技术可播放、文字不被裁切和风格方向判断，不能替代用户的审美意见。
+`review.json` 记录最终成片的哈希、实际编解码检查、抽帧检查和审阅边界。已进行的关键帧视觉检查及波形/响度测量保留为历史技术记录。**用户已明确拒绝本片；制作环境未进行实际听觉审听。** 后续版本需要验证角色的连续关节表演、可爱感与语音驱动口型，并单独记录实际播放、听觉审听和用户评价。
 
-本案例的可复用方法见 [asset-based-anime-dialogue](../../skills/elastic-character-performance/references/asset-based-anime-dialogue.md)。
+本案例的素材组织与摄影合成记录见 [asset-based-anime-dialogue](../../skills/elastic-character-performance/references/asset-based-anime-dialogue.md)。这些步骤可用于明确允许有限运动的动态漫画；本片不满足此次精美角色动画的要求。

@@ -1,7 +1,7 @@
 {
   "title": "最后一处",
-  "status": "candidate_awaiting_user_review",
-  "user_acceptance": "pending",
+  "status": "user_rejected",
+  "user_acceptance": "rejected",
   "recommendation_eligible": false,
   "created_date": "2026-12-09",
   "artifact": {
@@ -118,7 +118,9 @@
     "corrections_applied": [
       "Removed cropped listener faces from close reverse shots.",
       "Applied light background blur to the morning photograph."
-    ]
+    ],
+    "status": "historical_findings_superseded_by_owner_rejection",
+    "scope_note": "Earlier sampled-frame readability and material observations remain historical evidence. They do not establish character-animation quality or owner acceptance."
   },
   "audio_review": {
     "listening_review": "not_performed",
@@ -128,12 +130,20 @@
     "music_silence": [
       19.85,
       23.55
-    ]
+    ],
+    "owner_reported_issue": "Mouth shapes do not match speech. No new voice-timbre or soundtrack judgment is inferred."
   },
   "playback_review": {
     "full_decode": "passed",
     "real_time_audiovisual_playback": "not_performed"
   },
   "method": "Three-expression original portrait atlases, small root movement, photographic still cutaways and camera reframing; no phonetic lip-sync claim.",
-  "source_media_policy": "Text source in Git; exact binary image/audio inputs in a separately delivered production archive."
+  "source_media_policy": "Text source in Git; exact binary image/audio inputs in a separately delivered production archive.",
+  "classification": "negative-example",
+  "owner_feedback": {
+    "quote": "不行不行，继续迭代!你要做2d，最好还能3d然后绑定骨骼做精美动画!而不是这样和放幻灯片一样!而且你这个也不可爱，嘴型也对不上。",
+    "record": "../../skills/motion-skills/references/feedback/last-change-at-dawn.json",
+    "scope": "Slideshow-like portrait staging, insufficient appeal and speech/mouth mismatch; genuine articulated animation requested."
+  },
+  "publication": "Archived negative example; not eligible for recommended or promotional placement."
 }

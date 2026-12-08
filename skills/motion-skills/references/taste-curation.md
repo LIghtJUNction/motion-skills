@@ -28,6 +28,8 @@ For narrated explainers, the [p2mcp negative example](feedback/p2mcp-explainer.j
 
 For cute-character requests, the [Chinese tongue-twister negative example](feedback/chinese-nailed-it.json) records the owner's rejection of a childish visual treatment while explicitly allowing cuteness and anime. Apply that preference to analogous work for this owner. Rebuild the cast, scene and visual material together; avoid preserving the rejected animal-lesson construction under different colors. When real materials or textures are requested, inspect and use actual image assets in the composition. Earlier AI frame approval remains historical evidence and cannot override the owner's rejection.
 
+The subsequent [last-change-at-dawn negative example](feedback/last-change-at-dawn.json) records a different failure: the owner rejected slideshow-like anime portrait staging, insufficient appeal and mouth/speech mismatch. Retain anime and photographic media where suitable, while requiring an actual articulated or skeletal performance and speech-driven mouth shapes for the requested replacement. The prior asset-based candidate is now rejected; material presence, readable captions and a timed reveal do not close those character-animation requirements.
+
 ## Review meaning, picture and type
 
 Apply [the expression review](expression-review.md) to each included shot. In the existing reason, sample observations and issues, address its contribution, focal hierarchy and the purpose of every retained text layer; record deliberate text absence as well. Remove empty slogans, repeated technical labels and redundant dialogue. Recompose after deletion, and let a failed dimension trigger rework even when the other dimensions are polished.
