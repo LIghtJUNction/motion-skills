@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "chinese-nailed-it-2026-12-09",
+  "classification": "negative-example",
+  "status": "rejected",
+  "recommendation_eligible": false,
+  "feedback_date": "2026-12-09",
+  "timezone": "Asia/Taipei",
+  "owner_feedback": {
+    "quote": "nonono拒绝这种幼稚画风，可以可爱但是不能幼稚，可以动漫，但是不要那种幼稚卡通风格。这个记录未反面教材，你再试试，我建议你使用真实素材，贴图，我鼓励你使用素材完成。",
+    "scope": "The complete 32.6-second Chinese tongue-twister cartoon, specifically its childish visual direction. Apply the correction to analogous cute-character work for this owner; anime and cuteness remain allowed.",
+    "numeric_rating": null,
+    "requested_action": "Record this film as a negative example and make a new attempt using actual image assets, textures and materials."
+  },
+  "artifacts": [
+    {
+      "name": "chinese-nailed-it.mp4",
+      "bytes": 5419618,
+      "sha256": "c290a9739befa678f1205dc4fd6202b82475e254ab8e9900d6306f335c3b5ea1",
+      "role": "rejected-film",
+      "delivery": "Previously delivered privately for owner review; no new public media publication.",
+      "duration_seconds": 32.6,
+      "width": 1080,
+      "height": 1440,
+      "fps": 30
+    }
+  ],
+  "source": {
+    "repository": "LIghtJUNction/motion-skills",
+    "production_path": "studio/chinese-nailed-it",
+    "source_commit": "2ad59b6888f9196d7c4d50fd1fe49a5bfa32fce4",
+    "local_reference": "Retain the already delivered artifact as a rejected reference; source remains an explicitly labeled negative example."
+  },
+  "analysis_attribution": "The owner's quotation supplies the rejection and requested direction. The findings below are assistant analysis of the previously viewed film and its source, not additional owner quotations or an audio audition.",
+  "review_scope": {
+    "completed": [
+      "Explicit owner rejection of the delivered film",
+      "SHA-256 verification of the exact delivered MP4",
+      "Prior sampled-frame and source inspection"
+    ],
+    "not_performed": [
+      "Complete real-time audiovisual playback by assistant",
+      "Audition of the actual dialogue and final mix by assistant"
+    ]
+  },
+  "findings": [
+    {
+      "id": "child-directed-character-design",
+      "evidence": "The delivered cast uses very large heads, compact animal bodies, broad rounded outlines, prominent cheek blush and pastel clothing. Combined with a cream-and-candy palette, the treatment reads as a young-child cartoon. The owner explicitly rejects that visual reading.",
+      "correction": "For this owner's comparable briefs, preserve cute expression and character appeal while choosing proportions, line treatment, costume, color and framing appropriate to the requested anime or other non-childish reference. Inspect actual cast artwork before rigging or extending the film."
+    },
+    {
+      "id": "preschool-lesson-staging",
+      "evidence": "The film stages a rabbit and fox beside rounded number cards, soft confirmation marks and a '可爱满分' reward. These choices reinforce a preschool learning-video association; this is analysis of the rendered construction, not a separate owner quotation.",
+      "correction": "Redesign the cast, setting, visual material and comic situation together. Use expressive acting and the scene's relationship to create charm. Recoloring the same animal lesson, changing words or sharpening the outline leaves the rejected construction intact."
+    },
+    {
+      "id": "asset-request-and-medium",
+      "evidence": "The owner recommends real materials and textures and explicitly encourages using assets. The rejected film drew its cast and props from code-native shapes.",
+      "correction": "Build the next applicable direction from inspected supplied, licensed or generated raster artwork, character sprites, photographs, cutouts or material textures. Retain source identities, provenance and shot usage. Let code animate and composite these assets; do not silently replace the requested visible media with simple procedural stand-ins."
+    },
+    {
+      "id": "prior-review-scope",
+      "evidence": "The previous independent review accepted sampled-frame readability and story legibility. It did not establish owner taste acceptance, and full playback and listening remained unperformed. The owner's subsequent rejection is authoritative for the film's aesthetic disposition.",
+      "correction": "Mark the old review and source as user-rejected. Preserve earlier technical observations as historical evidence only. A new asset treatment needs actual new rendered evidence; neither a successful export nor an AI review can undo this rejection."
+    }
+  ],
+  "disposition": [
+    "Archive the source as a negative example and exclude the unchanged film from recommended or promotional placements.",
+    "Do not delete the user's privately delivered file or republish the rejected media as a new public negative-example release.",
+    "Allow cute and anime directions. Do not generalize this preference into a ban on all cartoons, animals, pastel palettes, code-native imagery or synthesized voices.",
+    "No new defect in pronunciation or audio quality is attributed to this feedback; its explicit target is visual style.",
+    "The replacement remains a separate candidate until its actual visual and listening review is recorded; production permission is not aesthetic acceptance."
+  ]
+}

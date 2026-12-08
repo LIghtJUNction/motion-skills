@@ -1137,9 +1137,9 @@
         },
         {
           "path": "references/dialogue-comedy.md",
-          "sha256": "bebd682b25d286020f8a11d350a08c2c0c56b84bc988be2b2ded95dac211c308",
+          "sha256": "b41cf1733f0d92eea8012cac630e4223ba88f8296586348b39e47d7b7e565388",
           "source": "references/dialogue-comedy.md",
-          "sourceSha256": "bebd682b25d286020f8a11d350a08c2c0c56b84bc988be2b2ded95dac211c308"
+          "sourceSha256": "4c178f00a1c2118a22d78986cedf525715e300fca0fe9cf265eb4b6d5f8cc7f7"
         },
         {
           "path": "references/performance-review.md",
@@ -1179,9 +1179,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "175aca9c01ce714b41eeaf4fda8345f1740ff031be2259b8397f0f55e03a6231",
+          "sha256": "561fcfcb129ddf49feb925e0409015db6ffff2cec9e5c8154b878bab08d576c8",
           "source": "SKILL.md",
-          "sourceSha256": "5c70cc7f44b431da148980f074161715019edb928d9bedc6ff7a8c4af98eb255"
+          "sourceSha256": "e01ff2623cb3911dc1f617c5f416c860f075f6e0975a09712e3b3c8993976f96"
         }
       ]
     },
@@ -1807,9 +1807,9 @@
         },
         {
           "path": "references/character-dialogue.md",
-          "sha256": "910b9685cee5434b04f12eb927547fdfac8f482686ab7cdc6d6ae3d92fb54428",
+          "sha256": "4550c2b4e85188fa39bbecf7506a0cb9687c1e7816fc3e8b5be88e9d392db263",
           "source": "references/character-dialogue.md",
-          "sourceSha256": "910b9685cee5434b04f12eb927547fdfac8f482686ab7cdc6d6ae3d92fb54428"
+          "sourceSha256": "37a823e92532e467358cc9abe294874c240effb1ebe25a3c4fe5923b41125c5e"
         },
         {
           "path": "references/explainer-voice.md",

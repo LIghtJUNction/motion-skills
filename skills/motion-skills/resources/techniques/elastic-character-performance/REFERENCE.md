@@ -14,6 +14,8 @@ Render representative intention, difficult-contact and result poses with the int
 
 For cute cartoon conversations, character comedy or a spoken reversal, read [dialogue comedy](references/dialogue-comedy.md) and compose with `motion-sound-design`. Establish opposing intentions, audition the hardest exchange, then let the chosen takes drive mouth activity, listener reactions and captions on one clock. Distinguish amplitude-driven speech activity from phoneme-aligned articulation. Preserve the listener's changed state and deliberate silence; a bouncing portrait alone does not demonstrate body performance.
 
+For cute or anime dialogue, apply the visual-age and media calibration in [dialogue comedy](references/dialogue-comedy.md#calibrate-the-characters-visual-age-and-medium). Inspect the actual cast artwork and representative composition before choosing a rig. When the user asks for supplied, generated or sourced artwork and textures, make those assets visible in the final scene; do not lower the design to a convenient procedural mascot.
+
 ## Build a transferable performance
 
 Read [character direction](references/character-direction.md) before blocking a character in a new setting. Separate three inputs: an identity specification, an interaction scene and an action score. Treat “any scene / any action” as replaceable inputs that require scene-specific staging and validation. Choose the renderer and available controls for the requested result; a prompt or a seed does not supply missing geometry, motion control or verified continuity.

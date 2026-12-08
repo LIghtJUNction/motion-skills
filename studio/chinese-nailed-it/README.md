@@ -1,8 +1,14 @@
-# 中文？拿捏！
+# 中文？拿捏！ — rejected visual direction
+
+## Disposition: negative example
+
+On 2026-12-09, the owner rejected this film's childish visual style and requested a new attempt using actual image assets and textures. Cute characters and anime remain acceptable directions. The [exact feedback and artifact record](../../skills/motion-skills/references/feedback/chinese-nailed-it.json) controls its disposition; the earlier sampled-frame review does not establish owner approval.
+
+This source is retained for studying the failure. Do not recommend or promote the unchanged film as a successful character example. The observed combination of oversized animal heads, broad rounded outlines, cream-and-candy colors and lesson cards requires a different art direction, not a color-only revision.
 
 A 32.6-second original cartoon dialogue made as a private review copy. A confident rabbit repeats an easy phrase, loses track of a tongue twister, and discovers a more suitable talent: being a reaction sticker. The fox remains calm throughout the exchange.
 
-## Direction
+## Recorded construction
 
 The reference supplied the conversational rhythm: confidence, an easy exchange, a sudden increase in difficulty, and a reaction. The cast, Chinese script, drawn assets, animation, music and action effects were authored for this example. The reference video, its avatar artwork and its audio are not included.
 
@@ -41,4 +47,4 @@ The encoded reference copy contains 978 frames and 11 dialogue takes. Dialogue, 
 
 An independent visual review inspected the opening, escalation, confusion and ending with samples spaced 0.25–0.5 seconds apart. The reviewed frames preserve character identity, readable Chinese text and the cause of the final joke. The closing line uses a separate caption background to remain legible over the costume.
 
-Auditory review and real-time audiovisual playback were not performed in the production environment. The media is supplied for the user's viewing and listening review; naturalness, pronunciation and the joke's audible timing remain listening judgments. See `review.json` for the exact evidence scope.
+Auditory review and real-time audiovisual playback were not performed in the production environment. The owner has now rejected its visual direction. Naturalness, pronunciation and the joke's audible timing remain unreviewed listening judgments; this visual feedback does not establish a new audio defect. See `review.json` for the exact evidence scope.

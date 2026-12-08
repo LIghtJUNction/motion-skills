@@ -20,6 +20,8 @@ Differentiate speakers through delivery as well as timbre. One actor may answer 
 
 Record the actual review status. Synthesis success proves that audio was produced. Waveform measurements prove signal properties. Speech recognition can help find missing or substituted words. None of these establishes a pleasant performance or replaces hearing the encoded result.
 
+Carry the chosen character art and scene tone into voice and sound direction. For the owner's [rejected childish cartoon](../../motion-skills/references/feedback/chinese-nailed-it.json), the explicit criticism concerns visual style; do not invent an additional audio rejection. In a more mature anime or photographic composition, audition conversational delivery and effects that suit that setting. Cuteness does not require childlike pitch, constant squeaks or a lesson-reward cue after every answer.
+
 ## Select takes before locking picture
 
 Retain each chosen phrase as a separate local asset. Measure its leading silence, first audible word, meaningful internal stresses and end of speech. Preserve useful breath and room tone. Trim deliberately, and keep the trim offsets in the product's line records.

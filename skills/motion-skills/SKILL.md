@@ -85,6 +85,10 @@ Within this director, when the user says “做一个 fable 宣传片风格的�
 
 For the optional routing helper, pass the exact request in `prompt`, a style alias in `style`, or `fable-promo` in `requested_skills`. A product merely named Fable does not request this style. Respect explicit exclusions; delivery-only requests continue to bypass production.
 
+## Calibrate cute character requests
+
+Apply the [recorded character-style rejection](references/feedback/chinese-nailed-it.json) to analogous work for this owner: cute and anime are welcome, while the rejected low-age mascot-and-lesson treatment is not the target. Read the character package's visual-age and media calibration before expanding a replacement. Inspect real cast artwork and its scene together; when the brief calls for materials or textures, use supplied, licensed or generated image assets and keep their origins explicit. A new palette over the old character construction does not resolve the feedback.
+
 ## Direct virtual characters
 
 For a voiced comic scene, read the character package's dialogue-comedy reference and the audio package's character-dialogue reference. Transfer an inspected reference's expectation and response pattern while inventing the cast and situation. Keep visual observations, timing measurements and heard performance separate. Static reference avatars do not establish articulated acting; select and verify the degree of character performance the current brief needs. Use `character-dialogue` together with `dialogue-voice`, and keep both visual and audio prerequisites explicit.

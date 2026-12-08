@@ -10,6 +10,16 @@ Inspect a supplied reference on three separate tracks: visible staging, measured
 
 Choose a progression with a clear cause. A short exchange might establish a simple rule, confirm it once, complicate it and reveal a consequence. Omit stages that slow the particular joke. Do not fill a fixed shot count, add a difficulty ladder to every subject or explain the punchline after the reaction already makes it clear.
 
+## Calibrate the character's visual age and medium
+
+Apply the current owner's preference before choosing a character construction. The [Chinese tongue-twister negative example](../../../../references/feedback/chinese-nailed-it.json) records an explicit rejection of a childish cartoon treatment while allowing cute characters and anime. For comparable work, create charm through expression, personality, pose and the relationship between the cast. Do not automatically translate “cute” into oversized animal heads, toy-like bodies, thick rounded outlines, candy colors and preschool lesson cards.
+
+Judge the combined image rather than banning an isolated feature. The rejected film's proportions, palette, number cards and reward graphic reinforced the same low-age reading. Replacing its colors or words would preserve that direction. Reconsider the cast, scene, framing and visual materials together; retain the user's permission to use anime and other appealing character art.
+
+When the brief asks for real materials or textures, assemble an actual media cast before writing the full choreography. Inspect supplied artwork, licensed sprites or generated character images together with the intended photographs, cutouts and material maps. Record each asset's source or generation record, reuse terms, pixel dimensions, alpha treatment, identity, expressions and assigned shot role. Keep the final asset available locally for rendering; a URL, a prompt or a procedural placeholder does not satisfy the visible asset requirement.
+
+Make a representative composition and the hardest short expression change with those assets. Inspect the face, silhouette, crop, alpha edges, resolution, color integration and expression consistency at delivery size. Use expression swaps, separate artwork layers, bounded warps and camera motion only within the asset's available controls. Preserve the illustration instead of replacing it with a simple mascot to obtain easier animation. This is an internal production step, not another approval request.
+
 ## Lock the cast before extending the film
 
 Define each actor's silhouette, proportions, face landmarks, costume, resting pose and screen side. Assign a temperament and conversational objective separately from appearance. A friendly design can perform impatience, confidence, suspicion or embarrassment without losing its identity.
