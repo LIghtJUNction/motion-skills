@@ -5,6 +5,10 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
+<a href="docs/specular-relay.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/specular-relay-2026-12-09/specular-relay-preview.gif" alt="折光接力 — 金属展开、通道穿越、玻璃聚合与形体重组。8 秒无声节选，点击观看完整 30 秒有声影片与制作方法。" width="100%" />
+</a>
+
 <a href="docs/type-shift.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/type-shift-2026-12-09/type-shift-preview.gif" alt="TYPE / SHIFT — large letterforms resolve from pixels, bend through optical fields and leave delayed outlines. Open the complete 32-second film with original sound and editable source. 字形变奏：点击观看完整有声影片与制作方法。" width="100%" />
 </a>
@@ -55,3 +59,9 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 让同一角色进入不同场景，完成有明确过程和结果的动作。[角色表演方法](docs/character-performance.zh-CN.md)包含身份一致性、表演重定向、移动地面、抓握与放手，以及零依赖接触计算。造型、构图和身体表演另行验收，计算正确不代表作品达标。
 
 直接告诉总技能：`使用 motion skills，让这个角色在这个场景完成这个动作。`
+
+## 把制作过程放进成片
+
+明确要求时，调用 [Process to Film](skills/process-to-film/SKILL.md)，把结构搭建、组件完善与组合、材质和灯光变化编进视频。镜头根据作品绕行、推进、穿入或观察细节，最后落到完整成品；真实制作记录与演示重建分别保留说明。
+
+可以直接说：`用 motion skills 制作这个视频，包含制作过程，动态视角，最后展示渲染成品。` 参见[使用方法](docs/process-to-film.zh-CN.md)和[空间装置、字形构造两个可运行示例](studio/process-study/README.md)。

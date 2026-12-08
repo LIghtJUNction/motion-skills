@@ -5,6 +5,10 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
+<a href="docs/specular-relay.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/specular-relay-2026-12-09/specular-relay-preview.gif" alt="Specular Relay — chrome and glass unfold into a reflective corridor, gather and reassemble. This eight-second silent preview opens the complete 30-second film with original sound." width="100%" />
+</a>
+
 <a href="docs/type-shift.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/type-shift-2026-12-09/type-shift-preview.gif" alt="TYPE / SHIFT — large letterforms resolve from pixels, bend through optical fields and leave delayed outlines. Open the complete 32-second film with original sound and editable source. 字形变奏：点击观看完整有声影片与制作方法。" width="100%" />
 </a>
@@ -55,3 +59,9 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 Keep one character recognizable across new scenes and tasks. The [character performance method](skills/elastic-character-performance/SKILL.md) covers identity, performance transfer, moving supports, grasping and release, with a dependency-free contact helper. Visual direction and performance quality require their own rendered review.
 
 Invoke the director with `Use motion skills to make this character perform this action in this scene.`
+
+## Making-of inside the film
+
+When requested, [Process to Film](skills/process-to-film/SKILL.md) carries unfinished structure, component refinement, assembly, materials and light into the finished picture. It designs connected camera travel and a deliberate final reveal from the work, while keeping real checkpoints distinct from reconstructed presentation.
+
+Invoke the director with `Use motion skills to include the making process in this film, with dynamic viewpoints and a final render reveal.` Explore the [two runnable spatial and glyph studies](studio/process-study/README.md) or the [Chinese guide](docs/process-to-film.zh-CN.md).
