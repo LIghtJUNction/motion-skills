@@ -540,6 +540,12 @@
           "sourceSha256": "ee2f968e0fa64ac83c1840365b291d336b6df8de0e69eef6553ca49ec6086664"
         },
         {
+          "path": "assets/templates/scale-relay.svg",
+          "sha256": "2f1c6ea5143f077cb84618d134d50ff4b3c176f28df12e910c3fcceb9b342623",
+          "source": "assets/templates/scale-relay.svg",
+          "sourceSha256": "2f1c6ea5143f077cb84618d134d50ff4b3c176f28df12e910c3fcceb9b342623"
+        },
+        {
           "path": "assets/templates/slice-relay.svg",
           "sha256": "5fa9da46049fa54b088eba300619e6246ea292f6b4b130bf3267905c347f37c4",
           "source": "assets/templates/slice-relay.svg",
@@ -550,6 +556,12 @@
           "sha256": "1dca56b1b0c1f318c4fc190bf1e7d9a2acad9b4275861528a5b3c73317f3a2bd",
           "source": "references/graphic-relay.md",
           "sourceSha256": "687019b20009e1b733466325a1a91044245455a3123dbbd785440947c18eb641"
+        },
+        {
+          "path": "references/scale-relay-compositing.md",
+          "sha256": "402923e88b883d3c3714cc38c7977b4e2e216ee67a65ec8ecb08bc711884aa95",
+          "source": "references/scale-relay-compositing.md",
+          "sourceSha256": "402923e88b883d3c3714cc38c7977b4e2e216ee67a65ec8ecb08bc711884aa95"
         },
         {
           "path": "references/shot-score.md",
@@ -571,9 +583,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "00f7165d985bb3e3d094f25a5b0fed46ba6a75befb0483b25cdcb78074af4c89",
+          "sha256": "d168defe00fd21994f3f1b946a50191298624345371bd91780e1ed5a61ac0e42",
           "source": "SKILL.md",
-          "sourceSha256": "6e541b0cbf8d361941b089fb6c16d2721d25f3726523308dd80fcae07c99afd9"
+          "sourceSha256": "0bbf1dc3bafc8816b04437193b848731bea117f4fa182c0c208d13b53d5e2f5f"
         }
       ]
     },

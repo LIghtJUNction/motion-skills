@@ -17,6 +17,8 @@ Omit this technique when one action, a measured outcome, a system mechanism or a
 
 For experimental graphic films, read [graphic passages and short transitions](references/graphic-relay.md). Give each passage a recognizable local rule, and place brief image sampling or scale changes between resolved views. Assign the boundary to one compositor; retain a focal area, direction or contour only when it helps the edit. A clear cut may connect unrelated subjects. For a purely abstract study, declare its visual question and expressive purpose.
 
+For a cinematic sequence that connects different scales through attention, motion and bounded color changes, read [scale relay and bounded color compositing](references/scale-relay-compositing.md). Derive clean and color-treated regions from the same source frame and transform. Keep editorial scale cuts separate from literal object continuity; give the resolved product view its own useful hold.
+
 Use [slice-relay.mjs](scripts/slice-relay.mjs) when an existing image needs directional strip stretching. It supplies image sampling, not a required sequence or sound grid. Compose typography, finite instances and continuous surfaces only for the passages that need them.
 
 ## Define color roles

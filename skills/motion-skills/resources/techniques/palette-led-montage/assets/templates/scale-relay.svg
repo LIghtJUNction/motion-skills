@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="640" viewBox="0 0 1120 640" role="img" aria-labelledby="title desc">
+<title id="title">Same-frame color partition study</title>
+<desc id="desc">Two views of the same abstract contour. A rectangular color transform on the right preserves the same contour and sampling position. This is a mechanism diagram, not a film layout.</desc>
+<defs>
+ <linearGradient id="field" x2="1" y2="1"><stop stop-color="#1c2436"/><stop offset="1" stop-color="#080a10"/></linearGradient>
+ <linearGradient id="tone" x2="1" y2="1"><stop stop-color="#c3e7ff"/><stop offset=".5" stop-color="#6594c8"/><stop offset="1" stop-color="#e5d5b8"/></linearGradient>
+ <clipPath id="plateBounds"><rect width="464" height="288"/></clipPath>
+ <g id="plate" clip-path="url(#plateBounds)"><rect width="464" height="288" fill="url(#field)"/><path d="M-20 206C65 12 173 285 252 134S394 28 488 148" fill="none" stroke="url(#tone)" stroke-width="40"/><path d="M-20 206C65 12 173 285 252 134S394 28 488 148" fill="none" stroke="#ebf5fb" stroke-width="2" opacity=".8"/><circle cx="337" cy="190" r="35" fill="#b4c8e0"/><circle cx="337" cy="190" r="18" fill="#1b2231"/></g>
+ <clipPath id="region"><rect x="154" y="0" width="174" height="288"/></clipPath>
+ <filter id="remap" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 1 0 0  1 0 0 0 0  0 1 0 0 0  0 0 0 1 0"/></filter>
+</defs>
+<rect width="1120" height="640" fill="#0b0c10"/>
+<g fill="#e9edf3" font-family="Arial, sans-serif"><text x="64" y="64" font-size="27">{{TITLE}}</text><text x="64" y="98" font-size="15" fill="#9ba5b5">{{CAPTION}}</text></g>
+<g transform="translate(64 148)"><use href="#plate"/></g>
+<g transform="translate(592 148)"><use href="#plate"/><g clip-path="url(#region)"><use href="#plate" filter="url(#remap)"/></g><rect x="154" y="0" width="174" height="288" fill="none" stroke="#e4b69a" stroke-width="1"/></g>
+<g font-family="Arial, sans-serif" font-size="18" fill="#e9edf3"><text x="64" y="473">{{ITEM}}</text><text x="592" y="473">{{ITEM}}</text></g>
+<g font-family="Arial, sans-serif" font-size="15" fill="#9ba5b5"><text x="64" y="503">{{CAPTION}}</text><text x="592" y="503">{{CAPTION}}</text></g>
+<path d="M64 544H1056" stroke="#303642"/>
+<g font-family="Arial, sans-serif" font-size="16" fill="#c0c9d6"><text x="64" y="586">{{CAPTION}}</text></g>
+</svg>
