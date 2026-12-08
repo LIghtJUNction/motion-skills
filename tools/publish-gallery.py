@@ -97,6 +97,10 @@ def main():
         raise RuntimeError("Release is still a draft.")
     if tag_commit(repo, tag) != source:
         raise RuntimeError("Published release tag differs from its recorded source commit.")
+    for receipt in receipts:
+        asset = delivery.matching_asset(repo, tag, published, receipt["gif"])
+        if asset.get("state") != "uploaded" or asset.get("content_type") != "image/gif":
+            raise RuntimeError("Published asset is not a ready GIF: " + asset["name"])
     (folder / "published-release.json").write_text(json.dumps(published, indent=2) + "\n")
     print(published["html_url"])
 
