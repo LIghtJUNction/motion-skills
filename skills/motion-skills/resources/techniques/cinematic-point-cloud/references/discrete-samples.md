@@ -21,6 +21,26 @@ For finite units, check the path using their bounds rather than their centers al
 
 Sort translucent samples consistently for the chosen camera, or use a rendering method with a declared compositing rule. Keep alpha conventions consistent. Inspect the silhouette, overlapping layers and distant details at the delivered resolution before increasing density.
 
+## Glyph units
+
+### Cellwise marks
+
+A two-dimensional lattice needs no 3D point cloud. Keep its origin fixed and each cell's mark code, orientation or local path parameters separate from its center. Choose an original vocabulary; a finite codebook and a continuously varying path are different constructions. Declare spatial modulation when neighboring cells should form coherent bands or contours; decorative modulation does not establish measured flow.
+
+For discrete selection, define thresholds and boundary behavior. Check near-threshold cells for repeated switching, disappearing connectors and abrupt ink-coverage changes. Choose local rotation, compatible path morphing or deliberate replacement according to the mark's geometry. Keep stroke weight and luminance consistent enough that code changes do not accidentally suggest magnitude changes.
+
+Inspect selected cells, their neighbors and the complete pattern at the smallest encoded delivery size. Reduce unresolved vocabulary or density before adding blur.
+
+### Shaped text runs
+
+Shape and measure complete language runs before placement. Keep `sampleId` separate from `textRunId` and source-cluster mappings. Cache resolved fonts, glyph positions and complete bounds; changing text, font or shaping settings requires an explicit new text state. Do not estimate width from character count or split a shaped cluster to fill a cell.
+
+Declare the [configured shaping scale](https://harfbuzz.github.io/harfbuzzjs/classes/index.Font.html#setScale). Normalize advances, offsets and outlines into a common em coordinate system once, then choose world units per em; raw font units and shaping output are not automatically interchangeable.
+
+Choose a stable surface-tangent frame or an explicit camera-facing policy. Resolve degenerate tangents, seams and backfaces deliberately. Test complete run bounds at near-plane crossings and clip the actual glyph quads or outlines; clamping a sample center's projection denominator does not clip an extended word. Supply a glyph-capable renderer rather than assuming the point/edge helper implements text units.
+
+Separate decorative text material from essential copy. Review incidental meanings and retain required language in an undistorted reading layer or readable surface view using [existing reading guidance](../../soft-type-reveals/references/timing.md). Inspect accents and complete runs, then review encoded playback for crawling or merged strokes. Decorative repetition establishes no corpus distribution or measured quantity.
+
 ## Timing and handoff
 
 Use the existing absolute-time morph clock. Preserve final positions, IDs, orientations and material ownership across a handoff. Change topology through a declared edit or a designed correspondence rather than randomly replacing the population.

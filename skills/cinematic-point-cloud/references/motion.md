@@ -80,3 +80,34 @@ Use [axialDeform](../scripts/rest-deformation.mjs) with the immutable `[x, y, z]
 Derive band membership from rest coordinates. Do not assign a sample to a new band from its deformed position or apply each frame's rotation on top of the previous frame. Those choices can create drift, seam changes and frame-rate dependence. If two regions need different pivots or translations, declare them explicitly and retain ownership through the transition.
 
 Keep geometry identity separate from cell size, raster grain and lighting. Update normals consistently with the deformation when the renderer uses them. Inspect the axis, seams, silhouette, depth ordering and return pose; a striking midpoint is insufficient if the shape fails to recover. Use restrained deformation or settled states when continuous twisting would obscure the meaning or violate the delivery's motion preferences.
+
+### Overlapping local controls
+
+For localized displacement, reuse the rest coordinates, identities, clock and normal-handling rules above. Give each control a persistent ID, a center in rest space, a positive influence radius and a displacement evaluated at the current absolute time. An authored control does not establish a physical force or a recovered source algorithm.
+
+One bounded blend uses nonnegative weights:
+
+```text
+q[i,j] = clamp(1 - distance(P0[i], C[j]) / R[j], 0, 1)
+g[i,j] = q[i,j]^2 * (3 - 2*q[i,j])
+w[i,j] = g[i,j] / max(1, sum_k(g[i,k]))
+P_i(t) = P0[i] + sum_j(w[i,j] * D_j(t))
+```
+
+Use `localControlDeform(rest, {controls, pinned})` from [rest-deformation.mjs](../scripts/rest-deformation.mjs). Each control supplies `center`, `radius` and `displacement`; retain IDs outside the coordinate helper. A pinned point returns its rest coordinate. Evaluate weights from the rest pose, not the preceding frame or deformed position. Changing the influence centers requires an explicit authoring decision.
+
+Because the weights are nonnegative and sum to at most one, displacement cannot exceed the largest supplied control-displacement magnitude. This bounds movement only. It does not preserve topology, prevent intersections, conserve volume or keep an opening visible. Inspect required gaps and contacts separately; a dark patch does not establish a geometric hole.
+
+Check overlapping influences, the support boundary, pinned points, maximum displacement and the exit. Return the evaluated control state with the existing geometry handoff. Use another model or reduce excursion when the intended constraints fail.
+
+## Periodic motion and export
+
+Choose a loop only when recurrence serves the subject. Declare a start time `t0` and positive period `T`, then derive phase from absolute time: `phi = 2*pi*fract((t-t0)/T)`. Construct every participating motion as a periodic function of that phase. Wrapping an arbitrary timeline does not establish continuity.
+
+Compare the complete state at `t0` and `t0+T`: sample identities and correspondence, positions, orientations, material colors, opacity, visibility fields, lighting, camera and attached graphics. Match their time derivatives where continuous motion crosses the boundary. Returning to the same pose with a different velocity produces a visible change in motion. Keep random attributes deterministic and make any evolving noise periodic. Evaluate trails and shutter samples across the same wrapped period.
+
+The bundled renderer defaults to `yaw = time * 0.13`. A closed morph therefore does not automatically close the camera-relative orientation. Override that drift with a compatible periodic orientation, or choose and verify a period that closes every participating state.
+
+For export, choose an integer frame count `N` and frame rate `fps`, with `T = N/fps`. Render the half-open interval using `t_k = t0 + k/fps` for `k = 0..N-1`. Keep the diagnostic endpoint at `t0+T` out of the exported sequence; duplicating it adds a hold at the seam.
+
+Inspect consecutive frames across the repeated boundary and play the actual encoded delivery repeatedly, including audio if present. Check position, velocity, visibility, trails and compression artifacts at the join. Report the seam checks actually performed; a sampled reference does not establish that its original video loops seamlessly.

@@ -10,7 +10,7 @@
 </a>
 
 <a href="skills/cinematic-point-cloud/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/point-cloud.gif" alt="Point-cloud sculpture — stable points form a rotating volume. 点云雕塑：保持点的身份，让形体在运动中连续。Explore Cinematic Point Cloud." width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/point-cloud.gif" alt="Point-cloud sculpture — stable points form a rotating volume. 点云雕塑：保持点的身份，让形体在运动中连续。Explore Cinematic Point Cloud. Linked methods include bounded local deformation, glyph material and periodic export. 所链接的方法包含局部有界变形、文字材质与周期导出。" width="100%" />
 </a>
 
 <a href="skills/spatial-interface-motion/SKILL.md">
@@ -22,7 +22,7 @@
 </a>
 
 <a href="skills/field-flow-overlay/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/flow-field.gif" alt="Follow the field — continuous cyan and violet flow lines form a moving fabric. 顺着流场看见方向。Explore Field Flow Overlay." width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/flow-field.gif" alt="Follow the field — continuous cyan and violet flow lines form a moving fabric. 顺着流场看见方向。Explore Field Flow Overlay. Linked methods keep color and height views tied to one field state. 所链接的方法让颜色与高度视图共享同一场状态。" width="100%" />
 </a>
 
 <a href="skills/semantic-atlas-camera/SKILL.md">

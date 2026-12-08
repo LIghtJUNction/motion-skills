@@ -47,6 +47,8 @@ These are conditional relationships, not ready-made scene orders.
 | Nested map + inspection window | Compose parent transforms, register alternate detail, and keep window position separate from selection | Rebasing only the geometry or moving focus when the window moves |
 | UI emphasis + editorial transition | Read the real result, then release a matching decorative copy to the edit owner | A travelling highlight presented as task completion or data transfer |
 | Local type distortion + semantic text | Preserve final shaping, bound sampling displacement, and match the crisp reading layer at handoff | Duplicate accessible text, cropped strokes or a one-frame layout reset |
+| Paired scalar views + field surface | Share sample values, model time, interpolation and missing-data policy; declare color and height mappings | Independent smoothing or per-frame normalization that changes the apparent relationship |
+| Glyph material + reading layer | Separate sample identity, shaped text state and essential copy; retain one clock and camera owner | Treating decorative microtext as readable evidence or clipping only its sample center |
 | Geometry + type | Preserve the product shape while the main message becomes readable | A generic shape loop competing with a long paragraph |
 
 ## Combining style with an explanatory action

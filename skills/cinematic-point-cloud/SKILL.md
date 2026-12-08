@@ -23,7 +23,7 @@ Do not directly reuse a template's composition, shot order or timing with new co
 
 1. Complete the product-specific design above, then define the canvas, duration, required messages, and final delivery frame rate. Use seconds for animation timing and normalize layout to canvas height.
 2. Compose around the chosen subject and relationships. Reserve reading space and establish a clear focal hierarchy; do not inherit the sample's centered hero or text positions.
-3. Build deterministic point arrays with the same count and stable indices for every target form. Store position, depth, opacity, and optional connectivity separately.
+3. Build deterministic samples with the same count and stable indices for every target form. Store position, depth, opacity, material identity and optional connectivity separately.
 4. Design motion and pauses around the information being revealed. Use [references/motion.md](references/motion.md) to implement the chosen behavior, not to impose the same phase sequence on every shot.
 5. Choose point and line contrast for the product's palette and destination. Use [references/style.md](references/style.md) for projection and legibility checks. Review the silhouette at small size before adding detail.
 6. Render the beginning, the middle of each morph, each settled pose, and the ending. Then play the complete sequence at delivery speed.
@@ -63,7 +63,7 @@ Render dense regions with alpha-aware accumulation. Reduce point count, diameter
 
 An optional raster material pass may use dots or stable row bands without changing geometric point identity; see [surface treatment](references/style.md). A separate spatial visibility field can reveal fixed geometry without morphing it; see [visibility passes](references/motion.md). Keep both treatments subordinate to the product and preserve a clean reading layer.
 
-For colored sample scenes or finite repeated units, read [discrete samples and instances](references/discrete-samples.md). Preserve the same point identities while choosing world samples, camera-facing splats or bounded meshes deliberately. Use the pixel-world skill when the intended mechanism is a discrete screen grid and staged pixel scene rather than sampled spatial geometry.
+For colored sample scenes, finite repeated units or glyph material, read [discrete samples and instances](references/discrete-samples.md). Its cellwise marks can use a two-dimensional lattice; shaped text needs a glyph-capable renderer. Preserve the same point identities while choosing world samples, camera-facing splats or bounded meshes deliberately. Use the pixel-world skill when the intended mechanism is a discrete screen grid and staged pixel scene rather than sampled spatial geometry.
 
 ## Reference assets
 
@@ -87,7 +87,7 @@ Treat the drawing helper as a technical implementation of the bundled study. Its
 
 The drawing helper uses a 1920 × 1080 design space. Scale and position the Canvas2D context to fit the delivery canvas before calling it. Use a uniform scale with padding when preserving the composition across aspect ratios.
 
-For optional spatially varying rotation, [rest-deformation.mjs](scripts/rest-deformation.mjs) evaluates `axialDeform(rest, options)` directly from rest coordinates. Read the [rest-pose rules](references/motion.md) before choosing an axis, profile and finite time envelope.
+For optional deformation, [rest-deformation.mjs](scripts/rest-deformation.mjs) evaluates `axialDeform(rest, options)` or `localControlDeform(rest, {controls, pinned})` directly from rest coordinates. The latter blends overlapping authored displacements with bounded nonnegative weights. Read the [rest-pose and periodic export rules](references/motion.md) before choosing controls, constraints and a time envelope; neither helper is a physical solver.
 
 ## Acceptance
 

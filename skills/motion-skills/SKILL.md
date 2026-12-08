@@ -71,7 +71,7 @@ Translate the brief into editorial goals and available asset types using [refere
 | Where does a spatial quantity or surface response change? | `field-flow-overlay` | Scalar or vector field data with an explicit encoding |
 | How does an action affect surrounding state? | `reactive-icon-field` | Semantic feedback events |
 | How are interface layers organized? | `spatial-interface-motion` | An interface structure worth exposing |
-| Which form expresses the product's identity? | `cinematic-point-cloud` | Product-specific geometry and a reason for using points |
+| Which sampled form or material expresses the product's identity? | `cinematic-point-cloud` | Product-specific sample geometry and a reason for its chosen units |
 | How can several meaningful media views express one identity? | `palette-led-montage` | A curated or explicitly illustrative media set |
 | Which hidden layer needs to become visible? | `layered-mask-reveal` | Product content, opening/cover geometry and a meaningful reveal order |
 | Which moving feature needs an attached explanation? | `subject-registered-overlays` | Tracked footage or a subject model with verified feature anchors |

@@ -22,6 +22,8 @@ For an implicit scalar surface, the normalized spatial gradient is a candidate n
 
 Use broad highlights to expose curvature and controlled contrast to preserve boundary separation. A roughness change can look like a geometric change; avoid changing both at once when the audience needs to distinguish them. Keep glow outside the evidence-bearing boundary or account for its apparent expansion.
 
+Compare the same geometry and camera states under a simple diffuse material and the intended reflective material; use the diffuse version to separate silhouette or intersection failures from highlight-driven apparent changes. Track identity with a stable surface coordinate or geometric feature, since a specular highlight can cross material points and must not become the persistent anchor.
+
 ## Carry identity across a cut
 
 Track a focal region with a stable parameter coordinate, material landmark or explicitly selected domain location. When a form transforms into an unrelated object, define the correspondence or use a motivated cut. Do not promise conservation of count, volume, connectivity or physical energy unless the actual model enforces it and the claim needs it.

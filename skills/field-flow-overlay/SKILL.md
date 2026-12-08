@@ -49,7 +49,7 @@ Return the final model time, boundary state, scalar range, particle state/cache 
 ## Resources
 
 - [Neutral field reference](assets/templates/reference.svg): independent geometry and placeholder slots; create a product-specific composition.
-- [Implementation notes](references/implementation.md): integration, masking, labeling, and performance decisions.
+- [Implementation notes](references/implementation.md): integration, masking, labeling, paired color/height encodings, and performance decisions.
 - [Surface response](references/surface-response.md): calibrated geometry, driver timing and material correspondence; includes an original neutral surface study.
 - [Pure helpers](scripts/field-flow.mjs): seeded tracers, scalar normalization, midpoint stepping, and deterministic caches without package imports.
 

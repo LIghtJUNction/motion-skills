@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.4.1",
+      "version": "0.4.2",
       "path": "skills/motion-skills",
       "description": "Install one manual director with offline technique resources, named style routing, shared geometry/material/camera ownership and production timing; inspect encoded output and prepare new methods for human review.",
       "tags": [
@@ -59,9 +59,9 @@
     {
       "id": "cinematic-point-cloud",
       "name": "Cinematic Point Cloud",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "path": "skills/cinematic-point-cloud",
-      "description": "Adapt coherent sampled geometry with stable identities, rest-pose deformation, colored splats, bounded instances and separate visibility fields; preserve material ownership and evidence status.",
+      "description": "Adapt coherent samples, finite instances and glyph material with stable identities, bounded local deformation and explicit periodic export; preserve material ownership and evidence status.",
       "tags": [
         "point-cloud",
         "morph",
@@ -215,9 +215,9 @@
     {
       "id": "field-flow-overlay",
       "name": "Field Flow Overlay",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "path": "skills/field-flow-overlay",
-      "description": "Explain spatial quantities through calibrated scalar color, optional field-driven surface geometry and data-derived direction.",
+      "description": "Explain spatial quantities through calibrated scalar color, registered height surfaces and data-derived direction; paired encodings share one field state.",
       "tags": [
         "field",
         "flow",
@@ -902,7 +902,7 @@
     {
       "id": "abstract-field-sculpture",
       "name": "Abstract Field Sculpture",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "skills/abstract-field-sculpture",
       "description": "Make an original continuous field the visual subject through coherent surfaces, contours, flow paths and controlled light. Use for a justified metaphor of connection, tension, emergence or transformation, or for supplied field geometry. Tie form and motion to the product's meaning, label illustrative fields honestly, and reject arbitrary liquid-metal backgrounds or reused attractor scenes.",
       "tags": [

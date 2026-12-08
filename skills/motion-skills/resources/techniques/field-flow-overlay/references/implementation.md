@@ -38,6 +38,18 @@ Use the same scalar range, unit scale, elapsed time, and geometry framing across
 
 An abstract field can communicate a metaphor when labeled as an illustration. Do not attach real-looking temperature, throughput, speed, or percentage figures to an arbitrary flow animation. For a discrete transfer, explicit paths and event tokens may be a better representation than a continuous field.
 
+## Paired encodings of one field
+
+A plan view and a height surface can answer different questions about the same scalar field. Treat them as linked encodings of one state, not independent experiments. Use both only when the second view clarifies a relationship that one view leaves ambiguous.
+
+Evaluate each domain sample once at the chosen model time and retain its identity, coordinates and value for both views. If their tessellation differs, share the declared interpolant and missing-data policy. Changing projection must not change the field or silently apply another smoothing pass.
+
+Use the existing fixed color normalization and [surface displacement mapping](surface-response.md). State the correspondence between color and height, including baseline, sign and any geometric exaggeration. A saturated color may coexist with an unclipped height only when that distinction is explicit. Keep invalid samples identifiable in both encodings.
+
+When demonstrating a filter or parameter change, compute both views from the resulting field. Independently blurring the image and easing the surface can create a persuasive but numerically inconsistent relationship. Claims about conserved mass, variance or extrema require checks of the underlying values; a smoother appearance establishes none of them.
+
+At an early, transitional and resolved state, trace several domain samples through both views and compare their values with the declared mappings. Check boundaries and clipped values as well as the peak. A scalar-only presentation is sufficient when no transport model exists; adding tracers would introduce another claim.
+
 ## Pure module
 
 Import [field-flow.mjs](../scripts/field-flow.mjs) in the renderer or preprocessing step. It has no palette, rendering engine, package imports, current-time lookup, or global random state. Bounds use `{x0, y0, x1, y1}` with increasing finite endpoints.

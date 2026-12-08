@@ -9,7 +9,7 @@ import { selectionAt, waveAt, fieldAt } from '../skills/reactive-icon-field/scri
 import { revealAlpha, halfPlaneCoverage, projectPoint as maskPoint, unprojectPoint } from '../skills/layered-mask-reveal/scripts/coverage.mjs';
 import { polarityCoverage } from '../skills/figure-ground-inversion/scripts/polarity.mjs';
 
-import { axialDeform } from '../skills/cinematic-point-cloud/scripts/rest-deformation.mjs';
+import { axialDeform, localControlDeform } from '../skills/cinematic-point-cloud/scripts/rest-deformation.mjs';
 
 const near = (a, b, tolerance = 1e-10) => assert(Math.abs(a - b) <= tolerance, `${a} differs from ${b}`);
 
@@ -164,4 +164,49 @@ test('rest-space deformation preserves axis and radius independently of evaluati
   axialDeform(rest, { ...options, axis: axis.map(x => x * 10), angle: 0.7 }).forEach((x, i) => near(x, expected[i]));
   assert.throws(() => axialDeform(rest, { axis: [0, 0, 0] }), /axis/);
   assert.throws(() => axialDeform(rest, { profile: () => NaN }), /finite/);
+  assert.throws(() => axialDeform(new Array(3)), /finite/);
+  assert.throws(() => axialDeform(rest, { origin: new Array(3), angle: 0 }), /finite/);
+});
+
+test('local controls bound displacement and preserve rest inputs, pins and finite coordinates', () => {
+  const rest = Object.freeze([0, 0, 0]);
+  const controls = Object.freeze([
+    Object.freeze({ center: Object.freeze([0, 0, 0]), radius: 2, displacement: Object.freeze([2, 0, 0]) }),
+    Object.freeze({ center: Object.freeze([0, 0, 0]), radius: 2, displacement: Object.freeze([0, 2, 0]) }),
+  ]);
+  const before = JSON.stringify({ rest, controls });
+  assert.deepEqual(localControlDeform(rest, { controls }), [1, 1, 0]);
+  assert.equal(JSON.stringify({ rest, controls }), before);
+
+  for (const options of [{ controls: [] }, { controls, pinned: true }]) {
+    const result = localControlDeform(rest, options);
+    assert.deepEqual(result, rest);
+    assert.notEqual(result, rest);
+  }
+  assert.deepEqual(localControlDeform([2, 0, 0], { controls }), [2, 0, 0]);
+  assert.deepEqual(localControlDeform([3, 0, 0], { controls }), [3, 0, 0]);
+
+  // A shared unit displacement makes total weight observable without exposing helper internals.
+  const unitControls = controls.map(control => ({ ...control, displacement: [1, 0, 0] }));
+  for (let step = -24; step <= 24; step += 1) {
+    const point = [step / 8, 0.125, -0.25];
+    const weighted = localControlDeform(point, { controls: unitControls });
+    const totalWeight = weighted[0] - point[0];
+    assert(totalWeight >= -1e-12 && totalWeight <= 1 + 1e-12);
+    const moved = localControlDeform(point, { controls });
+    const excursion = Math.hypot(...moved.map((value, axis) => value - point[axis]));
+    assert(excursion <= 2 + 1e-12);
+    assert.deepEqual(localControlDeform(point, { controls }), moved);
+  }
+
+  for (const radius of [0, -1, NaN, Infinity]) {
+    assert.throws(() => localControlDeform(rest, { controls: [{ ...controls[0], radius }] }), RangeError);
+  }
+  assert.throws(() => localControlDeform([NaN, 0, 0]), TypeError);
+  assert.throws(() => localControlDeform(rest, { controls: [{ ...controls[0], center: [0, Infinity, 0] }] }), TypeError);
+  assert.throws(() => localControlDeform(rest, { controls: [{ ...controls[0], displacement: [0, NaN, 0] }] }), TypeError);
+  assert.throws(() => localControlDeform(rest, { pinned: 1 }), TypeError);
+  assert.throws(() => localControlDeform(new Array(3), { pinned: true }), TypeError);
+  assert.throws(() => localControlDeform(rest, { controls: [{ ...controls[0], center: new Array(3) }], pinned: true }), TypeError);
+  assert.throws(() => localControlDeform(rest, { controls: new Array(1) }), TypeError);
 });

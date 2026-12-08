@@ -37,10 +37,10 @@ The authoring child decides what reference material and validations the new tech
 | `comparison` | `paired-measurements`, `paired-simulation` or `category-measurements` | Match conditions and scales; synchronize evolving evidence and keep categorical reveals separate from observation time |
 | `mechanism` | `process-trace` or `equation-model` | Show an operation and dependent output histories; derive several channels from one state with explicit units and transforms |
 | `spatial-navigation` | `semantic-map` | Navigate stable relationships; preserve construction state across changes of scale |
-| `field-dynamics` | `scalar-field` or `vector-field` | Encode known quantities as color or calibrated geometry; a scalar field supplies no flow direction |
+| `field-dynamics` | `scalar-field` or `vector-field` | Encode known quantities as color or calibrated geometry; paired views share values and normalization, and a scalar field supplies no flow direction |
 | `interaction-feedback` | `feedback-events` | Connect a semantic action to local and surrounding responses |
 | `structure` | `interface-structure` | Expose hierarchy or layers the audience needs to understand |
-| `abstract-identity` | `custom-geometry` | Use geometry rooted in the product, with an explicit communicative role |
+| `abstract-identity` | `custom-geometry` | Use geometry rooted in the product, with an explicit communicative role; choose sample, instance or glyph units and their renderer deliberately |
 | `visual-coherence` | `curated-media-set` or `illustrative-media-set` | Connect meaningful views through palette roles and editing; inspect media rights |
 | `layer-reveal` | `layered-content` | Expose a meaningful hidden layer with shared coverage and subject coordinates |
 | `feature-annotation` | `tracked-footage` or `subject-model` | Attach callouts to verified features with explicit identity and occlusion handling |

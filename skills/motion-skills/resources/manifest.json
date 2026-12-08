@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "de5cb765f0125bcfafbcd89de179f5cfbcf25f7b41d4959aa2573a3ce4383907",
+  "catalogDigest": "200a6a8206e76102e894f9f5fba5f99818789974592fb1e07b656176ac12672e",
   "techniques": [
     {
       "id": "fable-promo",
@@ -41,7 +41,7 @@
     },
     {
       "id": "cinematic-point-cloud",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "entry": "techniques/cinematic-point-cloud/REFERENCE.md",
       "files": [
         {
@@ -58,15 +58,15 @@
         },
         {
           "path": "references/discrete-samples.md",
-          "sha256": "8551a5aab29264f6797dfe3021381fc773c602ef2d1942709710a2a9c0333bea",
+          "sha256": "8fa877e1ecde0a91e705beee5e02414409f38dc1044aede9da1ed21de1d0b194",
           "source": "references/discrete-samples.md",
-          "sourceSha256": "8551a5aab29264f6797dfe3021381fc773c602ef2d1942709710a2a9c0333bea"
+          "sourceSha256": "8fa877e1ecde0a91e705beee5e02414409f38dc1044aede9da1ed21de1d0b194"
         },
         {
           "path": "references/motion.md",
-          "sha256": "6181bb578d614814ac805c0dfd0e38e7baa82c83317a8596279dc06320a473f1",
+          "sha256": "63fa75944c223b9e497db52111a2f1b2ce036e13e6d03a4f2808f22cd7bc7630",
           "source": "references/motion.md",
-          "sourceSha256": "6181bb578d614814ac805c0dfd0e38e7baa82c83317a8596279dc06320a473f1"
+          "sourceSha256": "63fa75944c223b9e497db52111a2f1b2ce036e13e6d03a4f2808f22cd7bc7630"
         },
         {
           "path": "references/style.md",
@@ -82,15 +82,15 @@
         },
         {
           "path": "scripts/rest-deformation.mjs",
-          "sha256": "69ebf6d2cd52c72d7435d0b30f80e587d974927480c5a1bb9ddd02798754fe0b",
+          "sha256": "3dd53976ecf2ad3230a58a8392b876dce1152645611554738a024291d4c0d630",
           "source": "scripts/rest-deformation.mjs",
-          "sourceSha256": "69ebf6d2cd52c72d7435d0b30f80e587d974927480c5a1bb9ddd02798754fe0b"
+          "sourceSha256": "3dd53976ecf2ad3230a58a8392b876dce1152645611554738a024291d4c0d630"
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "95eb903ad3ea489623b0337c8588b2c7903a97f643ff85933be26453ec5c69db",
+          "sha256": "a406e6205e66f1cfe7fcbd2592150ce24dbbdb9e4a8e81be729b7a20f347342b",
           "source": "SKILL.md",
-          "sourceSha256": "a4f03da3ee5b9feff6752af3634fe1bf33cff466bae17560e6434983a5431ba4"
+          "sourceSha256": "414a17188d880dcdab1ad93c3b3c64fa8e01cc4f80b89c981baa3e5abc9b39cf"
         }
       ]
     },
@@ -299,7 +299,7 @@
     },
     {
       "id": "field-flow-overlay",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "entry": "techniques/field-flow-overlay/REFERENCE.md",
       "files": [
         {
@@ -316,9 +316,9 @@
         },
         {
           "path": "references/implementation.md",
-          "sha256": "4f3848042d1b59d4dc66da3c64334370422e6fb072ccc5c26029ea46b78bfccd",
+          "sha256": "a3de3d4208e3166d724a8d9dfc2f3ab08be545e90e496eb4e1db0c8ade3f2d43",
           "source": "references/implementation.md",
-          "sourceSha256": "4f3848042d1b59d4dc66da3c64334370422e6fb072ccc5c26029ea46b78bfccd"
+          "sourceSha256": "a3de3d4208e3166d724a8d9dfc2f3ab08be545e90e496eb4e1db0c8ade3f2d43"
         },
         {
           "path": "references/surface-response.md",
@@ -334,9 +334,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "5ecd448b13da6521c3c1a4e62c217f29115feded4c3c7d81932ac09a9b5e908f",
+          "sha256": "f125ec8fbe0dfc28be1abaf2396942c4c81be426b49fff4f3099c687d719fa59",
           "source": "SKILL.md",
-          "sourceSha256": "b2ced2711af3bbcc661b74a4f5dfa09a5bf0d1526a7ccbf16faeb0c43b8b9c78"
+          "sourceSha256": "3a2018c9cb522faa4b00ff45a3d74b55167cd00efe242bfb016fccf27c672cac"
         }
       ]
     },
@@ -939,7 +939,7 @@
     },
     {
       "id": "abstract-field-sculpture",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "entry": "techniques/abstract-field-sculpture/REFERENCE.md",
       "files": [
         {
@@ -950,9 +950,9 @@
         },
         {
           "path": "references/field-construction.md",
-          "sha256": "3e24a146c2c125067fdfc0064d36d5a1aa04fb8520a53b3890411c1cce7b57c1",
+          "sha256": "60f4a6ca9828e870bb8294ff242422023c55abd158f67e407fcd1d6187c25877",
           "source": "references/field-construction.md",
-          "sourceSha256": "3e24a146c2c125067fdfc0064d36d5a1aa04fb8520a53b3890411c1cce7b57c1"
+          "sourceSha256": "60f4a6ca9828e870bb8294ff242422023c55abd158f67e407fcd1d6187c25877"
         },
         {
           "path": "REFERENCE.md",
