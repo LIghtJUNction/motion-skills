@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "release": "gallery-2026-12-08-rebuilt",
-  "status": "local-candidate-reviewed",
+  "status": "published-reviewed",
   "reviewers": [
     "Assistant director",
     "Independent cross-reviewers"
@@ -64,6 +64,12 @@
         "height": 720,
         "frames": 120,
         "duration": 6
+      },
+      "published_asset": {
+        "name": "motion-skills.gif",
+        "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/motion-skills.gif",
+        "size": 923034,
+        "sha256": "f174a594347ba234183e8b9a3908e2547726ddbf447f32a7eceb7c5195e53e50"
       }
     },
     {
@@ -78,6 +84,12 @@
         "height": 720,
         "frames": 120,
         "duration": 6
+      },
+      "published_asset": {
+        "name": "install.gif",
+        "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/install.gif",
+        "size": 237485,
+        "sha256": "0352f3c9afbf0313026d85812bd1159c4bc9e54de092318f35b4502bea325988"
       }
     },
     {
@@ -92,6 +104,12 @@
         "height": 720,
         "frames": 120,
         "duration": 6
+      },
+      "published_asset": {
+        "name": "point-cloud.gif",
+        "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/point-cloud.gif",
+        "size": 887025,
+        "sha256": "ca51b702f7ebee4aabcdda9ce305cce756d76a8725a494570d03e0a959741081"
       }
     },
     {
@@ -106,6 +124,12 @@
         "height": 720,
         "frames": 120,
         "duration": 6
+      },
+      "published_asset": {
+        "name": "spatial-layers.gif",
+        "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/spatial-layers.gif",
+        "size": 2285869,
+        "sha256": "1918f145df9620647bea872e0121d67bdaf53a550d05cab7bce304decae4206f"
       }
     },
     {
@@ -120,6 +144,12 @@
         "height": 720,
         "frames": 120,
         "duration": 6
+      },
+      "published_asset": {
+        "name": "kinetic-type.gif",
+        "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/kinetic-type.gif",
+        "size": 3893286,
+        "sha256": "1b3880d24e1a07d9019c381552a5bfacdc9d77593dcf1784649d6c65160e173f"
       }
     },
     {
@@ -134,6 +164,12 @@
         "height": 720,
         "frames": 120,
         "duration": 6
+      },
+      "published_asset": {
+        "name": "flow-field.gif",
+        "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/flow-field.gif",
+        "size": 935090,
+        "sha256": "78328251279fd15bd3f7514471514376110bd2c89d0ca446224c69e41073429a"
       }
     },
     {
@@ -148,6 +184,12 @@
         "height": 720,
         "frames": 120,
         "duration": 6
+      },
+      "published_asset": {
+        "name": "semantic-atlas.gif",
+        "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/semantic-atlas.gif",
+        "size": 4172206,
+        "sha256": "4f6c11091a7bec6062fe2d31694919bf2d4a68f6e94e502b3dc59460961c76c6"
       }
     },
     {
@@ -162,6 +204,12 @@
         "height": 720,
         "frames": 120,
         "duration": 6
+      },
+      "published_asset": {
+        "name": "color-montage.gif",
+        "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/color-montage.gif",
+        "size": 5183580,
+        "sha256": "b2ae8d40000f6d4e76a7b70ea7e21488009d71c478154e77ff3fb904db19fa7d"
       }
     },
     {
@@ -176,6 +224,12 @@
         "height": 720,
         "frames": 120,
         "duration": 6
+      },
+      "published_asset": {
+        "name": "mask-reveal.gif",
+        "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/mask-reveal.gif",
+        "size": 663873,
+        "sha256": "f9236f7a31da8a2f438a07a4cf1d31396110ba4bf72dddd15f3db6a175594c3b"
       }
     },
     {
@@ -190,6 +244,12 @@
         "height": 720,
         "frames": 120,
         "duration": 6
+      },
+      "published_asset": {
+        "name": "interaction.gif",
+        "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/interaction.gif",
+        "size": 563386,
+        "sha256": "2cadfea1f4914b4e8fae1823ff5f5f80bc28943ad7f5656e4d9d4a09cd0cfc3f"
       }
     },
     {
@@ -204,6 +264,12 @@
         "height": 720,
         "frames": 120,
         "duration": 6
+      },
+      "published_asset": {
+        "name": "causal-trace.gif",
+        "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/causal-trace.gif",
+        "size": 1120794,
+        "sha256": "4d47bbccfca125e080f8c12627d47700ea37fa0fe64de80e6fe46fe67e33860f"
       }
     },
     {
@@ -218,6 +284,12 @@
         "height": 720,
         "frames": 120,
         "duration": 6
+      },
+      "published_asset": {
+        "name": "director.gif",
+        "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/director.gif",
+        "size": 1061391,
+        "sha256": "3d82554252919bb220a6530526ee0cdc98843542107f7fdce538032246b4b78a"
       }
     },
     {
@@ -232,11 +304,25 @@
         "height": 720,
         "frames": 120,
         "duration": 6
+      },
+      "published_asset": {
+        "name": "open-studio.gif",
+        "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/open-studio.gif",
+        "size": 3537286,
+        "sha256": "232fd35057a16244b3971a632616f6288b7f78b6e3b6d8300d8a745eb385a5ef"
       }
     }
   ],
   "publication": {
-    "verified": false
+    "verified": true,
+    "release_id": 473958432,
+    "release_url": "https://github.com/LIghtJUNction/motion-skills/releases/tag/gallery-2026-12-08-rebuilt",
+    "source_commit": "4a473fa7472810a53e54f7f0c966409583a9703c",
+    "workflow_url": "https://github.com/LIghtJUNction/motion-skills/actions/runs/48096848376",
+    "actual_public_files_downloaded": true,
+    "all_pixels_decoded": true,
+    "all_hashes_match_reviewed_candidates": true,
+    "total_gif_bytes": 25464305
   },
   "technical_metrics": {
     "total_bytes": 25464305,
