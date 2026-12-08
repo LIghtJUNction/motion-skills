@@ -3,12 +3,30 @@
   "name": "Motion Skills",
   "skills": [
     {
+      "id": "motion-skills",
+      "name": "Motion Skills",
+      "version": "0.1.0",
+      "path": "skills/motion-skills",
+      "description": "Explicit manual entry point that selects and composes registered production and delivery skills.",
+      "tags": [
+        "orchestrator",
+        "manual",
+        "workflow"
+      ],
+      "preview": "skills/motion-skills/assets/templates/reference.svg"
+    },
+    {
       "id": "cinematic-point-cloud",
       "name": "Cinematic Point Cloud",
       "version": "0.1.0",
       "path": "skills/cinematic-point-cloud",
       "description": "Coherent point-cloud morphs, sparse mesh geometry, and restrained cinematic composition.",
-      "tags": ["point-cloud", "morph", "geometry", "cinematic"],
+      "tags": [
+        "point-cloud",
+        "morph",
+        "geometry",
+        "cinematic"
+      ],
       "preview": "skills/cinematic-point-cloud/assets/templates/reference.svg"
     },
     {
@@ -17,7 +35,12 @@
       "version": "0.1.0",
       "path": "skills/spatial-interface-motion",
       "description": "Curved card fields and layered interface panels with coherent perspective and camera motion.",
-      "tags": ["interface", "panels", "perspective", "camera"],
+      "tags": [
+        "interface",
+        "panels",
+        "perspective",
+        "camera"
+      ],
       "preview": "skills/spatial-interface-motion/assets/templates/reference.svg"
     },
     {
@@ -26,8 +49,27 @@
       "version": "0.1.0",
       "path": "skills/soft-type-reveals",
       "description": "Brief blur-to-sharp typography with small movement, line staggering, and readable holds.",
-      "tags": ["typography", "blur", "timing", "titles"],
+      "tags": [
+        "typography",
+        "blur",
+        "timing",
+        "titles"
+      ],
       "preview": "skills/soft-type-reveals/assets/templates/reference.svg"
+    },
+    {
+      "id": "github-video-embed",
+      "name": "GitHub Video Embed",
+      "version": "0.1.0",
+      "path": "skills/github-video-embed",
+      "description": "Upload authorized video attachments, embed native GitHub README players, and verify delivery without Git media blobs.",
+      "tags": [
+        "delivery",
+        "github",
+        "readme",
+        "video"
+      ],
+      "preview": "skills/github-video-embed/assets/templates/reference.svg"
     }
   ]
 }

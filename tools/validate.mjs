@@ -58,6 +58,22 @@ async function main() {
     } else errors.push(`${id}: preview does not exist.`);
     check(Boolean(await exists(join(dir, 'references'))), `${id}: references directory is missing.`);
   }
+  const master = join(root, 'skills', 'motion-skills');
+  try {
+    const bundled = JSON.parse(await readFile(join(master, 'references', 'catalog.json'), 'utf8'));
+    check(JSON.stringify(bundled) === JSON.stringify(catalog), 'Manual entry catalog is stale; run npm run catalog:sync.');
+    for (const id of ['motion-skills', 'github-video-embed']) {
+      const pkg = join(root, 'skills', id);
+      const meta = await readFile(join(pkg, 'agents', 'openai.yaml'), 'utf8');
+      const doc = await readFile(join(pkg, 'SKILL.md'), 'utf8');
+      check(/^  allow_implicit_invocation: false$/m.test(meta), id + ': manual invocation policy is missing.');
+      check(/^disable-model-invocation: true$/m.test(doc), id + ': manual invocation frontmatter is missing.');
+    }
+    const listed = JSON.parse(execFileSync(process.execPath, [join(master, 'scripts', 'list-skills.mjs')], { encoding: 'utf8' }));
+    const childIds = (catalog.skills || []).filter(item => item.id !== 'motion-skills').map(item => item.id);
+    check(JSON.stringify(listed.map(item => item.id)) === JSON.stringify(childIds) && listed.every(item => item.installed),
+      'Manual entry point must discover every registered child in the checkout.');
+  } catch (error) { errors.push('Manual entry point validation failed: ' + error.message); }
   const skillDir = join(root, 'skills');
   if (await exists(skillDir)) {
     for (const entry of await readdir(skillDir, { withFileTypes: true })) {

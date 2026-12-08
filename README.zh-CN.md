@@ -14,9 +14,11 @@ https://github.com/user-attachments/assets/49b422c0-364d-483e-9b22-e76a08ba23ab
 
 | 技能 | 控制的内容 |
 | --- | --- |
+| [Motion Skills](skills/motion-skills/SKILL.md) | 手动总入口：按需求选择、组合、调度与验收技能 |
 | [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | 连续点云变形、稀疏网格、克制的明暗关系与深灰舞台 |
 | [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | 弧形卡片阵列、分层面板、透视与镜头连续性 |
 | [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | 文字由虚到实、小幅位移、逐行错峰与阅读时间 |
+| [GitHub Video Embed](skills/github-video-embed/SKILL.md) | 通过 GitHub 附件原生播放视频，更新 README 并验证，不引入 Git LFS |
 
 每个技能都能独立使用，也能组合。技能描述不依赖特定渲染器；仓库附带的宣传片渲染器展示了一种具体实现。
 
@@ -26,13 +28,22 @@ https://github.com/user-attachments/assets/49b422c0-364d-483e-9b22-e76a08ba23ab
 
 ## 使用技能
 
-克隆仓库后，将 `skills/` 中需要的技能目录复制到所用智能体的技能目录，完整保留其中的 `SKILL.md`、`references/`、`scripts/`、`agents/` 和 `assets/`。每个技能都附带独立的 Canvas2D 模块。
+克隆仓库后，将 `skills/` 中需要的技能目录复制到所用智能体的技能目录，完整保留其中的 `SKILL.md`、`references/`、`scripts/`、`agents/` 和 `assets/`。视觉技能附带独立的 Canvas2D 模块；总入口和发布技能提供各自的工作流程与辅助脚本。
 
 ```bash
 git clone https://github.com/LIghtJUNction/motion-skills.git
 ```
 
-调用时提供内容、时长、画面比例和交付格式。支持显式技能调用的智能体可以使用 `$cinematic-point-cloud`、`$spatial-interface-motion` 或 `$soft-type-reveals`。
+**推荐手动调用总入口 `$motion-skills`（Claude Code: `/motion-skills`）。** 总入口不会自动触发，根据需求读取技能目录，只加载所需子技能。请将总入口与所需子技能安装到同一个技能根目录；仅安装总入口可以查看目录，不能执行尚未安装的子技能。
+
+```bash
+# Codex：安装整套技能，保留现有目录结构。
+mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
+cp -R motion-skills/skills/. "${CODEX_HOME:-$HOME/.codex}/skills/"
+# Claude Code：使用 $HOME/.claude/skills 作为目标目录。
+```
+
+调用时提供内容、时长、画面比例和交付格式。也可以直接调用 `$cinematic-point-cloud`、`$spatial-interface-motion` 或 `$soft-type-reveals`。对已完成的视频，显式调用 `$github-video-embed` 可发布到指定 GitHub README；无需重新渲染，不自动公开文件或强制推送。
 
 技能中的参数是可调整的制作建议。替换文案与几何形态时，保留所选风格的层级、运动关系和明暗结构。
 
@@ -86,7 +97,7 @@ tools/              渲染、预览与验证命令
 docs/               制作与扩展说明
 ```
 
-每个技能包含简明指令、专项参数说明、可复用绘制模块、智能体元数据和中性 SVG 模板。新增风格时，在 `skills/` 下增加同级目录并登记到 `catalog.json`，已有技能继续独立使用。
+每个技能包含简明指令、专项说明、智能体元数据和中性 SVG 模板；视觉技能提供可复用绘制模块。新增技能时，在 `skills/` 下增加同级目录并登记到 `catalog.json`，运行 `npm run catalog:sync` 同步总入口索引，再运行 `npm run validate`。已有技能继续独立使用。
 
 ## 制作原则
 

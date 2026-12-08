@@ -5,13 +5,17 @@
   "type": "module",
   "description": "Reusable motion design skills and a deterministic Canvas animation studio.",
   "license": "MIT",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "templates": "node tools/templates.mjs",
     "validate": "node tools/validate.mjs",
     "check:motion": "node tools/check-motion.mjs",
     "render": "node tools/render.mjs",
-    "preview": "node tools/preview.mjs"
+    "preview": "node tools/preview.mjs",
+    "catalog:sync": "node tools/sync-catalog.mjs",
+    "check:skills": "python3 -B -m unittest discover -s skills/github-video-embed/scripts -p 'test_*.py'"
   },
   "dependencies": {
     "@napi-rs/canvas": "0.1.100"

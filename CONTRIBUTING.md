@@ -1,6 +1,6 @@
 # Add a motion skill
 
-A skill is a self-contained production recipe. It should help an agent produce a recognizable visual language with new content, without depending on the project's promotional film.
+A skill is a self-contained production or delivery recipe. Visual skills define a reusable visual language independent of the promotional film. Delivery skills describe an authorized, verifiable publication workflow. The manual entry point is the only collection-wide orchestrator.
 
 ## Package contract
 
@@ -28,16 +28,16 @@ Keep the package self-contained. If a script or template is required for executi
 
 Add an entry to `catalog.json` with `id`, `name`, `version`, `path`, `description`, `tags`, and `preview`. The preview must point to an SVG template inside that skill's `assets/templates/` directory.
 
-Add the skill to both README tables. Use a new version when its public instructions or assets change in a way that affects the result.
+Run `npm run catalog:sync` to refresh the index bundled with the manual entry point. Add the skill to both README tables. Use a new version when its public instructions or assets change in a way that affects the result.
 
 ## Verify the result
 
-Run `npm run validate` for package structure and local references. Then use the skill to produce a short neutral composition or a small motion study. Inspect the output at delivery size and normal playback speed.
+Run `npm run validate` for package structure and local references. For visual skills, produce a neutral composition or a small motion study and inspect it at delivery size and playback speed. For delivery skills, test the local workflow and verify a previously authorized public asset; run `npm run check:skills` for offline helper tests.
 
 Check that the instructions explain the visible result, parameter units are clear, final poses are stable, and templates remain editable. A successful structure check complements visual review; both serve a different practical purpose.
 
 ## Media and repository hygiene
 
-Commit text, code, and editable SVG assets. Keep generated PNG, audio, video, frame dumps, dependencies, and build output outside Git. Publish finished renders as release assets.
+Commit text, code, and editable SVG assets. Keep generated PNG, audio, video, frame dumps, dependencies, and build output outside Git. Publish finished renders as release assets or authorized GitHub user attachments; neither needs a tracked media blob.
 
 Contributions are provided under the repository's MIT License. Use only assets that you can redistribute under compatible terms, and preserve any required notices for dependencies.

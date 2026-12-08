@@ -14,9 +14,11 @@ https://github.com/user-attachments/assets/49b422c0-364d-483e-9b22-e76a08ba23ab
 
 | Skill | What it controls |
 | --- | --- |
+| [Motion Skills](skills/motion-skills/SKILL.md) | Manual entry point: discover, compose and verify the selected skills |
 | [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | Coherent point morphs, sparse mesh, restrained lighting, and a charcoal stage |
 | [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | Curved card fields, layered panels, perspective, and camera continuity |
 | [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | Blur-to-sharp text, small position changes, line staggering, and reading time |
+| [GitHub Video Embed](skills/github-video-embed/SKILL.md) | Native README video playback using GitHub attachments, with verified delivery and no Git LFS |
 
 Use a skill on its own or combine several. The skill instructions are renderer-independent; the included film renderer is one concrete implementation.
 
@@ -26,13 +28,22 @@ Use a skill on its own or combine several. The skill instructions are renderer-i
 
 ## Use a skill
 
-Clone the repository, then copy the desired directory from `skills/` into your agent's skill directory. Keep its `SKILL.md`, `references/`, `scripts/`, `agents/`, and `assets/` together. Each package includes its own reusable Canvas2D module.
+Clone the repository, then copy the desired directory from `skills/` into your agent's skill directory. Keep its `SKILL.md`, `references/`, `scripts/`, `agents/`, and `assets/` together. Visual packages include reusable Canvas2D modules; the entry point and delivery package provide their own workflows and helpers.
 
 ```bash
 git clone https://github.com/LIghtJUNction/motion-skills.git
 ```
 
-Invoke the chosen skill by its name and supply your content, duration, aspect ratio, and delivery format. For agents supporting explicit skill invocation, use `$cinematic-point-cloud`, `$spatial-interface-motion`, or `$soft-type-reveals`.
+**Start with the manual entry point `$motion-skills` (Claude Code: `/motion-skills`).** It reads the catalog and loads only the necessary child instructions. Install the entry point and desired children together in the same skills root. Installing only the entry point allows catalog inspection, not execution of missing children.
+
+```bash
+# Codex: install the collection, retaining the sibling directory layout.
+mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
+cp -R motion-skills/skills/. "${CODEX_HOME:-$HOME/.codex}/skills/"
+# For Claude Code, use $HOME/.claude/skills as the destination.
+```
+
+Supply content, duration, aspect ratio, and delivery format. You can also invoke `$cinematic-point-cloud`, `$spatial-interface-motion`, or `$soft-type-reveals` directly. For a finished video, explicitly invoke `$github-video-embed` to publish it in an authorized repository's README without rerendering. Neither invocation implies permission to publish or force-push.
 
 The instructions contain recommended production ranges, rather than a fixed script. Change the copy and geometry while retaining the selected hierarchy, motion relationships, and contrast.
 
@@ -86,7 +97,7 @@ tools/              Rendering, preview, and validation commands
 docs/               Production and extension notes
 ```
 
-Each skill contains a concise `SKILL.md`, focused reference notes, a reusable drawing module, agent metadata, and neutral SVG templates. Add a new style as a sibling directory and register it in `catalog.json`; existing skills remain independently usable.
+Each skill contains a concise `SKILL.md`, focused references, agent metadata, and neutral SVG templates; visual skills provide drawing modules. Add a new skill as a sibling directory and register it in `catalog.json`. Run `npm run catalog:sync` and `npm run validate` to refresh the manual entry point index. Existing skills remain independently usable.
 
 ## Design principles
 

@@ -1,0 +1,6 @@
+interface:
+  display_name: "GitHub Video Embed"
+  short_description: "Embed a native GitHub README video without Git media blobs"
+  default_prompt: "Use $github-video-embed to prepare and verify an authorized video player in the requested README."
+policy:
+  allow_implicit_invocation: false
