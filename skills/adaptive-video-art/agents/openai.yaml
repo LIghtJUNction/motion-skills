@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adaptive Video Art"
+  short_description: "Turn footage into art with custom processing"
+  default_prompt: "Use $adaptive-video-art to inspect this video, design a transformation for its actual content, implement it and review the rendered result."

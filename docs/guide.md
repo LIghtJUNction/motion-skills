@@ -45,12 +45,15 @@ The director compares distinct concepts before producing scenes. Renaming a demo
 
 ## Explore the collection
 
+To transform existing footage, ask the director to use [Adaptive Video Art](../skills/adaptive-video-art/SKILL.md). It inspects the subject, movement, texture and useful moments, compares different creative methods, writes a local processing recipe and curates the encoded result. Its portable inspector and streaming renderer supply no default artistic effect. See the [two reproducible studies](../studio/video-art-studies/README.md) for distinct source-driven algorithms and their stated review coverage.
+
 Open the [bilingual style atlas](style-atlas.md) for sixteen additional directions in materials, graphics, space and character performance. The animated exhibition is a curated entrance; the atlas explains the mechanisms behind these additional studies.
 
 The [machine-readable catalog](../catalog.json) is the complete, current index. The exhibition is a curated path through these mechanisms:
 
 | What you want to communicate | Technique |
 | --- | --- |
+| An artwork designed from the actual features of an ordinary video | [Adaptive Video Art](../skills/adaptive-video-art/SKILL.md) |
 | A recognizable volume assembled from stable points | [Cinematic Point Cloud](../skills/cinematic-point-cloud/SKILL.md) |
 | Depth, hierarchy and relationships between layers | [Spatial Interface Motion](../skills/spatial-interface-motion/SKILL.md) |
 | Readable wording with deliberate arrivals and local changes | [Soft Type Reveals](../skills/soft-type-reveals/SKILL.md) |

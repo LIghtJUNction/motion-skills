@@ -32,6 +32,7 @@ The authoring child decides what reference material and validations the new tech
 
 | Goal | Asset types | Decision |
 | --- | --- | --- |
+| `video-art` | `source-video`, `edited-video` or `finished-video` | Inspect the footage, design a custom representation, temporal treatment or editorial composition, implement it and review the encoded work |
 | `style-fable` | Actual product brief, then newly authored subjects and media | Preserve a recognizable invariant across match cuts with a tightening middle and a long resolution |
 | `interaction` | `ui-capture` or `ui-model` | Show an action and visible response; label a model as illustrative |
 | `comparison` | `paired-measurements`, `paired-simulation`, `category-measurements` or `equation-model` | Match conditions and scales; use one input state for mathematical panels, keep dimmed states running, and separate categorical reveals from observation time |
@@ -71,6 +72,8 @@ Use [narrated explanations](explainer-production.md) to map the audience's quest
 The `captions` goal opens the final-take alignment and export workflow. It does not certify a transcript or produce speech. Keep display statements separate from full captions, then verify the resulting SRT/VTT against the encoded picture and voice. `score-existing` accepts this goal when its existing-picture prerequisite is met.
 
 ## Incomplete briefs
+
+For “把普通视频加工成艺术品” or an equivalent request, derive `video-art` and supply the inspected clip as `source-video`. The model makes this semantic decision; the helper accepts the declared goal or a registered alias such as `视频艺术化`. A single source is sufficient: additional crops, regions and moments may come from it. An edited reference can inform the method without becoming the production source. Keep `create-skill`, `score-existing` and `publish-existing` precedence when the user is authoring a capability, changing only sound or publishing a finished film.
 
 If the product is known but materials are sparse, inspect its documentation or existing project assets. A mechanism can support an authored illustrative model; label it and derive its rules explicitly. Avoid invented measurements and fabricated UI results. State a practical default for duration or aspect ratio when these are preferences. Ask for an input only if its absence blocks the requested result.
 

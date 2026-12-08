@@ -27,6 +27,23 @@ test('reveals and feature annotations require inspected geometry or tracks', () 
 });
 const ids = result => result.proposals.flatMap(item => item.candidates.map(candidate => candidate.id));
 
+test('video art requires inspected footage and preserves production-stage boundaries', () => {
+  for (const type of ['source-video', 'edited-video', 'finished-video']) {
+    assert.deepEqual(ids(route({ goals: ['video-art'], assets: [asset(type)] })), ['adaptive-video-art']);
+    assert.deepEqual(ids(route({ goals: ['video-art'], assets: [asset(type, 'planned')] })), []);
+  }
+  for (const style of ['视频艺术化', '普通视频艺术加工', 'adaptive video art']) {
+    const result = route({ style, assets: [asset('source-video')] });
+    assert.deepEqual(ids(result), ['adaptive-video-art']);
+    assert.deepEqual(result.requirements, []);
+    assert.deepEqual(ids(route({ style, assets: [asset('source-video')], avoid_skills: ['adaptive-video-art'] })), []);
+  }
+  assert.deepEqual(ids(route({ goals: ['video-art'], assets: [] })), []);
+  assert.deepEqual(ids(route({ prompt: '新增一个普通视频艺术加工技能', goals: ['video-art'], assets: [asset('source-video')] })), ['create-motion-skill']);
+  assert.deepEqual(ids(route({ mode: 'publish-existing', goals: ['video-art'], assets: [asset('finished-video')], publication_authorized: true })), ['github-video-embed']);
+  assert.deepEqual(ids(route({ mode: 'score-existing', goals: ['video-art'], assets: [asset('finished-video')] })), []);
+});
+
 test('parameter-panel directions require an inspected model and preserve exclusions', () => {
   for (const style of ['科学小多图', '参数联动', '同步参数面板', 'mathematical small multiples', 'parameter-linked panels']) {
     assert.deepEqual(ids(route({ style, assets: [] })), []);

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
+  <defs>
+    <clipPath id="left"><rect x="64" y="150" width="280" height="330" rx="4"/></clipPath>
+    <clipPath id="middle"><rect x="460" y="150" width="280" height="330" rx="4"/></clipPath>
+    <clipPath id="right"><rect x="856" y="150" width="280" height="330" rx="4"/></clipPath>
+    <linearGradient id="tone" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f1f1ea"/><stop offset="1" stop-color="#acaca5"/></linearGradient>
+  </defs>
+  <rect width="1200" height="640" fill="#f4f3ed"/>
+  <text x="64" y="78" font-family="sans-serif" font-size="24" fill="#20201c">{{TITLE}}</text>
+  <g clip-path="url(#left)">
+    <rect x="64" y="150" width="280" height="330" fill="#dfdfd6"/>
+    <path d="M92 480 C108 362 145 310 143 245 C142 184 246 169 268 223 C288 280 236 337 310 480Z" fill="url(#tone)"/>
+    <path d="M110 475 C115 367 169 319 166 250 C163 207 226 191 246 226 C268 265 210 357 286 475" fill="none" stroke="#75756e" stroke-width="2"/>
+  </g>
+  <path d="M372 315h50m-10-8 10 8-10 8" fill="none" stroke="#66665d" stroke-width="2"/>
+  <g clip-path="url(#middle)">
+    <rect x="460" y="150" width="280" height="330" fill="#20241f"/>
+    <g fill="none" stroke="#e5efbe" stroke-width="2">
+      <path d="M470 444 C530 445 531 391 566 390 C618 389 629 438 730 443"/>
+      <path d="M470 420 C528 424 531 360 571 361 C617 361 635 416 730 421"/>
+      <path d="M470 396 C526 400 532 334 574 335 C621 336 635 395 730 397"/>
+      <path d="M470 372 C527 377 536 308 578 311 C624 314 634 373 730 373"/>
+      <path d="M470 348 C530 354 538 284 582 289 C626 294 638 348 730 349"/>
+      <path d="M470 324 C535 330 545 263 586 267 C629 272 644 322 730 325"/>
+      <path d="M470 300 C539 306 548 242 588 247 C629 252 646 299 730 300"/>
+      <path d="M470 276 C544 281 553 225 591 231 C632 237 650 274 730 276"/>
+      <path d="M470 252 C548 257 560 212 596 217 C635 224 653 251 730 252"/>
+      <path d="M470 228 C548 233 563 199 597 205 C637 212 658 227 730 228"/>
+      <path d="M470 204 C551 209 568 188 602 194 C642 201 659 203 730 204"/>
+    </g>
+  </g>
+  <path d="M768 315h50m-10-8 10 8-10 8" fill="none" stroke="#66665d" stroke-width="2"/>
+  <g clip-path="url(#right)">
+    <rect x="856" y="150" width="280" height="330" fill="#dedfd3"/>
+    <path d="M872 480 C888 360 921 310 922 245 C923 192 1025 185 1046 224 C1068 280 1017 337 1095 480Z" fill="#3c4438"/>
+    <path d="M896 150v330m45-330v330m45-330v330m45-330v330m45-330v330" stroke="#f4f3ed" stroke-width="14"/>
+    <rect x="1038" y="331" width="30" height="149" fill="#d6ef94"/>
+    <rect x="903" y="150" width="31" height="44" fill="#20241f"/>
+  </g>
+  <g font-family="sans-serif" font-size="16" fill="#55594e">
+    <text x="64" y="530">{{CAPTION}}</text>
+    <text x="460" y="530">{{CAPTION}}</text>
+    <text x="856" y="530">{{CAPTION}}</text>
+  </g>
+</svg>

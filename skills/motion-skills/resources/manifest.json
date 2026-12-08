@@ -1,7 +1,80 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "75438f182071d7c695a9cc05325f4fd44bcc3aed18319f1221711e47353eb1bb",
+  "catalogDigest": "a54107c7beec952f528ccbe66c92c6cebe1ea4edaa784ea53ed16da533330d2b",
   "techniques": [
+    {
+      "id": "adaptive-video-art",
+      "version": "0.1.0",
+      "entry": "techniques/adaptive-video-art/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "ba9da3f1e34c65873f0d33560a93efc47648ee39d17bc2bbc913ebb1262a8d73",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "ba9da3f1e34c65873f0d33560a93efc47648ee39d17bc2bbc913ebb1262a8d73"
+        },
+        {
+          "path": "references/algorithm-design.md",
+          "sha256": "7813bcc5f9c99ade10873142dc3e63d7c948df92b95c693fa40be0ca7330104f",
+          "source": "references/algorithm-design.md",
+          "sourceSha256": "7813bcc5f9c99ade10873142dc3e63d7c948df92b95c693fa40be0ca7330104f"
+        },
+        {
+          "path": "references/art-review.md",
+          "sha256": "1ff565b0eac73dac94ef4a176ab693e2cddda98097240342fde7cd703c0476c3",
+          "source": "references/art-review.md",
+          "sourceSha256": "1ff565b0eac73dac94ef4a176ab693e2cddda98097240342fde7cd703c0476c3"
+        },
+        {
+          "path": "references/footage-analysis.md",
+          "sha256": "c9c0514d61f01f59889a46d849d9b0314a1bee365ae0338bd866a7d6822816c1",
+          "source": "references/footage-analysis.md",
+          "sourceSha256": "c9c0514d61f01f59889a46d849d9b0314a1bee365ae0338bd866a7d6822816c1"
+        },
+        {
+          "path": "references/runtime.md",
+          "sha256": "85a0fc9c274eb60c43df841153cccf41d7ff1959bba16a3cc2d7b80aa4bbbb47",
+          "source": "references/runtime.md",
+          "sourceSha256": "85a0fc9c274eb60c43df841153cccf41d7ff1959bba16a3cc2d7b80aa4bbbb47"
+        },
+        {
+          "path": "references/temporal-coherence.md",
+          "sha256": "61aa44d47006ecf9a7c6e99f127be83e384e84af6ec79e3354980937c7cdeceb",
+          "source": "references/temporal-coherence.md",
+          "sourceSha256": "61aa44d47006ecf9a7c6e99f127be83e384e84af6ec79e3354980937c7cdeceb"
+        },
+        {
+          "path": "scripts/inspect-video.py",
+          "sha256": "b222ca4a79b18aca8b1d4362fed0c5e87285228c6296a441041aa5b51c233845",
+          "source": "scripts/inspect-video.py",
+          "sourceSha256": "b222ca4a79b18aca8b1d4362fed0c5e87285228c6296a441041aa5b51c233845"
+        },
+        {
+          "path": "scripts/render-video.py",
+          "sha256": "3d7d96eede70ac4d26bb534df923ce10db6da8480d4ca1095b593f66a127b81a",
+          "source": "scripts/render-video.py",
+          "sourceSha256": "3d7d96eede70ac4d26bb534df923ce10db6da8480d4ca1095b593f66a127b81a"
+        },
+        {
+          "path": "scripts/test_runtime.py",
+          "sha256": "3f3b61e9c3fdcc45123912815c9f0ec7145424127cd73d5bbfc618f8a3dfdf7d",
+          "source": "scripts/test_runtime.py",
+          "sourceSha256": "3f3b61e9c3fdcc45123912815c9f0ec7145424127cd73d5bbfc618f8a3dfdf7d"
+        },
+        {
+          "path": "scripts/video_runtime.py",
+          "sha256": "8df65221883e78952c9752275533779e4863b16934030f831695fb0f37992421",
+          "source": "scripts/video_runtime.py",
+          "sourceSha256": "8df65221883e78952c9752275533779e4863b16934030f831695fb0f37992421"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "276b0a84d1a093a082479fa552a66678abd9a444c9568e3b565f565d76962362",
+          "source": "SKILL.md",
+          "sourceSha256": "104072f8f1eef6cc1bfa3d96b940f9fdeb22f3a5b75b777a583b58c6403a3f50"
+        }
+      ]
+    },
     {
       "id": "fable-promo",
       "version": "0.1.1",

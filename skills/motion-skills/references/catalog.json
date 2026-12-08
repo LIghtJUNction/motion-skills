@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.6.2",
+      "version": "0.7.0",
       "path": "skills/motion-skills",
       "description": "Direct original films with product-specific visual targets, inspected production tools, a seekable event timeline, regional motion measurements, and separate playback, sound and taste review.",
       "tags": [
@@ -19,7 +19,8 @@
         "temporal-review",
         "seekable-motion",
         "reflective-object-staging",
-        "virtual-character-direction"
+        "virtual-character-direction",
+        "adaptive-video-art"
       ],
       "preview": "skills/motion-skills/assets/templates/reference.svg",
       "kind": "orchestrator",
@@ -28,6 +29,40 @@
         "requires_any": [],
         "role": "director"
       }
+    },
+    {
+      "id": "adaptive-video-art",
+      "name": "Adaptive Video Art",
+      "version": "0.1.0",
+      "path": "skills/adaptive-video-art",
+      "description": "Inspect ordinary footage, design and implement a footage-specific artistic transformation, and curate the encoded result with explicit temporal and review decisions.",
+      "tags": [
+        "footage",
+        "algorithmic-art",
+        "adaptive-processing",
+        "temporal-coherence",
+        "source-driven"
+      ],
+      "preview": "skills/adaptive-video-art/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "video-art"
+        ],
+        "requires_any": [
+          [
+            "source-video",
+            "edited-video",
+            "finished-video"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "视频艺术化",
+        "普通视频艺术加工",
+        "adaptive video art"
+      ]
     },
     {
       "id": "fable-promo",

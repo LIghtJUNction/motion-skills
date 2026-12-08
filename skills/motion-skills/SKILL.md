@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Manually invoke this director to create a product-specific promotional video, create a science or educational explainer, explain a technical mechanism, demonstrate real interactions, design voiceover, captions and sound, create a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; prohibit template substitution and decorative effects without a purpose.
+description: Manually invoke this director to create a product-specific promotional video, transform ordinary footage into an artwork with a custom algorithm, create a science or educational explainer, explain a technical mechanism, demonstrate real interactions, design voiceover, captions and sound, create a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; prohibit template substitution and decorative effects without a purpose.
 disable-model-invocation: true
 ---
 
@@ -14,6 +14,7 @@ Accept natural language after the skill name. The user can provide a product or 
 
 - `$motion-skills list`: list capabilities and their available resource paths.
 - `$motion-skills` followed by a brief: research the product, choose an original concept, compose skills, render and inspect the video.
+- For an existing video that should become an artwork, ordinary-footage transformation or 视频艺术化, select `adaptive-video-art`. Inspect the footage, design and implement its own processing method, then curate the rendered result. A request to create this capability still belongs to the authoring route below.
 - `$motion-skills` followed by a request to create or extract a reusable skill: select `create-motion-skill` and follow its authoring workflow.
 - `$motion-skills` followed by an existing GIF or film and a README publication request: route to the delivery child; publish a full-width Release-hosted GIF, converting a film excerpt when necessary.
 - For video 配音, 旁白, sound design or soundtrack work, select `motion-sound-design`. Use `score-existing` with inspected picture when the task changes only sound; during new-film production, compose audio and visual methods through their shared event clock. GIF delivery remains silent; retain an audio-capable film for listening.
@@ -41,6 +42,8 @@ These defaults belong to visual showcases. Tutorials, evidence labels, necessary
 When the task is to add, extract or author a technique, route to `create-motion-skill`. Use `mode: "create-skill"` in a structured brief; clear requests such as “从这个视频提取一个独立技能” and “create a reusable motion skill” also select this stage. Read the resolved authoring instruction file and inspect the reference material before implementing its transferable rules, helpers and neutral assets. Keep source-specific scenes out of the new package. This stage produces a reusable skill; a requested demonstration film is a separate production task. Keep a new candidate as an unregistered draft until a human accepts the exact reviewed package and authorizes commit/push to the named repository and branch; neither automated checks nor model approval satisfies that gate. An explicit `produce`, `list` or `publish-existing` mode takes precedence over inferred prompt intent.
 
 ## Product-specific design is mandatory
+
+For an artwork based on existing footage, read “product” as the actual source subject and its visual opportunity. Select `adaptive-video-art` with an inspected `source-video`, `edited-video` or `finished-video`. Compare different representations, temporal relationships and editorial compositions; implement the chosen algorithm from source signals. Do not replace this work with the same filter, montage structure or arbitrary overlay for every input. The child includes an inspector and a streaming renderer that requires a locally authored recipe; neither helper chooses an artistic treatment.
 
 Build each new film around the product's actual purpose, audience, behavior, and evidence. Break habitual shot patterns and design a direction for this brief. This rule applies to the whole collection, including direct use of a visual child skill.
 
@@ -117,6 +120,7 @@ Translate the brief into editorial goals and available asset types using [refere
 
 | Viewer needs to understand | Candidate technique | Essential input |
 | --- | --- | --- |
+| Which source feature can become a new visual artwork? | `adaptive-video-art` | Inspected source video and a source-specific artistic hypothesis |
 | A Fable-style promo with a matched visual invariant and tightening rhythm | `fable-promo` | Actual product brief; author its subjects and media treatments |
 | What action produces the useful result? | `cursor-led-ui-demo` | Real UI capture or explicitly illustrative UI model |
 | Which outcome differs under shared conditions or the same mathematical input? | `synchronized-comparison` | Paired measurements, paired simulation, categorical measurements or an explicit equation model |

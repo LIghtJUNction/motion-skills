@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "media_origin": "original procedural fixtures; not camera footage",
+  "license": "MIT, under the repository LICENSE",
+  "external_media": [],
+  "generator": "make-fixtures.py",
+  "geometry": {"width": 960, "height": 540, "fps": 24, "duration_seconds": 6},
+  "audio": "none",
+  "sources": [
+    {
+      "id": "fabric",
+      "output": "fabric-input.mp4",
+      "construction": "A gray woven cloth field with five-to-six soft vertical folds. Low-frequency phase deformation moves the folds; static analytic weave adds texture; a shallow hem marks the bottom.",
+      "purpose": "A plain, soft, slowly varying input with curved structure and narrow contrast."
+    },
+    {
+      "id": "facade",
+      "output": "facade-input.mp4",
+      "construction": "A nine-by-four rectangular window facade with muted concrete and blue-gray glass. A broad diagonal shadow and narrow reflection move across fixed architectural geometry.",
+      "purpose": "A plain repeating rigid input whose changes are mainly illumination and time."
+    }
+  ],
+  "recipe_separation": "Recipes consume decoded input bytes only. They do not import the generator or reuse its construction arrays.",
+  "font_note": "The explanatory comparison uses installed DejaVu fonts when available. No font files are distributed by this study."
+}
