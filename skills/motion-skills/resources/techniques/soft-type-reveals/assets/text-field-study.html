@@ -1,0 +1,58 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local text field study</title>
+<style>
+html,body{margin:0;background:#171917;width:100%;min-height:100%;color:#f2eedf;font:16px sans-serif}
+canvas{display:block;width:min(960px,100vw);height:auto}
+.controls{display:flex;align-items:center;gap:18px;padding:18px 24px;max-width:912px}
+button{background:#f2eedf;border:0;border-radius:4px;padding:8px 16px;color:#171917;font:inherit}
+input{flex:1;accent-color:#b5c8a1}
+</style>
+<canvas id="picture" width="960" height="540" aria-hidden="true"></canvas>
+<div class="controls"><button type="button" id="toggle">Play</button><input id="seek" aria-label="Study time" type="range" min="0" max="8" step="0.01" value="0"></div>
+<script type="module">
+import {createTextFieldRenderer} from '../scripts/local-text-field.mjs';
+const W=960,H=540;
+const canvas=document.getElementById('picture');
+const field=createTextFieldRenderer(canvas,{layoutSize:[W,H]});
+const make=draw=>{const c=document.createElement('canvas');c.width=W;c.height=H;draw(c.getContext('2d'));return c;};
+await document.fonts.ready;
+function sentence(ctx,word,color){
+  ctx.fillStyle='#f5f4ee';ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='#18251f';ctx.font='58px Arial';ctx.fillText('Make room for',112,207);
+  ctx.fillStyle=color;ctx.fillRect(112,246,736,130);
+  ctx.fillStyle='#ffffff';ctx.font='italic 78px Georgia';ctx.fillText(word,145,339);
+}
+const from=make(ctx=>sentence(ctx,'ideas','#244e43'));
+const to=make(ctx=>sentence(ctx,'possibility','#2b45c7'));
+const lens=make(ctx=>{
+  ctx.fillStyle='#171917';ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='#f2eedf';ctx.font='164px Georgia';ctx.fillText('CLEAR',84,226);
+  ctx.font='italic 164px Georgia';ctx.fillText('FORM',300,398);
+});
+const clamp=x=>Math.max(0,Math.min(1,x));
+let active=-1;
+window.renderAt=seconds=>{
+  const part=seconds<4?0:1;
+  if(active!==part){field.setSources(part?lens:from,part?lens:to);active=part;}
+  if(part===0){
+    field.draw({mode:'resolve',progress:clamp((seconds-.5)/1.65),region:[112,246,736,130],cellSize:[12,12],seed:814,direction:'right',accent:[.88,.49,.22],edgeWidth:.09});
+  }else{
+    const p=clamp((seconds-4.25)/2.5);
+    field.draw({mode:'refract',progress:p,region:[0,0,W,H],center:[-150+1260*p,275],radius:[210,255],strength:[370,-140]});
+  }
+  return {part,seconds};
+};
+window.renderAt(0);
+window.studyReady=true;
+const toggle=document.getElementById('toggle'),seek=document.getElementById('seek');
+let playing=false,origin=0,heldTime=0;
+function tick(now){
+  if(!playing)return;
+  const t=Math.min(8,(now-origin)/1000);heldTime=t;seek.value=t;window.renderAt(t);
+  if(t===8){playing=false;toggle.textContent='Play';}else requestAnimationFrame(tick);
+}
+toggle.onclick=()=>{playing=!playing;toggle.textContent=playing?'Pause':'Play';if(playing){if(heldTime===8)heldTime=0;origin=performance.now()-heldTime*1000;requestAnimationFrame(tick);}};
+seek.oninput=()=>{playing=false;toggle.textContent='Play';heldTime=Number(seek.value);window.renderAt(heldTime);};
+</script>

@@ -19,6 +19,7 @@ Choose a mechanism that helps the viewer understand this product. A style contro
 | Mechanical Assembly Choreography / 机械装配编排 (`mechanical-assembly-choreography`) | `component-assembly` | `assembly-model` or `subject-model` | Reveal interfaces through ordered part motion and verified clearance. |
 | Continuous Terrain Flight / 连续地形穿行 (`continuous-terrain-flight`) | `continuous-travel` | `spatial-scene` or `terrain-model` | Explain traversal and scale through a persistent world and grounded camera path. |
 | Painterly Scene Motion / 笔触场景 (`painterly-scene-motion`) | `painted-surface` | `subject-model` or `layered-artwork` | Keep pigment planes and brush marks attached to moving dimensional surfaces. |
+| Local Text Fields / 局部像素文字、文字透镜 (`soft-type-reveals`) | `typography` | Final shaped copy, outgoing/incoming slot layouts and a declared visual event | Resolve a meaningful local wording state or move a bounded distortion through text while preserving stable context and a clear reading hold. |
 | Pixel World Cinema / 像素世界 (`pixel-world-cinema`) | `pixel-world` | `sprite-set` or `pixel-scene-model` or `custom-geometry` | Use a declared grid, readable silhouettes, stepped poses and layered depth. |
 | Synchronized Comparison / 科学小多图、参数联动 (`synchronized-comparison`) | `comparison` | `equation-model`, paired measurements, paired simulation or categorical measurements | Link a visible input to matched views, formulas and geometry; keep scale, projection and ongoing state stable while attention shifts. |
 | Scientific Macro Cinema / 科学微距、写实微距 (`scientific-macro-cinema`) | `macro-mechanism` | `subject-model` or `scientific-model` or `custom-geometry` | Observe small structures with coherent support contact, refraction, depth and focus; distinguish authored material imagery from measured evidence. |
@@ -65,6 +66,7 @@ This example routes paper folding and an actual interaction. The asset names are
 | Tethered fibers and curve anatomy | Fibers own attachment, density and material scale; curve anatomy owns shared contour construction. Combine them through the same surface transforms when needed. |
 | Paper fold and layer reveal | Folding changes connected surface geometry; a reveal changes coverage. Use a shared boundary only when both describe the same event. |
 | Archival drawing and assembly | Drawing owns linework and annotations; assembly owns part transforms and clearance. |
+| Pixel world and local text fields | A pixel world discretises a scene; a local text field changes coverage or sampling of already shaped text. Keep the surrounding layout continuous and readable. |
 | Pixel world and point cloud | A pixel world has a discrete display grid and scene layers; point-based geometry preserves sample identities in space. |
 | Field sculpture and field overlay | Sculpture makes an authored continuous form the subject; an overlay encodes a known quantity with units and calibration. |
 | Terrain flight and atlas camera | Flight reveals a persistent environment through travel; atlas navigation explains known semantic locations. |

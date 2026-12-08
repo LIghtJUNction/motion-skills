@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "224f848d79eb059691ca60ebe645bb7269cc8218b71fc90a5960f2d7c7483a95",
+  "catalogDigest": "0596acb7a475077f83b41984566de24015e32c0361e5d552d50091f6cfaea428",
   "techniques": [
     {
       "id": "fable-promo",
@@ -163,9 +163,15 @@
     },
     {
       "id": "soft-type-reveals",
-      "version": "0.3.1",
+      "version": "0.5.0",
       "entry": "techniques/soft-type-reveals/REFERENCE.md",
       "files": [
+        {
+          "path": "assets/templates/local-text-fields.svg",
+          "sha256": "61f2c31423120f4c609f8ae8e7ef8d3e84152be78f71deca253b82456a939e82",
+          "source": "assets/templates/local-text-fields.svg",
+          "sourceSha256": "61f2c31423120f4c609f8ae8e7ef8d3e84152be78f71deca253b82456a939e82"
+        },
         {
           "path": "assets/templates/reference.svg",
           "sha256": "faac028ccdbde6c2608b91f34430247a56d6fcbb1db33dadb5219c4030220f0b",
@@ -179,22 +185,46 @@
           "sourceSha256": "023fac11b0f2388a0c112a30397a37a5016ca45c1c9c8865f68ce414e66c00ee"
         },
         {
+          "path": "assets/text-field-study.html",
+          "sha256": "760628ed4807cfc62b0fe11f9a41434d77af88f308045b7a99727288621faaff",
+          "source": "assets/text-field-study.html",
+          "sourceSha256": "760628ed4807cfc62b0fe11f9a41434d77af88f308045b7a99727288621faaff"
+        },
+        {
           "path": "references/focus-counterpoint.md",
           "sha256": "51efcdf05c2d0186a4900d006fb5f8452d6566a5089a4354dc0611e5cdd8d4fa",
           "source": "references/focus-counterpoint.md",
           "sourceSha256": "51efcdf05c2d0186a4900d006fb5f8452d6566a5089a4354dc0611e5cdd8d4fa"
         },
         {
+          "path": "references/local-text-fields.md",
+          "sha256": "d3a365fa98f16f00a1f194d4d2239e874ccc90364a6b4e3a275654b19b40cda4",
+          "source": "references/local-text-fields.md",
+          "sourceSha256": "d3a365fa98f16f00a1f194d4d2239e874ccc90364a6b4e3a275654b19b40cda4"
+        },
+        {
           "path": "references/localized-warp.md",
-          "sha256": "4847151661c0d925d7da9f2cc0fe19c8a528574ddf524c4a0ec8d1fa8fd16606",
+          "sha256": "5f19c7f1dd20cf87e254f45127ebc3121832a4d86e3a83216a0b39ca809538c8",
           "source": "references/localized-warp.md",
-          "sourceSha256": "4847151661c0d925d7da9f2cc0fe19c8a528574ddf524c4a0ec8d1fa8fd16606"
+          "sourceSha256": "5f19c7f1dd20cf87e254f45127ebc3121832a4d86e3a83216a0b39ca809538c8"
         },
         {
           "path": "references/timing.md",
-          "sha256": "807a57002ff840a8d0a334d1a76974612949e2385bada27d7da16011472838a4",
+          "sha256": "bed8466806079c7db278242bad7f62439fedb70d1f646ae1245aa74c02b06f38",
           "source": "references/timing.md",
-          "sourceSha256": "807a57002ff840a8d0a334d1a76974612949e2385bada27d7da16011472838a4"
+          "sourceSha256": "bed8466806079c7db278242bad7f62439fedb70d1f646ae1245aa74c02b06f38"
+        },
+        {
+          "path": "scripts/local-text-field.mjs",
+          "sha256": "86b73d32968befd6ab8f108c5af83c29b4ae09c77e62a29022bace8871efc3cf",
+          "source": "scripts/local-text-field.mjs",
+          "sourceSha256": "86b73d32968befd6ab8f108c5af83c29b4ae09c77e62a29022bace8871efc3cf"
+        },
+        {
+          "path": "scripts/local-text-field.test.mjs",
+          "sha256": "87cf0e3440875041000fb2b6582d472e9f6849d2c24294142d83f11080365f7e",
+          "source": "scripts/local-text-field.test.mjs",
+          "sourceSha256": "87cf0e3440875041000fb2b6582d472e9f6849d2c24294142d83f11080365f7e"
         },
         {
           "path": "scripts/type-motion.mjs",
@@ -204,9 +234,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "601048156b33786bb64810ccac97212737563a73e06c347be8f8157a45f9975a",
+          "sha256": "bf6333c2f7803d15f5dad6751f43fe37d2b2d00ba8c2d42325f2c9cee67ae742",
           "source": "SKILL.md",
-          "sourceSha256": "b46adee4876305d8201646bb2529d6dbf3185c56c879de0987499fdd4d0f553a"
+          "sourceSha256": "f0b9ee6813ee9841a74e7d31a9c65801015ce22a9acda2e4f045f5b1ef1de7ba"
         }
       ]
     },

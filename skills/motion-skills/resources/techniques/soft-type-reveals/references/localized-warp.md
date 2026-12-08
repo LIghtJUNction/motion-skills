@@ -25,3 +25,5 @@ An export can resolve within one renderer. An interface overlay can yield to sem
 Start the reading interval only after every required line is legible. Keep the disturbance finished throughout that interval. Attribute an interaction trigger only when its behavior is verified.
 
 Inspect first disturbance, strongest deformation, boundary, resolution and the first crisp frame. Check supported scripts and changed line breaks, plus both light and dark backgrounds. Review playback separately. For reduced motion, show the final text or use a brief opacity entrance. Rebuild the treatment around the product's copy and reading task.
+
+For an executable WebGL2 implementation, use the [local text fields contract](local-text-fields.md) and its [text-field helper](../scripts/local-text-field.mjs). Select `refract` for bounded image displacement; choose a real optical renderer when the subject requires actual light transport. Keep the region, smooth boundary, source padding and exact endpoint checks explicit.

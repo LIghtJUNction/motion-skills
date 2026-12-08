@@ -408,3 +408,11 @@ test('delivery and authoring remain separate from scoring a finished film', () =
   const missing = available.map(item => item.id === 'motion-sound-design' ? { ...item, installed: false, status: 'missing' } : item);
   assert.deepEqual(ids(routeBrief({ mode: 'score-existing', assets: [asset('finished-video')] }, catalog, missing)), []);
 });
+
+test('local text aliases select shaped typography without imposing a pixel world', () => {
+  for (const style of ['局部像素文字', '像素显隐', '文字透镜', '局部折射文字', 'local text fields', 'pixel text resolve', 'text lens']) {
+    assert.deepEqual(ids(route({ style, assets: [] })), ['soft-type-reveals']);
+    assert.deepEqual(ids(route({ style, assets: [], avoid_skills: ['soft-type-reveals'] })), []);
+  }
+  assert.deepEqual(ids(route({ style: '像素世界', assets: [asset('sprite-set')] })), ['pixel-world-cinema']);
+});

@@ -1,6 +1,6 @@
 ---
 name: soft-type-reveals
-description: Design product-specific typographic motion from the message, audience, language and viewing context. Use restrained blur-to-sharp reveals only when they support the content; rebuild hierarchy, composition and rhythm instead of applying one title template throughout. Use for titles, captions, interface labels and presentation text with deliberate, readable timing, or expressive clear/diffuse type with protected reading layers.
+description: Design product-specific typographic motion from the message, audience, language and viewing context. Use restrained blur-to-sharp reveals only when they support the content; rebuild hierarchy, composition and rhythm instead of applying one title template throughout. Use for titles, captions, interface labels and presentation text with deliberate, readable timing, or expressive clear/diffuse type with protected reading layers. Use bounded pixel resolves, stable semantic slots and moving text lenses with exact readable endpoints.
 ---
 
 # Soft Type Reveals
@@ -71,6 +71,8 @@ For a meaningful local wording change, use a measured semantic slot while keepin
 
 Read [localized distortion and crisp handoff](references/localized-warp.md) when a brief spatial disturbance serves the message. Keep final text layout authoritative and resolve the visual effect before reading begins.
 
+For bounded pixel reveals, changing word blocks or a moving text lens, read [local text fields](references/local-text-fields.md). Use its WebGL2 helper when actual per-pixel coverage or displacement is needed. Keep cell identities in layout coordinates, share an event clock, preserve unchanged context, and restore exact endpoint images. The same reference separates a persistent subject, scrolling document text and a viewport effect layer; those three layers have independent coordinate owners.
+
 For expressive type, read [clear and diffuse type](references/focus-counterpoint.md). Separate the sharp language layer from the sampled graphic layer, assign reading roles before cropping or splitting, and count essential holds only after complete restoration. Whole-layout nesting may turn an outgoing composition into a new detail; keep necessary captions outside that transform.
 
 ## Reference assets
@@ -92,6 +94,8 @@ Inspect the neutral [text composition](assets/templates/reference.svg) and [timi
 These defaults reproduce one technical study. Set relevant options explicitly for the chosen treatment. The helper implements a specific opacity/vertical-travel/blur family; it is not a general typography director. Use a project-specific timing or drawing layer for other behavior rather than forcing the entire film through this function. `drawWords` centers space-delimited words and does not implement general text shaping, wrapping or script-aware segmentation.
 
 The default font family is DejaVu Sans with common sans-serif fallbacks. Load an appropriate font before drawing. Blur uses the Canvas2D `filter` property; verify that the chosen rendering context implements it. Coordinates use the caller's current context transform.
+
+The [text-field module](scripts/local-text-field.mjs) adds `createTextFieldRenderer`, `prepareTextFieldState`, `sampleTextField` and `cellNoise`. It operates on already shaped source images; it does not choose copy, lay out text or simulate physical glass. Read the [field contract](references/local-text-fields.md) before use, inspect the [neutral diagram](assets/templates/local-text-fields.svg), and use the [runnable study](assets/text-field-study.html) to examine local replacement and displacement separately. Keep its example copy and composition out of production defaults.
 
 ## Acceptance
 

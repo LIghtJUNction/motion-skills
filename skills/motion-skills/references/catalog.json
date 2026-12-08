@@ -116,14 +116,18 @@
     {
       "id": "soft-type-reveals",
       "name": "Soft Type Reveals",
-      "version": "0.3.1",
+      "version": "0.5.0",
       "path": "skills/soft-type-reveals",
-      "description": "Direct readable text and expressive clear/diffuse type with deliberate layout and timing; omit explanatory overlays in visual showcases unless the actual brief needs them.",
+      "description": "Direct readable text and expressive clear/diffuse type with deliberate layout and timing; omit explanatory overlays in visual showcases unless the actual brief needs them. Add stable semantic slots, deterministic local pixel resolves and bounded text lenses with exact reading states.",
       "tags": [
         "typography",
         "blur",
         "timing",
-        "titles"
+        "titles",
+        "local-text-field",
+        "pixel-resolve",
+        "text-lens",
+        "semantic-slot"
       ],
       "preview": "skills/soft-type-reveals/assets/templates/reference.svg",
       "kind": "visual",
@@ -133,7 +137,16 @@
         ],
         "requires_any": [],
         "role": "support"
-      }
+      },
+      "style_aliases": [
+        "局部像素文字",
+        "像素显隐",
+        "文字透镜",
+        "局部折射文字",
+        "local text fields",
+        "pixel text resolve",
+        "text lens"
+      ]
     },
     {
       "id": "cursor-led-ui-demo",
