@@ -23,6 +23,14 @@ Scale timing with the communication need. A dense technical diagram needs fewer 
 
 Record an actual edit list with integer frame boundaries for the chosen frame rate. Use seconds for composition and derived frame indices for export. Preserve half-open shot intervals so only the incoming shot owns a cut frame. Check the final frame separately.
 
+## Fast and fluid at playback speed
+
+For a longer showcase, compose several developing passages with distinct tension and release. Do not stretch the short-film timing table to fill the duration or allocate one equal slot per skill. A sustained shot can feel fast when its action keeps producing new visible states; rapid cuts can feel empty when nothing develops.
+
+At a continuous join, inspect position, scale, direction and speed before, through and after the handoff. Remove accidental stopping, restarting or camera resets. At a hard match cut, keep a perceptible landmark, movement or attention path even when the material changes in one frame. A deliberate rupture may serve the edit; it needs a visible purpose rather than an arbitrary reset.
+
+Judge the muted sequence at normal speed, then with its actual mix. The viewer should be able to follow a change and recognize its result without a skill name explaining it. Motion blur, higher frame rate and a smooth easing curve do not rescue an unrelated sequence. See [spectacle promo standards](../../../../references/spectacle-promos.md) for the clean-frame and optional-speech defaults.
+
 ## Register the match cut
 
 Identify a small set of meaningful landmarks: endpoints, a junction, a crest, an opening, or a trajectory crossing. Match their normalized frame positions between representations. Do not stretch a photograph or distort a product merely to fit a diagram; crop, stage or reauthor it when registration conflicts with the subject's integrity.

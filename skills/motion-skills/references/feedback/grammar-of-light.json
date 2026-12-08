@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "grammar-of-light-2026-12-09",
+  "classification": "negative-example",
+  "status": "rejected",
+  "recommendation_eligible": false,
+  "feedback_date": "2026-12-09",
+  "timezone": "Asia/Taipei",
+  "owner_feedback": {
+    "quote": "我会给一个很低的分数，左上角，右上角，不要固定文本，然后字幕，说话内容文案，要口语化，最好移除不要，然后画面变化要丝滑，要快，要酷。按我的改进意见，更新技能说清楚，什么是好，什么是坏。",
+    "scope": "The delivered five-minute 光的语法 / A Grammar of Light film.",
+    "numeric_rating": null,
+    "requested_action": "Update the motion skills with explicit good and bad criteria."
+  },
+  "artifacts": [
+    {
+      "role": "rejected-film",
+      "name": "motion-skills-grammar-of-light-5min.mp4",
+      "bytes": 47865015,
+      "sha256": "710b667297ed7f4c18ec66f9162cf906546752fdcabb87de6b8a12ec6bc6e7bb",
+      "duration_seconds": 300,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "delivery": "conversation"
+    },
+    {
+      "role": "derived-preview-of-rejected-film",
+      "name": "motion-skills-grammar-of-light-preview.gif",
+      "bytes": 2502025,
+      "sha256": "db7e8d34d0e8ffe61822f4d15dd7ab61588081759d13e25209466d245146a30e",
+      "duration_seconds": 6,
+      "width": 640,
+      "height": 360,
+      "fps": 12,
+      "delivery": "conversation"
+    }
+  ],
+  "analysis_attribution": "The following implementation findings and standards are assistant analysis; the owner's wording above is preserved separately.",
+  "review_scope": {
+    "reviewer": "Assistant",
+    "completed": [
+      "Renderer and shot-plan inspection",
+      "Encoded representative-frame review",
+      "Artifact SHA-256 verification"
+    ],
+    "not_performed": [
+      "Complete normal-speed playback",
+      "Complete listening and spoken-performance review"
+    ]
+  },
+  "findings": [
+    {
+      "id": "recurring-editorial-labels",
+      "evidence": "The delivered film.mjs places s.label at design coordinates (65,76) and the scene / 32 counter at (1534,76) in every shot. Per-shot fading preserves the recurring fixed layout.",
+      "correction": "Remove the recurring editorial layer and recompose the frame."
+    },
+    {
+      "id": "explanation-layers",
+      "evidence": "The renderer burns narration text into a bottom pill. Representative frames also contain explanatory diagrams, formulas, waveforms and process copy.",
+      "correction": "Default to no explanatory narration or subtitle layer; review all in-scene explanation by its purpose, not only its position."
+    },
+    {
+      "id": "catalog-cadence",
+      "evidence": "The 300-second plan contains 32 shots: 17 last 10 seconds, 11 last 8 seconds, 3 last 12 seconds and 1 lasts 6 seconds. Most are organized around a named technique.",
+      "correction": "Build evolving passages with connected actions and varied rhythm; keep the coverage ledger outside the picture. Duration distribution is evidence of the plan, not a playback judgment."
+    },
+    {
+      "id": "generic-spoken-copy",
+      "evidence": "The delivered script contains abstract promotional language, including 每一次变化，都留下一条可以追随的线索。",
+      "correction": "Prefer omission; if speech is required, write short situational conversational lines and audition the actual take."
+    }
+  ],
+  "disposition": [
+    "The owner's low-score judgment supersedes earlier assistant keep decisions as evidence of taste acceptance.",
+    "Do not recommend the unchanged film or its derivative preview as a positive visual example.",
+    "Do not invent a numeric rating, completed playback review, listening approval or owner approval.",
+    "Apply the improved defaults to comparable spectacle promos; evaluate reusable techniques separately in their actual context.",
+    "Review new rendered evidence before treating a replacement as improved; technical checks alone cannot reverse the rejection."
+  ]
+}

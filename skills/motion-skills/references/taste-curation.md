@@ -8,6 +8,14 @@ Record the user's accepted and rejected examples with the scope of their feedbac
 
 Write the change the audience should notice in one sentence. Give each proposed shot a job in that change: introduce, demonstrate, complicate, compare, resolve or deliberately pause. A purely sensory film can use tension, contrast and release as its jobs. Do not substitute an effect count for an editorial purpose.
 
+## Apply the visual-showcase standard
+
+For a fast, fluid spectacle promo, use [the good/bad comparison and review procedure](spectacle-promos.md). Reject recurring corner labels, explanatory subtitle/voice layers and catalog-shaped scene plans that conflict with this brief. Inspect explanatory content anywhere in the frame; moving it from a subtitle into the composition does not change its role.
+
+Check speed through the sequence's progression and fluidity through actual joins. Preserve a trackable focal relationship, action or direction while giving new changes a clear result. Higher frame rate, a smooth interpolation function, effect counts and a completed coverage ledger cannot establish those qualities.
+
+The [2026-12-09 owner feedback record](feedback/grammar-of-light.json) binds the rejected five-minute film and its derivative preview to their hashes and exact feedback. It supersedes the earlier author's keep decisions as evidence of taste acceptance. Its specific criticisms inform comparable visual showcases; no numeric score or rejection of every constituent technique is inferred.
+
 ## Act on explicit rejection
 
 Bind explicit owner feedback to the exact encoded artifact and preserve the original wording separately from reviewer explanations. Remove a rejected complete film from recommended and promotional placements; keep an authorized archive clearly labeled as a negative example when useful. Do not relabel the unchanged artifact as accepted because its rendering, geometry, encoding or delivery checks pass. A replacement needs new rendered evidence and a new review. Publication authorization and aesthetic judgment remain separate. Rejection of one film does not invalidate every tool, medium, palette or composition it uses.

@@ -17,6 +17,14 @@ Read the audience, intended viewing context, actual product behavior, delivery f
 
 Foreground can change over time. A film need not use every layer. Omit this skill for an intentionally silent deliverable; omit narration when it merely repeats readable text or explains an already clear action. Preserve an existing approved soundtrack when the task only concerns packaging or publication.
 
+## Visual showcase default: no explanatory voice
+
+For a spectacle promo, default to action sound, music and deliberate quiet, with no explanatory narration or subtitle layer. Use [the director's spectacle standards](../../../references/spectacle-promos.md). A request to show every audio method does not justify continuous explanation; the latest request to remove voice takes precedence. Record an exclusion honestly instead of claiming that a waveform or label demonstrated a voice performance.
+
+If a brief still explicitly requires speech, give it a concrete dramatic or informational job. Use short, situational, conversational language with natural stress and room around it. Remove generic manifesto lines and narration that describes an already visible action. A shorter poetic slogan is still a slogan. Read the copy aloud and audition the selected take; a voice preset or speaking-rate setting cannot make stiff writing conversational.
+
+Text used artistically, captions explicitly requested or otherwise required by the actual brief, and narration for an actual educational brief retain their separate roles. Do not invent an educational purpose to retain a rejected promo's explanation layer.
+
 ## Build the sound concept
 
 1. State what the audience must hear or understand. Separate real captured behavior from illustrative sound. A fictional confirmation sound must not imply a real product notification.

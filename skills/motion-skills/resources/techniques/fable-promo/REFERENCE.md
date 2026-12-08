@@ -6,6 +6,12 @@ Make one product idea survive a sequence of sharply different visual worlds. Kee
 
 Use the requested style directly, including its editorial rhythm. The collection's originality rule still requires newly authored content; it does not prohibit a user's explicit choice of cadence, match-cut grammar or series identity. The style name is an invocation alias, not a claim of affiliation.
 
+## Keep spectacle frames clean
+
+For a visually driven promo, apply [the director's spectacle standards](../../../references/spectacle-promos.md). Omit recurring corner skill labels, chapter headings, counters and explanatory prose, including labels that fade in again at every cut. Default to no explanatory narration or subtitle layer. A necessary title or text used as the moving subject earns a specific visual moment; it does not become an excuse for permanent commentary.
+
+Keep requested skill coverage outside the picture. Combine techniques within an authored transformation instead of assigning one equal-length scene to each skill. If speech is explicitly required, use short, situational, conversational phrases and check the actual performance. Preserve text or captions required by the real brief.
+
 ## Establish a product-specific visual invariant
 
 1. Read the actual project or product material. Identify the audience, visible value, real objects or operations, and evidence supporting the claim. Resolve duration, aspect ratio and delivery from context. Label conceptual depictions; do not fabricate metrics or interfaces.
@@ -22,7 +28,7 @@ For mathematical, proportion-led or recursive subjects, read [ratio-driven monta
 Read [rhythm and continuity](references/rhythm-and-continuity.md). Author an explicit shot plan in seconds with a purpose, focal invariant, media treatment, cut condition, internal motion and readable hold for every shot.
 
 - Begin with enough time to recognize the invariant. Tighten shot lengths through a bridge into a shorter, varied middle. Release into a substantially longer final resolution.
-- Use hard match cuts for most changes of visual world. Check the paired frames on both sides of each cut. A long dissolve hides an alignment failure; solve the registration instead.
+- Use hard match cuts for most changes of visual world. Check the paired frames and their surrounding motion: preserve focal attention, direction and perceived momentum where continuity is intended. Solve registration and unplanned motion resets instead of hiding them under a long dissolve.
 - Prefer a mostly stable viewpoint with local motion. Use camera travel only when it communicates product structure and returns to the intended cut landmarks.
 - Keep the main frame readable. Alternate dense and spare treatments where the story benefits; preserve empty space deliberately. Avoid turning the piece into a stack of title cards or a slideshow of generic product mockups.
 - Design original sound around the new edit. Use pulse, accents, texture and release in relation to visual events; leave room for the resolved message. Do not assume a rigid beat grid or reuse reference audio.

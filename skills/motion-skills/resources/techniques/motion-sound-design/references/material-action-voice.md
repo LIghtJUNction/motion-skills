@@ -36,7 +36,9 @@ Design the ending as an audible event. Decide which material tail or musical dec
 
 ## Add voice only when it contributes meaning
 
-Write original narration that explains a decision, consequence, or relationship the images cannot communicate clearly on their own. One phrase should carry one idea. Describe the intended delivery in general terms, such as measured, curious, or direct; do not imitate an identifiable reference speaker.
+For a visually driven promo, omit narration by default and let the material action be heard. If speech has a required purpose, use [conversational copy guidance](voiceover.md): one short, concrete thought a person would say in that situation. Remove generic slogans and commentary that repeats the action.
+
+When the current brief requires narration, write original narration that explains a decision, consequence, or relationship the images cannot communicate clearly on their own. One phrase should carry one idea. Describe the intended delivery in general terms, such as measured, curious, or direct; do not imitate an identifiable reference speaker.
 
 Record or synthesize a draft with an authorized voice, then listen and revise the wording. Use the resulting recording to locate phrase boundaries, pauses, and emphasized words. Text length alone does not establish speaking duration, and an automatic alignment is a candidate until checked against the audio.
 

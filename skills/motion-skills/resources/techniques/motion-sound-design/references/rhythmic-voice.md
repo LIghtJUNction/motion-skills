@@ -13,6 +13,8 @@ Decide what a voice contributes before recording or cutting it. The word “配�
 
 Use [voiceover](voiceover.md) for semantic narration. Choose rhythmic processing only when that role fits the film. A continuously explained technical argument usually benefits from intact speech. A short expressive passage may use a vocal fragment, but its required information must survive elsewhere.
 
+For a visual spectacle promo, `No voice` is the default. Use the [spectacle standards](../../../../references/spectacle-promos.md) and [conversational copy guidance](voiceover.md). Keep a vocal cue or fragment only for an explicit need in the current brief. Repeated technique names, chopped slogans and decorative syllables do not bypass feedback asking for less speech. If a voice demonstration remains required, let the audible performance do the work; keep waveform diagrams and technique labels out of the promo.
+
 ## Record a usable source
 
 Write original words for the current subject, with a pronunciation dictionary for unfamiliar terms. Select an available authorized speaker or preset voice. Direct conversational distance, energy, important words and the release at the phrase end. Record complete phrases even when the final edit will select fragments; context gives usable consonants, vowels and natural endings.

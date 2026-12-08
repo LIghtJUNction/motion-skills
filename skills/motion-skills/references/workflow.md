@@ -16,6 +16,8 @@ Keep brief and direction notes with the project's editable source. A short note 
 
 Define the visual system's stable relationships, subject-specific decisions and applicability limits with [art-direction.md](art-direction.md). Choose the renderer from the real material and delivery needs. Render an uncertain scene using the actual copy and data before expanding it into a full film.
 
+For a visually driven showreel, apply [spectacle promo standards](spectacle-promos.md) before expanding the timeline. Keep skill coverage in the project notes, remove recurring corner labels and explanatory overlays, and default to no narration. Pilot the hardest handoff and a representative dense passage at normal speed; a beautiful still does not establish the requested fast, fluid rhythm. A longer requested runtime needs evolving passages and contrast, not uniformly stretched demonstrations.
+
 ## Shared timeline
 
 Record each shot's start, end, communication purpose, actual product action or evidence, focal subject, composition, transition cause, settled hold, and text. Choose rhythm from the information and intended feeling. Reusing a previous shot order, geometric progression, camera path, or audio arc with new labels is prohibited. For an explicit style request, preserve its requested cadence and transition grammar while deriving the subject, media interpretations and narrative from the current product.
@@ -31,6 +33,8 @@ The repository's `npm run render` is a renderer for `studio/film.mjs`, the bundl
 ## Voiceover and sound
 
 Route audio work to `motion-sound-design` and read its focused references. For an existing picture use `score-existing`; for a new film design sound alongside the visual argument. Decide whether each passage is carried by speech, music, material sounds or quiet. Keep voice optional and make the sound palette specific to the product.
+
+When the brief genuinely needs speech, write short conversational phrases with a concrete purpose. Remove generic manifesto copy and words that merely describe the visible action; omission remains the default for a spectacle promo. If the latest feedback removes narration, do not keep it to satisfy an earlier coverage list. Required tutorial and accessibility captions retain their purpose and timing.
 
 Record or generate complete spoken phrases using an authorized voice, inspect pronunciation and natural emphasis, and fit dependent shots to the chosen take. Use shared event IDs for semantic stresses and action contacts. `asset_anchor` identifies the audible landmark inside a retained clip; the compiler subtracts it from the event time when placing that clip. Do not confuse file start, source trim and audible attack.
 

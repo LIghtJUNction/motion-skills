@@ -7,6 +7,12 @@ description: Design product-specific typographic motion from the message, audien
 
 Begin with the actual message and its place in the product story. When a soft reveal helps, resolve blur and movement into a crisp, readable line. A static title or a different entrance is equally valid when it communicates better.
 
+## Decide whether text belongs
+
+For a visually driven spectacle promo, default to removing explanatory text. Do not add recurring corner skill names, chapter labels, counters or subtitle-like commentary to demonstrate this skill. Moving a caption to the center, putting it inside a scene or fading it in again on every cut does not remove its explanatory function. Use [spectacle promo standards](../motion-skills/references/spectacle-promos.md).
+
+Keep text only for a job supported by the brief: required product wording, necessary UI or evidence labels, requested captions, or typography whose visible form and transformation are themselves the subject. An explanatory paragraph does not qualify merely because its letters move. If the current feedback requests removal, apply that preference instead of retaining text for coverage. Recompose the whole image after deletion; do not leave a small illustration and empty caption bands.
+
 ## Product-specific design — required
 
 Apply these rules even when this skill is invoked directly, without the collection's entry point.

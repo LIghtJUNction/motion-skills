@@ -5,9 +5,9 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.5.7",
+      "version": "0.5.8",
       "path": "skills/motion-skills",
-      "description": "Direct original films and educational explanations with visible evidence, aligned narration and captions, shared event timing, material handoffs and editable sound envelopes.",
+      "description": "Direct original visual promos or evidence-led explanations with brief-specific text and voice choices, fast coherent handoffs, shared event timing, and separate technical and taste review.",
       "tags": [
         "orchestrator",
         "manual",
@@ -27,7 +27,7 @@
     {
       "id": "fable-promo",
       "name": "Fable Promo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "skills/fable-promo",
       "description": "Create a Fable-style promotional film when asked for “做一个 fable 宣传片风格的视频”, “Fable 风格宣传片” or “Fable-style promo”. Preserve a product-specific invariant across original media with precise match cuts, an accelerating middle and a quiet resolution; never reuse a template or example scene sequence.",
       "tags": [
@@ -112,9 +112,9 @@
     {
       "id": "soft-type-reveals",
       "name": "Soft Type Reveals",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "path": "skills/soft-type-reveals",
-      "description": "Direct readable text and expressive clear/diffuse type from the message, with independent sharp and graphic layers, deliberate layout changes and protected reading holds.",
+      "description": "Direct readable text and expressive clear/diffuse type with deliberate layout and timing; omit explanatory overlays in visual showcases unless the actual brief needs them.",
       "tags": [
         "typography",
         "blur",
@@ -1214,9 +1214,9 @@
     {
       "id": "motion-sound-design",
       "name": "Motion Sound Design",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "path": "skills/motion-sound-design",
-      "description": "Direct explanation voice and aligned captions, material action envelopes, music and quiet on shared events; retain editable layers and distinguish measured from heard review.",
+      "description": "Choose purposeful conversational voice or no narration, aligned captions for explanations, material action envelopes, music and quiet on shared events; distinguish measured from heard review.",
       "tags": [
         "audio",
         "voiceover",

@@ -19,6 +19,19 @@ Maintain a small pronunciation dictionary in the product project:
 
 Use the selected engine's supported controls. Do not assume every engine accepts SSML, phoneme tags or inline performance directions; unsupported notation may be read aloud.
 
+## Conversational copy for a visual promo
+
+Start with omission. If the picture already carries the action or the line only announces a technique, delete the line. Do not replace rejected explanatory narration with a shorter poetic manifesto.
+
+| Copy decision | Better starting point | Failure to remove |
+| --- | --- | --- |
+| Visible transformation needs no explanation | Let the action and sound carry it; write no line | Narrating “the paper folds” while the paper visibly folds |
+| A spoken choice changes the scene | A short situational phrase such as “等等，换个方向。” only if that choice matters | “每一次变化，都留下一条可以追随的线索。” |
+| A necessary instruction or distinction | One direct thought in words this audience uses | Stacked abstract nouns, grand claims and a ceremonial announcer tone |
+| Timing | Natural phrasing with a useful pause; shorten the copy when crowded | Speeding up a stiff paragraph to fit an arbitrary scene slot |
+
+The example phrases demonstrate the distinction, not a script to repeat. Conversational writing has a speaker, a listener and a reason to speak at that moment. Briefness alone is insufficient. When the latest user feedback asks for no voice, remove the narration; when a tutorial or accessible spoken explanation is required, preserve its complete meaning and aligned captions.
+
 ## Direct a performance
 
 Choose a voice for clarity, language, tone and the audience's relationship to the subject. Use an authorized speaker or an available preset from the selected service. Keep model, voice identifier and relevant settings in the project so revisions can reproduce the direction. A source video's speaker is not an automatic cloning target.

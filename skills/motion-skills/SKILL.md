@@ -24,6 +24,18 @@ Read [references/catalog.json](references/catalog.json). Run `node scripts/list-
 
 The resolver prefers a separately installed sibling with the exact frontmatter `name`, including host-renamed `skill-*` directories. It rejects duplicate identities before considering bundled resources. When no sibling exists, it uses the integrity-checked `resources/techniques/<id>/REFERENCE.md` copy. It never downloads code or installs children. See [references/installation.md](references/installation.md) for the single-entry package and failure behavior.
 
+## Direct a fast visual showcase
+
+For a 炫技宣传片, visual showreel or a brief asking for fast, fluid, cool imagery, read [spectacle promo standards](references/spectacle-promos.md) before planning shots. Apply the latest feedback to the current brief.
+
+- Keep the picture free of persistent editorial labels: corner skill names, chapter headings, shot counters and progress displays. Reappearing at every cut still counts as persistent.
+- Default to no explanatory subtitles and no explanatory narration. Remove in-scene prose that performs the same explanation. If speech is explicitly needed, use brief, situational, conversational lines and audition them. A request to remove voice supersedes an earlier request to showcase it.
+- Treat “all skills” as a coverage requirement recorded outside the picture. Let several mechanisms contribute to an evolving passage; do not turn the catalog into equal-duration, labeled demonstrations. Verify actual contributions and record exclusions honestly.
+- Build fast progression through visible changes and varied rhythm. Carry a recognizable shape, action, direction or focal relationship through the joins. Frame rate, generic easing, long dissolves and extra cuts do not establish fluidity or visual impact.
+- Compare the actual encoded passage muted and with sound. Check the whole composition after removing copy; a small diagram inside an empty former title layout still needs redesign. Keep playback and listening pending until performed.
+
+These defaults belong to visual showcases. Tutorials, evidence labels, necessary product UI and requested accessibility captions follow their real brief; do not relabel a failed promo as a tutorial to bypass this standard.
+
 ## Create a reusable skill
 
 When the task is to add, extract or author a technique, route to `create-motion-skill`. Use `mode: "create-skill"` in a structured brief; clear requests such as “从这个视频提取一个独立技能” and “create a reusable motion skill” also select this stage. Read the resolved authoring instruction file and inspect the reference material before implementing its transferable rules, helpers and neutral assets. Keep source-specific scenes out of the new package. This stage produces a reusable skill; a requested demonstration film is a separate production task. Keep a new candidate as an unregistered draft until a human accepts the exact reviewed package and authorizes commit/push to the named repository and branch; neither automated checks nor model approval satisfies that gate. An explicit `produce`, `list` or `publish-existing` mode takes precedence over inferred prompt intent.
@@ -128,6 +140,8 @@ Load `motion-sound-design` for spoken delivery and complete captions. Follow its
 Load the selected `motion-sound-design` resource before producing voiceover or a soundtrack. Decide which layer carries each section: speech, a physical action, music or quiet. Adapt its voice, material, timing and density to the product. A silent film is valid; a repeated stock soundtrack is not a default.
 
 For a broad 配音 request, distinguish narration, short vocal cues, rhythmic voice material, music and action sound from the available evidence. Read the audio package’s rhythmic-voice reference for short-phrase and fragment workflows; do not infer a speaker or words from a waveform. Add `motion-soundtrack` only when an original synthesized score is needed.
+
+For a visual showcase, make the no-narration decision first using [spectacle promo standards](references/spectacle-promos.md). Show sound through its audible contribution; do not add a waveform lesson, technique announcement or explanatory voice merely to prove coverage. When speech is required, write for one listener in short, concrete, conversational phrases; abstract slogans do not become conversational by becoming shorter.
 
 Write for spoken delivery, choose an authorized voice and check pronunciations. Measure the chosen take before locking speech-dependent shots. Tie important word stresses and sound attacks to semantic events. Record an internal `asset_anchor` when the audio file begins before that landmark, so the compiler places the retained clip correctly. Preserve breathing room and intentional quiet; keep speech, music and effects available as separate stems.
 
