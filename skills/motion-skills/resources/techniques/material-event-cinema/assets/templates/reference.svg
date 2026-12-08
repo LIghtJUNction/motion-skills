@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Neutral material transformation study">
+  <defs>
+    <linearGradient id="membrane" x1="0" y1="0" x2="0.8" y2="1">
+      <stop stop-color="#d6fff0"/><stop offset="0.35" stop-color="#78ba9e"/><stop offset="1" stop-color="#254c40"/>
+    </linearGradient>
+    <linearGradient id="shard" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a8dcc0"/><stop offset="1" stop-color="#44755e"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="#0b1713"/>
+  <text x="64" y="78" fill="#dbece0" font-family="sans-serif" font-size="28">{{TITLE}}</text>
+  <path d="M78 337 C180 357 264 294 313 232 C351 185 390 178 420 193 L423 238 C385 220 364 232 332 275 C273 349 185 395 78 373 Z" fill="url(#membrane)"/>
+  <path d="M78 337 C180 357 264 294 313 232 C351 185 390 178 420 193" fill="none" stroke="#e7fff5" stroke-width="2"/>
+  <path d="M444 207 L484 199 L493 237 L451 246 Z" fill="url(#shard)"/>
+  <path d="M514 193 L546 205 L534 238 L503 226 Z" fill="url(#shard)"/>
+  <path d="M571 170 L592 179 L579 207 L560 195 Z" fill="url(#shard)"/>
+  <path d="M615 228 L637 214 L646 236 L623 248 Z" fill="url(#shard)" opacity="0.85"/>
+  <path d="M674 165 L688 173 L683 189 L668 183 Z" fill="url(#shard)" opacity="0.75"/>
+  <path d="M714 263 L731 255 L737 269 L721 277 Z" fill="url(#shard)" opacity="0.6"/>
+  <path d="M761 206 L770 204 L776 218 L766 222 Z" fill="url(#shard)" opacity="0.45"/>
+  <circle cx="816" cy="160" r="3" fill="#a8dcc0" opacity="0.4"/>
+  <circle cx="846" cy="234" r="2" fill="#a8dcc0" opacity="0.3"/>
+  <circle cx="797" cy="294" r="2" fill="#a8dcc0" opacity="0.3"/>
+  <path d="M80 422 H877" fill="none" stroke="#37604c" stroke-width="1"/>
+  <circle cx="128" cy="422" r="4" fill="#a1c7ac"/><circle cx="420" cy="422" r="4" fill="#a1c7ac"/><circle cx="708" cy="422" r="4" fill="#a1c7ac"/>
+  <text x="64" y="485" fill="#9bb5a4" font-family="sans-serif" font-size="16">{{CAPTION}}</text>
+</svg>

@@ -25,6 +25,10 @@ Choose a mechanism that helps the viewer understand this product. A style contro
 | Halftone Focus Stage / 半调焦点舞台 (`halftone-focus-stage`) | `background-focus` | `backdrop-model` | Keep a screen-space lattice stable while backdrop contrast and filtering yield attention to untouched foreground content. |
 | Selection Reel Handoff / 选择轮盘 (`selection-reel-handoff`) | `selection-handoff` | `selection-model` | Resolve ordered candidates in one fixed aperture and preserve the selected identity through a single ownership handoff. |
 | Context Detail Handoff / 上下文细节接力 (`context-detail-handoff`) | `context-detail` | `registered-fragment` | Preserve one fragment, its data and aspect ratio while moving it from known source bounds to an explanation area. |
+| Representation Flow / 表示转换 (`representation-flow`) | `representation-change` | `representation-map` | Keep item IDs and membership traceable while changing the encoding or computing a declared aggregation. |
+| Material Event Cinema / 材质事件 (`material-event-cinema`) | `material-event` | `material-event`, `material-footage` or `simulation-cache` | Give one complete material event a stable anchor, coherent release and visible aftermath. |
+
+Sound has a separate production role. Route original music through `motion-soundtrack` with the `soundtrack` goal and the shared production plan or inspected edit; choose notes, texture, density and silence for the subject. Gesture-based material work uses the `gesture-response` goal on `abstract-field-sculpture` and its mapped input/history reference.
 
 A production input may be authored from the brief. A planned fold plan, pose design or model becomes `available` only after it exists and its topology, meaning and relevant constraints have been inspected. An illustrative model remains illustrative even when its geometry is correct. Scientific measurements and physical claims require their own evidence.
 

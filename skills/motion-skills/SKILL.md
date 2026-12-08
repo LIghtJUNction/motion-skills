@@ -82,6 +82,10 @@ Translate the brief into editorial goals and available asset types using [refere
 | How can an expressive backdrop yield attention to readable foreground content? | `halftone-focus-stage` | An authored backdrop sampler and an explicit foreground/background boundary |
 | Which candidate was selected, and how does it become the next working object? | `selection-reel-handoff` | Ordered unique candidate identities, a declared selection and destination poses |
 | Where did this detail come from, and what does it reveal when enlarged? | `context-detail-handoff` | A registered fragment with stable identity, content and source bounds |
+| Which object changes encoding while keeping its identity? | `representation-flow` | Explicit source/target correspondence and declared aggregation |
+| How does a material prepare, release and settle? | `material-event-cinema` | Inspected footage, cached simulation or authored material event |
+| How does continuous input change a persistent material field? | `abstract-field-sculpture` | Mapped gesture field or a declared continuous field model |
+| What music and sound cues support the visual event? | `motion-soundtrack` | Shared production plan or inspected edit; author the score for this subject |
 | What wording needs a readable arrival? | `soft-type-reveals` | Final copy; use as a supporting treatment |
 | Which spoken idea or action should the viewer hear and feel? | `motion-sound-design` | A production plan or inspected picture; choose voice, music, action sounds and quiet from the brief |
 
@@ -103,6 +107,12 @@ Load the selected `motion-sound-design` resource before producing voiceover or a
 Write for spoken delivery, choose an authorized voice and check pronunciations. Measure the chosen take before locking speech-dependent shots. Tie important word stresses and sound attacks to semantic events. Record an internal `asset_anchor` when the audio file begins before that landmark, so the compiler places the retained clip correctly. Preserve breathing room and intentional quiet; keep speech, music and effects available as separate stems.
 
 Use the audio package's compile/render helper for explicit local cue placement and its inspector for encoded loudness and true-peak measurements. Resolve all paths from the returned `package_root`. Choose delivery targets from the actual destination. Complete normal-speed, low-volume and mono listening separately; waveform analysis, transcription and numeric checks do not finish that review.
+
+## Compose original music
+
+When the brief asks for music, select `motion-soundtrack` and author an arrangement for the visual concept. Share the scene's semantic event IDs, keep musical phrasing separate from reading holds, and render music and effects as editable stems. A reference with no audio stream supplies no original soundtrack to imitate. Inspect the encoded sound and distinguish signal measurements from actual listening.
+
+For an already edited video, `score-existing` mode accepts an inspected `edited-video`, `finished-video` or `animatic`, then routes the `soundtrack` goal without selecting another visual scene. New films can combine that audio goal with their visual goals in `produce` mode. The neutral repository studies demonstrate different arrangements for gestures, representation changes and continuous material events; recompose for the current subject.
 
 ## Originality checks and rework
 

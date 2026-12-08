@@ -74,6 +74,10 @@ The [machine-readable catalog](../catalog.json) is the complete, current index. 
 
 The delivery package retains the invocation `$github-video-embed`; its workflow now publishes GIFs to Releases and embeds full-width images. A finished film can supply a short GIF excerpt. README publication uses GIFs.
 
+## Motion with original sound
+
+The [three scored studies](motion-studies.md) cover continuous input and residual material response, item-preserving representation changes, and one complete material event. Each method has two different applications. The [Motion Soundtrack skill](../skills/motion-soundtrack/SKILL.md) composes new music and effects from the shared event timeline and exports editable stems. It supplies no default melody or repeating arrangement.
+
 ## Produce a new scene
 
 For the included Canvas renderer, use Node.js 20 or newer, FFmpeg and DejaVu Sans. The project has one pinned Node dependency, `@napi-rs/canvas`. Render sources and authored SVGs stay in Git; finished media lives in Releases.

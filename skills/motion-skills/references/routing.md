@@ -48,6 +48,10 @@ The authoring child decides what reference material and validations the new tech
 | `background-focus` | `backdrop-model` | Keep a screen-space lattice stable while backdrop contrast and filtering yield attention to untouched foreground content |
 | `selection-handoff` | `selection-model` | Resolve ordered candidates in one fixed aperture and preserve the selected identity through a single ownership handoff |
 | `context-detail` | `registered-fragment` | Preserve one fragment, its data and aspect ratio while moving it from known source bounds to an explanation area |
+| `representation-change` | `representation-map` | Preserve declared item correspondence across encodings and compute explicit aggregations |
+| `material-event` | `material-event`, `material-footage` or `simulation-cache` | Keep preparation, surface-to-fragment continuity and the aftermath visible |
+| `gesture-response` | `gesture-field`, `scalar-field`, `vector-field` or `custom-geometry` | Map inputs into material coordinates and preserve independent decaying histories |
+| `soundtrack` | `production-plan`, `event-timeline`, `edited-video`, `finished-video` or `animatic` | Compose original music and synthesized effects from the shared event clock |
 | `typography` | Final copy in the brief | Support a message without becoming the film's universal main effect |
 | `voiceover` or `sound-design` | `production-plan`, `edited-video`, `finished-video` or `animatic` | Design spoken phrasing, action-linked sounds, music and deliberate quiet from semantic events; choose only the layers the brief needs |
 
@@ -70,6 +74,8 @@ An unsupported goal produces a blocker rather than a fallback hero template. A r
 Set `mode: "score-existing"` when the request adds or revises sound for an existing film. Supply an inspected `edited-video`, `finished-video` or `animatic`. The helper selects only audio packages, using `sound-design` when no goal is supplied. It does not require a new primary visual scene or select a visual style. A production plan alone can support audio design during `produce`, but does not supply the existing picture required by this mode. Missing media, planned assets, exclusions and unavailable packages remain explicit.
 
 During `produce`, audio goals compose with visual goals and retain role `audio`. Audio does not replace the product's primary visual argument. A voiceover goal opens a voice workflow; it does not imply a particular speaker, provider or permission to clone a reference voice. Select the same audio package once when both goals name it. Publication still belongs to the delivery stage.
+
+For original score construction, request `goals: ["soundtrack"]` and use `motion-soundtrack`; its music and effects stems can then join recorded speech and clips through `motion-sound-design`. Both methods share the picture event clock.
 
 ## Delivery
 

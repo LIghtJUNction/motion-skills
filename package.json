@@ -17,7 +17,7 @@
     "catalog:sync": "node tools/sync-catalog.mjs && node tools/sync-master-resources.mjs",
     "check:skills": "python3 -B -m unittest discover -s skills/github-video-embed/scripts -p 'test_*.py'",
     "check:routing": "node --test tools/routing.test.mjs",
-    "check:techniques": "node --test tools/techniques.test.mjs tools/promo-film.test.mjs skills/halftone-focus-stage/scripts/halftone-stage.test.mjs skills/selection-reel-handoff/scripts/selection-reel.test.mjs skills/context-detail-handoff/scripts/handoff.test.mjs",
+    "check:techniques": "node --test tools/techniques.test.mjs tools/promo-film.test.mjs skills/halftone-focus-stage/scripts/halftone-stage.test.mjs skills/selection-reel-handoff/scripts/selection-reel.test.mjs skills/context-detail-handoff/scripts/handoff.test.mjs skills/abstract-field-sculpture/scripts/gesture-response.test.mjs skills/representation-flow/scripts/representation-flow.test.mjs skills/material-event-cinema/scripts/event-timeline.test.mjs",
     "check:render": "node --test tools/render.test.mjs",
     "check:queue": "python3 -B -m unittest discover -s tools -p 'test_reference_*.py'",
     "test:creativity": "node --test tools/creativity.test.mjs",
@@ -35,7 +35,9 @@
     "publish:gallery": "python3 tools/publish-gallery.py",
     "check:audio": "python3 -B -m unittest discover -s skills/motion-sound-design/scripts -p 'test_*.py'",
     "test:curation": "node --test tools/check-curation.test.mjs",
-    "check:curation": "node tools/check-curation.mjs --plan studio/showreel/plan.json --review studio/showreel/curation.json --video dist/showreel/motion-skills-film.mp4"
+    "check:curation": "node tools/check-curation.mjs --plan studio/showreel/plan.json --review studio/showreel/curation.json --video dist/showreel/motion-skills-film.mp4",
+    "check:soundtrack": "node --test skills/motion-soundtrack/scripts/render-score.test.mjs",
+    "render:studies": "node tools/render-motion-studies.mjs"
   },
   "dependencies": {
     "@napi-rs/canvas": "0.1.100"

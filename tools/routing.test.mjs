@@ -27,6 +27,26 @@ test('reveals and feature annotations require inspected geometry or tracks', () 
 });
 const ids = result => result.proposals.flatMap(item => item.candidates.map(candidate => candidate.id));
 
+test('representation, material and gesture methods retain their inspected prerequisites', () => {
+  const goals = ['representation-change', 'material-event', 'gesture-response'];
+  assert.deepEqual(ids(route({ goals, assets: [] })), []);
+  assert.deepEqual(ids(route({ goals, assets: [asset('representation-map'), asset('material-event'), asset('gesture-field')] })),
+    ['representation-flow', 'material-event-cinema', 'abstract-field-sculpture']);
+});
+
+test('a soundtrack composes with visual methods and remains audio in an existing edit', () => {
+  const combined = route({ goals: ['representation-change', 'soundtrack'], assets: [asset('representation-map'), asset('production-plan')] });
+  assert.deepEqual(ids(combined), ['representation-flow', 'motion-soundtrack']);
+  assert.deepEqual(combined.requirements, []);
+  const brief = { mode: 'score-existing', goals: ['soundtrack'], assets: [asset('finished-video')], requested_skills: ['representation-flow'] };
+  const scored = route(brief);
+  assert.deepEqual(ids(scored), ['motion-soundtrack']); assert.deepEqual(scored.requirements, []);
+  assert.equal(scored.explicit_requests[0].eligible, false);
+  const blocked = route({ ...brief, assets: [asset('finished-video', 'planned')] });
+  assert.deepEqual(ids(blocked), []); assert.ok(blocked.requirements.length);
+  assert.deepEqual(ids(route({ ...brief, avoid_skills: ['motion-soundtrack'] })), []);
+});
+
 test('different products route from editorial goals and evidence, preserving goal order', () => {
   const compare = route({ goals: ['interaction', 'comparison'], assets: [asset('ui-capture'), asset('paired-measurements')] });
   const explain = route({ goals: ['spatial-navigation', 'mechanism'], assets: [asset('semantic-map'), asset('equation-model')] });

@@ -51,6 +51,8 @@ Plan the preparation, main action and release independently. A sound may lead th
 4. For silence, declare which layers withdraw, the interval and whether existing tails remain. A quiet interval can prepare an event or grant reading time. Do not automatically fill it or remove it as dead air.
 5. Keep voice, music, effects and ambience separately editable until the mix is approved. Record source and reuse permission in the product project. Use an authorized recording or available preset voice; do not derive a person's cloned voice from a reference as an implicit part of this workflow.
 
+For original note-based music and synthesized effects, use [Motion Soundtrack](../motion-soundtrack/REFERENCE.md), then feed its editable WAV stems into this audio-plan workflow. Keep both stages on the shared picture event clock.
+
 A silent thumbnail, GIF, waveform or cue plan is not an audible demonstration. Keep recordings, rendered stems and previews in the product project or an ignored output directory, outside the reusable skill package.
 
 ## Mix around attention

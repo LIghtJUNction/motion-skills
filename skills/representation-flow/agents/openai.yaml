@@ -1,0 +1,4 @@
+interface:
+  display_name: "Representation Flow"
+  short_description: "Preserve identity across visual representations"
+  default_prompt: "Use $representation-flow to explain a change of encoding with explicit item correspondence, truthful aggregation and readable sound cues."

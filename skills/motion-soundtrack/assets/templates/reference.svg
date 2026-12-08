@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#101114"/>
+  <g fill="none" stroke="#30343b" stroke-width="1"><path d="M100 150H860M100 270H860M100 390H860"/><path d="M260 110V430M520 110V430M760 110V430" stroke-dasharray="4 7"/></g>
+  <path d="M100 150C160 150 170 104 230 114S340 176 410 154S500 108 560 139S680 174 740 148S820 136 860 150" fill="none" stroke="#92c9bf" stroke-width="4"/>
+  <path d="M100 270H234L260 226L288 270H490L520 206L550 270H738L760 244L784 270H860" fill="none" stroke="#e2b37f" stroke-width="4"/>
+  <path d="M100 390H365Q380 390 380 370V350Q380 330 400 330H500Q520 330 520 350V370Q520 390 540 390H860" fill="none" stroke="#b7b5dc" stroke-width="4"/>
+  <g fill="#e8e8ec" font-family="sans-serif" font-size="20"><text x="100" y="72">{{TITLE}}</text><text x="100" y="476">{{CAPTION}}</text></g>
+</svg>

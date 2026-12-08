@@ -1,6 +1,6 @@
 ---
 name: abstract-field-sculpture
-description: Make an original continuous field the visual subject through coherent surfaces, contours, flow paths and controlled light. Use for a justified metaphor of connection, tension, emergence or transformation, or for supplied field geometry. Tie form and motion to the product's meaning, label illustrative fields honestly, and reject arbitrary liquid-metal backgrounds or reused attractor scenes.
+description: Make an original continuous field the visual subject through coherent surfaces, contours, flow paths and controlled light. Use for a justified metaphor of connection, tension, emergence or transformation, supplied field geometry, or gesture-driven material previews with continuous controls and persistent responses. Tie form and motion to the product's meaning, label illustrative fields honestly, and reject arbitrary liquid-metal backgrounds or reused attractor scenes.
 ---
 
 # Abstract Field Sculpture
@@ -38,6 +38,12 @@ Drive geometry and its light response from the same state. Keep object-space det
 
 Control highlight width, exposure and roughness so ridges and gaps remain distinct. Avoid clipping a bright edge into a larger apparent surface or letting a glow fill a meaningful separation. Keep dense contour areas readable at the target size.
 
+## Couple input to a material response
+
+For a visible gesture or continuous control, use [gesture response](references/gesture-response.md). Map the input into the material's coordinates, preserve each input identity, and keep its emitted history after release. Drive control values and the dependent geometry from the same time. A deliberate reading hold should expose the resulting state.
+
+The [gesture helper](scripts/gesture-response.mjs) supplies affine coordinate inversion, continuous control interpolation and a deterministic illustrative deposit field. It does not solve fluid dynamics or optical transport. The [neutral interaction study](assets/templates/gesture-response.svg) shows input, retained history and local surface response. Compose with the UI demonstration skill when the control itself needs explanation; keep one camera owner.
+
 ## Compose and hand off
 
 Return `exitState` with field parameters/cache time, boundary, focal region id, camera, palette/material semantics and final silhouette. If the next shot uses discrete parts or a product mark, define the correspondence explicitly; do not claim a topology-preserving morph when parts appear, merge or vanish. A declared cut can be more truthful and clearer.
@@ -51,5 +57,6 @@ A supplied measurable field may be combined with a legend or causal overlay. Kee
 - **Reference comparison:** Compare silhouette, topology, material, camera and pacing with references. Rework a reused attractor, copied scene or cosmetic reskin before export.
 - Inspect silhouette, normal orientation, seams, clipping and contour order at delivery size. Preserve meaningful gaps through lighting and blur.
 - Render repeated timestamps and confirm stable noise, trajectories and geometry. Inspect consecutive frames around extrema, boundary crossings and the final state.
+- For interactive material previews, inspect control reversals, independent inputs, release with a surviving tail, and input mapping during reframing. Continuous gesture sound and discrete action accents must follow the declared events.
 - Distinguish a visually coherent surface from a validated model. Preserve units, legends and evidence limits if a quantitative claim is made.
 - Review the held result and reduced-motion version. They must still communicate the product relationship without continuous spectacle.

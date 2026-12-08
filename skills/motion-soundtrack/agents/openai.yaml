@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Soundtrack"
+  short_description: "Compose original scores around motion events"
+  default_prompt: "Use $motion-soundtrack to compose original music and sound cues for this film using its shared event timeline."
