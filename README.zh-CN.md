@@ -1,6 +1,6 @@
 # Motion Skills
 
-可复用的视频视觉风格与动效技能。每个技能包含独立的视觉规则、时间参数和中性模板参考图，可以应用到新的内容与项目。
+依据具体产品设计视频，按需组合独立动效技能。手动调用一个主技能，模型自动选择创意方向、匹配子技能并完成制作。
 
 [English](README.md) · [观看 / 下载宣传片](https://github.com/LIghtJUNction/motion-skills/releases/latest) · [添加技能](CONTRIBUTING.md)
 
@@ -8,44 +8,103 @@ https://github.com/user-attachments/assets/49b422c0-364d-483e-9b22-e76a08ba23ab
 
 [下载高清 MP4 原片](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4)
 
-**36 秒 · 1080p · 60fps。** 宣传片直接使用仓库中的动效模块制作，可以修改[分镜](promo/storyboard.json)、查看场景代码并自行渲染。
+**36 秒 · 1080p · 60fps。** 原有宣传片展示了最初的三个视觉模块，可以修改[分镜](promo/storyboard.json)、查看场景代码并自行渲染。
 
 ## 技能目录
 
-| 技能 | 控制的内容 |
+| 技能 | 解决的表达问题 |
 | --- | --- |
-| [Motion Skills](skills/motion-skills/SKILL.md) | 手动总入口：按需求选择、组合、调度与验收技能 |
-| [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | 连续点云变形、稀疏网格、克制的明暗关系与深灰舞台 |
-| [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | 弧形卡片阵列、分层面板、透视与镜头连续性 |
-| [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | 文字由虚到实、小幅位移、逐行错峰与阅读时间 |
-| [GitHub Video Embed](skills/github-video-embed/SKILL.md) | 通过 GitHub 附件原生播放视频，更新 README 并验证，不引入 Git LFS |
+| [Motion Skills](skills/motion-skills/SKILL.md) | 手动调用主技能，由模型根据产品自动选择、组合和验收子技能 |
+| [Cursor-led UI Demo](skills/cursor-led-ui-demo/SKILL.md) | 用真实操作、可见响应和上下文回归展示产品怎么用 |
+| [Synchronized Comparison](skills/synchronized-comparison/SKILL.md) | 在共同时间、条件和尺度下展示实测或仿真差异 |
+| [Causal Scan Trace](skills/causal-scan-trace/SKILL.md) | 把局部处理过程与逐步累积的输出对应起来 |
+| [Field Flow Overlay](skills/field-flow-overlay/SKILL.md) | 用明确的颜色标尺和方向表达空间数据 |
+| [Semantic Atlas Camera](skills/semantic-atlas-camera/SKILL.md) | 在稳定的系统地图中聚焦、巡视并交代各部分关系 |
+| [Reactive Icon Field](skills/reactive-icon-field/SKILL.md) | 将一次操作与局部反馈、周围状态传播联系起来 |
+| [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | 根据产品设计几何形态，保持点身份并连续变形 |
+| [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | 展示具有实际含义的界面层级、空间与透视 |
+| [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | 为当前镜头提供清晰、可读的文字入场 |
+| [GitHub Video Embed](skills/github-video-embed/SKILL.md) | 将获准发布的视频嵌入 GitHub README 并验证播放 |
 
-每个技能都能独立使用，也能组合。技能描述不依赖特定渲染器；仓库附带的宣传片渲染器展示了一种具体实现。
+当前共 **11 个技能包：1 个主技能、9 个视觉技能、1 个发布技能**。视觉技能均包含原创中性矢量参考图和独立 JavaScript 模块。新增六项提供时间、镜头、证据、仿真或交互辅助函数；原有三项附带 Canvas2D 绘制函数。每项也能单独使用。
 
-| 点云构图模板 | 空间面板模板 | 文字时序模板 |
+| 操作演示 | 同步对比 | 因果过程 |
 | --- | --- | --- |
-| ![中性点云构图](skills/cinematic-point-cloud/assets/templates/reference.svg) | ![中性分层面板](skills/spatial-interface-motion/assets/templates/layers.svg) | ![中性文字时序](skills/soft-type-reveals/assets/templates/timing.svg) |
+| ![中性交互参考](skills/cursor-led-ui-demo/assets/templates/reference.svg) | ![中性同钟对比参考](skills/synchronized-comparison/assets/templates/reference.svg) | ![中性过程参考](skills/causal-scan-trace/assets/templates/reference.svg) |
 
-## 使用技能
+| 空间场 | 语义地图 | 交互反馈 |
+| --- | --- | --- |
+| ![中性空间场参考](skills/field-flow-overlay/assets/templates/reference.svg) | ![中性地图参考](skills/semantic-atlas-camera/assets/templates/reference.svg) | ![中性反馈参考](skills/reactive-icon-field/assets/templates/reference.svg) |
 
-克隆仓库后，将 `skills/` 中需要的技能目录复制到所用智能体的技能目录，完整保留其中的 `SKILL.md`、`references/`、`scripts/`、`agents/` 和 `assets/`。视觉技能附带独立的 Canvas2D 模块；总入口和发布技能提供各自的工作流程与辅助脚本。
+## 安装与手动调用
+
+克隆仓库，将技能复制到智能体的技能目录。完整保留每个技能的指令、参考资料、脚本、元数据和资源。
 
 ```bash
 git clone https://github.com/LIghtJUNction/motion-skills.git
-```
-
-**推荐手动调用总入口 `$motion-skills`（Claude Code: `/motion-skills`）。** 总入口不会自动触发，根据需求读取技能目录，只加载所需子技能。请将总入口与所需子技能安装到同一个技能根目录；仅安装总入口可以查看目录，不能执行尚未安装的子技能。
-
-```bash
-# Codex：安装整套技能，保留现有目录结构。
+# Codex
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
 cp -R motion-skills/skills/. "${CODEX_HOME:-$HOME/.codex}/skills/"
-# Claude Code：使用 $HOME/.claude/skills 作为目标目录。
+# Claude Code：目标目录改为 $HOME/.claude/skills。
 ```
 
-调用时提供内容、时长、画面比例和交付格式。也可以直接调用 `$cinematic-point-cloud`、`$spatial-interface-motion` 或 `$soft-type-reveals`。对已完成的视频，显式调用 `$github-video-embed` 可发布到指定 GitHub README；无需重新渲染，不自动公开文件或强制推送。
+**在 Codex 输入 `$motion-skills`，在 Claude Code 输入 `/motion-skills`，后面直接描述需求。** 主技能保持手动触发；调用之后，模型自行发现可用子技能、选择创意方向并完成组合。其他宿主可以明确要求“使用 motion-skills 技能”。将主技能和子技能放在同一技能根目录；缺少的子技能会明确提示。
 
-技能中的参数是可调整的制作建议。替换文案与几何形态时，保留所选风格的层级、运动关系和明暗结构。
+最短的完整调用：
+
+```text
+$motion-skills 为当前项目制作一条 30 秒、16:9 的宣传视频。
+先读取项目，理解它给目标用户解决什么问题。
+自主设计创意方向，自动选择并组合合适的子技能，
+渲染 MP4 并检查成片。
+```
+
+有界面录屏和测试数据时：
+
+```text
+$motion-skills 根据提供的界面录屏和成对性能记录制作宣传视频。
+展示真实操作，用共同时间轴呈现测量结果。
+根据这个产品决定叙事和转场，不复用上次的片头和分镜顺序。
+```
+
+查看可用技能：
+
+```text
+$motion-skills list
+```
+
+用户无需逐一指定子技能。已经明确表达方法时，也能直接调用 `$cursor-led-ui-demo`、`$semantic-atlas-camera` 等子技能。提供已有材料和证据即可；模型会为未指定的偏好采用说明过的合理默认值，遇到真正阻塞制作的材料缺口再询问。
+
+### 自动选择与组合如何工作
+
+主技能先确定观众需要理解的问题、产品的具体机制和可用证据，再比较不同创意方向并自主选定。每个镜头选择一个主要表达技能，按需要加入辅助技能。共享时间、坐标、镜头控制权、焦点身份和进出场状态，让技能衔接成完整作品。
+
+仓库还提供零依赖的路由辅助脚本，用来检查声明的材料和实际安装的技能：
+
+```bash
+node skills/motion-skills/scripts/list-skills.mjs
+node skills/motion-skills/scripts/route-skills.mjs /absolute/brief.json
+```
+
+输入格式见[需求与路由约定](skills/motion-skills/references/routing.md)，组合方式见[技能衔接规则](skills/motion-skills/references/composition.md)。创意判断由模型完成；脚本负责暴露缺少的条件，不生成虚构数据或固定分镜。
+
+### 每个产品都有自己的设计
+
+主技能会做“替换产品名检查”：如果换掉名字和标志后，所有镜头仍然适用于任何产品，就需要重新设计。叙事角度、视觉比喻、取景、节奏和转场都要有产品依据，并在有历史作品时检查重复。仅更换配色与标志，不能通过这个检查。
+
+中性 SVG 用来说明运动关系，需要围绕实际产品重新构图。仓库原有的 36 秒宣传片保留为独立示例，拥有自己的场景代码和分镜。
+
+### 渲染新场景
+
+为新项目编写导出 `render(ctx, seconds, width, height)` 的模块，再明确指定场景与时长：
+
+```bash
+cd motion-skills
+npm ci
+npm run render -- --scene /absolute/product-scene.mjs --duration 30 --output dist/product.mp4
+```
+
+新场景可以调用选中的子技能模块，也能使用其他渲染器。指定自定义场景时必须提供 `--duration`，避免沿用示例片的时长。项目文案与成片放在技能包之外。需要发布时再调用 `$github-video-embed`，它可以直接处理已有视频。
 
 ## 渲染项目宣传片
 
@@ -97,7 +156,7 @@ tools/              渲染、预览与验证命令
 docs/               制作与扩展说明
 ```
 
-每个技能包含简明指令、专项说明、智能体元数据和中性 SVG 模板；视觉技能提供可复用绘制模块。新增技能时，在 `skills/` 下增加同级目录并登记到 `catalog.json`，运行 `npm run catalog:sync` 同步总入口索引，再运行 `npm run validate`。已有技能继续独立使用。
+每个技能包含简明指令、专项说明、智能体元数据和中性 SVG 模板；视觉技能提供独立辅助模块。新增技能时，在 `skills/` 下增加同级目录并登记到 `catalog.json`，运行 `npm run catalog:sync` 同步总入口索引，再运行 `npm run validate`。已有技能继续独立使用。
 
 ## 制作原则
 

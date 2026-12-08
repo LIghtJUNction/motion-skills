@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#f8f9fb"/>
+  <text x="64" y="78" fill="#171b24" font-family="sans-serif" font-size="32">{{TITLE}}</text>
+  <path d="M600 138V506" stroke="#d8dce4" stroke-width="1"/>
+  <text x="74" y="154" fill="#3c4655" font-family="sans-serif" font-size="18">{{ITEM}}</text>
+  <text x="652" y="154" fill="#3c4655" font-family="sans-serif" font-size="18">{{ITEM}}</text>
+  <path d="M76 199H548M76 269H548M76 339H548M76 409H548M652 199H1124M652 269H1124M652 339H1124M652 409H1124" stroke="#e3e6ec" stroke-width="1"/>
+  <path d="M76 439V189M76 439H548M652 439V189M652 439H1124" fill="none" stroke="#b6bdc8" stroke-width="1.5"/>
+  <path d="M76 410H134V366H195V325H256V271H317V232H378V214H548" fill="none" stroke="#4d70aa" stroke-width="4"/>
+  <path d="M652 410H713V390H774V361H835V335H896V309H957V286H1018V270H1124" fill="none" stroke="#777e8c" stroke-width="4"/>
+  <path d="M378 188V439M954 188V439" stroke="#b3bccb" stroke-width="1" stroke-dasharray="4 7"/>
+  <circle cx="378" cy="214" r="7" fill="#4d70aa"/>
+  <circle cx="954" cy="309" r="7" fill="#777e8c"/>
+  <rect x="371" y="474" width="177" height="32" rx="4" fill="#e5ebf4"/>
+  <rect x="947" y="474" width="177" height="32" rx="4" fill="#eceef1"/>
+  <text x="84" y="496" fill="#3c4655" font-family="sans-serif" font-size="18">{{CAPTION}}</text>
+  <text x="660" y="496" fill="#3c4655" font-family="sans-serif" font-size="18">{{CAPTION}}</text>
+  <path d="M76 554H1124" stroke="#b6bdc8" stroke-width="2"/>
+  <path d="M76 548V560M338 548V560M600 548V560M862 548V560M1124 548V560" stroke="#b6bdc8" stroke-width="2"/>
+  <path d="M338 554H862" stroke="#7f92af" stroke-width="5"/>
+  <circle cx="338" cy="554" r="6" fill="#7f92af"/>
+  <circle cx="862" cy="554" r="6" fill="#7f92af"/>
+  <text x="64" y="626" fill="#647082" font-family="sans-serif" font-size="18">{{CAPTION}}</text>
+</svg>

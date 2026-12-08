@@ -35,6 +35,11 @@ async function main() {
     for (const key of ['name', 'description', 'path', 'preview']) check(typeof entry[key] === 'string' && entry[key].trim(), `${id}: ${key} is required.`);
     check(/^\d+\.\d+\.\d+(?:-[a-z0-9.-]+)?$/.test(entry.version || ''), `${id}: version must be a semantic version.`);
     check(Array.isArray(entry.tags) && entry.tags.every(tag => typeof tag === 'string'), `${id}: tags must be a string array.`);
+    check(['orchestrator', 'visual', 'delivery'].includes(entry.kind), `${id}: kind must describe its production role.`);
+    check(Array.isArray(entry.routing?.goals) && entry.routing.goals.every(goal => typeof goal === 'string' && goal), `${id}: routing.goals must be a string array.`);
+    check(Array.isArray(entry.routing?.requires_any) && entry.routing.requires_any.every(group => Array.isArray(group) && group.length > 0 && group.every(type => typeof type === 'string' && type)), `${id}: routing.requires_any must contain nonempty alternative asset groups.`);
+    const roles = entry.kind === 'visual' ? ['primary', 'support'] : entry.kind === 'delivery' ? ['delivery'] : ['director'];
+    check(roles.includes(entry.routing?.role), `${id}: routing.role disagrees with kind.`);
     check(entry.path === `skills/${id}`, `${id}: path must equal skills/${id}.`);
     const dir = resolve(root, entry.path || '');
     if (!inside(dir) || entry.path !== `skills/${id}`) continue;
@@ -49,6 +54,13 @@ async function main() {
       check(/^description:\s*\S/m.test(frontmatter), `${id}: frontmatter description is missing.`);
     }
     check(skill.split('\n').length <= 500, `${id}: SKILL.md exceeds 500 lines; move details to references.`);
+    const agentFile = join(dir, 'agents', 'openai.yaml');
+    if (await exists(agentFile)) {
+      const agent = await readFile(agentFile, 'utf8');
+      const short = agent.match(/^  short_description: "(.+)"$/m)?.[1];
+      check(Boolean(short) && short.length >= 25 && short.length <= 64, `${id}: short_description must contain 25–64 characters.`);
+      check(agent.includes(`$${id}`), `${id}: default_prompt must invoke the skill explicitly.`);
+    } else errors.push(`${id}: agents/openai.yaml is missing.`);
     const preview = resolve(root, entry.preview || '');
     check(entry.preview?.startsWith(`skills/${id}/assets/templates/`) && entry.preview.endsWith('.svg'), `${id}: preview must be an SVG template in assets/templates.`);
     if (inside(preview) && await exists(preview)) {

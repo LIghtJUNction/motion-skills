@@ -1,11 +1,15 @@
 ---
 name: cinematic-point-cloud
-description: Create restrained cinematic motion graphics with coherent point-cloud morphs, sparse mesh geometry, dark negative space, and deliberate pacing. Use for abstract hero animations, technical title sequences, ambient geometry, or a point-based visual identity.
+description: Create restrained cinematic motion graphics with coherent point-cloud morphs, sparse mesh geometry, dark negative space, and deliberate pacing. Use when product-specific geometry or a point-based identity carries the idea; do not use as a generic opening for every promotional film.
 ---
 
 # Cinematic Point Cloud
 
 Build a quiet charcoal stage around one sharply defined moving form. Preserve the identity of every point as geometry changes so the viewer can follow a continuous transformation.
+
+## Product-specific direction
+
+Choose this technique only when it helps explain the product or expresses an intentional visual identity. Derive geometry, framing, palette, pacing and transitions from the actual brief. The neutral templates and parameter tables are study aids; compose a new scene for the product. Reject a result that works unchanged after replacing the product name. Avoid repeating an earlier film's opening, scene order or motion pattern without a product-specific reason.
 
 ## Workflow
 

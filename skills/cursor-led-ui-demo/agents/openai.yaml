@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cursor Led UI Demo"
+  short_description: "Show real interactions through precise cursor choreography"
+  default_prompt: "Use $cursor-led-ui-demo to demonstrate the supplied interface with purposeful cursor moves, visible state changes, and readable holds."

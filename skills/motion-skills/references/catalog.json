@@ -5,20 +5,26 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "skills/motion-skills",
-      "description": "Explicit manual entry point that selects and composes registered production and delivery skills.",
+      "description": "Manually invoke a product-specific director that automatically routes and composes skills from editorial goals and available evidence; reject repeated templates.",
       "tags": [
         "orchestrator",
         "manual",
         "workflow"
       ],
-      "preview": "skills/motion-skills/assets/templates/reference.svg"
+      "preview": "skills/motion-skills/assets/templates/reference.svg",
+      "kind": "orchestrator",
+      "routing": {
+        "goals": [],
+        "requires_any": [],
+        "role": "director"
+      }
     },
     {
       "id": "cinematic-point-cloud",
       "name": "Cinematic Point Cloud",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "skills/cinematic-point-cloud",
       "description": "Coherent point-cloud morphs, sparse mesh geometry, and restrained cinematic composition.",
       "tags": [
@@ -27,12 +33,24 @@
         "geometry",
         "cinematic"
       ],
-      "preview": "skills/cinematic-point-cloud/assets/templates/reference.svg"
+      "preview": "skills/cinematic-point-cloud/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "abstract-identity"
+        ],
+        "requires_any": [
+          [
+            "custom-geometry"
+          ]
+        ],
+        "role": "primary"
+      }
     },
     {
       "id": "spatial-interface-motion",
       "name": "Spatial Interface Motion",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "skills/spatial-interface-motion",
       "description": "Curved card fields and layered interface panels with coherent perspective and camera motion.",
       "tags": [
@@ -41,12 +59,24 @@
         "perspective",
         "camera"
       ],
-      "preview": "skills/spatial-interface-motion/assets/templates/reference.svg"
+      "preview": "skills/spatial-interface-motion/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "structure"
+        ],
+        "requires_any": [
+          [
+            "interface-structure"
+          ]
+        ],
+        "role": "primary"
+      }
     },
     {
       "id": "soft-type-reveals",
       "name": "Soft Type Reveals",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "skills/soft-type-reveals",
       "description": "Brief blur-to-sharp typography with small movement, line staggering, and readable holds.",
       "tags": [
@@ -55,7 +85,175 @@
         "timing",
         "titles"
       ],
-      "preview": "skills/soft-type-reveals/assets/templates/reference.svg"
+      "preview": "skills/soft-type-reveals/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "typography"
+        ],
+        "requires_any": [],
+        "role": "support"
+      }
+    },
+    {
+      "id": "cursor-led-ui-demo",
+      "name": "Cursor-led UI Demo",
+      "version": "0.1.0",
+      "path": "skills/cursor-led-ui-demo",
+      "description": "Show a real action and visible UI response with readable pointer dwell, matched viewport transforms, and a context return.",
+      "tags": [
+        "interface",
+        "cursor",
+        "interaction",
+        "evidence"
+      ],
+      "preview": "skills/cursor-led-ui-demo/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "interaction"
+        ],
+        "requires_any": [
+          [
+            "ui-capture",
+            "ui-model"
+          ]
+        ],
+        "role": "primary"
+      }
+    },
+    {
+      "id": "synchronized-comparison",
+      "name": "Synchronized Comparison",
+      "version": "0.1.0",
+      "path": "skills/synchronized-comparison",
+      "description": "Compare observed or simulated outcomes under a shared clock, conditions, units and visual scales.",
+      "tags": [
+        "comparison",
+        "benchmark",
+        "simulation",
+        "evidence"
+      ],
+      "preview": "skills/synchronized-comparison/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "comparison"
+        ],
+        "requires_any": [
+          [
+            "paired-measurements",
+            "paired-simulation"
+          ]
+        ],
+        "role": "primary"
+      }
+    },
+    {
+      "id": "causal-scan-trace",
+      "name": "Causal Scan Trace",
+      "version": "0.1.0",
+      "path": "skills/causal-scan-trace",
+      "description": "Connect a local operation to a dependent accumulated output with a stable probe and shared time.",
+      "tags": [
+        "mechanism",
+        "trace",
+        "causality",
+        "explanation"
+      ],
+      "preview": "skills/causal-scan-trace/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "mechanism"
+        ],
+        "requires_any": [
+          [
+            "process-trace",
+            "equation-model"
+          ]
+        ],
+        "role": "primary"
+      }
+    },
+    {
+      "id": "field-flow-overlay",
+      "name": "Field Flow Overlay",
+      "version": "0.1.0",
+      "path": "skills/field-flow-overlay",
+      "description": "Explain spatial quantities through calibrated scalar color and data-derived vector direction.",
+      "tags": [
+        "field",
+        "flow",
+        "simulation",
+        "scientific"
+      ],
+      "preview": "skills/field-flow-overlay/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "field-dynamics"
+        ],
+        "requires_any": [
+          [
+            "scalar-field",
+            "vector-field"
+          ]
+        ],
+        "role": "primary"
+      }
+    },
+    {
+      "id": "semantic-atlas-camera",
+      "name": "Semantic Atlas Camera",
+      "version": "0.1.0",
+      "path": "skills/semantic-atlas-camera",
+      "description": "Orient, focus and return within a meaningful stable map with one coherent camera.",
+      "tags": [
+        "map",
+        "camera",
+        "relationships",
+        "structure"
+      ],
+      "preview": "skills/semantic-atlas-camera/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "spatial-navigation"
+        ],
+        "requires_any": [
+          [
+            "semantic-map"
+          ]
+        ],
+        "role": "primary"
+      }
+    },
+    {
+      "id": "reactive-icon-field",
+      "name": "Reactive Icon Field",
+      "version": "0.1.0",
+      "path": "skills/reactive-icon-field",
+      "description": "Connect semantic input events to local feedback and restrained surrounding propagation.",
+      "tags": [
+        "interaction",
+        "feedback",
+        "events",
+        "propagation"
+      ],
+      "preview": "skills/reactive-icon-field/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "interaction-feedback"
+        ],
+        "requires_any": [
+          [
+            "feedback-events"
+          ]
+        ],
+        "role": "primary"
+      }
     },
     {
       "id": "github-video-embed",
@@ -69,7 +267,19 @@
         "readme",
         "video"
       ],
-      "preview": "skills/github-video-embed/assets/templates/reference.svg"
+      "preview": "skills/github-video-embed/assets/templates/reference.svg",
+      "kind": "delivery",
+      "routing": {
+        "goals": [
+          "delivery"
+        ],
+        "requires_any": [
+          [
+            "finished-video"
+          ]
+        ],
+        "role": "delivery"
+      }
     }
   ]
 }

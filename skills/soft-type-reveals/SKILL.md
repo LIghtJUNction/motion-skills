@@ -1,11 +1,15 @@
 ---
 name: soft-type-reveals
-description: Create restrained typographic motion with brief blur-to-sharp reveals, small vertical travel, deliberate line staggering, and readable holds. Use for titles, captions, interface labels, presentation transitions, or quiet cinematic typography.
+description: Create restrained typographic motion with brief blur-to-sharp reveals, small vertical travel, deliberate line staggering, and readable holds. Use as a supporting treatment when the product's message benefits from a quiet readable arrival; vary its rhythm and omit it where direct text or real UI is clearer.
 ---
 
 # Soft Type Reveals
 
 Reveal typography by resolving a small amount of blur and motion into a crisp, stable line. Treat the readable pose as the destination of every entrance.
+
+## Product-specific direction
+
+Choose this technique only when it helps explain the product or expresses an intentional visual identity. Derive geometry, framing, palette, pacing and transitions from the actual brief. The neutral templates and parameter tables are study aids; compose a new scene for the product. Reject a result that works unchanged after replacing the product name. Avoid repeating an earlier film's opening, scene order or motion pattern without a product-specific reason.
 
 ## Workflow
 

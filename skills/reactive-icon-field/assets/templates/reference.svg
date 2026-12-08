@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none">
+  <rect width="1200" height="720" fill="#F8FAF9"/>
+  <text x="72" y="84" fill="#192D2A" font-family="sans-serif" font-size="28">{{TITLE}}</text>
+  <text x="72" y="124" fill="#7B918B" font-family="sans-serif" font-size="15">{{CAPTION}}</text>
+  <circle cx="474" cy="398" r="192" stroke="#D7EAE3" stroke-width="2"/>
+  <circle cx="474" cy="398" r="128" stroke="#9BCDBA" stroke-width="2" stroke-dasharray="3 10"/>
+  <circle cx="474" cy="398" r="64" fill="#E0F2EA"/>
+  <g stroke="#A8BFB6" stroke-width="2">
+    <rect x="192" y="245" width="18" height="18" rx="4"/>
+    <path d="M307 205L319 227H295Z"/>
+    <circle cx="656" cy="205" r="10"/>
+    <rect x="782" y="314" width="20" height="20" rx="5"/>
+    <path d="M941 221V245M929 233H953"/>
+    <circle cx="1012" cy="405" r="11"/>
+    <path d="M829 529L841 551H817Z"/>
+    <rect x="1000" y="576" width="20" height="20" rx="5"/>
+    <circle cx="236" cy="531" r="10"/>
+    <path d="M370 612V634M359 623H381"/>
+  </g>
+  <g stroke="#489D7C" stroke-width="2.5">
+    <path d="M376 279L388 301H364Z"/>
+    <rect x="548" y="263" width="21" height="21" rx="5"/>
+    <circle cx="613" cy="420" r="11"/>
+    <path d="M541 516V540M529 528H553"/>
+    <rect x="340" y="469" width="20" height="20" rx="5"/>
+    <circle cx="354" cy="374" r="9"/>
+  </g>
+  <rect x="443" y="367" width="62" height="62" rx="18" fill="#247A5C"/>
+  <path d="M459 398L470 409L490 387" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M425 398H421M474 349V345M523 398H527M474 447V451" stroke="#247A5C" stroke-width="3" stroke-linecap="round"/>
+  <text x="701" y="613" fill="#53796B" font-family="sans-serif" font-size="16">{{ITEM}}</text>
+  <path d="M72 651H1128" stroke="#E0E8E4"/>
+</svg>

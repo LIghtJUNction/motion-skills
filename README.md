@@ -1,6 +1,6 @@
 # Motion Skills
 
-Reusable visual styles and motion recipes for AI-assisted filmmaking. Each skill defines a visual language, timing rules, and neutral reference templates that can be applied to new content.
+Product-specific video direction and composable motion techniques for AI-assisted filmmaking. Manually invoke one director to discover, select and combine the skills that fit the product.
 
 [中文](README.zh-CN.md) · [Watch / download the film](https://github.com/LIghtJUNction/motion-skills/releases/latest) · [Add a skill](CONTRIBUTING.md)
 
@@ -8,44 +8,98 @@ https://github.com/user-attachments/assets/49b422c0-364d-483e-9b22-e76a08ba23ab
 
 [Download the full-resolution MP4](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4)
 
-**36 seconds · 1080p · 60 fps.** The film uses the same modules included below. Edit its [storyboard](promo/storyboard.json), inspect the scene code, or render it locally.
+**36 seconds · 1080p · 60 fps.** The original film demonstrates the point-cloud, spatial-panel and typography modules. Edit its [storyboard](promo/storyboard.json), inspect the scene code, or render it locally.
 
 ## Skills
 
-| Skill | What it controls |
+| Skill | Choose it to communicate |
 | --- | --- |
-| [Motion Skills](skills/motion-skills/SKILL.md) | Manual entry point: discover, compose and verify the selected skills |
-| [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | Coherent point morphs, sparse mesh, restrained lighting, and a charcoal stage |
-| [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | Curved card fields, layered panels, perspective, and camera continuity |
-| [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | Blur-to-sharp text, small position changes, line staggering, and reading time |
-| [GitHub Video Embed](skills/github-video-embed/SKILL.md) | Native README video playback using GitHub attachments, with verified delivery and no Git LFS |
+| [Motion Skills](skills/motion-skills/SKILL.md) | Manually invoke the director; let it choose and combine techniques for the product |
+| [Cursor-led UI Demo](skills/cursor-led-ui-demo/SKILL.md) | A real action, its visible result, and its place in the application |
+| [Synchronized Comparison](skills/synchronized-comparison/SKILL.md) | Measured or simulated outcomes under shared time, conditions and scales |
+| [Causal Scan Trace](skills/causal-scan-trace/SKILL.md) | How a local operation accumulates into a dependent output |
+| [Field Flow Overlay](skills/field-flow-overlay/SKILL.md) | Spatial quantities and data-derived direction |
+| [Semantic Atlas Camera](skills/semantic-atlas-camera/SKILL.md) | Relationships in a stable map through purposeful camera movement |
+| [Reactive Icon Field](skills/reactive-icon-field/SKILL.md) | An action's local response and its propagation through surrounding state |
+| [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | Product-specific geometry with stable point identity and controlled morphs |
+| [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | Meaningful interface layers, hierarchy and perspective |
+| [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | Readable text arrivals that support a scene |
+| [GitHub Video Embed](skills/github-video-embed/SKILL.md) | Authorized native README video playback and verified delivery |
 
-Use a skill on its own or combine several. The skill instructions are renderer-independent; the included film renderer is one concrete implementation.
+The collection contains **11 packages: one director, nine visual techniques, and one delivery workflow**. Each visual technique has original neutral vector studies and a small independent JavaScript module. The six newer packages include timing, camera, evidence, simulation or interaction helpers; the original three include Canvas2D drawing helpers. Use any package independently.
 
-| Point geometry template | Spatial layout template | Typography timing template |
+| Interaction | Comparison | Process |
 | --- | --- | --- |
-| ![Neutral point geometry](skills/cinematic-point-cloud/assets/templates/reference.svg) | ![Neutral panel layers](skills/spatial-interface-motion/assets/templates/layers.svg) | ![Neutral reveal timing](skills/soft-type-reveals/assets/templates/timing.svg) |
+| ![Neutral interaction study](skills/cursor-led-ui-demo/assets/templates/reference.svg) | ![Neutral shared-clock study](skills/synchronized-comparison/assets/templates/reference.svg) | ![Neutral process study](skills/causal-scan-trace/assets/templates/reference.svg) |
 
-## Use a skill
+| Field | Map | Feedback |
+| --- | --- | --- |
+| ![Neutral field study](skills/field-flow-overlay/assets/templates/reference.svg) | ![Neutral map study](skills/semantic-atlas-camera/assets/templates/reference.svg) | ![Neutral feedback study](skills/reactive-icon-field/assets/templates/reference.svg) |
 
-Clone the repository, then copy the desired directory from `skills/` into your agent's skill directory. Keep its `SKILL.md`, `references/`, `scripts/`, `agents/`, and `assets/` together. Visual packages include reusable Canvas2D modules; the entry point and delivery package provide their own workflows and helpers.
+## Install and manually invoke
+
+Clone the repository and copy the collection into your agent's skill directory. Keep each package's instructions, references, scripts, metadata and assets together.
 
 ```bash
 git clone https://github.com/LIghtJUNction/motion-skills.git
-```
-
-**Start with the manual entry point `$motion-skills` (Claude Code: `/motion-skills`).** It reads the catalog and loads only the necessary child instructions. Install the entry point and desired children together in the same skills root. Installing only the entry point allows catalog inspection, not execution of missing children.
-
-```bash
-# Codex: install the collection, retaining the sibling directory layout.
+# Codex
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
 cp -R motion-skills/skills/. "${CODEX_HOME:-$HOME/.codex}/skills/"
-# For Claude Code, use $HOME/.claude/skills as the destination.
+# Claude Code: use $HOME/.claude/skills as the destination.
 ```
 
-Supply content, duration, aspect ratio, and delivery format. You can also invoke `$cinematic-point-cloud`, `$spatial-interface-motion`, or `$soft-type-reveals` directly. For a finished video, explicitly invoke `$github-video-embed` to publish it in an authorized repository's README without rerendering. Neither invocation implies permission to publish or force-push.
+**Invoke `$motion-skills` in Codex or `/motion-skills` in Claude Code, then describe the outcome.** The master is manual; after invocation it automatically discovers available children, selects a concept, and composes the relevant techniques. Other hosts can use an explicit request to use the `motion-skills` skill. Install the master and children in the same skills root; missing children are reported.
 
-The instructions contain recommended production ranges, rather than a fixed script. Change the copy and geometry while retaining the selected hierarchy, motion relationships, and contrast.
+```text
+$motion-skills Make a 30-second promotional video for this project.
+Read the product first. Explain its specific value to a new user.
+Choose an original concept, automatically combine suitable skills,
+render an MP4, and inspect the result. Use 16:9.
+```
+
+```text
+$motion-skills Use the supplied UI recording and paired performance logs.
+Show the action and compare the measured result on a common clock.
+Choose the narrative and transitions to fit this product.
+Do not reuse our previous video's opening or scene order.
+```
+
+```text
+$motion-skills list
+```
+
+You do not need to name every child. You can explicitly request a technique, such as `$cursor-led-ui-demo` or `$semantic-atlas-camera`, when its job is already clear. Supply available assets and proof; the director states practical assumptions for missing preferences and asks only when an input blocks production.
+
+### How automatic composition works
+
+The director starts with the audience's question and the product's mechanism, develops distinct creative directions, then chooses the strongest one. It maps each shot to a primary technique and only useful supports. Shared clocks, coordinate systems, camera ownership, focal identities and entry/exit states make the techniques work together.
+
+A dependency-free helper checks declared asset readiness and installed packages:
+
+```bash
+node skills/motion-skills/scripts/list-skills.mjs
+node skills/motion-skills/scripts/route-skills.mjs /absolute/brief.json
+```
+
+See the [brief and routing contract](skills/motion-skills/references/routing.md) and [composition rules](skills/motion-skills/references/composition.md). The model makes the creative decisions; the helper exposes missing inputs. It does not invent measurements, verify a declared asset, or generate a fixed storyboard.
+
+### Each product gets its own film
+
+The director rejects a concept that still works unchanged after swapping the product name. It changes the argument, visual metaphor, framing, pacing and transitions according to the product and available evidence. Existing work informs a repetition check. Palette changes and a different logo alone do not count as a new concept.
+
+The reference SVGs explain motion relationships. Recompose them around the product. The original 36-second project film remains a standalone example, with its own scene code and storyboard.
+
+### Render a new scene
+
+Create a module that exports `render(ctx, seconds, width, height)`, then render the new scene with an explicit duration:
+
+```bash
+cd motion-skills
+npm ci
+npm run render -- --scene /absolute/product-scene.mjs --duration 30 --output dist/product.mp4
+```
+
+The scene can use selected child modules or another renderer entirely. A custom scene requires `--duration` so it cannot silently inherit the demonstration's timing. Keep project-specific copy and output outside the reusable packages. Publish only when requested; `$github-video-embed` handles an existing film without rerendering it.
 
 ## Render the project film
 
@@ -97,7 +151,7 @@ tools/              Rendering, preview, and validation commands
 docs/               Production and extension notes
 ```
 
-Each skill contains a concise `SKILL.md`, focused references, agent metadata, and neutral SVG templates; visual skills provide drawing modules. Add a new skill as a sibling directory and register it in `catalog.json`. Run `npm run catalog:sync` and `npm run validate` to refresh the manual entry point index. Existing skills remain independently usable.
+Each skill contains a concise `SKILL.md`, focused references, agent metadata, and neutral SVG templates; visual skills provide independent helpers. Add a new skill as a sibling directory and register it in `catalog.json`. Run `npm run catalog:sync` and `npm run validate` to refresh the manual entry point index. Existing skills remain independently usable.
 
 ## Design principles
 

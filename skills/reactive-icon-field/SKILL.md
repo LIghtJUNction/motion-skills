@@ -1,0 +1,52 @@
+---
+name: reactive-icon-field
+description: Connect a real focused control or state change to immediate local feedback and a restrained spatial response in surrounding symbols. Use for selection, activation, completion, or category changes when the environment response clarifies the event. Reject ambient decoration without a causal event, constant dashboard motion, fake UI success, and rainbow feature tours. Adapt the trigger, symbol vocabulary, and propagation to the product.
+---
+
+# Reactive Icon Field
+
+Let the environment acknowledge a real event while the selected control remains the clearest thing in the frame. Keep this as a local interaction technique, not a whole-video template.
+
+## Design the cause first
+
+1. Name the event, target, and verifiable state change. Use the product's actual input or system event. Choose an abstract arrival marker only when that metaphor helps explain the event.
+2. Keep the target stable. Confirm the change immediately through a filled shape, mark, label, or other visible state; color alone is insufficient.
+3. Choose a sparse surrounding vocabulary that relates to the product. A field is optional. If the event does not affect a surrounding space, use local feedback only.
+4. Make the event origin cause the response. Delay each symbol according to spatial distance or a justified directed path. Read [propagation and state](references/propagation.md) for the deterministic model and API.
+5. Keep the selection lifetime independent of the ambient wave. Settle the environment while retaining the state the user needs to understand.
+6. Choose how overlapping events behave: replace, queue, or bounded blend. Cap intensity and active events. Use deterministic positions so repeated renders match.
+7. Inspect the actual export at interaction onset, maximum spread, and settled exit. Verify that the underlying product response remains visible and truthful.
+
+## Composition contract
+
+Use the production's shared clock in seconds. Declare the event time, target ID, coordinate space, origin, color meaning, selection lifetime, and settled handoff time.
+
+- **Consume:** a real event, target and state evidence, ambient geometry if useful, semantic color roles, and accessibility mode.
+- **Own:** local confirmation and the surrounding response during a bounded interval.
+- **Yield:** the selected target ID, its screen/world coordinates, stable selected state, and an environment with no active wave at handoff.
+
+Begin with a settled target and camera. Pass the focal identity and coordinates to the next skill. If the camera moves, transform both origin and symbols through the same mapping; do not leave the wave detached from the target. Place major camera travel and headline animation outside the feedback interval. On real UI footage, label illustrative overlays and retain visible proof of the actual response.
+
+## Product adaptation
+
+Choose shape language and direction from the meaning of the event. Activation may spread outward; an acknowledgement may return along a connection; a private state may deserve no ambient response. Do not prescribe a navigation strip, a falling droplet, a symbol grid, a fixed target count, or a rainbow sequence.
+
+As tunable starting ranges, try local feedback around 60–140 ms, a compact response around 120–250 ms, and ambient travel around 350–700 ms. Reading load, action frequency, and product character determine the final timing. Keep the target more prominent than the field at every stage.
+
+For reduced motion, retain the same immediate state feedback and omit traveling waves and particles. A brief local opacity change is enough. Avoid full-frame brightness alternation in all modes.
+
+## Resources
+
+- [Propagation and state](references/propagation.md): causal timing, concurrency, helper API, and handoff checks.
+- [Original neutral template](assets/templates/reference.svg): one possible event/response relationship; redesign the arrangement and symbols for the product.
+- [Deterministic helpers](scripts/reactive-field.mjs): sample selection and bounded event waves without packages or internal animation state.
+
+## Acceptance
+
+- The response follows the event and starts at its actual origin.
+- The selected state is readable without color and persists for the correct lifetime.
+- The environment never overpowers the target or masks the product evidence.
+- Repeated or overlapping events cannot accumulate unbounded intensity or particles.
+- Entry and exit are settled, with a known target and coordinate mapping.
+- Reduced motion preserves the event's meaning and state.
+- Another product would change the metaphor, symbols, or spatial behavior rather than only changing the accent color.

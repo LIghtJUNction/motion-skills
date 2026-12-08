@@ -1,0 +1,44 @@
+# Compose techniques into a film
+
+## Shot contract
+
+For each shot record `start`, `end`, `purpose`, `evidence`, `focal_id`, `primary`, `supports`, `entry`, `exit`, `reading_hold`, and `camera_owner`. The plan is project data. Derive its number of shots, durations and transitions from the story rather than a collection-wide skeleton.
+
+Use absolute timeline seconds for scheduling and local seconds (`timeline - shot.start`) inside a technique. Distinguish presentation time from experiment time. When a comparison is retimed, every compared stream uses the same time mapping and the film discloses the change.
+
+## Coordinate and identity handoff
+
+| Contract | Required agreement |
+| --- | --- |
+| Canvas | Dimensions, aspect ratio, safe areas and responsive layout |
+| Coordinates | World, screen or normalized space; axis orientation; units and transform |
+| Identity | Persistent IDs for a tracked object, trace, selected item or data series |
+| Time | Start, end, local clock, data clock, hold and transition overlap |
+| Ownership | One camera owner and one dominant motion at a time |
+| State | Exact exit pose and the next shot's matching entry pose |
+| Semantics | Color meaning, measured/simulated/illustrative status, labels and units |
+
+Normalize a child's design coordinates at the scene boundary. Do not apply an additional camera transform to screen-space captions or already projected pointers. Match object identity and position before handing a focal element between techniques. If two states have no meaningful continuity, choose an honest cut and a readable reorientation interval.
+
+## Useful combinations
+
+These are conditional relationships, not ready-made scene orders.
+
+| Combination | How to compose | Avoid |
+| --- | --- | --- |
+| UI demo + type | Hold the UI result while a short outcome label settles | A typing animation covering the clicked control |
+| Comparison + field overlay | Sample both fields with one experiment clock and one color scale | Independent normalization that exaggerates a difference |
+| Scan trace + atlas | Finish the trace, retain its identity, then reveal its role within the map | Moving the probe and camera simultaneously during explanation |
+| Atlas + interface layers | Let the atlas own the camera, reveal layers after it settles | Two concurrent camera paths |
+| Reactive field + UI demo | Trigger the response from the actual UI event and keep the hit target stable | Particle celebration on every hover |
+| Geometry + type | Preserve the product shape while the main message becomes readable | A generic shape loop competing with a long paragraph |
+
+## Attention, rhythm and sound
+
+Budget attention per shot: one primary action, an interpretable response, and enough quiet time to understand it. Let measured data run at its declared clock even when decorative entrances are eased. Align a sound cue with a semantic event rather than every frame or every cut. Record intentional silence as a valid choice.
+
+For small screens, enlarge the region that proves the claim or recompose into sequential details. Do not shrink a desktop dashboard into unreadable proof. For reduced motion, replace travel with stable cuts or restrained fades, remove decorative propagation and preserve state changes and reading time.
+
+## Verification
+
+Render settled states and several consecutive frames around each handoff. Check identity, coordinate continuity, chronology and final-frame stability. Inspect complete playback when available; separate frame/metadata validation from playback inspection in the report. Review a comparison's data alignment and a process trace's mathematical dependence as carefully as its visual composition.

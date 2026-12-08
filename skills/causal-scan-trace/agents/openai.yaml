@@ -1,0 +1,4 @@
+interface:
+  display_name: "Causal Scan Trace"
+  short_description: "Connect a local operation to its visible result"
+  default_prompt: "Use $causal-scan-trace to show the supplied transformation with a fixed probe and a synchronized result trace."

@@ -1,0 +1,99 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { sharedEvidenceTime, sampleStep, completionVisual } from '../skills/synchronized-comparison/scripts/comparison.mjs';
+import { cursorPoint, projectPoint as uiPoint, eventStage } from '../skills/cursor-led-ui-demo/scripts/ui-demo.mjs';
+import { scanState, probeX, traceUntil, integrateWindow } from '../skills/causal-scan-trace/scripts/scan-trace.mjs';
+import { normalizeFieldValue, seedParticles, advectParticles, buildFlowCache } from '../skills/field-flow-overlay/scripts/field-flow.mjs';
+import { fitBounds, cameraAt, projectPoint as atlasPoint } from '../skills/semantic-atlas-camera/scripts/atlas-camera.mjs';
+import { selectionAt, waveAt, fieldAt } from '../skills/reactive-icon-field/scripts/reactive-field.mjs';
+
+const near = (a, b, tolerance = 1e-10) => assert(Math.abs(a - b) <= tolerance, `${a} differs from ${b}`);
+
+test('a shared clock preserves asynchronous completion without invented measurements', () => {
+  const fast = [{ time: 0, value: 0 }, { time: 1, value: 4 }];
+  const slow = [{ time: 0, value: 0 }, { time: 1, value: 1 }, { time: 2, value: 2 }, { time: 4, value: 4 }];
+  const snapshot = JSON.stringify({ fast, slow });
+  const t = sharedEvidenceTime(3, { clipStart: 2, rate: 2 });
+  assert.equal(t, 2);
+  assert.deepEqual(sampleStep(fast, t), { value: 4, observedAt: 1, age: 1 });
+  assert.equal(sampleStep(slow, t).value, 2);
+  assert.equal(sampleStep(slow, 1.75).value, 1);
+  assert.equal(sampleStep([{ time: 1, value: 9 }], 0), null);
+  assert.equal(sharedEvidenceTime(1, { clipStart: 2 }), null);
+  assert.equal(completionVisual(3, 1).done, true);
+  assert.equal(JSON.stringify({ fast, slow }), snapshot);
+});
+
+test('UI cursor, target and lifecycle stay aligned through viewport transforms', () => {
+  const path = { start: 1, duration: 0.5, from: [10, 20], to: [90, 40], control: [60, 10] };
+  assert.deepEqual(cursorPoint(0, path), path.from);
+  const hotspot = cursorPoint(2, path);
+  for (const scale of [0.5, 1, 2]) assert.deepEqual(uiPoint(hotspot, { scale, offset: [17, -3] }), uiPoint(path.to, { scale, offset: [17, -3] }));
+  const events = { arriveAt: 1, activateAt: 1.5, resultAt: 2, leaveAt: 4 };
+  assert.deepEqual([0, 1, 1.5, 2, 4].map(t => eventStage(t, events)), ['travel', 'dwell', 'waiting', 'reading', 'left']);
+  assert.throws(() => eventStage(1, { ...events, resultAt: 0 }), /require/);
+});
+
+test('a fixed probe aligns the operation and accumulating output, including discrete jumps', () => {
+  const samples = [{ x: 0, y: 0 }, { x: 1, y: 2 }, { x: 2, y: 1 }];
+  const original = JSON.stringify(samples);
+  for (const time of [0, 0.4, 1.4, 2]) {
+    const state = scanState({ time, duration: 2, from: 0, to: 2 });
+    near(probeX(state.position, { position: state.position, anchor: 300, scale: 100 }), 300);
+  }
+  assert.deepEqual(traceUntil(samples, 0.5, { mode: 'step' }).at(-1), { x: 0.5, y: 0 });
+  assert.deepEqual(traceUntil(samples, 1, { mode: 'step' }).slice(-2), [{ x: 1, y: 0 }, { x: 1, y: 2 }]);
+  assert.deepEqual(traceUntil(samples, -1), []);
+  assert.equal(traceUntil(samples, 9).at(-1).x, 2);
+  near(integrateWindow(() => 3, 4, 2), 6);
+  near(integrateWindow(x => 2 * x, 4, 2), 16);
+  assert.equal(JSON.stringify(samples), original);
+});
+
+test('field particles preserve identity, units and deterministic integration time', () => {
+  const bounds = { x0: 0, y0: 0, x1: 100, y1: 100 };
+  assert.deepEqual(seedParticles({ count: 8, bounds, seed: 19 }), seedParticles({ count: 8, bounds, seed: 19 }));
+  const particles = [{ id: 'a', x: 10, y: 20, age: 0, active: true }];
+  const velocity = () => [2, -1];
+  const cache = buildFlowCache(particles, velocity, { duration: 1.1, dt: 0.3, bounds });
+  near(cache.at(-1).time, 1.1);
+  near(cache.at(-1).particles[0].x, 12.2);
+  near(cache.at(-1).particles[0].y, 18.9);
+  assert.equal(cache.at(-1).particles[0].id, 'a');
+  assert.equal(particles[0].x, 10);
+  const exit = advectParticles([{ id: 1, x: 99, y: 50 }], velocity, { time: 0, dt: 1, bounds });
+  assert.equal(exit[0].active, false);
+  assert.deepEqual(normalizeFieldValue(12, { min: 0, max: 10 }), { unit: 1, clipped: true });
+  assert.throws(() => advectParticles(particles, () => [NaN, 0], { time: 0, dt: 1, bounds }), /finite/);
+});
+
+test('atlas fitting retains padding, exact camera endpoints and persistent world locations', () => {
+  const viewport = { x: 30, y: 40, width: 300, height: 600 };
+  const bounds = { x: 10, y: -40, width: 200, height: 100 };
+  const overview = fitBounds(bounds, viewport, { padding: 0.1, focusId: 'world' });
+  const target = fitBounds({ x: 50, y: -10, width: 20, height: 20 }, viewport, { padding: 0.2, focusId: 'detail' });
+  const travel = { start: 1, duration: 2, from: overview, to: target };
+  assert.equal(cameraAt(0, travel).x, overview.x);
+  assert.equal(cameraAt(3, travel).scale, target.scale);
+  assert.equal(cameraAt(3, travel).focusId, 'detail');
+  const middle = cameraAt(2, travel);
+  near(middle.scale, Math.sqrt(overview.scale * target.scale));
+  const center = atlasPoint({ x: overview.x, y: overview.y }, overview, viewport);
+  assert.deepEqual(center, { x: 180, y: 340 });
+  assert.equal(cameraAt(1, { ...travel, reducedMotion: true }).settled, true);
+  assert.deepEqual(cameraAt(2, travel), middle);
+});
+
+test('feedback travels after the event, decays, and never erases the selected state', () => {
+  const event = { origin: { x: 0, y: 0 }, eventTime: 1, speed: 10, attack: 0.1, decay: 0.4, amplitude: 0.3 };
+  const point = { x: 10, y: 0 };
+  assert.equal(waveAt(point, 1.9, event), 0);
+  near(waveAt(point, 2.1, event), 0.3);
+  assert.equal(waveAt(point, 3, event), 0);
+  assert.equal(selectionAt(3, { eventTime: 1 }).selected, true);
+  assert.equal(waveAt(point, 2.1, { ...event, reducedMotion: true }), 0);
+  assert.equal(selectionAt(1, { eventTime: 1, reducedMotion: true }).fill, 1);
+  const future = { ...event, eventTime: 10 };
+  near(fieldAt([point], 2.1, [event, future], { maxEvents: 1 })[0], 0.3);
+  near(fieldAt([point], 2.1, [event, event, event], { limit: 0.4 })[0], 0.4);
+});

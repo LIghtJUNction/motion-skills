@@ -1,11 +1,15 @@
 ---
 name: spatial-interface-motion
-description: Animate interface cards as curved spatial fields and layered 2.5D panels with controlled perspective, thin edges, quiet shadows, and continuous camera movement. Use for interface presentations, abstract information spaces, panel assemblies, or dimensional transitions.
+description: Animate interface cards as curved spatial fields and layered 2.5D panels with controlled perspective, thin edges, quiet shadows, and continuous camera movement. Use when the product's interface hierarchy or spatial relationships need explanation; recompose for the product and avoid repeating a generic card showcase.
 ---
 
 # Spatial Interface Motion
 
 Arrange simple interface planes in a coherent three-dimensional space. Use perspective, overlap, and controlled motion to show relationships while keeping the individual planes readable.
+
+## Product-specific direction
+
+Choose this technique only when it helps explain the product or expresses an intentional visual identity. Derive geometry, framing, palette, pacing and transitions from the actual brief. The neutral templates and parameter tables are study aids; compose a new scene for the product. Reject a result that works unchanged after replacing the product name. Avoid repeating an earlier film's opening, scene order or motion pattern without a product-specific reason.
 
 ## Workflow
 

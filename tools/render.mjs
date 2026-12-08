@@ -13,6 +13,7 @@ Usage:
   npm run render -- --output dist/promo.mp4
   npm run render -- --audio dist/soundtrack.wav --output dist/promo.mp4
   npm run render -- --poster 12 --output dist/poster.png
+  npm run render -- --scene path/to/product-scene.mjs --duration 24 --output dist/product.mp4
 
 Options:
   --output PATH       Destination MP4, or PNG for --poster
@@ -23,6 +24,7 @@ Options:
   --poster SECONDS    Export one frame instead of video
   --audio PATH        Optional soundtrack; padded or trimmed to the video
   --font PATH         Register a font file as DejaVu Sans (or set FONT_PATH)
+  --scene PATH        Custom module exporting render(ctx, seconds, width, height)
   --force             Replace an existing output file
   --help              Print this help
 
@@ -33,7 +35,7 @@ FFMPEG_PATH can select a particular FFmpeg executable.
 
 function parse(argv) {
   const opts = { width: 1920, height: 1080, fps: 60, duration: 36, force: false };
-  const values = new Set(['output', 'width', 'height', 'fps', 'duration', 'poster', 'audio', 'font']);
+  const values = new Set(['output', 'width', 'height', 'fps', 'duration', 'poster', 'audio', 'font', 'scene']);
   for (let i = 0; i < argv.length; i++) {
     const flag = argv[i];
     if (flag === '--help' || flag === '-h') return { help: true };
@@ -41,7 +43,7 @@ function parse(argv) {
     if (!flag.startsWith('--') || !values.has(flag.slice(2))) throw new Error(`Unknown option: ${flag}`);
     const key = flag.slice(2), value = argv[++i];
     if (value === undefined || value.startsWith('--')) throw new Error(`Missing value for ${flag}`);
-    opts[key] = ['output', 'audio', 'font'].includes(key) ? value : Number(value);
+    opts[key] = ['output', 'audio', 'font', 'scene'].includes(key) ? value : Number(value);
   }
   for (const key of ['width', 'height']) {
     if (!Number.isInteger(opts[key]) || opts[key] < 64 || opts[key] > 7680) throw new Error(`${key} must be an integer from 64 to 7680.`);
@@ -51,6 +53,8 @@ function parse(argv) {
   if (opts.poster !== undefined && (!Number.isFinite(opts.poster) || opts.poster < 0)) throw new Error('poster time must be a finite, nonnegative number.');
   if (opts.poster === undefined && (opts.width % 2 || opts.height % 2)) throw new Error('H.264 export requires even width and height.');
   if (opts.poster !== undefined && opts.audio) throw new Error('--audio applies only to video export.');
+  if (opts.scene && opts.poster === undefined && !argv.includes('--duration')) throw new Error('A custom --scene requires an explicit --duration derived from its shot plan.');
+  if (opts.scene) opts.scene = resolve(opts.scene);
   opts.output = resolve(opts.output || (opts.poster === undefined ? 'dist/motion-skills-promo.mp4' : 'dist/poster.png'));
   const expected = opts.poster === undefined ? '.mp4' : '.png';
   if (extname(opts.output).toLowerCase() !== expected) throw new Error(`Output must use the ${expected} extension.`);
@@ -84,8 +88,9 @@ async function main() {
   const { createCanvas, GlobalFonts } = await loadCanvas();
   if (opts.font && !GlobalFonts.registerFromPath(opts.font, 'DejaVu Sans')) throw new Error(`Could not load font: ${opts.font}`);
   if (!GlobalFonts.has('DejaVu Sans')) throw new Error('DejaVu Sans is unavailable. Install fonts-dejavu-core (Debian/Ubuntu) or pass --font /absolute/path/font.ttf.');
-  const { render } = await import(pathToFileURL(join(root, 'studio', 'film.mjs')).href);
-  if (typeof render !== 'function') throw new Error('studio/film.mjs must export render(ctx, seconds, width, height).');
+  const scene = opts.scene || join(root, 'studio', 'film.mjs');
+  const { render } = await import(pathToFileURL(scene).href);
+  if (typeof render !== 'function') throw new Error(`${scene} must export render(ctx, seconds, width, height).`);
   const canvas = createCanvas(opts.width, opts.height), ctx = canvas.getContext('2d');
   async function frame(t) {
     ctx.reset();

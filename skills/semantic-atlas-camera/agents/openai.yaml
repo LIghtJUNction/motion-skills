@@ -1,0 +1,4 @@
+interface:
+  display_name: "Semantic Atlas Camera"
+  short_description: "Guide attention through a meaningful product map"
+  default_prompt: "Use $semantic-atlas-camera to plan a product-specific overview and detail journey that preserves spatial identity."

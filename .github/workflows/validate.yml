@@ -1,0 +1,28 @@
+name: Validate motion skills
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: sudo apt-get update && sudo apt-get install -y fonts-dejavu-core ffmpeg
+      - run: npm run validate
+      - run: npm run check:routing
+      - run: npm run check:techniques
+      - run: npm run check:render
+      - run: npm run check:skills
+      - run: npm run check:motion

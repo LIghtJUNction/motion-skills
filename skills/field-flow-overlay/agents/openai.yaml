@@ -1,0 +1,4 @@
+interface:
+  display_name: "Field Flow Overlay"
+  short_description: "Reveal state and direction with meaningful flow"
+  default_prompt: "Use $field-flow-overlay to visualize the supplied field and flow with a shared clock and explicit evidence labels."

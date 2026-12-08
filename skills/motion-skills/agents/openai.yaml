@@ -1,6 +1,6 @@
 interface:
   display_name: "Motion Skills"
-  short_description: "Manually select and combine motion production and delivery skills"
-  default_prompt: "Use $motion-skills to select the appropriate skills and complete my requested motion workflow."
+  short_description: "Direct original product films with automatic skill composition"
+  default_prompt: "Use $motion-skills to understand my product, choose an original narrative, automatically combine suitable skills, and render and verify the requested film."
 policy:
   allow_implicit_invocation: false

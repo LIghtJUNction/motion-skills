@@ -1,0 +1,4 @@
+interface:
+  display_name: "Synchronized Comparison"
+  short_description: "Compare traces and outcomes on one honest clock"
+  default_prompt: "Use $synchronized-comparison to turn my supplied evidence into a fair visual comparison with shared time and readable outcomes."

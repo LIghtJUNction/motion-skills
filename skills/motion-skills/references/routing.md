@@ -1,0 +1,47 @@
+# Routing contract
+
+The model reads the brief, inspects assets and chooses the argument. The local helper makes missing prerequisites and unavailable packages visible. It uses semantic goals supplied by the model, not keyword matching against a product name.
+
+## Brief input
+
+Pass a JSON object to `node scripts/route-skills.mjs /absolute/brief.json`.
+
+| Field | Values and meaning |
+| --- | --- |
+| `mode` | `produce` (default), `list`, or `publish-existing` |
+| `goals` | Ordered editorial goals from the table below; required for production |
+| `assets` | Array of `{id, type, status}`; `status` is `available` or `planned` |
+| `requested_skills` | Optional skill IDs explicitly requested by the user |
+| `avoid_skills` | Optional skill IDs excluded by the user or creative direction |
+| `reduced_motion` | Optional boolean; propagates an adaptation requirement |
+| `publication_authorized` | Explicit boolean for a publication request |
+
+Add free-form product, audience, claim sources, duration, format and creative rationale to the same brief for the director. The helper deliberately does not turn those values into a fixed storyboard. Asset `available` means the operator has inspected it; a declaration is not independent evidence verification.
+
+For each `routing.requires_any` group in the catalog, at least one listed asset type must be available. Every group must be satisfied. Planned assets remain blockers until created and inspected. The helper reads installed packages in the same skills root and refuses ambiguous duplicate frontmatter names. Missing children stay missing; no implicit network download occurs.
+
+## Editorial goals and assets
+
+| Goal | Asset types | Decision |
+| --- | --- | --- |
+| `interaction` | `ui-capture` or `ui-model` | Show an action and visible response; label a model as illustrative |
+| `comparison` | `paired-measurements` or `paired-simulation` | Synchronize clocks, conditions and scales; retain evidence status |
+| `mechanism` | `process-trace` or `equation-model` | Show input, local operator and dependent accumulated output |
+| `spatial-navigation` | `semantic-map` | Navigate meaningful stable relationships |
+| `field-dynamics` | `scalar-field` or `vector-field` | Encode known quantities; a scalar field supplies no flow direction |
+| `interaction-feedback` | `feedback-events` | Connect a semantic action to local and surrounding responses |
+| `structure` | `interface-structure` | Expose hierarchy or layers the audience needs to understand |
+| `abstract-identity` | `custom-geometry` | Use geometry rooted in the product, with an explicit communicative role |
+| `typography` | Final copy in the brief | Support a message without becoming the film's universal main effect |
+
+The route output contains proposals in requested goal order, blocked goals, explicit requests, excluded packages, and unresolved production requirements. Select the relevant candidates per shot. Do not assemble the catalog table top to bottom. The helper may return several primary candidates for different goals; it never means that all should animate at once.
+
+## Incomplete briefs
+
+If the product is known but materials are sparse, inspect its documentation or existing project assets. A mechanism can support an authored illustrative model; label it and derive its rules explicitly. Avoid invented measurements and fabricated UI results. State a practical default for duration or aspect ratio when these are preferences. Ask for an input only if its absence blocks the requested result.
+
+An unsupported goal produces a blocker rather than a fallback hero template. A requested child with missing inputs stays visible in the report. Honor the user's intended technique when feasible, then choose a useful alternate scene only if it preserves the communication goal.
+
+## Delivery
+
+`list` enumerates availability without selecting a production sequence. `publish-existing` requires an available `finished-video` asset and publication authorization, then selects only `github-video-embed`. Its presence in the catalog does not authorize an upload. A new-film-plus-publication request finishes and verifies production before invoking this delivery stage.
