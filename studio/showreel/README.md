@@ -1,77 +1,94 @@
-# Open Frame — production notes
+# One Form, Every Motion — production notes
 
-*Open Frame* is a 72-second, 27-shot Motion Skills film. An editable pair of brackets becomes the common subject for 20 motion techniques, then exposes its method selection, shared clock and a source parameter. [Watch the film](../../docs/showreel.md) · [中文介绍](../../docs/showreel.zh-CN.md).
+*One Form, Every Motion* is an 86-second film that constructs one abstract loop in **144 different ways**. It covers all **30 visual skills** in the current catalog, then resolves into one continuous appearance of the repository address. [Watch the film](../../docs/showreel.md) · [中文介绍](../../docs/showreel.zh-CN.md).
 
-## Visual argument
+## Form and construction
 
-The frame makes editability visible: it is built from parts, interpreted through different materials, composed in layers and changed by a parameter. Shared inner corners and a central opening hold the viewer's attention across the Fable-style match cuts. The material passages alternate construction, brief reprises and held results so a longer film has room to accelerate and rest.
+The film uses a common contour to make rapid material changes recognizable. [core.mjs](core.mjs) owns an organic annular loop on a 1600 × 900 design surface, centered at `(800, 450)`, with common inner and outer contours and three crest landmarks. Each construction keeps this reference while changing its geometry, surface, local action or surrounding world. Hard match cuts retain the shape as the viewer discovers the next interpretation.
 
-This is a new scene design. The [earlier 24-second film](../promo-film.mjs) followed a pulse through three paths and a curved composite object. *Open Frame* uses a bracket contour, material construction and a geometry revision as its main subjects. Its order, imagery, copy and score are authored for this film. Fable supplies an editorial direction; no reference-film footage or audio is included.
+The 144 looks comprise **27 construction families × 5 variants, plus 9 combinations**. A variant describes a different construction: folded faces, quilled strips, cut clay inclusions, braided cords, registered point samples, miniature architecture or another explicit mechanism. Its label exists in source metadata and inspection sheets; it is never drawn in the film. These are authored scenes using existing techniques, not newly registered skill packages.
 
-## Source and timing contract
+[coverage.json](coverage.json) lists every look, its construction and its technique ownership. Three additional visual skills operate across the film: `fable-promo` supplies registered cuts and acceleration, `palette-led-montage` coordinates subject/background/accent roles, and `soft-type-reveals` owns the final address. Together with the 27 construction families, these account for all 30 current visual catalog entries. The director, authoring workflow and README delivery skill have separate workflow roles and are not counted as visual styles.
 
-| Source | Responsibility |
+All geometry, material behavior, interface motifs and scientific-looking fields are authored illustrations. They make no physical-performance, observed-interface or measured-data claims. No reference footage, stock music or recorded sound samples enter the production.
+
+## Edit and copy contract
+
+The first 81.6 seconds contain six accelerating stages of 24 looks each. All cuts land on integer frames at 30 fps. A half-open interval gives the incoming look sole ownership of its cut frame.
+
+| Film interval | Looks | Duration per look | Frames per look |
+| --- | ---: | ---: | ---: |
+| 0–28.8 s | 24 | 1.2 s | 36 |
+| 28.8–50.4 s | 24 | 0.9 s | 27 |
+| 50.4–64.8 s | 24 | 0.6 s | 18 |
+| 64.8–74.4 s | 24 | 0.4 s | 12 |
+| 74.4–79.2 s | 24 | 0.2 s | 6 |
+| 79.2–81.6 s | 24 | 0.1 s | 3 |
+| 81.6–86 s | Closing hold | 4.4 s | 132 |
+
+The closing hold continues the same loop and introduces the repository address at 81.8 seconds. It is fully readable from 82.2 seconds until the end. This is the only text drawn anywhere in the full film: there are no opening titles, skill labels, counters, captions or repeated branding. The silent GIF contains no visible copy at all.
+
+The score shares the edit clock. Pitched pulses, percussion and material accents take their onset times from the same planned cuts and linked events as the picture. The result is an accelerating original stereo composition, synthesized at 48 kHz. Timestamp agreement specifies the intended alignment; it does not establish that the encoded film has been listened to.
+
+## Source responsibilities
+
+| Source | Responsibility and reason |
 | --- | --- |
-| [plan.json](plan.json) | Output contract, 27 contiguous shots, 19 named events, linked sound cues, protected text intervals and selected technique IDs. |
-| [film.mjs](film.mjs) | Main composition, geometry, camera, typography, routing illustration and synchronized parameter comparison. |
-| [materials.mjs](materials.mjs) | Eight material and drawing directions, including their construction actions and stable surface detail. |
-| [hero.mjs](hero.mjs) | A separate 12-second README preview using excerpts from the full film. |
-| [showreel-score.mjs](../../tools/showreel-score.mjs) | Original 100 BPM music and event-linked object sounds, synthesized at 48 kHz in stereo. |
-| [render-showreel.mjs](../../tools/render-showreel.mjs) | Pinned font acquisition, encoding, GIF conversion, media hashes and technical inspection. |
+| [core.mjs](core.mjs) | Common loop geometry, landmarks and drawing primitives keep identity stable across unrelated material renderers. |
+| [looks-tactile.mjs](looks-tactile.mjs) | 50 constructions across paper, clay, fiber, fabric, ink, chalk, paint, miniature worlds, elastic performance and mechanical assembly. |
+| [looks-digital.mjs](looks-digital.mjs) | 45 constructions across point clouds, spatial layers, abstract fields, pixels, retro broadcast, reactive elements, figure–ground inversion, masks and field flow. |
+| [looks-worlds.mjs](looks-worlds.mjs) | 40 constructions across archival schematics, terrain, scientific macro imagery, semantic maps, causal traces, cursor actions, synchronized comparisons and registered overlays. |
+| [looks.mjs](looks.mjs) | Unique look registry, renderer ownership and nine authored combinations with distinct coverage masks. |
+| [plan-showreel.mjs](../../tools/plan-showreel.mjs) | Builds the edit, coverage record and inspection partition; rejects missing visual skills or incomplete five-variant families. |
+| [plan.json](plan.json) | All 144 look intervals, the closing interval, shared events, linked sound cues, output settings and the single text hold. |
+| [inspection-plan.json](inspection-plan.json) | Seven inspection chapters retain every cut event while keeping the generic inspector within its sample budget. |
+| [film.mjs](film.mjs) and [hero.mjs](hero.mjs) | Render the complete edit and the separately selected 48-look preview from absolute seconds. |
+| [showreel-score.mjs](../../tools/showreel-score.mjs) | Synthesizes the original score using the accelerating edit and its event-linked accents. |
+| [render-showreel.mjs](../../tools/render-showreel.mjs) | Acquires the pinned font, exports media, records hashes and invokes native-resolution delivery inspection. |
 
-The main renderer receives a compiled plan as `render(ctx, seconds, width, height, plan)`. It selects a shot from absolute seconds and uses local seconds for the shot's action. Geometry is authored on a 1600 × 900 design surface and scales to the 1920 × 1080 export. Material transitions share the bracket contour; each material owns its construction and attached texture while the film owns the cut and camera.
+A look renderer receives its registered look metadata and `{t, u, energy, time, index}`. Local seconds drive construction motion; normalized progress describes its interval; the edit stage supplies energy. Stable object IDs and deterministic sampling keep material marks attached when the same time is rendered again. The film owns scheduling and the shared frame; a look owns only its assigned construction.
 
-Visual state and object sounds reference the same event IDs. For example, `paper-fold`, `fiber-join`, `depth-change` and `resolution` name actions in the plan; the sound script resolves their onsets from `sound_cues[].event`. Musical meter is composed independently. Event-linked timestamps establish the intended synchronization; listening to the encoded film is a separate review.
+The inspection chapters do not replace the 144-look edit. The film continues to select its actual look from `plan.json`; `inspection-plan.json` preserves the same output settings and all cut events for the delivery checker. Its compiled sample set contains **438 native-resolution review positions**, including frames before, at and after the cut events, the address interval and the last frame.
 
-The parameter comparison changes actual geometry. `creative.comparison.values` supplies `depth` values of `0.15` and `1.0`; `frame3D()` uses depth to position the back faces. Both views receive the same `sharedEvidenceTime()` value and camera angles. The right view changes at `depth-change`, making the parameter's effect inspectable without changing the comparison clock.
+## Rebuild
 
-## Technique ownership
+Use Node.js 20 or newer, FFmpeg, and DejaVu Sans. The renderer downloads a pinned Space Grotesk font for the closing address, verifies its SHA-256 and keeps it in the ignored output directory. GitHub Actions uses Node.js 22 and installs the required fonts.
 
-The complete selection is stored in `creative.selected_skills` in the plan. Each group has a different job:
+Run from the repository root:
 
-| Job | Techniques |
-| --- | --- |
-| Material and drawing construction | [Paper fold](../../skills/paper-fold-engineering/SKILL.md), [clay](../../skills/clay-stop-motion/SKILL.md), [fiber](../../skills/fiber-macro-worlds/SKILL.md), [ink](../../skills/ink-fluid-type/SKILL.md), [fabric light](../../skills/fabric-light-sculpture/SKILL.md), [painterly surface](../../skills/painterly-scene-motion/SKILL.md), [pixel world](../../skills/pixel-world-cinema/SKILL.md), [archival schematic](../../skills/archival-schematic/SKILL.md). |
-| Edit and coverage | [Fable promo](../../skills/fable-promo/SKILL.md), [palette-led montage](../../skills/palette-led-montage/SKILL.md), [figure–ground inversion](../../skills/figure-ground-inversion/SKILL.md), [layered mask reveal](../../skills/layered-mask-reveal/SKILL.md). |
-| Form and spatial relationships | [Mechanical assembly](../../skills/mechanical-assembly-choreography/SKILL.md), [spatial interface motion](../../skills/spatial-interface-motion/SKILL.md), [point cloud](../../skills/cinematic-point-cloud/SKILL.md), [abstract field sculpture](../../skills/abstract-field-sculpture/SKILL.md). |
-| Explanation and readable results | [Semantic atlas](../../skills/semantic-atlas-camera/SKILL.md), [causal scan trace](../../skills/causal-scan-trace/SKILL.md), [soft type reveals](../../skills/soft-type-reveals/SKILL.md), [synchronized comparison](../../skills/synchronized-comparison/SKILL.md). |
+```bash
+npm ci
+node tools/plan-showreel.mjs
+node tools/check-showreel.mjs
+node tools/render-showreel.mjs
+```
 
-The selection scene names six real packages and their assigned jobs: `fable-promo` for editing, `soft-type-reveals` for reading, `paper-fold-engineering` for structure, `clay-stop-motion` for pose, `fiber-macro-worlds` for surface and `pixel-world-cinema` for the grid. It is an illustrated routing view, not a recording of a software interface. The master skill's [routing](../../skills/motion-skills/references/routing.md) and [composition](../../skills/motion-skills/references/composition.md) documents define the underlying workflow.
+The default export is **86 seconds, 1920 × 1080, 30 fps, 2,580 frames**, encoded as H.264 `yuv420p` with AAC audio. The separate README GIF is **12 seconds, 1200 × 675, 20 fps**, selecting 48 looks across all construction families and accelerating within its own edit. It loops silently and contains no captions. The full MP4 remains a separate linked download.
 
-## Provenance
+Use `node tools/render-showreel.mjs --proof` to produce source-frame images for all 144 looks and the closing hold. Use `--preview` for a 960 × 540, 30 fps working film. All generated media, audio, fonts, manifests and inspection outputs are written under `dist/showreel/` and remain outside Git.
 
-All scene geometry, material marks and music are authored in these sources. Material and field behavior is illustrative; it does not represent measured physical properties. No external footage, stock music or recorded sound samples are used.
-
-Space Grotesk is the external typeface, distributed under [SIL Open Font License 1.1](https://github.com/google/fonts/blob/2861cb7b12f90c0a294a12ed666e381e2211872f/ofl/spacegrotesk/OFL.txt). The renderer downloads the Google Fonts copy at commit `2861cb7b12f90c0a294a12ed666e381e2211872f` and checks its SHA-256 before use:
+Space Grotesk is distributed under [SIL Open Font License 1.1](https://github.com/google/fonts/blob/2861cb7b12f90c0a294a12ed666e381e2211872f/ofl/spacegrotesk/OFL.txt). The pinned Google Fonts source commit is `2861cb7b12f90c0a294a12ed666e381e2211872f`; the font SHA-256 is:
 
 ```text
 acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72
 ```
 
-The font and generated media remain in ignored output directories. The source and [render manifest](https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v1/manifest.json) preserve provenance; media are published to the versioned Release.
+## Review record
 
-## Render and inspect
+The following record covers the v2 production on 2026-12-08. Source acceptance, encoded-frame inspection, playback and listening have separate scopes.
 
-With Node.js 20+, FFmpeg, DejaVu Sans and Noto Sans CJK installed, run from the repository root:
-
-```bash
-npm ci
-node tools/render-showreel.mjs
-```
-
-Use `--proof` for source-frame images or `--preview` for a 960 × 540, 24 fps working film. The default export is H.264 `yuv420p` with AAC audio, plus a 1200 × 675, 18 fps GIF preview. The renderer invokes the [delivery inspector](../../skills/motion-skills/scripts/inspect-delivery.mjs), which extracts planned frames at native resolution. Generated files are written to `dist/showreel/`.
-
-### Review record
-
-The local export was checked on 2026-12-08. These checks have different scopes:
-
-| Review | Observed result and limit |
+| Review | Status and scope |
 | --- | --- |
-| Encoded delivery contract | Passed: 72 seconds, 1920 × 1080, 30 fps, H.264 `yuv420p`, and an AAC track covering the entire video. |
-| Planned frame extraction | Passed: 180 of 180 native-resolution samples, including shot boundaries, event neighborhoods, text holds and the last frame. Extraction alone does not establish visual quality. |
-| Encoded-frame review | Completed: three adjacent frames at each of the 26 cuts, plus readable text, routing, depth comparison, material detail and the ending. No blocking visual issue was identified in those samples. |
-| Whole-stream decode | Passed: all 2,160 video frames and the full audio stream decoded with FFmpeg. This establishes bitstream integrity, not normal-speed viewing or listening. |
-| Sound measurements | The encoded AAC track measured −16.6 LUFS integrated and −2.1 dBTP. The source WAV measured 4.6 LU loudness range. These are objective measurements, not a listening review. |
-| Human playback and sound alignment | No completed full real-time playback or human listening review is recorded. Exact cue timestamps, contact sheets and successful decoding are not substitutes for hearing the final film. |
+| Catalog coverage and edit timing | Source checks confirm 30 visual skills, 135 base constructions, 9 combinations, 144 unique look IDs and the six accelerating frame durations. |
+| Source-frame visual review | Representative rendered frames for all 144 constructions have been visually reviewed. |
+| Construction motion and determinism | All 135 base constructions were checked at multiple local times. The acceptance checker also compares 288 raster samples from the actual 144-look edit; every scheduled look is nonempty, changes pixels and has a unique sampled output. |
+| Encoded delivery contract and complete decoding | Passed on the final local export: 86 seconds, 1920 × 1080, 30 fps, 2,580 H.264 frames and full AAC coverage. The complete MP4 and 240-frame GIF decoded without errors. |
+| Native-resolution cut and text inspection | All 438 native-resolution positions were extracted successfully. Before/at/after views of all 144 actual cut boundaries and the final address were reviewed; no blocking blank-frame, mask or registration defect was found. |
+| Encoded audio measurements | FFmpeg measured the final AAC track at −19.29 LUFS integrated, −2.19 dBTP true peak and 8.30 LU loudness range. This is an objective measurement. |
+| Text contract | Every one of the 2,580 film frames and 360 preview time samples was evaluated for text calls. Only the final address is drawn, continuously in frames 2455–2579; the GIF has no text. |
+| Full real-time playback and human listening | No completed full real-time viewing or human listening review is recorded. |
+| Public asset verification | Pending publication and verification of the v2 assets and manifest. |
 
-The [publication workflow](../../.github/workflows/showreel-release.yml) renders from its checked-out commit and publishes immutable assets. Its manifest records that commit and each asset's size and SHA-256. Revise the Release version when the film changes.
+## Publication
+
+The [publication workflow](../../.github/workflows/showreel-release.yml) renders from its checked-out source commit and publishes the media to the versioned [v2 Release](https://github.com/LIghtJUNction/motion-skills/releases/tag/showreel-2026-12-08-v2). The [manifest](https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v2/manifest.json) records that commit, the film settings, preview settings, technique coverage, asset sizes and SHA-256 values. A changed film requires a new Release version. The repository retains editable source rather than generated binary media.

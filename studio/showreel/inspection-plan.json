@@ -1,0 +1,2217 @@
+{
+  "schema_version": 1,
+  "title": "One Form, Every Motion — cut inspection",
+  "release": "showreel-2026-12-08-v2",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 86,
+    "audio": "required",
+    "codec": "h264",
+    "pixel_format": "yuv420p"
+  },
+  "shots": [
+    {
+      "id": "phase-0",
+      "start": 0,
+      "end": 28.8,
+      "purpose": "Inspect 24 successive constructions at 36 frames per look.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Review all cut events in this partition."
+    },
+    {
+      "id": "phase-1",
+      "start": 28.8,
+      "end": 50.4,
+      "purpose": "Inspect 24 successive constructions at 27 frames per look.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Review all cut events in this partition."
+    },
+    {
+      "id": "phase-2",
+      "start": 50.4,
+      "end": 64.8,
+      "purpose": "Inspect 24 successive constructions at 18 frames per look.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Review all cut events in this partition."
+    },
+    {
+      "id": "phase-3",
+      "start": 64.8,
+      "end": 74.4,
+      "purpose": "Inspect 24 successive constructions at 12 frames per look.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Review all cut events in this partition."
+    },
+    {
+      "id": "phase-4",
+      "start": 74.4,
+      "end": 79.2,
+      "purpose": "Inspect 24 successive constructions at 6 frames per look.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Review all cut events in this partition."
+    },
+    {
+      "id": "phase-5",
+      "start": 79.2,
+      "end": 81.6,
+      "purpose": "Inspect 24 successive constructions at 3 frames per look.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Review all cut events in this partition."
+    },
+    {
+      "id": "repository",
+      "style": "ending",
+      "start": 81.6,
+      "end": 86,
+      "purpose": "One readable repository address concludes the film.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Hold the same contour while the address appears once.",
+      "primary": "soft-type-reveals",
+      "supports": [],
+      "evidence": "The address names this repository."
+    }
+  ],
+  "events": [
+    {
+      "id": "cut-0",
+      "at": 0,
+      "kind": "paper-fold-engineering"
+    },
+    {
+      "id": "cut-1",
+      "at": 1.2,
+      "kind": "cinematic-point-cloud"
+    },
+    {
+      "id": "cut-2",
+      "at": 2.4,
+      "kind": "clay-stop-motion"
+    },
+    {
+      "id": "cut-3",
+      "at": 3.6,
+      "kind": "retro-broadcast-design"
+    },
+    {
+      "id": "cut-4",
+      "at": 4.8,
+      "kind": "fiber-macro-worlds"
+    },
+    {
+      "id": "cut-5",
+      "at": 6,
+      "kind": "continuous-terrain-flight"
+    },
+    {
+      "id": "cut-6",
+      "at": 7.2,
+      "kind": "painterly-scene-motion"
+    },
+    {
+      "id": "cut-7",
+      "at": 8.4,
+      "kind": "mechanical-assembly-choreography"
+    },
+    {
+      "id": "cut-8",
+      "at": 9.6,
+      "kind": "scientific-macro-cinema"
+    },
+    {
+      "id": "cut-9",
+      "at": 10.8,
+      "kind": "ink-fluid-type"
+    },
+    {
+      "id": "cut-10",
+      "at": 12,
+      "kind": "pixel-world-cinema"
+    },
+    {
+      "id": "cut-11",
+      "at": 13.2,
+      "kind": "fabric-light-sculpture"
+    },
+    {
+      "id": "cut-12",
+      "at": 14.4,
+      "kind": "archival-schematic"
+    },
+    {
+      "id": "cut-13",
+      "at": 15.6,
+      "kind": "abstract-field-sculpture"
+    },
+    {
+      "id": "cut-14",
+      "at": 16.8,
+      "kind": "miniature-diorama"
+    },
+    {
+      "id": "cut-15",
+      "at": 18,
+      "kind": "fiber-macro-worlds"
+    },
+    {
+      "id": "cut-16",
+      "at": 19.2,
+      "kind": "field-flow-overlay"
+    },
+    {
+      "id": "cut-17",
+      "at": 20.4,
+      "kind": "chalk-drawn-motion"
+    },
+    {
+      "id": "cut-18",
+      "at": 21.6,
+      "kind": "spatial-interface-motion"
+    },
+    {
+      "id": "cut-19",
+      "at": 22.8,
+      "kind": "elastic-character-performance"
+    },
+    {
+      "id": "cut-20",
+      "at": 24,
+      "kind": "layered-mask-reveal"
+    },
+    {
+      "id": "cut-21",
+      "at": 25.2,
+      "kind": "reactive-icon-field"
+    },
+    {
+      "id": "cut-22",
+      "at": 26.4,
+      "kind": "semantic-atlas-camera"
+    },
+    {
+      "id": "cut-23",
+      "at": 27.6,
+      "kind": "figure-ground-inversion"
+    },
+    {
+      "id": "cut-24",
+      "at": 28.8,
+      "kind": "causal-scan-trace"
+    },
+    {
+      "id": "cut-25",
+      "at": 29.7,
+      "kind": "subject-registered-overlays"
+    },
+    {
+      "id": "cut-26",
+      "at": 30.6,
+      "kind": "cursor-led-ui-demo"
+    },
+    {
+      "id": "cut-27",
+      "at": 31.5,
+      "kind": "synchronized-comparison"
+    },
+    {
+      "id": "cut-28",
+      "at": 32.4,
+      "kind": "ink-fluid-type"
+    },
+    {
+      "id": "cut-29",
+      "at": 33.3,
+      "kind": "chalk-drawn-motion"
+    },
+    {
+      "id": "cut-30",
+      "at": 34.2,
+      "kind": "causal-scan-trace"
+    },
+    {
+      "id": "cut-31",
+      "at": 35.1,
+      "kind": "paper-fold-engineering"
+    },
+    {
+      "id": "cut-32",
+      "at": 36,
+      "kind": "retro-broadcast-design"
+    },
+    {
+      "id": "cut-33",
+      "at": 36.9,
+      "kind": "pixel-world-cinema"
+    },
+    {
+      "id": "cut-34",
+      "at": 37.8,
+      "kind": "spatial-interface-motion"
+    },
+    {
+      "id": "cut-35",
+      "at": 38.7,
+      "kind": "subject-registered-overlays"
+    },
+    {
+      "id": "cut-36",
+      "at": 39.6,
+      "kind": "fiber-macro-worlds"
+    },
+    {
+      "id": "cut-37",
+      "at": 40.5,
+      "kind": "fabric-light-sculpture"
+    },
+    {
+      "id": "cut-38",
+      "at": 41.4,
+      "kind": "elastic-character-performance"
+    },
+    {
+      "id": "cut-39",
+      "at": 42.3,
+      "kind": "cursor-led-ui-demo"
+    },
+    {
+      "id": "cut-40",
+      "at": 43.2,
+      "kind": "continuous-terrain-flight"
+    },
+    {
+      "id": "cut-41",
+      "at": 44.1,
+      "kind": "archival-schematic"
+    },
+    {
+      "id": "cut-42",
+      "at": 45,
+      "kind": "layered-mask-reveal"
+    },
+    {
+      "id": "cut-43",
+      "at": 45.9,
+      "kind": "synchronized-comparison"
+    },
+    {
+      "id": "cut-44",
+      "at": 46.8,
+      "kind": "painterly-scene-motion"
+    },
+    {
+      "id": "cut-45",
+      "at": 47.7,
+      "kind": "abstract-field-sculpture"
+    },
+    {
+      "id": "cut-46",
+      "at": 48.6,
+      "kind": "reactive-icon-field"
+    },
+    {
+      "id": "cut-47",
+      "at": 49.5,
+      "kind": "ink-fluid-type"
+    },
+    {
+      "id": "cut-48",
+      "at": 50.4,
+      "kind": "paper-fold-engineering"
+    },
+    {
+      "id": "cut-49",
+      "at": 51,
+      "kind": "mechanical-assembly-choreography"
+    },
+    {
+      "id": "cut-50",
+      "at": 51.6,
+      "kind": "miniature-diorama"
+    },
+    {
+      "id": "cut-51",
+      "at": 52.2,
+      "kind": "semantic-atlas-camera"
+    },
+    {
+      "id": "cut-52",
+      "at": 52.8,
+      "kind": "cinematic-point-cloud"
+    },
+    {
+      "id": "cut-53",
+      "at": 53.4,
+      "kind": "scientific-macro-cinema"
+    },
+    {
+      "id": "cut-54",
+      "at": 54,
+      "kind": "field-flow-overlay"
+    },
+    {
+      "id": "cut-55",
+      "at": 54.6,
+      "kind": "figure-ground-inversion"
+    },
+    {
+      "id": "cut-56",
+      "at": 55.2,
+      "kind": "clay-stop-motion"
+    },
+    {
+      "id": "cut-57",
+      "at": 55.8,
+      "kind": "elastic-character-performance"
+    },
+    {
+      "id": "cut-58",
+      "at": 56.4,
+      "kind": "cursor-led-ui-demo"
+    },
+    {
+      "id": "cut-59",
+      "at": 57,
+      "kind": "continuous-terrain-flight"
+    },
+    {
+      "id": "cut-60",
+      "at": 57.6,
+      "kind": "archival-schematic"
+    },
+    {
+      "id": "cut-61",
+      "at": 58.2,
+      "kind": "layered-mask-reveal"
+    },
+    {
+      "id": "cut-62",
+      "at": 58.8,
+      "kind": "synchronized-comparison"
+    },
+    {
+      "id": "cut-63",
+      "at": 59.4,
+      "kind": "mechanical-assembly-choreography"
+    },
+    {
+      "id": "cut-64",
+      "at": 60,
+      "kind": "painterly-scene-motion"
+    },
+    {
+      "id": "cut-65",
+      "at": 60.6,
+      "kind": "abstract-field-sculpture"
+    },
+    {
+      "id": "cut-66",
+      "at": 61.2,
+      "kind": "reactive-icon-field"
+    },
+    {
+      "id": "cut-67",
+      "at": 61.8,
+      "kind": "paper-fold-engineering"
+    },
+    {
+      "id": "cut-68",
+      "at": 62.4,
+      "kind": "mechanical-assembly-choreography"
+    },
+    {
+      "id": "cut-69",
+      "at": 63,
+      "kind": "miniature-diorama"
+    },
+    {
+      "id": "cut-70",
+      "at": 63.6,
+      "kind": "semantic-atlas-camera"
+    },
+    {
+      "id": "cut-71",
+      "at": 64.2,
+      "kind": "cinematic-point-cloud"
+    },
+    {
+      "id": "cut-72",
+      "at": 64.8,
+      "kind": "scientific-macro-cinema"
+    },
+    {
+      "id": "cut-73",
+      "at": 65.2,
+      "kind": "field-flow-overlay"
+    },
+    {
+      "id": "cut-74",
+      "at": 65.6,
+      "kind": "figure-ground-inversion"
+    },
+    {
+      "id": "cut-75",
+      "at": 66,
+      "kind": "clay-stop-motion"
+    },
+    {
+      "id": "cut-76",
+      "at": 66.4,
+      "kind": "ink-fluid-type"
+    },
+    {
+      "id": "cut-77",
+      "at": 66.8,
+      "kind": "chalk-drawn-motion"
+    },
+    {
+      "id": "cut-78",
+      "at": 67.2,
+      "kind": "causal-scan-trace"
+    },
+    {
+      "id": "cut-79",
+      "at": 67.6,
+      "kind": "fabric-light-sculpture"
+    },
+    {
+      "id": "cut-80",
+      "at": 68,
+      "kind": "retro-broadcast-design"
+    },
+    {
+      "id": "cut-81",
+      "at": 68.4,
+      "kind": "pixel-world-cinema"
+    },
+    {
+      "id": "cut-82",
+      "at": 68.8,
+      "kind": "spatial-interface-motion"
+    },
+    {
+      "id": "cut-83",
+      "at": 69.2,
+      "kind": "subject-registered-overlays"
+    },
+    {
+      "id": "cut-84",
+      "at": 69.6,
+      "kind": "fiber-macro-worlds"
+    },
+    {
+      "id": "cut-85",
+      "at": 70,
+      "kind": "fabric-light-sculpture"
+    },
+    {
+      "id": "cut-86",
+      "at": 70.4,
+      "kind": "paper-fold-engineering"
+    },
+    {
+      "id": "cut-87",
+      "at": 70.8,
+      "kind": "mechanical-assembly-choreography"
+    },
+    {
+      "id": "cut-88",
+      "at": 71.2,
+      "kind": "miniature-diorama"
+    },
+    {
+      "id": "cut-89",
+      "at": 71.6,
+      "kind": "semantic-atlas-camera"
+    },
+    {
+      "id": "cut-90",
+      "at": 72,
+      "kind": "cinematic-point-cloud"
+    },
+    {
+      "id": "cut-91",
+      "at": 72.4,
+      "kind": "scientific-macro-cinema"
+    },
+    {
+      "id": "cut-92",
+      "at": 72.8,
+      "kind": "field-flow-overlay"
+    },
+    {
+      "id": "cut-93",
+      "at": 73.2,
+      "kind": "figure-ground-inversion"
+    },
+    {
+      "id": "cut-94",
+      "at": 73.6,
+      "kind": "clay-stop-motion"
+    },
+    {
+      "id": "cut-95",
+      "at": 74,
+      "kind": "continuous-terrain-flight"
+    },
+    {
+      "id": "cut-96",
+      "at": 74.4,
+      "kind": "ink-fluid-type"
+    },
+    {
+      "id": "cut-97",
+      "at": 74.6,
+      "kind": "chalk-drawn-motion"
+    },
+    {
+      "id": "cut-98",
+      "at": 74.8,
+      "kind": "causal-scan-trace"
+    },
+    {
+      "id": "cut-99",
+      "at": 75,
+      "kind": "retro-broadcast-design"
+    },
+    {
+      "id": "cut-100",
+      "at": 75.2,
+      "kind": "pixel-world-cinema"
+    },
+    {
+      "id": "cut-101",
+      "at": 75.4,
+      "kind": "spatial-interface-motion"
+    },
+    {
+      "id": "cut-102",
+      "at": 75.6,
+      "kind": "subject-registered-overlays"
+    },
+    {
+      "id": "cut-103",
+      "at": 75.8,
+      "kind": "fiber-macro-worlds"
+    },
+    {
+      "id": "cut-104",
+      "at": 76,
+      "kind": "fabric-light-sculpture"
+    },
+    {
+      "id": "cut-105",
+      "at": 76.2,
+      "kind": "elastic-character-performance"
+    },
+    {
+      "id": "cut-106",
+      "at": 76.4,
+      "kind": "cursor-led-ui-demo"
+    },
+    {
+      "id": "cut-107",
+      "at": 76.6,
+      "kind": "continuous-terrain-flight"
+    },
+    {
+      "id": "cut-108",
+      "at": 76.8,
+      "kind": "archival-schematic"
+    },
+    {
+      "id": "cut-109",
+      "at": 77,
+      "kind": "layered-mask-reveal"
+    },
+    {
+      "id": "cut-110",
+      "at": 77.2,
+      "kind": "synchronized-comparison"
+    },
+    {
+      "id": "cut-111",
+      "at": 77.4,
+      "kind": "painterly-scene-motion"
+    },
+    {
+      "id": "cut-112",
+      "at": 77.6,
+      "kind": "painterly-scene-motion"
+    },
+    {
+      "id": "cut-113",
+      "at": 77.8,
+      "kind": "abstract-field-sculpture"
+    },
+    {
+      "id": "cut-114",
+      "at": 78,
+      "kind": "reactive-icon-field"
+    },
+    {
+      "id": "cut-115",
+      "at": 78.2,
+      "kind": "ink-fluid-type"
+    },
+    {
+      "id": "cut-116",
+      "at": 78.4,
+      "kind": "chalk-drawn-motion"
+    },
+    {
+      "id": "cut-117",
+      "at": 78.6,
+      "kind": "causal-scan-trace"
+    },
+    {
+      "id": "cut-118",
+      "at": 78.8,
+      "kind": "retro-broadcast-design"
+    },
+    {
+      "id": "cut-119",
+      "at": 79,
+      "kind": "pixel-world-cinema"
+    },
+    {
+      "id": "cut-120",
+      "at": 79.2,
+      "kind": "spatial-interface-motion"
+    },
+    {
+      "id": "cut-121",
+      "at": 79.3,
+      "kind": "subject-registered-overlays"
+    },
+    {
+      "id": "cut-122",
+      "at": 79.4,
+      "kind": "fiber-macro-worlds"
+    },
+    {
+      "id": "cut-123",
+      "at": 79.5,
+      "kind": "fabric-light-sculpture"
+    },
+    {
+      "id": "cut-124",
+      "at": 79.6,
+      "kind": "elastic-character-performance"
+    },
+    {
+      "id": "cut-125",
+      "at": 79.7,
+      "kind": "cursor-led-ui-demo"
+    },
+    {
+      "id": "cut-126",
+      "at": 79.8,
+      "kind": "continuous-terrain-flight"
+    },
+    {
+      "id": "cut-127",
+      "at": 79.9,
+      "kind": "chalk-drawn-motion"
+    },
+    {
+      "id": "cut-128",
+      "at": 80,
+      "kind": "archival-schematic"
+    },
+    {
+      "id": "cut-129",
+      "at": 80.1,
+      "kind": "layered-mask-reveal"
+    },
+    {
+      "id": "cut-130",
+      "at": 80.2,
+      "kind": "synchronized-comparison"
+    },
+    {
+      "id": "cut-131",
+      "at": 80.3,
+      "kind": "painterly-scene-motion"
+    },
+    {
+      "id": "cut-132",
+      "at": 80.4,
+      "kind": "abstract-field-sculpture"
+    },
+    {
+      "id": "cut-133",
+      "at": 80.5,
+      "kind": "reactive-icon-field"
+    },
+    {
+      "id": "cut-134",
+      "at": 80.6,
+      "kind": "paper-fold-engineering"
+    },
+    {
+      "id": "cut-135",
+      "at": 80.7,
+      "kind": "mechanical-assembly-choreography"
+    },
+    {
+      "id": "cut-136",
+      "at": 80.8,
+      "kind": "miniature-diorama"
+    },
+    {
+      "id": "cut-137",
+      "at": 80.9,
+      "kind": "semantic-atlas-camera"
+    },
+    {
+      "id": "cut-138",
+      "at": 81,
+      "kind": "cinematic-point-cloud"
+    },
+    {
+      "id": "cut-139",
+      "at": 81.1,
+      "kind": "scientific-macro-cinema"
+    },
+    {
+      "id": "cut-140",
+      "at": 81.2,
+      "kind": "field-flow-overlay"
+    },
+    {
+      "id": "cut-141",
+      "at": 81.3,
+      "kind": "figure-ground-inversion"
+    },
+    {
+      "id": "cut-142",
+      "at": 81.4,
+      "kind": "clay-stop-motion"
+    },
+    {
+      "id": "cut-143",
+      "at": 81.5,
+      "kind": "archival-schematic"
+    },
+    {
+      "id": "cut-144",
+      "at": 81.6,
+      "kind": "soft-type-reveals"
+    }
+  ],
+  "sound_cues": [
+    {
+      "id": "accent-0",
+      "event": "cut-0",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "paper-fold-engineering",
+      "gain": 0.055,
+      "pan": 0
+    },
+    {
+      "id": "accent-1",
+      "event": "cut-1",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "cinematic-point-cloud",
+      "gain": 0.055,
+      "pan": 0.24580915989503027
+    },
+    {
+      "id": "accent-2",
+      "event": "cut-2",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "clay-stop-motion",
+      "gain": 0.055,
+      "pan": -0.3591774884019216
+    },
+    {
+      "id": "accent-3",
+      "event": "cut-3",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "retro-broadcast-design",
+      "gain": 0.055,
+      "pan": 0.2790226577223601
+    },
+    {
+      "id": "accent-4",
+      "event": "cut-4",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "fiber-macro-worlds",
+      "gain": 0.055,
+      "pan": -0.04853171759651838
+    },
+    {
+      "id": "accent-5",
+      "event": "cut-5",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "continuous-terrain-flight",
+      "gain": 0.055,
+      "pan": -0.2081078861101357
+    },
+    {
+      "id": "accent-6",
+      "event": "cut-6",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "painterly-scene-motion",
+      "gain": 0.055,
+      "pan": 0.3526199292872129
+    },
+    {
+      "id": "accent-7",
+      "event": "cut-7",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "mechanical-assembly-choreography",
+      "gain": 0.055,
+      "pan": -0.3071419956108298
+    },
+    {
+      "id": "accent-8",
+      "event": "cut-8",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "scientific-macro-cinema",
+      "gain": 0.055,
+      "pan": 0.0961773840975366
+    },
+    {
+      "id": "accent-9",
+      "event": "cut-9",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "ink-fluid-type",
+      "gain": 0.055,
+      "pan": 0.16660715437069037
+    },
+    {
+      "id": "accent-10",
+      "event": "cut-10",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "pixel-world-cinema",
+      "gain": 0.055,
+      "pan": -0.3396245334316395
+    },
+    {
+      "id": "accent-11",
+      "event": "cut-11",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "fabric-light-sculpture",
+      "gain": 0.055,
+      "pan": 0.3296537944472591
+    },
+    {
+      "id": "accent-12",
+      "event": "cut-12",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "archival-schematic",
+      "gain": 0.055,
+      "pan": -0.14206712517983228
+    },
+    {
+      "id": "accent-13",
+      "event": "cut-13",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "abstract-field-sculpture",
+      "gain": 0.055,
+      "pan": -0.12206464997288613
+    },
+    {
+      "id": "accent-14",
+      "event": "cut-14",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "miniature-diorama",
+      "gain": 0.055,
+      "pan": 0.32042855979294227
+    },
+    {
+      "id": "accent-15",
+      "event": "cut-15",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "fiber-macro-worlds",
+      "gain": 0.055,
+      "pan": -0.3461470528286777
+    },
+    {
+      "id": "accent-16",
+      "event": "cut-16",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "field-flow-overlay",
+      "gain": 0.055,
+      "pan": 0.18536312472290156
+    },
+    {
+      "id": "accent-17",
+      "event": "cut-17",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "chalk-drawn-motion",
+      "gain": 0.055,
+      "pan": 0.07529359232811961
+    },
+    {
+      "id": "accent-18",
+      "event": "cut-18",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "spatial-interface-motion",
+      "gain": 0.055,
+      "pan": -0.2953824722391654
+    },
+    {
+      "id": "accent-19",
+      "event": "cut-19",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "elastic-character-performance",
+      "gain": 0.055,
+      "pan": 0.35632065077868824
+    },
+    {
+      "id": "accent-20",
+      "event": "cut-20",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "layered-mask-reveal",
+      "gain": 0.055,
+      "pan": -0.22527492094781248
+    },
+    {
+      "id": "accent-21",
+      "event": "cut-21",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "reactive-icon-field",
+      "gain": 0.055,
+      "pan": -0.027147887890072046
+    },
+    {
+      "id": "accent-22",
+      "event": "cut-22",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "semantic-atlas-camera",
+      "gain": 0.055,
+      "pan": 0.2649435410754637
+    },
+    {
+      "id": "accent-23",
+      "event": "cut-23",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "figure-ground-inversion",
+      "gain": 0.055,
+      "pan": -0.359988847341577
+    },
+    {
+      "id": "accent-24",
+      "event": "cut-24",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "causal-scan-trace",
+      "gain": 0.06,
+      "pan": 0.2610738380005069
+    },
+    {
+      "id": "accent-25",
+      "event": "cut-25",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "subject-registered-overlays",
+      "gain": 0.06,
+      "pan": -0.02149345974785921
+    },
+    {
+      "id": "accent-26",
+      "event": "cut-26",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "cursor-led-ui-demo",
+      "gain": 0.06,
+      "pan": -0.22966749458921748
+    },
+    {
+      "id": "accent-27",
+      "event": "cut-27",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "synchronized-comparison",
+      "gain": 0.06,
+      "pan": 0.3570846716837529
+    },
+    {
+      "id": "accent-28",
+      "event": "cut-28",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "ink-fluid-type",
+      "gain": 0.06,
+      "pan": -0.2921062894998931
+    },
+    {
+      "id": "accent-29",
+      "event": "cut-29",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "chalk-drawn-motion",
+      "gain": 0.06,
+      "pan": 0.06974239795750924
+    },
+    {
+      "id": "accent-30",
+      "event": "cut-30",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "causal-scan-trace",
+      "gain": 0.06,
+      "pan": 0.19019837303248913
+    },
+    {
+      "id": "accent-31",
+      "event": "cut-31",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "paper-fold-engineering",
+      "gain": 0.06,
+      "pan": -0.34766114579064245
+    },
+    {
+      "id": "accent-32",
+      "event": "cut-32",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "retro-broadcast-design",
+      "gain": 0.06,
+      "pan": 0.3178057111657659
+    },
+    {
+      "id": "accent-33",
+      "event": "cut-33",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "pixel-world-cinema",
+      "gain": 0.06,
+      "pan": -0.11671803839050085
+    },
+    {
+      "id": "accent-34",
+      "event": "cut-34",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "spatial-interface-motion",
+      "gain": 0.06,
+      "pan": -0.1472567702792601
+    },
+    {
+      "id": "accent-35",
+      "event": "cut-35",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "subject-registered-overlays",
+      "gain": 0.06,
+      "pan": 0.3318903164360788
+    },
+    {
+      "id": "accent-36",
+      "event": "cut-36",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "fiber-macro-worlds",
+      "gain": 0.06,
+      "pan": -0.33770290467075365
+    },
+    {
+      "id": "accent-37",
+      "event": "cut-37",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "fabric-light-sculpture",
+      "gain": 0.06,
+      "pan": 0.16156273949345823
+    },
+    {
+      "id": "accent-38",
+      "event": "cut-38",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "elastic-character-performance",
+      "gain": 0.06,
+      "pan": 0.10162667783130166
+    },
+    {
+      "id": "accent-39",
+      "event": "cut-39",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "cursor-led-ui-demo",
+      "gain": 0.06,
+      "pan": -0.3100601140976671
+    },
+    {
+      "id": "accent-40",
+      "event": "cut-40",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "continuous-terrain-flight",
+      "gain": 0.06,
+      "pan": 0.3514346038669518
+    },
+    {
+      "id": "accent-41",
+      "event": "cut-41",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "archival-schematic",
+      "gain": 0.06,
+      "pan": -0.20345776460286577
+    },
+    {
+      "id": "accent-42",
+      "event": "cut-42",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "layered-mask-reveal",
+      "gain": 0.06,
+      "pan": -0.054141171363730436
+    },
+    {
+      "id": "accent-43",
+      "event": "cut-43",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "synchronized-comparison",
+      "gain": 0.06,
+      "pan": 0.282569096165396
+    },
+    {
+      "id": "accent-44",
+      "event": "cut-44",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "painterly-scene-motion",
+      "gain": 0.06,
+      "pan": -0.35875010699232884
+    },
+    {
+      "id": "accent-45",
+      "event": "cut-45",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "abstract-field-sculpture",
+      "gain": 0.06,
+      "pan": 0.24163822974732124
+    },
+    {
+      "id": "accent-46",
+      "event": "cut-46",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "reactive-icon-field",
+      "gain": 0.06,
+      "pan": 0.005667201133196533
+    },
+    {
+      "id": "accent-47",
+      "event": "cut-47",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "ink-fluid-type",
+      "gain": 0.06,
+      "pan": -0.24991917041755216
+    },
+    {
+      "id": "accent-48",
+      "event": "cut-48",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "paper-fold-engineering",
+      "gain": 0.065,
+      "pan": 0.35951585377167955
+    },
+    {
+      "id": "accent-49",
+      "event": "cut-49",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "mechanical-assembly-choreography",
+      "gain": 0.065,
+      "pan": -0.27540706825283284
+    },
+    {
+      "id": "accent-50",
+      "event": "cut-50",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "miniature-diorama",
+      "gain": 0.065,
+      "pan": 0.04291023606741226
+    },
+    {
+      "id": "accent-51",
+      "event": "cut-51",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "semantic-atlas-camera",
+      "gain": 0.065,
+      "pan": 0.21270643161256952
+    },
+    {
+      "id": "accent-52",
+      "event": "cut-52",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "cinematic-point-cloud",
+      "gain": 0.065,
+      "pan": -0.35371786384728515
+    },
+    {
+      "id": "accent-53",
+      "event": "cut-53",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "scientific-macro-cinema",
+      "gain": 0.065,
+      "pan": 0.30414775719721626
+    },
+    {
+      "id": "accent-54",
+      "event": "cut-54",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "field-flow-overlay",
+      "gain": 0.065,
+      "pan": -0.0907042544327029
+    },
+    {
+      "id": "accent-55",
+      "event": "cut-55",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "figure-ground-inversion",
+      "gain": 0.065,
+      "pan": -0.17161027849454857
+    },
+    {
+      "id": "accent-56",
+      "event": "cut-56",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "clay-stop-motion",
+      "gain": 0.065,
+      "pan": 0.34146199202047167
+    },
+    {
+      "id": "accent-57",
+      "event": "cut-57",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "elastic-character-performance",
+      "gain": 0.065,
+      "pan": -0.3273355733646892
+    },
+    {
+      "id": "accent-58",
+      "event": "cut-58",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "cursor-led-ui-demo",
+      "gain": 0.065,
+      "pan": 0.13684227115645287
+    },
+    {
+      "id": "accent-59",
+      "event": "cut-59",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "continuous-terrain-flight",
+      "gain": 0.065,
+      "pan": 0.12738100990505105
+    },
+    {
+      "id": "accent-60",
+      "event": "cut-60",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "archival-schematic",
+      "gain": 0.065,
+      "pan": -0.32297199564408485
+    },
+    {
+      "id": "accent-61",
+      "event": "cut-61",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "layered-mask-reveal",
+      "gain": 0.065,
+      "pan": 0.3445471731990129
+    },
+    {
+      "id": "accent-62",
+      "event": "cut-62",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "synchronized-comparison",
+      "gain": 0.065,
+      "pan": -0.18048193731126255
+    },
+    {
+      "id": "accent-63",
+      "event": "cut-63",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "mechanical-assembly-choreography",
+      "gain": 0.065,
+      "pan": -0.08082612646073561
+    },
+    {
+      "id": "accent-64",
+      "event": "cut-64",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "painterly-scene-motion",
+      "gain": 0.065,
+      "pan": 0.298585449449794
+    },
+    {
+      "id": "accent-65",
+      "event": "cut-65",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "abstract-field-sculpture",
+      "gain": 0.065,
+      "pan": -0.355468321852469
+    },
+    {
+      "id": "accent-66",
+      "event": "cut-66",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "reactive-icon-field",
+      "gain": 0.065,
+      "pan": 0.22082651674356749
+    },
+    {
+      "id": "accent-67",
+      "event": "cut-67",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "paper-fold-engineering",
+      "gain": 0.065,
+      "pan": 0.032795587889385996
+    },
+    {
+      "id": "accent-68",
+      "event": "cut-68",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "mechanical-assembly-choreography",
+      "gain": 0.065,
+      "pan": -0.2687475823938572
+    },
+    {
+      "id": "accent-69",
+      "event": "cut-69",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "miniature-diorama",
+      "gain": 0.065,
+      "pan": 0.3598996302202096
+    },
+    {
+      "id": "accent-70",
+      "event": "cut-70",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "semantic-atlas-camera",
+      "gain": 0.065,
+      "pan": -0.25713943220916863
+    },
+    {
+      "id": "accent-71",
+      "event": "cut-71",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "cinematic-point-cloud",
+      "gain": 0.065,
+      "pan": 0.015833704816713864
+    },
+    {
+      "id": "accent-72",
+      "event": "cut-72",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "scientific-macro-cinema",
+      "gain": 0.07,
+      "pan": 0.23400314904301184
+    },
+    {
+      "id": "accent-73",
+      "event": "cut-73",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "field-flow-overlay",
+      "gain": 0.07,
+      "pan": -0.35776019521805963
+    },
+    {
+      "id": "accent-74",
+      "event": "cut-74",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "figure-ground-inversion",
+      "gain": 0.07,
+      "pan": 0.288757713178224
+    },
+    {
+      "id": "accent-75",
+      "event": "cut-75",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "clay-stop-motion",
+      "gain": 0.07,
+      "pan": -0.06417391911814416
+    },
+    {
+      "id": "accent-76",
+      "event": "cut-76",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "ink-fluid-type",
+      "gain": 0.07,
+      "pan": -0.19498648390585668
+    },
+    {
+      "id": "accent-77",
+      "event": "cut-77",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "chalk-drawn-motion",
+      "gain": 0.07,
+      "pan": 0.3490890768426827
+    },
+    {
+      "id": "accent-78",
+      "event": "cut-78",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "causal-scan-trace",
+      "gain": 0.07,
+      "pan": -0.3151040997910399
+    },
+    {
+      "id": "accent-79",
+      "event": "cut-79",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "fabric-light-sculpture",
+      "gain": 0.07,
+      "pan": 0.11134250022476555
+    },
+    {
+      "id": "accent-80",
+      "event": "cut-80",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "retro-broadcast-design",
+      "gain": 0.07,
+      "pan": 0.15240992028934278
+    },
+    {
+      "id": "accent-81",
+      "event": "cut-81",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "pixel-world-cinema",
+      "gain": 0.07,
+      "pan": -0.3340445850471614
+    },
+    {
+      "id": "accent-82",
+      "event": "cut-82",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "spatial-interface-motion",
+      "gain": 0.07,
+      "pan": 0.335697581980863
+    },
+    {
+      "id": "accent-83",
+      "event": "cut-83",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "subject-registered-overlays",
+      "gain": 0.07,
+      "pan": -0.15647828403539837
+    },
+    {
+      "id": "accent-84",
+      "event": "cut-84",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "fiber-macro-worlds",
+      "gain": 0.07,
+      "pan": -0.10705078511910425
+    },
+    {
+      "id": "accent-85",
+      "event": "cut-85",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "fabric-light-sculpture",
+      "gain": 0.07,
+      "pan": 0.3129013894516291
+    },
+    {
+      "id": "accent-86",
+      "event": "cut-86",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "paper-fold-engineering",
+      "gain": 0.07,
+      "pan": -0.35016218134927435
+    },
+    {
+      "id": "accent-87",
+      "event": "cut-87",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "mechanical-assembly-choreography",
+      "gain": 0.07,
+      "pan": 0.1987572195443857
+    },
+    {
+      "id": "accent-88",
+      "event": "cut-88",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "miniature-diorama",
+      "gain": 0.07,
+      "pan": 0.05973720716121256
+    },
+    {
+      "id": "accent-89",
+      "event": "cut-89",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "semantic-atlas-camera",
+      "gain": 0.07,
+      "pan": -0.28604550465741424
+    },
+    {
+      "id": "accent-90",
+      "event": "cut-90",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "cinematic-point-cloud",
+      "gain": 0.07,
+      "pan": 0.3582338154621243
+    },
+    {
+      "id": "accent-91",
+      "event": "cut-91",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "scientific-macro-cinema",
+      "gain": 0.07,
+      "pan": -0.23740741366861498
+    },
+    {
+      "id": "accent-92",
+      "event": "cut-92",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "field-flow-overlay",
+      "gain": 0.07,
+      "pan": -0.011332997746850176
+    },
+    {
+      "id": "accent-93",
+      "event": "cut-93",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "figure-ground-inversion",
+      "gain": 0.07,
+      "pan": 0.25396724271859183
+    },
+    {
+      "id": "accent-94",
+      "event": "cut-94",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "clay-stop-motion",
+      "gain": 0.07,
+      "pan": -0.3597651192434923
+    },
+    {
+      "id": "accent-95",
+      "event": "cut-95",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "continuous-terrain-flight",
+      "gain": 0.07,
+      "pan": 0.2717232238192585
+    },
+    {
+      "id": "accent-96",
+      "event": "cut-96",
+      "offset": 0,
+      "duration": 0.19999999999998863,
+      "voice": "ink-fluid-type",
+      "gain": 0.07500000000000001,
+      "pan": -0.03727811996513082
+    },
+    {
+      "id": "accent-97",
+      "event": "cut-97",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "chalk-drawn-motion",
+      "gain": 0.07500000000000001,
+      "pan": -0.2172522614387644
+    },
+    {
+      "id": "accent-98",
+      "event": "cut-98",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "causal-scan-trace",
+      "gain": 0.07500000000000001,
+      "pan": 0.3547281354427362
+    },
+    {
+      "id": "accent-99",
+      "event": "cut-99",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "retro-broadcast-design",
+      "gain": 0.07500000000000001,
+      "pan": -0.3010781409279634
+    },
+    {
+      "id": "accent-100",
+      "event": "cut-100",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "pixel-world-cinema",
+      "gain": 0.07500000000000001,
+      "pan": 0.0852086452590276
+    },
+    {
+      "id": "accent-101",
+      "event": "cut-101",
+      "offset": 0,
+      "duration": 0.19999999999998863,
+      "voice": "spatial-interface-motion",
+      "gain": 0.07500000000000001,
+      "pan": 0.1765708719257052
+    },
+    {
+      "id": "accent-102",
+      "event": "cut-102",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "subject-registered-overlays",
+      "gain": 0.07500000000000001,
+      "pan": -0.34321482505434775
+    },
+    {
+      "id": "accent-103",
+      "event": "cut-103",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "fiber-macro-worlds",
+      "gain": 0.07500000000000001,
+      "pan": 0.32493622772008546
+    },
+    {
+      "id": "accent-104",
+      "event": "cut-104",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "fabric-light-sculpture",
+      "gain": 0.07500000000000001,
+      "pan": -0.1315835031004445
+    },
+    {
+      "id": "accent-105",
+      "event": "cut-105",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "elastic-character-performance",
+      "gain": 0.07500000000000001,
+      "pan": -0.1326658006174973
+    },
+    {
+      "id": "accent-106",
+      "event": "cut-106",
+      "offset": 0,
+      "duration": 0.19999999999998863,
+      "voice": "cursor-led-ui-demo",
+      "gain": 0.07500000000000001,
+      "pan": 0.3254353883718196
+    },
+    {
+      "id": "accent-107",
+      "event": "cut-107",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "continuous-terrain-flight",
+      "gain": 0.07500000000000001,
+      "pan": -0.34286190340463657
+    },
+    {
+      "id": "accent-108",
+      "event": "cut-108",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "archival-schematic",
+      "gain": 0.07500000000000001,
+      "pan": 0.1755560205169624
+    },
+    {
+      "id": "accent-109",
+      "event": "cut-109",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "layered-mask-reveal",
+      "gain": 0.07500000000000001,
+      "pan": 0.08633862921076553
+    },
+    {
+      "id": "accent-110",
+      "event": "cut-110",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "synchronized-comparison",
+      "gain": 0.07500000000000001,
+      "pan": -0.30171442732827575
+    },
+    {
+      "id": "accent-111",
+      "event": "cut-111",
+      "offset": 0,
+      "duration": 0.19999999999998863,
+      "voice": "painterly-scene-motion",
+      "gain": 0.07500000000000001,
+      "pan": 0.3545278961403454
+    },
+    {
+      "id": "accent-112",
+      "event": "cut-112",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "painterly-scene-motion",
+      "gain": 0.07500000000000001,
+      "pan": -0.21632338443790589
+    },
+    {
+      "id": "accent-113",
+      "event": "cut-113",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "abstract-field-sculpture",
+      "gain": 0.07500000000000001,
+      "pan": -0.03843516005927533
+    },
+    {
+      "id": "accent-114",
+      "event": "cut-114",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "reactive-icon-field",
+      "gain": 0.07500000000000001,
+      "pan": 0.27248501918865387
+    },
+    {
+      "id": "accent-115",
+      "event": "cut-115",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "ink-fluid-type",
+      "gain": 0.07500000000000001,
+      "pan": -0.3597212180884235
+    },
+    {
+      "id": "accent-116",
+      "event": "cut-116",
+      "offset": 0,
+      "duration": 0.19999999999998863,
+      "voice": "chalk-drawn-motion",
+      "gain": 0.07500000000000001,
+      "pan": 0.2531412987770925
+    },
+    {
+      "id": "accent-117",
+      "event": "cut-117",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "causal-scan-trace",
+      "gain": 0.07500000000000001,
+      "pan": -0.01017002577076674
+    },
+    {
+      "id": "accent-118",
+      "event": "cut-118",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "retro-broadcast-design",
+      "gain": 0.07500000000000001,
+      "pan": -0.23828080979087882
+    },
+    {
+      "id": "accent-119",
+      "event": "cut-119",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "pixel-world-cinema",
+      "gain": 0.07500000000000001,
+      "pan": 0.35834705396457295
+    },
+    {
+      "id": "accent-120",
+      "event": "cut-120",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "spatial-interface-motion",
+      "gain": 0.08,
+      "pan": -0.28533757316191916
+    },
+    {
+      "id": "accent-121",
+      "event": "cut-121",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "subject-registered-overlays",
+      "gain": 0.08,
+      "pan": 0.058589535862926014
+    },
+    {
+      "id": "accent-122",
+      "event": "cut-122",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "fiber-macro-worlds",
+      "gain": 0.08,
+      "pan": 0.19972627069104873
+    },
+    {
+      "id": "accent-123",
+      "event": "cut-123",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "fabric-light-sculpture",
+      "gain": 0.08,
+      "pan": -0.3504304920963378
+    },
+    {
+      "id": "accent-124",
+      "event": "cut-124",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "elastic-character-performance",
+      "gain": 0.08,
+      "pan": 0.31232439521725275
+    },
+    {
+      "id": "accent-125",
+      "event": "cut-125",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "cursor-led-ui-demo",
+      "gain": 0.08,
+      "pan": -0.10593936771151294
+    },
+    {
+      "id": "accent-126",
+      "event": "cut-126",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "continuous-terrain-flight",
+      "gain": 0.08,
+      "pan": -0.1575252980893748
+    },
+    {
+      "id": "accent-127",
+      "event": "cut-127",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "chalk-drawn-motion",
+      "gain": 0.08,
+      "pan": 0.3361160663816167
+    },
+    {
+      "id": "accent-128",
+      "event": "cut-128",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "archival-schematic",
+      "gain": 0.08,
+      "pan": -0.3336090623471334
+    },
+    {
+      "id": "accent-129",
+      "event": "cut-129",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "layered-mask-reveal",
+      "gain": 0.08,
+      "pan": 0.15135504809243952
+    },
+    {
+      "id": "accent-130",
+      "event": "cut-130",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "synchronized-comparison",
+      "gain": 0.08,
+      "pan": 0.11244836168809791
+    },
+    {
+      "id": "accent-131",
+      "event": "cut-131",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "painterly-scene-motion",
+      "gain": 0.08,
+      "pan": -0.31566511751087173
+    },
+    {
+      "id": "accent-132",
+      "event": "cut-132",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "abstract-field-sculpture",
+      "gain": 0.08,
+      "pan": 0.34880297708248775
+    },
+    {
+      "id": "accent-133",
+      "event": "cut-133",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "reactive-icon-field",
+      "gain": 0.08,
+      "pan": -0.19400741588495257
+    },
+    {
+      "id": "accent-134",
+      "event": "cut-134",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "paper-fold-engineering",
+      "gain": 0.08,
+      "pan": -0.06531843810655727
+    },
+    {
+      "id": "accent-135",
+      "event": "cut-135",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "mechanical-assembly-choreography",
+      "gain": 0.08,
+      "pan": 0.28945102162960834
+    },
+    {
+      "id": "accent-136",
+      "event": "cut-136",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "miniature-diorama",
+      "gain": 0.08,
+      "pan": -0.357628741765394
+    },
+    {
+      "id": "accent-137",
+      "event": "cut-137",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "semantic-atlas-camera",
+      "gain": 0.08,
+      "pan": 0.23311776019481947
+    },
+    {
+      "id": "accent-138",
+      "event": "cut-138",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "cinematic-point-cloud",
+      "gain": 0.08,
+      "pan": 0.01699598566951969
+    },
+    {
+      "id": "accent-139",
+      "event": "cut-139",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "scientific-macro-cinema",
+      "gain": 0.08,
+      "pan": -0.2579523735521753
+    },
+    {
+      "id": "accent-140",
+      "event": "cut-140",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "field-flow-overlay",
+      "gain": 0.08,
+      "pan": 0.3599252230411473
+    },
+    {
+      "id": "accent-141",
+      "event": "cut-141",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "figure-ground-inversion",
+      "gain": 0.08,
+      "pan": -0.2679720373999031
+    },
+    {
+      "id": "accent-142",
+      "event": "cut-142",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "clay-stop-motion",
+      "gain": 0.08,
+      "pan": 0.031636765113988594
+    },
+    {
+      "id": "accent-143",
+      "event": "cut-143",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "archival-schematic",
+      "gain": 0.08,
+      "pan": 0.22174424898200898
+    },
+    {
+      "id": "accent-144",
+      "event": "cut-144",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "resolve",
+      "gain": 0.12,
+      "pan": -0.35565049369490864
+    }
+  ],
+  "text": [
+    {
+      "id": "repository-address",
+      "text": "github.com/LIghtJUNction/motion-skills",
+      "enter": 81.8,
+      "readable_from": 82.19999999999999,
+      "readable_until": 86,
+      "exit": 86,
+      "min_hold": 3.6,
+      "bounds": {
+        "x": 180,
+        "y": 966,
+        "width": 1560,
+        "height": 84
+      }
+    }
+  ],
+  "creative": {
+    "concept": "The collection demonstrates the breadth of its entire visual vocabulary by constructing the same abstract loop in 144 materially different ways.",
+    "invariant": "One organic annular loop, shared outer and inner contours, center, scale and three stable crest landmarks.",
+    "evidence": "All pictures and sound are authored illustrations. No real interface capture, physical measurement, recorded footage or reference audio is presented.",
+    "look_count": 144,
+    "construction_families": 27,
+    "selected_skills": [
+      "abstract-field-sculpture",
+      "archival-schematic",
+      "causal-scan-trace",
+      "chalk-drawn-motion",
+      "cinematic-point-cloud",
+      "clay-stop-motion",
+      "continuous-terrain-flight",
+      "cursor-led-ui-demo",
+      "elastic-character-performance",
+      "fable-promo",
+      "fabric-light-sculpture",
+      "fiber-macro-worlds",
+      "field-flow-overlay",
+      "figure-ground-inversion",
+      "ink-fluid-type",
+      "layered-mask-reveal",
+      "mechanical-assembly-choreography",
+      "miniature-diorama",
+      "painterly-scene-motion",
+      "palette-led-montage",
+      "paper-fold-engineering",
+      "pixel-world-cinema",
+      "reactive-icon-field",
+      "retro-broadcast-design",
+      "scientific-macro-cinema",
+      "semantic-atlas-camera",
+      "soft-type-reveals",
+      "spatial-interface-motion",
+      "subject-registered-overlays",
+      "synchronized-comparison"
+    ],
+    "phases": [
+      {
+        "index": 0,
+        "looks": 24,
+        "frames_per_look": 36,
+        "seconds_per_look": 1.2,
+        "start": 0,
+        "end": 28.8
+      },
+      {
+        "index": 1,
+        "looks": 24,
+        "frames_per_look": 27,
+        "seconds_per_look": 0.9,
+        "start": 28.8,
+        "end": 50.4
+      },
+      {
+        "index": 2,
+        "looks": 24,
+        "frames_per_look": 18,
+        "seconds_per_look": 0.6,
+        "start": 50.4,
+        "end": 64.8
+      },
+      {
+        "index": 3,
+        "looks": 24,
+        "frames_per_look": 12,
+        "seconds_per_look": 0.4,
+        "start": 64.8,
+        "end": 74.4
+      },
+      {
+        "index": 4,
+        "looks": 24,
+        "frames_per_look": 6,
+        "seconds_per_look": 0.2,
+        "start": 74.4,
+        "end": 79.2
+      },
+      {
+        "index": 5,
+        "looks": 24,
+        "frames_per_look": 3,
+        "seconds_per_look": 0.1,
+        "start": 79.2,
+        "end": 81.6
+      }
+    ],
+    "copy_policy": "The repository address appears in one continuous final interval; no other words, numbers, labels or title cards enter the picture."
+  }
+}

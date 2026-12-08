@@ -10,15 +10,16 @@ from pathlib import Path
 import re
 import subprocess
 import tempfile
+import time
 
 ROOT = Path(__file__).resolve().parent.parent
 REPOSITORY = "LIghtJUNction/motion-skills"
-RELEASE = "showreel-2026-12-08-v1"
+RELEASE = "showreel-2026-12-08-v2"
 MEDIA = {"motion-skills-film.mp4": "video/mp4", "motion-skills-film.gif": "image/gif"}
 GIF_BUDGET = 20 * 1024 * 1024
 VIDEO_BUDGET = 512 * 1024 * 1024
 SOURCE_PATHS = ["studio/showreel", "tools/render-showreel.mjs", "tools/showreel-score.mjs",
-                "tools/publish-showreel.py", ".github/workflows/showreel-release.yml"]
+                "tools/publish-showreel.py", "tools/plan-showreel.mjs", "tools/check-showreel.mjs", ".github/workflows/showreel-release.yml"]
 
 
 def run(*args, **kwargs):
@@ -83,10 +84,10 @@ def inspect_video(file):
         raise ValueError("Encoded streams lack valid rate, duration or audio coverage metadata.") from error
     if (video.get("width"), video.get("height"), video.get("codec_name"), video.get("pix_fmt")) != (1920, 1080, "h264", "yuv420p"):
         raise ValueError("The published film must be 1920×1080 H.264 with yuv420p pixels.")
-    if abs(fps - 30) > 0.001 or abs(duration - 72) > 1 / 30 + 0.002:
-        raise ValueError("The published film must be 72 seconds at 30 fps.")
-    if video.get("nb_frames") and int(video["nb_frames"]) != 2160:
-        raise ValueError("The film does not contain its planned 2160 frames.")
+    if abs(fps - 30) > 0.001 or abs(duration - 86) > 1 / 30 + 0.002:
+        raise ValueError("The published film must be 86 seconds at 30 fps.")
+    if video.get("nb_frames") and int(video["nb_frames"]) != 2580:
+        raise ValueError("The film does not contain its planned 2580 frames.")
     if not audio_coverage:
         raise ValueError("An AAC soundtrack must cover the full video interval.")
     return {"width": 1920, "height": 1080, "fps": fps, "duration": duration,
@@ -181,32 +182,46 @@ def main():
             raise
         notes = folder / "release-notes.md"
         notes.write_text(
-            "# Motion Skills — 72-second film\n\n"
-            "An original Fable-style film about manually invoking the director and composing motion techniques.\n\n"
-            "- Full film: 72 seconds, 1920×1080, 30 fps, H.264 with AAC audio.\n"
+            "# One Form, Every Motion — 86-second film\n\n"
+            "One abstract loop, 144 distinct visual constructions, all 30 visual skills, and six progressively faster edit stages. The sole on-screen text is one final repository address.\n\n"
+            "- Full film: 86 seconds, 1920×1080, 30 fps, H.264 with AAC audio.\n"
             "- README preview: a looping GIF excerpt.\n"
             "- `manifest.json` records the source commit, asset sizes and SHA-256 values.\n\n"
             f"[Editable source](https://github.com/{REPOSITORY}/tree/{source}/studio/showreel) · "
             f"[Film guide](https://github.com/{REPOSITORY}/blob/{source}/docs/showreel.md)\n"
         )
-        gh("release", "create", RELEASE, "--repo", REPOSITORY, "--target", source, "--draft", "--latest=false",
-           "--title", "Motion Skills — 72-second film", "--notes-file", str(notes))
-        release = delivery.release_info(REPOSITORY, RELEASE)
+        request = folder / "release-request.json"
+        request.write_text(json.dumps({"tag_name": RELEASE, "target_commitish": source,
+                                      "name": "One Form, Every Motion — 144 looks",
+                                      "body": notes.read_text(), "draft": True, "make_latest": "false"}))
+        # Keep the creation receipt's exact ID; new draft tags can lag in by-tag lookup.
+        release = json.loads(gh("api", "--method", "POST", f"repos/{REPOSITORY}/releases",
+                                "--input", str(request)))
     if source_tag is None and (not release.get("draft") or release.get("target_commitish") != source):
         raise ValueError("The draft must explicitly target the recorded source commit.")
     receipts = []
     for info in infos:
         reused = any(asset["name"] == info["name"] for asset in release["assets"])
         if not reused:
-            gh("release", "upload", RELEASE, str(folder / info["name"]), "--repo", REPOSITORY)
-            release = delivery.release_info(REPOSITORY, RELEASE)
+            endpoint = f"https://uploads.github.com/repos/{REPOSITORY}/releases/{release['id']}/assets?name={info['name']}"
+            gh("api", "--method", "POST", endpoint,
+               "-H", "Content-Type: " + MEDIA.get(info["name"], "application/json"),
+               "--input", str(folder / info["name"]))
+            release = json.loads(gh("api", f"repos/{REPOSITORY}/releases/{release['id']}"))
         asset = matching_asset(release, info, MEDIA.get(info["name"], "application/json"))
         receipts.append({**info, "id": asset["id"], "reused": reused})
         print(("Reused " if reused else "Uploaded ") + info["name"], flush=True)
     if release.get("draft"):
-        gh("release", "edit", RELEASE, "--repo", REPOSITORY, "--draft=false", "--latest=false")
-    published = delivery.release_info(REPOSITORY, RELEASE)
-    if published.get("draft") or tag_commit(RELEASE) != source:
+        gh("api", "--method", "PATCH", f"repos/{REPOSITORY}/releases/{release['id']}", "-F", "draft=false", "-f", "make_latest=false")
+    published = json.loads(gh("api", f"repos/{REPOSITORY}/releases/{release['id']}"))
+    published_tag = None
+    for attempt in range(5):
+        published_tag = tag_commit(RELEASE)
+        if published_tag is not None:
+            break
+        if attempt < 4:
+            time.sleep(2)
+    if published.get("draft") or published_tag != source:
         raise RuntimeError("The published Release is not bound to the recorded source commit.")
     for receipt in receipts:
         asset = matching_asset(published, receipt, MEDIA.get(receipt["name"], "application/json"))

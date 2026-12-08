@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 /**
- * OPEN FRAME — an original, deterministic electro-acoustic score.
+ * ONE FORM, EVERY MOTION — an original accelerating score.
  * No recordings, reference music, sample packs, or network access are used.
  *
- * Musical phrases have their own 100 BPM meter. Object sounds are scheduled
- * exclusively by the compiled production plan's event-linked sound cues.
+ * Pitched pulses and material accents follow the same progressively tightening
+ * cut-event clock as the visual edit.
  *
  * node tools/showreel-score.mjs --plan studio/showreel/plan.json \
  *   --output dist/showreel/score.wav
@@ -12,13 +12,10 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { compilePlan } from '../skills/motion-skills/scripts/production-plan.mjs';
+import { validatePlan } from '../skills/motion-skills/scripts/production-plan.mjs';
 
 const RATE = 48_000;
 const TAU = Math.PI * 2;
-const BPM = 100;
-const BEAT = 60 / BPM;
-const BAR = BEAT * 4;
 const clamp = (value, low = 0, high = 1) => Math.max(low, Math.min(high, value));
 const smooth = value => { const x = clamp(value); return x * x * (3 - 2 * x); };
 const hz = note => 440 * 2 ** ((note - 69) / 12);
@@ -146,88 +143,30 @@ const CHORDS = [
   { name: 'E7sus–E7', bass: 40, keys: [56, 59, 62, 64], melody: [74, 71, 68, 76, 72] },
 ];
 
-function chordFor(bar) {
-  // Two-bar harmonic motion first, then a tighter second material passage.
-  if (bar >= 27) return CHORDS[0];
-  if (bar === 26) return CHORDS[2];
-  if (bar >= 13 && bar < 19) return CHORDS[(bar - 13) % CHORDS.length];
-  return CHORDS[Math.floor(bar / 2) % CHORDS.length];
-}
-
-function arrangement(bar) {
-  if (bar < 2) return { name: 'invitation', groove: 0, keys: 0.072, melody: 0.1, halo: 0.024 };
-  if (bar < 5) return { name: 'intent', groove: 0.43, keys: 0.065, melody: 0.11, halo: 0.019 };
-  if (bar < 11) return { name: 'material-discovery', groove: 0.78, keys: 0.073, melody: 0.12, halo: 0.021 };
-  if (bar < 13) return { name: 'breath', groove: 0, keys: 0.058, melody: 0.081, halo: 0.024 };
-  if (bar < 19) return { name: 'second-flight', groove: 1, keys: 0.075, melody: 0.125, halo: 0.017 };
-  if (bar < 23) return { name: 'selection', groove: 0.38, keys: 0.055, melody: 0.087, halo: 0.018 };
-  if (bar < 26) return { name: 'revision', groove: 0.7, keys: 0.064, melody: 0.107, halo: 0.019 };
-  if (bar < 27) return { name: 'arrival', groove: 0.35, keys: 0.07, melody: 0.085, halo: 0.025 };
-  return { name: 'open-ending', groove: 0, keys: 0.035, melody: 0.048, halo: 0.023 };
-}
-
-function writeMusic(bus) {
-  const bars = Math.ceil(bus.duration / BAR), notes = [];
-  for (let bar = 0; bar < bars; bar++) {
-    const at = bar * BAR, chord = chordFor(bar), part = arrangement(bar);
-    notes.push({ bar, at, harmony: chord.name, section: part.name });
-    const ending = bar >= 27;
-    if (bar % 2 === 0 || bar === 13 || bar === 27) {
-      halo(bus, at, Math.min(5.4, bus.duration - at), chord.keys.map(note => note - 12), part.halo, 10001 + bar);
-    }
-    // Voicings arrive as a human-scale roll, not a repeated metronomic pad.
-    if (!ending || bar === 27) {
-      const pattern = bar % 2 === 0 ? [0, 0.028, 0.049, 0.08] : [0.02, 0, 0.06, 0.04];
-      chord.keys.forEach((note, i) => {
-        keys(bus, at + pattern[i], note, part.keys * (i === 3 ? 0.8 : 1), (i - 1.5) * 0.16, ending ? 3.1 : 1.7, 0.25, 11000 + bar * 7 + i);
-      });
-    }
-    if (bar === 0 || bar === 11 || bar === 27) bass(bus, at + 0.06, chord.bass - 12, 0.11, 1.6);
-
-    if (part.groove > 0) {
-      kick(bus, at, 0.25 * part.groove);
-      const kickBeats = bar % 4 === 3 ? [1.75, 3.25] : bar % 2 ? [2.5] : [1.5, 3.5];
-      if (bar >= 5) for (const beat of kickBeats) kick(bus, at + beat * BEAT, 0.14 * part.groove);
-      wood(bus, at + BEAT, 0.14 * part.groove, -0.13, 12000 + bar);
-      wood(bus, at + BEAT * 3, 0.16 * part.groove, 0.12, 13000 + bar);
-      if (part.groove > 0.75 && bar % 3 === 2) wood(bus, at + BEAT * 2.75, 0.045, 0.28, 14000 + bar, true);
-      bass(bus, at + 0.014, chord.bass - 12, 0.18 * part.groove, 0.82);
-      bass(bus, at + BEAT * (bar % 2 ? 2.5 : 2.25), chord.bass - 5, 0.13 * part.groove, 0.62);
-      if (bar >= 13 && bar < 19) bass(bus, at + BEAT * 3.5, chord.bass - 12, 0.09, 0.28);
-      if (bar >= 4) for (let beat = 0; beat < 8; beat++) {
-        // The offbeats lean by 14 ms; the semantic cues retain exact timing.
-        const swing = beat % 2 ? 0.014 : 0;
-        const level = (beat % 2 ? 0.085 : 0.035) * part.groove;
-        shaker(bus, at + beat * BEAT / 2 + swing, level, beat % 2 ? 0.44 : -0.42, 15000 + bar * 9 + beat);
-      }
-    }
-
-    // A small written theme has space, responses, inversions, and a late return.
-    const phrase = [
-      [[0.5, 0], [1.75, 1], [3, 2]],
-      [[0.25, 3], [1.5, 1], [2.75, 0]],
-      [[0.75, 2], [2, 4], [3.5, 1]],
-      [[0.5, 3], [1.25, 2], [3, 0]],
-    ][bar % 4];
-    if (bar < 27) {
-      phrase.forEach(([beat, degree], index) => {
-        if ((bar < 2 || (bar >= 11 && bar < 13)) && index === 1) return;
-        const note = chord.melody[degree];
-        const pan = Math.sin((bar * 3 + index) * 1.7) * 0.43;
-        keys(bus, at + BEAT * beat, note, part.melody * (index === 0 ? 1 : 0.78), pan, 1.25, 0.6, 16000 + bar * 4 + index);
-      });
-      if (bar >= 13 && bar < 19) {
-        [0.75, 2.25, 3.75].forEach((beat, i) => {
-          keys(bus, at + beat * BEAT, chord.keys[(bar + i) % 4] + 12, 0.047, i % 2 ? -0.55 : 0.55, 0.65, 0.8, 18000 + bar * 4 + i);
-        });
-      }
-      if (bar >= 23 && bar < 26) {
-        keys(bus, at + BEAT * 3.5, chord.melody[(bar + 2) % 5], 0.065, bar % 2 ? -0.52 : 0.52, 0.8, 0.55, 19000 + bar);
-      }
-    } else if (bar === 27 || bar === 28) {
-      keys(bus, at + (bar === 27 ? 0.4 : 0.1), bar === 27 ? 76 : 71, part.melody, bar === 27 ? -0.22 : 0.2, 2.9, 0.22, 20000 + bar);
+function writeMusic(bus, plan) {
+  const shots=plan.shots.filter(s=>s.look), notes=[];
+  for (let i=0;i<shots.length;i++) {
+    const shot=shots[i], at=shot.start, length=shot.end-shot.start, phase=shot.phase;
+    const chord=CHORDS[Math.floor(i/8)%CHORDS.length];
+    const gain=.7+phase*.10;
+    const note=chord.keys[(i*3+Math.floor(i/8))%4]+(i%7===0?12:0);
+    // The same event clock tightens the pitched pulse with every edit stage.
+    keys(bus,at+.006,note,.075*gain,Math.sin(i*1.8)*.48,Math.min(1.2,length*1.4),.55+phase*.06,24000+i);
+    if(i%4===0){kick(bus,at,.23);bass(bus,at+.008,chord.bass-12,.18,Math.min(1.0,length*2));}
+    if(i%4===2)wood(bus,at,.075+phase*.008,.1,25000+i,true);
+    if(phase>0)shaker(bus,at+Math.min(.04,length*.2),.028+phase*.005,i%2?.35:-.35,26000+i,Math.min(.09,length*.65));
+    if(phase<3&&i%2===1)keys(bus,at+length*.5,note+12,.035,-.25,Math.min(.75,length),.35,27000+i);
+    if(i%8===0){
+      const end=shots[Math.min(shots.length-1,i+7)].end;
+      halo(bus,at,Math.min(end-at+.5,bus.duration-at),chord.keys.map(n=>n-12),.024,28000+i);
+      chord.keys.forEach((n,j)=>keys(bus,at+j*.012,n,.035,(j-1.5)*.16,Math.min(2,end-at),.2,29000+i*4+j));
+      notes.push({at,end,phase,harmony:chord.name,first_look:shot.id});
     }
   }
+  const resolve=plan.shots.at(-1).start;
+  halo(bus,resolve,bus.duration-resolve,[48,55,60,64],.035,31000);
+  [60,64,67,71].forEach((n,i)=>keys(bus,resolve+i*.065,n,.075-i*.01,(i-1.5)*.22,3.6,.18,32000+i));
+  bass(bus,resolve,33,.12,1.7);
   return notes;
 }
 
@@ -322,7 +261,7 @@ function master(bus) {
     const t = i / RATE;
     const fade = smooth(t / 0.018) * smooth((bus.duration - t) / 1.05);
     // The last musical phrase recedes while the ending copy holds.
-    const ending = 1 - 0.48 * smooth((t - 27 * BAR) / (3 * BAR));
+    const ending = 1 - 0.45 * smooth((t - (bus.duration - 4.4)) / 4.4);
     const rawL = bus.left[i] * fade * ending, rawR = bus.right[i] * fade * ending;
     dcL = rawL - previousL + 0.9988 * dcL;
     dcR = rawR - previousR + 0.9988 * dcR;
@@ -374,20 +313,23 @@ function wav(bus) {
 
 export async function renderScore({ planPath, outputPath, reportPath }) {
   const raw = JSON.parse(await readFile(resolve(planPath), 'utf8'));
-  const plan = compilePlan(raw);
+  const validation=validatePlan(raw);
+  if(!validation.valid)throw new Error(validation.errors.join('\n'));
+  const eventTimes=new Map(raw.events.map(e=>[e.id,e.at]));
+  const plan={...raw,sound_cues:raw.sound_cues.map(c=>({...c,at:eventTimes.get(c.event)+(c.offset??0)}))};
   if (plan.video.audio === 'forbidden') throw new Error('The production plan forbids an audio track.');
   const bus = makeBus(plan.video.duration);
-  const harmony = writeMusic(bus);
+  const harmony = writeMusic(bus, plan);
   const events = new Map(plan.events.map(event => [event.id, event]));
   const cues = plan.sound_cues.map(cue => addObjectCue(bus, cue, events.get(cue.event)));
   room(bus);
   const measurements = master(bus);
   const report = {
-    title: 'Open Frame — original score',
+    title: 'One Form, Every Motion — original score',
     origin: 'Synthesized from original oscillators and deterministic noise; no external samples or recordings.',
     plan: resolve(planPath), duration: plan.video.duration, sample_rate: RATE,
-    channels: 2, format: 'PCM 16-bit', tempo_bpm: BPM, meter: '4/4',
-    event_timing: 'Object cue onsets are resolved from production-plan event IDs; musical meter is independently composed.',
+    channels: 2, format: 'PCM 16-bit', edit_pulse_seconds: raw.creative.phases.map(p=>p.seconds_per_look),
+    event_timing: 'Pitched pulses, percussion and object accents follow the same accelerating cut-event clock.',
     measurements, cues, harmony,
     review: { objective_audio_check: 'complete', listening: 'not performed by this script', encoded_av_alignment: 'not performed by this script' },
   };
@@ -396,12 +338,12 @@ export async function renderScore({ planPath, outputPath, reportPath }) {
   const destination = reportPath ? resolve(reportPath) : resolve(outputPath).replace(/\.wav$/i, '') + '.json';
   await mkdir(dirname(destination), { recursive: true });
   await writeFile(destination, JSON.stringify(report, null, 2) + '\n');
-  return { output: resolve(outputPath), report: destination, duration: report.duration, sample_rate: RATE, channels: 2, tempo_bpm: BPM, cues: cues.length, ...measurements };
+  return { output: resolve(outputPath), report: destination, duration: report.duration, sample_rate: RATE, channels: 2, edit_pulse_seconds: report.edit_pulse_seconds, cues: cues.length, ...measurements };
 }
 
 async function main(argv) {
   if (argv.includes('--help') || argv.includes('-h')) {
-    process.stdout.write('Usage: node tools/showreel-score.mjs --plan PLAN.json --output SCORE.wav [--report REPORT.json]\nOriginal 100 BPM stereo score; object cues follow the production plan.\n');
+    process.stdout.write('Usage: node tools/showreel-score.mjs --plan PLAN.json --output SCORE.wav [--report REPORT.json]\nOriginal accelerating stereo score; all pulses follow the edit plan.\n');
     return;
   }
   const options = {};

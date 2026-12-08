@@ -1,805 +1,4356 @@
 {
   "schema_version": 1,
-  "title": "Open Frame — Motion Skills",
+  "title": "One Form, Every Motion",
+  "release": "showreel-2026-12-08-v2",
   "video": {
     "width": 1920,
     "height": 1080,
     "fps": 30,
-    "duration": 72,
+    "duration": 86,
     "audio": "required",
     "codec": "h264",
     "pixel_format": "yuv420p"
   },
   "shots": [
     {
-      "id": "open",
+      "id": "accordion-paper",
+      "look": "accordion-paper",
+      "style": "construction",
+      "phase": 0,
       "start": 0,
-      "end": 4.2,
-      "style": "assembly",
-      "purpose": "The editable frame opens from six fitted components.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
-      "primary": "mechanical-assembly-choreography",
-      "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "invoke",
-      "start": 4.2,
-      "end": 9.6,
-      "style": "invocation",
-      "purpose": "Show the actual manual entry point and a short film brief.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
-      "primary": "soft-type-reveals",
-      "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "interfaces",
-      "start": 9.6,
-      "end": 12,
-      "style": "assembly",
-      "purpose": "Expose the authored bracket interfaces before changing materials.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
-      "primary": "mechanical-assembly-choreography",
-      "supports": [
-        "archival-schematic"
-      ],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "fold",
-      "start": 12,
-      "end": 15.6,
-      "style": "paper",
-      "purpose": "Build the same frame using attached folds.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
+      "end": 1.2,
+      "frames": 36,
+      "purpose": "A connected radial concertina with alternating raised creases.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
       "primary": "paper-fold-engineering",
       "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
     },
     {
-      "id": "press",
-      "start": 15.6,
-      "end": 18.6,
-      "style": "clay",
-      "purpose": "Re-form the frame with deliberate held replacement poses.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
-      "primary": "clay-stop-motion",
-      "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "deposit",
-      "start": 18.6,
-      "end": 21,
-      "style": "ink",
-      "purpose": "Deposit ink on the same authored contour.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
-      "primary": "ink-fluid-type",
-      "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "weave",
-      "start": 21,
-      "end": 23.4,
-      "style": "fiber",
-      "purpose": "Grow connected loops along the frame beams.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
-      "primary": "fiber-macro-worlds",
-      "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "grid",
-      "start": 23.4,
-      "end": 24.6,
-      "style": "pixel",
-      "purpose": "Resolve the continuous frame on a declared discrete grid.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
-      "primary": "pixel-world-cinema",
-      "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "drawing",
-      "start": 24.6,
-      "end": 26.4,
-      "style": "schematic",
-      "purpose": "Expose the assembly joints as attached engineering linework.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
-      "primary": "archival-schematic",
-      "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "space-to-think",
-      "start": 26.4,
-      "end": 31.2,
-      "style": "sculpture",
-      "purpose": "Give the eye a quiet dimensional view of the editable boundary.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
-      "primary": "abstract-field-sculpture",
-      "supports": [
-        "soft-type-reveals"
-      ],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "layer-ownership",
-      "start": 31.2,
-      "end": 33.6,
-      "style": "spatial",
-      "purpose": "Separate geometry, material and timing layers without changing their alignment.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
-      "primary": "spatial-interface-motion",
-      "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "transmit",
-      "start": 33.6,
-      "end": 35.4,
-      "style": "fabric",
-      "purpose": "A fixed-boundary membrane changes its transmitted light.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
-      "primary": "fabric-light-sculpture",
-      "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "negative",
-      "start": 35.4,
-      "end": 36.6,
-      "style": "inversion",
-      "purpose": "Carry the frame through complementary figure and ground.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
-      "primary": "figure-ground-inversion",
-      "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "samples",
-      "start": 36.6,
-      "end": 38.4,
-      "style": "points",
-      "purpose": "Hold sample identities while the same surface becomes a point representation.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
+      "id": "digital-survey-net",
+      "look": "digital-survey-net",
+      "style": "construction",
+      "phase": 0,
+      "start": 1.2,
+      "end": 2.4,
+      "frames": 36,
+      "purpose": "A sparse connected sample net retains its rest geometry while a scan lights nodes in order.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
       "primary": "cinematic-point-cloud",
       "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
     },
     {
-      "id": "pigment",
-      "start": 38.4,
-      "end": 39.6,
-      "style": "paint",
-      "purpose": "Bind pigment strokes to the same surface.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
-      "primary": "painterly-scene-motion",
-      "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "open-window",
-      "start": 39.6,
-      "end": 41.4,
-      "style": "masks",
-      "purpose": "Use the negative space as a registered view into layered material.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
-      "primary": "layered-mask-reveal",
-      "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "grid-return",
-      "start": 41.4,
-      "end": 42.6,
-      "style": "pixel",
-      "purpose": "Return to the discrete interpretation with the same contour.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
-      "primary": "pixel-world-cinema",
-      "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "fiber-return",
-      "start": 42.6,
-      "end": 44.4,
-      "style": "fiber",
-      "purpose": "Show the loop construction at a stable completed state.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
-      "primary": "fiber-macro-worlds",
-      "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "all-fit",
-      "start": 44.4,
-      "end": 46.2,
-      "style": "assembly",
-      "purpose": "Resolve modular components before explaining their real skill owners.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Preserve frame landmarks across materials.",
-      "primary": "mechanical-assembly-choreography",
-      "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "choose",
-      "start": 46.2,
-      "end": 52.8,
-      "style": "routing",
-      "purpose": "Show the real director and selected technique IDs grouped by their actual ownership.",
-      "focal_subject": "motion-skills-authoring",
-      "camera_reason": "Expose declared method relationships while keeping copy in screen coordinates.",
-      "primary": "semantic-atlas-camera",
-      "supports": [
-        "soft-type-reveals"
-      ],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "compose",
-      "start": 52.8,
-      "end": 55.2,
-      "style": "composition",
-      "purpose": "Show one shared timeline controlling the actual scene layers.",
-      "focal_subject": "motion-skills-authoring",
-      "camera_reason": "Expose declared method relationships while keeping copy in screen coordinates.",
-      "primary": "spatial-interface-motion",
-      "supports": [
-        "causal-scan-trace"
-      ],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "edit",
-      "start": 55.2,
-      "end": 61.2,
-      "style": "comparison",
-      "purpose": "Show two authored depth settings evaluated at the same presentation time.",
-      "focal_subject": "motion-skills-authoring",
-      "camera_reason": "Expose declared method relationships while keeping copy in screen coordinates.",
-      "primary": "synchronized-comparison",
-      "supports": [
-        "soft-type-reveals"
-      ],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
-    },
-    {
-      "id": "clay-reprise",
-      "start": 61.2,
-      "end": 62.4,
-      "style": "clay",
-      "purpose": "Recall the tactile interpretation at its registered pose.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Expose declared method relationships while keeping copy in screen coordinates.",
+      "id": "glazed-clay",
+      "look": "glazed-clay",
+      "style": "construction",
+      "phase": 0,
+      "start": 2.4,
+      "end": 3.6,
+      "frames": 36,
+      "purpose": "A pinched ceramic form has a pooled glaze, dry edge and individually placed inlays.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
       "primary": "clay-stop-motion",
       "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
     },
     {
-      "id": "ink-reprise",
-      "start": 62.4,
-      "end": 63.6,
-      "style": "ink",
-      "purpose": "Recall the graphic interpretation at its registered pose.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Expose declared method relationships while keeping copy in screen coordinates.",
+      "id": "digital-airbrush-studio",
+      "look": "digital-airbrush-studio",
+      "style": "construction",
+      "phase": 0,
+      "start": 3.6,
+      "end": 4.8,
+      "frames": 36,
+      "purpose": "A clean airbrushed shell sits over an animated pastel studio burst with bounded sparkle.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "retro-broadcast-design",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "patchwork-stitches",
+      "look": "patchwork-stitches",
+      "style": "construction",
+      "phase": 0,
+      "start": 4.8,
+      "end": 6,
+      "frames": 36,
+      "purpose": "Unequal textile panels are joined by visible over-edge hand stitches.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "fiber-macro-worlds",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-tidal-atoll",
+      "look": "world-tidal-atoll",
+      "style": "construction",
+      "phase": 0,
+      "start": 6,
+      "end": 7.2,
+      "frames": 36,
+      "purpose": "An annular island has persistent shore terraces, reef shelves and moving shallow-water currents.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "continuous-terrain-flight",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "oil-pigment",
+      "look": "oil-pigment",
+      "style": "construction",
+      "phase": 0,
+      "start": 7.2,
+      "end": 8.4,
+      "frames": 36,
+      "purpose": "Grouped light and curved, surface-bound brushwork describe a dimensional form.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "painterly-scene-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "clear-housing",
+      "look": "clear-housing",
+      "style": "construction",
+      "phase": 0,
+      "start": 8.4,
+      "end": 9.6,
+      "frames": 36,
+      "purpose": "Transparent shell modules reveal internal cables and fitted connector sockets.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "mechanical-assembly-choreography",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-mineral-growth",
+      "look": "world-mineral-growth",
+      "style": "construction",
+      "phase": 0,
+      "start": 9.6,
+      "end": 10.8,
+      "frames": 36,
+      "purpose": "A specimen-like ring is built from faceted crystals with stable growth axes and moving highlights.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "scientific-macro-cinema",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "risograph-ink",
+      "look": "risograph-ink",
+      "style": "construction",
+      "phase": 0,
+      "start": 10.8,
+      "end": 12,
+      "frames": 36,
+      "purpose": "Two registered coarse halftone plates expose separate ink coverage.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
       "primary": "ink-fluid-type",
       "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
     },
     {
-      "id": "paper-reprise",
-      "start": 63.6,
-      "end": 64.8,
-      "style": "paper",
-      "purpose": "Recall the structural interpretation at its registered pose.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Expose declared method relationships while keeping copy in screen coordinates.",
+      "id": "digital-voxel-foundry",
+      "look": "digital-voxel-foundry",
+      "style": "construction",
+      "phase": 0,
+      "start": 12,
+      "end": 13.2,
+      "frames": 36,
+      "purpose": "Integer-grid blocks have independently shaded top and side faces and stepped depth motion.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "pixel-world-cinema",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "quilted-nylon",
+      "look": "quilted-nylon",
+      "style": "construction",
+      "phase": 0,
+      "start": 13.2,
+      "end": 14.4,
+      "frames": 36,
+      "purpose": "Inflated textile pockets share a sewn diamond grid and a restrained pressure wave.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "fabric-light-sculpture",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-cam-linkage",
+      "look": "world-cam-linkage",
+      "style": "construction",
+      "phase": 0,
+      "start": 14.4,
+      "end": 15.6,
+      "frames": 36,
+      "purpose": "Hinged rods follow persistent pivots around the loop while paired followers traverse constrained radial slots.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "archival-schematic",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-isoline-fan",
+      "look": "digital-isoline-fan",
+      "style": "construction",
+      "phase": 0,
+      "start": 15.6,
+      "end": 16.8,
+      "frames": 36,
+      "purpose": "Nested field level sets create a continuous striated sculpture without implying transport.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "abstract-field-sculpture",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "model-gallery",
+      "look": "model-gallery",
+      "style": "construction",
+      "phase": 0,
+      "start": 16.8,
+      "end": 18,
+      "frames": 36,
+      "purpose": "A white architectural model exposes columns, roofs and shadowed passages.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "miniature-diorama",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "woven-ceramic-cutaway",
+      "look": "woven-ceramic-cutaway",
+      "style": "construction",
+      "phase": 0,
+      "start": 18,
+      "end": 19.2,
+      "frames": 36,
+      "purpose": "A woven skin opens onto sculpted ceramic cells.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "fiber-macro-worlds",
+      "supports": [
+        "clay-stop-motion",
+        "layered-mask-reveal"
+      ],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-tangent-streams",
+      "look": "digital-tangent-streams",
+      "style": "construction",
+      "phase": 0,
+      "start": 19.2,
+      "end": 20.4,
+      "frames": 36,
+      "purpose": "Persistent analytic tracers advect along a bounded ring domain with visible tangent direction.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "field-flow-overlay",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "scratchboard",
+      "look": "scratchboard",
+      "style": "construction",
+      "phase": 0,
+      "start": 20.4,
+      "end": 21.6,
+      "frames": 36,
+      "purpose": "Scratched parallel cuts reveal ivory under a dark coated surface.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "chalk-drawn-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-prism-cross-sections",
+      "look": "digital-prism-cross-sections",
+      "style": "construction",
+      "phase": 0,
+      "start": 21.6,
+      "end": 22.8,
+      "frames": 36,
+      "purpose": "Translucent radial sections turn through a bounded local orientation in a common group.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "spatial-interface-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "inflated-cushions",
+      "look": "inflated-cushions",
+      "style": "construction",
+      "phase": 0,
+      "start": 22.8,
+      "end": 24,
+      "frames": 36,
+      "purpose": "Joined inflated sections exchange a bounded compression wave.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "elastic-character-performance",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-deep-cutaway",
+      "look": "digital-deep-cutaway",
+      "style": "construction",
+      "phase": 0,
+      "start": 24,
+      "end": 25.2,
+      "frames": 36,
+      "purpose": "Nested apertures expose depth-separated interiors with one moving outer gate.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "layered-mask-reveal",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-domino-acknowledgement",
+      "look": "digital-domino-acknowledgement",
+      "style": "construction",
+      "phase": 0,
+      "start": 25.2,
+      "end": 26.4,
+      "frames": 36,
+      "purpose": "A local origin triggers a bounded directed sequence of hinged modules around the loop.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "reactive-icon-field",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-inspection-lens",
+      "look": "world-inspection-lens",
+      "style": "construction",
+      "phase": 0,
+      "start": 26.4,
+      "end": 27.6,
+      "frames": 36,
+      "purpose": "A registered inspection aperture reveals a detailed view of the exact same underlying contour map.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "semantic-atlas-camera",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-tidal-complement",
+      "look": "digital-tidal-complement",
+      "style": "construction",
+      "phase": 0,
+      "start": 27.6,
+      "end": 28.8,
+      "frames": 36,
+      "purpose": "A small number of continuous curved regions pass through a fixed two-tone silhouette.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "figure-ground-inversion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-polar-printer",
+      "look": "world-polar-printer",
+      "style": "construction",
+      "phase": 1,
+      "start": 28.8,
+      "end": 29.7,
+      "frames": 27,
+      "purpose": "One angular process state drives the nozzle, extruded ribs and accumulated output around the invariant.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "causal-scan-trace",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-seam-inspection",
+      "look": "world-seam-inspection",
+      "style": "construction",
+      "phase": 1,
+      "start": 29.7,
+      "end": 30.6,
+      "frames": 27,
+      "purpose": "Tracked seam markers and a local magnifier remain attached to their source path.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "subject-registered-overlays",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-bezier-workbench",
+      "look": "world-bezier-workbench",
+      "style": "construction",
+      "phase": 1,
+      "start": 30.6,
+      "end": 31.5,
+      "frames": 27,
+      "purpose": "An explicitly illustrative vector editor uses a cursor to select a real loop control region and expose its handles.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "cursor-led-ui-demo",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-sample-surface",
+      "look": "world-sample-surface",
+      "style": "construction",
+      "phase": 1,
+      "start": 31.5,
+      "end": 32.4,
+      "frames": 27,
+      "purpose": "Stable surface samples and their filled surface share the same time and geometric coordinates.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "synchronized-comparison",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "gilded-lacquer",
+      "look": "gilded-lacquer",
+      "style": "construction",
+      "phase": 1,
+      "start": 32.4,
+      "end": 33.3,
+      "frames": 27,
+      "purpose": "A black lacquer field catches moving light on irregular gold ink islands.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "ink-fluid-type",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "charcoal-rubbing",
+      "look": "charcoal-rubbing",
+      "style": "construction",
+      "phase": 1,
+      "start": 33.3,
+      "end": 34.2,
+      "frames": 27,
+      "purpose": "Crossed charcoal strokes and soft dust establish a shaded relief.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "chalk-drawn-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-spectral-rake",
+      "look": "world-spectral-rake",
+      "style": "construction",
+      "phase": 1,
+      "start": 34.2,
+      "end": 35.1,
+      "frames": 27,
+      "purpose": "A horizontal probe derives chord endpoints from the loop and passes its local shape into a trace rake.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "causal-scan-trace",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "paper-light-laminate",
+      "look": "paper-light-laminate",
+      "style": "construction",
+      "phase": 1,
+      "start": 35.1,
+      "end": 36,
+      "frames": 27,
+      "purpose": "Folded paper is laminated with luminous spatial layers.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "paper-fold-engineering",
+      "supports": [
+        "spatial-interface-motion",
+        "layered-mask-reveal"
+      ],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-phosphor-signal",
+      "look": "digital-phosphor-signal",
+      "style": "construction",
+      "phase": 1,
+      "start": 36,
+      "end": 36.9,
+      "frames": 27,
+      "purpose": "A clean loop is sampled into three-channel phosphor columns with restrained scan structure.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "retro-broadcast-design",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-four-tone-dither",
+      "look": "digital-four-tone-dither",
+      "style": "construction",
+      "phase": 1,
+      "start": 36.9,
+      "end": 37.8,
+      "frames": 27,
+      "purpose": "A fixed logical raster builds the loop from a deliberate four-color Bayer pattern.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "pixel-world-cinema",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-acetate-laminae",
+      "look": "digital-acetate-laminae",
+      "style": "construction",
+      "phase": 1,
+      "start": 37.8,
+      "end": 38.7,
+      "frames": 27,
+      "purpose": "Transparent contour planes separate in depth around a registered front face.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "spatial-interface-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-xray-aperture",
+      "look": "world-xray-aperture",
+      "style": "construction",
+      "phase": 1,
+      "start": 38.7,
+      "end": 39.6,
+      "frames": 27,
+      "purpose": "A moving registered aperture exposes the same illustrative rib structure beneath the outer shell.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "subject-registered-overlays",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "macrame-knots",
+      "look": "macrame-knots",
+      "style": "construction",
+      "phase": 1,
+      "start": 39.6,
+      "end": 40.5,
+      "frames": 27,
+      "purpose": "Open linked knots and tensioned warp cords build the band without a solid fill.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "fiber-macro-worlds",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "satin-ribbons",
+      "look": "satin-ribbons",
+      "style": "construction",
+      "phase": 1,
+      "start": 40.5,
+      "end": 41.4,
+      "frames": 27,
+      "purpose": "Separate woven ribbons overlap with coherent front/back shading.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "fabric-light-sculpture",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "rubber-linkage",
+      "look": "rubber-linkage",
+      "style": "construction",
+      "phase": 1,
+      "start": 41.4,
+      "end": 42.3,
+      "frames": 27,
+      "purpose": "Soft articulated links flex at fixed neighboring attachments.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "elastic-character-performance",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-paint-deposit",
+      "look": "world-paint-deposit",
+      "style": "construction",
+      "phase": 1,
+      "start": 42.3,
+      "end": 43.2,
+      "frames": 27,
+      "purpose": "A cursor-led brush deposits paint only along the path already travelled by the pointer.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "cursor-led-ui-demo",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-alpine-cirque",
+      "look": "world-alpine-cirque",
+      "style": "construction",
+      "phase": 1,
+      "start": 43.2,
+      "end": 44.1,
+      "frames": 27,
+      "purpose": "Faceted alpine ridges and snow caps occupy fixed radial sectors while a low cloud layer moves in front.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "continuous-terrain-flight",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-radial-truss",
+      "look": "world-radial-truss",
+      "style": "construction",
+      "phase": 1,
+      "start": 44.1,
+      "end": 45,
+      "frames": 27,
+      "purpose": "A continuous annular truss is drawn from paired rails, radial joints and diagonal load paths.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "archival-schematic",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-mosaic-mattes",
+      "look": "digital-mosaic-mattes",
+      "style": "construction",
+      "phase": 1,
+      "start": 45,
+      "end": 45.9,
+      "frames": 27,
+      "purpose": "Staggered geometric coverage opens cells onto a shared continuous underlayer.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "layered-mask-reveal",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-weave-shell",
+      "look": "world-weave-shell",
+      "style": "construction",
+      "phase": 1,
+      "start": 45.9,
+      "end": 46.8,
+      "frames": 27,
+      "purpose": "An identical sweep crosses woven strands and a continuous shell under a shared clock.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "synchronized-comparison",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "woodcut-print",
+      "look": "woodcut-print",
+      "style": "construction",
+      "phase": 1,
+      "start": 46.8,
+      "end": 47.7,
+      "frames": 27,
+      "purpose": "Cut black-and-cream planes and sweeping gouge marks share one print block.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "painterly-scene-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-prismatic-gel",
+      "look": "digital-prismatic-gel",
+      "style": "construction",
+      "phase": 1,
+      "start": 47.7,
+      "end": 48.6,
+      "frames": 27,
+      "purpose": "An opaque authored optical treatment combines transmitted-looking bands and a continuous specular shell.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "abstract-field-sculpture",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-pinfield-response",
+      "look": "digital-pinfield-response",
+      "style": "construction",
+      "phase": 1,
+      "start": 48.6,
+      "end": 49.5,
+      "frames": 27,
+      "purpose": "A stable pin population responds after distance-based delay from one visible trigger.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "reactive-icon-field",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "ink-circuit-inlay",
+      "look": "ink-circuit-inlay",
+      "style": "construction",
+      "phase": 1,
+      "start": 49.5,
+      "end": 50.4,
+      "frames": 27,
+      "purpose": "Fluid ink surrounds a carved pixel circuit inlay.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "ink-fluid-type",
+      "supports": [
+        "pixel-world-cinema",
+        "layered-mask-reveal"
+      ],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "cut-paper-strata",
+      "look": "cut-paper-strata",
+      "style": "construction",
+      "phase": 2,
+      "start": 50.4,
+      "end": 51,
+      "frames": 18,
+      "purpose": "Six separately cut cardstock layers expose a deep stepped aperture.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
       "primary": "paper-fold-engineering",
       "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
     },
     {
-      "id": "resolve",
-      "start": 64.8,
-      "end": 66,
-      "style": "resolution",
-      "purpose": "Resolve the open frame into the film signature.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Expose declared method relationships while keeping copy in screen coordinates.",
-      "primary": "fable-promo",
+      "id": "machined-panels",
+      "look": "machined-panels",
+      "style": "construction",
+      "phase": 2,
+      "start": 51,
+      "end": 51.6,
+      "frames": 18,
+      "purpose": "Separately machined segments seat on stable radial interfaces with visible fasteners.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "mechanical-assembly-choreography",
       "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
     },
     {
-      "id": "end",
+      "id": "coral-garden",
+      "look": "coral-garden",
+      "style": "construction",
+      "phase": 2,
+      "start": 51.6,
+      "end": 52.2,
+      "frames": 18,
+      "purpose": "A submerged miniature combines branching coral, anemones and local fish paths.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "miniature-diorama",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-nested-blocks",
+      "look": "world-nested-blocks",
+      "style": "construction",
+      "phase": 2,
+      "start": 52.2,
+      "end": 52.8,
+      "frames": 18,
+      "purpose": "Nested districts use the same parent coordinates and a focus window to reveal local construction.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "semantic-atlas-camera",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-combed-streaks",
+      "look": "digital-combed-streaks",
+      "style": "construction",
+      "phase": 2,
+      "start": 52.8,
+      "end": 53.4,
+      "frames": 18,
+      "purpose": "Persistent elongated splats follow the local tangent, with bounded coherent orientation travel.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "cinematic-point-cloud",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-open-cell-foam",
+      "look": "world-open-cell-foam",
+      "style": "construction",
+      "phase": 2,
+      "start": 53.4,
+      "end": 54,
+      "frames": 18,
+      "purpose": "A porous material contains fixed voids and load-bearing struts; a contact wave bends only their surfaces.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "scientific-macro-cinema",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-scalar-terraces",
+      "look": "digital-scalar-terraces",
+      "style": "construction",
+      "phase": 2,
+      "start": 54,
+      "end": 54.6,
+      "frames": 18,
+      "purpose": "A fixed-range analytic scalar is shown as stepped color terraces on a registered surface.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "field-flow-overlay",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-diagonal-complement",
+      "look": "digital-diagonal-complement",
+      "style": "construction",
+      "phase": 2,
+      "start": 54.6,
+      "end": 55.2,
+      "frames": 18,
+      "purpose": "One moving diagonal field region and the loop mask share coordinates with complementary polarity.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "figure-ground-inversion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "hand-rolled-clay",
+      "look": "hand-rolled-clay",
+      "style": "construction",
+      "phase": 2,
+      "start": 55.2,
+      "end": 55.8,
+      "frames": 18,
+      "purpose": "A hand-rolled clay coil carries persistent thumbprints and held compression poses.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "clay-stop-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "squash-foam",
+      "look": "squash-foam",
+      "style": "construction",
+      "phase": 2,
+      "start": 55.8,
+      "end": 56.4,
+      "frames": 18,
+      "purpose": "A foam body accepts a local press and restores its indented surface.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "elastic-character-performance",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-segment-select",
+      "look": "world-segment-select",
+      "style": "construction",
+      "phase": 2,
+      "start": 56.4,
+      "end": 57,
+      "frames": 18,
+      "purpose": "A deliberate pointer arrival activates one persistent annular plate and its attached selection contour.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "cursor-led-ui-demo",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-dune-basin",
+      "look": "world-dune-basin",
+      "style": "construction",
+      "phase": 2,
+      "start": 57,
+      "end": 57.6,
+      "frames": 18,
+      "purpose": "Sand ridges share one coherent radial terrain field; near ripples drift in parallax against stable crests.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "continuous-terrain-flight",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-engraved-section",
+      "look": "world-engraved-section",
+      "style": "construction",
+      "phase": 2,
+      "start": 57.6,
+      "end": 58.2,
+      "frames": 18,
+      "purpose": "A copperplate section uses material-bound diagonal hatching, a cut edge and moving construction dividers.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "archival-schematic",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-radial-shutters",
+      "look": "digital-radial-shutters",
+      "style": "construction",
+      "phase": 2,
+      "start": 58.2,
+      "end": 58.8,
+      "frames": 18,
+      "purpose": "Independent opaque radial shutters reveal an attached engraved underlayer through the loop aperture.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "layered-mask-reveal",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-porous-dense",
+      "look": "world-porous-dense",
+      "style": "construction",
+      "phase": 2,
+      "start": 58.8,
+      "end": 59.4,
+      "frames": 18,
+      "purpose": "Aligned halves compare a perforated lattice and a dense plate with equal framing and synchronized highlights.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "synchronized-comparison",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "botanical-machine",
+      "look": "botanical-machine",
+      "style": "construction",
+      "phase": 2,
+      "start": 59.4,
+      "end": 60,
+      "frames": 18,
+      "purpose": "A mechanical frame encloses a miniature growing landscape.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "mechanical-assembly-choreography",
+      "supports": [
+        "miniature-diorama",
+        "layered-mask-reveal"
+      ],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "cubist-gouache",
+      "look": "cubist-gouache",
+      "style": "construction",
+      "phase": 2,
+      "start": 60,
+      "end": 60.6,
+      "frames": 18,
+      "purpose": "Large pigment facets and directional dry-brush accents construct the loop.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "painterly-scene-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-cellular-foam",
+      "look": "digital-cellular-foam",
+      "style": "construction",
+      "phase": 2,
+      "start": 60.6,
+      "end": 61.2,
+      "frames": 18,
+      "purpose": "Coherent dimensional cells overlap within the fixed loop boundary as a density construction.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "abstract-field-sculpture",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-flip-tile-wave",
+      "look": "digital-flip-tile-wave",
+      "style": "construction",
+      "phase": 2,
+      "start": 61.2,
+      "end": 61.8,
+      "frames": 18,
+      "purpose": "A coherent event crosses a tile field, changing orientation as well as fill while retaining position.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "reactive-icon-field",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "origami-facets",
+      "look": "origami-facets",
+      "style": "construction",
+      "phase": 2,
+      "start": 61.8,
+      "end": 62.4,
+      "frames": 18,
+      "purpose": "Hinged triangular faces share radial edges and fold into a faceted loop.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "paper-fold-engineering",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "meshed-gears",
+      "look": "meshed-gears",
+      "style": "construction",
+      "phase": 2,
+      "start": 62.4,
+      "end": 63,
+      "frames": 18,
+      "purpose": "A closed chain of neighboring gears transfers rotation through alternating teeth.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "mechanical-assembly-choreography",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "moss-terrarium",
+      "look": "moss-terrarium",
+      "style": "construction",
+      "phase": 2,
+      "start": 63,
+      "end": 63.6,
+      "frames": 18,
+      "purpose": "A bounded moss model contains trees, boulders and a traversable small path.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "miniature-diorama",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-orbital-relations",
+      "look": "world-orbital-relations",
+      "style": "construction",
+      "phase": 2,
+      "start": 63.6,
+      "end": 64.2,
+      "frames": 18,
+      "purpose": "A network of structured radial communities links ring landmarks without arbitrary cards or text.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "semantic-atlas-camera",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-velvet-density",
+      "look": "digital-velvet-density",
+      "style": "construction",
+      "phase": 2,
+      "start": 64.2,
+      "end": 64.8,
+      "frames": 18,
+      "purpose": "Layered translucent elliptical splats accumulate into a soft density volume.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "cinematic-point-cloud",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-lamellar-opal",
+      "look": "world-lamellar-opal",
+      "style": "construction",
+      "phase": 3,
+      "start": 64.8,
+      "end": 65.2,
+      "frames": 12,
+      "purpose": "Nested iridescent lamellae create a layered macro surface rather than a smooth colour filter.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "scientific-macro-cinema",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-wavefront-basin",
+      "look": "digital-wavefront-basin",
+      "style": "construction",
+      "phase": 3,
+      "start": 65.2,
+      "end": 65.6,
+      "frames": 12,
+      "purpose": "Coherent scalar wavefront contours move through a clipped ring domain.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "field-flow-overlay",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-ribbon-complement",
+      "look": "digital-ribbon-complement",
+      "style": "construction",
+      "phase": 3,
+      "start": 65.6,
+      "end": 66,
+      "frames": 12,
+      "purpose": "Broad parallel field ribbons move behind and through a complementary subject mask.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "figure-ground-inversion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "clay-pebble-relief",
+      "look": "clay-pebble-relief",
+      "style": "construction",
+      "phase": 3,
       "start": 66,
+      "end": 66.4,
+      "frames": 12,
+      "purpose": "Separate soft pebbles settle into an interlocking sculpted relief.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "clay-stop-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "sumi-brush",
+      "look": "sumi-brush",
+      "style": "construction",
+      "phase": 3,
+      "start": 66.4,
+      "end": 66.8,
+      "frames": 12,
+      "purpose": "A broad ordered brush deposits ink with a dry core and pooled edge.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "ink-fluid-type",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "pavement-chalk",
+      "look": "pavement-chalk",
+      "style": "construction",
+      "phase": 3,
+      "start": 66.8,
+      "end": 67.2,
+      "frames": 12,
+      "purpose": "Chunky chalk tiles build a tessellated pavement drawing with uneven seams.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "chalk-drawn-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-echo-reconstruction",
+      "look": "world-echo-reconstruction",
+      "style": "construction",
+      "phase": 3,
+      "start": 67.2,
+      "end": 67.6,
+      "frames": 12,
+      "purpose": "A radial interrogation point and its returned arc share one domain angle and accumulated history.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "causal-scan-trace",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "cloth-crystal-sections",
+      "look": "cloth-crystal-sections",
+      "style": "construction",
+      "phase": 3,
+      "start": 67.6,
+      "end": 68,
+      "frames": 12,
+      "purpose": "Transmitted cloth light exposes crystalline cross-sections.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "fabric-light-sculpture",
+      "supports": [
+        "scientific-macro-cinema",
+        "layered-mask-reveal"
+      ],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-halftone-cutout",
+      "look": "digital-halftone-cutout",
+      "style": "construction",
+      "phase": 3,
+      "start": 68,
+      "end": 68.4,
+      "frames": 12,
+      "purpose": "Hard-edged cutout registration, halftone coverage and a moving accent ray create a graphic collage.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "retro-broadcast-design",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-isometric-cubes",
+      "look": "digital-isometric-cubes",
+      "style": "construction",
+      "phase": 3,
+      "start": 68.4,
+      "end": 68.8,
+      "frames": 12,
+      "purpose": "A discrete population of raised isometric cells preserves the screen-space loop silhouette.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "pixel-world-cinema",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-hinged-glass",
+      "look": "digital-hinged-glass",
+      "style": "construction",
+      "phase": 3,
+      "start": 68.8,
+      "end": 69.2,
+      "frames": 12,
+      "purpose": "Radial interface sectors hinge locally while their attachment edges stay registered.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "spatial-interface-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-feature-inspection",
+      "look": "world-feature-inspection",
+      "style": "construction",
+      "phase": 3,
+      "start": 69.2,
+      "end": 69.6,
+      "frames": 12,
+      "purpose": "Attached locator corners and an inspection inset follow one explicitly identified surface feature.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "subject-registered-overlays",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "cable-knit",
+      "look": "cable-knit",
+      "style": "construction",
+      "phase": 3,
+      "start": 69.6,
+      "end": 70,
+      "frames": 12,
+      "purpose": "V-shaped yarn loops connect in five continuous knitted courses.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "fiber-macro-worlds",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "velvet-ruffles",
+      "look": "velvet-ruffles",
+      "style": "construction",
+      "phase": 3,
+      "start": 70,
+      "end": 70.4,
+      "frames": 12,
+      "purpose": "Gathered scalloped textile petals reveal alternating pile direction.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "fabric-light-sculpture",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "quilled-paper",
+      "look": "quilled-paper",
+      "style": "construction",
+      "phase": 3,
+      "start": 70.4,
+      "end": 70.8,
+      "frames": 12,
+      "purpose": "Thin rolled strips form tightly packed open paper curls.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "paper-fold-engineering",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "copper-iris",
+      "look": "copper-iris",
+      "style": "construction",
+      "phase": 3,
+      "start": 70.8,
+      "end": 71.2,
+      "frames": 12,
+      "purpose": "Overlapping copper vanes share stable pivots and controlled opening angles.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "mechanical-assembly-choreography",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "miniature-city",
+      "look": "miniature-city",
+      "style": "construction",
+      "phase": 3,
+      "start": 71.2,
+      "end": 71.6,
+      "frames": 12,
+      "purpose": "A ring-shaped urban model uses stable blocks, alleys and local window events.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "miniature-diorama",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-island-network",
+      "look": "world-island-network",
+      "style": "construction",
+      "phase": 3,
+      "start": 71.6,
       "end": 72,
-      "style": "end",
-      "purpose": "Leave the project and actual manual invocation fully readable.",
-      "focal_subject": "open-frame",
-      "camera_reason": "Expose declared method relationships while keeping copy in screen coordinates.",
+      "frames": 12,
+      "purpose": "Connected subregions retain identities within the parent ring while focus travels between their centers.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "semantic-atlas-camera",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-pearl-samples",
+      "look": "digital-pearl-samples",
+      "style": "construction",
+      "phase": 3,
+      "start": 72,
+      "end": 72.4,
+      "frames": 12,
+      "purpose": "Persistent pearl instances sample the loop with spherical diffuse and moving specular light.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "cinematic-point-cloud",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-molecular-chain",
+      "look": "world-molecular-chain",
+      "style": "construction",
+      "phase": 3,
+      "start": 72.4,
+      "end": 72.8,
+      "frames": 12,
+      "purpose": "An illustrative chain lattice keeps bond topology while connected clusters gently articulate.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "scientific-macro-cinema",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-needle-domain",
+      "look": "digital-needle-domain",
+      "style": "construction",
+      "phase": 3,
+      "start": 72.8,
+      "end": 73.2,
+      "frames": 12,
+      "purpose": "A stable vector sampling lattice turns according to one dimensionless analytic vector field.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "field-flow-overlay",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-orbital-complement",
+      "look": "digital-orbital-complement",
+      "style": "construction",
+      "phase": 3,
+      "start": 73.2,
+      "end": 73.6,
+      "frames": 12,
+      "purpose": "Offset circular fields cross the loop and invert only the intersecting subject area.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "figure-ground-inversion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "millefiori-clay",
+      "look": "millefiori-clay",
+      "style": "construction",
+      "phase": 3,
+      "start": 73.6,
+      "end": 74,
+      "frames": 12,
+      "purpose": "Cut clay canes expose pre-authored nested colored interiors.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "clay-stop-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "terrain-constellation",
+      "look": "terrain-constellation",
+      "style": "construction",
+      "phase": 3,
+      "start": 74,
+      "end": 74.4,
+      "frames": 12,
+      "purpose": "Survey slits reveal a coherent constellation beneath relief terrain.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "continuous-terrain-flight",
+      "supports": [
+        "cinematic-point-cloud",
+        "layered-mask-reveal"
+      ],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "marbled-ink",
+      "look": "marbled-ink",
+      "style": "construction",
+      "phase": 4,
+      "start": 74.4,
+      "end": 74.6,
+      "frames": 6,
+      "purpose": "Bounded streams of two pigments curl through a stable loop coverage field.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "ink-fluid-type",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "chalk-contour",
+      "look": "chalk-contour",
+      "style": "construction",
+      "phase": 4,
+      "start": 74.6,
+      "end": 74.8,
+      "frames": 6,
+      "purpose": "Broken dry strokes and rubbed shading follow the loop contour.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "chalk-drawn-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-tile-sampler",
+      "look": "world-tile-sampler",
+      "style": "construction",
+      "phase": 4,
+      "start": 74.8,
+      "end": 75,
+      "frames": 6,
+      "purpose": "A moving sample column deterministically quantizes occupied loop cells into a mosaic.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "causal-scan-trace",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-vector-broadcast",
+      "look": "digital-vector-broadcast",
+      "style": "construction",
+      "phase": 4,
+      "start": 75,
+      "end": 75.2,
+      "frames": 6,
+      "purpose": "A scanning vector contour retains ordered phosphor persistence inside a rounded display aperture.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "retro-broadcast-design",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-diode-matrix",
+      "look": "digital-diode-matrix",
+      "style": "construction",
+      "phase": 4,
+      "start": 75.2,
+      "end": 75.4,
+      "frames": 6,
+      "purpose": "A stable screen grid of circular light cells reacts in quantized bands.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "pixel-world-cinema",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-tile-cascade",
+      "look": "digital-tile-cascade",
+      "style": "construction",
+      "phase": 4,
+      "start": 75.4,
+      "end": 75.6,
+      "frames": 6,
+      "purpose": "Clipped content tiles rise and settle in a coherent depth wave, maintaining logical membership.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "spatial-interface-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-contour-treatment",
+      "look": "world-contour-treatment",
+      "style": "construction",
+      "phase": 4,
+      "start": 75.6,
+      "end": 75.8,
+      "frames": 6,
+      "purpose": "A decorative false-colour band is clipped to a registered subject region and carries no physical units.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "subject-registered-overlays",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "felt-tufts",
+      "look": "felt-tufts",
+      "style": "construction",
+      "phase": 4,
+      "start": 75.8,
+      "end": 76,
+      "frames": 6,
+      "purpose": "Stable wool bundles cluster into a soft and visibly fibrous sculpture.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "fiber-macro-worlds",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "pleated-silk",
+      "look": "pleated-silk",
+      "style": "construction",
+      "phase": 4,
+      "start": 76,
+      "end": 76.2,
+      "frames": 6,
+      "purpose": "A fixed-boundary satin membrane carries travelling folds and grazing highlights.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "fabric-light-sculpture",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "tension-membrane",
+      "look": "tension-membrane",
+      "style": "construction",
+      "phase": 4,
+      "start": 76.2,
+      "end": 76.4,
+      "frames": 6,
+      "purpose": "Anchored elastic sheets stretch between a stable outer and inner boundary.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "elastic-character-performance",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-material-swipe",
+      "look": "world-material-swipe",
+      "style": "construction",
+      "phase": 4,
+      "start": 76.4,
+      "end": 76.6,
+      "frames": 6,
+      "purpose": "A handle-driven divider exposes two authored surface constructions on one shared model.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "cursor-led-ui-demo",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-city-orbit",
+      "look": "world-city-orbit",
+      "style": "construction",
+      "phase": 4,
+      "start": 76.6,
+      "end": 76.8,
+      "frames": 6,
+      "purpose": "An urban ring uses persistent extruded building cells and a travelling transit path.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "continuous-terrain-flight",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-acetate-stack",
+      "look": "world-acetate-stack",
+      "style": "construction",
+      "phase": 4,
+      "start": 76.8,
+      "end": 77,
+      "frames": 6,
+      "purpose": "Five translucent sectional plates retain registration while an active rib connects their depths.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "archival-schematic",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-venetian-aperture",
+      "look": "digital-venetian-aperture",
+      "style": "construction",
+      "phase": 4,
+      "start": 77,
+      "end": 77.2,
+      "frames": 6,
+      "purpose": "A row of moving backing strips reveals a coherent prismatic underlayer without moving the aperture.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "layered-mask-reveal",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-section-solid",
+      "look": "world-section-solid",
+      "style": "construction",
+      "phase": 4,
+      "start": 77.2,
+      "end": 77.4,
+      "frames": 6,
+      "purpose": "One clock, contour and viewpoint compare the same ring as a sectional wire structure and shaded volume.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "synchronized-comparison",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "paint-scan-peel",
+      "look": "paint-scan-peel",
+      "style": "construction",
+      "phase": 4,
+      "start": 77.4,
+      "end": 77.6,
+      "frames": 6,
+      "purpose": "A painted surface peels back to its generating scan.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "painterly-scene-motion",
+      "supports": [
+        "causal-scan-trace",
+        "layered-mask-reveal"
+      ],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "impasto-knives",
+      "look": "impasto-knives",
+      "style": "construction",
+      "phase": 4,
+      "start": 77.6,
+      "end": 77.8,
+      "frames": 6,
+      "purpose": "Thick palette-knife strokes retain individual raised edges and light.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "painterly-scene-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-interference-ribbon",
+      "look": "digital-interference-ribbon",
+      "style": "construction",
+      "phase": 4,
+      "start": 77.8,
+      "end": 78,
+      "frames": 6,
+      "purpose": "Two analytic wave families shape a braided continuous interference relief.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "abstract-field-sculpture",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-boundary-pulse",
+      "look": "digital-boundary-pulse",
+      "style": "construction",
+      "phase": 4,
+      "start": 78,
+      "end": 78.2,
+      "frames": 6,
+      "purpose": "A selected contour carries finite traveling edge feedback while its logical silhouette stays fixed.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "reactive-icon-field",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "cyanotype-bloom",
+      "look": "cyanotype-bloom",
+      "style": "construction",
+      "phase": 4,
+      "start": 78.2,
+      "end": 78.4,
+      "frames": 6,
+      "purpose": "A blue photographic-pigment field blooms from stable local deposits.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "ink-fluid-type",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "pastel-swaths",
+      "look": "pastel-swaths",
+      "style": "construction",
+      "phase": 4,
+      "start": 78.4,
+      "end": 78.6,
+      "frames": 6,
+      "purpose": "Broad waxy pigment marks accumulate into a multicolored hand drawing.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "chalk-drawn-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-laser-deposition",
+      "look": "world-laser-deposition",
+      "style": "construction",
+      "phase": 4,
+      "start": 78.6,
+      "end": 78.8,
+      "frames": 6,
+      "purpose": "A travelling probe converts the same geometric occupancy field into persistent deposited material.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "causal-scan-trace",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-riso-sunprint",
+      "look": "digital-riso-sunprint",
+      "style": "construction",
+      "phase": 4,
+      "start": 78.8,
+      "end": 79,
+      "frames": 6,
+      "purpose": "Offset ink plates, radial studio rays and stable paper grain form a print-era broadcast image.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "retro-broadcast-design",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-circuit-sprite",
+      "look": "digital-circuit-sprite",
+      "style": "construction",
+      "phase": 4,
+      "start": 79,
+      "end": 79.2,
+      "frames": 6,
+      "purpose": "A compact sprite grid contains connected pixel routes and a stepped moving activation head.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "pixel-world-cinema",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-copper-strata",
+      "look": "digital-copper-strata",
+      "style": "construction",
+      "phase": 5,
+      "start": 79.2,
+      "end": 79.3,
+      "frames": 3,
+      "purpose": "A dense stack of engraved contour slices exposes front-to-back hierarchy.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "spatial-interface-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-landmark-capture",
+      "look": "world-landmark-capture",
+      "style": "construction",
+      "phase": 5,
+      "start": 79.3,
+      "end": 79.4,
+      "frames": 3,
+      "purpose": "Persistent contour landmarks anchor an overlaid triangulation that remains attached during local deformation.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "subject-registered-overlays",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "braided-rope",
+      "look": "braided-rope",
+      "style": "construction",
+      "phase": 5,
+      "start": 79.4,
+      "end": 79.5,
+      "frames": 3,
+      "purpose": "Three continuous cords exchange front and rear order around the loop.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "fiber-macro-worlds",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "gossamer-mesh",
+      "look": "gossamer-mesh",
+      "style": "construction",
+      "phase": 5,
+      "start": 79.5,
+      "end": 79.6,
+      "frames": 3,
+      "purpose": "Two gauze skins reveal their crossing thread families and transmitted light.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "fabric-light-sculpture",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "jelly-pressure",
+      "look": "jelly-pressure",
+      "style": "construction",
+      "phase": 5,
+      "start": 79.6,
+      "end": 79.7,
+      "frames": 3,
+      "purpose": "A translucent body responds to one travelling pressure contact while bubbles stay attached.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "elastic-character-performance",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-depth-control",
+      "look": "world-depth-control",
+      "style": "construction",
+      "phase": 5,
+      "start": 79.7,
+      "end": 79.8,
+      "frames": 3,
+      "purpose": "A pointer activates a depth handle and the same state changes the ring extrusion and its connecting edges.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "cursor-led-ui-demo",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-canopy-rim",
+      "look": "world-canopy-rim",
+      "style": "construction",
+      "phase": 5,
+      "start": 79.8,
+      "end": 79.9,
+      "frames": 3,
+      "purpose": "A forested plateau keeps trunks, layered crowns, a bridge and a foreground canopy in stable world coordinates.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "continuous-terrain-flight",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "chalk-analog-aperture",
+      "look": "chalk-analog-aperture",
+      "style": "construction",
+      "phase": 5,
+      "start": 79.9,
+      "end": 80,
+      "frames": 3,
+      "purpose": "A chalk construction contains a circular analog raster aperture.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "chalk-drawn-motion",
+      "supports": [
+        "retro-broadcast-design",
+        "layered-mask-reveal"
+      ],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-lathe-blueprint",
+      "look": "world-lathe-blueprint",
+      "style": "construction",
+      "phase": 5,
+      "start": 80,
+      "end": 80.1,
+      "frames": 3,
+      "purpose": "A polar wire volume is reconstructed from longitudinal rails and cross-sectional hoops.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "archival-schematic",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-foil-peel",
+      "look": "digital-foil-peel",
+      "style": "construction",
+      "phase": 5,
+      "start": 80.1,
+      "end": 80.2,
+      "frames": 3,
+      "purpose": "One separation edge controls both exposed core coverage and a curled reflective foreground.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "layered-mask-reveal",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-faceted-polished",
+      "look": "world-faceted-polished",
+      "style": "construction",
+      "phase": 5,
+      "start": 80.2,
+      "end": 80.3,
+      "frames": 3,
+      "purpose": "Matched halves compare a coarse faceted shell with a continuous surface without inventing a performance metric.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "synchronized-comparison",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "watercolor-washes",
+      "look": "watercolor-washes",
+      "style": "construction",
+      "phase": 5,
+      "start": 80.3,
+      "end": 80.4,
+      "frames": 3,
+      "purpose": "Nested transparent washes accumulate along a protected paper aperture.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "painterly-scene-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-mercury-shell",
+      "look": "digital-mercury-shell",
+      "style": "construction",
+      "phase": 5,
+      "start": 80.4,
+      "end": 80.5,
+      "frames": 3,
+      "purpose": "An analytic continuous tube surface carries a changing reflection environment, with fixed contour.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "abstract-field-sculpture",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-chevron-relay",
+      "look": "digital-chevron-relay",
+      "style": "construction",
+      "phase": 5,
+      "start": 80.5,
+      "end": 80.6,
+      "frames": 3,
+      "purpose": "A single activation advances through original directional symbols on a defined closed route.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "reactive-icon-field",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "paper-lantern",
+      "look": "paper-lantern",
+      "style": "construction",
+      "phase": 5,
+      "start": 80.6,
+      "end": 80.7,
+      "frames": 3,
+      "purpose": "Translucent curved paper panels are held between structural ribs.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "paper-fold-engineering",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "lattice-chassis",
+      "look": "lattice-chassis",
+      "style": "construction",
+      "phase": 5,
+      "start": 80.7,
+      "end": 80.8,
+      "frames": 3,
+      "purpose": "Triangulated beams and joining nodes build an open structural chassis.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "mechanical-assembly-choreography",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "desert-steps",
+      "look": "desert-steps",
+      "style": "construction",
+      "phase": 5,
+      "start": 80.8,
+      "end": 80.9,
+      "frames": 3,
+      "purpose": "Layered sand and carved steps form a small architectural landscape.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "miniature-diorama",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-transit-atlas",
+      "look": "world-transit-atlas",
+      "style": "construction",
+      "phase": 5,
+      "start": 80.9,
+      "end": 81,
+      "frames": 3,
+      "purpose": "Persistent route branches, transfer stations and a moving route focus expose connectivity.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "semantic-atlas-camera",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-prismatic-chips",
+      "look": "digital-prismatic-chips",
+      "style": "construction",
+      "phase": 5,
+      "start": 81,
+      "end": 81.1,
+      "frames": 3,
+      "purpose": "Individually oriented triangular glass chips reveal the contour through finite mesh samples.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "cinematic-point-cloud",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "world-membrane-mosaic",
+      "look": "world-membrane-mosaic",
+      "style": "construction",
+      "phase": 5,
+      "start": 81.1,
+      "end": 81.2,
+      "frames": 3,
+      "purpose": "A fictional cellular material uses persistent packed membrane units with a shared contractile wave.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "scientific-macro-cinema",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-charged-orbits",
+      "look": "digital-charged-orbits",
+      "style": "construction",
+      "phase": 5,
+      "start": 81.2,
+      "end": 81.3,
+      "frames": 3,
+      "purpose": "Deterministic particles follow prescribed annular orbits with histories sampled from the same clock.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "field-flow-overlay",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "digital-checker-complement",
+      "look": "digital-checker-complement",
+      "style": "construction",
+      "phase": 5,
+      "start": 81.3,
+      "end": 81.4,
+      "frames": 3,
+      "purpose": "A coarse geometric field shifts continuously while the registered loop holds complementary coverage.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "figure-ground-inversion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "carved-terracotta",
+      "look": "carved-terracotta",
+      "style": "construction",
+      "phase": 5,
+      "start": 81.4,
+      "end": 81.5,
+      "frames": 3,
+      "purpose": "A concave fired-clay band reveals tool grooves and engraved channels.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "clay-stop-motion",
+      "supports": [],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "archive-field-lattice",
+      "look": "archive-field-lattice",
+      "style": "construction",
+      "phase": 5,
+      "start": 81.5,
+      "end": 81.6,
+      "frames": 3,
+      "purpose": "An archival lattice intersects an authored continuous field.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Preserve the same contour, center and apparent scale at every change of visual world.",
+      "primary": "archival-schematic",
+      "supports": [
+        "abstract-field-sculpture",
+        "layered-mask-reveal"
+      ],
+      "evidence": "Original authored illustration; all fields, controls, comparisons and maps are explicit visual models."
+    },
+    {
+      "id": "repository",
+      "style": "ending",
+      "start": 81.6,
+      "end": 86,
+      "purpose": "One readable repository address concludes the film.",
+      "focal_subject": "registered-organic-loop",
+      "camera_reason": "Hold the same contour while the address appears once.",
       "primary": "soft-type-reveals",
       "supports": [],
-      "evidence": "Original authored visual illustration; actual skill IDs and invocation derive from this repository."
+      "evidence": "The address names this repository."
     }
   ],
   "events": [
     {
-      "id": "open-contact",
+      "id": "cut-0",
+      "at": 0,
+      "kind": "paper-fold-engineering"
+    },
+    {
+      "id": "cut-1",
+      "at": 1.2,
+      "kind": "cinematic-point-cloud"
+    },
+    {
+      "id": "cut-2",
       "at": 2.4,
-      "kind": "assembly"
+      "kind": "clay-stop-motion"
     },
     {
-      "id": "invoke-ready",
-      "at": 5.4,
-      "kind": "invocation"
+      "id": "cut-3",
+      "at": 3.6,
+      "kind": "retro-broadcast-design"
     },
     {
-      "id": "interfaces-close",
-      "at": 11.4,
-      "kind": "assembly"
+      "id": "cut-4",
+      "at": 4.8,
+      "kind": "fiber-macro-worlds"
     },
     {
-      "id": "paper-fold",
+      "id": "cut-5",
+      "at": 6,
+      "kind": "continuous-terrain-flight"
+    },
+    {
+      "id": "cut-6",
+      "at": 7.2,
+      "kind": "painterly-scene-motion"
+    },
+    {
+      "id": "cut-7",
+      "at": 8.4,
+      "kind": "mechanical-assembly-choreography"
+    },
+    {
+      "id": "cut-8",
+      "at": 9.6,
+      "kind": "scientific-macro-cinema"
+    },
+    {
+      "id": "cut-9",
+      "at": 10.8,
+      "kind": "ink-fluid-type"
+    },
+    {
+      "id": "cut-10",
+      "at": 12,
+      "kind": "pixel-world-cinema"
+    },
+    {
+      "id": "cut-11",
       "at": 13.2,
-      "kind": "fold"
+      "kind": "fabric-light-sculpture"
     },
     {
-      "id": "clay-contact",
+      "id": "cut-12",
+      "at": 14.4,
+      "kind": "archival-schematic"
+    },
+    {
+      "id": "cut-13",
+      "at": 15.6,
+      "kind": "abstract-field-sculpture"
+    },
+    {
+      "id": "cut-14",
       "at": 16.8,
-      "kind": "press"
+      "kind": "miniature-diorama"
     },
     {
-      "id": "ink-settle",
-      "at": 19.8,
-      "kind": "deposit"
+      "id": "cut-15",
+      "at": 18,
+      "kind": "fiber-macro-worlds"
     },
     {
-      "id": "fiber-join",
-      "at": 22.2,
-      "kind": "weave"
+      "id": "cut-16",
+      "at": 19.2,
+      "kind": "field-flow-overlay"
     },
     {
-      "id": "grid-ready",
+      "id": "cut-17",
+      "at": 20.4,
+      "kind": "chalk-drawn-motion"
+    },
+    {
+      "id": "cut-18",
+      "at": 21.6,
+      "kind": "spatial-interface-motion"
+    },
+    {
+      "id": "cut-19",
+      "at": 22.8,
+      "kind": "elastic-character-performance"
+    },
+    {
+      "id": "cut-20",
       "at": 24,
-      "kind": "grid"
+      "kind": "layered-mask-reveal"
     },
     {
-      "id": "space-hold",
+      "id": "cut-21",
+      "at": 25.2,
+      "kind": "reactive-icon-field"
+    },
+    {
+      "id": "cut-22",
+      "at": 26.4,
+      "kind": "semantic-atlas-camera"
+    },
+    {
+      "id": "cut-23",
       "at": 27.6,
-      "kind": "breath"
+      "kind": "figure-ground-inversion"
     },
     {
-      "id": "layers-fit",
+      "id": "cut-24",
+      "at": 28.8,
+      "kind": "causal-scan-trace"
+    },
+    {
+      "id": "cut-25",
+      "at": 29.7,
+      "kind": "subject-registered-overlays"
+    },
+    {
+      "id": "cut-26",
+      "at": 30.6,
+      "kind": "cursor-led-ui-demo"
+    },
+    {
+      "id": "cut-27",
+      "at": 31.5,
+      "kind": "synchronized-comparison"
+    },
+    {
+      "id": "cut-28",
       "at": 32.4,
-      "kind": "compose"
+      "kind": "ink-fluid-type"
     },
     {
-      "id": "cloth-light",
+      "id": "cut-29",
+      "at": 33.3,
+      "kind": "chalk-drawn-motion"
+    },
+    {
+      "id": "cut-30",
       "at": 34.2,
-      "kind": "fabric"
+      "kind": "causal-scan-trace"
     },
     {
-      "id": "polarity-cross",
+      "id": "cut-31",
+      "at": 35.1,
+      "kind": "paper-fold-engineering"
+    },
+    {
+      "id": "cut-32",
       "at": 36,
-      "kind": "polarity"
+      "kind": "retro-broadcast-design"
     },
     {
-      "id": "sample-settle",
+      "id": "cut-33",
+      "at": 36.9,
+      "kind": "pixel-world-cinema"
+    },
+    {
+      "id": "cut-34",
       "at": 37.8,
-      "kind": "sample"
+      "kind": "spatial-interface-motion"
     },
     {
-      "id": "window-open",
-      "at": 40.2,
-      "kind": "reveal"
+      "id": "cut-35",
+      "at": 38.7,
+      "kind": "subject-registered-overlays"
     },
     {
-      "id": "assembly-fit",
-      "at": 45.6,
-      "kind": "assembly"
+      "id": "cut-36",
+      "at": 39.6,
+      "kind": "fiber-macro-worlds"
     },
     {
-      "id": "route-selected",
-      "at": 48,
-      "kind": "selection"
+      "id": "cut-37",
+      "at": 40.5,
+      "kind": "fabric-light-sculpture"
     },
     {
-      "id": "compose-shared",
+      "id": "cut-38",
+      "at": 41.4,
+      "kind": "elastic-character-performance"
+    },
+    {
+      "id": "cut-39",
+      "at": 42.3,
+      "kind": "cursor-led-ui-demo"
+    },
+    {
+      "id": "cut-40",
+      "at": 43.2,
+      "kind": "continuous-terrain-flight"
+    },
+    {
+      "id": "cut-41",
+      "at": 44.1,
+      "kind": "archival-schematic"
+    },
+    {
+      "id": "cut-42",
+      "at": 45,
+      "kind": "layered-mask-reveal"
+    },
+    {
+      "id": "cut-43",
+      "at": 45.9,
+      "kind": "synchronized-comparison"
+    },
+    {
+      "id": "cut-44",
+      "at": 46.8,
+      "kind": "painterly-scene-motion"
+    },
+    {
+      "id": "cut-45",
+      "at": 47.7,
+      "kind": "abstract-field-sculpture"
+    },
+    {
+      "id": "cut-46",
+      "at": 48.6,
+      "kind": "reactive-icon-field"
+    },
+    {
+      "id": "cut-47",
+      "at": 49.5,
+      "kind": "ink-fluid-type"
+    },
+    {
+      "id": "cut-48",
+      "at": 50.4,
+      "kind": "paper-fold-engineering"
+    },
+    {
+      "id": "cut-49",
+      "at": 51,
+      "kind": "mechanical-assembly-choreography"
+    },
+    {
+      "id": "cut-50",
+      "at": 51.6,
+      "kind": "miniature-diorama"
+    },
+    {
+      "id": "cut-51",
+      "at": 52.2,
+      "kind": "semantic-atlas-camera"
+    },
+    {
+      "id": "cut-52",
+      "at": 52.8,
+      "kind": "cinematic-point-cloud"
+    },
+    {
+      "id": "cut-53",
       "at": 53.4,
-      "kind": "compose"
+      "kind": "scientific-macro-cinema"
     },
     {
-      "id": "depth-change",
+      "id": "cut-54",
+      "at": 54,
+      "kind": "field-flow-overlay"
+    },
+    {
+      "id": "cut-55",
+      "at": 54.6,
+      "kind": "figure-ground-inversion"
+    },
+    {
+      "id": "cut-56",
+      "at": 55.2,
+      "kind": "clay-stop-motion"
+    },
+    {
+      "id": "cut-57",
+      "at": 55.8,
+      "kind": "elastic-character-performance"
+    },
+    {
+      "id": "cut-58",
+      "at": 56.4,
+      "kind": "cursor-led-ui-demo"
+    },
+    {
+      "id": "cut-59",
+      "at": 57,
+      "kind": "continuous-terrain-flight"
+    },
+    {
+      "id": "cut-60",
       "at": 57.6,
-      "kind": "parameter"
+      "kind": "archival-schematic"
     },
     {
-      "id": "resolution",
-      "at": 65.4,
-      "kind": "resolve"
+      "id": "cut-61",
+      "at": 58.2,
+      "kind": "layered-mask-reveal"
+    },
+    {
+      "id": "cut-62",
+      "at": 58.8,
+      "kind": "synchronized-comparison"
+    },
+    {
+      "id": "cut-63",
+      "at": 59.4,
+      "kind": "mechanical-assembly-choreography"
+    },
+    {
+      "id": "cut-64",
+      "at": 60,
+      "kind": "painterly-scene-motion"
+    },
+    {
+      "id": "cut-65",
+      "at": 60.6,
+      "kind": "abstract-field-sculpture"
+    },
+    {
+      "id": "cut-66",
+      "at": 61.2,
+      "kind": "reactive-icon-field"
+    },
+    {
+      "id": "cut-67",
+      "at": 61.8,
+      "kind": "paper-fold-engineering"
+    },
+    {
+      "id": "cut-68",
+      "at": 62.4,
+      "kind": "mechanical-assembly-choreography"
+    },
+    {
+      "id": "cut-69",
+      "at": 63,
+      "kind": "miniature-diorama"
+    },
+    {
+      "id": "cut-70",
+      "at": 63.6,
+      "kind": "semantic-atlas-camera"
+    },
+    {
+      "id": "cut-71",
+      "at": 64.2,
+      "kind": "cinematic-point-cloud"
+    },
+    {
+      "id": "cut-72",
+      "at": 64.8,
+      "kind": "scientific-macro-cinema"
+    },
+    {
+      "id": "cut-73",
+      "at": 65.2,
+      "kind": "field-flow-overlay"
+    },
+    {
+      "id": "cut-74",
+      "at": 65.6,
+      "kind": "figure-ground-inversion"
+    },
+    {
+      "id": "cut-75",
+      "at": 66,
+      "kind": "clay-stop-motion"
+    },
+    {
+      "id": "cut-76",
+      "at": 66.4,
+      "kind": "ink-fluid-type"
+    },
+    {
+      "id": "cut-77",
+      "at": 66.8,
+      "kind": "chalk-drawn-motion"
+    },
+    {
+      "id": "cut-78",
+      "at": 67.2,
+      "kind": "causal-scan-trace"
+    },
+    {
+      "id": "cut-79",
+      "at": 67.6,
+      "kind": "fabric-light-sculpture"
+    },
+    {
+      "id": "cut-80",
+      "at": 68,
+      "kind": "retro-broadcast-design"
+    },
+    {
+      "id": "cut-81",
+      "at": 68.4,
+      "kind": "pixel-world-cinema"
+    },
+    {
+      "id": "cut-82",
+      "at": 68.8,
+      "kind": "spatial-interface-motion"
+    },
+    {
+      "id": "cut-83",
+      "at": 69.2,
+      "kind": "subject-registered-overlays"
+    },
+    {
+      "id": "cut-84",
+      "at": 69.6,
+      "kind": "fiber-macro-worlds"
+    },
+    {
+      "id": "cut-85",
+      "at": 70,
+      "kind": "fabric-light-sculpture"
+    },
+    {
+      "id": "cut-86",
+      "at": 70.4,
+      "kind": "paper-fold-engineering"
+    },
+    {
+      "id": "cut-87",
+      "at": 70.8,
+      "kind": "mechanical-assembly-choreography"
+    },
+    {
+      "id": "cut-88",
+      "at": 71.2,
+      "kind": "miniature-diorama"
+    },
+    {
+      "id": "cut-89",
+      "at": 71.6,
+      "kind": "semantic-atlas-camera"
+    },
+    {
+      "id": "cut-90",
+      "at": 72,
+      "kind": "cinematic-point-cloud"
+    },
+    {
+      "id": "cut-91",
+      "at": 72.4,
+      "kind": "scientific-macro-cinema"
+    },
+    {
+      "id": "cut-92",
+      "at": 72.8,
+      "kind": "field-flow-overlay"
+    },
+    {
+      "id": "cut-93",
+      "at": 73.2,
+      "kind": "figure-ground-inversion"
+    },
+    {
+      "id": "cut-94",
+      "at": 73.6,
+      "kind": "clay-stop-motion"
+    },
+    {
+      "id": "cut-95",
+      "at": 74,
+      "kind": "continuous-terrain-flight"
+    },
+    {
+      "id": "cut-96",
+      "at": 74.4,
+      "kind": "ink-fluid-type"
+    },
+    {
+      "id": "cut-97",
+      "at": 74.6,
+      "kind": "chalk-drawn-motion"
+    },
+    {
+      "id": "cut-98",
+      "at": 74.8,
+      "kind": "causal-scan-trace"
+    },
+    {
+      "id": "cut-99",
+      "at": 75,
+      "kind": "retro-broadcast-design"
+    },
+    {
+      "id": "cut-100",
+      "at": 75.2,
+      "kind": "pixel-world-cinema"
+    },
+    {
+      "id": "cut-101",
+      "at": 75.4,
+      "kind": "spatial-interface-motion"
+    },
+    {
+      "id": "cut-102",
+      "at": 75.6,
+      "kind": "subject-registered-overlays"
+    },
+    {
+      "id": "cut-103",
+      "at": 75.8,
+      "kind": "fiber-macro-worlds"
+    },
+    {
+      "id": "cut-104",
+      "at": 76,
+      "kind": "fabric-light-sculpture"
+    },
+    {
+      "id": "cut-105",
+      "at": 76.2,
+      "kind": "elastic-character-performance"
+    },
+    {
+      "id": "cut-106",
+      "at": 76.4,
+      "kind": "cursor-led-ui-demo"
+    },
+    {
+      "id": "cut-107",
+      "at": 76.6,
+      "kind": "continuous-terrain-flight"
+    },
+    {
+      "id": "cut-108",
+      "at": 76.8,
+      "kind": "archival-schematic"
+    },
+    {
+      "id": "cut-109",
+      "at": 77,
+      "kind": "layered-mask-reveal"
+    },
+    {
+      "id": "cut-110",
+      "at": 77.2,
+      "kind": "synchronized-comparison"
+    },
+    {
+      "id": "cut-111",
+      "at": 77.4,
+      "kind": "painterly-scene-motion"
+    },
+    {
+      "id": "cut-112",
+      "at": 77.6,
+      "kind": "painterly-scene-motion"
+    },
+    {
+      "id": "cut-113",
+      "at": 77.8,
+      "kind": "abstract-field-sculpture"
+    },
+    {
+      "id": "cut-114",
+      "at": 78,
+      "kind": "reactive-icon-field"
+    },
+    {
+      "id": "cut-115",
+      "at": 78.2,
+      "kind": "ink-fluid-type"
+    },
+    {
+      "id": "cut-116",
+      "at": 78.4,
+      "kind": "chalk-drawn-motion"
+    },
+    {
+      "id": "cut-117",
+      "at": 78.6,
+      "kind": "causal-scan-trace"
+    },
+    {
+      "id": "cut-118",
+      "at": 78.8,
+      "kind": "retro-broadcast-design"
+    },
+    {
+      "id": "cut-119",
+      "at": 79,
+      "kind": "pixel-world-cinema"
+    },
+    {
+      "id": "cut-120",
+      "at": 79.2,
+      "kind": "spatial-interface-motion"
+    },
+    {
+      "id": "cut-121",
+      "at": 79.3,
+      "kind": "subject-registered-overlays"
+    },
+    {
+      "id": "cut-122",
+      "at": 79.4,
+      "kind": "fiber-macro-worlds"
+    },
+    {
+      "id": "cut-123",
+      "at": 79.5,
+      "kind": "fabric-light-sculpture"
+    },
+    {
+      "id": "cut-124",
+      "at": 79.6,
+      "kind": "elastic-character-performance"
+    },
+    {
+      "id": "cut-125",
+      "at": 79.7,
+      "kind": "cursor-led-ui-demo"
+    },
+    {
+      "id": "cut-126",
+      "at": 79.8,
+      "kind": "continuous-terrain-flight"
+    },
+    {
+      "id": "cut-127",
+      "at": 79.9,
+      "kind": "chalk-drawn-motion"
+    },
+    {
+      "id": "cut-128",
+      "at": 80,
+      "kind": "archival-schematic"
+    },
+    {
+      "id": "cut-129",
+      "at": 80.1,
+      "kind": "layered-mask-reveal"
+    },
+    {
+      "id": "cut-130",
+      "at": 80.2,
+      "kind": "synchronized-comparison"
+    },
+    {
+      "id": "cut-131",
+      "at": 80.3,
+      "kind": "painterly-scene-motion"
+    },
+    {
+      "id": "cut-132",
+      "at": 80.4,
+      "kind": "abstract-field-sculpture"
+    },
+    {
+      "id": "cut-133",
+      "at": 80.5,
+      "kind": "reactive-icon-field"
+    },
+    {
+      "id": "cut-134",
+      "at": 80.6,
+      "kind": "paper-fold-engineering"
+    },
+    {
+      "id": "cut-135",
+      "at": 80.7,
+      "kind": "mechanical-assembly-choreography"
+    },
+    {
+      "id": "cut-136",
+      "at": 80.8,
+      "kind": "miniature-diorama"
+    },
+    {
+      "id": "cut-137",
+      "at": 80.9,
+      "kind": "semantic-atlas-camera"
+    },
+    {
+      "id": "cut-138",
+      "at": 81,
+      "kind": "cinematic-point-cloud"
+    },
+    {
+      "id": "cut-139",
+      "at": 81.1,
+      "kind": "scientific-macro-cinema"
+    },
+    {
+      "id": "cut-140",
+      "at": 81.2,
+      "kind": "field-flow-overlay"
+    },
+    {
+      "id": "cut-141",
+      "at": 81.3,
+      "kind": "figure-ground-inversion"
+    },
+    {
+      "id": "cut-142",
+      "at": 81.4,
+      "kind": "clay-stop-motion"
+    },
+    {
+      "id": "cut-143",
+      "at": 81.5,
+      "kind": "archival-schematic"
+    },
+    {
+      "id": "cut-144",
+      "at": 81.6,
+      "kind": "soft-type-reveals"
     }
   ],
   "sound_cues": [
     {
-      "id": "open-contact-sound",
-      "event": "open-contact",
+      "id": "accent-0",
+      "event": "cut-0",
       "offset": 0,
       "duration": 0.3,
-      "voice": "clay"
+      "voice": "paper-fold-engineering",
+      "gain": 0.055,
+      "pan": 0
     },
     {
-      "id": "invoke-ready-sound",
-      "event": "invoke-ready",
+      "id": "accent-1",
+      "event": "cut-1",
       "offset": 0,
       "duration": 0.3,
-      "voice": "click"
+      "voice": "cinematic-point-cloud",
+      "gain": 0.055,
+      "pan": 0.24580915989503027
     },
     {
-      "id": "interfaces-close-sound",
-      "event": "interfaces-close",
+      "id": "accent-2",
+      "event": "cut-2",
       "offset": 0,
       "duration": 0.3,
-      "voice": "click"
+      "voice": "clay-stop-motion",
+      "gain": 0.055,
+      "pan": -0.3591774884019216
     },
     {
-      "id": "paper-fold-sound",
-      "event": "paper-fold",
+      "id": "accent-3",
+      "event": "cut-3",
       "offset": 0,
       "duration": 0.3,
-      "voice": "paper"
+      "voice": "retro-broadcast-design",
+      "gain": 0.055,
+      "pan": 0.2790226577223601
     },
     {
-      "id": "clay-contact-sound",
-      "event": "clay-contact",
+      "id": "accent-4",
+      "event": "cut-4",
       "offset": 0,
       "duration": 0.3,
-      "voice": "clay"
+      "voice": "fiber-macro-worlds",
+      "gain": 0.055,
+      "pan": -0.04853171759651838
     },
     {
-      "id": "ink-settle-sound",
-      "event": "ink-settle",
+      "id": "accent-5",
+      "event": "cut-5",
       "offset": 0,
       "duration": 0.3,
-      "voice": "ink"
+      "voice": "continuous-terrain-flight",
+      "gain": 0.055,
+      "pan": -0.2081078861101357
     },
     {
-      "id": "fiber-join-sound",
-      "event": "fiber-join",
+      "id": "accent-6",
+      "event": "cut-6",
       "offset": 0,
       "duration": 0.3,
-      "voice": "fiber"
+      "voice": "painterly-scene-motion",
+      "gain": 0.055,
+      "pan": 0.3526199292872129
     },
     {
-      "id": "grid-ready-sound",
-      "event": "grid-ready",
+      "id": "accent-7",
+      "event": "cut-7",
       "offset": 0,
       "duration": 0.3,
-      "voice": "click"
+      "voice": "mechanical-assembly-choreography",
+      "gain": 0.055,
+      "pan": -0.3071419956108298
     },
     {
-      "id": "space-hold-sound",
-      "event": "space-hold",
-      "offset": 0,
-      "duration": 1.2,
-      "voice": "resolve"
-    },
-    {
-      "id": "layers-fit-sound",
-      "event": "layers-fit",
+      "id": "accent-8",
+      "event": "cut-8",
       "offset": 0,
       "duration": 0.3,
-      "voice": "paper"
+      "voice": "scientific-macro-cinema",
+      "gain": 0.055,
+      "pan": 0.0961773840975366
     },
     {
-      "id": "cloth-light-sound",
-      "event": "cloth-light",
+      "id": "accent-9",
+      "event": "cut-9",
       "offset": 0,
       "duration": 0.3,
-      "voice": "paper"
+      "voice": "ink-fluid-type",
+      "gain": 0.055,
+      "pan": 0.16660715437069037
     },
     {
-      "id": "polarity-cross-sound",
-      "event": "polarity-cross",
+      "id": "accent-10",
+      "event": "cut-10",
       "offset": 0,
       "duration": 0.3,
-      "voice": "ink"
+      "voice": "pixel-world-cinema",
+      "gain": 0.055,
+      "pan": -0.3396245334316395
     },
     {
-      "id": "sample-settle-sound",
-      "event": "sample-settle",
+      "id": "accent-11",
+      "event": "cut-11",
       "offset": 0,
       "duration": 0.3,
-      "voice": "fiber"
+      "voice": "fabric-light-sculpture",
+      "gain": 0.055,
+      "pan": 0.3296537944472591
     },
     {
-      "id": "window-open-sound",
-      "event": "window-open",
+      "id": "accent-12",
+      "event": "cut-12",
       "offset": 0,
       "duration": 0.3,
-      "voice": "paper"
+      "voice": "archival-schematic",
+      "gain": 0.055,
+      "pan": -0.14206712517983228
     },
     {
-      "id": "assembly-fit-sound",
-      "event": "assembly-fit",
+      "id": "accent-13",
+      "event": "cut-13",
       "offset": 0,
       "duration": 0.3,
-      "voice": "clay"
+      "voice": "abstract-field-sculpture",
+      "gain": 0.055,
+      "pan": -0.12206464997288613
     },
     {
-      "id": "route-selected-sound",
-      "event": "route-selected",
+      "id": "accent-14",
+      "event": "cut-14",
       "offset": 0,
       "duration": 0.3,
-      "voice": "click"
+      "voice": "miniature-diorama",
+      "gain": 0.055,
+      "pan": 0.32042855979294227
     },
     {
-      "id": "compose-shared-sound",
-      "event": "compose-shared",
+      "id": "accent-15",
+      "event": "cut-15",
       "offset": 0,
       "duration": 0.3,
-      "voice": "click"
+      "voice": "fiber-macro-worlds",
+      "gain": 0.055,
+      "pan": -0.3461470528286777
     },
     {
-      "id": "depth-change-sound",
-      "event": "depth-change",
+      "id": "accent-16",
+      "event": "cut-16",
       "offset": 0,
       "duration": 0.3,
-      "voice": "click"
+      "voice": "field-flow-overlay",
+      "gain": 0.055,
+      "pan": 0.18536312472290156
     },
     {
-      "id": "resolution-sound",
-      "event": "resolution",
+      "id": "accent-17",
+      "event": "cut-17",
       "offset": 0,
-      "duration": 1.2,
-      "voice": "resolve"
+      "duration": 0.3,
+      "voice": "chalk-drawn-motion",
+      "gain": 0.055,
+      "pan": 0.07529359232811961
+    },
+    {
+      "id": "accent-18",
+      "event": "cut-18",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "spatial-interface-motion",
+      "gain": 0.055,
+      "pan": -0.2953824722391654
+    },
+    {
+      "id": "accent-19",
+      "event": "cut-19",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "elastic-character-performance",
+      "gain": 0.055,
+      "pan": 0.35632065077868824
+    },
+    {
+      "id": "accent-20",
+      "event": "cut-20",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "layered-mask-reveal",
+      "gain": 0.055,
+      "pan": -0.22527492094781248
+    },
+    {
+      "id": "accent-21",
+      "event": "cut-21",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "reactive-icon-field",
+      "gain": 0.055,
+      "pan": -0.027147887890072046
+    },
+    {
+      "id": "accent-22",
+      "event": "cut-22",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "semantic-atlas-camera",
+      "gain": 0.055,
+      "pan": 0.2649435410754637
+    },
+    {
+      "id": "accent-23",
+      "event": "cut-23",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "figure-ground-inversion",
+      "gain": 0.055,
+      "pan": -0.359988847341577
+    },
+    {
+      "id": "accent-24",
+      "event": "cut-24",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "causal-scan-trace",
+      "gain": 0.06,
+      "pan": 0.2610738380005069
+    },
+    {
+      "id": "accent-25",
+      "event": "cut-25",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "subject-registered-overlays",
+      "gain": 0.06,
+      "pan": -0.02149345974785921
+    },
+    {
+      "id": "accent-26",
+      "event": "cut-26",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "cursor-led-ui-demo",
+      "gain": 0.06,
+      "pan": -0.22966749458921748
+    },
+    {
+      "id": "accent-27",
+      "event": "cut-27",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "synchronized-comparison",
+      "gain": 0.06,
+      "pan": 0.3570846716837529
+    },
+    {
+      "id": "accent-28",
+      "event": "cut-28",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "ink-fluid-type",
+      "gain": 0.06,
+      "pan": -0.2921062894998931
+    },
+    {
+      "id": "accent-29",
+      "event": "cut-29",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "chalk-drawn-motion",
+      "gain": 0.06,
+      "pan": 0.06974239795750924
+    },
+    {
+      "id": "accent-30",
+      "event": "cut-30",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "causal-scan-trace",
+      "gain": 0.06,
+      "pan": 0.19019837303248913
+    },
+    {
+      "id": "accent-31",
+      "event": "cut-31",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "paper-fold-engineering",
+      "gain": 0.06,
+      "pan": -0.34766114579064245
+    },
+    {
+      "id": "accent-32",
+      "event": "cut-32",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "retro-broadcast-design",
+      "gain": 0.06,
+      "pan": 0.3178057111657659
+    },
+    {
+      "id": "accent-33",
+      "event": "cut-33",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "pixel-world-cinema",
+      "gain": 0.06,
+      "pan": -0.11671803839050085
+    },
+    {
+      "id": "accent-34",
+      "event": "cut-34",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "spatial-interface-motion",
+      "gain": 0.06,
+      "pan": -0.1472567702792601
+    },
+    {
+      "id": "accent-35",
+      "event": "cut-35",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "subject-registered-overlays",
+      "gain": 0.06,
+      "pan": 0.3318903164360788
+    },
+    {
+      "id": "accent-36",
+      "event": "cut-36",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "fiber-macro-worlds",
+      "gain": 0.06,
+      "pan": -0.33770290467075365
+    },
+    {
+      "id": "accent-37",
+      "event": "cut-37",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "fabric-light-sculpture",
+      "gain": 0.06,
+      "pan": 0.16156273949345823
+    },
+    {
+      "id": "accent-38",
+      "event": "cut-38",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "elastic-character-performance",
+      "gain": 0.06,
+      "pan": 0.10162667783130166
+    },
+    {
+      "id": "accent-39",
+      "event": "cut-39",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "cursor-led-ui-demo",
+      "gain": 0.06,
+      "pan": -0.3100601140976671
+    },
+    {
+      "id": "accent-40",
+      "event": "cut-40",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "continuous-terrain-flight",
+      "gain": 0.06,
+      "pan": 0.3514346038669518
+    },
+    {
+      "id": "accent-41",
+      "event": "cut-41",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "archival-schematic",
+      "gain": 0.06,
+      "pan": -0.20345776460286577
+    },
+    {
+      "id": "accent-42",
+      "event": "cut-42",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "layered-mask-reveal",
+      "gain": 0.06,
+      "pan": -0.054141171363730436
+    },
+    {
+      "id": "accent-43",
+      "event": "cut-43",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "synchronized-comparison",
+      "gain": 0.06,
+      "pan": 0.282569096165396
+    },
+    {
+      "id": "accent-44",
+      "event": "cut-44",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "painterly-scene-motion",
+      "gain": 0.06,
+      "pan": -0.35875010699232884
+    },
+    {
+      "id": "accent-45",
+      "event": "cut-45",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "abstract-field-sculpture",
+      "gain": 0.06,
+      "pan": 0.24163822974732124
+    },
+    {
+      "id": "accent-46",
+      "event": "cut-46",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "reactive-icon-field",
+      "gain": 0.06,
+      "pan": 0.005667201133196533
+    },
+    {
+      "id": "accent-47",
+      "event": "cut-47",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "ink-fluid-type",
+      "gain": 0.06,
+      "pan": -0.24991917041755216
+    },
+    {
+      "id": "accent-48",
+      "event": "cut-48",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "paper-fold-engineering",
+      "gain": 0.065,
+      "pan": 0.35951585377167955
+    },
+    {
+      "id": "accent-49",
+      "event": "cut-49",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "mechanical-assembly-choreography",
+      "gain": 0.065,
+      "pan": -0.27540706825283284
+    },
+    {
+      "id": "accent-50",
+      "event": "cut-50",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "miniature-diorama",
+      "gain": 0.065,
+      "pan": 0.04291023606741226
+    },
+    {
+      "id": "accent-51",
+      "event": "cut-51",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "semantic-atlas-camera",
+      "gain": 0.065,
+      "pan": 0.21270643161256952
+    },
+    {
+      "id": "accent-52",
+      "event": "cut-52",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "cinematic-point-cloud",
+      "gain": 0.065,
+      "pan": -0.35371786384728515
+    },
+    {
+      "id": "accent-53",
+      "event": "cut-53",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "scientific-macro-cinema",
+      "gain": 0.065,
+      "pan": 0.30414775719721626
+    },
+    {
+      "id": "accent-54",
+      "event": "cut-54",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "field-flow-overlay",
+      "gain": 0.065,
+      "pan": -0.0907042544327029
+    },
+    {
+      "id": "accent-55",
+      "event": "cut-55",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "figure-ground-inversion",
+      "gain": 0.065,
+      "pan": -0.17161027849454857
+    },
+    {
+      "id": "accent-56",
+      "event": "cut-56",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "clay-stop-motion",
+      "gain": 0.065,
+      "pan": 0.34146199202047167
+    },
+    {
+      "id": "accent-57",
+      "event": "cut-57",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "elastic-character-performance",
+      "gain": 0.065,
+      "pan": -0.3273355733646892
+    },
+    {
+      "id": "accent-58",
+      "event": "cut-58",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "cursor-led-ui-demo",
+      "gain": 0.065,
+      "pan": 0.13684227115645287
+    },
+    {
+      "id": "accent-59",
+      "event": "cut-59",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "continuous-terrain-flight",
+      "gain": 0.065,
+      "pan": 0.12738100990505105
+    },
+    {
+      "id": "accent-60",
+      "event": "cut-60",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "archival-schematic",
+      "gain": 0.065,
+      "pan": -0.32297199564408485
+    },
+    {
+      "id": "accent-61",
+      "event": "cut-61",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "layered-mask-reveal",
+      "gain": 0.065,
+      "pan": 0.3445471731990129
+    },
+    {
+      "id": "accent-62",
+      "event": "cut-62",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "synchronized-comparison",
+      "gain": 0.065,
+      "pan": -0.18048193731126255
+    },
+    {
+      "id": "accent-63",
+      "event": "cut-63",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "mechanical-assembly-choreography",
+      "gain": 0.065,
+      "pan": -0.08082612646073561
+    },
+    {
+      "id": "accent-64",
+      "event": "cut-64",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "painterly-scene-motion",
+      "gain": 0.065,
+      "pan": 0.298585449449794
+    },
+    {
+      "id": "accent-65",
+      "event": "cut-65",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "abstract-field-sculpture",
+      "gain": 0.065,
+      "pan": -0.355468321852469
+    },
+    {
+      "id": "accent-66",
+      "event": "cut-66",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "reactive-icon-field",
+      "gain": 0.065,
+      "pan": 0.22082651674356749
+    },
+    {
+      "id": "accent-67",
+      "event": "cut-67",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "paper-fold-engineering",
+      "gain": 0.065,
+      "pan": 0.032795587889385996
+    },
+    {
+      "id": "accent-68",
+      "event": "cut-68",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "mechanical-assembly-choreography",
+      "gain": 0.065,
+      "pan": -0.2687475823938572
+    },
+    {
+      "id": "accent-69",
+      "event": "cut-69",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "miniature-diorama",
+      "gain": 0.065,
+      "pan": 0.3598996302202096
+    },
+    {
+      "id": "accent-70",
+      "event": "cut-70",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "semantic-atlas-camera",
+      "gain": 0.065,
+      "pan": -0.25713943220916863
+    },
+    {
+      "id": "accent-71",
+      "event": "cut-71",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "cinematic-point-cloud",
+      "gain": 0.065,
+      "pan": 0.015833704816713864
+    },
+    {
+      "id": "accent-72",
+      "event": "cut-72",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "scientific-macro-cinema",
+      "gain": 0.07,
+      "pan": 0.23400314904301184
+    },
+    {
+      "id": "accent-73",
+      "event": "cut-73",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "field-flow-overlay",
+      "gain": 0.07,
+      "pan": -0.35776019521805963
+    },
+    {
+      "id": "accent-74",
+      "event": "cut-74",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "figure-ground-inversion",
+      "gain": 0.07,
+      "pan": 0.288757713178224
+    },
+    {
+      "id": "accent-75",
+      "event": "cut-75",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "clay-stop-motion",
+      "gain": 0.07,
+      "pan": -0.06417391911814416
+    },
+    {
+      "id": "accent-76",
+      "event": "cut-76",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "ink-fluid-type",
+      "gain": 0.07,
+      "pan": -0.19498648390585668
+    },
+    {
+      "id": "accent-77",
+      "event": "cut-77",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "chalk-drawn-motion",
+      "gain": 0.07,
+      "pan": 0.3490890768426827
+    },
+    {
+      "id": "accent-78",
+      "event": "cut-78",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "causal-scan-trace",
+      "gain": 0.07,
+      "pan": -0.3151040997910399
+    },
+    {
+      "id": "accent-79",
+      "event": "cut-79",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "fabric-light-sculpture",
+      "gain": 0.07,
+      "pan": 0.11134250022476555
+    },
+    {
+      "id": "accent-80",
+      "event": "cut-80",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "retro-broadcast-design",
+      "gain": 0.07,
+      "pan": 0.15240992028934278
+    },
+    {
+      "id": "accent-81",
+      "event": "cut-81",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "pixel-world-cinema",
+      "gain": 0.07,
+      "pan": -0.3340445850471614
+    },
+    {
+      "id": "accent-82",
+      "event": "cut-82",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "spatial-interface-motion",
+      "gain": 0.07,
+      "pan": 0.335697581980863
+    },
+    {
+      "id": "accent-83",
+      "event": "cut-83",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "subject-registered-overlays",
+      "gain": 0.07,
+      "pan": -0.15647828403539837
+    },
+    {
+      "id": "accent-84",
+      "event": "cut-84",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "fiber-macro-worlds",
+      "gain": 0.07,
+      "pan": -0.10705078511910425
+    },
+    {
+      "id": "accent-85",
+      "event": "cut-85",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "fabric-light-sculpture",
+      "gain": 0.07,
+      "pan": 0.3129013894516291
+    },
+    {
+      "id": "accent-86",
+      "event": "cut-86",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "paper-fold-engineering",
+      "gain": 0.07,
+      "pan": -0.35016218134927435
+    },
+    {
+      "id": "accent-87",
+      "event": "cut-87",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "mechanical-assembly-choreography",
+      "gain": 0.07,
+      "pan": 0.1987572195443857
+    },
+    {
+      "id": "accent-88",
+      "event": "cut-88",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "miniature-diorama",
+      "gain": 0.07,
+      "pan": 0.05973720716121256
+    },
+    {
+      "id": "accent-89",
+      "event": "cut-89",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "semantic-atlas-camera",
+      "gain": 0.07,
+      "pan": -0.28604550465741424
+    },
+    {
+      "id": "accent-90",
+      "event": "cut-90",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "cinematic-point-cloud",
+      "gain": 0.07,
+      "pan": 0.3582338154621243
+    },
+    {
+      "id": "accent-91",
+      "event": "cut-91",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "scientific-macro-cinema",
+      "gain": 0.07,
+      "pan": -0.23740741366861498
+    },
+    {
+      "id": "accent-92",
+      "event": "cut-92",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "field-flow-overlay",
+      "gain": 0.07,
+      "pan": -0.011332997746850176
+    },
+    {
+      "id": "accent-93",
+      "event": "cut-93",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "figure-ground-inversion",
+      "gain": 0.07,
+      "pan": 0.25396724271859183
+    },
+    {
+      "id": "accent-94",
+      "event": "cut-94",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "clay-stop-motion",
+      "gain": 0.07,
+      "pan": -0.3597651192434923
+    },
+    {
+      "id": "accent-95",
+      "event": "cut-95",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "continuous-terrain-flight",
+      "gain": 0.07,
+      "pan": 0.2717232238192585
+    },
+    {
+      "id": "accent-96",
+      "event": "cut-96",
+      "offset": 0,
+      "duration": 0.19999999999998863,
+      "voice": "ink-fluid-type",
+      "gain": 0.07500000000000001,
+      "pan": -0.03727811996513082
+    },
+    {
+      "id": "accent-97",
+      "event": "cut-97",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "chalk-drawn-motion",
+      "gain": 0.07500000000000001,
+      "pan": -0.2172522614387644
+    },
+    {
+      "id": "accent-98",
+      "event": "cut-98",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "causal-scan-trace",
+      "gain": 0.07500000000000001,
+      "pan": 0.3547281354427362
+    },
+    {
+      "id": "accent-99",
+      "event": "cut-99",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "retro-broadcast-design",
+      "gain": 0.07500000000000001,
+      "pan": -0.3010781409279634
+    },
+    {
+      "id": "accent-100",
+      "event": "cut-100",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "pixel-world-cinema",
+      "gain": 0.07500000000000001,
+      "pan": 0.0852086452590276
+    },
+    {
+      "id": "accent-101",
+      "event": "cut-101",
+      "offset": 0,
+      "duration": 0.19999999999998863,
+      "voice": "spatial-interface-motion",
+      "gain": 0.07500000000000001,
+      "pan": 0.1765708719257052
+    },
+    {
+      "id": "accent-102",
+      "event": "cut-102",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "subject-registered-overlays",
+      "gain": 0.07500000000000001,
+      "pan": -0.34321482505434775
+    },
+    {
+      "id": "accent-103",
+      "event": "cut-103",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "fiber-macro-worlds",
+      "gain": 0.07500000000000001,
+      "pan": 0.32493622772008546
+    },
+    {
+      "id": "accent-104",
+      "event": "cut-104",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "fabric-light-sculpture",
+      "gain": 0.07500000000000001,
+      "pan": -0.1315835031004445
+    },
+    {
+      "id": "accent-105",
+      "event": "cut-105",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "elastic-character-performance",
+      "gain": 0.07500000000000001,
+      "pan": -0.1326658006174973
+    },
+    {
+      "id": "accent-106",
+      "event": "cut-106",
+      "offset": 0,
+      "duration": 0.19999999999998863,
+      "voice": "cursor-led-ui-demo",
+      "gain": 0.07500000000000001,
+      "pan": 0.3254353883718196
+    },
+    {
+      "id": "accent-107",
+      "event": "cut-107",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "continuous-terrain-flight",
+      "gain": 0.07500000000000001,
+      "pan": -0.34286190340463657
+    },
+    {
+      "id": "accent-108",
+      "event": "cut-108",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "archival-schematic",
+      "gain": 0.07500000000000001,
+      "pan": 0.1755560205169624
+    },
+    {
+      "id": "accent-109",
+      "event": "cut-109",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "layered-mask-reveal",
+      "gain": 0.07500000000000001,
+      "pan": 0.08633862921076553
+    },
+    {
+      "id": "accent-110",
+      "event": "cut-110",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "synchronized-comparison",
+      "gain": 0.07500000000000001,
+      "pan": -0.30171442732827575
+    },
+    {
+      "id": "accent-111",
+      "event": "cut-111",
+      "offset": 0,
+      "duration": 0.19999999999998863,
+      "voice": "painterly-scene-motion",
+      "gain": 0.07500000000000001,
+      "pan": 0.3545278961403454
+    },
+    {
+      "id": "accent-112",
+      "event": "cut-112",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "painterly-scene-motion",
+      "gain": 0.07500000000000001,
+      "pan": -0.21632338443790589
+    },
+    {
+      "id": "accent-113",
+      "event": "cut-113",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "abstract-field-sculpture",
+      "gain": 0.07500000000000001,
+      "pan": -0.03843516005927533
+    },
+    {
+      "id": "accent-114",
+      "event": "cut-114",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "reactive-icon-field",
+      "gain": 0.07500000000000001,
+      "pan": 0.27248501918865387
+    },
+    {
+      "id": "accent-115",
+      "event": "cut-115",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "ink-fluid-type",
+      "gain": 0.07500000000000001,
+      "pan": -0.3597212180884235
+    },
+    {
+      "id": "accent-116",
+      "event": "cut-116",
+      "offset": 0,
+      "duration": 0.19999999999998863,
+      "voice": "chalk-drawn-motion",
+      "gain": 0.07500000000000001,
+      "pan": 0.2531412987770925
+    },
+    {
+      "id": "accent-117",
+      "event": "cut-117",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "causal-scan-trace",
+      "gain": 0.07500000000000001,
+      "pan": -0.01017002577076674
+    },
+    {
+      "id": "accent-118",
+      "event": "cut-118",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "retro-broadcast-design",
+      "gain": 0.07500000000000001,
+      "pan": -0.23828080979087882
+    },
+    {
+      "id": "accent-119",
+      "event": "cut-119",
+      "offset": 0,
+      "duration": 0.20000000000000284,
+      "voice": "pixel-world-cinema",
+      "gain": 0.07500000000000001,
+      "pan": 0.35834705396457295
+    },
+    {
+      "id": "accent-120",
+      "event": "cut-120",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "spatial-interface-motion",
+      "gain": 0.08,
+      "pan": -0.28533757316191916
+    },
+    {
+      "id": "accent-121",
+      "event": "cut-121",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "subject-registered-overlays",
+      "gain": 0.08,
+      "pan": 0.058589535862926014
+    },
+    {
+      "id": "accent-122",
+      "event": "cut-122",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "fiber-macro-worlds",
+      "gain": 0.08,
+      "pan": 0.19972627069104873
+    },
+    {
+      "id": "accent-123",
+      "event": "cut-123",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "fabric-light-sculpture",
+      "gain": 0.08,
+      "pan": -0.3504304920963378
+    },
+    {
+      "id": "accent-124",
+      "event": "cut-124",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "elastic-character-performance",
+      "gain": 0.08,
+      "pan": 0.31232439521725275
+    },
+    {
+      "id": "accent-125",
+      "event": "cut-125",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "cursor-led-ui-demo",
+      "gain": 0.08,
+      "pan": -0.10593936771151294
+    },
+    {
+      "id": "accent-126",
+      "event": "cut-126",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "continuous-terrain-flight",
+      "gain": 0.08,
+      "pan": -0.1575252980893748
+    },
+    {
+      "id": "accent-127",
+      "event": "cut-127",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "chalk-drawn-motion",
+      "gain": 0.08,
+      "pan": 0.3361160663816167
+    },
+    {
+      "id": "accent-128",
+      "event": "cut-128",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "archival-schematic",
+      "gain": 0.08,
+      "pan": -0.3336090623471334
+    },
+    {
+      "id": "accent-129",
+      "event": "cut-129",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "layered-mask-reveal",
+      "gain": 0.08,
+      "pan": 0.15135504809243952
+    },
+    {
+      "id": "accent-130",
+      "event": "cut-130",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "synchronized-comparison",
+      "gain": 0.08,
+      "pan": 0.11244836168809791
+    },
+    {
+      "id": "accent-131",
+      "event": "cut-131",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "painterly-scene-motion",
+      "gain": 0.08,
+      "pan": -0.31566511751087173
+    },
+    {
+      "id": "accent-132",
+      "event": "cut-132",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "abstract-field-sculpture",
+      "gain": 0.08,
+      "pan": 0.34880297708248775
+    },
+    {
+      "id": "accent-133",
+      "event": "cut-133",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "reactive-icon-field",
+      "gain": 0.08,
+      "pan": -0.19400741588495257
+    },
+    {
+      "id": "accent-134",
+      "event": "cut-134",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "paper-fold-engineering",
+      "gain": 0.08,
+      "pan": -0.06531843810655727
+    },
+    {
+      "id": "accent-135",
+      "event": "cut-135",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "mechanical-assembly-choreography",
+      "gain": 0.08,
+      "pan": 0.28945102162960834
+    },
+    {
+      "id": "accent-136",
+      "event": "cut-136",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "miniature-diorama",
+      "gain": 0.08,
+      "pan": -0.357628741765394
+    },
+    {
+      "id": "accent-137",
+      "event": "cut-137",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "semantic-atlas-camera",
+      "gain": 0.08,
+      "pan": 0.23311776019481947
+    },
+    {
+      "id": "accent-138",
+      "event": "cut-138",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "cinematic-point-cloud",
+      "gain": 0.08,
+      "pan": 0.01699598566951969
+    },
+    {
+      "id": "accent-139",
+      "event": "cut-139",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "scientific-macro-cinema",
+      "gain": 0.08,
+      "pan": -0.2579523735521753
+    },
+    {
+      "id": "accent-140",
+      "event": "cut-140",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "field-flow-overlay",
+      "gain": 0.08,
+      "pan": 0.3599252230411473
+    },
+    {
+      "id": "accent-141",
+      "event": "cut-141",
+      "offset": 0,
+      "duration": 0.10000000000000853,
+      "voice": "figure-ground-inversion",
+      "gain": 0.08,
+      "pan": -0.2679720373999031
+    },
+    {
+      "id": "accent-142",
+      "event": "cut-142",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "clay-stop-motion",
+      "gain": 0.08,
+      "pan": 0.031636765113988594
+    },
+    {
+      "id": "accent-143",
+      "event": "cut-143",
+      "offset": 0,
+      "duration": 0.09999999999999432,
+      "voice": "archival-schematic",
+      "gain": 0.08,
+      "pan": 0.22174424898200898
+    },
+    {
+      "id": "accent-144",
+      "event": "cut-144",
+      "offset": 0,
+      "duration": 0.3,
+      "voice": "resolve",
+      "gain": 0.12,
+      "pan": -0.35565049369490864
     }
   ],
   "text": [
     {
-      "id": "opening",
-      "text": "Make room.",
-      "enter": 0,
-      "readable_from": 0.6,
-      "readable_until": 3.6,
-      "exit": 4.2,
-      "min_hold": 2.5,
-      "bounds": {
-        "x": 120,
-        "y": 70,
-        "width": 1680,
-        "height": 240
-      }
-    },
-    {
-      "id": "invocation",
-      "text": "$motion-skills",
-      "enter": 4.2,
-      "readable_from": 5.4,
-      "readable_until": 9.3,
-      "exit": 9.6,
-      "min_hold": 3,
+      "id": "repository-address",
+      "text": "github.com/LIghtJUNction/motion-skills",
+      "enter": 81.8,
+      "readable_from": 82.19999999999999,
+      "readable_until": 86,
+      "exit": 86,
+      "min_hold": 3.6,
       "bounds": {
         "x": 180,
-        "y": 370,
+        "y": 966,
         "width": 1560,
-        "height": 180
-      }
-    },
-    {
-      "id": "brief",
-      "text": "A longer film. In the Fable style.",
-      "enter": 4.8,
-      "readable_from": 5.4,
-      "readable_until": 9.3,
-      "exit": 9.6,
-      "min_hold": 3,
-      "bounds": {
-        "x": 180,
-        "y": 735,
-        "width": 1560,
-        "height": 100
-      }
-    },
-    {
-      "id": "breath",
-      "text": "One frame. Every possibility.",
-      "enter": 26.4,
-      "readable_from": 27.8,
-      "readable_until": 30.9,
-      "exit": 31.2,
-      "min_hold": 3,
-      "bounds": {
-        "x": 130,
-        "y": 330,
-        "width": 740,
-        "height": 400
-      }
-    },
-    {
-      "id": "routing",
-      "text": "One call. The right methods.",
-      "enter": 46.2,
-      "readable_from": 47.1,
-      "readable_until": 52.5,
-      "exit": 52.8,
-      "min_hold": 4,
-      "bounds": {
-        "x": 150,
-        "y": 90,
-        "width": 1620,
-        "height": 130
-      }
-    },
-    {
-      "id": "routing-methods",
-      "text": "fable-promo / paper-fold-engineering / fiber-macro-worlds / clay-stop-motion / pixel-world-cinema / soft-type-reveals",
-      "enter": 46.2,
-      "readable_from": 48,
-      "readable_until": 52.5,
-      "exit": 52.8,
-      "min_hold": 4,
-      "bounds": {
-        "x": 150,
-        "y": 300,
-        "width": 1620,
-        "height": 620
-      }
-    },
-    {
-      "id": "composition",
-      "text": "One shared timeline.",
-      "enter": 52.8,
-      "readable_from": 53.2,
-      "readable_until": 55,
-      "exit": 55.2,
-      "min_hold": 1.6,
-      "bounds": {
-        "x": 150,
-        "y": 95,
-        "width": 1620,
-        "height": 100
-      }
-    },
-    {
-      "id": "editable",
-      "text": "Change a parameter. Keep the composition.",
-      "enter": 55.2,
-      "readable_from": 55.8,
-      "readable_until": 60.9,
-      "exit": 61.2,
-      "min_hold": 4,
-      "bounds": {
-        "x": 150,
-        "y": 95,
-        "width": 1620,
-        "height": 100
-      }
-    },
-    {
-      "id": "depth",
-      "text": "Same clock / depth = 0.15 / depth = 1.00",
-      "enter": 55.2,
-      "readable_from": 58.2,
-      "readable_until": 60.9,
-      "exit": 61.2,
-      "min_hold": 2.4,
-      "bounds": {
-        "x": 180,
-        "y": 820,
-        "width": 1560,
-        "height": 190
-      }
-    },
-    {
-      "id": "title",
-      "text": "Motion Skills",
-      "enter": 66,
-      "readable_from": 66.6,
-      "readable_until": 71.966,
-      "exit": 72,
-      "min_hold": 5,
-      "bounds": {
-        "x": 150,
-        "y": 310,
-        "width": 1620,
-        "height": 240
-      }
-    },
-    {
-      "id": "call",
-      "text": "$motion-skills",
-      "enter": 66,
-      "readable_from": 66.6,
-      "readable_until": 71.966,
-      "exit": 72,
-      "min_hold": 5,
-      "bounds": {
-        "x": 180,
-        "y": 600,
-        "width": 1560,
-        "height": 90
-      }
-    },
-    {
-      "id": "closing",
-      "text": "Describe your film. Let the skills compose.",
-      "enter": 66,
-      "readable_from": 66.6,
-      "readable_until": 71.966,
-      "exit": 72,
-      "min_hold": 5,
-      "bounds": {
-        "x": 180,
-        "y": 755,
-        "width": 1560,
-        "height": 80
+        "height": 84
       }
     }
   ],
   "creative": {
-    "concept": "An editable frame is built, interpreted in different materials, composed by real technique owners, and changed by a real scene parameter.",
-    "invariant": "Left and right bracket contours at common design coordinates; shared inner corners and center.",
-    "evidence": "Material scenes are original visual illustrations, not measurements. Invocation, method IDs and source editability are repository facts.",
-    "palette": {
-      "paper": "#f5f2e9",
-      "ink": "#172126",
-      "blue": "#254edb",
-      "coral": "#ef5939",
-      "lemon": "#e8ef71"
-    },
-    "comparison": {
-      "parameter": "depth",
-      "values": [
-        0.15,
-        1
-      ],
-      "clock": "shared scene seconds"
-    },
+    "concept": "The collection demonstrates the breadth of its entire visual vocabulary by constructing the same abstract loop in 144 materially different ways.",
+    "invariant": "One organic annular loop, shared outer and inner contours, center, scale and three stable crest landmarks.",
+    "evidence": "All pictures and sound are authored illustrations. No real interface capture, physical measurement, recorded footage or reference audio is presented.",
+    "look_count": 144,
+    "construction_families": 27,
     "selected_skills": [
       "abstract-field-sculpture",
       "archival-schematic",
       "causal-scan-trace",
+      "chalk-drawn-motion",
       "cinematic-point-cloud",
       "clay-stop-motion",
+      "continuous-terrain-flight",
+      "cursor-led-ui-demo",
+      "elastic-character-performance",
       "fable-promo",
       "fabric-light-sculpture",
       "fiber-macro-worlds",
+      "field-flow-overlay",
       "figure-ground-inversion",
       "ink-fluid-type",
       "layered-mask-reveal",
       "mechanical-assembly-choreography",
+      "miniature-diorama",
       "painterly-scene-motion",
       "palette-led-montage",
       "paper-fold-engineering",
       "pixel-world-cinema",
+      "reactive-icon-field",
+      "retro-broadcast-design",
+      "scientific-macro-cinema",
       "semantic-atlas-camera",
       "soft-type-reveals",
       "spatial-interface-motion",
+      "subject-registered-overlays",
       "synchronized-comparison"
-    ]
+    ],
+    "phases": [
+      {
+        "index": 0,
+        "looks": 24,
+        "frames_per_look": 36,
+        "seconds_per_look": 1.2,
+        "start": 0,
+        "end": 28.8
+      },
+      {
+        "index": 1,
+        "looks": 24,
+        "frames_per_look": 27,
+        "seconds_per_look": 0.9,
+        "start": 28.8,
+        "end": 50.4
+      },
+      {
+        "index": 2,
+        "looks": 24,
+        "frames_per_look": 18,
+        "seconds_per_look": 0.6,
+        "start": 50.4,
+        "end": 64.8
+      },
+      {
+        "index": 3,
+        "looks": 24,
+        "frames_per_look": 12,
+        "seconds_per_look": 0.4,
+        "start": 64.8,
+        "end": 74.4
+      },
+      {
+        "index": 4,
+        "looks": 24,
+        "frames_per_look": 6,
+        "seconds_per_look": 0.2,
+        "start": 74.4,
+        "end": 79.2
+      },
+      {
+        "index": 5,
+        "looks": 24,
+        "frames_per_look": 3,
+        "seconds_per_look": 0.1,
+        "start": 79.2,
+        "end": 81.6
+      }
+    ],
+    "copy_policy": "The repository address appears in one continuous final interval; no other words, numbers, labels or title cards enter the picture."
   }
 }

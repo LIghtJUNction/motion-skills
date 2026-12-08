@@ -1,57 +1,19 @@
-# Open Frame — a Motion Skills film
+# One Form, Every Motion
 
 [中文](showreel.zh-CN.md) · [Return to the exhibition](../README.md)
 
-**[Watch or download the full 72-second film](https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v1/motion-skills-film.mp4)**
+**[Watch or download the full 86-second film](https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v2/motion-skills-film.mp4)**
 
-<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v1/motion-skills-film.mp4">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v1/motion-skills-film.gif" alt="Open Frame — an editable frame moves through paper, clay, ink, fiber and spatial compositions. This silent 12-second preview links to the full 72-second film with sound." width="100%" />
+<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v2/motion-skills-film.mp4">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v2/motion-skills-film.gif" alt="One Form, Every Motion: one abstract loop passes through paper, clay, fiber, ink, pixels, metal, fields and miniature worlds. This silent 12-second montage contains 48 looks and links to the complete 86-second film with sound." width="100%" />
 </a>
 
-**One editable frame, many ways to move.** *Open Frame* follows a pair of brackets through folding, pressing, weaving, assembly and changes in space. Its 27 shots combine 20 motion techniques under a Fable-style edit, preserving a recognizable contour as the material and action change. The [production plan](../studio/showreel/plan.json) records the shots, selected techniques and reading intervals.
+**One abstract loop, 144 visual constructions.** The same shape becomes folded paper, sculpted clay, woven yarn, transmitted light, moving ink, painted marks, miniature worlds, mechanical parts, sampled points and spatial fields. Its center, opening and contour remain the common reference as the construction changes.
 
-The full film runs for 72 seconds at 1920 × 1080 and 30 fps, with an original soundtrack. The GIF above is a silent, 12-second preview. The [Release manifest](https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v1/manifest.json) identifies the rendered source commit and the media checksums.
+The film covers **all 30 visual skills** in the current collection: 27 construction families supply five looks each, nine further looks combine techniques, and Fable editing, palette direction and the final type reveal govern the film as a whole. These are 144 authored interpretations of the collection, rather than 144 new skill packages. The [coverage record](../studio/showreel/coverage.json) maps every construction to its techniques.
 
-## What the film demonstrates
+The edit gets faster in six stages: **1.2 → 0.9 → 0.6 → 0.4 → 0.2 → 0.1 seconds per look**, with 24 looks in each stage. Hard match cuts carry the same abstract form through the changes. The picture contains no titles or explanatory labels; the repository address appears once, during the final hold.
 
-| Technique group | What happens on screen |
-| --- | --- |
-| Material and drawing | Paper folds, clay changes pose, ink settles and fiber grows; fabric, paint, pixels and schematic linework interpret the same frame. |
-| Editing and reveal | Match cuts preserve the contour; palette changes, figure–ground inversion and layered masks change how it reads. |
-| Form and space | Parts assemble, layers separate, coherent points retain the shape and a continuous field changes its surface. |
-| Selection and revision | Six real skill IDs explain their roles; a shared timeline aligns form, material and sound; changing `depth` alters one of two views running on the same clock. |
+The full film is **86 seconds, 1920 × 1080, 30 fps**, with an original score whose pulses follow the accelerating edit. The GIF above is a separate **12-second, 48-look, silent preview**. See the [production notes](../studio/showreel/README.md) for editable sources, render commands and review scope, or the [Release manifest](https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v2/manifest.json) for the rendered commit and media checksums.
 
-These are original visual illustrations, including the routing diagram and parameter controls. They are not recordings of a product interface or physical measurements. The underlying manual invocation, method selection and composition rules are documented in the [director](../skills/motion-skills/SKILL.md); the [film source](../studio/showreel/README.md) explains how this particular demonstration implements them.
-
-## Make a film for your own project
-
-Install the director:
-
-```bash
-npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
-```
-
-Invoke it manually and describe the project, audience, duration and destination. The director then selects and combines relevant available techniques. You can request a style without naming every child skill. See the [installation and invocation guide](guide.md#install-the-director) for host-specific details.
-
-```text
-$motion-skills Make a 72-second promotional film for this project.
-Read the repository and explain its actual mechanism through motion.
-Use Fable-style match cuts, varied materials and a measured-to-fast rhythm.
-Choose and combine suitable techniques, develop original imagery,
-render the film, and inspect the full timeline before delivery.
-```
-
-## Edit and render the source
-
-The film is authored in [film.mjs](../studio/showreel/film.mjs) and [materials.mjs](../studio/showreel/materials.mjs), with timing in [plan.json](../studio/showreel/plan.json) and music in [showreel-score.mjs](../tools/showreel-score.mjs). Its 19 object sounds resolve their onset times from the same named events as the visuals. The MP4 and GIF live in the versioned Release; editable code remains in the repository.
-
-With Node.js 20 or newer, FFmpeg, DejaVu Sans and Noto Sans CJK installed, run from the repository root:
-
-```bash
-npm ci
-node tools/render-showreel.mjs
-```
-
-The command fetches a pinned, checksum-verified Space Grotesk font, then produces the film, README preview, render manifest and technical inspection in `dist/showreel/`. The [production notes](../studio/showreel/README.md) document technique ownership, source provenance and the scope of completed checks. The [publication workflow](../.github/workflows/showreel-release.yml) binds each Release to its source commit and checks asset digests before reusing an upload; a changed film requires a new Release version.
-
-[Open the Release](https://github.com/LIghtJUNction/motion-skills/releases/tag/showreel-2026-12-08-v1) · [Explore the skills](guide.md#explore-the-collection)
+[Open the Release](https://github.com/LIghtJUNction/motion-skills/releases/tag/showreel-2026-12-08-v2) · [Use the director for your own project](guide.md#install-the-director)

@@ -8,6 +8,8 @@ on:
       - 'studio/showreel/**'
       - 'tools/render-showreel.mjs'
       - 'tools/showreel-score.mjs'
+      - 'tools/plan-showreel.mjs'
+      - 'tools/check-showreel.mjs'
       - 'tools/publish-showreel.py'
       - '.github/workflows/showreel-release.yml'
 
@@ -34,8 +36,10 @@ jobs:
           npm ci --no-audit --no-fund
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-dejavu-core fonts-noto-cjk
-      - name: Render the film and README preview
-        run: node tools/render-showreel.mjs
+      - name: Check construction coverage and render the film
+        run: |
+          node tools/check-showreel.mjs
+          node tools/render-showreel.mjs
       - name: Inspect and publish immutable Release assets
         env:
           GH_TOKEN: ${{ github.token }}
@@ -46,6 +50,8 @@ jobs:
         with:
           name: showreel-publication
           path: |
+            dist/showreel/acceptance.json
+            dist/showreel/review-*/inspection/report.json
             dist/showreel/manifest.json
             dist/showreel/published-release.json
             dist/showreel/publication-receipt.json

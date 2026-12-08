@@ -1,0 +1,942 @@
+{
+  "schema_version": 1,
+  "title": "One Form, Every Motion",
+  "look_count": 144,
+  "visual_skills": [
+    "abstract-field-sculpture",
+    "archival-schematic",
+    "causal-scan-trace",
+    "chalk-drawn-motion",
+    "cinematic-point-cloud",
+    "clay-stop-motion",
+    "continuous-terrain-flight",
+    "cursor-led-ui-demo",
+    "elastic-character-performance",
+    "fable-promo",
+    "fabric-light-sculpture",
+    "fiber-macro-worlds",
+    "field-flow-overlay",
+    "figure-ground-inversion",
+    "ink-fluid-type",
+    "layered-mask-reveal",
+    "mechanical-assembly-choreography",
+    "miniature-diorama",
+    "painterly-scene-motion",
+    "palette-led-montage",
+    "paper-fold-engineering",
+    "pixel-world-cinema",
+    "reactive-icon-field",
+    "retro-broadcast-design",
+    "scientific-macro-cinema",
+    "semantic-atlas-camera",
+    "soft-type-reveals",
+    "spatial-interface-motion",
+    "subject-registered-overlays",
+    "synchronized-comparison"
+  ],
+  "global_roles": {
+    "fable-promo": "Registered hard match cuts and six accelerating edit stages.",
+    "palette-led-montage": "Shared subject/background/accent roles across the authored material set.",
+    "soft-type-reveals": "One final readable address."
+  },
+  "families": [
+    {
+      "id": "paper-fold-engineering",
+      "looks": [
+        {
+          "id": "accordion-paper",
+          "label": "Accordion paper",
+          "construction": "A connected radial concertina with alternating raised creases."
+        },
+        {
+          "id": "cut-paper-strata",
+          "label": "Cut paper strata",
+          "construction": "Six separately cut cardstock layers expose a deep stepped aperture."
+        },
+        {
+          "id": "origami-facets",
+          "label": "Origami facets",
+          "construction": "Hinged triangular faces share radial edges and fold into a faceted loop."
+        },
+        {
+          "id": "quilled-paper",
+          "label": "Quilled paper",
+          "construction": "Thin rolled strips form tightly packed open paper curls."
+        },
+        {
+          "id": "paper-lantern",
+          "label": "Paper lantern",
+          "construction": "Translucent curved paper panels are held between structural ribs."
+        }
+      ]
+    },
+    {
+      "id": "cinematic-point-cloud",
+      "looks": [
+        {
+          "id": "digital-pearl-samples",
+          "label": "Pearl constellation",
+          "construction": "Persistent pearl instances sample the loop with spherical diffuse and moving specular light."
+        },
+        {
+          "id": "digital-prismatic-chips",
+          "label": "Prismatic chips",
+          "construction": "Individually oriented triangular glass chips reveal the contour through finite mesh samples."
+        },
+        {
+          "id": "digital-survey-net",
+          "label": "Survey constellation",
+          "construction": "A sparse connected sample net retains its rest geometry while a scan lights nodes in order."
+        },
+        {
+          "id": "digital-combed-streaks",
+          "label": "Combed light",
+          "construction": "Persistent elongated splats follow the local tangent, with bounded coherent orientation travel."
+        },
+        {
+          "id": "digital-velvet-density",
+          "label": "Velvet density",
+          "construction": "Layered translucent elliptical splats accumulate into a soft density volume."
+        }
+      ]
+    },
+    {
+      "id": "clay-stop-motion",
+      "looks": [
+        {
+          "id": "hand-rolled-clay",
+          "label": "Hand rolled clay",
+          "construction": "A hand-rolled clay coil carries persistent thumbprints and held compression poses."
+        },
+        {
+          "id": "clay-pebble-relief",
+          "label": "Clay pebble relief",
+          "construction": "Separate soft pebbles settle into an interlocking sculpted relief."
+        },
+        {
+          "id": "millefiori-clay",
+          "label": "Millefiori clay",
+          "construction": "Cut clay canes expose pre-authored nested colored interiors."
+        },
+        {
+          "id": "carved-terracotta",
+          "label": "Carved terracotta",
+          "construction": "A concave fired-clay band reveals tool grooves and engraved channels."
+        },
+        {
+          "id": "glazed-clay",
+          "label": "Glazed clay",
+          "construction": "A pinched ceramic form has a pooled glaze, dry edge and individually placed inlays."
+        }
+      ]
+    },
+    {
+      "id": "retro-broadcast-design",
+      "looks": [
+        {
+          "id": "digital-riso-sunprint",
+          "label": "Riso sunprint",
+          "construction": "Offset ink plates, radial studio rays and stable paper grain form a print-era broadcast image."
+        },
+        {
+          "id": "digital-airbrush-studio",
+          "label": "Airbrush studio",
+          "construction": "A clean airbrushed shell sits over an animated pastel studio burst with bounded sparkle."
+        },
+        {
+          "id": "digital-phosphor-signal",
+          "label": "Phosphor signal",
+          "construction": "A clean loop is sampled into three-channel phosphor columns with restrained scan structure."
+        },
+        {
+          "id": "digital-halftone-cutout",
+          "label": "Halftone cutout",
+          "construction": "Hard-edged cutout registration, halftone coverage and a moving accent ray create a graphic collage."
+        },
+        {
+          "id": "digital-vector-broadcast",
+          "label": "Vector broadcast",
+          "construction": "A scanning vector contour retains ordered phosphor persistence inside a rounded display aperture."
+        }
+      ]
+    },
+    {
+      "id": "fiber-macro-worlds",
+      "looks": [
+        {
+          "id": "cable-knit",
+          "label": "Cable knit",
+          "construction": "V-shaped yarn loops connect in five continuous knitted courses."
+        },
+        {
+          "id": "felt-tufts",
+          "label": "Felt tufts",
+          "construction": "Stable wool bundles cluster into a soft and visibly fibrous sculpture."
+        },
+        {
+          "id": "braided-rope",
+          "label": "Braided rope",
+          "construction": "Three continuous cords exchange front and rear order around the loop."
+        },
+        {
+          "id": "patchwork-stitches",
+          "label": "Patchwork stitches",
+          "construction": "Unequal textile panels are joined by visible over-edge hand stitches."
+        },
+        {
+          "id": "macrame-knots",
+          "label": "Macrame knots",
+          "construction": "Open linked knots and tensioned warp cords build the band without a solid fill."
+        }
+      ]
+    },
+    {
+      "id": "continuous-terrain-flight",
+      "looks": [
+        {
+          "id": "world-tidal-atoll",
+          "label": "Tidal atoll",
+          "construction": "An annular island has persistent shore terraces, reef shelves and moving shallow-water currents."
+        },
+        {
+          "id": "world-alpine-cirque",
+          "label": "Alpine cirque",
+          "construction": "Faceted alpine ridges and snow caps occupy fixed radial sectors while a low cloud layer moves in front."
+        },
+        {
+          "id": "world-dune-basin",
+          "label": "Dune basin",
+          "construction": "Sand ridges share one coherent radial terrain field; near ripples drift in parallax against stable crests."
+        },
+        {
+          "id": "world-city-orbit",
+          "label": "City orbit",
+          "construction": "An urban ring uses persistent extruded building cells and a travelling transit path."
+        },
+        {
+          "id": "world-canopy-rim",
+          "label": "Canopy rim",
+          "construction": "A forested plateau keeps trunks, layered crowns, a bridge and a foreground canopy in stable world coordinates."
+        }
+      ]
+    },
+    {
+      "id": "painterly-scene-motion",
+      "looks": [
+        {
+          "id": "impasto-knives",
+          "label": "Impasto knives",
+          "construction": "Thick palette-knife strokes retain individual raised edges and light."
+        },
+        {
+          "id": "watercolor-washes",
+          "label": "Watercolor washes",
+          "construction": "Nested transparent washes accumulate along a protected paper aperture."
+        },
+        {
+          "id": "oil-pigment",
+          "label": "Oil pigment",
+          "construction": "Grouped light and curved, surface-bound brushwork describe a dimensional form."
+        },
+        {
+          "id": "woodcut-print",
+          "label": "Woodcut print",
+          "construction": "Cut black-and-cream planes and sweeping gouge marks share one print block."
+        },
+        {
+          "id": "cubist-gouache",
+          "label": "Cubist gouache",
+          "construction": "Large pigment facets and directional dry-brush accents construct the loop."
+        }
+      ]
+    },
+    {
+      "id": "mechanical-assembly-choreography",
+      "looks": [
+        {
+          "id": "machined-panels",
+          "label": "Machined panels",
+          "construction": "Separately machined segments seat on stable radial interfaces with visible fasteners."
+        },
+        {
+          "id": "meshed-gears",
+          "label": "Meshed gears",
+          "construction": "A closed chain of neighboring gears transfers rotation through alternating teeth."
+        },
+        {
+          "id": "copper-iris",
+          "label": "Copper iris",
+          "construction": "Overlapping copper vanes share stable pivots and controlled opening angles."
+        },
+        {
+          "id": "lattice-chassis",
+          "label": "Lattice chassis",
+          "construction": "Triangulated beams and joining nodes build an open structural chassis."
+        },
+        {
+          "id": "clear-housing",
+          "label": "Clear housing",
+          "construction": "Transparent shell modules reveal internal cables and fitted connector sockets."
+        }
+      ]
+    },
+    {
+      "id": "scientific-macro-cinema",
+      "looks": [
+        {
+          "id": "world-membrane-mosaic",
+          "label": "Membrane mosaic",
+          "construction": "A fictional cellular material uses persistent packed membrane units with a shared contractile wave."
+        },
+        {
+          "id": "world-mineral-growth",
+          "label": "Mineral growth",
+          "construction": "A specimen-like ring is built from faceted crystals with stable growth axes and moving highlights."
+        },
+        {
+          "id": "world-open-cell-foam",
+          "label": "Open-cell foam",
+          "construction": "A porous material contains fixed voids and load-bearing struts; a contact wave bends only their surfaces."
+        },
+        {
+          "id": "world-lamellar-opal",
+          "label": "Lamellar opal",
+          "construction": "Nested iridescent lamellae create a layered macro surface rather than a smooth colour filter."
+        },
+        {
+          "id": "world-molecular-chain",
+          "label": "Molecular chain",
+          "construction": "An illustrative chain lattice keeps bond topology while connected clusters gently articulate."
+        }
+      ]
+    },
+    {
+      "id": "ink-fluid-type",
+      "looks": [
+        {
+          "id": "sumi-brush",
+          "label": "Sumi brush",
+          "construction": "A broad ordered brush deposits ink with a dry core and pooled edge."
+        },
+        {
+          "id": "marbled-ink",
+          "label": "Marbled ink",
+          "construction": "Bounded streams of two pigments curl through a stable loop coverage field."
+        },
+        {
+          "id": "cyanotype-bloom",
+          "label": "Cyanotype bloom",
+          "construction": "A blue photographic-pigment field blooms from stable local deposits."
+        },
+        {
+          "id": "risograph-ink",
+          "label": "Risograph ink",
+          "construction": "Two registered coarse halftone plates expose separate ink coverage."
+        },
+        {
+          "id": "gilded-lacquer",
+          "label": "Gilded lacquer",
+          "construction": "A black lacquer field catches moving light on irregular gold ink islands."
+        }
+      ]
+    },
+    {
+      "id": "pixel-world-cinema",
+      "looks": [
+        {
+          "id": "digital-voxel-foundry",
+          "label": "Voxel foundry",
+          "construction": "Integer-grid blocks have independently shaded top and side faces and stepped depth motion."
+        },
+        {
+          "id": "digital-four-tone-dither",
+          "label": "Four-tone dither",
+          "construction": "A fixed logical raster builds the loop from a deliberate four-color Bayer pattern."
+        },
+        {
+          "id": "digital-isometric-cubes",
+          "label": "Isometric cubes",
+          "construction": "A discrete population of raised isometric cells preserves the screen-space loop silhouette."
+        },
+        {
+          "id": "digital-diode-matrix",
+          "label": "Diode matrix",
+          "construction": "A stable screen grid of circular light cells reacts in quantized bands."
+        },
+        {
+          "id": "digital-circuit-sprite",
+          "label": "Circuit sprite",
+          "construction": "A compact sprite grid contains connected pixel routes and a stepped moving activation head."
+        }
+      ]
+    },
+    {
+      "id": "fabric-light-sculpture",
+      "looks": [
+        {
+          "id": "pleated-silk",
+          "label": "Pleated silk",
+          "construction": "A fixed-boundary satin membrane carries travelling folds and grazing highlights."
+        },
+        {
+          "id": "gossamer-mesh",
+          "label": "Gossamer mesh",
+          "construction": "Two gauze skins reveal their crossing thread families and transmitted light."
+        },
+        {
+          "id": "quilted-nylon",
+          "label": "Quilted nylon",
+          "construction": "Inflated textile pockets share a sewn diamond grid and a restrained pressure wave."
+        },
+        {
+          "id": "satin-ribbons",
+          "label": "Satin ribbons",
+          "construction": "Separate woven ribbons overlap with coherent front/back shading."
+        },
+        {
+          "id": "velvet-ruffles",
+          "label": "Velvet ruffles",
+          "construction": "Gathered scalloped textile petals reveal alternating pile direction."
+        }
+      ]
+    },
+    {
+      "id": "archival-schematic",
+      "looks": [
+        {
+          "id": "world-radial-truss",
+          "label": "Radial truss",
+          "construction": "A continuous annular truss is drawn from paired rails, radial joints and diagonal load paths."
+        },
+        {
+          "id": "world-engraved-section",
+          "label": "Engraved section",
+          "construction": "A copperplate section uses material-bound diagonal hatching, a cut edge and moving construction dividers."
+        },
+        {
+          "id": "world-acetate-stack",
+          "label": "Acetate stack",
+          "construction": "Five translucent sectional plates retain registration while an active rib connects their depths."
+        },
+        {
+          "id": "world-lathe-blueprint",
+          "label": "Lathe blueprint",
+          "construction": "A polar wire volume is reconstructed from longitudinal rails and cross-sectional hoops."
+        },
+        {
+          "id": "world-cam-linkage",
+          "label": "Cam linkage",
+          "construction": "Hinged rods follow persistent pivots around the loop while paired followers traverse constrained radial slots."
+        }
+      ]
+    },
+    {
+      "id": "abstract-field-sculpture",
+      "looks": [
+        {
+          "id": "digital-mercury-shell",
+          "label": "Mercury shell",
+          "construction": "An analytic continuous tube surface carries a changing reflection environment, with fixed contour."
+        },
+        {
+          "id": "digital-isoline-fan",
+          "label": "Isoline fan",
+          "construction": "Nested field level sets create a continuous striated sculpture without implying transport."
+        },
+        {
+          "id": "digital-prismatic-gel",
+          "label": "Prismatic gel",
+          "construction": "An opaque authored optical treatment combines transmitted-looking bands and a continuous specular shell."
+        },
+        {
+          "id": "digital-cellular-foam",
+          "label": "Cellular foam",
+          "construction": "Coherent dimensional cells overlap within the fixed loop boundary as a density construction."
+        },
+        {
+          "id": "digital-interference-ribbon",
+          "label": "Interference ribbon",
+          "construction": "Two analytic wave families shape a braided continuous interference relief."
+        }
+      ]
+    },
+    {
+      "id": "miniature-diorama",
+      "looks": [
+        {
+          "id": "moss-terrarium",
+          "label": "Moss terrarium",
+          "construction": "A bounded moss model contains trees, boulders and a traversable small path."
+        },
+        {
+          "id": "miniature-city",
+          "label": "Miniature city",
+          "construction": "A ring-shaped urban model uses stable blocks, alleys and local window events."
+        },
+        {
+          "id": "desert-steps",
+          "label": "Desert steps",
+          "construction": "Layered sand and carved steps form a small architectural landscape."
+        },
+        {
+          "id": "model-gallery",
+          "label": "Model gallery",
+          "construction": "A white architectural model exposes columns, roofs and shadowed passages."
+        },
+        {
+          "id": "coral-garden",
+          "label": "Coral garden",
+          "construction": "A submerged miniature combines branching coral, anemones and local fish paths."
+        }
+      ]
+    },
+    {
+      "id": "field-flow-overlay",
+      "looks": [
+        {
+          "id": "digital-tangent-streams",
+          "label": "Tangent streams",
+          "construction": "Persistent analytic tracers advect along a bounded ring domain with visible tangent direction."
+        },
+        {
+          "id": "digital-scalar-terraces",
+          "label": "Scalar terraces",
+          "construction": "A fixed-range analytic scalar is shown as stepped color terraces on a registered surface."
+        },
+        {
+          "id": "digital-wavefront-basin",
+          "label": "Wavefront basin",
+          "construction": "Coherent scalar wavefront contours move through a clipped ring domain."
+        },
+        {
+          "id": "digital-needle-domain",
+          "label": "Needle domain",
+          "construction": "A stable vector sampling lattice turns according to one dimensionless analytic vector field."
+        },
+        {
+          "id": "digital-charged-orbits",
+          "label": "Charged orbits",
+          "construction": "Deterministic particles follow prescribed annular orbits with histories sampled from the same clock."
+        }
+      ]
+    },
+    {
+      "id": "chalk-drawn-motion",
+      "looks": [
+        {
+          "id": "chalk-contour",
+          "label": "Chalk contour",
+          "construction": "Broken dry strokes and rubbed shading follow the loop contour."
+        },
+        {
+          "id": "pastel-swaths",
+          "label": "Pastel swaths",
+          "construction": "Broad waxy pigment marks accumulate into a multicolored hand drawing."
+        },
+        {
+          "id": "scratchboard",
+          "label": "Scratchboard",
+          "construction": "Scratched parallel cuts reveal ivory under a dark coated surface."
+        },
+        {
+          "id": "charcoal-rubbing",
+          "label": "Charcoal rubbing",
+          "construction": "Crossed charcoal strokes and soft dust establish a shaded relief."
+        },
+        {
+          "id": "pavement-chalk",
+          "label": "Pavement chalk",
+          "construction": "Chunky chalk tiles build a tessellated pavement drawing with uneven seams."
+        }
+      ]
+    },
+    {
+      "id": "spatial-interface-motion",
+      "looks": [
+        {
+          "id": "digital-acetate-laminae",
+          "label": "Acetate laminae",
+          "construction": "Transparent contour planes separate in depth around a registered front face."
+        },
+        {
+          "id": "digital-hinged-glass",
+          "label": "Hinged glass",
+          "construction": "Radial interface sectors hinge locally while their attachment edges stay registered."
+        },
+        {
+          "id": "digital-tile-cascade",
+          "label": "Tile cascade",
+          "construction": "Clipped content tiles rise and settle in a coherent depth wave, maintaining logical membership."
+        },
+        {
+          "id": "digital-copper-strata",
+          "label": "Copper strata",
+          "construction": "A dense stack of engraved contour slices exposes front-to-back hierarchy."
+        },
+        {
+          "id": "digital-prism-cross-sections",
+          "label": "Prism cross sections",
+          "construction": "Translucent radial sections turn through a bounded local orientation in a common group."
+        }
+      ]
+    },
+    {
+      "id": "elastic-character-performance",
+      "looks": [
+        {
+          "id": "jelly-pressure",
+          "label": "Jelly pressure",
+          "construction": "A translucent body responds to one travelling pressure contact while bubbles stay attached."
+        },
+        {
+          "id": "inflated-cushions",
+          "label": "Inflated cushions",
+          "construction": "Joined inflated sections exchange a bounded compression wave."
+        },
+        {
+          "id": "rubber-linkage",
+          "label": "Rubber linkage",
+          "construction": "Soft articulated links flex at fixed neighboring attachments."
+        },
+        {
+          "id": "squash-foam",
+          "label": "Squash foam",
+          "construction": "A foam body accepts a local press and restores its indented surface."
+        },
+        {
+          "id": "tension-membrane",
+          "label": "Tension membrane",
+          "construction": "Anchored elastic sheets stretch between a stable outer and inner boundary."
+        }
+      ]
+    },
+    {
+      "id": "layered-mask-reveal",
+      "looks": [
+        {
+          "id": "digital-radial-shutters",
+          "label": "Radial shutters",
+          "construction": "Independent opaque radial shutters reveal an attached engraved underlayer through the loop aperture."
+        },
+        {
+          "id": "digital-venetian-aperture",
+          "label": "Venetian aperture",
+          "construction": "A row of moving backing strips reveals a coherent prismatic underlayer without moving the aperture."
+        },
+        {
+          "id": "digital-foil-peel",
+          "label": "Foil peel",
+          "construction": "One separation edge controls both exposed core coverage and a curled reflective foreground."
+        },
+        {
+          "id": "digital-deep-cutaway",
+          "label": "Deep cutaway",
+          "construction": "Nested apertures expose depth-separated interiors with one moving outer gate."
+        },
+        {
+          "id": "digital-mosaic-mattes",
+          "label": "Mosaic mattes",
+          "construction": "Staggered geometric coverage opens cells onto a shared continuous underlayer."
+        }
+      ]
+    },
+    {
+      "id": "reactive-icon-field",
+      "looks": [
+        {
+          "id": "digital-domino-acknowledgement",
+          "label": "Domino acknowledgement",
+          "construction": "A local origin triggers a bounded directed sequence of hinged modules around the loop."
+        },
+        {
+          "id": "digital-pinfield-response",
+          "label": "Pinfield response",
+          "construction": "A stable pin population responds after distance-based delay from one visible trigger."
+        },
+        {
+          "id": "digital-flip-tile-wave",
+          "label": "Flip tile wave",
+          "construction": "A coherent event crosses a tile field, changing orientation as well as fill while retaining position."
+        },
+        {
+          "id": "digital-boundary-pulse",
+          "label": "Boundary pulse",
+          "construction": "A selected contour carries finite traveling edge feedback while its logical silhouette stays fixed."
+        },
+        {
+          "id": "digital-chevron-relay",
+          "label": "Chevron relay",
+          "construction": "A single activation advances through original directional symbols on a defined closed route."
+        }
+      ]
+    },
+    {
+      "id": "semantic-atlas-camera",
+      "looks": [
+        {
+          "id": "world-island-network",
+          "label": "Island network",
+          "construction": "Connected subregions retain identities within the parent ring while focus travels between their centers."
+        },
+        {
+          "id": "world-transit-atlas",
+          "label": "Transit atlas",
+          "construction": "Persistent route branches, transfer stations and a moving route focus expose connectivity."
+        },
+        {
+          "id": "world-inspection-lens",
+          "label": "Inspection lens",
+          "construction": "A registered inspection aperture reveals a detailed view of the exact same underlying contour map."
+        },
+        {
+          "id": "world-nested-blocks",
+          "label": "Nested blocks",
+          "construction": "Nested districts use the same parent coordinates and a focus window to reveal local construction."
+        },
+        {
+          "id": "world-orbital-relations",
+          "label": "Orbital relations",
+          "construction": "A network of structured radial communities links ring landmarks without arbitrary cards or text."
+        }
+      ]
+    },
+    {
+      "id": "figure-ground-inversion",
+      "looks": [
+        {
+          "id": "digital-diagonal-complement",
+          "label": "Diagonal complement",
+          "construction": "One moving diagonal field region and the loop mask share coordinates with complementary polarity."
+        },
+        {
+          "id": "digital-ribbon-complement",
+          "label": "Ribbon complement",
+          "construction": "Broad parallel field ribbons move behind and through a complementary subject mask."
+        },
+        {
+          "id": "digital-orbital-complement",
+          "label": "Orbital complement",
+          "construction": "Offset circular fields cross the loop and invert only the intersecting subject area."
+        },
+        {
+          "id": "digital-checker-complement",
+          "label": "Checker complement",
+          "construction": "A coarse geometric field shifts continuously while the registered loop holds complementary coverage."
+        },
+        {
+          "id": "digital-tidal-complement",
+          "label": "Tidal complement",
+          "construction": "A small number of continuous curved regions pass through a fixed two-tone silhouette."
+        }
+      ]
+    },
+    {
+      "id": "causal-scan-trace",
+      "looks": [
+        {
+          "id": "world-laser-deposition",
+          "label": "Laser deposition",
+          "construction": "A travelling probe converts the same geometric occupancy field into persistent deposited material."
+        },
+        {
+          "id": "world-polar-printer",
+          "label": "Polar printer",
+          "construction": "One angular process state drives the nozzle, extruded ribs and accumulated output around the invariant."
+        },
+        {
+          "id": "world-spectral-rake",
+          "label": "Spectral rake",
+          "construction": "A horizontal probe derives chord endpoints from the loop and passes its local shape into a trace rake."
+        },
+        {
+          "id": "world-echo-reconstruction",
+          "label": "Echo reconstruction",
+          "construction": "A radial interrogation point and its returned arc share one domain angle and accumulated history."
+        },
+        {
+          "id": "world-tile-sampler",
+          "label": "Tile sampler",
+          "construction": "A moving sample column deterministically quantizes occupied loop cells into a mosaic."
+        }
+      ]
+    },
+    {
+      "id": "subject-registered-overlays",
+      "looks": [
+        {
+          "id": "world-feature-inspection",
+          "label": "Feature inspection",
+          "construction": "Attached locator corners and an inspection inset follow one explicitly identified surface feature."
+        },
+        {
+          "id": "world-contour-treatment",
+          "label": "Contour treatment",
+          "construction": "A decorative false-colour band is clipped to a registered subject region and carries no physical units."
+        },
+        {
+          "id": "world-landmark-capture",
+          "label": "Landmark capture",
+          "construction": "Persistent contour landmarks anchor an overlaid triangulation that remains attached during local deformation."
+        },
+        {
+          "id": "world-seam-inspection",
+          "label": "Seam inspection",
+          "construction": "Tracked seam markers and a local magnifier remain attached to their source path."
+        },
+        {
+          "id": "world-xray-aperture",
+          "label": "X-ray aperture",
+          "construction": "A moving registered aperture exposes the same illustrative rib structure beneath the outer shell."
+        }
+      ]
+    },
+    {
+      "id": "cursor-led-ui-demo",
+      "looks": [
+        {
+          "id": "world-bezier-workbench",
+          "label": "Bezier workbench",
+          "construction": "An explicitly illustrative vector editor uses a cursor to select a real loop control region and expose its handles."
+        },
+        {
+          "id": "world-paint-deposit",
+          "label": "Paint deposit",
+          "construction": "A cursor-led brush deposits paint only along the path already travelled by the pointer."
+        },
+        {
+          "id": "world-segment-select",
+          "label": "Segment select",
+          "construction": "A deliberate pointer arrival activates one persistent annular plate and its attached selection contour."
+        },
+        {
+          "id": "world-material-swipe",
+          "label": "Material swipe",
+          "construction": "A handle-driven divider exposes two authored surface constructions on one shared model."
+        },
+        {
+          "id": "world-depth-control",
+          "label": "Depth control",
+          "construction": "A pointer activates a depth handle and the same state changes the ring extrusion and its connecting edges."
+        }
+      ]
+    },
+    {
+      "id": "synchronized-comparison",
+      "looks": [
+        {
+          "id": "world-section-solid",
+          "label": "Section and solid",
+          "construction": "One clock, contour and viewpoint compare the same ring as a sectional wire structure and shaded volume."
+        },
+        {
+          "id": "world-faceted-polished",
+          "label": "Faceted and polished",
+          "construction": "Matched halves compare a coarse faceted shell with a continuous surface without inventing a performance metric."
+        },
+        {
+          "id": "world-sample-surface",
+          "label": "Sample and surface",
+          "construction": "Stable surface samples and their filled surface share the same time and geometric coordinates."
+        },
+        {
+          "id": "world-weave-shell",
+          "label": "Weave and shell",
+          "construction": "An identical sweep crosses woven strands and a continuous shell under a shared clock."
+        },
+        {
+          "id": "world-porous-dense",
+          "label": "Porous and dense",
+          "construction": "Aligned halves compare a perforated lattice and a dense plate with equal framing and synchronized highlights."
+        }
+      ]
+    }
+  ],
+  "combinations": [
+    {
+      "id": "woven-ceramic-cutaway",
+      "skills": [
+        "fiber-macro-worlds",
+        "clay-stop-motion",
+        "layered-mask-reveal"
+      ],
+      "construction": "A woven skin opens onto sculpted ceramic cells."
+    },
+    {
+      "id": "paper-light-laminate",
+      "skills": [
+        "paper-fold-engineering",
+        "spatial-interface-motion",
+        "layered-mask-reveal"
+      ],
+      "construction": "Folded paper is laminated with luminous spatial layers."
+    },
+    {
+      "id": "ink-circuit-inlay",
+      "skills": [
+        "ink-fluid-type",
+        "pixel-world-cinema",
+        "layered-mask-reveal"
+      ],
+      "construction": "Fluid ink surrounds a carved pixel circuit inlay."
+    },
+    {
+      "id": "botanical-machine",
+      "skills": [
+        "mechanical-assembly-choreography",
+        "miniature-diorama",
+        "layered-mask-reveal"
+      ],
+      "construction": "A mechanical frame encloses a miniature growing landscape."
+    },
+    {
+      "id": "cloth-crystal-sections",
+      "skills": [
+        "fabric-light-sculpture",
+        "scientific-macro-cinema",
+        "layered-mask-reveal"
+      ],
+      "construction": "Transmitted cloth light exposes crystalline cross-sections."
+    },
+    {
+      "id": "terrain-constellation",
+      "skills": [
+        "continuous-terrain-flight",
+        "cinematic-point-cloud",
+        "layered-mask-reveal"
+      ],
+      "construction": "Survey slits reveal a coherent constellation beneath relief terrain."
+    },
+    {
+      "id": "paint-scan-peel",
+      "skills": [
+        "painterly-scene-motion",
+        "causal-scan-trace",
+        "layered-mask-reveal"
+      ],
+      "construction": "A painted surface peels back to its generating scan."
+    },
+    {
+      "id": "chalk-analog-aperture",
+      "skills": [
+        "chalk-drawn-motion",
+        "retro-broadcast-design",
+        "layered-mask-reveal"
+      ],
+      "construction": "A chalk construction contains a circular analog raster aperture."
+    },
+    {
+      "id": "archive-field-lattice",
+      "skills": [
+        "archival-schematic",
+        "abstract-field-sculpture",
+        "layered-mask-reveal"
+      ],
+      "construction": "An archival lattice intersects an authored continuous field."
+    }
+  ],
+  "workflow_roles": {
+    "motion-skills": "Direction and composition.",
+    "github-video-embed": "Versioned full-width README GIF delivery.",
+    "create-motion-skill": "Authoring workflow; no new technique package is claimed by this film."
+  }
+}
