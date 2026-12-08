@@ -1,0 +1,85 @@
+{
+  "reviewed_on": "2026-12-09",
+  "decision": "retain_as_authored_motion_study",
+  "artifact": {
+    "path": "dist/character-transfer/character-performance.mp4",
+    "sha256": "fbce2f405ca541562a741076df2b8256a6b55fb979a077b1438401803790b608",
+    "duration_seconds": 12,
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "frames": 360,
+    "codec": "h264",
+    "audio": "none"
+  },
+  "demonstrated_scope": {
+    "actor": "One original articulated robot with a shared design in both scenes.",
+    "route": "Authored deterministic 2D Canvas animation with rigid transforms and two-bone reach.",
+    "tasks": [
+      "Lift and transfer a pot between fixed supports, establish destination support, then release.",
+      "Remain on a translating and tilting platform while turning a world-fixed valve, start flow, then release."
+    ]
+  },
+  "checks": {
+    "character_tests": {
+      "status": "passed",
+      "command": "npm run check:character",
+      "tests": 16
+    },
+    "routing_tests": {
+      "status": "passed",
+      "command": "npm run check:routing",
+      "tests": 33
+    },
+    "bundled_resources": {
+      "status": "passed",
+      "command": "npm run bundle:check",
+      "files": 259
+    },
+    "diff_whitespace": {
+      "status": "passed",
+      "command": "git diff --check"
+    },
+    "encoded_frames": {
+      "status": "passed_for_inspected_frames",
+      "method": "Full-scene views and consecutive encoded-frame crops through approach, contact, lift, support transfer, wheel rotation, release and final holds; targeted independent review of both release sequences.",
+      "findings": [
+        "The same identifying robot features remain visible across the two scenes.",
+        "Plant foliage leaves the eyes readable during carrying.",
+        "Solved elbows and knees remain continuous through the inspected reaches and releases.",
+        "The hands visibly separate from the pot and wheel after release.",
+        "Wheel occlusion distinguishes fingers behind the rim from the palm in front."
+      ]
+    },
+    "normal_speed_playback": {
+      "status": "unreviewed"
+    },
+    "heard_audio": {
+      "status": "not_applicable",
+      "reason": "The exported study has no audio track."
+    },
+    "repository_validation": {
+      "status": "failed",
+      "command": "npm run validate",
+      "scope": "Entire concurrent working directory.",
+      "reported_error": "studio/specular-relay/README.md: broken local link ../../docs/specular-relay.md",
+      "relation_to_change": "The reported file is a separate untracked draft outside this change and was left untouched."
+    }
+  },
+  "independent_transfer_exercise": {
+    "status": "planning_only",
+    "brief": "A stylized bird transfers a parcel onto a turning conveyor, then pulls a lever with its beak.",
+    "observed": "An independent maker used the written method to retain anatomical identity, identify missing assets, choose actual manipulation surfaces and define support ownership without inventing human hands.",
+    "not_executed": [
+      "Bird scene rendering",
+      "Generated video",
+      "Automatic retargeting"
+    ]
+  },
+  "limits": [
+    "Contact measurements cover solved endpoints and rigid support anchors, not complete mesh collision, finger articulation, torque or biomechanics.",
+    "The helper supports authored geometry; the scene still supplies its own anatomy, targets, effort, timing and visual treatment.",
+    "Two rendered tasks establish these concrete relationships and do not establish successful execution for every character, scene or action.",
+    "Playback timing and perceived weight remain unreviewed at normal speed."
+  ]
+}

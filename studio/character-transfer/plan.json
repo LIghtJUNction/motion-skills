@@ -1,0 +1,46 @@
+{
+  "title": "Character transfer study",
+  "scene": "studio/character-transfer/scene.mjs",
+  "duration": 12,
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "designSize": [1440, 900],
+  "mode": "authored-two-shot-demonstration",
+  "audio": false,
+  "text": false,
+  "identity": {
+    "character": "original maintenance robot",
+    "fixedFeatures": ["warm-white shell", "dark faceplate", "orange anatomical-left ear (screen-right in the frontal view)", "orange chest badge", "offset short antenna", "constant limb lengths"]
+  },
+  "shots": [
+    {
+      "start": 0,
+      "end": 6,
+      "environment": "greenhouse work area",
+      "action": "grip, lift, carry, place, release a planted pot",
+      "support": "fixed floor",
+      "contactIntervals": {"bothFeet": [0, 6], "bothHands": [1.3, 4.45]},
+      "supportTransfer": 4.25,
+      "reviewTimes": [0.4, 1.3, 2.0, 2.9, 4.25, 4.45, 5.5]
+    },
+    {
+      "start": 6,
+      "end": 12,
+      "environment": "maintenance bay",
+      "action": "grip and turn a fixed-world valve while standing on a moving platform",
+      "support": "translating and tilting platform",
+      "contactIntervals": {"bothFeet": [6, 12], "bothHands": [7.25, 10.35]},
+      "valveRotationRadians": 1.35,
+      "flowThresholdRadians": 0.25,
+      "reviewTimes": [6.4, 7.25, 8.6, 9.8, 10.35, 11.5]
+    }
+  ],
+  "inspection": {
+    "stateExport": "sampleScene",
+    "measurementExport": "inspectContacts",
+    "actualEndpoints": ["arms[].end", "legs[].end", "actualFeet[]"],
+    "visualChecks": ["identity continuity", "readable grip and release", "prop clearance", "support shadows", "foreground occlusion", "normal-speed causality"]
+  },
+  "scope": "Two authored 2D/2.5D sequences. Contact measurements do not establish arbitrary-action generation, 3D collision, or biomechanical simulation."
+}

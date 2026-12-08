@@ -1,11 +1,26 @@
 ---
 name: elastic-character-performance
-description: Stage original elastic characters or personified objects with readable intent, squash and stretch, contact-aware motion and coherent translucent or soft material. Use for playful product behavior, onboarding and expressive cause-and-response scenes. Design the cast, action and rhythm from the product; avoid interchangeable mascots, rainbow lineups and copied comedy beats.
+description: Direct a consistent virtual character performing a new task in a new scene, or transfer an inspected performance to a different character. Use for character animation, avatars, mascots, human or nonhuman actors, prop interaction and expressive elastic acting. Lock identity, solve reach and moving-support contacts, preserve object ownership, and review rendered motion. Design the cast, action and scene for the brief; elasticity is optional.
 ---
 
-# Elastic Character Performance
+# Character Performance
 
-Use an original object's performance to express intent, action and response. Let deformation and material follow the action so the audience can read what happened.
+Direct a recognizable actor through an observable action and changed world state. Keep the existing package ID for compatibility; its performance method also supports rigid, articulated and drawn characters. Use squash and stretch only when the character's construction permits it.
+
+## Build a transferable performance
+
+Read [character direction](references/character-direction.md) before blocking a character in a new setting. Separate three inputs: an identity specification, an interaction scene and an action score. Treat “any scene / any action” as replaceable inputs that require scene-specific staging and validation. Choose the renderer and available controls for the requested result; a prompt or a seed does not supply missing geometry, motion control or verified continuity.
+
+1. Lock the character's identity: proportions, silhouette, face landmarks, left/right distinctions, costume and persistent accessories. Identify variable pose, gaze, expression and permitted deformation separately. Keep source footage and source-specific content outside the reusable package.
+2. Declare scale, axes, support surfaces, moving parents, grasp points, obstacles, occlusion layers, lighting and camera. Re-solve reach and clearance after changing body proportions. Use a meaningful anatomy mapping for a different body plan; do not invent human hands for an actor that has none.
+3. Write the action as an observable state change. Use [action grammar](references/action-grammar.md) to specify preparation, contact, load, release and recovery only where relevant. Carry prop ownership and foot support explicitly through the timeline. Define the destination state before adding detail.
+4. Choose either performance transfer from inspected footage, authored animation in a new scene, or reference-guided generation. Preserve the scene's camera, object paths and contact landmarks during transfer. For a new scene, block interaction geometry first. Use the generation workflow's identity references, key poses and bounded repairs; inspect actual frames after every generation.
+5. Solve the hardest interaction in a short, readable shot. Share the event clock among body, hands, props, gaze, secondary motion and any sound. Add surface polish only after support, reach and handoff work.
+6. Inspect the encoded result using [performance review](references/performance-review.md). Keep numerical contact checks, image review, normal-speed playback and heard sound review separate. Fix any failed identity, contact, ownership or occlusion before delivery.
+
+Use [the contact helper](references/contact-api.md) for rigid coordinate transforms, moving support anchors, attachment offsets and two-bone reach. It supplies deterministic geometry, not collision simulation, finger articulation, balance dynamics or an automatic beauty score. Load the [neutral contact study](assets/templates/character-contact.svg) for the relationships, then invent the actual scene.
+
+Return the identity specification, scene map, timed action/contact score, editable implementation, rendered study and review findings. State which scenario was actually executed. Omit character performance when it obscures factual evidence or when the task only requires typography, an interface capture or publication of existing media.
 
 ## Define the performance
 
@@ -16,7 +31,7 @@ Use an original object's performance to express intent, action and response. Let
 
 ## Couple body, contact and material
 
-Give the character a persistent local shape, center of mass proxy, floor contact region and orientation. Deform the body in a declared local frame. Keep the face or distinguishing feature attached to the deforming surface, with readable limits on distortion.
+Give the character a persistent local shape, center of mass proxy, floor contact region and orientation. For elastic acting, deform the body in a declared local frame; retain segment dimensions for a rigid or normally articulated actor. Keep the face or distinguishing feature attached to the deforming surface, with readable limits on distortion.
 
 For volume-preserving stylization, balance compression on one axis with expansion on the others. Use that as an authored constraint, not a claim of physical simulation. Keep the floor contact stable during compression and release it deliberately for a jump or lift.
 
@@ -38,7 +53,7 @@ Receive original character shapes, product-role mapping, evidence status, local 
 
 ## Acceptance
 
-- Inspect the clearest intention pose, maximum compression, contact change, largest stretch, overlapping silhouettes and final hold. Check the focal feature at the smallest viewing size and in consecutive frames through the fastest movement.
+- Inspect the clearest intention pose, contact changes, overlapping silhouettes and final hold; include compression and stretch extrema when deformation is used. Check the focal feature at the smallest viewing size and in consecutive frames through the fastest movement.
 - Compare arbitrary seeks with sequential sampling and inspect position and velocity at event handoffs. A damping ratio is not a fixed bounce count; changes in frequency, momentum, observation time and contact rules change the visible response.
 - Check for foot or base sliding, ground penetration, detached facial features and disappearing highlights.
 - Verify that deformation preserves identity and does not hide the action or exaggerate a factual outcome.

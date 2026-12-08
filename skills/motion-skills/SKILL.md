@@ -77,6 +77,12 @@ Within this director, when the user says “做一个 fable 宣传片风格的�
 
 For the optional routing helper, pass the exact request in `prompt`, a style alias in `style`, or `fable-promo` in `requested_skills`. A product merely named Fable does not request this style. Respect explicit exclusions; delivery-only requests continue to bypass production.
 
+## Direct virtual characters
+
+For 虚拟角色、角色替换、同一角色换场景做不同事情, avatar acting or performance transfer, select `elastic-character-performance`. Its character-direction, action-grammar and performance-review references cover articulated, rigid, drawn and nonhuman actors; elasticity remains optional. Lock the identity specification, inspect the scene's supports and interaction geometry, then turn the requested verb into timed contacts and a changed world state. Keep the camera, retained prop paths and contact landmarks when transferring an existing performance, and re-solve reach for the new proportions.
+
+Use `character-action`, `character-in-scene` or `performance-transfer` with an inspected `character-plan`, `character-rig` or `performance-contract`. These assets declare readiness for direction; inspect the actual scene and action inputs before rendering. A reference portrait alone supplies no rig, moving-support map or valid grasp. The exact aliases `虚拟角色` and `virtual character` select this method. Choose authored, generated or hybrid execution from the necessary contact precision and available tools. Use the contact helper where rigid transforms and two-bone reach apply; never report a render or a generative result that has not been produced and inspected.
+
 ## Review expression before effects
 
 Read [meaning, picture and type](references/expression-review.md) before choosing the storyboard and again before keeping shots in the encoded candidate. Use the ten failure mechanisms to diagnose empty copy, weak composition and disconnected typography. State each shot's visible change in the production notes; keep those notes out of the picture.

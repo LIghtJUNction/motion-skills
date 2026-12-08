@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "path": "skills/motion-skills",
       "description": "Direct original films with product-specific visual targets, inspected production tools, a seekable event timeline, regional motion measurements, and separate playback, sound and taste review.",
       "tags": [
@@ -18,7 +18,8 @@
         "tool-selection",
         "temporal-review",
         "seekable-motion",
-        "reflective-object-staging"
+        "reflective-object-staging",
+        "virtual-character-direction"
       ],
       "preview": "skills/motion-skills/assets/templates/reference.svg",
       "kind": "orchestrator",
@@ -747,28 +748,37 @@
     },
     {
       "id": "elastic-character-performance",
-      "name": "Elastic Character Performance",
-      "version": "0.2.0",
+      "name": "Character Performance",
+      "version": "0.3.0",
       "path": "skills/elastic-character-performance",
-      "description": "Stage purposeful elastic performances with readable intent, coherent contact and material, and time-sampled springs that preserve initial momentum. Design the cast and behavior for the product.",
+      "description": "Direct a persistent virtual actor across tasks and scenes, transfer inspected performances, and solve support, reach and prop handoff before optional elastic acting. Review actual motion and environment integration.",
       "tags": [
         "character",
         "elasticity",
         "acting",
         "contact",
         "spring",
-        "deterministic-motion"
+        "deterministic-motion",
+        "virtual-character",
+        "identity-consistency",
+        "retargeting",
+        "moving-support",
+        "prop-handoff"
       ],
       "preview": "skills/elastic-character-performance/assets/templates/reference.svg",
       "kind": "visual",
       "routing": {
         "goals": [
-          "character-response"
+          "character-response",
+          "character-action",
+          "character-in-scene",
+          "performance-transfer"
         ],
         "requires_any": [
           [
             "character-plan",
-            "character-rig"
+            "character-rig",
+            "performance-contract"
           ]
         ],
         "role": "primary"
@@ -777,7 +787,16 @@
         "弹性角色",
         "果冻角色",
         "elastic character",
-        "gummy character"
+        "gummy character",
+        "Elastic Character Performance",
+        "virtual character",
+        "virtual-character-performance",
+        "character performance",
+        "角色表演",
+        "虚拟角色",
+        "虚拟角色表演",
+        "角色替换",
+        "角色场景交互"
       ]
     },
     {

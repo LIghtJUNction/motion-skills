@@ -52,6 +52,7 @@ The authoring child decides what reference material and validations the new tech
 | `material-event` | `material-event`, `material-footage` or `simulation-cache` | Keep preparation, surface-to-fragment continuity and the aftermath visible |
 | `gesture-response` | `gesture-field`, `scalar-field`, `vector-field` or `custom-geometry` | Map inputs into material coordinates and preserve independent decaying histories |
 | `soundtrack` | `production-plan`, `event-timeline`, `edited-video`, `finished-video` or `animatic` | Compose original music and synthesized effects from the shared event clock |
+| `character-response`, `character-action`, `character-in-scene`, `performance-transfer` | `character-plan`, `character-rig` or `performance-contract` | Preserve actor identity while solving supports, reach, manipulation and the visible task outcome; inspect scene/action inputs separately from this readiness declaration |
 | `typography` | Final copy in the brief | Support a message without becoming the film's universal main effect |
 | `voiceover`, `sound-design` or `captions` | `production-plan`, `edited-video`, `finished-video` or `animatic` | Design spoken phrasing, action-linked sounds, music and deliberate quiet from semantic events; choose only the layers the brief needs |
 

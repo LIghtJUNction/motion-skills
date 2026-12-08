@@ -1,4 +1,4 @@
 interface:
-  display_name: "Elastic Character Performance"
-  short_description: "Express product behavior through coherent elastic acting"
-  default_prompt: "Use $elastic-character-performance to design original characters and purposeful elastic actions that communicate this product, with coherent contact and material response."
+  display_name: "Character Performance"
+  short_description: "Keep a virtual actor consistent through tasks and scenes"
+  default_prompt: "Use $elastic-character-performance to stage this virtual character in a new scene, with a clear action, consistent identity, grounded contacts and a reviewed rendered result."

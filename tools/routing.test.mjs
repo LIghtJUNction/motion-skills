@@ -416,3 +416,18 @@ test('local text aliases select shaped typography without imposing a pixel world
   }
   assert.deepEqual(ids(route({ style: '像素世界', assets: [asset('sprite-set')] })), ['pixel-world-cinema']);
 });
+
+
+test('virtual character directions preserve identity assets and production boundaries', () => {
+  for (const style of ['虚拟角色', '虚拟角色表演', '角色替换', 'virtual character', 'character performance', 'Elastic Character Performance']) {
+    assert.deepEqual(ids(route({ style, assets: [asset('character-reference')] })), []);
+    assert.deepEqual(ids(route({ style, assets: [asset('performance-contract', 'planned')] })), []);
+    assert.deepEqual(ids(route({ style, assets: [asset('performance-contract')] })), ['elastic-character-performance']);
+    assert.deepEqual(ids(route({ style, assets: [asset('performance-contract')], avoid_skills: ['elastic-character-performance'] })), []);
+  }
+  for (const goal of ['character-action', 'character-in-scene', 'performance-transfer']) {
+    assert.deepEqual(ids(route({ goals: [goal], assets: [asset('character-plan')] })), ['elastic-character-performance']);
+    assert.deepEqual(ids(route({ goals: [goal], assets: [] })), []);
+  }
+  assert.deepEqual(ids(route({ mode: 'publish-existing', style: '虚拟角色', assets: [asset('finished-video')], publication_authorized: true })), ['github-video-embed']);
+});

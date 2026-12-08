@@ -15,7 +15,7 @@ Choose a mechanism that helps the viewer understand this product. A style contro
 | Archival Schematic / 工程手稿 (`archival-schematic`) | `mechanical-drawing` | `mechanism-model` or `illustrative-mechanism` | Connect original linework, joint state and registered annotations. |
 | Retro Broadcast Design / 复古电视广告 (`retro-broadcast-design`) | `playful-broadcast` | `product-scene-plan` | Stage a clear graphic argument before applying restrained analog texture. |
 | Miniature Diorama / 微缩景观 (`miniature-diorama`) | `miniature-world` | `semantic-map` or `spatial-model` | Explain a meaningful bounded world with readable scale and local events. |
-| Elastic Character Performance / 弹性角色表演 (`elastic-character-performance`) | `character-response` | `character-plan` or `character-rig` | Give an original character intent, contact-aware deformation and readable response. |
+| Character Performance / 虚拟角色表演 (`elastic-character-performance`) | `character-response`, `character-action`, `character-in-scene`, `performance-transfer` | `character-plan`, `character-rig` or `performance-contract` | Keep the actor consistent across scene changes; solve support, reach and prop handoff; use elastic acting only when appropriate. |
 | Mechanical Assembly Choreography / 机械装配编排 (`mechanical-assembly-choreography`) | `component-assembly` | `assembly-model` or `subject-model` | Reveal interfaces through ordered part motion and verified clearance. |
 | Continuous Terrain Flight / 连续地形穿行 (`continuous-terrain-flight`) | `continuous-travel` | `spatial-scene` or `terrain-model` | Explain traversal and scale through a persistent world and grounded camera path. |
 | Painterly Scene Motion / 笔触场景 (`painterly-scene-motion`) | `painted-surface` | `subject-model` or `layered-artwork` | Keep pigment planes and brush marks attached to moving dimensional surfaces. |
@@ -78,3 +78,9 @@ This example routes paper folding and an actual interaction. The asset names are
 | Scientific macro and material event | Macro owns support contact, optical appearance, focus and scale; material event owns preparation, response and aftermath. Combine them through one event state and clock. |
 
 Use [composition](composition.md) for clocks, ownership and state handoff. Load only selected package instructions using [single-entry installation](installation.md).
+
+## Persistent actors in new scenes
+
+Use the character method for a recognizable actor completing a task, including transfer from an inspected performance. Separate immutable design, adaptable anatomy mapping, scene geometry and action contact states. A generic scene swap does not adapt the supports, reach, occlusion or lighting. Read the selected package's character-direction and performance-review references; choose a production route with the controls the interaction actually needs.
+
+The same method handles rigid robots, articulated actors and drawn characters. A nonhuman design needs its own support and manipulation surfaces. The catalog retains the original `elastic-character-performance` ID; aliases include `虚拟角色`, `角色替换`, `virtual character` and `character performance`. Existing elastic styles and springs remain available.

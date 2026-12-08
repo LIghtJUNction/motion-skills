@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "2484ff011b51492b078b7813586e8fb5fedcbd9e63bd4fcea0464595e54a1a3d",
+  "catalogDigest": "75438f182071d7c695a9cc05325f4fd44bcc3aed18319f1221711e47353eb1bb",
   "techniques": [
     {
       "id": "fable-promo",
@@ -1005,14 +1005,32 @@
     },
     {
       "id": "elastic-character-performance",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "entry": "techniques/elastic-character-performance/REFERENCE.md",
       "files": [
+        {
+          "path": "assets/templates/character-contact.svg",
+          "sha256": "ec1b55f0f00d96bd3331b73c9321e3ab01b694a549e27a7ee802bd61e48396d4",
+          "source": "assets/templates/character-contact.svg",
+          "sourceSha256": "ec1b55f0f00d96bd3331b73c9321e3ab01b694a549e27a7ee802bd61e48396d4"
+        },
         {
           "path": "assets/templates/reference.svg",
           "sha256": "119af63a0976064e27f8d0422380a7def368f8487e252cd7878e7447173d3af1",
           "source": "assets/templates/reference.svg",
           "sourceSha256": "119af63a0976064e27f8d0422380a7def368f8487e252cd7878e7447173d3af1"
+        },
+        {
+          "path": "references/action-grammar.md",
+          "sha256": "3d4be3662353f0b0926393a34f8d049efc6dec87a209308478f9128412deb428",
+          "source": "references/action-grammar.md",
+          "sourceSha256": "3d4be3662353f0b0926393a34f8d049efc6dec87a209308478f9128412deb428"
+        },
+        {
+          "path": "references/character-direction.md",
+          "sha256": "08597c4004681deb4e2324bf55b0b8fe5da1122b0ab90b6c9492a346f9d4791f",
+          "source": "references/character-direction.md",
+          "sourceSha256": "08597c4004681deb4e2324bf55b0b8fe5da1122b0ab90b6c9492a346f9d4791f"
         },
         {
           "path": "references/closed-form-motion.md",
@@ -1021,10 +1039,34 @@
           "sourceSha256": "522e12f39544bfcb68526670ba63a6e4608b547b2f557304dac70c35e97bc3de"
         },
         {
+          "path": "references/contact-api.md",
+          "sha256": "dcaed8783b827f785089bcdad93496b1772ae7670d2ea7e43d326da8206545da",
+          "source": "references/contact-api.md",
+          "sourceSha256": "dcaed8783b827f785089bcdad93496b1772ae7670d2ea7e43d326da8206545da"
+        },
+        {
+          "path": "references/performance-review.md",
+          "sha256": "e7be9608febab038502f0ab0295a834e17361713f678f95b57241f168da43cc0",
+          "source": "references/performance-review.md",
+          "sourceSha256": "e7be9608febab038502f0ab0295a834e17361713f678f95b57241f168da43cc0"
+        },
+        {
           "path": "references/production.md",
           "sha256": "d479f125315c5b74dd2f4e17c5db9e70abc685e316c34cfba8d07033051e6213",
           "source": "references/production.md",
           "sourceSha256": "d479f125315c5b74dd2f4e17c5db9e70abc685e316c34cfba8d07033051e6213"
+        },
+        {
+          "path": "scripts/character-contact.mjs",
+          "sha256": "c314ecea1703497e878116117cffaffb3eedac9c752ab59445c29f7cdd2757b0",
+          "source": "scripts/character-contact.mjs",
+          "sourceSha256": "c314ecea1703497e878116117cffaffb3eedac9c752ab59445c29f7cdd2757b0"
+        },
+        {
+          "path": "scripts/character-contact.test.mjs",
+          "sha256": "b6297deda677e2e5f555440e9755140dbc45afc31b3b2e10db1dbf65c9d636ac",
+          "source": "scripts/character-contact.test.mjs",
+          "sourceSha256": "b6297deda677e2e5f555440e9755140dbc45afc31b3b2e10db1dbf65c9d636ac"
         },
         {
           "path": "scripts/spring.mjs",
@@ -1040,9 +1082,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "d02473af1bfdfc1bed7ed6e32e81ad6c5320702a5b9d11256eaca1dc2e9d21a9",
+          "sha256": "ca9aa4dfa61d6cf86f33f8fd4eeb46ae11ceea839567fc6543ed0f4767e3647c",
           "source": "SKILL.md",
-          "sourceSha256": "4c8d1da2477f484dddf553daa3be57d74a87cd92723da87a0353179488f6b105"
+          "sourceSha256": "7cccd87698864cadacc8dbbc87bb0adac53c2ddd443bec18fbe6a896259456d9"
         }
       ]
     },
