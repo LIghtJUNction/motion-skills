@@ -35,7 +35,7 @@ def tag_name(value):
     return value
 
 
-def asset_url(value):
+def asset_url(value, allow_draft=False):
     if re.search(r"[\s\x00-\x1f\x7f]", value):
         raise ValueError("Asset URL must not contain whitespace or control characters.")
     url = urlsplit(value)
@@ -44,7 +44,10 @@ def asset_url(value):
             or len(parts) != 7 or parts[3:5] != ["releases", "download"]):
         raise ValueError("Use the exact fixed-tag github.com/OWNER/REPO/releases/download/TAG/NAME.gif URL returned by the Release API.")
     repo_name("/".join(parts[1:3]))
-    tag_name(unquote(parts[5]))
+    release_tag = unquote(parts[5])
+    tag_name(release_tag)
+    if release_tag.startswith("untagged-") and not allow_draft:
+        raise ValueError("Draft asset URLs are temporary; publish the Release and read its final asset URL before embedding.")
     filename = unquote(parts[6])
     if not filename.lower().endswith(".gif") or re.search(r"[\x00-\x1f\x7f/\\]", filename) or filename in (".", ".."):
         raise ValueError("Release asset must have a GIF filename.")
@@ -154,7 +157,21 @@ def inspect_gif(file, max_bytes=MAX_BYTES):
 
 
 def release_info(repo, tag):
-    release = json.loads(run("gh", "api", f"repos/{repo}/releases/tags/{quote(tag, safe='')}"))
+    try:
+        release = json.loads(run("gh", "api", f"repos/{repo}/releases/tags/{quote(tag, safe='')}"))
+    except RuntimeError as error:
+        # The by-tag endpoint exposes published releases. Drafts are available
+        # through the authenticated list endpoint to callers with push access.
+        if not re.search(r"\bHTTP 404\b", str(error)):
+            raise
+        pages = json.loads(run("gh", "api", "--paginate", "--slurp",
+                               f"repos/{repo}/releases?per_page=100"))
+        matches = [item for page in pages for item in page if item.get("tag_name") == tag]
+        if not matches:
+            raise error
+        if len(matches) != 1:
+            raise RuntimeError(f"Multiple releases match tag {tag}; inspect the existing releases before proceeding.") from error
+        release = matches[0]
     if release.get("tag_name") != tag:
         raise RuntimeError("Release tag mismatch.")
     pages = json.loads(run("gh", "api", "--paginate", "--slurp",
@@ -180,9 +197,23 @@ def matching_asset(repo, tag, release, info):
         digest = "sha256:" + hashlib.sha256(result.stdout).hexdigest()
     if digest != "sha256:" + info["sha256"]:
         raise ValueError("An asset with this name has different bytes; choose a new versioned filename or Release tag.")
-    source = asset_url(asset["browser_download_url"])
+    source = asset_url(asset["browser_download_url"], allow_draft=release.get("draft") is True)
     parts = urlsplit(source).path.split("/")
-    if "/".join(parts[1:3]).lower() != repo.lower() or unquote(parts[5]) != tag or unquote(parts[6]) != name:
+    actual_tag = unquote(parts[5])
+    valid_tag = actual_tag == tag
+    if not valid_tag and release.get("draft") is True:
+        # Draft assets may use the release's provisional untagged-* identity.
+        # Accept only the identity of this authenticated release, never an
+        # arbitrary temporary URL; publication must re-read the final URLs.
+        page = urlsplit(release.get("html_url", ""))
+        page_parts = page.path.split("/")
+        valid_tag = (isinstance(release.get("id"), int) and release["id"] > 0
+                     and page.scheme == "https" and page.netloc == "github.com"
+                     and not page.query and not page.fragment and len(page_parts) == 6
+                     and "/".join(page_parts[1:3]).lower() == repo.lower()
+                     and page_parts[3:5] == ["releases", "tag"]
+                     and actual_tag.startswith("untagged-") and unquote(page_parts[5]) == actual_tag)
+    if "/".join(parts[1:3]).lower() != repo.lower() or not valid_tag or unquote(parts[6]) != name:
         raise RuntimeError("Release returned an unexpected asset destination.")
     return asset
 
@@ -206,7 +237,7 @@ def upload(repo, tag, file, publish, max_bytes=MAX_BYTES):
     asset = matching_asset(repo, tag, release, info)
     return {"release": release["html_url"], "draft": release["draft"],
             "asset": asset["browser_download_url"], "asset_id": asset["id"],
-            "reused": reused, "gif": info}
+            "reused": reused, "ready_for_embed": not release["draft"], "gif": info}
 
 
 def make_block(entries):

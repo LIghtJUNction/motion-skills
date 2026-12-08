@@ -115,12 +115,70 @@ class VerifyTests(unittest.TestCase):
         self.assertFalse(result["browser_animation_tested"])
 
 
+class ReleaseLookupTests(unittest.TestCase):
+    def test_draft_found_on_later_page_and_assets_read_by_id(self):
+        draft = {"id": 42, "tag_name": "v1.2.0", "draft": True, "assets": []}
+        responses = [RuntimeError("gh exited 1: Not Found (HTTP 404)"),
+                     json.dumps([[{"id": 9, "tag_name": "v1.1.0"}], [draft]]),
+                     json.dumps([[{"id": 3, "name": "point-cloud.gif"}], [{"id": 4, "name": "type.gif"}]])]
+        with patch.object(m, "run", side_effect=responses) as run:
+            result = m.release_info("owner/repo", "v1.2.0")
+        self.assertTrue(result["draft"])
+        self.assertEqual([a["id"] for a in result["assets"]], [3, 4])
+        self.assertEqual(run.call_args_list[1].args, ("gh", "api", "--paginate", "--slurp", "repos/owner/repo/releases?per_page=100"))
+        self.assertEqual(run.call_args_list[2].args[-1], "repos/owner/repo/releases/42/assets?per_page=100")
+
+    def test_missing_release_preserves_original_404(self):
+        original = RuntimeError("gh exited 1: Not Found (HTTP 404)")
+        with patch.object(m, "run", side_effect=[original, "[[]]"]), self.assertRaises(RuntimeError) as caught:
+            m.release_info("owner/repo", "v1.2.0")
+        self.assertIs(caught.exception, original)
+
+    def test_ambiguous_drafts_and_unrelated_failures_stop(self):
+        draft = {"id": 42, "tag_name": "v1.2.0", "draft": True}
+        with patch.object(m, "run", side_effect=[RuntimeError("Not Found (HTTP 404)"), json.dumps([[draft], [{**draft, "id": 43}]])]):
+            with self.assertRaisesRegex(RuntimeError, "Multiple releases") as caught:
+                m.release_info("owner/repo", "v1.2.0")
+        self.assertNotIn("HTTP 404", str(caught.exception))
+        for failure in ("Forbidden (HTTP 403)", "timeout", "Server Error (HTTP 500)"):
+            with self.subTest(failure=failure), patch.object(m, "run", side_effect=RuntimeError(failure)) as run:
+                with self.assertRaisesRegex(RuntimeError, failure.replace("(", r"\(").replace(")", r"\)")):
+                    m.release_info("owner/repo", "v1.2.0")
+                self.assertEqual(run.call_count, 1)
+
+    def test_published_release_does_not_list_all_releases(self):
+        release = {"id": 41, "tag_name": "v1.2.0", "draft": False}
+        with patch.object(m, "run", side_effect=[json.dumps(release), "[[]]"]) as run:
+            result = m.release_info("owner/repo", "v1.2.0")
+        self.assertFalse(result["draft"])
+        self.assertEqual(run.call_count, 2)
+        self.assertEqual(run.call_args.args[-1], "repos/owner/repo/releases/41/assets?per_page=100")
+
+
 class UploadTests(unittest.TestCase):
     def test_explicit_mutation_flag_required(self):
         with patch.object(m, "inspect_gif") as inspect:
             with self.assertRaises(ValueError):
                 m.upload("owner/repo", "v1.2.0", "private.gif", False)
             inspect.assert_not_called()
+
+    def test_draft_asset_identity_is_bound_and_cannot_be_embedded(self):
+        info = {"file": "/tmp/point-cloud.gif", "size": 100, "sha256": "a"*64}
+        temporary = "untagged-bc5e66a2fb2f5f5bff11"
+        source = ASSET.replace("v1.2.0", temporary)
+        asset = {"id": 3, "name": "point-cloud.gif", "size": 100, "digest": "sha256:"+"a"*64,
+                 "browser_download_url": source}
+        release = {"id": 42, "assets": [asset], "draft": True,
+                   "html_url": "https://github.com/owner/repo/releases/tag/"+temporary}
+        self.assertEqual(m.matching_asset("owner/repo", "v1.2.0", release, info)["id"], 3)
+        with self.assertRaisesRegex(ValueError, "Draft asset URLs"):
+            m.make_block([{**ENTRY, "asset": source}])
+        with self.assertRaisesRegex(ValueError, "Draft asset URLs"):
+            m.matching_asset("owner/repo", "v1.2.0", {**release, "draft": False}, info)
+        for wrong in ("https://github.com/owner/repo/releases/tag/untagged-another",
+                      "https://github.com/other/repo/releases/tag/"+temporary):
+            with self.subTest(page=wrong), self.assertRaisesRegex(RuntimeError, "unexpected asset destination"):
+                m.matching_asset("owner/repo", "v1.2.0", {**release, "html_url": wrong}, info)
 
     def test_identical_asset_reused_without_upload(self):
         info = {"file": "/tmp/point-cloud.gif", "size": 100, "sha256": "a"*64, "infinite_loop": True}

@@ -25,7 +25,7 @@ for(const [name,lang] of [['README.md','en'],['README.zh-CN.md','zh']]) {
     if(lang==='zh' && href.startsWith('docs/guide.md#install')) href='docs/guide.zh-CN.md#安装主技能';
     return '<a href="'+escape(href)+'">\n  <img src="'+escape(assets.get(panel.id+'.gif').browser_download_url)+'" alt="'+escape(panel.alt)+'" width="100%" />\n</a>';
   });
-  const body='<!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->\n\n'+blocks.join('\n\n')+'\n';
+  const body='<!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->\n\n<!-- github-gif-gallery:start -->\n'+blocks.join('\n\n')+'\n<!-- github-gif-gallery:end -->\n';
   await writeFile(join(root,name),body);
   console.log('Generated '+name+': '+blocks.length+' full-width GIF links.');
 }

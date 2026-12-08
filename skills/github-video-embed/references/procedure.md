@@ -48,9 +48,9 @@ gh release create "$TAG" --repo "$REPO" --target "$SOURCE_COMMIT" \
 python3 "$HELPER" upload --repo "$REPO" --tag "$TAG" --publish "$GIF"
 ```
 
-The helper requires an existing Release. It inspects the GIF, uploads without `--clobber`, reads the returned asset metadata and verifies the content digest. If the filename already exists with identical bytes, it returns that asset without uploading again. A differing asset is left untouched; use a new filename or a new Release tag. If the API omits a digest, the helper downloads the authenticated asset to compare SHA-256.
+The helper requires an existing Release. The tag lookup endpoint returns published releases; if it returns HTTP 404, the helper searches all pages of the authenticated release list for exactly one matching tag, including a visible draft. Permission and transport failures remain errors. It then reads assets by the release ID. It inspects the GIF, uploads without `--clobber`, reads the returned asset metadata and verifies the content digest. If the filename already exists with identical bytes, it returns that asset without uploading again. A differing asset is left untouched; use a new filename or a new Release tag. If the API omits a digest, the helper downloads the authenticated asset to compare SHA-256.
 
-The JSON result includes the real `asset` URL, Release URL, draft state, reuse status and inspected media metadata. Persist those text values with the release record. For a draft, finish the authorized publication before linking it from a public README. For an uncertain upload result, list the Release and reuse its matching asset on the next invocation.
+The JSON result includes the actual API `asset` URL, Release URL, draft state, `ready_for_embed`, reuse status and inspected media metadata. A draft can return a provisional `untagged-*` URL; the helper accepts it only when it matches that authenticated release identity, and refuses to embed it. After publishing, read the release again and use its final fixed-tag asset URLs. Persist those text values with the release record. For a draft, finish the authorized publication before linking it from a public README. For an uncertain upload result, list the Release and reuse its matching asset on the next invocation.
 
 ## Build the README
 

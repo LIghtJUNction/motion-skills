@@ -53,20 +53,21 @@ def main():
         data = (folder / asset["name"]).read_bytes()
         if len(data) != asset["size"] or hashlib.sha256(data).hexdigest() != asset["sha256"]:
             raise ValueError("Rendered file changed after inspection: " + asset["name"])
-    result = subprocess.run(["gh", "api", "repos/" + repo + "/releases/tags/" + tag], capture_output=True, text=True)
-    if result.returncode:
-        if "HTTP 404" not in result.stderr:
-            raise RuntimeError(result.stderr)
+    module_path = ROOT / "skills/github-video-embed/scripts/video-embed.py"
+    spec = importlib.util.spec_from_file_location("gallery_delivery", module_path)
+    delivery = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(delivery)
+    try:
+        release = delivery.release_info(repo, tag)
+    except RuntimeError as error:
+        if "HTTP 404" not in str(error):
+            raise
         existing_commit = tag_commit(repo, tag)
         if existing_commit is not None and existing_commit != report["source"]:
             raise ValueError("The existing release tag points to different source; choose a new tag.")
         gh("release", "create", tag, "--repo", repo, "--target", report["source"], "--draft", "--latest=false",
            "--title", "Motion Skills — The animated exhibition", "--notes-file", str(ROOT / "docs/gallery-release.md"))
-    module_path = ROOT / "skills/github-video-embed/scripts/video-embed.py"
-    spec = importlib.util.spec_from_file_location("gallery_delivery", module_path)
-    delivery = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(delivery)
-    release = delivery.release_info(repo, tag)
+        release = delivery.release_info(repo, tag)
     existing_manifest = next((a for a in release["assets"] if a["name"] == "manifest.json"), None)
     prior = None
     if existing_manifest:

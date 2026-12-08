@@ -951,21 +951,21 @@
         },
         {
           "path": "references/procedure.md",
-          "sha256": "9d6b66e29d444787c63c7d6434fb77ca502d4f024f72900707a7013522d817fe",
+          "sha256": "6514d264e1eec437068a1c7f85d8a7c232a205111213556b9ec46988cbf049c7",
           "source": "references/procedure.md",
-          "sourceSha256": "9d6b66e29d444787c63c7d6434fb77ca502d4f024f72900707a7013522d817fe"
+          "sourceSha256": "6514d264e1eec437068a1c7f85d8a7c232a205111213556b9ec46988cbf049c7"
         },
         {
           "path": "scripts/test_video_embed.py",
-          "sha256": "6d58e05a3c5f7df610de9084af48c9f2f10a3bc176f80fe55561daa34534b4c3",
+          "sha256": "7723ba7b6c93ffe83222e7375c17063fd389d8ca25697b6b2eeed5ea6d62fa90",
           "source": "scripts/test_video_embed.py",
-          "sourceSha256": "6d58e05a3c5f7df610de9084af48c9f2f10a3bc176f80fe55561daa34534b4c3"
+          "sourceSha256": "7723ba7b6c93ffe83222e7375c17063fd389d8ca25697b6b2eeed5ea6d62fa90"
         },
         {
           "path": "scripts/video-embed.py",
-          "sha256": "17e281c5a13e9f583bdc63849bc99a8aacd7f54ee30327fce624ebb96e1c2580",
+          "sha256": "aa43f4dee91e1b7cbb4cdc24391c79df4f0e1ea4613d978a9702a4fa3bdfd412",
           "source": "scripts/video-embed.py",
-          "sourceSha256": "17e281c5a13e9f583bdc63849bc99a8aacd7f54ee30327fce624ebb96e1c2580"
+          "sourceSha256": "aa43f4dee91e1b7cbb4cdc24391c79df4f0e1ea4613d978a9702a4fa3bdfd412"
         },
         {
           "path": "REFERENCE.md",
