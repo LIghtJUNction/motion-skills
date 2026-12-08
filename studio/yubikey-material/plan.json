@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "title": "YubiKey — Material / 01",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration": 8.5,
+    "audio": "required",
+    "codec": "h264",
+    "pixel_format": "yuv420p"
+  },
+  "concept": "Explore a small physical security key through anchored material separation, then return to its intact silhouette.",
+  "evidence": {
+    "exterior": "Authored approximation based on the user's YubiKey 5C NFC photograph and the manufacturer's exterior product information.",
+    "material_event": "Illustrative deformation and separation; the filaments and split shells do not depict electronics or actual internal construction.",
+    "sound": "Original procedural material sound; no device sound or third-party soundtrack is claimed.",
+    "product_reference": "https://www.yubico.com/product/yubikey-5c-nfc/"
+  },
+  "selected_skills": [
+    "fiber-macro-worlds",
+    "scientific-macro-cinema",
+    "motion-sound-design"
+  ],
+  "motion": {
+    "closure_duration": 1.333333333333333,
+    "maximum_opening": 0.82,
+    "seed": 6208
+  },
+  "shots": [
+    {
+      "id": "silhouette",
+      "start": 0,
+      "end": 1.9666666666666666,
+      "purpose": "Establish the recognizable exterior and connected material separation.",
+      "focal_subject": "whole product",
+      "camera_reason": "Show one complete form with visible negative space.",
+      "target": [
+        0,
+        -0.15,
+        0.25
+      ],
+      "distance": 14.6,
+      "direction": [
+        0.7,
+        -0.23,
+        1
+      ],
+      "lens": 95,
+      "fstop": 7.0
+    },
+    {
+      "id": "touch",
+      "start": 1.9666666666666666,
+      "end": 3.3333333333333335,
+      "purpose": "Reveal the gold contact and its anchored filaments.",
+      "focal_subject": "circular touch contact",
+      "camera_reason": "Make the electrode edge and fine material structure visible.",
+      "target": [
+        0.09,
+        0.06,
+        0.63
+      ],
+      "distance": 3.9,
+      "direction": [
+        0.45,
+        -0.48,
+        1
+      ],
+      "lens": 105,
+      "fstop": 0.85
+    },
+    {
+      "id": "connector",
+      "start": 3.3333333333333335,
+      "end": 4.033333333333333,
+      "purpose": "Identify the USB-C connector and its shoulder.",
+      "focal_subject": "USB-C capsule opening",
+      "camera_reason": "Expose the thin metal wall from an oblique front view.",
+      "target": [
+        0,
+        -2.15,
+        0.1
+      ],
+      "distance": 2.8,
+      "direction": [
+        0.26,
+        -0.85,
+        0.8
+      ],
+      "lens": 90,
+      "fstop": 1.15
+    },
+    {
+      "id": "aperture",
+      "start": 4.033333333333333,
+      "end": 5.633333333333334,
+      "purpose": "Turn the open material seam into a near-abstract macro passage.",
+      "focal_subject": "tethered upper seam",
+      "camera_reason": "Look through the curved fibers into the pale environment.",
+      "target": [
+        0.02,
+        1.45,
+        0.34
+      ],
+      "distance": 2.5,
+      "direction": [
+        0.74,
+        -0.05,
+        0.38
+      ],
+      "lens": 105,
+      "fstop": 1.2
+    },
+    {
+      "id": "tension",
+      "start": 5.633333333333334,
+      "end": 6.966666666666667,
+      "purpose": "Reconnect gold, black shell and spatial filaments.",
+      "focal_subject": "contact panel and lower seam",
+      "camera_reason": "Follow the material connection through a shallow focus plane.",
+      "target": [
+        0.66,
+        0.12,
+        0.34
+      ],
+      "distance": 3.2,
+      "direction": [
+        0.7,
+        -0.28,
+        0.5
+      ],
+      "lens": 100,
+      "fstop": 0.95
+    },
+    {
+      "id": "return",
+      "start": 6.966666666666667,
+      "end": 8.5,
+      "purpose": "Resolve to the complete thin product, surrounded by empty space.",
+      "focal_subject": "intact exterior",
+      "camera_reason": "Allow recognition and a quiet visual finish.",
+      "target": [
+        0,
+        -0.2,
+        0.1
+      ],
+      "distance": 17.7,
+      "direction": [
+        0.28,
+        -0.22,
+        1
+      ],
+      "lens": 90,
+      "fstop": 8.0
+    }
+  ],
+  "events": [
+    {
+      "id": "touch-detail",
+      "at": 1.9666666666666666,
+      "kind": "cut"
+    },
+    {
+      "id": "connector-detail",
+      "at": 3.3333333333333335,
+      "kind": "cut"
+    },
+    {
+      "id": "seam-detail",
+      "at": 4.033333333333333,
+      "kind": "cut"
+    },
+    {
+      "id": "material-return",
+      "at": 5.633333333333334,
+      "kind": "cut"
+    },
+    {
+      "id": "whole-return",
+      "at": 6.966666666666667,
+      "kind": "cut"
+    },
+    {
+      "id": "closed",
+      "at": 6.966666666666667,
+      "kind": "settled"
+    }
+  ],
+  "sound_cues": [
+    {
+      "id": "touch-contact",
+      "event": "touch-detail",
+      "duration": 0.28
+    },
+    {
+      "id": "connector-contact",
+      "event": "connector-detail",
+      "duration": 0.76
+    },
+    {
+      "id": "seam-contact",
+      "event": "seam-detail",
+      "duration": 0.28
+    },
+    {
+      "id": "return-contact",
+      "event": "material-return",
+      "duration": 0.28
+    },
+    {
+      "id": "whole-contact",
+      "event": "whole-return",
+      "duration": 0.55
+    }
+  ],
+  "text": [],
+  "grade": {
+    "master_curve": "0/0 0.1/0.08 0.35/0.36 0.74/0.86 1/1",
+    "purpose": "Keep deep black while lifting the neutral studio background to the pale reference range."
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "title": "YubiKey — Material / 01",
+  "reviewed_at_utc": "2026-12-08T16:39:13Z",
+  "artifact": {
+    "sha256": "f60e82e0843af7f77d132d7a7ebb3ce67b027a535da1b0bfda5108d05ba0da5a",
+    "bytes": 5914486,
+    "duration_seconds": 8.5,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 255,
+    "video_codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_codec": "aac",
+    "audio_sample_rate_hz": 48000,
+    "audio_channels": 2,
+    "integrated_lufs": -22.17,
+    "true_peak_dbtp": -5.97
+  },
+  "checks": {
+    "delivery_contract": {
+      "status": "passed",
+      "evidence": "Final delivery-report.json stream and loudness measurements; byte size and SHA-256 independently verified against the delivered file.",
+      "encode": "H.264 CRF 17; AAC audio retained in the final assembly."
+    },
+    "opening_framing": {
+      "status": "passed for the measured dark-silhouette boundary",
+      "frames_1_based": [
+        1,
+        59
+      ],
+      "examined_frame_count": 59,
+      "camera_distance": 14.6,
+      "foreground_touches_edge": [],
+      "measurement_width_pixels": 540,
+      "minimum_dark_silhouette_margin_pixels": 14,
+      "evidence": "opening-review.json and corrected-opening.jpg",
+      "scope": "All opening frames were checked for dark foreground touching the frame edge. The margin measurement does not classify every faint filament."
+    },
+    "temporal_samples": {
+      "status": "passed for the examined retained sequences",
+      "reviewed_artifact_sha256": "85c0d3e982e81bd87b4d857219bb9b1545cc81a11f98cd2f990d8d7311f24b49",
+      "retained_final_frames_1_based": [
+        60,
+        255
+      ],
+      "evidence": "qa-final-temporal-review.json",
+      "samples": [
+        {
+          "range_seconds": [
+            2,
+            8.4
+          ],
+          "cadence_seconds": 0.1,
+          "count": 65,
+          "method": "full-frame contact sheets"
+        },
+        {
+          "cut_frames_1_based": [
+            60,
+            101,
+            122,
+            170,
+            210
+          ],
+          "neighbors": "two preceding frames, the cut frame, and two following frames",
+          "count": 25
+        },
+        {
+          "range_seconds": [
+            2.4,
+            2.766667
+          ],
+          "count": 12,
+          "method": "every-frame macro crop"
+        },
+        {
+          "range_seconds": [
+            4.4,
+            4.966667
+          ],
+          "count": 18,
+          "method": "every-frame macro crop"
+        },
+        {
+          "range_seconds": [
+            6.533333,
+            7.133333
+          ],
+          "count": 19,
+          "method": "every-frame full-frame closure sequence"
+        }
+      ],
+      "findings": [
+        "No visible shape pop in the examined within-shot sequences.",
+        "No isolated strand disappearance or one-frame bright flash in the examined close sequences.",
+        "The frame 209 to 210 hard cut resolves from the closing macro to the intact exterior."
+      ],
+      "prior_encode_luminance_measurement": {
+        "max_noncut_mean_luminance_delta_8bit": 1.9817404513888874,
+        "scope": "All 255 frames of the preceding reviewed encode; this measurement is not represented as a new measurement of the final encode."
+      },
+      "scope": "The final assembly retains frames 60–255 from the reviewed encode and re-encodes the picture. This review applies to their scene motion. The preceding frames in the first cut's neighborhood belonged to the earlier opening; final opening evidence is recorded separately."
+    },
+    "source_contract": {
+      "status": "passed",
+      "checks": [
+        "All three Python source files parse successfully.",
+        "The plan covers 8.5 seconds continuously at 30 fps, totaling 255 frames.",
+        "The opening camera distance is 14.6.",
+        "The encoder starts the image sequence at frame 1.",
+        "The production encoder uses CRF 17.",
+        "Only text sources and this review record are committed."
+      ]
+    }
+  },
+  "unperformed_reviews": [
+    {
+      "scope": "Complete real-time playback of the final delivered file",
+      "status": "not performed"
+    },
+    {
+      "scope": "Auditory review of the final delivered file",
+      "status": "not performed"
+    },
+    {
+      "scope": "Manual inspection of every frame of the complete film",
+      "status": "not performed"
+    },
+    {
+      "scope": "Human aesthetic acceptance",
+      "status": "pending"
+    }
+  ],
+  "reproduction": "The source reproduces the authored scene and delivery format. This hash identifies the separately delivered file; it is not a promise of byte-identical re-encoding.",
+  "media_delivery": "The finished film is delivered separately. Generated video, frames, sound and Blender files remain outside Git."
+}
