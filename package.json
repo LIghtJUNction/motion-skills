@@ -39,11 +39,13 @@
     "check:soundtrack": "node --test skills/motion-soundtrack/scripts/render-score.test.mjs",
     "render:studies": "node tools/render-motion-studies.mjs",
     "render:three": "python3 studio/three-film/score.py --output dist/three-film/score.wav --report dist/three-film/soundtrack-report.json && node tools/render-three-film.mjs --audio dist/three-film/score.wav --name motion-skills-three.mp4",
-    "check:temporal": "node --test tools/motion-measurement.test.mjs skills/elastic-character-performance/scripts/spring.test.mjs"
+    "check:temporal": "node --test tools/motion-measurement.test.mjs skills/elastic-character-performance/scripts/spring.test.mjs",
+    "render:try-otherwise": "python3 studio/try-otherwise/produce.py"
   },
   "dependencies": {
     "@napi-rs/canvas": "0.1.100",
-    "three": "0.187.0"
+    "three": "0.187.0",
+    "p5": "1.11.11"
   },
   "devDependencies": {
     "playwright": "1.62.1"

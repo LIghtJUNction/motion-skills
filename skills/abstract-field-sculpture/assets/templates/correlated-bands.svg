@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="720" viewBox="0 0 1440 720" role="img" aria-labelledby="title description">
+<title id="title">Correlated bands and stable registration</title>
+<desc id="description">Three neutral studies show the same original asymmetric contour at matching local coordinates. A copper marker fixes one contour point. The middle study moves neighboring horizontal strips coherently. The last uses line hatching inside the same contour. No time history is claimed.</desc>
+<rect width="1440" height="720" fill="#fafaf6"/>
+<g fill="#233d3b" font-family="Arial, Helvetica, sans-serif">
+<text x="64" y="77" font-size="32" font-weight="600">{{TITLE}}</text>
+<text x="64" y="111" font-size="17" fill="#6d7975">{{CAPTION}}</text>
+</g>
+<defs>
+
+<path id="contour" d="M 0 -112 C 58 -115 111 -77 104 -19 C 100 21 124 49 82 82 C 48 110 -7 109 -43 81 C -69 61 -112 55 -111 11 C -111 -38 -64 -105 0 -112 Z"/>
+<clipPath id="contour-clip"><use href="#contour"/></clipPath>
+<g id="source">
+<use href="#contour" fill="#d7e3db" stroke="#315c53" stroke-width="2.4"/>
+<path d="M -78 -45 C -30 -75 42 -69 79 -29 M -88 -13 C -20 -40 45 -34 88 3 M -83 23 C -18 -3 47 3 91 38 M -55 58 C -4 36 41 34 71 65" fill="none" stroke="#709487" stroke-width="1.2" clip-path="url(#contour-clip)"/>
+</g>
+<pattern id="hatch" patternUnits="userSpaceOnUse" width="9" height="9" patternTransform="rotate(-25)"><line x1="0" y1="0" x2="0" y2="9" stroke="#315c53" stroke-width="1.5"/></pattern>
+
+<clipPath id="band-0" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-120" width="380" height="6.05"/></clipPath>
+<clipPath id="band-1" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-114" width="380" height="6.05"/></clipPath>
+<clipPath id="band-2" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-108" width="380" height="6.05"/></clipPath>
+<clipPath id="band-3" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-102" width="380" height="6.05"/></clipPath>
+<clipPath id="band-4" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-96" width="380" height="6.05"/></clipPath>
+<clipPath id="band-5" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-90" width="380" height="6.05"/></clipPath>
+<clipPath id="band-6" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-84" width="380" height="6.05"/></clipPath>
+<clipPath id="band-7" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-78" width="380" height="6.05"/></clipPath>
+<clipPath id="band-8" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-72" width="380" height="6.05"/></clipPath>
+<clipPath id="band-9" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-66" width="380" height="6.05"/></clipPath>
+<clipPath id="band-10" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-60" width="380" height="6.05"/></clipPath>
+<clipPath id="band-11" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-54" width="380" height="6.05"/></clipPath>
+<clipPath id="band-12" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-48" width="380" height="6.05"/></clipPath>
+<clipPath id="band-13" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-42" width="380" height="6.05"/></clipPath>
+<clipPath id="band-14" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-36" width="380" height="6.05"/></clipPath>
+<clipPath id="band-15" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-30" width="380" height="6.05"/></clipPath>
+<clipPath id="band-16" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-24" width="380" height="6.05"/></clipPath>
+<clipPath id="band-17" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-18" width="380" height="6.05"/></clipPath>
+<clipPath id="band-18" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-12" width="380" height="6.05"/></clipPath>
+<clipPath id="band-19" clipPathUnits="userSpaceOnUse"><rect x="-190" y="-6" width="380" height="6.05"/></clipPath>
+<clipPath id="band-20" clipPathUnits="userSpaceOnUse"><rect x="-190" y="0" width="380" height="6.05"/></clipPath>
+<clipPath id="band-21" clipPathUnits="userSpaceOnUse"><rect x="-190" y="6" width="380" height="6.05"/></clipPath>
+<clipPath id="band-22" clipPathUnits="userSpaceOnUse"><rect x="-190" y="12" width="380" height="6.05"/></clipPath>
+<clipPath id="band-23" clipPathUnits="userSpaceOnUse"><rect x="-190" y="18" width="380" height="6.05"/></clipPath>
+<clipPath id="band-24" clipPathUnits="userSpaceOnUse"><rect x="-190" y="24" width="380" height="6.05"/></clipPath>
+<clipPath id="band-25" clipPathUnits="userSpaceOnUse"><rect x="-190" y="30" width="380" height="6.05"/></clipPath>
+<clipPath id="band-26" clipPathUnits="userSpaceOnUse"><rect x="-190" y="36" width="380" height="6.05"/></clipPath>
+<clipPath id="band-27" clipPathUnits="userSpaceOnUse"><rect x="-190" y="42" width="380" height="6.05"/></clipPath>
+<clipPath id="band-28" clipPathUnits="userSpaceOnUse"><rect x="-190" y="48" width="380" height="6.05"/></clipPath>
+<clipPath id="band-29" clipPathUnits="userSpaceOnUse"><rect x="-190" y="54" width="380" height="6.05"/></clipPath>
+<clipPath id="band-30" clipPathUnits="userSpaceOnUse"><rect x="-190" y="60" width="380" height="6.05"/></clipPath>
+<clipPath id="band-31" clipPathUnits="userSpaceOnUse"><rect x="-190" y="66" width="380" height="6.05"/></clipPath>
+<clipPath id="band-32" clipPathUnits="userSpaceOnUse"><rect x="-190" y="72" width="380" height="6.05"/></clipPath>
+<clipPath id="band-33" clipPathUnits="userSpaceOnUse"><rect x="-190" y="78" width="380" height="6.05"/></clipPath>
+<clipPath id="band-34" clipPathUnits="userSpaceOnUse"><rect x="-190" y="84" width="380" height="6.05"/></clipPath>
+<clipPath id="band-35" clipPathUnits="userSpaceOnUse"><rect x="-190" y="90" width="380" height="6.05"/></clipPath>
+<clipPath id="band-36" clipPathUnits="userSpaceOnUse"><rect x="-190" y="96" width="380" height="6.05"/></clipPath>
+<clipPath id="band-37" clipPathUnits="userSpaceOnUse"><rect x="-190" y="102" width="380" height="6.05"/></clipPath>
+<clipPath id="band-38" clipPathUnits="userSpaceOnUse"><rect x="-190" y="108" width="380" height="6.05"/></clipPath>
+<clipPath id="band-39" clipPathUnits="userSpaceOnUse"><rect x="-190" y="114" width="380" height="6.05"/></clipPath>
+<clipPath id="band-40" clipPathUnits="userSpaceOnUse"><rect x="-190" y="120" width="380" height="6.05"/></clipPath>
+</defs>
+<g transform="translate(256 351)">
+<path d="M -157 0 H 157 M 0 -145 V 143" fill="none" stroke="#d7ddd6" stroke-width="1" stroke-dasharray="3 7"/>
+<use href="#source"/>
+<circle cx="0" cy="-112" r="5" fill="#b2623d" stroke="#fafaf6" stroke-width="2"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="94" y="563" fill="#233d3b" font-size="23" font-weight="600">{{ITEM}}</text><text x="94" y="592" fill="#6d7975" font-size="14">{{CAPTION}}</text></g>
+<g transform="translate(720 351)">
+<path d="M -157 0 H 157 M 0 -145 V 143" fill="none" stroke="#d7ddd6" stroke-width="1" stroke-dasharray="3 7"/>
+<use href="#contour" fill="none" stroke="#c4d2c8" stroke-width="1.2"/>
+<g clip-path="url(#band-0)"><use href="#source" transform="translate(-0.000 0)"/></g>
+<g clip-path="url(#band-1)"><use href="#source" transform="translate(-0.000 0)"/></g>
+<g clip-path="url(#band-2)"><use href="#source" transform="translate(-0.000 0)"/></g>
+<g clip-path="url(#band-3)"><use href="#source" transform="translate(-0.000 0)"/></g>
+<g clip-path="url(#band-4)"><use href="#source" transform="translate(-0.000 0)"/></g>
+<g clip-path="url(#band-5)"><use href="#source" transform="translate(-0.000 0)"/></g>
+<g clip-path="url(#band-6)"><use href="#source" transform="translate(-0.455 0)"/></g>
+<g clip-path="url(#band-7)"><use href="#source" transform="translate(-2.851 0)"/></g>
+<g clip-path="url(#band-8)"><use href="#source" transform="translate(-4.848 0)"/></g>
+<g clip-path="url(#band-9)"><use href="#source" transform="translate(-6.734 0)"/></g>
+<g clip-path="url(#band-10)"><use href="#source" transform="translate(-8.751 0)"/></g>
+<g clip-path="url(#band-11)"><use href="#source" transform="translate(-10.994 0)"/></g>
+<g clip-path="url(#band-12)"><use href="#source" transform="translate(-12.616 0)"/></g>
+<g clip-path="url(#band-13)"><use href="#source" transform="translate(-12.537 0)"/></g>
+<g clip-path="url(#band-14)"><use href="#source" transform="translate(-11.850 0)"/></g>
+<g clip-path="url(#band-15)"><use href="#source" transform="translate(-10.276 0)"/></g>
+<g clip-path="url(#band-16)"><use href="#source" transform="translate(-7.628 0)"/></g>
+<g clip-path="url(#band-17)"><use href="#source" transform="translate(-3.846 0)"/></g>
+<g clip-path="url(#band-18)"><use href="#source" transform="translate(0.983 0)"/></g>
+<g clip-path="url(#band-19)"><use href="#source" transform="translate(6.628 0)"/></g>
+<g clip-path="url(#band-20)"><use href="#source" transform="translate(12.730 0)"/></g>
+<g clip-path="url(#band-21)"><use href="#source" transform="translate(18.834 0)"/></g>
+<g clip-path="url(#band-22)"><use href="#source" transform="translate(24.441 0)"/></g>
+<g clip-path="url(#band-23)"><use href="#source" transform="translate(29.060 0)"/></g>
+<g clip-path="url(#band-24)"><use href="#source" transform="translate(32.260 0)"/></g>
+<g clip-path="url(#band-25)"><use href="#source" transform="translate(33.724 0)"/></g>
+<g clip-path="url(#band-26)"><use href="#source" transform="translate(33.281 0)"/></g>
+<g clip-path="url(#band-27)"><use href="#source" transform="translate(30.932 0)"/></g>
+<g clip-path="url(#band-28)"><use href="#source" transform="translate(26.846 0)"/></g>
+<g clip-path="url(#band-29)"><use href="#source" transform="translate(21.347 0)"/></g>
+<g clip-path="url(#band-30)"><use href="#source" transform="translate(14.876 0)"/></g>
+<g clip-path="url(#band-31)"><use href="#source" transform="translate(7.946 0)"/></g>
+<g clip-path="url(#band-32)"><use href="#source" transform="translate(1.087 0)"/></g>
+<g clip-path="url(#band-33)"><use href="#source" transform="translate(-4.895 0)"/></g>
+<g clip-path="url(#band-34)"><use href="#source" transform="translate(-7.992 0)"/></g>
+<g clip-path="url(#band-35)"><use href="#source" transform="translate(-8.437 0)"/></g>
+<g clip-path="url(#band-36)"><use href="#source" transform="translate(-6.856 0)"/></g>
+<g clip-path="url(#band-37)"><use href="#source" transform="translate(-3.994 0)"/></g>
+<g clip-path="url(#band-38)"><use href="#source" transform="translate(-0.579 0)"/></g>
+<g clip-path="url(#band-39)"><use href="#source" transform="translate(-0.000 0)"/></g>
+<g clip-path="url(#band-40)"><use href="#source" transform="translate(-0.000 0)"/></g>
+<circle cx="0" cy="-112" r="5" fill="#b2623d" stroke="#fafaf6" stroke-width="2"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="558" y="563" fill="#233d3b" font-size="23" font-weight="600">{{ITEM}}</text><text x="558" y="592" fill="#6d7975" font-size="14">{{CAPTION}}</text></g>
+<g transform="translate(1184 351)">
+<path d="M -157 0 H 157 M 0 -145 V 143" fill="none" stroke="#d7ddd6" stroke-width="1" stroke-dasharray="3 7"/>
+<use href="#contour" fill="url(#hatch)" stroke="#315c53" stroke-width="2.4"/>
+<path d="M -64 37 C -48 -18 15 -69 73 -40" fill="none" stroke="#fafaf6" stroke-width="14" clip-path="url(#contour-clip)"/>
+<circle cx="0" cy="-112" r="5" fill="#b2623d" stroke="#fafaf6" stroke-width="2"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="1022" y="563" fill="#233d3b" font-size="23" font-weight="600">{{ITEM}}</text><text x="1022" y="592" fill="#6d7975" font-size="14">{{CAPTION}}</text></g>
+<path d="M 64 641 H 1376" stroke="#e0e4db"/><circle cx="72" cy="676" r="4.5" fill="#b2623d"/><text x="89" y="681" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#6d7975">{{CAPTION}}</text></svg>

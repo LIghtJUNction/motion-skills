@@ -517,9 +517,9 @@
         },
         {
           "path": "references/graphic-relay.md",
-          "sha256": "7931b909e2416f358a1d65624fbec6943f309fc14c948af14e252669db9977f4",
+          "sha256": "1dca56b1b0c1f318c4fc190bf1e7d9a2acad9b4275861528a5b3c73317f3a2bd",
           "source": "references/graphic-relay.md",
-          "sourceSha256": "19348e73ea885b11bcf70b6d523653afced0020af874fe4e5d82fb7a8212a7ea"
+          "sourceSha256": "687019b20009e1b733466325a1a91044245455a3123dbbd785440947c18eb641"
         },
         {
           "path": "references/shot-score.md",
@@ -1117,6 +1117,12 @@
       "entry": "techniques/abstract-field-sculpture/REFERENCE.md",
       "files": [
         {
+          "path": "assets/templates/correlated-bands.svg",
+          "sha256": "507dd73e1815800a5c94867496c20ed52402246cc5cc75405a612e549b9fca50",
+          "source": "assets/templates/correlated-bands.svg",
+          "sourceSha256": "507dd73e1815800a5c94867496c20ed52402246cc5cc75405a612e549b9fca50"
+        },
+        {
           "path": "assets/templates/gesture-response.svg",
           "sha256": "100ce1cd1ad64cba3f9ac09d8a9578c140ff19a030984047fd970f53698bb539",
           "source": "assets/templates/gesture-response.svg",
@@ -1127,6 +1133,12 @@
           "sha256": "2c2709c2d1e338ca391a4394287598b09d7975b55d12fa0a309b9c1063a5a36e",
           "source": "assets/templates/reference.svg",
           "sourceSha256": "2c2709c2d1e338ca391a4394287598b09d7975b55d12fa0a309b9c1063a5a36e"
+        },
+        {
+          "path": "references/correlated-image-fields.md",
+          "sha256": "8b353a7677b7eaaf5649087954f2528ea1e56793705e48b565503b6cdccffefd",
+          "source": "references/correlated-image-fields.md",
+          "sourceSha256": "8b353a7677b7eaaf5649087954f2528ea1e56793705e48b565503b6cdccffefd"
         },
         {
           "path": "references/field-construction.md",
@@ -1154,9 +1166,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "7d96a34656f7409a332bdc43386c5207f1dc8e7c4787f3367b06b43884ea10f6",
+          "sha256": "0ad0e06810beae1684e841f981e50d1206eb9d80c0442e6415e44d0976cd50c0",
           "source": "SKILL.md",
-          "sourceSha256": "b2e5e305dc89a57ac499bf02eb769c053833bfefc0d5c7a5786fc843f2b5797d"
+          "sourceSha256": "40e1fbefd9538e1da445cb099a8eb8e2fd9130958797c0379f3ddd3b3e474d47"
         }
       ]
     },

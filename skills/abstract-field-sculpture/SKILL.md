@@ -30,6 +30,8 @@ The [neutral study](assets/templates/reference.svg) depicts a continuous boundar
 
 Treat color as semantic only when there is an explicit mapping. Otherwise identify it as an aesthetic choice. Do not place measured-looking throughput, heat, gravity or concentration labels on an arbitrary field. Read [field construction notes](references/field-construction.md) before implementing sampling, normals, temporal coherence or geometry handoffs. For transparent surfaces or changing environment imagery, use the conditional [material and background models](references/field-construction.md#separate-material-and-background-models).
 
+For authored image displacement, directional bands and spatial or temporal echoes, read [correlated image fields](references/correlated-image-fields.md). Keep their sampling meanings distinct and derive the deformation from the current subject.
+
 ## Stage continuous change
 
 Establish the dominant silhouette or contour family before applying the event. Keep one region or boundary trackable through deformation. Use a quiet interval to let the form read, a causally motivated change, and a stable result when the relationship calls for it; do not impose that order on every narrative.

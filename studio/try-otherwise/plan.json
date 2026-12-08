@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "title": "越界 · TRY OTHERWISE",
+  "video": {"width": 1920, "height": 1080, "fps": 30, "duration": 26, "audio": "required", "codec": "h264", "pixel_format": "yuv420p"},
+  "intent": "One square refuses its prescribed position, gains curvature, survives changes of representation, and opens into an unbounded form. Encourage an actual attempt through a visible consequence.",
+  "evidence": "Original illustrative motion artwork; no scientific or product-performance claim.",
+  "tools": {"scene": "p5.js 1.11.11 WebGL with authored GLSL signed-distance surfaces", "composite": "Canvas2D with vector glyphs and correlated strip sampling", "encode": "FFmpeg", "render_device": "record from browser export"},
+  "shots": [
+    {"id":"rule","start":0,"end":2.6,"purpose":"Establish an orthogonal order and let one square hesitate before leaving it.","focal_subject":"One lime square in an ivory field of precise outlines","camera_reason":"Fixed view makes the deviation legible."},
+    {"id":"attempt","start":2.6,"end":4,"purpose":"The departing square bends its path and pulls the grid into horizontal ribbons; a brief constructed 试试 is the invitation.","focal_subject":"The square and the trail it causes","camera_reason":"Scale follows the departure so the material can inherit its center."},
+    {"id":"unfold","start":4,"end":9.6,"purpose":"A square frame gains thickness, twists and develops a curved central opening.","focal_subject":"One continuous sculptural loop","camera_reason":"A restrained oblique view exposes both thickness and the open center."},
+    {"id":"reinterpret","start":9.6,"end":12.8,"purpose":"The same open loop becomes contours, points and a tonal field while its rotation continues.","focal_subject":"The recognizable opening under different encodings","camera_reason":"Registered viewpoint makes the encoding change readable."},
+    {"id":"overflow","start":12.8,"end":16,"purpose":"The loop extends into correlated image bands, then resolves as a more freely folded form.","focal_subject":"The surviving loop and its directional image echoes","camera_reason":"The direction is authored in the image field; the camera does not compete."},
+    {"id":"grow","start":16,"end":18.4,"purpose":"The previously squared opening grows a lobed, asymmetric rim.","focal_subject":"A flowering continuous surface","camera_reason":"A close view discovers the newly developed inner folds."},
+    {"id":"possibilities","start":18.4,"end":20.8,"purpose":"Three spatially registered representations coexist as different readings of one form.","focal_subject":"One shared loop rendered as surface, contour and stipples","camera_reason":"Fixed panel transforms and a shared clock retain correspondence."},
+    {"id":"release","start":20.8,"end":22,"purpose":"The representations recombine, leaving a strong silhouette before the final typographic event.","focal_subject":"The rejoined organic loop","camera_reason":"Pullback creates space for the next action."},
+    {"id":"beyond","start":22,"end":26,"purpose":"The original square has become an open curved stroke that cuts across the constructed word 越界.","focal_subject":"越界 and the liberated curve","camera_reason":"Fixed final composition preserves the result and reading hold."}
+  ],
+  "events": [
+    {"id":"depart","at":2.6,"kind":"rulebreak"},
+    {"id":"volume","at":4,"kind":"surface-arrival"},
+    {"id":"unfold","at":7.2,"kind":"curvature-release"},
+    {"id":"encoding","at":9.6,"kind":"representation-change"},
+    {"id":"shear","at":12.8,"kind":"directional-overflow"},
+    {"id":"bloom","at":16,"kind":"organic-growth"},
+    {"id":"panels","at":18.4,"kind":"simultaneous-possibilities"},
+    {"id":"pullback","at":20.8,"kind":"recombine"},
+    {"id":"word","at":22,"kind":"typographic-arrival"},
+    {"id":"resolve","at":23.6,"kind":"open-resolution"}
+  ],
+  "sound_cues": [
+    {"id":"depart-accent","event":"depart"},
+    {"id":"volume-accent","event":"volume"},
+    {"id":"unfold-accent","event":"unfold"},
+    {"id":"shear-grains","event":"shear"},
+    {"id":"bloom-harmony","event":"bloom"},
+    {"id":"pullback-breath","event":"pullback"},
+    {"id":"word-accent","event":"word"},
+    {"id":"resolve-tail","event":"resolve"}
+  ],
+  "text": [
+    {"id":"try","text":"试试。","enter":2.95,"readable_from":3.15,"readable_until":3.85,"exit":4,"min_hold":0.7,"bounds":{"x":412,"y":270,"width":1170,"height":540}},
+    {"id":"beyond","text":"越界。","enter":22,"readable_from":22.5,"readable_until":26,"exit":26,"min_hold":3,"bounds":{"x":175,"y":290,"width":1360,"height":570}},
+    {"id":"identity","text":"motion-skills","enter":23.6,"readable_from":24,"readable_until":26,"exit":26,"min_hold":1.5,"bounds":{"x":190,"y":900,"width":460,"height":65}}
+  ],
+  "creative_decisions": {
+    "selected":"A constrained square changes its own geometry and then its representation; motion carries the invitation to experiment.",
+    "rejected":"A slogan montage would repeat the theme in words without showing a consequence; a collage of unrelated objects would lose the reference's persistent identity.",
+    "reference_transfer":"Correlated directional displacement with a clear anchor; multiple representations around the same changing opening. Reference footage and identifiable source subjects are not used.",
+    "difference_from_prior_work":"No golden-ratio construction, comma journey, physical product assembly or catalog of named skills. Starts with deviation from an explicit grid and ends with an opened boundary.",
+    "review_scope":"Encoded frames, repeat-time rendering and signal measurements are checked separately from complete playback, listening and owner acceptance."
+  }
+}

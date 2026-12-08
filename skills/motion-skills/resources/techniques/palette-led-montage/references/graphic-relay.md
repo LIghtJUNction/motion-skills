@@ -24,6 +24,10 @@ For a change of visual language, let one passage own the outgoing image and the 
 
 Compare at least two possible edits: for example, preserve focal location while changing material, or preserve travel direction while changing scale. Select the one that serves the current subject. Do not reuse a fixed typography–geometry–metal sequence.
 
+### Change representation around a persistent form
+
+When views represent one object, carry its opening, contour or stable landmarks into each representation. Declare the correspondence in object space and keep camera time separate from material selection. A surface, contour network and sampled point set change how the form is drawn; a palette swap alone changes only color. Choose cuts from a visible new reading, vary their durations, and retain a clear incoming state after dense transitions. Inspect registration before, during and after the change at the intended small viewing size.
+
 ## Transform the current image
 
 Render the outgoing composition into a clean offscreen surface. Apply a short sampling treatment to that image, then resolve to a fresh incoming frame. Keep essential captions in a separate reading layer. Avoid repeatedly sampling the already distorted output unless recursive feedback is explicitly intended and bounded.

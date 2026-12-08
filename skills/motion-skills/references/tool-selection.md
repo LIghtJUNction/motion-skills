@@ -17,6 +17,7 @@ Prefer a suitable established production tool when it can deliver the requested 
 | Voice, musical performance, material effects and detailed mixing | An available DAW, speech engine, instrument or licensed audio source suited to the brief | Editable audio is rendered and the encoded mix is checked; listening has its own review record. |
 | Interactive 3D motion | The project's WebGL/WebGPU renderer, such as an existing Three.js scene | The real interaction, camera, lighting and exported path meet the viewing requirements. |
 | Exact graphic geometry, labels and measured data | Vector, Canvas, browser or specialist mathematical tools | The intended content and motion remain accurate and legible at delivery size. |
+| Authored generative fields, coherent band deformation and changing representations | p5.js scene control with a suitable WebGL shader or the existing project renderer | Explicit-time renders preserve the chosen landmark, readable gaps and distinct encodings through the hardest transition. |
 | Encoding, assembly, analysis and delivery | FFmpeg, media inspectors and existing publishing tools | The final file has the intended streams, dimensions, timing and usable playback. |
 
 Select tools by the effect they can produce, including the evidence in the right column. Application names do not establish visual quality. Avoid speculative installation, new accounts or paid services when an authorized working route already fits the task.
