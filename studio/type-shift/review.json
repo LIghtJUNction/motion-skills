@@ -200,7 +200,9 @@
     "infinite_loop": true,
     "container_valid": true,
     "pixels_decoded": true,
-    "first_last_identical": false
+    "first_last_identical": false,
+    "seam_mean_rgb_delta": 0.08778425925925926,
+    "seam_note": "The opening and ending hold use the same poster pose. Encoded color differences remain; no pixel-identical loop is claimed."
   },
   "source_determinism": {
     "status": "passed",
@@ -261,7 +263,10 @@
     "status": "not-requested-or-inferred"
   },
   "publication": {
-    "status": "pending",
-    "tag": "type-shift-2026-12-09"
+    "status": "published",
+    "url": "https://github.com/LIghtJUNction/motion-skills/releases/tag/type-shift-2026-12-09",
+    "source": "dd599d23a3399f041ba61fa85cbff413225b2b73",
+    "asset_integrity": "All five Release assets matched expected bytes and SHA-256 digests; fixed tag resolves to source commit.",
+    "readme_verification": "pending"
   }
 }

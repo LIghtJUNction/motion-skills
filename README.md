@@ -4,15 +4,18 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
-<a href="https://github.com/LIghtJUNction/motion-skills/releases/tag/yubikey-material-2026-12-08">
+<!-- github-gif-gallery:start -->
+<a href="docs/type-shift.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/type-shift-2026-12-09/type-shift-preview.gif" alt="TYPE / SHIFT — large letterforms resolve from pixels, bend through optical fields and leave delayed outlines. Open the complete 32-second film with original sound and editable source. 字形变奏：点击观看完整有声影片与制作方法。" width="100%" />
+</a>
+
+<a href="studio/yubikey-material/README.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/yubikey-material-2026-12-08/yubikey-material-preview.gif" alt="YubiKey — Material / 01: a 3D product study in tethered material separation and macro cinematography. Click for the complete film with original sound." width="100%" />
 </a>
 
-<!-- github-gif-gallery:start -->
-<a href="https://github.com/LIghtJUNction/motion-skills/releases/tag/coiled-light-2026-12-08">
+<a href="studio/coiled-light/README.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/coiled-light-2026-12-08/coiled-light-preview.gif" alt="Coiled Light — folded surfaces, attached microcrystals and recessed light become one sculptural identity. A silent 12-second selection links to the complete 36-second film with original sound. 卷光：点击观看完整有声影片。" width="100%" />
 </a>
-
 
 <a href="docs/try-otherwise.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/try-otherwise-2026-12-09/try-otherwise-preview.gif" alt="Try Otherwise — one square leaves its grid, becomes a folded surface, changes representation and opens into an organic form. This silent 6.37-second excerpt links to the full 26-second film with original sound. 越界：大胆尝试，点击观看完整有声影片与 p5.js 预览。" width="100%" />

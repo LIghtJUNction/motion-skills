@@ -109,12 +109,36 @@
     }
   ],
   "hero": {
-    "release": "golden-ratio-2026-12-08",
-    "asset": "between-ratios-preview.gif",
-    "href": "docs/golden-ratio.md",
-    "alt": "Between Ratios — a golden division becomes recursive space, paper, thread, relief, refraction and geometric lettering through 57 original shots. This silent 12-second preview links to the complete 48-second film with original sound. 比例之间：点击观看完整有声影片。"
+    "release": "type-shift-2026-12-09",
+    "asset": "type-shift-preview.gif",
+    "href": "docs/type-shift.md",
+    "alt": "TYPE / SHIFT — large letterforms resolve from pixels, bend through optical fields and leave delayed outlines. Open the complete 32-second film with original sound and editable source. 字形变奏：点击观看完整有声影片与制作方法。"
   },
   "featured": [
+    {
+      "release": "yubikey-material-2026-12-08",
+      "asset": "yubikey-material-preview.gif",
+      "href": "studio/yubikey-material/README.md",
+      "alt": "YubiKey — Material / 01: a 3D product study in tethered material separation and macro cinematography. Click for the complete film with original sound."
+    },
+    {
+      "release": "coiled-light-2026-12-08",
+      "asset": "coiled-light-preview.gif",
+      "href": "studio/coiled-light/README.md",
+      "alt": "Coiled Light — folded surfaces, attached microcrystals and recessed light become one sculptural identity. A silent 12-second selection links to the complete 36-second film with original sound. 卷光：点击观看完整有声影片。"
+    },
+    {
+      "release": "try-otherwise-2026-12-09",
+      "asset": "try-otherwise-preview.gif",
+      "href": "docs/try-otherwise.md",
+      "alt": "Try Otherwise — one square leaves its grid, becomes a folded surface, changes representation and opens into an organic form. This silent 6.37-second excerpt links to the full 26-second film with original sound. 越界：大胆尝试，点击观看完整有声影片与 p5.js 预览。"
+    },
+    {
+      "release": "golden-ratio-2026-12-08",
+      "asset": "between-ratios-preview.gif",
+      "href": "docs/golden-ratio.md",
+      "alt": "Between Ratios — a golden division becomes recursive space, paper, thread, relief, refraction and geometric lettering through 57 original shots. This silent 12-second preview links to the complete 48-second film with original sound. 比例之间：点击观看完整有声影片。"
+    },
     {
       "release": "showreel-2026-12-08-v3",
       "asset": "motion-skills-film.gif",
