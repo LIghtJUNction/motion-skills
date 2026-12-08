@@ -68,6 +68,7 @@ The [machine-readable catalog](../catalog.json) is the complete, current index. 
 | An authored halftone backdrop gives attention to a crisp foreground | [Halftone Focus Stage](../skills/halftone-focus-stage/SKILL.md) |
 | An ordered choice resolves and the selected object continues into the next action | [Selection Reel Handoff](../skills/selection-reel-handoff/SKILL.md) |
 | A registered fragment moves from its context into a readable detail view | [Context Detail Handoff](../skills/context-detail-handoff/SKILL.md) |
+| Spoken meaning, action-linked sound, music and deliberate quiet | [Motion Sound Design](../skills/motion-sound-design/SKILL.md) |
 | Author a new technique and prepare it for human review | [Create Motion Skill](../skills/create-motion-skill/SKILL.md) |
 | Release-hosted, full-width README animation | [GitHub GIF Gallery](../skills/github-video-embed/SKILL.md) |
 
@@ -91,6 +92,21 @@ npm run render -- --scene /absolute/product-scene.mjs --duration 30 --output dis
 ```
 
 The default scene reproduces the repository's first demonstration. New commissions need their own scene code. For production details, see the [renderer guide](production.md) and [creative diversity checks](creative-diversity.md). The [release archive](https://github.com/LIghtJUNction/motion-skills/releases) retains earlier films for download.
+
+## Give the film its sound
+
+Use the same director for narration and sound design:
+
+```text
+$motion-skills Add sound to this edited film.
+Keep its picture edit. Decide where speech helps and where action sounds or quiet suffice.
+Align word stresses and sound attacks with the actual actions,
+preserve separate stems, and inspect the final encoded mix.
+```
+
+The [audio skill](../skills/motion-sound-design/SKILL.md) covers spoken scripts, pronunciation, voice direction, action-linked effects, music editing, silence and listening review. The structured router uses `score-existing` for an inspected film, or `voiceover` / `sound-design` goals alongside visual goals during production. It ships inside the director's offline resources.
+
+The [audio helper](../skills/motion-sound-design/references/audio-plan.md) places local clips from the shared production events, handles an audible landmark inside a clip, renders explicit gains and fades, and measures encoded audio. It requires Python 3, FFmpeg and FFprobe; no speech service or new Python package is required. It does not generate a voice or decide whether a mix sounds good. Keep actual recordings and final films outside Git. A README GIF is a silent preview; link to the full film for sound.
 
 ## Build or publish an animated README
 

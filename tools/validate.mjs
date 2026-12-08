@@ -50,10 +50,10 @@ async function main() {
         styleOwners.set(key, id);
       }
     }
-    check(['orchestrator', 'visual', 'delivery', 'authoring'].includes(entry.kind), `${id}: kind must describe its production role.`);
+    check(['orchestrator', 'visual', 'audio', 'delivery', 'authoring'].includes(entry.kind), `${id}: kind must describe its production role.`);
     check(Array.isArray(entry.routing?.goals) && entry.routing.goals.every(goal => typeof goal === 'string' && goal), `${id}: routing.goals must be a string array.`);
     check(Array.isArray(entry.routing?.requires_any) && entry.routing.requires_any.every(group => Array.isArray(group) && group.length > 0 && group.every(type => typeof type === 'string' && type)), `${id}: routing.requires_any must contain nonempty alternative asset groups.`);
-    const roles = entry.kind === 'visual' ? ['primary', 'support'] : entry.kind === 'delivery' ? ['delivery'] : entry.kind === 'authoring' ? ['author'] : ['director'];
+    const roles = entry.kind === 'visual' ? ['primary', 'support'] : entry.kind === 'audio' ? ['audio'] : entry.kind === 'delivery' ? ['delivery'] : entry.kind === 'authoring' ? ['author'] : ['director'];
     check(roles.includes(entry.routing?.role), `${id}: routing.role disagrees with kind.`);
     check(entry.path === `skills/${id}`, `${id}: path must equal skills/${id}.`);
     const dir = resolve(root, entry.path || '');

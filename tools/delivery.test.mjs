@@ -208,7 +208,7 @@ test('a dense production plan extracts every declared frame in order with the co
     // Decode the complete source independently, without a select expression.
     // Compare pixels rather than accepting files that are merely numbered correctly.
     const decode = input => spawnSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-nostdin',
-      '-i', input, '-an', '-vsync', '0', '-pix_fmt', 'rgb24', '-threads', '1', '-f', 'rawvideo', 'pipe:1'],
+      '-i', input, '-an', '-fps_mode', 'passthrough', '-pix_fmt', 'rgb24', '-threads', '1', '-f', 'rawvideo', 'pipe:1'],
     { maxBuffer: 8 * 1024 * 1024 });
     const sourcePixels = decode(video), samplePixels = decode(join(result.out, 'frame-%06d.png'));
     assert.equal(sourcePixels.status, 0, String(sourcePixels.stderr));

@@ -56,7 +56,7 @@ export function routeBrief(brief, catalog, availability) {
   const requested = strings(brief.requested_skills, 'requested_skills');
   const goals = strings(brief.goals, 'goals');
   const mode = brief.mode ?? (requested.includes('create-motion-skill') || goals.includes('create-motion-skill') || requestsSkillAuthoring(brief.prompt) ? 'create-skill' : 'produce');
-  if (!['produce', 'list', 'publish-existing', 'create-skill'].includes(mode)) throw new Error(`Unknown mode: ${mode}`);
+  if (!['produce', 'list', 'publish-existing', 'create-skill', 'score-existing'].includes(mode)) throw new Error(`Unknown mode: ${mode}`);
   const styleMatches = matchStyle(brief, catalog);
   const hasStyle = Boolean(brief.style?.trim());
   if (mode === 'produce') {
@@ -129,6 +129,27 @@ export function routeBrief(brief, catalog, availability) {
     if (!result.requirements.length) result.proposals.push({ goal: 'delivery', candidates: [delivery] });
     return result;
   }
+  if (mode === 'score-existing') {
+    result.note = 'Score the inspected existing picture. Select audio methods and preserve its visual edit; this stage does not publish media.';
+    if (!['edited-video', 'finished-video', 'animatic'].some(type => types.has(type))) {
+      result.requirements.push('An inspected edited-video, finished-video or animatic is required.');
+    }
+    for (const id of requested) {
+      const item = candidates.find(candidate => candidate.id === id);
+      const kind = entries.find(entry => entry.id === id)?.kind;
+      result.explicit_requests.push(!item
+        ? { id, eligible: false, reasons: ['Unknown child skill'] }
+        : kind === 'audio' ? item
+        : { ...item, eligible: false, reasons: ['Only audio skills belong to score-existing mode.'] });
+    }
+    for (const goal of goals.length ? goals : ['sound-design']) {
+      const matching = entries.filter(item => item.kind === 'audio' && item.routing?.goals?.includes(goal)).map(inspect);
+      const eligible = matching.filter(item => item.eligible);
+      if (eligible.length) result.proposals.push({ goal, candidates: eligible });
+      else result.blocked_goals.push({ goal, candidates: matching, reason: matching.length ? 'No ready candidate' : 'No registered audio technique for this goal' });
+    }
+    return result;
+  }
   if (hasStyle && styleMatches.length !== 1) {
     result.requirements.push(styleMatches.length
       ? `Ambiguous explicit style: ${brief.style}. Use a unique skill id.`
@@ -143,7 +164,7 @@ export function routeBrief(brief, catalog, availability) {
     } else result.explicit_requests.push(item);
   }
   for (const goal of goals) {
-    const matching = entries.filter(item => item.kind === 'visual' && item.routing?.goals?.includes(goal)).map(inspect);
+    const matching = entries.filter(item => ['visual', 'audio'].includes(item.kind) && item.routing?.goals?.includes(goal)).map(inspect);
     const eligible = matching.filter(item => item.eligible);
     if (eligible.length) result.proposals.push({ goal, candidates: eligible });
     else result.blocked_goals.push({ goal, candidates: matching, reason: matching.length ? 'No ready candidate' : 'No registered technique for this goal' });

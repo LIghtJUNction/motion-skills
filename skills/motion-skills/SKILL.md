@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Manually invoke this director to create a product-specific promotional video, explain a technical mechanism, demonstrate real interactions, create a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; prohibit template substitution and decorative effects without a purpose.
+description: Manually invoke this director to create a product-specific promotional video, explain a technical mechanism, demonstrate real interactions, design voiceover and sound, create a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; prohibit template substitution and decorative effects without a purpose.
 disable-model-invocation: true
 ---
 
@@ -16,6 +16,7 @@ Accept natural language after the skill name. The user can provide a product or 
 - `$motion-skills` followed by a brief: research the product, choose an original concept, compose skills, render and inspect the video.
 - `$motion-skills` followed by a request to create or extract a reusable skill: select `create-motion-skill` and follow its authoring workflow.
 - `$motion-skills` followed by an existing GIF or film and a README publication request: route to the delivery child; publish a full-width Release-hosted GIF, converting a film excerpt when necessary.
+- For video 配音, 旁白, sound design or soundtrack work, select `motion-sound-design`. Use `score-existing` with inspected picture when the task changes only sound; during new-film production, compose audio and visual methods through their shared event clock. GIF delivery remains silent; retain an audio-capable film for listening.
 - A direct child invocation can pin a technique. Adapt the story and composition to the product and explain any missing input that prevents its use.
 
 Read [references/catalog.json](references/catalog.json). Run `node scripts/list-skills.mjs` from this package for availability. Installing only this entry point includes an offline technique resource library; its children are not registered as additional global skills. Load the returned `path` for each selected technique, then only its relevant linked references. Resolve helper and asset paths relative to `package_root`. Do not assume that a child is a sibling or that its instruction file is named `SKILL.md`.
@@ -82,6 +83,7 @@ Translate the brief into editorial goals and available asset types using [refere
 | Which candidate was selected, and how does it become the next working object? | `selection-reel-handoff` | Ordered unique candidate identities, a declared selection and destination poses |
 | Where did this detail come from, and what does it reveal when enlarged? | `context-detail-handoff` | A registered fragment with stable identity, content and source bounds |
 | What wording needs a readable arrival? | `soft-type-reveals` | Final copy; use as a supporting treatment |
+| Which spoken idea or action should the viewer hear and feel? | `motion-sound-design` | A production plan or inspected picture; choose voice, music, action sounds and quiet from the brief |
 
 Use one primary technique per shot and only necessary supports. The film may have different primary techniques across shots. A technique can be omitted even when available. No default point-cloud opening, three-card feature section, text reveal on every cut, or obligatory logo ending. A delivery-only request skips visual routing. Publishing still requires authorization in the user's task.
 
@@ -93,6 +95,14 @@ Use one primary technique per shot and only necessary supports. The film may hav
 4. Author a product-specific scene with the available project renderer. In a full repository checkout, the collection's renderer accepts `--scene /absolute/product-scene.mjs --plan /absolute/plan.json` and passes the compiled plan as the fifth argument of `render(ctx, seconds, width, height, plan)`. The existing `--duration SECONDS` path remains available. Scene and audio code must actually consume the shared events; the JSON supplies scheduling data, while the author implements the picture and sound. The single-entry skill includes the plan compiler, inspection helpers and technique resources, not the repository's render engine or media dependencies. Use the project's available renderer or set up the renderer required for the authorized production task.
 5. Render a lightweight preview. Inspect the whole timeline, dense transition frames, settled poses, actual text holds, and the intended viewing size. Check audio against events only when an audio track exists. Apply reduced-motion alternatives when requested.
 6. Export the requested media. Run `node scripts/inspect-delivery.mjs --video /absolute/final.mp4 --plan /absolute/plan.json --out /absolute/inspection` from this package to check encoded streams and extract the plan's critical frames. Inspect the contact sheet and complete playback using [references/workflow.md](references/workflow.md). Keep visual, playback and heard sound-alignment review pending until each is performed. Keep generated binary media outside Git. Publish only to the authorized destination through the delivery child.
+
+## Direct the sound
+
+Load the selected `motion-sound-design` resource before producing voiceover or a soundtrack. Decide which layer carries each section: speech, a physical action, music or quiet. Adapt its voice, material, timing and density to the product. A silent film is valid; a repeated stock soundtrack is not a default.
+
+Write for spoken delivery, choose an authorized voice and check pronunciations. Measure the chosen take before locking speech-dependent shots. Tie important word stresses and sound attacks to semantic events. Record an internal `asset_anchor` when the audio file begins before that landmark, so the compiler places the retained clip correctly. Preserve breathing room and intentional quiet; keep speech, music and effects available as separate stems.
+
+Use the audio package's compile/render helper for explicit local cue placement and its inspector for encoded loudness and true-peak measurements. Resolve all paths from the returned `package_root`. Choose delivery targets from the actual destination. Complete normal-speed, low-volume and mono listening separately; waveform analysis, transcription and numeric checks do not finish that review.
 
 ## Originality checks and rework
 

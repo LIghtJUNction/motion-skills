@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title description">
+  <title id="title">Audio landmarks and a shared visual event</title>
+  <desc id="description">A neutral timing study. The top strip represents a moving shape meeting a settled state. A vertical teal line marks the contact event. Below, a retained audio clip starts before that line; its internal attack aligns to the event and its tail decays afterward. The bottom strip shows a deliberate gap before a separate closing cue. All positions are illustrative, not a prescribed film rhythm.</desc>
+  <rect width="1200" height="680" fill="#f8faf9"/>
+  <g font-family="Arial, sans-serif" fill="#16251f">
+    <text x="80" y="84" font-size="34">{{TITLE}}</text>
+    <text x="80" y="124" font-size="17" fill="#617169">{{CAPTION}}</text>
+  </g>
+  <g fill="none" stroke="#d9e1dc" stroke-width="2">
+    <path d="M80 244H1120M80 418H1120M80 584H1120"/>
+    <path d="M640 168V620" stroke="#087f65" stroke-width="2" stroke-dasharray="4 7"/>
+  </g>
+  <g stroke="#16251f" stroke-width="2.5" fill="none">
+    <circle cx="160" cy="244" r="24"/>
+    <circle cx="308" cy="244" r="24" opacity=".65"/>
+    <circle cx="454" cy="244" r="24" opacity=".8"/>
+    <path d="M210 244H256M358 244H402M504 244H574"/>
+  </g>
+  <rect x="615" y="219" width="50" height="50" rx="11" fill="#087f65"/>
+  <rect x="915" y="219" width="50" height="50" rx="11" fill="#16251f"/>
+  <path d="M695 244H867" stroke="#16251f" stroke-width="2.5"/>
+  <rect x="394" y="338" width="664" height="148" rx="12" fill="#e6efe9"/>
+  <path d="M416 418H566L578 412L590 426L602 404L614 432L626 392L640 352L652 466L666 376L680 448L696 391L713 439L732 402L753 433L777 409L802 427L831 413L862 423L897 416L935 420L978 418H1034" fill="none" stroke="#087f65" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M394 320H640M394 314V326M640 314V326" fill="none" stroke="#617169" stroke-width="1.5"/>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#617169">
+    <text x="80" y="386">{{ITEM}}</text>
+    <text x="80" y="558">{{ITEM}}</text>
+  </g>
+  <path d="M300 584L320 568L340 598L360 572L380 594L401 576L425 590L454 580L485 587L520 583H568" fill="none" stroke="#617169" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="575" y="552" width="62" height="64" rx="8" fill="#f8faf9"/>
+  <path d="M640 584L648 548L658 613L670 558L685 605L703 568L725 597L752 578L785 590L827 582L883 584H1058" fill="none" stroke="#16251f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="640" cy="584" r="5" fill="#087f65"/>
+</svg>

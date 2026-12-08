@@ -200,7 +200,7 @@ async function sampleFrames(opts, compiled, report, inputs) {
   const streamIndex = report.technical.actual.video_index;
   await runTool(process.env.FFMPEG_PATH || 'ffmpeg', ['-hide_banner', '-loglevel', 'error', '-nostdin', '-n',
     '-i', opts.video, '-map', Number.isInteger(streamIndex) ? `0:${streamIndex}` : '0:v:0', '-an',
-    '-vf', `select=${selection}`, '-vsync', '0', '-frames:v', String(numbered.length),
+    '-vf', `select=${selection}`, '-fps_mode', 'passthrough', '-frames:v', String(numbered.length),
     '-threads', '2', '-start_number', '1', 'frame-%06d.png'], { cwd: opts.out });
   for (const sample of numbered) {
     const file = await open(join(opts.out, sample.file), 'r');

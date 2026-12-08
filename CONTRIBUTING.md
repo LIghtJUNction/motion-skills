@@ -1,6 +1,6 @@
 # Add a motion skill
 
-A skill is a self-contained production or delivery method. Visual skills explain reusable mechanisms and require new creative decisions for each product. Delivery skills describe an authorized, verifiable publication workflow. Authoring skills prepare new mechanisms and evidence for human approval. The manual entry point is the only collection-wide orchestrator.
+A skill is a self-contained production or delivery method. Visual skills explain reusable mechanisms and require new creative decisions for each product. Audio skills connect spoken meaning, action sounds, music and quiet to the shared production clock. Delivery skills describe an authorized, verifiable publication workflow. Authoring skills prepare new mechanisms and evidence for human approval. The manual entry point is the only collection-wide orchestrator.
 
 Start with `$motion-skills create a new motion skill for <communication need>`. The bundled [Create Motion Skill workflow](skills/create-motion-skill/SKILL.md) produces distinct concepts, working prototypes, preview media, and a review packet. New visual packages remain outside the registered catalog until a human reviews the exact packet and authorizes its addition. See [the authoring guide](docs/creating-motion-skills.md).
 
@@ -52,7 +52,7 @@ A passing structural or rendering test is evidence for the reviewer, not creativ
 
 Add an entry to `catalog.json` with `id`, `name`, `version`, `path`, `description`, `tags`, and `preview`. The preview must point to an SVG template inside that skill's `assets/templates/` directory.
 
-Set `kind` to `visual`, `delivery`, `authoring`, or `orchestrator`. An authoring package uses role `author` and never participates as a shot effect. Add `routing` with `goals`, `requires_any` and `role`. Each nonempty array in `requires_any` is a group of alternative asset types; every group must have an available member. Visual roles are `primary` or `support`. Add a new goal only for a distinct editorial need and document it in the master routing reference. The router reads this metadata, so registration does not require another hardcoded product rule.
+Set `kind` to `visual`, `audio`, `delivery`, `authoring`, or `orchestrator`. An authoring package uses role `author` and never participates as a shot effect. Add `routing` with `goals`, `requires_any` and `role`. Each nonempty array in `requires_any` is a group of alternative asset types; every group must have an available member. Visual roles are `primary` or `support`. Audio packages use role `audio` and participate in production or `score-existing`, without supplying a primary visual scene. Add a new goal only for a distinct editorial need and document it in the master routing reference. The router reads this metadata, so registration does not require another hardcoded product rule.
 
 Run `npm run catalog:sync` and `npm run bundle:sync` to refresh the index and offline resources bundled with the manual entry point. Every resource is derived from its authoring package; do not edit the bundled copy directly. Run `npm run bundle:check` before publishing. Add the skill to both README tables. Use a new version when its public instructions or assets change in a way that affects the result.
 
@@ -68,6 +68,12 @@ For production-plan or output-inspection changes, run `npm run check:production`
 
 Check that instructions explain the visible result, parameter units are clear, final poses are stable, and reference assets remain editable. When changing creative guidance, try materially different product briefs and inspect whether their main subjects, scene logic, and pacing follow each product. Generic plans with substituted names fail. Structure validation checks package integrity; creative review checks product relevance and substantive design differences. Report the actual scope of each.
 
+
+## Audio methods
+
+Keep voice, music and action sounds optional and specific to the brief. Distinguish a source file's trim position from the audible landmark inside its retained clip. Declare gains, fades, quiet intervals and delivery targets explicitly. Keep stem files, recordings and encoded media outside Git.
+
+For audio helpers, run `npm run check:audio` and the affected production/routing checks. Exercise real encoded audio with temporary synthetic fixtures: verify event alignment, retained preparation and tails, exact duration, missing sources and safe handling of local paths. Measure final encoded loudness and true peak separately from listening. Never mark pronunciation, intelligibility, sound identity or mix quality reviewed from waveforms or a passing numeric check.
 
 ## Media and repository hygiene
 

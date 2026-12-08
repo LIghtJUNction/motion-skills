@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Sound Design"
+  short_description: "Shape voice, effects and music around meaningful motion"
+  default_prompt: "Use $motion-sound-design to create a subject-specific voiceover and sound mix that shares semantic events with my video, then inspect and audition the final export."

@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.4.5",
+      "version": "0.5.0",
       "path": "skills/motion-skills",
       "description": "Install one manual director with offline technique resources, named style routing, shared geometry/material/camera ownership and production timing; inspect encoded output and prepare new methods for human review.",
       "tags": [
@@ -1073,6 +1073,37 @@
         ],
         "requires_any": [],
         "role": "author"
+      }
+    },
+    {
+      "id": "motion-sound-design",
+      "name": "Motion Sound Design",
+      "version": "0.1.0",
+      "path": "skills/motion-sound-design",
+      "description": "Design product-specific voiceover, music, action sounds and deliberate quiet. Align audible landmarks to shared events, mix local stems and inspect encoded audio while keeping listening review separate.",
+      "tags": [
+        "audio",
+        "voiceover",
+        "sound-design",
+        "synchronization",
+        "mixing"
+      ],
+      "preview": "skills/motion-sound-design/assets/templates/reference.svg",
+      "kind": "audio",
+      "routing": {
+        "goals": [
+          "voiceover",
+          "sound-design"
+        ],
+        "requires_any": [
+          [
+            "production-plan",
+            "edited-video",
+            "finished-video",
+            "animatic"
+          ]
+        ],
+        "role": "audio"
       }
     }
   ]

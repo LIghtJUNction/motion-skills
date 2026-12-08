@@ -122,11 +122,16 @@ export function validatePlan(plan) {
   cues.forEach((cue, index) => {
     if (!record(cue)) return;
     const path = `sound_cues[${index}]`, offset = cue.offset === undefined ? 0 : cue.offset, length = cue.duration === undefined ? 0 : cue.duration;
+    const anchor = cue.asset_anchor === undefined ? 0 : cue.asset_anchor;
     textField(cue.event, `${path}.event`);
     if (nonempty(cue.event) && !eventTimes.has(cue.event)) errors.push(`${path}.event references an unknown event ${JSON.stringify(cue.event)}.`);
     const offsetOk = numberField(offset, `${path}.offset`), lengthOk = numberField(length, `${path}.duration`, n => n >= 0, 'finite nonnegative seconds');
-    if (eventTimes.has(cue.event) && offsetOk && lengthOk) {
-      const at = eventTimes.get(cue.event) + offset;
+    const anchorOk = numberField(anchor, `${path}.asset_anchor`, n => n >= 0, 'finite nonnegative seconds within the retained clip');
+    if (lengthOk && anchorOk && ((length === 0 && anchor !== 0) || (length > 0 && anchor >= length))) {
+      errors.push(`${path}.asset_anchor must be before duration; an instantaneous cue requires a zero anchor.`);
+    }
+    if (eventTimes.has(cue.event) && offsetOk && lengthOk && anchorOk) {
+      const at = eventTimes.get(cue.event) + offset - anchor;
       timeField(at, `${path} resolved time`);
       if (!Number.isFinite(at + length) || (duration !== undefined && at + length > duration + eps)) {
         errors.push(`${path} resolved end exceeds video.duration.`);
@@ -174,7 +179,8 @@ export function compilePlan(plan) {
   const eventTimes = new Map(copy.events.map(event => [event.id, event.at]));
   const sound_cues = copy.sound_cues.map(cue => ({
     ...cue, offset: cue.offset ?? 0, duration: cue.duration ?? 0,
-    at: eventTimes.get(cue.event) + (cue.offset ?? 0),
+    at: eventTimes.get(cue.event) + (cue.offset ?? 0) - (cue.asset_anchor ?? 0),
+    ...(cue.asset_anchor !== undefined ? { anchor_at: eventTimes.get(cue.event) + (cue.offset ?? 0) } : {}),
   }));
   const frames = new Map();
   const add = (requested, reason) => {
@@ -199,6 +205,10 @@ export function compilePlan(plan) {
     add(Math.round(nearInteger((shot.start + (shot.end - shot.start) / 2) * video.fps)), `shot:${shot.id}:midpoint`);
   }
   for (const event of copy.events) around(event.at, `event:${event.id}`);
+  for (const cue of sound_cues.filter(item => item.asset_anchor > 0)) {
+    around(cue.at, `sound:${cue.id}:clip-start`);
+    around(cue.anchor_at, `sound:${cue.id}:anchor`);
+  }
   for (const item of copy.text) {
     const first = Math.ceil(nearInteger(item.readable_from * video.fps));
     const last = Math.min(frameCount - 1, Math.ceil(nearInteger(item.readable_until * video.fps)) - 1);

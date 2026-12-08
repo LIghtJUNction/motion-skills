@@ -8,7 +8,7 @@ Pass a JSON object to `node scripts/route-skills.mjs /absolute/brief.json`.
 
 | Field | Values and meaning |
 | --- | --- |
-| `mode` | `produce` (default), `list`, `publish-existing`, or `create-skill`; explicit modes override prompt inference |
+| `mode` | `produce` (default), `score-existing`, `list`, `publish-existing`, or `create-skill`; explicit modes override prompt inference |
 | `goals` | Ordered editorial goals from the table below; derive them from the brief |
 | `style` | Optional explicit skill ID, display name or catalog alias, such as `折纸`, `微缩景观`, `paper-fold-engineering` or `fable` |
 | `prompt` | Optional original user request; recognizes explicit Fable video-style language and requests to create or extract a reusable motion skill |
@@ -49,6 +49,7 @@ The authoring child decides what reference material and validations the new tech
 | `selection-handoff` | `selection-model` | Resolve ordered candidates in one fixed aperture and preserve the selected identity through a single ownership handoff |
 | `context-detail` | `registered-fragment` | Preserve one fragment, its data and aspect ratio while moving it from known source bounds to an explanation area |
 | `typography` | Final copy in the brief | Support a message without becoming the film's universal main effect |
+| `voiceover` or `sound-design` | `production-plan`, `edited-video`, `finished-video` or `animatic` | Design spoken phrasing, action-linked sounds, music and deliberate quiet from semantic events; choose only the layers the brief needs |
 
 See [style directions](style-directions.md) for material, graphic, spatial and performance goals and their required production inputs. A plan or illustrative model may be created during production; declare it available only after inspection. A product brief alone does not supply a fold plan, character rig or scientific model.
 
@@ -63,6 +64,12 @@ The route output contains proposals in requested goal order, blocked goals, expl
 If the product is known but materials are sparse, inspect its documentation or existing project assets. A mechanism can support an authored illustrative model; label it and derive its rules explicitly. Avoid invented measurements and fabricated UI results. State a practical default for duration or aspect ratio when these are preferences. Ask for an input only if its absence blocks the requested result.
 
 An unsupported goal produces a blocker rather than a fallback hero template. A requested child with missing inputs stays visible in the report. Honor the user's intended technique when feasible, then choose a useful alternate scene only if it preserves the communication goal.
+
+## Score an existing picture
+
+Set `mode: "score-existing"` when the request adds or revises sound for an existing film. Supply an inspected `edited-video`, `finished-video` or `animatic`. The helper selects only audio packages, using `sound-design` when no goal is supplied. It does not require a new primary visual scene or select a visual style. A production plan alone can support audio design during `produce`, but does not supply the existing picture required by this mode. Missing media, planned assets, exclusions and unavailable packages remain explicit.
+
+During `produce`, audio goals compose with visual goals and retain role `audio`. Audio does not replace the product's primary visual argument. A voiceover goal opens a voice workflow; it does not imply a particular speaker, provider or permission to clone a reference voice. Select the same audio package once when both goals name it. Publication still belongs to the delivery stage.
 
 ## Delivery
 

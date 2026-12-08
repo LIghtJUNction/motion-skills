@@ -58,7 +58,7 @@
 </a>
 
 <a href="skills/motion-skills/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/director.gif" alt="One brief. Your film. Manually invoke $motion-skills with your product brief, then select and combine suitable available techniques. 一个入口，按内容选择与组合。Explore the director. The guide also separates material and background models. 方法区分材质模型与背景状态。 The linked director also covers stable halftone backdrops, selected-object handoffs and context-to-detail continuity. 所链接的方法也包含稳定半调背景、选中对象接力与上下文到细节的连续转换。" width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/director.gif" alt="One brief. Your film. Manually invoke $motion-skills with your product brief, then select and combine suitable available techniques. 一个入口，按内容选择与组合。Explore the director. The guide also separates material and background models. 方法区分材质模型与背景状态。 The linked director also covers stable halftone backdrops, selected-object handoffs and context-to-detail continuity. 所链接的方法也包含稳定半调背景、选中对象接力与上下文到细节的连续转换。 The linked director also covers voiceover and action-synchronized sound. 所链接的主技能也支持旁白与动作音效。" width="100%" />
 </a>
 
 <a href="CONTRIBUTING.md">

@@ -1,0 +1,77 @@
+---
+name: motion-sound-design
+description: Design product-specific video voiceover, music, foley, transitions and deliberate silence when asked to add sound, 配音, 旁白, 音效, 配乐, or improve audiovisual timing. Build sound around semantic events and the actual performance, align a clip's audible attack or spoken stress rather than its file boundary, mix separate stems, and distinguish measured output checks from listening review. Adapt every sound palette and rhythm to the subject; omit unnecessary narration and repeated transition effects.
+---
+
+# Motion Sound Design
+
+Give sound a communication job before selecting a voice, music track or effect. Work from an edited film, animatic or explicit production timeline. For an early brief, establish its semantic events with the visual author before placing clips.
+
+## Choose the foreground
+
+Read the audience, intended viewing context, actual product behavior, delivery format and available recordings. Decide which layer carries each passage:
+
+| Foreground | Communication job | Supporting choices |
+| --- | --- | --- |
+| Voice | Explain a relationship that the image alone leaves unclear | Sparse effects; music makes room for words |
+| Action sound | Make contact, movement, state changes or material behavior legible | Selective accents; enough quiet to distinguish events |
+| Music | Carry a larger emotional or editorial progression | Phrase-aware cuts; effects mark only useful exceptions |
+| Silence or ambience | Allow anticipation, reading, scale or reflection | Preserve a deliberate space instead of filling every gap |
+
+Foreground can change over time. A film need not use every layer. Omit this skill for an intentionally silent deliverable; omit narration when it merely repeats readable text or explains an already clear action. Preserve an existing approved soundtrack when the task only concerns packaging or publication.
+
+## Build the sound concept
+
+1. State what the audience must hear or understand. Separate real captured behavior from illustrative sound. A fictional confirmation sound must not imply a real product notification.
+2. Compare plausible sound directions against the subject. Change the source materials, dramatic progression, spatial behavior and relationship to speech; changing the instrument over the same cue pattern is insufficient.
+3. Choose a small sound vocabulary with meaningful variation. Assign it to actions or semantic roles, not to arbitrary scene numbers. A new cut does not automatically need a whoosh, impact or music restart.
+4. Define focal priority, recurring motifs, moments of restraint and the ending. Reuse a motif only when the same idea returns. Evolve its timing or texture when the idea changes.
+5. Inspect the reference timeline and listen when playback is available. Record audible observations separately from waveform measurements and inferred production methods. Do not infer dialogue, instrument identity or intelligibility from a waveform.
+
+Read [voiceover](references/voiceover.md) for spoken delivery, [sound design](references/sound-design.md) for action cues and mixing, [the audio-plan contract](references/audio-plan.md) for the executable helper, and [listening review](references/listening-review.md) for acceptance. The [neutral timing study](assets/templates/reference.svg) illustrates event and audio-anchor relationships; it prescribes no film structure.
+
+## Share semantic events with the picture
+
+Use the project's visual event IDs and clock as the timing source. Record the frame or timestamp of the actual contact, completed transformation, spoken key word or fully readable title. Avoid maintaining a second handwritten copy of the event times.
+
+For each cue, identify its purpose, source, retained source interval, audible anchor, intentional lead or delay, destination layer, gain, fade and tail. Measure the anchor in the actual edited or generated audio. The file start may contain silence, breath or a buildup.
+
+Use seconds for source and timeline times; declare the output frame rate and sample rate. Measure `asset_anchor` from the beginning of the retained, trimmed clip:
+
+```text
+placement = event_time + intentional_offset - asset_anchor
+```
+
+A positive intentional offset places the audible anchor after the event. The anchor must remain inside the retained clip duration. If measuring against the original file, subtract its trim start before recording `asset_anchor`. If placement falls before the film or a meaningful tail runs beyond its end, redesign the timing or trim explicitly; do not silently clamp or truncate it.
+
+Plan the preparation, main action and release independently. A sound may lead the picture to create expectation, meet an action exactly, or continue after a cut. State that intention so an intentional lead is distinguishable from an alignment mistake. Use frame-level targets for crisp contacts when appropriate; do not quantize natural speech or every musical event to video frames.
+
+## Produce the layers
+
+1. For narration, write a spoken script and pronunciation notes, record or generate complete phrases, select a natural performance, and align the picture to its actual timing. Use the available recording or speech engine; keep its exact voice choice and supported controls explicit.
+2. For action sound, choose or make source material that serves the object's motion, material, scale and space. Shape the attack, body and tail. Keep a single clear foreground accent when several layers describe one event.
+3. For music, place meaningful sections against the film's argument. Preserve musical continuity across ordinary cuts. Author transitions or edit at suitable phrase boundaries when the structure changes.
+4. For silence, declare which layers withdraw, the interval and whether existing tails remain. A quiet interval can prepare an event or grant reading time. Do not automatically fill it or remove it as dead air.
+5. Keep voice, music, effects and ambience separately editable until the mix is approved. Record source and reuse permission in the product project. Use an authorized recording or available preset voice; do not derive a person's cloned voice from a reference as an implicit part of this workflow.
+
+A silent thumbnail, GIF, waveform or cue plan is not an audible demonstration. Keep recordings, rendered stems and previews in the product project or an ignored output directory, outside the reusable skill package.
+
+## Mix around attention
+
+Establish a readable foreground at modest playback volume, then add only necessary supporting layers. Make room around important words with arrangement and deliberate gain changes before applying heavy processing. Control intrusive transients without flattening every contrast.
+
+Choose an output loudness and true-peak ceiling from the actual destination's current requirements, or document a project target when the destination has none. A normalization preset is an implementation setting, not a universal creative standard. Preserve intentional dynamic changes and silence.
+
+Render, inspect and listen to the actual encoded delivery. Recheck after AAC or another delivery encoding, after retiming, and after any mix change that affects the reviewed passage. Check the final frame and complete tail instead of using an export option that hides a short audio source.
+
+Use the [audio-plan helper](references/audio-plan.md) to compile shared cue times, render the supplied local audio assets and inspect media measurements. Follow its manifest contract for source trims and mix controls. Produce speech with the selected recording or speech engine, and perform listening review separately.
+
+## Acceptance and delivery
+
+- **Meaning:** Explain which action, relationship or idea each foreground cue communicates. Remove decorative events that compete with the message.
+- **Originality:** Compare the source vocabulary, cue density, progression and ending with recent accessible work. Rebuild repeated decisions lacking a subject-specific reason. Preserve requested sonic identity.
+- **Technical:** Verify actual audio presence, duration, channels, peak/loudness measurements, cue bounds and deliberate quiet intervals. Validate the encoded output rather than only intermediate stems.
+- **Listening:** Hear the complete export and difficult passages. Check pronunciation, speech comprehension, edit joins, cue timing, masking, fatigue, mono compatibility and the intended small-speaker context.
+- **Evidence:** Mark each review as performed, failed or not reviewed. Automated checks do not establish listening quality. If audition is unavailable, complete measurable work and identify the remaining listening review without inventing an approval.
+
+Deliver the actual requested media, editable cue data and stems when requested, pronunciation notes for narration, and a concise review record. Identify plans, synthetic timing studies and final performances accurately. Report a missing audio engine, recording or playback capability only when it materially limits the requested result.

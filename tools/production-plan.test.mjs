@@ -202,3 +202,34 @@ test('CLI prints machine-readable JSON and uses exit 1 for invalid data or missi
     assert.equal(spawnSync(process.execPath, [cli]).status, 1);
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
+
+test('a retained audio attack aligns with the event instead of the file start', () => {
+  const plan = basic(); plan.video.audio = 'required';
+  plan.events = [{ id: 'contact', at: 3, kind: 'contact' }];
+  plan.sound_cues = [{ id: 'material', event: 'contact', offset: 0.1, duration: 1, asset_anchor: 0.25 }];
+  const compiled = compilePlan(plan), cue = compiled.sound_cues[0];
+  assert(Math.abs(cue.at - 2.85) < 1e-10);
+  assert(Math.abs(cue.anchor_at - 3.1) < 1e-10);
+  assert(Math.abs(cue.at + cue.asset_anchor - cue.anchor_at) < 1e-10);
+  assert(compiled.samples.some(sample => sample.reasons.includes('sound:material:anchor:nearest')));
+  assert.equal(plan.sound_cues[0].asset_anchor, 0.25);
+});
+
+test('audio anchors remain inside the retained clip and cannot move it outside the film', () => {
+  const make = () => {
+    const plan = basic(); plan.video.audio = 'optional';
+    plan.events = [{ id: 'contact', at: 0.1, kind: 'contact' }];
+    plan.sound_cues = [{ id: 'material', event: 'contact', duration: 1, asset_anchor: 0.05 }];
+    return plan;
+  };
+  for (const anchor of [-0.1, 1, 2, Infinity, NaN, true, '0.1', null]) {
+    const plan = make(); plan.sound_cues[0].asset_anchor = anchor;
+    expectInvalid(plan, /asset_anchor/);
+  }
+  const early = make(); early.sound_cues[0].asset_anchor = 0.2;
+  expectInvalid(early, /resolved time/);
+  const marker = make(); marker.sound_cues[0].duration = 0;
+  expectInvalid(marker, /asset_anchor/);
+  marker.sound_cues[0].asset_anchor = 0;
+  assert.equal(compilePlan(marker).sound_cues[0].at, 0.1);
+});

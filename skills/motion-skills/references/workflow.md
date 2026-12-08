@@ -28,6 +28,14 @@ The repository exporter accepts `--scene /absolute/scene.mjs --plan /absolute/pl
 
 The repository's `npm run render` is a renderer for `studio/film.mjs`, the bundled promotional film. `promo/storyboard.json` documents that film and is not consumed by the renderer. New product work needs its own authored scenes and rendering setup; modifying only that JSON cannot change the rendered scenes.
 
+## Voiceover and sound
+
+Route audio work to `motion-sound-design` and read its focused references. For an existing picture use `score-existing`; for a new film design sound alongside the visual argument. Decide whether each passage is carried by speech, music, material sounds or quiet. Keep voice optional and make the sound palette specific to the product.
+
+Record or generate complete spoken phrases using an authorized voice, inspect pronunciation and natural emphasis, and fit dependent shots to the chosen take. Use shared event IDs for semantic stresses and action contacts. `asset_anchor` identifies the audible landmark inside a retained clip; the compiler subtracts it from the event time when placing that clip. Do not confuse file start, source trim and audible attack.
+
+Build a rough mix from isolated stems, choose gains and fades explicitly, and preserve intentional gaps and tails. Measure the actual encoded film, then listen at normal speed, low volume and in mono. Keep pronunciation, intelligibility, material fit and emotional pacing unreviewed until heard. Do not describe waveform-only evidence as a listening review. GIF previews cannot carry this sound; their linked full film must use an audio-capable format.
+
 ## Originality review before export
 
 Review the storyboard, then the lightweight preview, against these questions:

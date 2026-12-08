@@ -349,3 +349,32 @@ test('all registered style directions remain production-only during delivery', (
     assert.deepEqual(result.requirements, []);
   }
 });
+
+test('sound design routes with inspected timing assets without becoming a visual style', () => {
+  const ready = route({ goals: ['style-fable', 'voiceover'], assets: [asset('production-plan')] });
+  assert.deepEqual(ids(ready), ['fable-promo', 'motion-sound-design']);
+  assert.equal(ready.proposals[1].candidates[0].role, 'audio');
+  assert.deepEqual(ids(route({ goals: ['sound-design'], assets: [asset('production-plan', 'planned')] })), []);
+  assert.deepEqual(ids(route({ goals: ['sound-design'], assets: [asset('production-plan')], avoid_skills: ['motion-sound-design'] })), []);
+  assert.deepEqual(ids(route({ style: 'motion-sound-design', assets: [asset('production-plan')] })), []);
+});
+
+test('scoring an existing picture selects audio without requiring a new primary scene', () => {
+  const result = route({ mode: 'score-existing', assets: [asset('edited-video')], style: 'fable', requested_skills: ['fable-promo', 'github-video-embed'] });
+  assert.deepEqual(ids(result), ['motion-sound-design']);
+  assert.deepEqual(result.requirements, []);
+  assert(result.explicit_requests.every(item => !item.eligible));
+  assert.equal(result.proposals[0].candidates[0].role, 'audio');
+  assert(route({ mode: 'score-existing', assets: [asset('production-plan')] }).requirements.some(item => item.includes('inspected')));
+  assert.deepEqual(ids(route({ mode: 'score-existing', goals: ['interaction'], assets: [asset('edited-video'), asset('ui-capture')] })), []);
+  assert.deepEqual(ids(route({ mode: 'score-existing', assets: [asset('edited-video')], avoid_skills: ['motion-sound-design'] })), []);
+});
+
+test('delivery and authoring remain separate from scoring a finished film', () => {
+  assert.deepEqual(ids(route({ mode: 'publish-existing', goals: ['sound-design'], publication_authorized: true, assets: [asset('finished-video')] })), ['github-video-embed']);
+  assert.deepEqual(ids(route({ mode: 'create-skill', goals: ['voiceover'], assets: [asset('finished-video')] })), ['create-motion-skill']);
+  const requested = route({ mode: 'score-existing', assets: [asset('finished-video')], requested_skills: ['motion-sound-design'] });
+  assert.equal(requested.explicit_requests[0].eligible, true);
+  const missing = available.map(item => item.id === 'motion-sound-design' ? { ...item, installed: false, status: 'missing' } : item);
+  assert.deepEqual(ids(routeBrief({ mode: 'score-existing', assets: [asset('finished-video')] }, catalog, missing)), []);
+});

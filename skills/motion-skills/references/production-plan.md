@@ -21,14 +21,18 @@ Use seconds for every time and output pixels for text bounds. Require `schema_ve
 | `video` | `width`, `height`, `fps`, `duration`, `audio`; optional `codec` and `pixel_format` |
 | `shots` | A nonempty array of `{id, start, end, purpose, focal_subject, camera_reason}` |
 | `events` | An array of `{id, at, kind}` |
-| `sound_cues` | An array of `{id, event, offset?, duration?}` |
+| `sound_cues` | An array of `{id, event, offset?, duration?, asset_anchor?}` |
 | `text` | An array of `{id, text, enter, readable_from, readable_until, exit, min_hold, bounds}` |
 
 Set `fps` to a positive finite number or a rational string such as `"30000/1001"`. Set `audio` explicitly to `required`, `optional` or `forbidden`. Use empty arrays to declare no events, no sound cues or no on-screen text. An omitted array is incomplete data.
 
 Shots partition the presentation timeline from zero to `video.duration`. Their count and timing follow the film's argument. For a transition spanning two shots, keep the shot boundary as an editorial timestamp and describe the overlap in scene code or additional project data. Do not overlap the shot intervals to represent an overlapping compositor effect.
 
-IDs are unique within each array. Events must occur inside the film. A cue's `event` names an event ID; its resolved `at` is that event's time plus `offset`, which defaults to zero. `duration` defaults to zero for an instantaneous onset. Both the onset and the full declared cue must fit the film. A forbidden audio track requires an empty cue array. Silence, irregular rhythms and unscored events are valid.
+IDs are unique within each array. Events must occur inside the film. A cue's `event` names an event ID. Its audible landmark belongs at `event.at + offset`; `offset` defaults to zero and records an intentional lead or delay. Set `asset_anchor` to the landmark's time **inside the retained audio clip, after source trimming**. It defaults to zero. The compiled clip start is `at = event.at + offset - asset_anchor`. A supplied anchor also produces `anchor_at`, the landmark's presentation time.
+
+`duration` is the full retained clip length, including its preparation and tail; it defaults to zero for an instantaneous procedural cue. A positive-duration anchor must precede the clip's end. An instantaneous cue requires a zero anchor. Both the resolved clip start and end must fit the film. For a 0.25-second preparation with contact at 3 seconds, set `asset_anchor: 0.25` and place the clip at 2.75 seconds; do not move the contact event. An invalid early start fails instead of silently cutting the preparation.
+
+A forbidden audio track requires an empty cue array. Silence, irregular rhythms and unscored events are valid. The `motion-sound-design` resource can compile and render local stems from this same plan; load it through the director's resolver. Its mix manifest maps cue IDs to files, source trims, gains and fades. Source trimming changes where the clip starts inside a file; `asset_anchor` always measures from the retained clip's new start.
 
 ## Measure the readable state
 
@@ -61,7 +65,7 @@ export function render(ctx, seconds, width, height, plan) {
 }
 ```
 
-`drawProjectResult` is the project's own drawing function. Use the same `plan.events` and `plan.sound_cues` in the score implementation. Do not retype their timestamps in a second file. An offset expresses an intentional lead or delay; verify the actual encoded sound against the image during playback.
+`drawProjectResult` is the project's own drawing function. Use the same `plan.events` and `plan.sound_cues` in the score implementation. Do not retype their timestamps in a second file. An offset expresses an intentional lead or delay. A file containing a preparation, breath or silence needs its internal landmark measured with `asset_anchor`; verify the actual encoded sound against the image during playback.
 
 Other renderers can import the compiled plan or consume its JSON output. The original demonstration storyboard remains descriptive unless its scene explicitly consumes it. Passing JSON to a tool that does not read it changes nothing.
 
