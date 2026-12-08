@@ -42,7 +42,7 @@ try{
   const audio=option('--audio','');
   const ffargs=['-v','warning','-y','-f','image2pipe','-vcodec','mjpeg','-framerate',String(fps),'-i','pipe:0'];
   if(audio)ffargs.push('-ss',String(start),'-i',resolve(root,audio));
-  ffargs.push('-c:v','libx264','-preset','slow','-crf','20','-threads','4','-pix_fmt','yuv420p','-movflags','+faststart');
+  ffargs.push('-vf','colorspace=ispace=bt470bg:irange=pc:iprimaries=bt709:itrc=iec61966-2-1:space=bt709:range=tv:primaries=bt709:trc=bt709:format=yuv420p','-color_range','tv','-colorspace','bt709','-color_trc','bt709','-color_primaries','bt709','-c:v','libx264','-preset','slow','-crf','20','-threads','4','-pix_fmt','yuv420p','-movflags','+faststart');
   if(audio)ffargs.push('-c:a','aac','-b:a','256k','-t',String(end-start));else ffargs.push('-an');
   ffargs.push(join(out,filename));
   ffmpeg=spawn(process.env.FFMPEG_PATH||'ffmpeg',ffargs,{stdio:['pipe','ignore','pipe']});let fferror='';ffmpeg.stderr.on('data',b=>fferror+=b);
