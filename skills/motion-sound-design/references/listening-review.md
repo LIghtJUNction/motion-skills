@@ -6,6 +6,7 @@ Maintain a concise review record in the product project. Give every issue or res
 
 | Label | What it means |
 | --- | --- |
+| Viewed | The stated frame or passage was visually inspected; identify its time and context |
 | Measured | A tool inspected a declared plan, decoded signal or encoded stream; name which |
 | Heard | A listener actually auditioned the relevant passage; record the playback context |
 | Inferred | A proposed explanation of how a reference may have been produced |

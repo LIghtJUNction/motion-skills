@@ -106,6 +106,8 @@ Load the selected `motion-sound-design` resource before producing voiceover or a
 
 Write for spoken delivery, choose an authorized voice and check pronunciations. Measure the chosen take before locking speech-dependent shots. Tie important word stresses and sound attacks to semantic events. Record an internal `asset_anchor` when the audio file begins before that landmark, so the compiler places the retained clip correctly. Preserve breathing room and intentional quiet; keep speech, music and effects available as separate stems.
 
+When learning from a soundtrack reference, use the audio package's reference-analysis method and local section report. Compare level, spectral and stereo development across the passage, then inspect selective sound/picture correspondences. A held shot can carry an evolving score; continuous music need not restart for each small action. Treat proposed production recipes and detected pulse candidates as hypotheses until the relevant listening is performed.
+
 Use the audio package's compile/render helper for explicit local cue placement and its inspector for encoded loudness and true-peak measurements. Resolve all paths from the returned `package_root`. Choose delivery targets from the actual destination. Complete normal-speed, low-volume and mono listening separately; waveform analysis, transcription and numeric checks do not finish that review.
 
 ## Compose original music

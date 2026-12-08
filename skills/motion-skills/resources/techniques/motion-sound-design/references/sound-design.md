@@ -26,6 +26,27 @@ Preserve continuity over ordinary picture cuts. When restructuring music, cut at
 
 Use repeated motifs to connect repeated meaning. Change the arrangement when the idea develops, and leave minor actions unaccented. If every event has the same emphasis, reduce the number of cues before increasing the loudness of the important ones.
 
+## Develop sound within a held shot
+
+A continuous shot can contain its own audio progression. Keep a stable bed across small actions when continuity supports the scene, then develop selected aspects of its sound: texture, register, rhythmic density, spectral balance or spatial extent. Tie the progression to the idea or material behavior being presented. A fixed camera does not prescribe slow or sparse audio.
+
+Choose which small actions deserve an accent and which should remain inside the continuous passage. Let an independent pulse provide structure when that serves the concept, without assigning a hit to every visible motion. Conversely, preserve a subtle soundtrack when increased density would distract from the subject. The decision follows the film's communication job.
+
+Record each continuous change as an editable decision: the affected layer, interval, parameter, start and end state, curve and communication purpose. Reuse a semantic event ID where the change has a visual anchor; a continuous passage does not need a fabricated contact event for every control point. Keep gain, spectral changes and spatial changes separate so their contribution can be compared.
+
+Choose a production approach from the source material:
+
+| Intended change | Possible implementation | What to check |
+| --- | --- | --- |
+| Reveal detail gradually | Open a suitable filter on one layer, or introduce a brighter source or part | Compare at similar playback level; check whether the subject becomes clearer or the sound becomes harsh |
+| Increase scale or breadth | Add independently varying material, or automate a spatial effect return | Keep essential information stable; inspect mono balance and hear the intended device |
+| Make a passage more active | Vary articulation, note density or supporting layer entries | Preserve phrase direction and avoid assigning an effect to each visual microaction |
+| Let a held image finish | Reduce selected layers and let the intended release complete | Check the final encoded tail and decide whether the end is a fade, a phrase ending or a designed cut |
+
+Choose only changes that serve this film. Preserve the editable audio session or automation notes, render processed stems in the selected audio tool, and place those stems with the audio-plan helper. Its current renderer applies explicit clip gain and entrance/exit fades; it does not execute filter, arrangement or stereo automation from a manifest.
+
+When studying a reference, separate observed sound development from a proposed way to recreate it. Compare level, spectral balance and stereo relationships independently, and level-match audible alternatives before selecting one. Changes in band energy or onset density can locate useful moments; they do not identify the original instruments, stems or processing chain. Use [reference analysis](reference-analysis.md) to compare the full passage, its event correspondences and the evidence behind a proposed method.
+
 ## Design the quiet intervals
 
 Treat silence as an authored event. Specify its start, end, affected layers and whether a previous decay continues. A brief withdrawal before a major action can clarify its onset; a longer reduction can allow comprehension or reset attention. Select its length by the passage and listening, not a collection-wide rule.

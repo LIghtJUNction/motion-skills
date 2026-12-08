@@ -23,9 +23,9 @@ Foreground can change over time. A film need not use every layer. Omit this skil
 2. Compare plausible sound directions against the subject. Change the source materials, dramatic progression, spatial behavior and relationship to speech; changing the instrument over the same cue pattern is insufficient.
 3. Choose a small sound vocabulary with meaningful variation. Assign it to actions or semantic roles, not to arbitrary scene numbers. A new cut does not automatically need a whoosh, impact or music restart.
 4. Define focal priority, recurring motifs, moments of restraint and the ending. Reuse a motif only when the same idea returns. Evolve its timing or texture when the idea changes.
-5. Inspect the reference timeline and listen when playback is available. Record audible observations separately from waveform measurements and inferred production methods. Do not infer dialogue, instrument identity or intelligibility from a waveform.
+5. Analyze references with [the reference-analysis method](references/reference-analysis.md): preserve a common presentation clock, inspect both continuous development and discrete events, and record matched and unmatched sound/picture changes. Separate viewed, measured, heard and inferred observations. Transfer the relationship that serves the new subject.
 
-Read [voiceover](references/voiceover.md) for spoken delivery, [sound design](references/sound-design.md) for action cues and mixing, [the audio-plan contract](references/audio-plan.md) for the executable helper, and [listening review](references/listening-review.md) for acceptance. The [neutral timing study](assets/templates/reference.svg) illustrates event and audio-anchor relationships; it prescribes no film structure.
+Read [voiceover](references/voiceover.md) for spoken delivery, [sound design](references/sound-design.md) for action cues and continuous passages, [the reference-audio report](references/reference-audio.md) for local level, spectral and stereo measurements, [the audio-plan contract](references/audio-plan.md) for cue rendering, and [listening review](references/listening-review.md) for acceptance. The [neutral timing study](assets/templates/reference.svg) illustrates event and audio-anchor relationships; it prescribes no film structure.
 
 ## Share semantic events with the picture
 
@@ -47,7 +47,7 @@ Plan the preparation, main action and release independently. A sound may lead th
 
 1. For narration, write a spoken script and pronunciation notes, record or generate complete phrases, select a natural performance, and align the picture to its actual timing. Use the available recording or speech engine; keep its exact voice choice and supported controls explicit.
 2. For action sound, choose or make source material that serves the object's motion, material, scale and space. Shape the attack, body and tail. Keep a single clear foreground accent when several layers describe one event.
-3. For music, place meaningful sections against the film's argument. Preserve musical continuity across ordinary cuts. Author transitions or edit at suitable phrase boundaries when the structure changes.
+3. For music, place meaningful sections against the film's argument. Preserve musical continuity across ordinary cuts and microactions. Develop the necessary aspects of level, timbre, arrangement or space over a passage, recording editable automation and layer entries. Author transitions or edit at suitable phrase boundaries when the structure changes.
 4. For silence, declare which layers withdraw, the interval and whether existing tails remain. A quiet interval can prepare an event or grant reading time. Do not automatically fill it or remove it as dead air.
 5. Keep voice, music, effects and ambience separately editable until the mix is approved. Record source and reuse permission in the product project. Use an authorized recording or available preset voice; do not derive a person's cloned voice from a reference as an implicit part of this workflow.
 

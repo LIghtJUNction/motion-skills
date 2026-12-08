@@ -112,6 +112,8 @@ The [audio skill](../skills/motion-sound-design/SKILL.md) covers spoken scripts,
 
 The [audio helper](../skills/motion-sound-design/references/audio-plan.md) places local clips from the shared production events, handles an audible landmark inside a clip, renders explicit gains and fades, and measures encoded audio. It requires Python 3, FFmpeg and FFprobe; no speech service or new Python package is required. It does not generate a voice or decide whether a mix sounds good. Keep actual recordings and final films outside Git. A README GIF is a silent preview; link to the full film for sound.
 
+For a soundtrack reference or a continuous shot, use the [reference-analysis method](../skills/motion-sound-design/references/reference-analysis.md) and its [local section report](../skills/motion-sound-design/references/reference-audio.md). The report separates measured level, spectral and stereo development. Use those relationships to choose the new film's arrangement and automation; confirm instruments, musical pulse and listening quality through actual audition. The analysis uses the same local Python and FFmpeg tools, with no service account.
+
 ## Build or publish an animated README
 
 The [exhibition production guide](gallery.md) explains the scene sources, GIF encoding, page generation and release checks. The [GitHub GIF Gallery skill](../skills/github-video-embed/SKILL.md) applies that delivery workflow to another project.

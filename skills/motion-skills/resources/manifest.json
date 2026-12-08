@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "eea4d11ab9d860c5c13584284ad0b8e290ee3ac20f5271dc635428d582fbb721",
+  "catalogDigest": "64ef5e5cbe3e71972154ef3e4f86594e686ad4a4120948f9b40bf143d7780333",
   "techniques": [
     {
       "id": "fable-promo",
@@ -1332,7 +1332,7 @@
     },
     {
       "id": "motion-sound-design",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "entry": "techniques/motion-sound-design/REFERENCE.md",
       "files": [
         {
@@ -1349,15 +1349,27 @@
         },
         {
           "path": "references/listening-review.md",
-          "sha256": "c040354792fd0f18fcba55e996475d200c22a7bd9f8173ef6b1ea818bb35ff71",
+          "sha256": "a05c85b105f7a387bd40be960299bc9dd8931930d86c316f06286cdede6070a5",
           "source": "references/listening-review.md",
-          "sourceSha256": "c040354792fd0f18fcba55e996475d200c22a7bd9f8173ef6b1ea818bb35ff71"
+          "sourceSha256": "a05c85b105f7a387bd40be960299bc9dd8931930d86c316f06286cdede6070a5"
+        },
+        {
+          "path": "references/reference-analysis.md",
+          "sha256": "3d5222db5f6fddb02ac2f214a05cac30216765e90220cbc6d6555f790ea46224",
+          "source": "references/reference-analysis.md",
+          "sourceSha256": "3d5222db5f6fddb02ac2f214a05cac30216765e90220cbc6d6555f790ea46224"
+        },
+        {
+          "path": "references/reference-audio.md",
+          "sha256": "ccc5ed45d239e09008f79a082a284fc0d28cd760ad5a46852791202c22a479fb",
+          "source": "references/reference-audio.md",
+          "sourceSha256": "ccc5ed45d239e09008f79a082a284fc0d28cd760ad5a46852791202c22a479fb"
         },
         {
           "path": "references/sound-design.md",
-          "sha256": "ca4061728a038e2b00b47f78a4854a768d3caaa865a2cc581cb4d6d173e3c1c1",
+          "sha256": "1401f3c3bbcbc9751b37ca1783367f0218eec76ead0bdbc113d08f409c8fb022",
           "source": "references/sound-design.md",
-          "sourceSha256": "ca4061728a038e2b00b47f78a4854a768d3caaa865a2cc581cb4d6d173e3c1c1"
+          "sourceSha256": "1401f3c3bbcbc9751b37ca1783367f0218eec76ead0bdbc113d08f409c8fb022"
         },
         {
           "path": "references/voiceover.md",
@@ -1372,16 +1384,28 @@
           "sourceSha256": "a24346488b9f07492c032c90746c12a61e5d6193acf7005ee616fc6382f9049a"
         },
         {
+          "path": "scripts/reference-audio.py",
+          "sha256": "b3dfdb219b2eeb87705057e5a042312b1ae501c9c03c7b8691ee9ab6f15df9bd",
+          "source": "scripts/reference-audio.py",
+          "sourceSha256": "b3dfdb219b2eeb87705057e5a042312b1ae501c9c03c7b8691ee9ab6f15df9bd"
+        },
+        {
           "path": "scripts/test_audio_plan.py",
           "sha256": "c93ec34795b6b65d201f26b4a844777559d66c84c6dcfa31a961ecdef1b7b29b",
           "source": "scripts/test_audio_plan.py",
           "sourceSha256": "c93ec34795b6b65d201f26b4a844777559d66c84c6dcfa31a961ecdef1b7b29b"
         },
         {
+          "path": "scripts/test_reference_audio.py",
+          "sha256": "abee69b334c578dcbe1133ddebb1ce6c57ca53c9ecb113a861249a30079b3a99",
+          "source": "scripts/test_reference_audio.py",
+          "sourceSha256": "abee69b334c578dcbe1133ddebb1ce6c57ca53c9ecb113a861249a30079b3a99"
+        },
+        {
           "path": "REFERENCE.md",
-          "sha256": "af64db27cf722130aba4d01e55c26cac0daad263c23142146faf6633a5a31595",
+          "sha256": "9eff74e33b24a5ce7a5c6086f5c5427fa4b7c0bc913681d6114c79817f6a1800",
           "source": "SKILL.md",
-          "sourceSha256": "659ed057f3fd6e83baedd7cecc26b7e84ecf6328b64b4da007b159c27b1ef041"
+          "sourceSha256": "46f03d34644001e949c4c5b78fd0fcbc6ff57bb79de52ec2341c5e9089a2b709"
         }
       ]
     },

@@ -1175,15 +1175,16 @@
     {
       "id": "motion-sound-design",
       "name": "Motion Sound Design",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "skills/motion-sound-design",
-      "description": "Design product-specific voiceover, music, action sounds and deliberate quiet. Align audible landmarks to shared events, mix local stems and inspect encoded audio while keeping listening review separate.",
+      "description": "Study reference soundtracks and design product-specific voiceover, music, action sounds and quiet. Develop continuous passages, align audible landmarks to shared events, mix local stems and keep measurements separate from listening review.",
       "tags": [
         "audio",
         "voiceover",
         "sound-design",
         "synchronization",
-        "mixing"
+        "mixing",
+        "reference-analysis"
       ],
       "preview": "skills/motion-sound-design/assets/templates/reference.svg",
       "kind": "audio",
