@@ -14,12 +14,12 @@ Inspect the intended repository, current branch, README locales, publication vis
 
 Keep generated GIFs and other rendered media in an ignored output directory. Store editable scene code, instructions and text manifests in Git. Use an explicit versioned Release tag and unique asset filenames; never build README URLs from `latest/download`, a transient signed redirect, an issue attachment, or a presumed asset name.
 
-## Design a readable moving exhibition
+## Design a visual moving exhibition
 
-1. Give each panel one communication goal: project identity, a distinct technique, installation, usage, documentation or contribution. Compose its title, concise explanation and navigation invitation inside the GIF. Use actual motion mechanisms and product facts; changing colors in the same layout does not create another style.
-2. Make the first frame informative. Keep essential copy visible for a readable hold while the main subject moves. At the intended mobile width, inspect text size, contrast, cropping and visual hierarchy. Avoid strobing, unreadable full-screen flicker and perpetual camera acceleration.
-3. Make each navigation panel one real link. Wrap its image in one `<a href>`; a GIF cannot contain several independently clickable controls. Match its drawn invitation to its actual destination. Link the installation panel to a page containing copyable commands. Keep detailed text documentation available through the gallery.
-4. Start with a short loop, approximately 4–7 seconds at 16–20 fps and a canvas around 1200 pixels wide. Choose the final size, cadence and palette from the artwork. Budget the complete gallery, then measure every actual export; many simultaneous GIFs can load slowly. Prefer stable backgrounds, local movement and carefully quantized color over reducing essential text clarity.
+1. Give each panel one communication goal: project identity, a distinct technique, installation, usage, documentation or contribution. Start with a visual action that communicates that goal. For an artwork-led gallery, keep headings, paragraphs, commands and navigation prompts in the linked documents and meaningful alt text. A typographic study may use a single constructed glyph as its subject. Use actual motion mechanisms and product facts; changing colors in the same layout does not create another style.
+2. Make the first frame informative through a clear silhouette, spatial relationship or visible state. Recompose the full canvas when removing copy: simply deleting titles can leave a small demonstration stranded between empty bands. Use deliberate negative space and a large focal form. If the brief requires words, keep them brief and give them a readable hold. Inspect the intended mobile width for contour, contrast, cropping and hierarchy. Avoid strobing, unreadable full-screen flicker and perpetual camera acceleration.
+3. Make each navigation panel one real link. Wrap its image in one `<a href>`; a GIF cannot contain several independently clickable controls. Describe the visual subject and actual destination in its alt text; a drawn invitation is optional. Link the installation panel to a page containing copyable commands. Keep detailed text documentation available through the gallery.
+4. Start with a short loop, approximately 4–7 seconds at 16–20 fps and a canvas around 1200 pixels wide. Choose the final size, cadence and palette from the artwork. Budget the complete gallery, then measure every actual export; many simultaneous GIFs can load slowly. Prefer stable backgrounds, local movement and carefully quantized color while retaining the focal contour and visible motion.
 5. Inspect the complete loop, its seam, first frame and a mobile-sized preview. A static contact sheet does not assess animation timing. For a requested reduced-motion view, provide a linked static document or poster gallery; README GIFs do not supply a controllable pause interface.
 
 Read [the procedure](references/procedure.md) for video conversion, CLI usage and verification. The [vector study](assets/templates/reference.svg) explains a full-width image and its single link, without prescribing the artwork.
@@ -42,7 +42,7 @@ Use this structure for each panel, with a meaningful `alt` description:
 
 Take the real `src` from the Release API. The `100%` width fills the README content column. Keep each image on its own block; do not constrain it inside a thumbnail table or narrow wrapper. Use a separate image for a separate destination. The helper accepts a JSON manifest to update a managed gallery atomically and idempotently, preserving content outside its markers.
 
-If the user requests a wholly visual README, move detailed prose and copyable examples to linked documentation. Put visible headings, short explanations and link invitations inside the GIFs; keep descriptive `alt` attributes for image failure and assistive reading. Remove previous native video embeds and obsolete attachment links from the requested README pages.
+If the user requests a wholly visual README, move detailed prose and copyable examples to linked documentation. A visual README does not require text inside every image. Follow the user's text-density preference, and keep descriptive `alt` attributes for image failure and assistive reading. Remove previous native video embeds and obsolete attachment links from the requested README pages.
 
 ## Validate and deliver
 
@@ -51,3 +51,4 @@ Check the exact staged paths for rendered binaries or LFS pointers. Review all R
 After publication, run the helper's `verify` for every asset and README, supplying expected size/hash and link when available. It checks rendered image markup, including GitHub's image proxy, then fetches and inspects the complete GIF. It reports container/HTTP checks separately from browser playback. Inspect the actual public README in a browser for animation, mobile readability and clickable navigation; use an authorized signed-in session for a private repository.
 
 Return the updated repository, Release, source change and measured asset sizes. State which checks ran. Report a blocked upload or inaccessible image plainly; do not describe a local render as a published gallery.
+

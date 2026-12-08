@@ -21,7 +21,7 @@ ffmpeg -ss 3 -t 6 -i input.mp4 \
   -loop 0 dist/gallery/scene.gif
 ```
 
-Tune frame rate, palette and dithering from the rendered result. Recompose a scene if its first and last poses cannot form a deliberate loop. Keep the text and focal object clear at the actual mobile display size. Titles, explanations and navigation invitations belong in the artwork; a click target belongs on its enclosing HTML anchor.
+Tune frame rate, palette and dithering from the rendered result. Recompose a scene if its first and last poses cannot form a deliberate loop. Keep the focal object clear at the actual mobile display size. In an artwork-led gallery, place explanations and navigation context in the linked document and alt text. Only draw words when the brief needs them. Recompose the entire canvas after removing title and footer bands; a click target belongs on its enclosing HTML anchor.
 
 ```bash
 python3 "$HELPER" inspect "$GIF"
@@ -132,10 +132,11 @@ These checks record `browser_animation_tested: false` and `pixels_decoded: false
 | GIF is broken or unavailable | Inspect the exact Release asset, public/draft visibility and its API-returned URL. Do not use an expiring redirect or `latest/download`. |
 | Image stays small | Keep `width="100%"`; remove surrounding tables and fixed-width containers. This fills the README column. |
 | Screenshot appears static | Inspect actual image-frame count, delay and loop extension; decode and play the file. Some readers may intentionally suppress animation. |
-| Text is unreadable on mobile | Enlarge the type, shorten the message and give it a stable hold. Link to detailed documentation. |
+| Text overwhelms the artwork or is unreadable on mobile | Move explanatory copy into the linked document and alt text, then recompose the whole frame. If words are essential, shorten them and give them a stable hold. |
 | Drawn buttons all open one page | Split the destinations into separate GIFs; each image has one real anchor. |
 | Installation instructions cannot be copied | Link the installation GIF to copyable commands in a document. |
-| GIF is too large or takes too long to load | Measure total gallery bytes; reduce moving area, duration, palette or frame rate without sacrificing the core idea and text. |
+| GIF is too large or takes too long to load | Measure total gallery bytes; reduce moving area, duration, palette or frame rate while preserving the focal shape and core motion. |
 | Same filename has different content | Keep the old asset intact and publish a new versioned filename or tag. |
 | HTML checks pass but motion is wrong | Review decoded animation, loop seam and timing; fix and export a new version before updating the links. |
 | Public checks fail for private content | Verify the actual authorized signed-in view and report that scope. |
+

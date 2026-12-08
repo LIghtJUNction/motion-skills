@@ -21,15 +21,8 @@ catch (error) {
   if (!process.env.CODEX_PRIMARY_RUNTIME_NODE_MODULES) throw error;
   canvasLibrary = require(join(process.env.CODEX_PRIMARY_RUNTIME_NODE_MODULES, '@napi-rs/canvas'));
 }
-const { createCanvas, GlobalFonts } = canvasLibrary;
-const fonts = [
-  [process.env.GALLERY_FONT || '/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc', 'Gallery Sans'],
-  [process.env.GALLERY_BOLD_FONT || '/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc', 'Gallery Sans'],
-  [process.env.GALLERY_MONO_FONT || '/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf', 'Gallery Mono'],
-];
-for (const [path, family] of fonts) {
-  if (!GlobalFonts.registerFromPath(path, family)) throw new Error('Required font not found: ' + path);
-}
+const { createCanvas, loadImage } = canvasLibrary;
+// The gallery uses geometry and a constructed glyph; no system fonts are required.
 const width = Number(get('width', manifest.width));
 const height = Math.round(width * manifest.height / manifest.width);
 const fps = Number(get('fps', manifest.fps));
@@ -68,8 +61,10 @@ for(const panel of selected) {
   const sheet=createCanvas(720,432), sc=sheet.getContext('2d');
   for(let i=0;i<4;i++) {
     ctx.reset(); ctx.scale(width/1200,height/720);render(ctx,i*1.5);
-    sc.drawImage(canvas,(i%2)*360,Math.floor(i/2)*216,360,216);
-    if(i===0) await writeFile(join(output,panel.id+'.png'),canvas.toBuffer('image/png'));
+    // Snapshot each pose before reusing the drawing surface.
+    const snapshot=canvas.toBuffer('image/png');
+    sc.drawImage(await loadImage(snapshot),(i%2)*360,Math.floor(i/2)*216,360,216);
+    if(i===0) await writeFile(join(output,panel.id+'.png'),snapshot);
   }
   await writeFile(join(output,panel.id+'-contact.png'),sheet.toBuffer('image/png'));
   if(stillsOnly) { console.log('Reviewed frames: '+panel.id);continue; }
