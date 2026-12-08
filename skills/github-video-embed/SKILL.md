@@ -28,9 +28,11 @@ Read [the procedure](references/procedure.md) for video conversion, CLI usage an
 
 Run `scripts/video-embed.py inspect FILE.gif`. The helper walks actual GIF blocks and reports canvas size, image-frame count, declared duration, loop count, byte size and SHA-256. It rejects a static image, renamed video, truncated structure or an exceeded file budget. Container inspection does not decode pixels; decode the export with FFmpeg and inspect its visual playback as well.
 
-Create or reuse the authorized Release. Upload using its fixed tag; the helper requires `--publish` to execute the already authorized mutation. It reads `browser_download_url` from the API and compares actual bytes or the API's SHA-256 digest. It reuses a same-name asset only if the content matches. It never passes `--clobber`; choose a new versioned filename or tag for changed media. Re-read state after an interrupted upload before retrying.
+Create new media Releases with `--draft --latest=false`. Upload the complete requested set of GIFs, full-resolution films and posters, verify the actual assets, then publish with `--draft=false --latest=false`. Publishing an empty Release first can lock out uploads when release immutability is enabled. Keep that protection enabled and preserve already immutable tags; use a new versioned tag when assets must change.
 
-A draft Release is useful for staging, but publish it before placing its asset links in a public README. Verify every required asset before replacing the current gallery. Do not create an issue to host GIFs.
+Upload using the fixed tag; the helper requires `--publish` to authorize the upload, but this flag does not publish a draft Release. It reads `browser_download_url` from the API and compares actual bytes or the API's SHA-256 digest. It reuses a same-name asset only if the content matches. It never passes `--clobber`. Re-read state after an interrupted upload before retrying.
+
+Publish the verified draft before placing its final asset links in a public README. Keep promotional media Releases from becoming the repository's latest software release. Verify every required asset before replacing the current gallery. Do not create an issue to host GIFs.
 
 When the user rejects a displayed range, map the marked starting image to the actual gallery order and enumerate the affected fixed assets. Preserve the feedback and any authorized negative examples separately from the new exhibition. Exclude their tags and hashes from promotional generation, including copies renamed under a new tag. This exclusion records a known rejection; it does not automatically approve the replacement. Inspect the rebuilt composition and complete loop at mobile width before updating its promotional placement.
 

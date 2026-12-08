@@ -32,7 +32,7 @@ The first command validates the GIF container, counts image frames and reads tim
 
 ## Publish immutable assets
 
-Use the existing authorization and intended visibility. Check the official [Release assets API](https://docs.github.com/en/rest/releases/assets) and [GitHub CLI release upload manual](https://cli.github.com/manual/gh_release_upload) when the installed tools behave differently from this procedure.
+Use the existing authorization and intended visibility. Keep repository release immutability enabled. Check the official [Release assets API](https://docs.github.com/en/rest/releases/assets), [GitHub CLI release creation manual](https://cli.github.com/manual/gh_release_create#immutable-releases) and [release upload manual](https://cli.github.com/manual/gh_release_upload) when the installed tools behave differently from this procedure.
 
 Inspect the Release first:
 
@@ -40,13 +40,29 @@ Inspect the Release first:
 gh release view "$TAG" --repo "$REPO"
 ```
 
-If this task requires a new Release, create it at the intended committed source revision. Write its exact description to a file, then pass `--notes-file`; do not alter an existing tag to repoint asset URLs.
+If this task requires a new Release, stage it as a draft at the intended committed source revision. Write its exact description to a file, then pass `--notes-file`. Use `--latest=false` for promotional media so it does not replace the latest software release. Do not publish an empty placeholder Release: immutability takes effect at publication and prevents subsequent asset additions or replacement. Preserve already immutable tags and use a new versioned tag for changed media.
 
 ```bash
 gh release create "$TAG" --repo "$REPO" --target "$SOURCE_COMMIT" \
-  --title "Motion gallery" --notes-file release-notes.md
+  --title "Motion gallery" --notes-file release-notes.md --draft --latest=false
 python3 "$HELPER" upload --repo "$REPO" --tag "$TAG" --publish "$GIF"
 ```
+
+The helper's `--publish` flag executes an authorized upload; it does not publish the draft. Upload every requested companion film or poster while the Release is still a draft. Set `MP4` and `POSTER` to their actual local files, and omit either file argument when that deliverable was not requested.
+
+```bash
+gh release upload "$TAG" --repo "$REPO" "$MP4" "$POSTER"
+gh release view "$TAG" --repo "$REPO" --json tagName,isDraft,assets,url
+```
+
+Compare the returned assets against the complete expected set: filenames, sizes and content digests where available. Inspect each local export before uploading. If an upload is interrupted, inspect the existing draft and its assets before retrying; retain matching files. Publish only after all required assets are present and verified:
+
+```bash
+gh release edit "$TAG" --repo "$REPO" --draft=false --latest=false
+gh release view "$TAG" --repo "$REPO" --json tagName,isDraft,assets,url
+```
+
+When all files are ready and no separate draft review is needed, `gh release create` also accepts the complete asset list as file arguments. The official CLI stages a draft, uploads the files and then publishes it; these are separate API requests, so inspect release state after an interrupted command. Keep `--latest=false` on that creation command too.
 
 The helper requires an existing Release. The tag lookup endpoint returns published releases; if it returns HTTP 404, the helper searches all pages of the authenticated release list for exactly one matching tag, including a visible draft. Permission and transport failures remain errors. It then reads assets by the release ID. A publisher that creates a draft through the API should retain the returned release object and pass it as `release=` to `upload`; use its verified `upload_url` and numeric ID through upload and publication instead of immediately rediscovering the draft by tag. It inspects the GIF, uploads without overwriting, reads the returned asset metadata and verifies the content digest. If the filename already exists with identical bytes, it returns that asset without uploading again. A differing asset is left untouched; use a new filename or a new Release tag. If the API omits a digest, the helper downloads the authenticated asset to compare SHA-256.
 
@@ -129,6 +145,7 @@ These checks record `browser_animation_tested: false` and `pixels_decoded: false
 
 | Symptom | Check and correction |
 | --- | --- |
+| Upload fails with an immutable-release error, including HTTP 422 | Inspect the error and Release state. If already published and immutable, preserve it and choose a new versioned tag. Create a draft, upload and verify the complete asset set, then publish. Do not disable immutability or retry against the locked tag. |
 | GIF is broken or unavailable | Inspect the exact Release asset, public/draft visibility and its API-returned URL. Do not use an expiring redirect or `latest/download`. |
 | Image stays small | Keep `width="100%"`; remove surrounding tables and fixed-width containers. This fills the README column. |
 | Screenshot appears static | Inspect actual image-frame count, delay and loop extension; decode and play the file. Some readers may intentionally suppress animation. |

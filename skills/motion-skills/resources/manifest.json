@@ -1533,9 +1533,9 @@
         },
         {
           "path": "references/procedure.md",
-          "sha256": "c6fbb884b408321c1694454fe1fe12842cea6535b2d613700136e189fbd536e8",
+          "sha256": "ea9608bcfc537caf72fd8ac57f2562390bfb1949009746f1b5c183102af94735",
           "source": "references/procedure.md",
-          "sourceSha256": "c6fbb884b408321c1694454fe1fe12842cea6535b2d613700136e189fbd536e8"
+          "sourceSha256": "ea9608bcfc537caf72fd8ac57f2562390bfb1949009746f1b5c183102af94735"
         },
         {
           "path": "scripts/test_video_embed.py",
@@ -1551,9 +1551,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "d70edf97b7a34df781e684aeadcc63e445a8b3a985b98263c42a0a46bba35ac9",
+          "sha256": "10b9a3a3a9b4eddcc9e74cef082099ddea2b902b6fdaac2f9ee7aa1669d09f2b",
           "source": "SKILL.md",
-          "sourceSha256": "f382a55ad0639237103fe1e7fff2e263f93dbb1f2f80e7faaaf095d1a24eadd0"
+          "sourceSha256": "3bdb2af88228a99246774def4283045c5e3ba59f5855ad204f0c4a01d88e7f73"
         }
       ]
     },
