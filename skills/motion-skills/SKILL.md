@@ -86,6 +86,14 @@ For 虚拟角色、角色替换、同一角色换场景做不同事情, avatar a
 
 Use `character-action`, `character-in-scene` or `performance-transfer` with an inspected `character-plan`, `character-rig` or `performance-contract`. These assets declare readiness for direction; inspect the actual scene and action inputs before rendering. A reference portrait alone supplies no rig, moving-support map or valid grasp. The exact aliases `虚拟角色` and `virtual character` select this method. Choose authored, generated or hybrid execution from the necessary contact precision and available tools. Use the contact helper where rigid transforms and two-bone reach apply; never report a render or a generative result that has not been produced and inspected.
 
+## Keep visual quality separate from implementation success
+
+Identify the observable visual and performance qualities required by the brief before selecting the renderer. Prove them with representative whole frames and the hardest short passage using the intended subject and scene. If the direction fails, redesign it before extending production; implementation convenience is not permission to substitute a simpler visual target.
+
+Technical tests, successful encoding and corrected contact crops support only their stated scopes. Positive delivery or recommendation requires the visual target, expression/performance, complete playback of the actual encoded candidate and requested sound to pass, with no open rework items. Pending playback blocks a finished-film claim. Use an available independent reviewer for the creative decision, without leading with test counts. Continue the authorized work without adding a user-approval ceremony.
+
+When the user rejects a film, withdraw positive showcase placements and mark its creative decision rejected. Do not rescue the unchanged result by calling it a study or technical demonstration. Existing source may serve a clearly bounded regression test; a replacement needs changed rendered evidence and a new review.
+
 ## Review expression before effects
 
 Read [meaning, picture and type](references/expression-review.md) before choosing the storyboard and again before keeping shots in the encoded candidate. Use the ten failure mechanisms to diagnose empty copy, weak composition and disconnected typography. State each shot's visible change in the production notes; keep those notes out of the picture.
@@ -203,4 +211,4 @@ The repository's `studio/film.mjs`, `promo/storyboard.json`, and default `npm ru
 
 ## Completion
 
-Deliver the rendered file when a video was requested, plus editable sources and a concise account of the selected techniques and validation. Clearly identify a plan, still, preview, final render, or verified publication. Report any missing renderer, asset or access that actually blocked completion. Never describe an unrendered plan as a finished video.
+Deliver the rendered file when a video was requested, plus editable sources and a concise account of the selected techniques and validation. Clearly identify a plan, still, preview, final render, or verified publication. Report any missing renderer, asset or access that actually blocked completion. Never describe an unrendered plan as a finished video. An encoded file with failed creative review or pending required playback is also unfinished. Report the actual state without presenting it as a successful example or substituting a different deliverable label to bypass the requested quality.

@@ -1,6 +1,6 @@
 {
   "reviewed_on": "2026-12-09",
-  "decision": "retain_as_authored_motion_study",
+  "decision": "rejected",
   "artifact": {
     "path": "dist/character-transfer/character-performance.mp4",
     "sha256": "fbce2f405ca541562a741076df2b8256a6b55fb979a077b1438401803790b608",
@@ -41,7 +41,7 @@
       "command": "git diff --check"
     },
     "encoded_frames": {
-      "status": "passed_for_inspected_frames",
+      "status": "limited_contact_findings_only",
       "method": "Full-scene views and consecutive encoded-frame crops through approach, contact, lift, support transfer, wheel rotation, release and final holds; targeted independent review of both release sequences.",
       "findings": [
         "The same identifying robot features remain visible across the two scenes.",
@@ -49,7 +49,8 @@
         "Solved elbows and knees remain continuous through the inspected reaches and releases.",
         "The hands visibly separate from the pot and wheel after release.",
         "Wheel occlusion distinguishes fingers behind the rim from the palm in front."
-      ]
+      ],
+      "acceptance_scope": "These observations close local issues only and do not establish whole-film visual or performance acceptance."
     },
     "normal_speed_playback": {
       "status": "unreviewed"
@@ -64,6 +65,17 @@
       "scope": "Entire concurrent working directory.",
       "reported_error": "studio/specular-relay/README.md: broken local link ../../docs/specular-relay.md",
       "relation_to_change": "The reported file is a separate untracked draft outside this change and was left untouched."
+    },
+    "visual_acceptance": {
+      "status": "rejected",
+      "basis": "Explicit owner rejection, followed by an independent comparison of reference contact sheets, the candidate final frame and its release frame sequence.",
+      "findings": [
+        "The execution substituted a generic joint illustration for the intended character/environment finish.",
+        "Generic design and frontal staging weakened expression and spatial integration; the wheel obscured the torso.",
+        "Correct endpoint trajectories did not establish task-directed body performance.",
+        "Local overlap fixes and automated checks were incorrectly promoted into positive delivery evidence."
+      ],
+      "evidence_limit": "The renewed visual review used stills and consecutive frame sheets, not normal-speed playback or sound."
     }
   },
   "independent_transfer_exercise": {
@@ -81,5 +93,13 @@
     "The helper supports authored geometry; the scene still supplies its own anatomy, targets, effort, timing and visual treatment.",
     "Two rendered tasks establish these concrete relationships and do not establish successful execution for every character, scene or action.",
     "Playback timing and perceived weight remain unreviewed at normal speed."
-  ]
+  ],
+  "rejection": {
+    "date": "2026-12-09",
+    "by": "owner",
+    "scope": "The delivered visual candidate as a whole.",
+    "supersedes": "The earlier retain_as_authored_motion_study decision and positive recommendation.",
+    "positive_reuse": false,
+    "technical_source_scope": "Existing source retained solely for contact regression; no visual acceptance is implied."
+  }
 }

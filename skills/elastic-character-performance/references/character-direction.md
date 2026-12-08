@@ -18,6 +18,14 @@ Declare units and coordinate frames. Treat character height, limb lengths and pr
 
 Separate identity from performance. Pose, gaze, emotion, costume changes explicitly requested by the story and lighting may vary. Bone lengths, feature placement, distinctive marks and unrequested outfit details should remain consistent. Record asymmetric features in the character's anatomical left/right frame, not screen left/right; a camera reversal must not mirror the design. Carry one authoritative asset or approved reference set through the sequence instead of rebuilding the character independently in each scene.
 
+## Prove the visual direction before extending the film
+
+Record the observable qualities the current brief and references require: character construction and expression, space and environment integration, material finish, body performance and camera language. Use only the relevant qualities and describe them concretely. Keep source subjects outside the reusable method. Do not replace a demanding character/environment interaction with an easier generic diagram and claim the same capability.
+
+Develop the actual character in representative intention, contact and result poses in the intended scene. Inspect silhouette, value hierarchy, pose, occlusion and material relationships at delivery size. Then render the hardest short action through the intended production route. Weak design or staging at this point requires a new direction or a better-suited route before more shots, decorative detail or technical polish.
+
+Separate performance from endpoint motion. Establish where attention goes, how the body prepares, which support carries effort, how the torso and working limbs participate, and how the result changes the actor's state. A rigid robot can act with precise economical poses; a light object need not provoke exaggerated strain. Choose expressive channels from the body and task, rather than adding obligatory bounce, sway or camera movement.
+
 ## Choose an execution route
 
 Choose the route from the interaction that must survive inspection. Use an available renderer and verify the difficult contact before extending the sequence.

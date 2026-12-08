@@ -8,6 +8,12 @@ Write one internal sentence per shot: what the viewer follows, what changes, and
 
 Choose the mechanism after that sentence. Develop the incoming state into a changed relation, discovery, decision or deliberate release. A quiet hold can earn its place by making a result felt. Do not turn a request to demonstrate many skills into one labeled scene per catalog entry.
 
+## Compare the image with the intended finish
+
+Before expanding a film, inspect representative whole frames and a short difficult passage with the intended subject and environment. Compare character or object design, composition, spatial integration, material finish and expression against the current brief and relevant references. The implementation must support those visible qualities. An easier diagram, generic mascot or under-resolved scene is a mismatch when the brief requires a richer treatment; no medium is categorically disallowed.
+
+Inspect the whole frame before a contact or detail crop. A repaired overlap closes that overlap issue only. If the design, staging or performance remains weak, rework the direction rather than accumulating more correct technical details around it.
+
 ## Review three layers separately
 
 | Layer | Required decision | Rework trigger |

@@ -7,6 +7,12 @@ description: Direct a consistent virtual character performing a new task in a ne
 
 Direct a recognizable actor through an observable action and changed world state. Keep the existing package ID for compatibility; its performance method also supports rigid, articulated and drawn characters. Use squash and stretch only when the character's construction permits it.
 
+## Establish the visual and acting standard
+
+Before choosing an implementation, identify the visible qualities required by the brief and inspected references: character design, spatial integration, material treatment, body performance and framing. Preserve that level of finish while inventing the content. A route is suitable only after its actual rendered images support those qualities; convenient drawing primitives or an available contact solver do not justify lowering the target.
+
+Render representative intention, difficult-contact and result poses with the intended character and environment, then a short passage of the hardest action. Review the whole image at delivery size before contact crops. Rework weak design, composition or acting before extending the film. These are internal production decisions, not an extra user-approval ceremony.
+
 ## Build a transferable performance
 
 Read [character direction](references/character-direction.md) before blocking a character in a new setting. Separate three inputs: an identity specification, an interaction scene and an action score. Treat “any scene / any action” as replaceable inputs that require scene-specific staging and validation. Choose the renderer and available controls for the requested result; a prompt or a seed does not supply missing geometry, motion control or verified continuity.
@@ -15,12 +21,12 @@ Read [character direction](references/character-direction.md) before blocking a 
 2. Declare scale, axes, support surfaces, moving parents, grasp points, obstacles, occlusion layers, lighting and camera. Re-solve reach and clearance after changing body proportions. Use a meaningful anatomy mapping for a different body plan; do not invent human hands for an actor that has none.
 3. Write the action as an observable state change. Use [action grammar](references/action-grammar.md) to specify preparation, contact, load, release and recovery only where relevant. Carry prop ownership and foot support explicitly through the timeline. Define the destination state before adding detail.
 4. Choose either performance transfer from inspected footage, authored animation in a new scene, or reference-guided generation. Preserve the scene's camera, object paths and contact landmarks during transfer. For a new scene, block interaction geometry first. Use the generation workflow's identity references, key poses and bounded repairs; inspect actual frames after every generation.
-5. Solve the hardest interaction in a short, readable shot. Share the event clock among body, hands, props, gaze, secondary motion and any sound. Add surface polish only after support, reach and handoff work.
-6. Inspect the encoded result using [performance review](references/performance-review.md). Keep numerical contact checks, image review, normal-speed playback and heard sound review separate. Fix any failed identity, contact, ownership or occlusion before delivery.
+5. Solve the hardest interaction in a short shot that also meets the visual target. Direct gaze, root, torso, support changes, working limbs and recovery as a performance appropriate to the anatomy and task. Share the event clock with props, secondary motion and any sound. A limb reaching its target does not establish intention, effort or convincing acting.
+6. Inspect the encoded result using [performance review](references/performance-review.md). Keep numerical contact checks, visual direction, body performance, complete normal-speed playback and heard sound review separate. A local fix closes only its named issue. Rework any failed visual target, performance, identity, contact, ownership or occlusion before positive delivery.
 
 Use [the contact helper](references/contact-api.md) for rigid coordinate transforms, moving support anchors, attachment offsets and two-bone reach. It supplies deterministic geometry, not collision simulation, finger articulation, balance dynamics or an automatic beauty score. Load the [neutral contact study](assets/templates/character-contact.svg) for the relationships, then invent the actual scene.
 
-Return the identity specification, scene map, timed action/contact score, editable implementation, rendered study and review findings. State which scenario was actually executed. Omit character performance when it obscures factual evidence or when the task only requires typography, an interface capture or publication of existing media.
+Return the identity specification, scene map, timed action/contact score, editable implementation, rendered artifact and review findings. Recommend a film or claim successful visual delivery only after its visual target, body performance, focal interactions and complete encoded playback have passed, with no open rework items; review requested sound separately. Pending playback blocks that claim. Obtain an independent creative review when a reviewer is available, supplying the brief and images before implementation details or test counts. Keep an explicitly requested unfinished preview labeled as such; changing a failed film's label to “study” does not make it an accepted result. State which scenario was actually executed. Omit character performance when it obscures factual evidence or when the task only requires typography, an interface capture or publication of existing media.
 
 ## Define the performance
 

@@ -1,4 +1,19 @@
-# Character transfer study
+# Rejected character candidate
+
+**Visual status: rejected by the owner. Withdrawn from recommendation.** The earlier positive delivery decision is superseded. Do not use this render as an art reference, showcase or evidence of successful visual delivery. Its existing source remains only to reproduce narrowly scoped contact regression checks.
+
+## Why the visual candidate failed
+
+- The selected representation reduced a demanding character-in-environment target to a generic joint illustration. It did not prove the intended visual finish.
+- The generic design and nearly constant frontal presentation offered weak expressive range in the inspected poses.
+- Frontal staging placed the wheel over the torso, obscuring the body's contribution and flattening the interaction.
+- Correct wrist paths and foot anchors were promoted as evidence of performance despite insufficient task-directed gaze, preparation and whole-body response in the reviewed frames.
+- Decorative panels and a small flow indicator supplied little visual development. Local clearance repairs did not resolve the weak overall direction.
+- Complete normal-speed playback was unreviewed, yet the artifact was delivered positively. That review requirement already existed and was not followed.
+
+These findings concern this candidate and its brief. They do not prohibit 2D, procedural animation, fixed cameras or restrained performance. Repair requires a changed visual direction and newly reviewed motion; relabeling the same artifact does not reverse rejection.
+
+## Technical regression scope
 
 A twelve-second, deterministic Canvas film tests one original robot in two different physical tasks. The first shot transfers a planted pot between greenhouse pedestals. The second places the same robot on a gently moving maintenance platform while both hands turn a valve fixed to the room. Fluid begins moving after the valve opens.
 
@@ -6,15 +21,15 @@ The film uses one shared robot drawing, constant limb lengths, solved elbows and
 
 This is an authored demonstration of two action sequences. It is not a generator for arbitrary characters, environments, or actions. The reusable contact calculations live in the skill; this folder supplies concrete staging, geometry, poses, timing, and rendering.
 
-## Render
+## Reproduce the rejected fixture for technical inspection
 
-From the repository root:
+The source and helper tests remain useful for endpoint and attachment regression. From the repository root:
 
 ```sh
-node tools/render.mjs --scene studio/character-transfer/scene.mjs --duration 12 --fps 30 --width 1280 --height 720 --output dist/character-transfer/character-performance.mp4
+npm run render:character-fixture
 ```
 
-The renderer accepts `render(ctx, seconds, width, height, plan)`. Every frame is evaluated directly from time; sequential playback is unnecessary. The image contains no captions, dashboard, or flashing effects. It has no audio track.
+The renderer accepts `render(ctx, seconds, width, height, plan)`. Frame evaluation can seek directly to time; judging timing and performance still requires actual sequential playback. The image contains no captions, dashboard, or flashing effects. It has no audio track.
 
 ## Action timing
 
@@ -44,4 +59,4 @@ These measurements cover endpoint placement and slip. Visual review must still i
 
 ## Review evidence
 
-The [review record](review.json) identifies the encoded candidate, passing contact and routing tests, inspected frame sequences, and remaining review limits. Normal-speed playback has not been reviewed; the film is delivered as an authored motion study.
+The [review record](review.json) binds the rejected candidate to its exact encoded hash. Its technical tests and narrow contact observations remain scoped evidence only. Whole-film visual acceptance is rejected and normal-speed playback remains unreviewed. There is no accepted replacement in this folder.

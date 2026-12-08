@@ -52,6 +52,6 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 
 ## Virtual characters
 
-Keep one character recognizable across new scenes and tasks. The [character performance method](skills/elastic-character-performance/SKILL.md) covers identity, performance transfer, moving supports, grasping and release, with a dependency-free contact helper and a [two-scene motion study](studio/character-transfer/README.md).
+Keep one character recognizable across new scenes and tasks. The [character performance method](skills/elastic-character-performance/SKILL.md) covers identity, performance transfer, moving supports, grasping and release, with a dependency-free contact helper. Visual direction and performance quality require their own rendered review.
 
 Invoke the director with `Use motion skills to make this character perform this action in this scene.`

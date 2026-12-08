@@ -8,10 +8,18 @@ Before inspection, name the action, its completion state, the identity features 
 
 Set tolerances from the shot's geometry and visibility. Express contact error in world units and, when useful, projected pixels at delivery resolution. Check foot-sized and hand-sized details against their own dimensions. Avoid one universal pixel tolerance: perspective, camera motion, subject size and the visibility of the contact change what the viewer can see.
 
+## Reject a weak direction before scaling production
+
+Compare representative whole frames and the difficult action passage against the intended visual finish. Assess character design, task-driven poses, composition, spatial relationships and environmental integration before inspecting a hand-sized crop. If the candidate reduces the intended performance to a generic joint demonstration, rework the direction or execution route. More correct anchors and more rendered seconds do not repair that mismatch.
+
+Judge full-body performance independently of limb endpoints: attention, preparation, support, torso involvement, effort and recovery must fit the actor and task. Review the poses first and the perceived timing and weight during actual playback. Do not infer a playback finding from a contact sheet.
+
 ## Apply the hard gates
 
 | Gate | Inspect | Rework when |
 | --- | --- | --- |
+| Visual target | Compare actual whole frames with the brief's intended character design, composition, depth and material finish | A generic fixture, weak silhouette or under-resolved staging replaces the promised visual treatment |
+| Body performance | Observe task-directed attention, preparation, torso and support involvement, effort and recovery appropriate to the anatomy | Hands and props follow paths while the body offers no convincing intention or response; numerical reach does not excuse this |
 | Persistent identity | Silhouette, segment proportions, face topology, identifying marks, anatomical left/right asymmetry, costume and prop ownership across turns, occlusions and cuts | The actor changes design, features migrate, limbs appear or vanish, or an unrequested outfit/handedness change breaks continuity |
 | Readable intention and result | Gaze/orientation, preparation, focal action, scene response and final state, with sound and labels removed | The task is ambiguous, the crucial operation is hidden, or the result appears without its cause |
 | Support and balance | Planted intervals, moving/deforming supports, pelvis/root motion, joint reach and whole-body overlap | Feet slide against their declared support, the body floats or penetrates, a limb stretches accidentally, or a required support disappears |
@@ -21,7 +29,7 @@ Set tolerances from the shot's geometry and visibility. Express contact error in
 | Temporal continuity | Consecutive frames around contact changes, cuts, maxima and settled poses | Features flicker, poses snap, object state resets, or a transition cannot be followed through the displayed frames |
 | Delivery | Actual encoded dimensions, duration, playback, compression at contact details and requested sound/captions | The final asset differs materially from the reviewed candidate or required viewing conditions remain unchecked |
 
-Treat an identity break or failed focal contact as a rework decision even if other frames are attractive. A high average score must not hide the event on which the shot depends. Mark a scope unreviewed when it has not been inspected; keep it distinct from a failed check.
+A failed visual target, body performance, identity or focal contact requires rework even if other checks pass. Do not average successes into a quality score. Mark an unperformed scope unreviewed. Positive delivery and recommendation require the visual target, performance, focal interactions and complete playback of the actual encoded candidate to pass, with no open rework items; required sound also needs listening. An unreviewed required scope leaves delivery pending. An explicitly requested unfinished preview may be shared as a preview, but an unsuccessful requested result cannot be made successful by renaming it a study.
 
 ## Inspect in a useful order
 
@@ -64,8 +72,14 @@ When broader anatomy support is claimed, try a materially different body design 
 
 ## Record only inspected evidence
 
-Record the artifact, time ranges or frames inspected, delivery size, failed relationship, correction and current decision: keep, rework, remove or unreviewed. Separate authored state checks, encoded-frame inspection, complete playback and heard sound review. Save exact measurements when they affect a decision; do not invent a score or a human approval.
+Record the artifact, time ranges or frames inspected, delivery size, failed relationship, correction and current decision: keep, rework, remove or unreviewed. A targeted reviewer must name the issue closed, not declare that the film has no blockers. Keep local contact observations separate from the whole-film creative decision. Separate authored state checks, encoded-frame inspection, complete playback and heard sound review. Save exact measurements when they affect a decision; do not invent a score or a human approval.
 
 A still or contact sheet can support composition and selected-pose findings. A frame sequence supports the transitions actually inspected. Complete playback supports timing and readability at that playback condition. A contact report supports the measured anchor relationships; it does not establish finger anatomy, silhouette, perceived weight or material quality. Report these scopes separately in the project record.
 
 State the tested range precisely: the demonstrated actors, actions, support types and production route. Describe the skill as a reusable way to construct and inspect new combinations. Reserve completion claims for the actual rendered and reviewed deliverables.
+
+## Respect rejection and independent review
+
+When a reviewer is available, give them the current brief, relevant visual targets and actual candidate before test counts or the author's rationale. Ask whether the direction, body performance and composition merit inclusion, with concrete rendered evidence. Keep their evidence scope explicit; static-image review cannot complete playback. This review introduces no additional permission request to the user.
+
+Explicit owner rejection supersedes an earlier positive creative decision for that artifact. Remove its positive recommendation and showcase placements. Existing source may remain useful for a narrowly named technical regression, with the visual rejection prominent. Restore a recommendation only after a changed render and fresh review resolve the failures. Rewording the description, increasing the resolution or passing more geometry tests does not reverse rejection.

@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "path": "skills/motion-skills",
       "description": "Direct original films with product-specific visual targets, inspected production tools, a seekable event timeline, regional motion measurements, and separate playback, sound and taste review.",
       "tags": [
@@ -784,7 +784,7 @@
     {
       "id": "elastic-character-performance",
       "name": "Character Performance",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "path": "skills/elastic-character-performance",
       "description": "Direct a persistent virtual actor across tasks and scenes, transfer inspected performances, and solve support, reach and prop handoff before optional elastic acting. Review actual motion and environment integration.",
       "tags": [

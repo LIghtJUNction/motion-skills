@@ -65,6 +65,14 @@ Use exactly these decisions in the shot record:
 
 Resolve disagreements by identifying the disputed observation and rendering a comparison. Do not average opinions into a beauty score. Keep uncertainty visible when the available evidence does not resolve it.
 
+## Require a complete decision for positive delivery
+
+Keep visual direction, expression or body performance, technical correctness, encoded-frame inspection, complete normal-speed playback and requested listening as distinct findings. A successful narrow check cannot promote any other scope. Reviewers closing a local issue must name it and leave the whole-film decision open unless they actually reviewed it.
+
+A film qualifies for positive delivery or recommendation only when its visual target and performance have passed, the actual final encoded version has received complete playback, required sound has been heard, and no included shot has an open rework item. Pending required review means unfinished. A machine-checkable record can validate evidence declarations; it cannot supply the missing artistic judgment or playback.
+
+Apply this decision before expanding an uncertain visual direction and again before positive delivery. Use independent creative review when available, giving the reviewer the brief and artifacts before the author's test results or preferred answer. Continue authorized production without asking for another user approval. An explicitly requested rough preview remains a preview; renaming a rejected result does not make it an accepted substitute.
+
 ## Bind the decision to the deliverable
 
 Record the encoded artifact, reviewer, brief, calibration, comparison and subtraction findings. Cover every shot ID in the final production plan with a decision, a reason and timestamped image evidence. Mark problems open until their corrections have been reviewed. A deleted shot must leave the final plan; changing its label alone does not remove it.

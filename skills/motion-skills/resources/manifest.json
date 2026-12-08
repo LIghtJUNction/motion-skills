@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "a54107c7beec952f528ccbe66c92c6cebe1ea4edaa784ea53ed16da533330d2b",
+  "catalogDigest": "7f7a3c7fb588caecb574632ab0d477614eb5860f5f9787b683d8fc8c6d214692",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -1078,7 +1078,7 @@
     },
     {
       "id": "elastic-character-performance",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "entry": "techniques/elastic-character-performance/REFERENCE.md",
       "files": [
         {
@@ -1101,9 +1101,9 @@
         },
         {
           "path": "references/character-direction.md",
-          "sha256": "08597c4004681deb4e2324bf55b0b8fe5da1122b0ab90b6c9492a346f9d4791f",
+          "sha256": "8d2e2f55699239b427f2219e53cfbba911a0b6120e8c28c109bb7aecad134969",
           "source": "references/character-direction.md",
-          "sourceSha256": "08597c4004681deb4e2324bf55b0b8fe5da1122b0ab90b6c9492a346f9d4791f"
+          "sourceSha256": "8d2e2f55699239b427f2219e53cfbba911a0b6120e8c28c109bb7aecad134969"
         },
         {
           "path": "references/closed-form-motion.md",
@@ -1119,9 +1119,9 @@
         },
         {
           "path": "references/performance-review.md",
-          "sha256": "e7be9608febab038502f0ab0295a834e17361713f678f95b57241f168da43cc0",
+          "sha256": "84c1a37b4de25c293cc75df01d59b9c7015b1203617de6c7c701eb502042e032",
           "source": "references/performance-review.md",
-          "sourceSha256": "e7be9608febab038502f0ab0295a834e17361713f678f95b57241f168da43cc0"
+          "sourceSha256": "84c1a37b4de25c293cc75df01d59b9c7015b1203617de6c7c701eb502042e032"
         },
         {
           "path": "references/production.md",
@@ -1155,9 +1155,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "ca9aa4dfa61d6cf86f33f8fd4eeb46ae11ceea839567fc6543ed0f4767e3647c",
+          "sha256": "f9d2b174140e60ba3683a2183fcbdbe98d10b6cd75d1b7c5d5b447ecb970be72",
           "source": "SKILL.md",
-          "sourceSha256": "7cccd87698864cadacc8dbbc87bb0adac53c2ddd443bec18fbe6a896259456d9"
+          "sourceSha256": "02bd8c747fb834b0a2974f40113b59422668a1e60e8893cd2637a0f935abae60"
         }
       ]
     },
