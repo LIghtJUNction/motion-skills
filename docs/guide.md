@@ -76,7 +76,7 @@ The delivery package retains the invocation `$github-video-embed`; its workflow 
 
 ## Motion with original sound
 
-The [three scored studies](motion-studies.md) cover continuous input and residual material response, item-preserving representation changes, and one complete material event. Each method has two different applications. The [Motion Soundtrack skill](../skills/motion-soundtrack/SKILL.md) composes new music and effects from the shared event timeline and exports editable stems. It supplies no default melody or repeating arrangement.
+The [archived scored studies](motion-studies.md) preserve technical examples of continuous input, item identity and material-event timing. The user rejected this collection's visual presentation; it is excluded from the showcase. Consult the [review](motion-studies-critique.zh-CN.md) before reusing its layouts. The [Motion Soundtrack skill](../skills/motion-soundtrack/SKILL.md) composes new music and effects from the shared event timeline and exports editable stems. It supplies no default melody or repeating arrangement.
 
 ## Produce a new scene
 

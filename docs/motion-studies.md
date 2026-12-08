@@ -1,8 +1,14 @@
-# Three mechanisms, three original scores
+# Archived motion studies — rejected visual direction
 
 [中文](motion-studies.zh-CN.md) · [Collection guide](guide.md)
 
-These neutral studies demonstrate reusable production methods through six authored applications. Each film has a new score built from its own event timeline. The graphics and synthesized sound are illustrative; they make no recorded-product or physical-simulation claim.
+## Curation status: rejected
+
+On 2026-12-08, the user explicitly rejected the collection on this page: “现在这个是最丑的” (“this is now the ugliest”). It has been removed from the README showcase. The recordings and source remain available as archived technical studies. See the [visual review and redesign requirements](motion-studies-critique.zh-CN.md).
+
+This feedback applies to the collection's presentation. The previous technical checks below are production records; they do not establish aesthetic approval. Any new showcase version requires redesigned imagery and a new review.
+
+These archived studies demonstrate reusable production methods through six authored applications. Each film has a new score built from its own event timeline. The graphics and synthesized sound are illustrative; they make no recorded-product or physical-simulation claim.
 
 | Study | Watch with sound | Production mechanism | Arrangement |
 | --- | --- | --- | --- |
@@ -10,7 +16,7 @@ These neutral studies demonstrate reusable production methods through six author
 | Identity through representation · 24 s | [MP4](https://github.com/LIghtJUNction/motion-skills/releases/download/motion-studies-2026-12-08/representation.mp4) | Contour samples become a radial signature; records become dots and computed count groups | Two restrained musical phrases with space while labels and results are read |
 | A material event · 16 s | [MP4](https://github.com/LIghtJUNction/motion-skills/releases/download/motion-studies-2026-12-08/material.mp4) | A tensioned ribbon and a radial shell each prepare, release and disperse | Sustained harmonic space, selective release body and a long textured tail |
 
-## Use the methods
+## Inspect the underlying methods
 
 - [Abstract Field Sculpture](../skills/abstract-field-sculpture/SKILL.md) now includes mapped gesture inputs, persistent history and continuous control response.
 - [Representation Flow](../skills/representation-flow/SKILL.md) preserves item correspondence and explicit split/merge membership across encodings.
@@ -35,4 +41,4 @@ Edit the [score arrangements](../studio/motion-studies-scores.mjs) and the scene
 
 Targeted checks cover input-coordinate mapping, persistent histories, representation identity, aggregation, fragment continuity, sound timing, PCM statistics and music-only ducking. The complete encoded films were sampled across their timelines and inspected at transition boundaries. Each MP4 contains 48 kHz stereo AAC and matches the intended duration; measured encoded loudness is approximately −18 LUFS. Signal measurements and visual inspection are complete; perceptual listening remains a separate review.
 
-The README GIF is a silent excerpt linking here. Play an MP4 to hear the music. Generated media belongs in the [release](https://github.com/LIghtJUNction/motion-skills/releases/tag/motion-studies-2026-12-08); editable code, skill instructions and neutral vectors stay in Git.
+The former README preview is retained with the archived release. The collection is excluded from the showcase. Generated media belongs in the [release](https://github.com/LIghtJUNction/motion-skills/releases/tag/motion-studies-2026-12-08); editable code, skill instructions and neutral vectors stay in Git.

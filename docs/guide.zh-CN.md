@@ -87,4 +87,4 @@ GIF 内的字、按钮外观和图形都属于图像。真正的导航由包裹�
 
 ## 让画面与配乐共同表达
 
-[三个带声音的制作示例](motion-studies.zh-CN.md)分别演示持续输入与材质余迹、对象身份连续的表示转换，以及一次完整的材质事件。每种机制都应用到两个不同场景。[Motion Soundtrack](../skills/motion-soundtrack/SKILL.md) 使用画面的共同事件时间线编排原创音乐和音效，输出可分别修改的音乐、音效分轨。每个题材都需重新设计音句与段落。
+[已归档的三组有声研究](motion-studies.zh-CN.md)保留持续输入、对象身份和材质事件时序的技术示例。用户已否定这组作品的视觉呈现，它们已退出推荐展示；复用构图前应先阅读[画面复盘](motion-studies-critique.zh-CN.md)。[Motion Soundtrack](../skills/motion-soundtrack/SKILL.md) 使用画面的共同事件时间线编排原创音乐和音效，输出可分别修改的音乐、音效分轨。每个题材都需重新设计音句与段落。

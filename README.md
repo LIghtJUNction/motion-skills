@@ -21,10 +21,6 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/language-film-2026-12-08/beyond-the-period-preview.gif" alt="Beyond the Period — one comma travels through language, typography and logic in 77 segments and 16 constructions. The silent 16-second preview links to the full 52-second film with original sound. 句点之外：点击观看完整影片。" width="100%" />
 </a>
 
-<a href="docs/motion-studies.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/motion-studies-2026-12-08/motion-studies-preview.gif" alt="Three motion studies with original music. Silent preview; click to watch the full films. 三种动效研究的静音预览，点击观看原创配乐完整版。" width="100%" />
-</a>
-
 <a href="docs/guide.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-quiet/motion-skills.gif" alt="Sliding pale planes reveal a deep opening and copper layers. Explore the Motion Skills collection. 打开动效技能指南。" width="100%" />
 </a>
