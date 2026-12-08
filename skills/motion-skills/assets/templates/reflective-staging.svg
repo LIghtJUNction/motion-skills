@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Independent controls for reflective object staging</title>
+  <desc id="desc">A neutral diagram separates subject geometry, relative view and illumination. It shows a broad reflection, a narrow reflection, a dark gap, stable foreground and background fragments, and an optional highlight-based finish. This is a relationship study, not a film layout.</desc>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#33383f"/><stop offset=".21" stop-color="#aeb7c1"/><stop offset=".43" stop-color="#f7f9fb"/><stop offset=".56" stop-color="#59636f"/><stop offset=".74" stop-color="#20272e"/><stop offset=".92" stop-color="#d7dfe6"/><stop offset="1" stop-color="#8a95a2"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1 L6 4 L1 7" fill="none" stroke="#738395" stroke-width="1.3"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="#f7f8fa"/>
+  <g font-family="Arial, sans-serif" fill="#17212c">
+    <text x="64" y="66" font-size="31" font-weight="600">{{TITLE}}</text>
+    <text x="64" y="100" font-size="16" fill="#586574">{{CAPTION}}</text>
+  </g>
+  <g stroke="#738395" stroke-width="2" fill="none">
+    <g transform="translate(160 230)"><title>Stable subject geometry and attached marking</title><path d="M0 -45 L80 -25 L60 46 L-20 20Z"/><path d="M0 -45 L20 -65 L100 -45 L80 -25 M100 -45 L80 26 L60 46"/><circle cx="26" cy="-12" r="5" fill="#738395"/></g>
+    <g transform="translate(990 230)"><title>Broad source, dark gap and narrow reflection source</title><path d="M-40 -55 L20 -55 L20 60 L-40 60Z" fill="#d6e0ea"/><path d="M52 -55 L64 -55 L64 60 L52 60Z" fill="#aabacb"/><path d="M-25 79 L49 79" marker-end="url(#arrow)"/></g>
+    <g transform="translate(170 550)"><title>Relative camera view chosen to reveal a feature</title><path d="M-45 -32 L25 -32 L25 25 L-45 25Z M25 -17 L55 -33 L55 26 L25 11"/><path d="M-60 38 C-5 78 58 55 74 17" marker-end="url(#arrow)"/></g>
+    <g transform="translate(1007 552)"><title>Visible HDR highlight controls the optical finish</title><circle r="7" fill="#f0dfbd" stroke="#b79b69"/><path d="M-55 0 H55 M0 -55 V55 M-27 -27 L27 27 M-27 27 L27 -27" stroke="#b79b69"/><circle r="31" stroke-dasharray="2 9" opacity=".45"/></g>
+  </g>
+  <g transform="translate(640 352)">
+    <path d="M-118 -109 Q-100 -142 -52 -129 L109 -72 Q142 -57 130 -14 L78 118 Q66 151 26 135 L-132 78 Q-163 66 -149 26Z M-78 -54 L-104 37 L35 86 L80 -22Z" fill="url(#metal)" fill-rule="evenodd" stroke="#455362" stroke-width="1.2"/>
+    <path d="M-90 -97 Q-79 -111 -58 -104 L85 -54" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" opacity=".72"/>
+    <path d="M108 -49 L65 104" fill="none" stroke="#f4f8fd" stroke-width="3" opacity=".9"/>
+    <circle cx="-52" cy="-92" r="4" fill="#1a252f"/>
+    <path d="M-179 119 C-65 171 123 168 180 85" fill="none" stroke="#738395" stroke-width="1.8" stroke-dasharray="6 6" marker-end="url(#arrow)"/>
+  </g>
+  <g fill="none" stroke="#a9b6c5" stroke-width="1.2">
+    <path d="M451 214 L472 192 L479 224Z" opacity=".4"/>
+    <path d="M819 317 L846 297 L837 338Z" opacity=".45"/>
+    <path d="M399 380 L436 414 L385 424Z" stroke-width="6" opacity=".22"/>
+    <path d="M357 233 L552 278"/><path d="M882 235 L741 312"/>
+    <path d="M357 552 L487 477"/><path d="M882 552 L747 396"/>
+  </g>
+</svg>

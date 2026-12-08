@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "path": "skills/motion-skills",
       "description": "Direct original films with product-specific visual targets, inspected production tools, a seekable event timeline, regional motion measurements, and separate playback, sound and taste review.",
       "tags": [
@@ -17,7 +17,8 @@
         "educational-explainer",
         "tool-selection",
         "temporal-review",
-        "seekable-motion"
+        "seekable-motion",
+        "reflective-object-staging"
       ],
       "preview": "skills/motion-skills/assets/templates/reference.svg",
       "kind": "orchestrator",

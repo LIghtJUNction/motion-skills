@@ -25,6 +25,8 @@ Keep world state independent of the camera. Evaluate positions, selections, resu
 
 For a handoff, specify which object or relationship the viewer follows into the next shot. Inspect the state before, during and after the handoff. Maintain identity, orientation, scale meaning and chronology where continuity is intended. Use a clear cut when the underlying states have no continuous relationship.
 
+For a product view carried by shape and material, use [reflective object staging](reflective-object-staging.md). Plan the feature-revealing views, reflection sources and visibility before optical polish. Check the thinnest profile and the most occluded state; a long shot must continue revealing useful information.
+
 ## Select the production route from the material
 
 | Material or requirement | Useful route | Verification focus |
