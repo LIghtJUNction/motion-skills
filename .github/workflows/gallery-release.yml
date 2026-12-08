@@ -20,11 +20,13 @@ jobs:
         with:
           node-version: '22'
           cache: npm
-      - name: Install renderer and fonts
+      - name: Reject archived negative examples
+        run: node tools/gallery-disposition.mjs studio/gallery/manifest.json
+      - name: Install renderer
         run: |
           npm ci --no-audit --no-fund
           sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-dejavu-core fonts-noto-cjk
+          sudo apt-get install -y ffmpeg
       - name: Render the exhibition
         run: node tools/render-gallery.mjs
       - name: Decode and inspect every GIF

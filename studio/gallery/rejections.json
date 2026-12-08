@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "rejections": [
+    {
+      "id": "original-gallery-2026-12-08",
+      "classification": "negative-example",
+      "status": "rejected",
+      "publication_eligible": false,
+      "owner_feedback": {
+        "quote": "红线以下的都太丑了，要重新做，加入反面教材（太丑）",
+        "scope": "The MOTION SKILLS title panel and every following short GIF in the pictured README.",
+        "specific_reasons_supplied": false,
+        "boundary_evidence": {
+          "uploaded_name": "1000043991.jpg",
+          "sha256": "e83049fc4814220e206aebf7df8faa2437075087efe604f0bb5a9ac1ded5308c",
+          "interpretation": "The arrowhead lands on the large two-line MOTION SKILLS title card. Earlier math, language and cyan ribbon film previews are outside this boundary."
+        }
+      },
+      "archive": {
+        "release": "gallery-2026-12-08",
+        "source_commit": "3fc9f3ca941e752af95b9289ac26f6876d797971",
+        "url": "https://github.com/LIghtJUNction/motion-skills/releases/tag/gallery-2026-12-08",
+        "artifacts": [
+          {
+            "name": "motion-skills.gif",
+            "size": 4628835,
+            "sha256": "690e68d41b3b94723cc8c1a33c761a19d81aee4522a3173052b56ee9553c94f7",
+            "width": 1200,
+            "height": 720,
+            "frames": 120,
+            "duration": 6
+          },
+          {
+            "name": "install.gif",
+            "size": 64023,
+            "sha256": "7072fbae9984006f952da86a1eeef1b2403c996ddb40de2134fcc233ea21af31",
+            "width": 1200,
+            "height": 720,
+            "frames": 120,
+            "duration": 6
+          },
+          {
+            "name": "point-cloud.gif",
+            "size": 4868299,
+            "sha256": "7a8bf6bee0cc7d17af6339a5bec686296f715e844c1319543b4ac799f194a74e",
+            "width": 1200,
+            "height": 720,
+            "frames": 120,
+            "duration": 6
+          },
+          {
+            "name": "spatial-layers.gif",
+            "size": 2420898,
+            "sha256": "d2a05042a594b07e9f13fdd16ad0474d75ccd0fdca4f97b8f7cc7d5eb1752b80",
+            "width": 1200,
+            "height": 720,
+            "frames": 120,
+            "duration": 6
+          },
+          {
+            "name": "kinetic-type.gif",
+            "size": 166385,
+            "sha256": "1db6b3ba66a7a1fd6545caec5e5f98ec158828f729ba9d49bb75e6bc7d45aa81",
+            "width": 1200,
+            "height": 720,
+            "frames": 120,
+            "duration": 6
+          },
+          {
+            "name": "flow-field.gif",
+            "size": 2257218,
+            "sha256": "0aa0e12ceef475cca8b0b5e3fd694f54bf1d7e3ab75b93837f4b07397dd92911",
+            "width": 1200,
+            "height": 720,
+            "frames": 120,
+            "duration": 6
+          },
+          {
+            "name": "semantic-atlas.gif",
+            "size": 3056062,
+            "sha256": "9f31e2c94e2164062871542834086d8ffdb2a4ffe924132de80357e0b93be46d",
+            "width": 1200,
+            "height": 720,
+            "frames": 120,
+            "duration": 6
+          },
+          {
+            "name": "color-montage.gif",
+            "size": 2518235,
+            "sha256": "62ea793896c1aed3fa47159d224ed4c5b4f1efcdcf105fe5890216d94b2bd3d8",
+            "width": 1200,
+            "height": 720,
+            "frames": 120,
+            "duration": 6
+          },
+          {
+            "name": "mask-reveal.gif",
+            "size": 1118741,
+            "sha256": "9feff36bc494f12225499cf405d47a540f4dfd6787b37638013a6296589c250c",
+            "width": 1200,
+            "height": 720,
+            "frames": 120,
+            "duration": 6
+          },
+          {
+            "name": "interaction.gif",
+            "size": 238941,
+            "sha256": "e353ad339ca6c731d9c2248acc8bc4ad5c3df67ef9b13b5e061a9ee6a07b8ffc",
+            "width": 1200,
+            "height": 720,
+            "frames": 120,
+            "duration": 6
+          },
+          {
+            "name": "causal-trace.gif",
+            "size": 903883,
+            "sha256": "aedce5bd0b8814bfea6cc304acee7f39caf2ec397a7db74772211bc15f88b176",
+            "width": 1200,
+            "height": 720,
+            "frames": 120,
+            "duration": 6
+          },
+          {
+            "name": "director.gif",
+            "size": 461446,
+            "sha256": "f2f7a9ca385bee11f67a7d46d70fd1b453567c5638329953dc00274dd8e6a996",
+            "width": 1200,
+            "height": 720,
+            "frames": 120,
+            "duration": 6
+          },
+          {
+            "name": "open-studio.gif",
+            "size": 505428,
+            "sha256": "37acaa3d36183a138f804e81a11f98a8d43816a929e4d2df7cfd6d04c5d866db",
+            "width": 1200,
+            "height": 720,
+            "frames": 120,
+            "duration": 6
+          }
+        ]
+      },
+      "analysis_attribution": "Assistant review of downloaded, hash-verified encoded frames; specific explanations are not attributed to the owner.",
+      "review_scope": {
+        "encoded_frames_seconds": [
+          0,
+          1.5,
+          3,
+          4.5
+        ],
+        "display_width_pixels": 360,
+        "playback": "No new complete playback of the rejected originals is claimed.",
+        "audio": "Silent GIFs; not applicable."
+      },
+      "findings": [
+        {
+          "panel": "motion-skills",
+          "observation": "标题占据主体，背景轮廓仅作装饰，四个采样时刻的主要信息基本相同。"
+        },
+        {
+          "panel": "install",
+          "observation": "安装命令和说明组成静态说明页，运动主要是底部小标记，画面没有独立的视觉事件。"
+        },
+        {
+          "panel": "point-cloud",
+          "observation": "点云位于标题与页脚之间，手机尺寸下偏小、偏暗，轮廓和体积不够鲜明。"
+        },
+        {
+          "panel": "spatial-layers",
+          "observation": "蓝色界面板与标题、页脚争夺画幅；展开动作可读，但构图仍接近功能介绍卡片。"
+        },
+        {
+          "panel": "kinetic-type",
+          "observation": "主要变化是大写词语替换和装饰条摆动，字形本身没有形成值得观看的构造过程。"
+        },
+        {
+          "panel": "flow-field",
+          "observation": "细线集中在上半部，标题与说明固定占用下方；小尺寸下线条方向和层次辨识偏弱。"
+        },
+        {
+          "panel": "semantic-atlas",
+          "observation": "节点、连线和标签组成说明图，中心主体较小，层次与空间变化不足以支撑展示位。"
+        },
+        {
+          "panel": "color-montage",
+          "observation": "条纹、圆形与多种颜色同时争夺注意，多个窗口的共同形态关系不够明确。"
+        },
+        {
+          "panel": "mask-reveal",
+          "observation": "标题和页脚包围简单的交叉圆头条，图底反转机制存在，但主体缺少更明确的轮廓设计。"
+        },
+        {
+          "panel": "interaction",
+          "observation": "功能卡片、按钮、文字和节点构成小型界面示意，动作反馈被解释性元素分散。"
+        },
+        {
+          "panel": "causal-trace",
+          "observation": "坐标网格、公式和标题主导画面，视觉表现停留在函数示意图。"
+        },
+        {
+          "panel": "director",
+          "observation": "流程框、标签和旋转花形重复说明页结构，组合过程缺少可见的形态结果。"
+        },
+        {
+          "panel": "open-studio",
+          "observation": "大段宣传文字占据画幅，小花形旋转没有发展出足以支撑贡献入口的视觉事件。"
+        }
+      ],
+      "disposition": {
+        "promotion": "Remove all thirteen original assets from README recommendations.",
+        "archive": "Retain immutable original Release files as explicitly labeled negative examples.",
+        "scope": "This rejects the displayed executions, not the linked reusable techniques.",
+        "replacement": "Review newly rendered compositions and complete loops separately; removing copy alone does not establish quality."
+      }
+    }
+  ]
+}

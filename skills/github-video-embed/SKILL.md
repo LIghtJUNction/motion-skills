@@ -32,6 +32,8 @@ Create or reuse the authorized Release. Upload using its fixed tag; the helper r
 
 A draft Release is useful for staging, but publish it before placing its asset links in a public README. Verify every required asset before replacing the current gallery. Do not create an issue to host GIFs.
 
+When the user rejects a displayed range, map the marked starting image to the actual gallery order and enumerate the affected fixed assets. Preserve the feedback and any authorized negative examples separately from the new exhibition. Exclude their tags and hashes from promotional generation, including copies renamed under a new tag. This exclusion records a known rejection; it does not automatically approve the replacement. Inspect the rebuilt composition and complete loop at mobile width before updating its promotional placement.
+
 ## Embed at full width
 
 Use this structure for each panel, with a meaningful `alt` description:

@@ -2,9 +2,11 @@
 import { access, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { assertGalleryEligible } from './gallery-disposition.mjs';
 
 const root=resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const manifest=JSON.parse(await readFile(join(root,'studio/gallery/manifest.json'),'utf8'));
+assertGalleryEligible({release:manifest.release});
 const escape=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const base='https://github.com/'+manifest.repository+'/releases/download/'+manifest.release+'/';
 const args=process.argv.slice(2), pathArg=args.indexOf('--assets');
@@ -63,6 +65,7 @@ if(featured.length) {
 }
 if(pathArg<0 || !args[pathArg+1]) throw new Error('Pass --assets /path/to/published-release.json from the GitHub Releases API.');
 const published=JSON.parse(await readFile(resolve(args[pathArg+1]),'utf8'));
+assertGalleryEligible({release:published.tag_name,assets:published.assets});
 if(published.draft || published.tag_name!==manifest.release) throw new Error('A published Release matching the manifest is required.');
 const assets=new Map((published.assets||[]).map(asset=>[asset.name,asset]));
 for(const panel of manifest.panels) {

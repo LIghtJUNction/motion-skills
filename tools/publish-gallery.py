@@ -41,6 +41,7 @@ def main():
     config = json.loads((ROOT / "studio/gallery/manifest.json").read_text())
     folder = (ROOT / args.assets).resolve()
     report = json.loads((folder / "manifest.json").read_text())
+    subprocess.run(["node", str(ROOT / "tools/gallery-disposition.mjs"), str(folder / "manifest.json")], check=True)
     repo, tag = config["repository"], config["release"]
     head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     if report["source"] != head:
@@ -66,7 +67,7 @@ def main():
         if existing_commit is not None and existing_commit != report["source"]:
             raise ValueError("The existing release tag points to different source; choose a new tag.")
         gh("release", "create", tag, "--repo", repo, "--target", report["source"], "--draft", "--latest=false",
-           "--title", "Motion Skills — The animated exhibition", "--notes-file", str(ROOT / "docs/gallery-release.md"))
+           "--title", config.get("title", "Motion Skills — The animated exhibition"), "--notes-file", str(ROOT / "docs/gallery-release.md"))
         release = delivery.release_info(repo, tag)
     existing_manifest = next((a for a in release["assets"] if a["name"] == "manifest.json"), None)
     prior = None

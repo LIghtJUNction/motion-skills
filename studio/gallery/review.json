@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "release": "gallery-2026-12-08-rebuilt",
+  "status": "local-candidate-reviewed",
+  "reviewers": [
+    "Assistant director",
+    "Independent cross-reviewers"
+  ],
+  "owner_approval": "Not asserted for this replacement. The user requested the remake and publication; the original rejection is recorded separately.",
+  "replaces": {
+    "release": "gallery-2026-12-08",
+    "record": "rejections.json",
+    "count": 13
+  },
+  "source_files": {
+    "entrance.mjs": "28f0903ddde3e6e3b9414fd6c81e1668905600d7f5d81126386616afaaa0ef76",
+    "graphic.mjs": "b040ed620c31ba43580ba9e7b27e18bb61ff60560f0f358b29782d4c32722898",
+    "sculptures.mjs": "2e0ebf781ffccffe9005a93a87318319c2fbdc0ca7234bdd08ab6839fa03ebd4"
+  },
+  "review_scope": {
+    "encoded_frames_seconds": [
+      0,
+      1.5,
+      3,
+      4.5
+    ],
+    "display_width_pixels": 360,
+    "critical_sequence": "Contact-chain frames at0.95,1.2,1.35,1.5,1.65,1.8,2.0,3.6,4.3seconds and the fully seated insert were inspected. The atlas camera transition from2.15to2.4seconds was inspected in consecutive encoded frames.",
+    "continuity": "Source frames at0and6seconds match for all scenes. Encoded cyclic frame differences are measured separately.",
+    "full_normal_speed_playback": "Not claimed by the selected-frame review.",
+    "audio": "Silent GIFs; not applicable."
+  },
+  "panels": [
+    {
+      "id": "motion-skills",
+      "decision": "keep",
+      "reason": "The slit opens into a readable cobalt interior; the ivory shell and warm rear cut retain one architectural relationship.",
+      "candidate_asset": {
+        "name": "motion-skills.gif",
+        "size": 923034,
+        "sha256": "f174a594347ba234183e8b9a3908e2547726ddbf447f32a7eceb7c5195e53e50",
+        "width": 1200,
+        "height": 720,
+        "frames": 120,
+        "duration": 6
+      }
+    },
+    {
+      "id": "install",
+      "decision": "keep",
+      "reason": "The keyed part aligns before descent, and the aperture clips its lower faces so the seated result reads flush.",
+      "candidate_asset": {
+        "name": "install.gif",
+        "size": 237485,
+        "sha256": "0352f3c9afbf0313026d85812bd1159c4bc9e54de092318f35b4502bea325988",
+        "width": 1200,
+        "height": 720,
+        "frames": 120,
+        "duration": 6
+      }
+    },
+    {
+      "id": "point-cloud",
+      "decision": "keep",
+      "reason": "The reconstruction front changes sampling density while fixed points and a vermilion seam preserve the folded surface.",
+      "candidate_asset": {
+        "name": "point-cloud.gif",
+        "size": 887025,
+        "sha256": "ca51b702f7ebee4aabcdda9ce305cce756d76a8725a494570d03e0a959741081",
+        "width": 1200,
+        "height": 720,
+        "frames": 120,
+        "duration": 6
+      }
+    },
+    {
+      "id": "spatial-layers",
+      "decision": "keep",
+      "reason": "Layer spacing reveals a shared opening and aligned edge marks; solid side walls avoid raster seams.",
+      "candidate_asset": {
+        "name": "spatial-layers.gif",
+        "size": 2285869,
+        "sha256": "1918f145df9620647bea872e0121d67bdaf53a550d05cab7bce304decae4206f",
+        "width": 1200,
+        "height": 720,
+        "frames": 120,
+        "duration": 6
+      }
+    },
+    {
+      "id": "kinetic-type",
+      "decision": "keep",
+      "reason": "Aligned laminae reveal the construction of one large glyph while preserving its counter and diagonal leg.",
+      "candidate_asset": {
+        "name": "kinetic-type.gif",
+        "size": 3893286,
+        "sha256": "1b3880d24e1a07d9019c381552a5bfacdc9d77593dcf1784649d6c65160e173f",
+        "width": 1200,
+        "height": 720,
+        "frames": 120,
+        "duration": 6
+      }
+    },
+    {
+      "id": "flow-field",
+      "decision": "keep",
+      "reason": "A small set of legible paths and tracer heads makes the obstacle response visible at mobile width.",
+      "candidate_asset": {
+        "name": "flow-field.gif",
+        "size": 935090,
+        "sha256": "78328251279fd15bd3f7514471514376110bd2c89d0ca446224c69e41073429a",
+        "width": 1200,
+        "height": 720,
+        "frames": 120,
+        "duration": 6
+      }
+    },
+    {
+      "id": "semantic-atlas",
+      "decision": "keep",
+      "reason": "The camera visits distinct landmarks in a stable territory and holds each visit before moving; faces and river bounds stay registered.",
+      "candidate_asset": {
+        "name": "semantic-atlas.gif",
+        "size": 4172206,
+        "sha256": "4f6c11091a7bec6062fe2d31694919bf2d4a68f6e94e502b3dc59460961c76c6",
+        "width": 1200,
+        "height": 720,
+        "frames": 120,
+        "duration": 6
+      }
+    },
+    {
+      "id": "color-montage",
+      "decision": "keep",
+      "reason": "Whole, macro and end-on views share one ribbon and its edge stripes, giving the three frames an observable relationship.",
+      "candidate_asset": {
+        "name": "color-montage.gif",
+        "size": 5183580,
+        "sha256": "b2ae8d40000f6d4e76a7b70ea7e21488009d71c478154e77ff3fb904db19fa7d",
+        "width": 1200,
+        "height": 720,
+        "frames": 120,
+        "duration": 6
+      }
+    },
+    {
+      "id": "mask-reveal",
+      "decision": "keep",
+      "reason": "A stable, broad optical silhouette persists while the field alone changes figure-ground assignment.",
+      "candidate_asset": {
+        "name": "mask-reveal.gif",
+        "size": 663873,
+        "sha256": "f9236f7a31da8a2f438a07a4cf1d31396110ba4bf72dddd15f3db6a175594c3b",
+        "width": 1200,
+        "height": 720,
+        "frames": 120,
+        "duration": 6
+      }
+    },
+    {
+      "id": "interaction",
+      "decision": "keep",
+      "reason": "Cursor, rim handle and blade opening share one input value, producing an observable action and response.",
+      "candidate_asset": {
+        "name": "interaction.gif",
+        "size": 563386,
+        "sha256": "2cadfea1f4914b4e8fae1823ff5f5f80bc28943ad7f5656e4d9d4a09cd0cfc3f",
+        "width": 1200,
+        "height": 720,
+        "frames": 120,
+        "duration": 6
+      }
+    },
+    {
+      "id": "causal-trace",
+      "decision": "keep",
+      "reason": "The ball contact precedes a constrained chain of thick elements; actual drawn polygons remain separated throughout the sampled cycle.",
+      "candidate_asset": {
+        "name": "causal-trace.gif",
+        "size": 1120794,
+        "sha256": "4d47bbccfca125e080f8c12627d47700ea37fa0fe64de80e6fe46fe67e33860f",
+        "width": 1200,
+        "height": 720,
+        "frames": 120,
+        "duration": 6
+      }
+    },
+    {
+      "id": "director",
+      "decision": "keep",
+      "reason": "Three curved material paths change position and curvature to resolve into one continuous silhouette.",
+      "candidate_asset": {
+        "name": "director.gif",
+        "size": 1289924,
+        "sha256": "ae71839da62ec75b80d310b94f68ed1d971b19a602f33d985f11f5be95db8064",
+        "width": 1200,
+        "height": 720,
+        "frames": 120,
+        "duration": 6
+      }
+    },
+    {
+      "id": "open-studio",
+      "decision": "keep",
+      "reason": "A continuous spiral cut becomes a dimensional strip, retaining connections and corresponding ground shadows.",
+      "candidate_asset": {
+        "name": "open-studio.gif",
+        "size": 3537286,
+        "sha256": "232fd35057a16244b3971a632616f6288b7f78b6e3b6d8300d8a745eb385a5ef",
+        "width": 1200,
+        "height": 720,
+        "frames": 120,
+        "duration": 6
+      }
+    }
+  ],
+  "publication": {
+    "verified": false
+  },
+  "technical_metrics": {
+    "total_bytes": 25692838,
+    "contact_chain": {
+      "frames_checked": 120,
+      "polygon_pairs_checked": 5400,
+      "intersections": 0
+    },
+    "encoded_loop_metrics": [
+      {
+        "name": "causal-trace.gif",
+        "loop_step_mae": 0.0,
+        "max_internal_step_mae": 5.543,
+        "maximum_mean_luminance_step": 0.016
+      },
+      {
+        "name": "color-montage.gif",
+        "loop_step_mae": 1.812,
+        "max_internal_step_mae": 1.804,
+        "maximum_mean_luminance_step": 0.185
+      },
+      {
+        "name": "director.gif",
+        "loop_step_mae": 0.0,
+        "max_internal_step_mae": 3.023,
+        "maximum_mean_luminance_step": 0.084
+      },
+      {
+        "name": "flow-field.gif",
+        "loop_step_mae": 0.227,
+        "max_internal_step_mae": 0.292,
+        "maximum_mean_luminance_step": 0.022
+      },
+      {
+        "name": "install.gif",
+        "loop_step_mae": 0.0,
+        "max_internal_step_mae": 2.242,
+        "maximum_mean_luminance_step": 1.034
+      },
+      {
+        "name": "interaction.gif",
+        "loop_step_mae": 0.0,
+        "max_internal_step_mae": 0.653,
+        "maximum_mean_luminance_step": 0.172
+      },
+      {
+        "name": "kinetic-type.gif",
+        "loop_step_mae": 0.0,
+        "max_internal_step_mae": 3.14,
+        "maximum_mean_luminance_step": 0.413
+      },
+      {
+        "name": "mask-reveal.gif",
+        "loop_step_mae": 0.0,
+        "max_internal_step_mae": 4.074,
+        "maximum_mean_luminance_step": 0.773
+      },
+      {
+        "name": "motion-skills.gif",
+        "loop_step_mae": 0.0,
+        "max_internal_step_mae": 1.23,
+        "maximum_mean_luminance_step": 1.002
+      },
+      {
+        "name": "open-studio.gif",
+        "loop_step_mae": 0.0,
+        "max_internal_step_mae": 3.097,
+        "maximum_mean_luminance_step": 0.691
+      },
+      {
+        "name": "point-cloud.gif",
+        "loop_step_mae": 0.0,
+        "max_internal_step_mae": 0.868,
+        "maximum_mean_luminance_step": 0.866
+      },
+      {
+        "name": "semantic-atlas.gif",
+        "loop_step_mae": 0.0,
+        "max_internal_step_mae": 37.471,
+        "maximum_mean_luminance_step": 9.604
+      },
+      {
+        "name": "spatial-layers.gif",
+        "loop_step_mae": 0.103,
+        "max_internal_step_mae": 2.523,
+        "maximum_mean_luminance_step": 0.479
+      }
+    ]
+  }
+}

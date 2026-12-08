@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.5.2",
+      "version": "0.5.3",
       "path": "skills/motion-skills",
       "description": "Direct original product films with offline visual, voiceover and music methods, shared event timing, representation continuity, material response and editable soundtrack production.",
       "tags": [
@@ -1126,7 +1126,7 @@
     {
       "id": "github-video-embed",
       "name": "GitHub GIF Gallery",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "path": "skills/github-video-embed",
       "description": "Publish authorized GIFs to a fixed GitHub Release, embed full-width linked README images, and verify delivery without tracking rendered media in Git.",
       "tags": [

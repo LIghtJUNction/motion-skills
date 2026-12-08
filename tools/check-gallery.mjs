@@ -3,11 +3,14 @@ import { readFile, access } from 'node:fs/promises';
 import { dirname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { assertGalleryEligible } from './gallery-disposition.mjs';
 
 const root=resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const m=JSON.parse(await readFile(join(root,'studio/gallery/manifest.json'),'utf8'));
 const args=process.argv.slice(2), errors=[];
 const check=(ok,msg)=>{if(!ok)errors.push(msg);};
+try { assertGalleryEligible({release:m.release}); } catch(error) { errors.push(error.message); }
 const expected='https://github.com/'+m.repository+'/releases/download/'+m.release+'/';
 const heroBudget=20*1024*1024;
 const localize=(href,file)=> {
@@ -110,6 +113,7 @@ if(ai>=0) {
     const file=join(dir,p.id+'.gif');
     try {
       const bytes=await readFile(file);total+=bytes.length;
+      assertGalleryEligible({release:m.release,assets:[{name:p.id+'.gif',sha256:createHash('sha256').update(bytes).digest('hex')}]});
       const inspected=JSON.parse(execFileSync('python3',[join(root,'skills/github-video-embed/scripts/video-embed.py'),'inspect',file,'--max-bytes',String(m.max_asset_bytes)],{encoding:'utf8'}));
       check(inspected.width===m.width&&inspected.height===m.height,p.id+': incorrect dimensions.');
       check(inspected.frames>1&&inspected.infinite_loop,p.id+': must be a looping animation.');

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "LIghtJUNction/motion-skills",
-  "release": "gallery-2026-12-08-quiet",
+  "release": "gallery-2026-12-08-rebuilt",
   "width": 1200,
   "height": 720,
   "duration": 6,
@@ -14,22 +14,22 @@
       "module": "entrance.mjs",
       "export": "entrance",
       "href": "docs/guide.md",
-      "alt": "Sliding pale planes reveal a deep opening and copper layers. Explore the Motion Skills collection. 打开动效技能指南。",
-      "colors": 64
+      "alt": "An ivory architectural shell opens a deep cobalt aperture, revealing a warm cut surface. Explore the Motion Skills collection. 打开动效技能指南。",
+      "colors": 160
     },
     {
       "id": "install",
       "module": "entrance.mjs",
       "export": "install",
       "href": "docs/guide.md#install-the-director",
-      "alt": "A copper module seats precisely in a pale slab. Open copyable installation commands. 查看可复制的安装命令。"
+      "alt": "A keyed blue insert travels into a matching recessed opening and seats precisely. Open copyable installation commands. 查看可复制的安装命令。"
     },
     {
       "id": "point-cloud",
       "module": "sculptures.mjs",
       "export": "pointCloud",
       "href": "skills/cinematic-point-cloud/SKILL.md",
-      "alt": "A copper and ivory point sculpture tilts to reveal its volume. Explore the point-cloud skill. 查看点云雕塑技能。",
+      "alt": "A reconstruction front turns a coarse sampled sail into a dense folded surface while a vermilion seam remains fixed. Explore point-cloud sculpture. 查看点云曲面重建技能。",
       "colors": 64
     },
     {
@@ -37,21 +37,22 @@
       "module": "sculptures.mjs",
       "export": "spatial",
       "href": "skills/spatial-interface-motion/SKILL.md",
-      "alt": "Four perforated plates separate and return along one fixed perspective. Explore spatial layers. 查看空间分层技能。"
+      "alt": "Sculpted layers separate around one aligned opening, with small registered edge marks. Explore spatial layers. 查看空间分层技能。"
     },
     {
       "id": "kinetic-type",
       "module": "graphic.mjs",
       "export": "typography",
       "href": "skills/soft-type-reveals/SKILL.md",
-      "alt": "A single constructed glyph appears through shifting geometric slices. Explore typographic reveals. 查看字体显影技能。"
+      "alt": "A constructed R separates into aligned ivory and graphite laminae, exposing one warm inner layer. Explore typographic reveals. 查看字形构造与显影技能。",
+      "colors": 128
     },
     {
       "id": "flow-field",
       "module": "sculptures.mjs",
       "export": "flow",
       "href": "skills/field-flow-overlay/SKILL.md",
-      "alt": "Sparse tracers follow fixed streamlines around an obstacle. Explore flow-field motion. 查看流场动效技能。",
+      "alt": "Broad paths and cobalt tracers bend around a solid obstacle in one stable flow field. Explore flow motion. 查看流场动效技能。",
       "colors": 96
     },
     {
@@ -59,49 +60,52 @@
       "module": "sculptures.mjs",
       "export": "atlas",
       "href": "skills/semantic-atlas-camera/SKILL.md",
-      "alt": "A guided camera moves over an architectural map with stable landmarks. Explore the semantic atlas. 查看地图镜头技能。"
+      "alt": "A camera visits stable landmarks across one relief territory, from the whole island to its structures and bridge. Explore the semantic atlas. 查看地图镜头技能。"
     },
     {
       "id": "color-montage",
       "module": "graphic.mjs",
       "export": "montage",
       "href": "skills/palette-led-montage/SKILL.md",
-      "alt": "One folded form connects whole, pattern and detail views through a shared palette. Explore montage. 查看色彩蒙太奇技能。"
+      "alt": "Whole, surface-detail and end-on views track the same twisted lacquer ribbon. Explore palette-led montage. 查看多视角蒙太奇技能。",
+      "colors": 60
     },
     {
       "id": "mask-reveal",
       "module": "graphic.mjs",
       "export": "masks",
       "href": "skills/figure-ground-inversion/SKILL.md",
-      "alt": "One continuous folded band reverses light and dark across a moving boundary. Explore figure-ground inversion. 查看图底反转技能。"
+      "alt": "Broad optical contours retain their silhouette as a moving field reverses positive and negative space. Explore figure-ground inversion. 查看图底反转技能。",
+      "colors": 16
     },
     {
       "id": "interaction",
       "module": "graphic.mjs",
       "export": "interaction",
       "href": "skills/cursor-led-ui-demo/SKILL.md",
-      "alt": "A cursor drags a slider to open and close a folded structure. Explore cursor-led interaction. 查看交互动效技能。"
+      "alt": "An illustrative cursor drags an iris handle and the coupled blades open a luminous aperture. Explore cursor-led interaction. 查看交互动效技能。",
+      "colors": 160
     },
     {
       "id": "causal-trace",
       "module": "entrance.mjs",
       "export": "causality",
       "href": "skills/causal-scan-trace/SKILL.md",
-      "alt": "A copper sphere touches a pale strip and a deformation travels outward. Explore causal motion. 查看因果动效技能。"
+      "alt": "A sphere touches the first hinged element and a contact response travels through the line. Explore causal motion. 查看因果动效技能。"
     },
     {
       "id": "director",
       "module": "entrance.mjs",
       "export": "director",
       "href": "skills/motion-skills/SKILL.md",
-      "alt": "Three material bands slide into an interlocking form. Explore the Motion Skills director. 查看主技能与创作流程。"
+      "alt": "Three distinct curved paths join into one continuous form. Explore the Motion Skills director. 查看主技能与创作流程。"
     },
     {
       "id": "open-studio",
       "module": "entrance.mjs",
       "export": "studio",
       "href": "CONTRIBUTING.md",
-      "alt": "Three cuts rise from a flat sheet into an architectural sculpture. Open the contribution guide. 查看贡献指南。"
+      "alt": "A continuous spiral cut lifts from a flat sheet into a dimensional ribbon. Open the contribution guide. 查看贡献指南。"
     }
   ],
   "hero": {
@@ -129,5 +133,6 @@
       "href": "docs/language-film.md",
       "alt": "Beyond the Period — one comma travels through language, typography and logic in 77 segments and 16 constructions. The silent 16-second preview links to the full 52-second film with original sound. 句点之外：点击观看完整影片。"
     }
-  ]
+  ],
+  "title": "Motion Skills — Rebuilt visual studies"
 }

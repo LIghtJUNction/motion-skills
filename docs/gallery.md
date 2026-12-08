@@ -1,6 +1,6 @@
 # Making the animated exhibition
 
-The README is a curated sequence of full-width, linked GIFs. Each panel communicates one idea through the corresponding motion mechanism. Its title, short explanation and navigation invitation are part of the rendered image. The HTML surrounding the image carries one real link.
+The README is a curated sequence of full-width, linked GIFs. Each panel communicates one idea through the corresponding motion mechanism. The artwork carries a visible action; explanations and navigation context live in alternative text and linked documents. The HTML surrounding each image carries one real link.
 
 ## Sources and composition
 
@@ -8,17 +8,17 @@ The README is a curated sequence of full-width, linked GIFs. Each panel communic
 
 | Source | Scenes |
 | --- | --- |
-| [entrance.mjs](../studio/gallery/entrance.mjs) | Entrance, install command, causal trace, director and contribution |
+| [entrance.mjs](../studio/gallery/entrance.mjs) | Entrance, assembly, causal response, composition and contribution |
 | [sculptures.mjs](../studio/gallery/sculptures.mjs) | Point-cloud sculpture, spatial layers, flow field and semantic map |
 | [graphic.mjs](../studio/gallery/graphic.mjs) | Typography, palette montage, masks and illustrative interaction |
 
-All scenes use a 1200 × 720 coordinate system and a six-second cycle calculated directly from time. The typography has readable holds. A scene must work at its first frame and at a narrow display size. The interface is labeled illustrative; the causal trace states its mathematical model. These studies describe motion methods, not measured product performance.
+All scenes use a 1200 × 720 coordinate system and a six-second cycle calculated directly from time. A scene must work at its first frame and at a narrow display size. The typography is a constructed glyph, and the interaction is an illustrative mechanism. These studies demonstrate authored motion methods, not measured product performance.
 
 Each technique supplies a different relationship or movement. Do not convert the collection into identical compositions with different colors. Design additional panels from the current skill's mechanism and the exhibition's reading rhythm.
 
 ## Render
 
-Requirements: Node.js 20+, the pinned Canvas dependency, FFmpeg, DejaVu Sans Mono, and Noto Sans CJK regular/bold. On Debian or Ubuntu, the font packages are `fonts-dejavu-core` and `fonts-noto-cjk`. Font files remain outside Git.
+Requirements: Node.js 20+, the pinned Canvas dependency and FFmpeg. These scenes draw geometry directly and have no system-font dependency.
 
 ```bash
 npm ci
@@ -27,11 +27,11 @@ node tools/render-gallery.mjs
 node tools/check-gallery.mjs --assets dist/gallery
 ```
 
-`--only point-cloud,spatial-layers` renders selected panels. `--width` and `--fps` can produce a separate preview; publication uses the manifest defaults. `--output` chooses an ignored output directory. `GALLERY_FONT`, `GALLERY_BOLD_FONT`, `GALLERY_MONO_FONT` and `FFMPEG_PATH` explicitly select installed tools or fonts.
+`--only point-cloud,spatial-layers` renders selected panels. `--width` and `--fps` can produce a separate preview; publication uses the manifest defaults. `--output` chooses an ignored output directory. `FFMPEG_PATH` explicitly selects the encoder.
 
 The renderer streams raw frames to a temporary lossless video, builds a shared palette and encodes the GIF without dither noise. Temporary videos and palettes are removed after each panel. Stills and four-time contact sheets are generated for inspection. `manifest.json` records the final sizes and hashes.
 
-Dense moving edges are expensive in GIF. First reduce unnecessary edge movement and palette complexity, then reassess frame rate and scene length. Preserve readable type and the motion's meaning. Review the full-size and narrow versions; an automated pass checks decoding and structure, while visual judgment checks pacing and communication.
+Dense moving edges are expensive in GIF. First reduce unnecessary edge movement and palette complexity, then reassess frame rate and scene length. Preserve the focal silhouette and the motion's meaning. Review the full-size and narrow versions; an automated pass checks decoding and structure, while visual judgment checks pacing and communication.
 
 ## Publish and generate the README
 
@@ -58,6 +58,14 @@ The [English guide](guide.md) and [Chinese guide](guide.zh-CN.md) preserve copya
 
 ## Review and delivery
 
+[The current review record](../studio/gallery/review.json) lists each included panel, its visual purpose, the inspected frame scope and the candidate artifact hashes. Publication verification is recorded separately against the final public assets.
+
 Inspect the actual encoded animations, representative frame sequences and the public GitHub README. Verify each destination, image MIME type, frame count, dimensions, duration, loop and byte budget. Confirm that no generated media is staged in Git. Report which checks were performed rather than equating a successful HTTP request with visual playback.
 
 Use the [GitHub GIF Gallery skill](../skills/github-video-embed/SKILL.md) for this workflow on another repository. The existing invocation name is retained; its output is now full-width GIF publication.
+
+## Rejected editions
+
+The original thirteen panels are [negative examples](gallery-negative-examples.zh-CN.md), bound to immutable asset hashes in [the rejection record](../studio/gallery/rejections.json). The recorded range begins at the original large MOTION SKILLS title card and includes every following short gallery GIF. Earlier featured films are outside that range.
+
+`tools/gallery-disposition.mjs` excludes the rejected tag and identical asset hashes from publication and README generation. A renamed copy remains rejected. Passing this check establishes only that a known rejected file is absent; it does not certify a new work's visual quality. Review the new frames, complete motion and viewing scale separately.

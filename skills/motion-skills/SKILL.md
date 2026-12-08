@@ -60,7 +60,7 @@ Use [references/art-direction.md](references/art-direction.md) to define the vis
 
 Use [references/taste-curation.md](references/taste-curation.md) to calibrate judgments against the brief and available user feedback, compare uncertain choices on rendered evidence, and remove weak shots. Record keep, rework or delete decisions; every included shot needs a reviewed reason for inclusion. Separate encoded-frame review, complete playback and heard sound review, and keep unperformed scopes pending.
 
-When the user explicitly rejects a delivered film, bind that feedback to the artifact, remove its recommended promotional placement and label any retained archive as a negative example. Keep the user's words separate from your explanation. Technical success never reverses that judgment; a new candidate needs new rendered evidence and review. Preserve reusable mechanisms only with their own applicable acceptance criteria.
+When the user explicitly rejects a delivered film or a marked gallery range, identify the exact scope, bind that feedback to every affected artifact, remove its recommended promotional placement and label any retained archive as a negative example. Keep the user's words separate from your explanation. Technical success never reverses that judgment; a new candidate needs new rendered evidence and review. Preserve reusable mechanisms only with their own applicable acceptance criteria.
 
 ## Route by the viewer's question
 

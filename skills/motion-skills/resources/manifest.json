@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "85f36dc5b660a5426ce1bf44708c28e2f6b2444d846e45475e45475d62ebb0e7",
+  "catalogDigest": "d6b6030e7e10120678dac6b52fbc6d7e129ca0a894728a3021c7be89258b4109",
   "techniques": [
     {
       "id": "fable-promo",
@@ -1252,7 +1252,7 @@
     },
     {
       "id": "github-video-embed",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "entry": "techniques/github-video-embed/REFERENCE.md",
       "files": [
         {
@@ -1281,9 +1281,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "9436b37c0e3e340140e51516d10ab2497a5c2271b92e1dffd97a55dbe76a39a3",
+          "sha256": "d70edf97b7a34df781e684aeadcc63e445a8b3a985b98263c42a0a46bba35ac9",
           "source": "SKILL.md",
-          "sourceSha256": "4ac0d5d52a5b90fc36e10e5a11cc06e30ea10c1d0359a8e922120367931b0682"
+          "sourceSha256": "f382a55ad0639237103fe1e7fff2e263f93dbb1f2f80e7faaaf095d1a24eadd0"
         }
       ]
     },

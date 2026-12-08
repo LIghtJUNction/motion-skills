@@ -12,6 +12,8 @@ Write the change the audience should notice in one sentence. Give each proposed 
 
 Bind explicit owner feedback to the exact encoded artifact and preserve the original wording separately from reviewer explanations. Remove a rejected complete film from recommended and promotional placements; keep an authorized archive clearly labeled as a negative example when useful. Do not relabel the unchanged artifact as accepted because its rendering, geometry, encoding or delivery checks pass. A replacement needs new rendered evidence and a new review. Publication authorization and aesthetic judgment remain separate. Rejection of one film does not invalidate every tool, medium, palette or composition it uses.
 
+For a rejected gallery range, identify its inclusive starting image against the displayed order and enumerate every affected asset. Bind each file to its version and hash; do not silently extend the feedback to preceding works or the techniques behind it. Rebuild the composition as a whole. Deleting headlines, enlarging a small diagram or recoloring the same layout is not evidence that the visual problem is resolved. Review both each replacement and the sequence at the intended mobile width; repeated staging, weak contrast or decorative motion may survive a reduction in copy.
+
 ## Make decisions on pictures
 
 Render the uncertain action, its settled pose and the handoff to the next shot. Review the encoded result at its intended display size. Use these questions to locate a problem and choose a concrete response.
