@@ -28,7 +28,7 @@ Use distinct channels for trajectory, body deformation and expression. They shar
 
 A starting deformation amplitude of roughly 5–20% may keep an otherwise simple shape legible. Larger changes can suit a deliberately broad performance. Judge by identity, contact and meaning rather than a mandatory amplitude.
 
-For damped recovery, an authored offset such as `A * exp(-d * t) * sin(w * t)` uses amplitude `A` in the chosen deformation unit, damping `d` in inverse seconds and angular frequency `w` in radians per second. Begin it from a declared event time, and finish at a stable pose. Check the initial state and any final clamp for discontinuity. A physically integrated solver is optional.
+For damped recovery, read [time-sampled springs](closed-form-motion.md) and use the helper when a constant-target response fits the action. Supply the initial position and velocity, natural frequency in cycles per second, damping ratio and elapsed time from the shared event. Evaluate any frame independently; preserve position and velocity when changing targets. Measure both against the chosen settling tolerance before a final clamp. Resolve ground contact separately. Use a deterministic cached simulation when the interaction needs a more complex solver.
 
 ## Surface and features
 

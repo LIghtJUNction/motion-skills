@@ -5,9 +5,9 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.5.10",
+      "version": "0.6.0",
       "path": "skills/motion-skills",
-      "description": "Direct original visual promos or evidence-led explanations with inspected production tools, brief-specific text and voice choices, fast coherent handoffs, shared event timing, and separate technical and taste review.",
+      "description": "Direct original films with product-specific visual targets, inspected production tools, a seekable event timeline, regional motion measurements, and separate playback, sound and taste review.",
       "tags": [
         "orchestrator",
         "manual",
@@ -15,7 +15,9 @@
         "production-plan",
         "delivery-inspection",
         "educational-explainer",
-        "tool-selection"
+        "tool-selection",
+        "temporal-review",
+        "seekable-motion"
       ],
       "preview": "skills/motion-skills/assets/templates/reference.svg",
       "kind": "orchestrator",
@@ -162,7 +164,7 @@
     {
       "id": "synchronized-comparison",
       "name": "Synchronized Comparison",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "path": "skills/synchronized-comparison",
       "description": "Compare observed, simulated or explicitly modeled outcomes on one clock; connect parameter-driven panels, formulas and geometry while preserving common scales and continuing motion during focus.",
       "tags": [
@@ -728,14 +730,16 @@
     {
       "id": "elastic-character-performance",
       "name": "Elastic Character Performance",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "skills/elastic-character-performance",
-      "description": "Stage original elastic characters or personified objects with readable intent, squash and stretch, contact-aware motion and coherent translucent or soft material. Use for playful product behavior, onboarding and expressive cause-and-response scenes. Design the cast, action and rhythm from the product; avoid interchangeable mascots, rainbow lineups and copied comedy beats.",
+      "description": "Stage purposeful elastic performances with readable intent, coherent contact and material, and time-sampled springs that preserve initial momentum. Design the cast and behavior for the product.",
       "tags": [
         "character",
         "elasticity",
         "acting",
-        "contact"
+        "contact",
+        "spring",
+        "deterministic-motion"
       ],
       "preview": "skills/elastic-character-performance/assets/templates/reference.svg",
       "kind": "visual",

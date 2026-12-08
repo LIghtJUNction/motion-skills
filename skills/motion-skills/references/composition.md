@@ -80,7 +80,7 @@ Separate movement inside a surface from changes to its coverage. A reflection or
 
 Inspect the intended still regions as well as the animated ones. Compare maximum excursion, contact, mask edges and exposed background at delivery size. Use the selected material skill's attachment rules instead of reseeding texture to manufacture movement.
 
-Choose the exit explicitly. A held result must stop every intended motion channel, including texture and lighting; a continuous loop must join those channels at the actual boundary. Similar endpoint poses prove neither. A static reduced-motion version can preserve the entire relationship.
+Choose the exit explicitly. A held result must stop every intended motion channel, including texture and lighting; a continuous loop must join those channels at the actual boundary. Similar endpoint poses prove neither. A deliberate editorial-cut loop is a different valid choice; inspect its reset as a cut. Use [temporal review](temporal-review.md) for native-frame measurements, local regions and the half-open export interval. A static reduced-motion version can preserve the entire relationship.
 
 ## Attention, rhythm and sound
 

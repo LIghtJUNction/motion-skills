@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "8bf143d63a8dbb669b20be54642fed72bd19e182297e084e75f8c9b170168e52",
+  "catalogDigest": "ad1370b191d563d46c1972b5c362c578a0e31a19932e251dc9a3a68c9a14c758",
   "techniques": [
     {
       "id": "fable-promo",
@@ -255,7 +255,7 @@
     },
     {
       "id": "synchronized-comparison",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "entry": "techniques/synchronized-comparison/REFERENCE.md",
       "files": [
         {
@@ -308,9 +308,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "5f45f8c43385fd7ef7bd7a9f6afe3da0c5c3e8756ddcbdb4972f74ce84b1cb50",
+          "sha256": "a58f54f32f8ac6acec8083d3e9ed8bec4802a9e982ffb4bb940f4daaf9005352",
           "source": "SKILL.md",
-          "sourceSha256": "a886e257da56ec9a84eade203282529a0a32f9d2a30471674f844f577ce2dc01"
+          "sourceSha256": "30b40efb6c33c8348c4c37fe2fc3eb2c00f3e3b5779d437d98f73bfd21351acc"
         }
       ]
     },
@@ -921,7 +921,7 @@
     },
     {
       "id": "elastic-character-performance",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "entry": "techniques/elastic-character-performance/REFERENCE.md",
       "files": [
         {
@@ -931,16 +931,34 @@
           "sourceSha256": "119af63a0976064e27f8d0422380a7def368f8487e252cd7878e7447173d3af1"
         },
         {
+          "path": "references/closed-form-motion.md",
+          "sha256": "522e12f39544bfcb68526670ba63a6e4608b547b2f557304dac70c35e97bc3de",
+          "source": "references/closed-form-motion.md",
+          "sourceSha256": "522e12f39544bfcb68526670ba63a6e4608b547b2f557304dac70c35e97bc3de"
+        },
+        {
           "path": "references/production.md",
-          "sha256": "a249ffc3a79f5d7af6634b9450cfc77499c6ad8ef3ba90e4bfbeb17ef4434900",
+          "sha256": "d479f125315c5b74dd2f4e17c5db9e70abc685e316c34cfba8d07033051e6213",
           "source": "references/production.md",
-          "sourceSha256": "a249ffc3a79f5d7af6634b9450cfc77499c6ad8ef3ba90e4bfbeb17ef4434900"
+          "sourceSha256": "d479f125315c5b74dd2f4e17c5db9e70abc685e316c34cfba8d07033051e6213"
+        },
+        {
+          "path": "scripts/spring.mjs",
+          "sha256": "2e2ea2a998db3ec3f058ffe60c39f630a1e2e2b913c18765d9ad08e91272c8f5",
+          "source": "scripts/spring.mjs",
+          "sourceSha256": "2e2ea2a998db3ec3f058ffe60c39f630a1e2e2b913c18765d9ad08e91272c8f5"
+        },
+        {
+          "path": "scripts/spring.test.mjs",
+          "sha256": "e829ef11b88e46209823e34c8a930a434ded39bbf92d14b1fc5cdd514bbcc0b4",
+          "source": "scripts/spring.test.mjs",
+          "sourceSha256": "e829ef11b88e46209823e34c8a930a434ded39bbf92d14b1fc5cdd514bbcc0b4"
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "7937e2bad40aaf6a938c34f1d07df2fae9f20dc488401477841b44eef189d1f2",
+          "sha256": "d02473af1bfdfc1bed7ed6e32e81ad6c5320702a5b9d11256eaca1dc2e9d21a9",
           "source": "SKILL.md",
-          "sourceSha256": "99e3d192cd1c1061c46227e072197da99a99ac06cea06e9cd516cfe836f1db89"
+          "sourceSha256": "4c8d1da2477f484dddf553daa3be57d74a87cd92723da87a0353179488f6b105"
         }
       ]
     },

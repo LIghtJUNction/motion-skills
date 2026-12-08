@@ -66,6 +66,8 @@ Inspect the actual preview and final output. Confirm readable text, stable ident
 
 Run `node scripts/inspect-delivery.mjs --video /absolute/final.mp4 --plan /absolute/plan.json --out /absolute/inspection` from the installed master. Check `report.json` and the generated contact sheet. Review the first/last frames, every shot boundary, semantic event neighborhoods and fully readable text states. The inspector requires matching dimensions, frame rate, duration and audio policy, plus any declared codec and pixel format. Metadata-only `--probe-only` runs leave sampling unperformed.
 
+Use [temporal review](temporal-review.md) to examine movement between sampled stills. Run the director's `scripts/measure-motion.mjs` on an encoded preview when checking unexpected freezes or loop joins, including a region around the subject that should move. Reconcile low-change candidates with planned holds; whole-frame motion can come from a camera or background. Verify arbitrary scene seeks separately, and declare whether repetition uses continuous motion or an intentional cut.
+
 Read the actual on-screen copy at delivery size and watch the full encoded film at normal speed. Listen to the mix when sound exists. The inspector intentionally leaves visual, playback and sound-alignment decisions unreviewed; record the observed findings in project review notes. Rework failed scenes and refresh their rendered evidence. Do not turn a successful metadata check into a completed creative or playback review.
 
 ## Delivery boundary

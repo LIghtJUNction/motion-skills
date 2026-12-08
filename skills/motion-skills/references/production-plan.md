@@ -84,6 +84,8 @@ The sample list covers the first and last frames, each shot's boundaries and mid
 
 Use `--probe-only` for a metadata-only check. Treat its sampling stage as unperformed. A failed contract, missing tool, failed extraction or mismatched required output exits nonzero. Keep outputs in the product project or an ignored `dist/` directory, outside Git.
 
+For continuous-frame measurements, use [temporal review](temporal-review.md) and `scripts/measure-motion.mjs`. Its native-frame timing, region comparisons and low-change candidates complement this inspector's planned stills. Measurements leave playback, semantic motion, source seek determinism and sound quality unreviewed.
+
 ## Finish the review
 
 Record each completed review with its observed evidence in the project's review notes:

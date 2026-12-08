@@ -38,7 +38,8 @@
     "check:curation": "node tools/check-curation.mjs --plan studio/showreel/plan.json --review studio/showreel/curation.json --video dist/showreel/motion-skills-film.mp4",
     "check:soundtrack": "node --test skills/motion-soundtrack/scripts/render-score.test.mjs",
     "render:studies": "node tools/render-motion-studies.mjs",
-    "render:three": "python3 studio/three-film/score.py --output dist/three-film/score.wav --report dist/three-film/soundtrack-report.json && node tools/render-three-film.mjs --audio dist/three-film/score.wav --name motion-skills-three.mp4"
+    "render:three": "python3 studio/three-film/score.py --output dist/three-film/score.wav --report dist/three-film/soundtrack-report.json && node tools/render-three-film.mjs --audio dist/three-film/score.wav --name motion-skills-three.mp4",
+    "check:temporal": "node --test tools/motion-measurement.test.mjs skills/elastic-character-performance/scripts/spring.test.mjs"
   },
   "dependencies": {
     "@napi-rs/canvas": "0.1.100",

@@ -22,7 +22,7 @@ For volume-preserving stylization, balance compression on one axis with expansio
 
 Choose an opaque, translucent or glossy material from the story. Reflections, shadows and internal highlights should support volume and contact. Refraction can obscure facial features; preserve readability and inspect overlapping bodies before adding more transparency.
 
-Read [acting, deformation and contact](references/production.md) for state, units, parameter choices and failure checks.
+Read [acting, deformation and contact](references/production.md) for state, units, parameter choices and failure checks. For a repeatable damped response, use [time-sampled springs](references/closed-form-motion.md) and its dependency-free helper. Set natural frequency, damping ratio and initial momentum explicitly; define contact separately and measure the intended settling behavior.
 
 ## Stage a clear response
 
@@ -38,7 +38,8 @@ Receive original character shapes, product-role mapping, evidence status, local 
 
 ## Acceptance
 
-- Inspect the clearest intention pose, maximum compression, contact change, largest stretch, overlapping silhouettes and final hold.
+- Inspect the clearest intention pose, maximum compression, contact change, largest stretch, overlapping silhouettes and final hold. Check the focal feature at the smallest viewing size and in consecutive frames through the fastest movement.
+- Compare arbitrary seeks with sequential sampling and inspect position and velocity at event handoffs. A damping ratio is not a fixed bounce count; changes in frequency, momentum, observation time and contact rules change the visible response.
 - Check for foot or base sliding, ground penetration, detached facial features and disappearing highlights.
 - Verify that deformation preserves identity and does not hide the action or exaggerate a factual outcome.
 - Check the performance muted and at the smallest delivery size. Review audio only if an actual track exists.

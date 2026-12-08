@@ -37,6 +37,8 @@ For a handoff, specify which object or relationship the viewer follows into the 
 
 Use the project's available tools. These routes require no automatic framework installation or external account. The collection's Canvas exporter is one option. A renderer-neutral production plan can check video from any route.
 
+Use [measurable direction](measurable-direction.md) for shot-specific framing, contact, focus and settling targets. Choose values from the current scene and viewing size, then inspect the actual result. Its scene-sampling contract supports independent seeks and deterministic rendering without prescribing a renderer or visual style.
+
 ## Render before committing to a treatment
 
 Render the most uncertain shot with the real copy, data and intended aspect ratio. Also inspect the busiest state and a settled result. A generic style image can inform direction; an actual scene frame establishes whether the implementation works.

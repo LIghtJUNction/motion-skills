@@ -94,6 +94,14 @@ Choose the number of views, source objects and attention order for the subject. 
 
 The [archived scored studies](motion-studies.md) preserve technical examples of continuous input, item identity and material-event timing. The user rejected this collection's visual presentation; it is excluded from the showcase. Consult the [review](motion-studies-critique.zh-CN.md) before reusing its layouts. The [Motion Soundtrack skill](../skills/motion-soundtrack/SKILL.md) composes new music and effects from the shared event timeline and exports editable stems. It supplies no default melody or repeating arrangement.
 
+## Direct and check motion through time
+
+Use [measurable direction](../skills/motion-skills/references/measurable-direction.md) to set framing, contact, focus and motion targets for the actual subject. It covers arbitrary frame seeks, deterministic simulation caches and one event schedule for picture and sound. [Elastic Character Performance](../skills/elastic-character-performance/references/closed-form-motion.md) includes an analytical spring sampler that retains initial momentum and can evaluate any timestamp independently.
+
+The [temporal review tool](../skills/motion-skills/references/temporal-review.md) measures native encoded frames across the whole image and chosen regions. Its reports locate low-change intervals for inspection, including cases where a moving background conceals a frozen subject. Planned stillness remains valid, and continuous loops have different acceptance criteria from deliberate cut loops. Numeric reports complement actual playback and listening.
+
+Both methods ship inside the director installation. In a repository checkout, run `npm run check:temporal` to verify the helpers with synthetic media and analytical motion cases.
+
 ## Produce a new scene
 
 For the included Canvas renderer, use Node.js 20 or newer, FFmpeg and DejaVu Sans. The project has one pinned Node dependency, `@napi-rs/canvas`. Render sources and authored SVGs stay in Git; finished media lives in Releases.

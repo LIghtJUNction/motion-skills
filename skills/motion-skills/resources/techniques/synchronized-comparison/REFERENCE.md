@@ -31,6 +31,8 @@ Use [parameter-linked panels](references/parameter-linked-panels.md) when severa
 
 Keep camera orientation and world scale matched across comparable cells. Retain stable panel identities and use opacity to direct attention while every cell continues to evaluate. Choose geometry, grid density, layout and reading time for the subject and final viewing size. Check matrix-to-basis correspondence and the declared pivot before polishing linework. A reduced-motion version uses shared scrubbing or labeled sampled states.
 
+For a spring-response comparison, declare whether damping, frequency or initial conditions are being varied. Hold the other conditions and observation interval equal when attributing a difference to one parameter. The [time-sampled spring method](../elastic-character-performance/references/closed-form-motion.md) can supply a declared analytical model. Compare the resulting position, velocity and settling behavior; damping labels alone do not guarantee a bounce count, and a plotted model is not a physical measurement.
+
 ## Motion and composition
 
 - Keep the evidence viewport stable during the interval being compared. Reserve camera movement for establishing context or the later handoff.
