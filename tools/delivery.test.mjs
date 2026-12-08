@@ -1,0 +1,238 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import { existsSync, mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { compilePlan } from '../skills/motion-skills/scripts/production-plan.mjs';
+import { evaluateProbe } from '../skills/motion-skills/scripts/inspect-delivery.mjs';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const inspector = join(root, 'skills/motion-skills/scripts/inspect-delivery.mjs');
+const hasFFmpeg = ['ffmpeg', 'ffprobe'].every(command => spawnSync(command, ['-version'], { encoding: 'utf8' }).status === 0);
+
+function plan(overrides = {}) {
+  const video = { width: 64, height: 64, fps: 12, duration: 1, audio: 'optional', codec: 'h264', pixel_format: 'yuv420p', ...overrides };
+  return {
+    schema_version: 1, video,
+    shots: [{ id: 'proof', start: 0, end: video.duration, purpose: 'Show the requested color throughout the clip.',
+      focal_subject: 'the color field', camera_reason: 'A fixed frame makes the technical fixture stable.' }],
+    events: [{ id: 'result', at: video.duration / 2, kind: 'result' }], sound_cues: [], text: [],
+  };
+}
+
+function probe(video = {}, audio = []) {
+  return {
+    streams: [{ index: 0, codec_type: 'video', width: 64, height: 64, avg_frame_rate: '12/1', r_frame_rate: '12/1',
+      duration: '1.000000', start_time: '0', nb_frames: '12', codec_name: 'h264', pix_fmt: 'yuv420p', ...video }, ...audio],
+    format: { format_name: 'mov,mp4,m4a,3gp,3g2,mj2', duration: '1.000000' },
+  };
+}
+
+test('encoded metadata must match every specified dimension, frame rate and format', () => {
+  const compiled = compilePlan(plan());
+  assert.equal(evaluateProbe(probe(), compiled).status, 'passed');
+  for (const [change, check] of [
+    [{ width: 128 }, 'width'], [{ height: 128 }, 'height'], [{ avg_frame_rate: '24/1' }, 'fps'],
+    [{ duration: '0.5' }, 'duration'], [{ codec_name: 'vp9' }, 'codec'], [{ pix_fmt: 'yuv444p' }, 'pixel-format'],
+  ]) {
+    const result = evaluateProbe(probe(change), compiled);
+    assert.equal(result.status, 'failed');
+    assert.equal(result.checks.find(item => item.name === check).passed, false);
+  }
+});
+
+test('fractional fps and one-frame duration tolerance are handled without rounding fps to an integer', () => {
+  const compiled = compilePlan(plan({ fps: '30000/1001', duration: 1.001 }));
+  const input = probe({ avg_frame_rate: '30000/1001', r_frame_rate: '30000/1001', duration: '1.001', nb_frames: '30' });
+  const result = evaluateProbe(input, compiled);
+  assert.equal(result.status, 'passed');
+  assert.equal(result.actual.fps, 30000 / 1001);
+  input.streams[0].avg_frame_rate = '30/1';
+  assert.equal(evaluateProbe(input, compiled).status, 'failed', '30 fps must not be silently accepted as 29.97 fps.');
+  const regular = compilePlan(plan());
+  assert.equal(evaluateProbe(probe({ duration: String(1 + 1 / 12) }), regular).status, 'passed');
+  assert.equal(evaluateProbe(probe({ duration: String(1 + 2 / 12) }), regular).status, 'failed');
+});
+
+test('a long audio track or container cannot conceal truncated or unknown video duration', () => {
+  const input = probe({ duration: '0.4' }, [{ index: 1, codec_type: 'audio', duration: '2', start_time: '0' }]);
+  input.format.duration = '2';
+  const compiled = compilePlan(plan({ duration: 2 }));
+  const result = evaluateProbe(input, compiled);
+  assert.equal(result.status, 'failed');
+  assert.equal(result.actual.duration, 0.4);
+  assert.equal(result.actual.duration_source, 'stream.duration');
+  delete input.streams[0].duration;
+  delete input.streams[0].nb_frames;
+  assert.equal(evaluateProbe(input, compiled).actual.duration, null, 'Container duration cannot stand in for a track.');
+});
+
+test('missing, invalid, attached-only and ambiguous video streams fail closed', () => {
+  const compiled = compilePlan(plan());
+  for (const input of [null, {}, { streams: [] }, { streams: [{ codec_type: 'audio' }] },
+    probe({ disposition: { attached_pic: 1 } }),
+    probe({ avg_frame_rate: '0/0', r_frame_rate: '0/0' }), probe({ duration: '0' }),
+    probe({ duration: 'NaN' }), { streams: [probe().streams[0], { ...probe().streams[0], index: 1 }] }]) {
+    assert.equal(evaluateProbe(input, compiled).status, 'failed');
+  }
+  assert.equal(evaluateProbe(probe(), {}).status, 'failed');
+});
+
+test('stream time-base duration can be verified when the decimal duration is unavailable', () => {
+  const input = probe({ duration: 'N/A', duration_ts: 12000, time_base: '1/12000' });
+  assert.equal(evaluateProbe(input, compilePlan(plan())).status, 'passed');
+});
+
+test('audio policies include coverage, start offset and an explicit silent-film option', () => {
+  const required = compilePlan(plan({ audio: 'required' }));
+  assert.equal(evaluateProbe(probe(), required).status, 'failed');
+  const audio = { index: 1, codec_type: 'audio', codec_name: 'aac', start_time: '0', duration: '1' };
+  assert.equal(evaluateProbe(probe({}, [audio]), required).status, 'passed');
+  assert.equal(evaluateProbe(probe({}, [{ ...audio, duration: '0.2' }]), required).status, 'failed');
+  assert.equal(evaluateProbe(probe({}, [{ ...audio, start_time: '0.5' }]), required).status, 'failed');
+  assert.equal(evaluateProbe(probe({}, [{ ...audio, duration: 'N/A' }]), required).status, 'failed');
+  assert.equal(evaluateProbe(probe(), compilePlan(plan({ audio: 'forbidden' }))).status, 'passed');
+  assert.equal(evaluateProbe(probe({}, [audio]), compilePlan(plan({ audio: 'forbidden' }))).status, 'failed');
+  assert.equal(evaluateProbe(probe({}, [audio]), compilePlan(plan({ audio: 'optional' }))).status, 'passed');
+});
+
+function encode(file, { fps = '12', duration = '1', audioDuration, width = 64, height = 64 } = {}) {
+  const args = ['-hide_banner', '-loglevel', 'error', '-nostdin', '-y', '-f', 'lavfi', '-i', `color=c=0x2f735b:s=${width}x${height}:r=${fps}:d=${duration}`];
+  if (audioDuration) args.push('-f', 'lavfi', '-i', `sine=frequency=440:sample_rate=48000:duration=${audioDuration}`);
+  args.push('-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-threads', '1');
+  if (audioDuration) args.push('-c:a', 'aac');
+  args.push(file);
+  const output = spawnSync('ffmpeg', args, { encoding: 'utf8' });
+  assert.equal(output.status, 0, output.stderr);
+}
+
+function runCLI(directory, name, video, inputPlan, { probeOnly = true, env = {} } = {}) {
+  const planPath = join(directory, `${name}.json`), out = join(directory, name);
+  writeFileSync(planPath, JSON.stringify(inputPlan));
+  const result = spawnSync(process.execPath, [inspector, '--video', video, '--plan', planPath, '--out', out,
+    ...(probeOnly ? ['--probe-only'] : [])], { encoding: 'utf8', env: { ...process.env, ...env } });
+  const reportPath = join(out, 'report.json');
+  return { ...result, out, report: existsSync(reportPath) ? JSON.parse(readFileSync(reportPath, 'utf8')) : null };
+}
+
+test('the real CLI probes encoded silent, voiced and fractional-fps clips and rejects mismatches', { skip: !hasFFmpeg }, () => {
+  const dir = mkdtempSync(join(tmpdir(), 'motion delivery metadata '));
+  try {
+    const silent = join(dir, 'silent film.mp4');
+    encode(silent);
+    const passing = runCLI(dir, 'silent-pass', silent, plan({ audio: 'forbidden' }));
+    assert.equal(passing.status, 0, passing.stderr);
+    assert.equal(passing.report.sampling.status, 'not-requested');
+    assert.equal(passing.report.sampling.completed, 0);
+    assert.match(passing.report.sampling.reason, /probe-only/);
+    for (const [name, changes] of [
+      ['width', { width: 128 }], ['fps', { fps: 24 }], ['duration', { duration: 2 }],
+      ['codec', { codec: 'vp9' }], ['audio-required', { audio: 'required' }],
+    ]) {
+      const result = runCLI(dir, `wrong-${name}`, silent, plan(changes));
+      assert.notEqual(result.status, 0, name);
+      assert.equal(result.report.technical.status, 'failed');
+    }
+    const voiced = join(dir, 'long audio.mp4');
+    encode(voiced, { audioDuration: '2' });
+    assert.equal(runCLI(dir, 'voiced-pass', voiced, plan({ audio: 'required' })).status, 0);
+    const masked = runCLI(dir, 'container-not-video', voiced, plan({ duration: 2, audio: 'required' }));
+    assert.notEqual(masked.status, 0);
+    assert.equal(masked.report.technical.actual.duration, 1);
+    assert(masked.report.technical.actual.container_duration > 1.9);
+    const shortAudio = join(dir, 'short audio.mp4');
+    encode(shortAudio, { audioDuration: '0.2' });
+    const truncated = runCLI(dir, 'audio-short', shortAudio, plan({ audio: 'required' }));
+    assert.notEqual(truncated.status, 0);
+    assert.equal(truncated.report.technical.checks.find(item => item.name === 'audio-coverage').passed, false);
+    const fractional = join(dir, 'fractional.mp4');
+    encode(fractional, { fps: '30000/1001', duration: '1.001' });
+    const rational = runCLI(dir, 'fractional-pass', fractional, plan({ fps: '30000/1001', duration: 1.001 }));
+    assert.equal(rational.status, 0, rational.stderr);
+    assert.equal(rational.report.technical.actual.fps, 30000 / 1001);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('real frame extraction completes the plan and generates an escaped contact sheet without claiming review', { skip: !hasFFmpeg }, () => {
+  const dir = mkdtempSync(join(tmpdir(), 'motion delivery frames '));
+  try {
+    const video = join(dir, "film <script> 'quoted'.mp4");
+    encode(video, { width: 1024 });
+    const result = runCLI(dir, 'sampled', video, plan({ width: 1024 }), { probeOnly: false });
+    assert.equal(result.status, 0, result.stderr);
+    assert.equal(result.report.technical.status, 'passed');
+    assert.equal(result.report.sampling.status, 'passed');
+    assert(result.report.sampling.requested > 0);
+    assert.equal(result.report.sampling.completed, result.report.sampling.requested);
+    assert.equal(result.report.sampling.samples.length, compilePlan(plan()).samples.length);
+    for (const sample of result.report.sampling.samples) {
+      assert(sample.frame >= 0 && sample.frame < 12);
+      assert(sample.reasons.length > 0);
+      assert(existsSync(join(result.out, sample.file)));
+      const png = readFileSync(join(result.out, sample.file));
+      assert.equal(png.readUInt32BE(16), 1024, 'Inspection frames must not be downsampled.');
+      assert.equal(png.readUInt32BE(20), 64);
+    }
+    for (const key of ['visual', 'playback', 'audio_sync']) assert.equal(result.report[key].status, 'not-reviewed');
+    const html = readFileSync(join(result.out, 'contact-sheet.html'), 'utf8');
+    assert.match(html, /&lt;script&gt;/);
+    assert.doesNotMatch(html, /<script>/);
+    assert.match(html, /frame 0/);
+    assert.match(html, /not-reviewed/);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('bad contracts, absent tools and invalid probe JSON are failures recorded in report.json', { skip: !hasFFmpeg }, () => {
+  const dir = mkdtempSync(join(tmpdir(), 'motion delivery failures '));
+  try {
+    const video = join(dir, 'input.mp4');
+    encode(video);
+    const invalid = runCLI(dir, 'bad-contract', video, { schema_version: 1 }, { probeOnly: false });
+    assert.notEqual(invalid.status, 0);
+    assert.equal(invalid.report.technical.phase, 'plan');
+    assert.equal(invalid.report.sampling.status, 'blocked');
+    const missing = runCLI(dir, 'no-probe', video, plan(), { env: { FFPROBE_PATH: join(dir, 'missing-ffprobe') } });
+    assert.notEqual(missing.status, 0);
+    assert.match(missing.report.technical.errors.join(' '), /executable not found/);
+    const noExtractor = runCLI(dir, 'no-ffmpeg', video, plan(), { probeOnly: false, env: { FFMPEG_PATH: join(dir, 'missing-ffmpeg') } });
+    assert.notEqual(noExtractor.status, 0);
+    assert.equal(noExtractor.report.technical.status, 'passed');
+    assert.equal(noExtractor.report.sampling.status, 'failed');
+    if (process.platform !== 'win32') {
+      const fake = join(dir, 'invalid-json-probe');
+      writeFileSync(fake, '#!/bin/sh\nprintf "%s\\n" "invalid JSON"\n', { mode: 0o755 });
+      const malformed = runCLI(dir, 'bad-json', video, plan(), { env: { FFPROBE_PATH: fake } });
+      assert.notEqual(malformed.status, 0);
+      assert.match(malformed.report.technical.errors.join(' '), /invalid JSON/);
+    }
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('outputs cannot overwrite a production plan, source film or existing sampled file', { skip: !hasFFmpeg }, () => {
+  const dir = mkdtempSync(join(tmpdir(), 'motion delivery preserve '));
+  try {
+    const video = join(dir, 'input.mp4'), planPath = join(dir, 'report.json');
+    encode(video);
+    writeFileSync(planPath, JSON.stringify(plan()));
+    const originalPlan = readFileSync(planPath), originalVideo = readFileSync(video);
+    const collision = spawnSync(process.execPath, [inspector, '--video', video, '--plan', planPath, '--out', dir], { encoding: 'utf8' });
+    assert.notEqual(collision.status, 0);
+    assert.match(collision.stderr, /overwrite an input/);
+    assert(readFileSync(planPath).equals(originalPlan));
+    assert(readFileSync(video).equals(originalVideo));
+    const out = join(dir, 'occupied');
+    mkdirSync(out);
+    writeFileSync(join(out, 'frame-000001.png'), 'keep this existing file');
+    const occupied = runCLI(dir, 'occupied', video, plan(), { probeOnly: false });
+    assert.notEqual(occupied.status, 0);
+    assert.equal(occupied.report.sampling.status, 'failed');
+    assert.equal(readFileSync(join(out, 'frame-000001.png'), 'utf8'), 'keep this existing file');
+    const oldReport = readFileSync(join(out, 'report.json'));
+    const again = runCLI(dir, 'occupied', video, plan());
+    assert.notEqual(again.status, 0);
+    assert.match(again.stderr, /Report already exists/);
+    assert(readFileSync(join(out, 'report.json')).equals(oldReport));
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});

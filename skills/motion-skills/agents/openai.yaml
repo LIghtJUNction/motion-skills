@@ -1,6 +1,6 @@
 interface:
   display_name: "Motion Skills"
   short_description: "Direct original product films with automatic skill composition"
-  default_prompt: "Use $motion-skills to understand my product, compare distinct creative directions, automatically combine suitable skills, and render and verify an original film. Reject direct template reuse and cosmetic reskins."
+  default_prompt: "Use $motion-skills to understand my product, choose an original visual argument, compose suitable skills, share event and text timing in a production plan, then render and inspect the actual film. Reject template reuse and keep unperformed visual or playback checks pending."
 policy:
   allow_implicit_invocation: false

@@ -94,6 +94,27 @@ node skills/motion-skills/scripts/route-skills.mjs /absolute/brief.json
 
 See the [brief and routing contract](skills/motion-skills/references/routing.md) and [composition rules](skills/motion-skills/references/composition.md). The model makes the creative decisions; the helper exposes missing inputs. It does not invent measurements, verify a declared asset, or generate a fixed storyboard.
 
+### One plan from scene timing to final inspection
+
+The director now connects editorial decisions to an executable [production plan](skills/motion-skills/references/production-plan.md). Scenes and sound share semantic events; text gets a continuous fully readable interval; the final video is checked against its intended output specifications. The [art-direction guide](skills/motion-skills/references/art-direction.md) keeps visual rules, subject-specific choices and rendered evidence together.
+
+```bash
+# Check the project's own timing, reading holds and event-linked sound cues.
+npm run plan:check -- /absolute/project/plan.json
+
+# Render an authored scene using the plan's size, frame rate and duration.
+npm run render -- --scene /absolute/project/scene.mjs \
+  --plan /absolute/project/plan.json --output dist/project.mp4
+
+# Check actual streams and extract critical frames with labelled timestamps.
+npm run inspect:delivery -- --video dist/project.mp4 \
+  --plan /absolute/project/plan.json --out dist/inspection
+```
+
+The master package carries the compiler and inspector, so those commands also work directly from its `scripts/` directory after installation. FFmpeg and FFprobe perform the media checks. There are no new npm dependencies. The report separates technical results from visual, playback and sound-alignment review; unperformed reviews remain visible. The plan sets no compulsory shot count, camera move, musical arc or style.
+
+Read the [research integration record](docs/research-integration.md) for the methods studied in Lemo-Opuscar and iart.ai Motion Skills, the exact source revisions and reuse boundaries.
+
 ### Each product gets its own film
 
 The director rejects a concept that still works unchanged after swapping the product name. It changes the argument, visual metaphor, framing, pacing and transitions according to the product and available evidence. Existing work informs a repetition check. Palette changes and a different logo alone do not count as a new concept.

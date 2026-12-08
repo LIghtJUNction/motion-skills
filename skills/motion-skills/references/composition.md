@@ -6,6 +6,8 @@ For each shot record `start`, `end`, `purpose`, `evidence`, `focal_id`, `primary
 
 Use absolute timeline seconds for scheduling and local seconds (`timeline - shot.start`) inside a technique. Distinguish presentation time from experiment time. When a comparison is retimed, every compared stream uses the same time mapping and the film discloses the change.
 
+Represent the shared scheduling subset with [production-plan.md](production-plan.md): contiguous shots, semantic events, event-linked sound cues and explicit fully readable text intervals. Retain evidence, primary/supporting skills and state handoffs as additional project data. The compiler allows that editorial information while checking the timing contract. A camera's reason may be to remain still for observation or reading.
+
 ## Coordinate and identity handoff
 
 | Contract | Required agreement |
@@ -44,6 +46,8 @@ These are conditional relationships, not ready-made scene orders.
 ## Attention, rhythm and sound
 
 Budget attention per shot: one primary action, an interpretable response, and enough quiet time to understand it. Let measured data run at its declared clock even when decorative entrances are eased. Align a sound cue with a semantic event rather than every frame or every cut. Record intentional silence as a valid choice.
+
+Let scene and sound code read the same event IDs. Set a cue's explicit offset only when an audible lead or delay serves the action, then inspect that relationship in the encoded result. Choose the sound character from the subject: material response, action feedback, environment, voice, music or silence. A cut does not require a hit, and a film does not require a fixed musical arc.
 
 For small screens, enlarge the region that proves the claim or recompose into sequential details. Do not shrink a desktop dashboard into unreadable proof. For reduced motion, replace travel with stable cuts or restrained fades, remove decorative propagation and preserve state changes and reading time.
 

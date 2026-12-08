@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": "30000/1001",
+    "duration": 12,
+    "audio": "optional",
+    "codec": "h264",
+    "pixel_format": "yuv420p"
+  },
+  "shots": [
+    {
+      "id": "alignment",
+      "start": 0,
+      "end": 5,
+      "purpose": "Make the sample's position relative to one guide visible.",
+      "focal_subject": "A movable shape and its guide",
+      "camera_reason": "Hold the view still so the shape's movement is unambiguous."
+    },
+    {
+      "id": "result",
+      "start": 5,
+      "end": 12,
+      "purpose": "Let the viewer inspect the resulting alignment.",
+      "focal_subject": "The aligned edge",
+      "camera_reason": "Move closer only to expose the detail being discussed."
+    }
+  ],
+  "events": [
+    { "id": "contact", "at": 2.5, "kind": "alignment-complete" },
+    { "id": "detail", "at": 7, "kind": "detail-reached" }
+  ],
+  "sound_cues": [
+    { "id": "contact-sound", "event": "contact", "duration": 0.18 }
+  ],
+  "text": [
+    {
+      "id": "inspection-label",
+      "text": "Inspect the aligned edge",
+      "enter": 7,
+      "readable_from": 7.6,
+      "readable_until": 11.4,
+      "exit": 12,
+      "min_hold": 3,
+      "bounds": { "x": 120, "y": 820, "width": 1100, "height": 100 }
+    }
+  ]
+}

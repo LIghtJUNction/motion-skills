@@ -99,6 +99,27 @@ node skills/motion-skills/scripts/route-skills.mjs /absolute/brief.json
 
 输入格式见[需求与路由约定](skills/motion-skills/references/routing.md)，组合方式见[技能衔接规则](skills/motion-skills/references/composition.md)。创意判断由模型完成；脚本负责暴露缺少的条件，不生成虚构数据或固定分镜。
 
+### 从镜头时间到成片检查，共用一份计划
+
+主技能新增可执行的[制作计划](skills/motion-skills/references/production-plan.md)：画面和音效共享语义事件，文字单独记录完全清晰后的连续阅读时间，最后核对真实视频的输出规格。[视觉设计指南](skills/motion-skills/references/art-direction.md)把视觉关系、随主题改变的设计决定与实际渲染证据连起来。
+
+```bash
+# 检查项目自己的时间安排、阅读停留与音效事件引用。
+npm run plan:check -- /absolute/project/plan.json
+
+# 使用计划中的尺寸、帧率和时长渲染原创场景。
+npm run render -- --scene /absolute/project/scene.mjs \
+  --plan /absolute/project/plan.json --output dist/project.mp4
+
+# 检查实际视频流，并按关键时刻提取带时间标注的画面。
+npm run inspect:delivery -- --video dist/project.mp4 \
+  --plan /absolute/project/plan.json --out dist/inspection
+```
+
+编译器与成片检查器随主技能一起携带，安装后也可直接运行其 `scripts/` 目录内的命令。媒体检查使用 FFmpeg 和 FFprobe，没有新增 npm 依赖。报告分别记录技术检查、视觉审阅、完整播放和音画对齐，尚未执行的审阅保持待检查。镜头数量、相机运动、配乐结构与风格均由具体作品决定。
+
+本轮吸收 Lemo-Opuscar 与 iart.ai Motion Skills 的制作方法，具体来源版本、实现映射和复用边界见[研究整合记录](docs/research-integration.md)。
+
 ### 每个产品都有自己的设计
 
 主技能会做“替换产品名检查”：如果换掉名字和标志后，所有镜头仍然适用于任何产品，就需要重新设计。叙事角度、视觉比喻、取景、节奏和转场都要有产品依据，并在有历史作品时检查重复。仅更换配色与标志，不能通过这个检查。

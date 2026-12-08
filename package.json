@@ -22,7 +22,10 @@
     "render:fable": "node tools/render.mjs --scene studio/fable-film.mjs --duration 20 --fps 50 --audio dist/fable-score.wav --output dist/motion-skills-fable.mp4",
     "check:queue": "python3 -B -m unittest discover -s tools -p 'test_reference_*.py'",
     "test:creativity": "node --test tools/creativity.test.mjs",
-    "check:creativity": "node tools/check-creativity.mjs"
+    "check:creativity": "node tools/check-creativity.mjs",
+    "plan:check": "node skills/motion-skills/scripts/production-plan.mjs",
+    "inspect:delivery": "node skills/motion-skills/scripts/inspect-delivery.mjs",
+    "check:production": "node --test tools/production-plan.test.mjs tools/delivery.test.mjs"
   },
   "dependencies": {
     "@napi-rs/canvas": "0.1.100"

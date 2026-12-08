@@ -18,6 +18,8 @@ Use the same identifier for the directory, the `name` field, and the catalog ent
 
 Each new technique must have a distinct communication job and clear reasons to omit it. Explain input requirements, coordinate and time units, evidence status, focal identity and entry/exit handoff. Give a reduced-motion alternative where travel, propagation or rapid feedback is involved. A new palette over an existing shot sequence does not constitute a new skill.
 
+Separate the mechanism's invariant relationships from decisions that must change with the subject. State applicability limits and produce an actual rendered study of the difficult relationship. Use the master's [art-direction guidance](skills/motion-skills/references/art-direction.md) to check attention, camera purpose and the choice of renderer. Keep a demonstration's subjects, soundtrack and shot order outside the reusable rules.
+
 ## Content rules
 
 Write general rules for composition, color, typography, materials, camera behavior, and timing. State units and distinguish sample values from technical constraints. Specify final poses and reading intervals as carefully as entrances. Do not make one palette, subject, shot order, or timing pattern mandatory for unrelated products.
@@ -53,6 +55,8 @@ Run `npm run catalog:sync` to refresh the index bundled with the manual entry po
 Run `npm run validate` for package structure and local references. For visual skills, produce a neutral composition or a small motion study and inspect it at delivery size and playback speed. For delivery skills, test the local workflow and verify a previously authorized public asset; run `npm run check:skills` for offline helper tests.
 
 Run `npm run check:routing` for evidence readiness, delivery boundaries and renamed package discovery. Run `npm run check:techniques` for deterministic helper behavior, shared clocks, coordinate transforms and the numerical relationships that a scene depends on. Test a new technique against a concrete possible failure; avoid tests that simply restate its implementation. A static diagram inspection and a video playback check should be reported separately.
+
+For production-plan or output-inspection changes, run `npm run check:production` and the affected renderer tests. Validate an actual short encoded film as well as malformed contracts and required-output mismatches. Preserve `not-reviewed` states for visual and playback work that the tool did not perform. A valid declaration of text bounds and reading time still needs rendered evidence.
 
 Check that instructions explain the visible result, parameter units are clear, final poses are stable, and reference assets remain editable. When changing creative guidance, try materially different product briefs and inspect whether their main subjects, scene logic, and pacing follow each product. Generic plans with substituted names fail. Structure validation checks package integrity; creative review checks product relevance and substantive design differences. Report the actual scope of each.
 

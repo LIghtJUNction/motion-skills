@@ -5,13 +5,15 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "path": "skills/motion-skills",
-      "description": "Manually invoke the director for product research, distinct creative directions, automatic child selection and composition, original scene production and review. Honor explicit style requests while prohibiting template reuse and cosmetic reskins.",
+      "description": "Manually direct product-specific films with original visual arguments, automatic technique composition, a shared event and reading-time plan, and inspection of actual encoded output.",
       "tags": [
         "orchestrator",
         "manual",
-        "workflow"
+        "workflow",
+        "production-plan",
+        "delivery-inspection"
       ],
       "preview": "skills/motion-skills/assets/templates/reference.svg",
       "kind": "orchestrator",

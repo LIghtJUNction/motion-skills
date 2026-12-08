@@ -14,11 +14,17 @@ Select the clearest direction and make routine choices autonomously. Use catalog
 
 Keep brief and direction notes with the project's editable source. A short note is sufficient; this process requires no new framework or approval ceremony.
 
+Define the visual system's stable relationships, subject-specific decisions and applicability limits with [art-direction.md](art-direction.md). Choose the renderer from the real material and delivery needs. Render an uncertain scene using the actual copy and data before expanding it into a full film.
+
 ## Shared timeline
 
 Record each shot's start, end, communication purpose, actual product action or evidence, focal subject, composition, transition cause, settled hold, and text. Choose rhythm from the information and intended feeling. Reusing a previous shot order, geometric progression, camera path, or audio arc with new labels is prohibited. For an explicit style request, preserve its requested cadence and transition grammar while deriving the subject, media interpretations and narrative from the current product.
 
 Normalize geometry and use seconds. Choose a coherent visual system for this project while allowing scenes to differ according to purpose. Derive framing and reading time from the content at the target size; do not impose default black backgrounds, centered heroes, fixed card stacks, or repeated blur entrances.
+
+Keep executable scheduling data in the [production plan](production-plan.md). Run `node scripts/production-plan.mjs /absolute/project/plan.json` from the master package. Resolve sound cues by event ID and preserve an explicit reading budget for each fully legible text state. Use empty arrays for a deliberate absence of text, events or sound; missing data remains an error. A silent film and a single stable shot are valid.
+
+The repository exporter accepts `--scene /absolute/scene.mjs --plan /absolute/plan.json`, reads output specifications from the plan and passes the compiled data to the scene. Inspect the scene and score code to ensure both consume those events. Other renderers can use the same compiled data. Declared timestamps alone do not measure the encoded sound or visible action.
 
 The repository's `npm run render` is a renderer for `studio/film.mjs`, the bundled promotional film. `promo/storyboard.json` documents that film and is not consumed by the renderer. New product work needs its own authored scenes and rendering setup; modifying only that JSON cannot change the rendered scenes.
 
@@ -39,6 +45,10 @@ Revise failed scenes before a full export. Compare available references even whe
 ## Technical verification
 
 Inspect the actual preview and final output. Confirm readable text, stable identity, coherent depth, no accidental clipping or flash, motion comfort, and consistent frame timing. Check container, streams, resolution, duration, and frame rate with an available media inspector. If no visual playback tool is available, distinguish still-frame and metadata checks from playback. Record creative review separately from these technical results; neither substitutes for the other.
+
+Run `node scripts/inspect-delivery.mjs --video /absolute/final.mp4 --plan /absolute/plan.json --out /absolute/inspection` from the installed master. Check `report.json` and the generated contact sheet. Review the first/last frames, every shot boundary, semantic event neighborhoods and fully readable text states. The inspector requires matching dimensions, frame rate, duration and audio policy, plus any declared codec and pixel format. Metadata-only `--probe-only` runs leave sampling unperformed.
+
+Read the actual on-screen copy at delivery size and watch the full encoded film at normal speed. Listen to the mix when sound exists. The inspector intentionally leaves visual, playback and sound-alignment decisions unreviewed; record the observed findings in project review notes. Rework failed scenes and refresh their rendered evidence. Do not turn a successful metadata check into a completed creative or playback review.
 
 ## Delivery boundary
 

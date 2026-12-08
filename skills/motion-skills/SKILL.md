@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Manually invoke this director to create a product-specific promotional video, explain a technical mechanism, demonstrate real interactions, list motion skills, or deliver an existing film. Automatically route and combine installed children from the brief and available evidence. Require a fresh narrative and visual concept for each product; prohibit template substitution, repeated scene order, and decorative effects without a purpose.
+description: Manually invoke this director to create a product-specific promotional video, explain a technical mechanism, demonstrate real interactions, list motion skills, or deliver an existing film. Automatically route and combine children from the brief and evidence, share a production timeline, and inspect the encoded result. Require a fresh narrative and visual concept; prohibit template substitution and decorative effects without a purpose.
 disable-model-invocation: true
 ---
 
@@ -44,6 +44,8 @@ For the optional routing helper, pass the exact request in `prompt`, a style ali
 
 Read [references/originality.md](references/originality.md) before selecting the concept. Neutral SVG references teach relationships; recompose them for the brief. Never copy reference footage, its content, or its scene sequence into reusable packages.
 
+Use [references/art-direction.md](references/art-direction.md) to define the visual relationships that remain coherent, the decisions that change for this subject, and the approach's limits. Select the renderer from the actual materials and output requirements. Render the most uncertain shot with real copy and data before committing to the treatment.
+
 ## Route by the viewer's question
 
 Translate the brief into editorial goals and available asset types using [references/routing.md](references/routing.md). Optionally run `node scripts/route-skills.mjs /absolute/brief.json`; the script checks declared prerequisites and installed availability, and proposes techniques in the brief's goal order. It does not invent a narrative, verify evidence, or schedule a film. Inspect the assets and make the final editorial choice.
@@ -70,11 +72,11 @@ Use one primary technique per shot and only necessary supports. The film may hav
 ## Compose and produce
 
 1. Write a brief and a concise route rationale: chosen concept, selected and rejected techniques, available proof, declared assumptions, and meaningful differences from recent work.
-2. Build a fresh shot plan with absolute start/end times, purpose, evidence, focal object, primary/supporting skills, readable hold, and entry/exit states. Share a clock in seconds, coordinate transforms, palette, type scale, and focal identity. Use [references/composition.md](references/composition.md) to prevent competing cameras or mismatched data clocks.
+2. Build a fresh shot plan with absolute start/end times, purpose, evidence, focal object, primary/supporting skills, readable hold, and entry/exit states. Share a clock in seconds, coordinate transforms, palette, type scale, and focal identity. Use [references/composition.md](references/composition.md) to prevent competing cameras or mismatched data clocks. Compile the project data with [references/production-plan.md](references/production-plan.md); resolve sound cues from the same semantic events and count text holds from the fully readable state.
 3. Read each selected child. Use its helper only where it serves the scene. Keep product content, claim sources, footage and outputs in the product project; retain neutral technique packages unchanged.
-4. Author a product-specific scene with the available renderer. The collection's renderer accepts `--scene /absolute/product-scene.mjs --duration SECONDS`; export `render(ctx, seconds, width, height)` from that file. Other renderers are valid. Set framing and timing from the shot plan.
+4. Author a product-specific scene with the available renderer. The collection's renderer accepts `--scene /absolute/product-scene.mjs --plan /absolute/plan.json` and passes the compiled plan as the fifth argument of `render(ctx, seconds, width, height, plan)`. The existing `--duration SECONDS` path remains available. Scene and audio code must actually consume the shared events; the JSON supplies scheduling data, while the author implements the picture and sound. Other renderers are valid.
 5. Render a lightweight preview. Inspect the whole timeline, dense transition frames, settled poses, actual text holds, and the intended viewing size. Check audio against events only when an audio track exists. Apply reduced-motion alternatives when requested.
-6. Export the requested media. Inspect streams, duration, frame rate, dimensions and playback using [references/workflow.md](references/workflow.md). Keep generated binary media outside Git. Publish only to the authorized destination through the delivery child.
+6. Export the requested media. Run `node scripts/inspect-delivery.mjs --video /absolute/final.mp4 --plan /absolute/plan.json --out /absolute/inspection` from this package to check encoded streams and extract the plan's critical frames. Inspect the contact sheet and complete playback using [references/workflow.md](references/workflow.md). Keep visual, playback and heard sound-alignment review pending until each is performed. Keep generated binary media outside Git. Publish only to the authorized destination through the delivery child.
 
 ## Originality checks and rework
 

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="title description">
+  <title id="title">Shared event and readable interval</title>
+  <desc id="description">A neutral timing study. The upper bar moves from entry through a long readable state to exit. A marked event on the second track aligns with a sound cue on the third track. Vertical sample marks show the frames inspected around these changes.</desc>
+  <rect width="960" height="480" fill="#fafbf9"/>
+  <g fill="none" stroke="#dce0df" stroke-width="1">
+    <path d="M120 150H840M120 260H840M120 370H840"/>
+    <path d="M120 105V400M840 105V400"/>
+  </g>
+  <rect x="168" y="128" width="120" height="44" rx="7" fill="#dce8f9"/>
+  <rect x="288" y="128" width="396" height="44" rx="7" fill="#3979d5"/>
+  <rect x="684" y="128" width="108" height="44" rx="7" fill="#dce8f9"/>
+  <g stroke="#3979d5" stroke-width="2" fill="none">
+    <path d="M288 105V195M684 105V195M288 185H684"/>
+  </g>
+  <g stroke="#282e33" stroke-width="2" fill="none">
+    <path d="M434 224V396" stroke-dasharray="4 7"/>
+    <path d="M418 246V274M450 246V274"/>
+  </g>
+  <circle cx="434" cy="260" r="9" fill="#282e33"/>
+  <path d="M434 370L440 350L446 386L452 358L458 380L464 364L470 374L476 368L482 370" fill="none" stroke="#3b8064" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#282e33">
+    <circle cx="288" cy="210" r="3"/><circle cx="486" cy="210" r="3"/><circle cx="682" cy="210" r="3"/>
+  </g>
+  <g fill="#48505a" font-family="sans-serif" font-size="14">
+    <text x="120" y="72">{{TITLE}}</text>
+    <text x="120" y="441">{{CAPTION}}</text>
+  </g>
+</svg>
