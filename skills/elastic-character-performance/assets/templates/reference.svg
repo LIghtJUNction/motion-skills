@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">Neutral elastic contact and pose study</title>
+<desc id="desc">Three original rounded forms show compression, extension and a settled pose while preserving a clear contact plane and material identity.</desc>
+<defs><radialGradient id="body" cx=".34" cy=".25" r=".8"><stop stop-color="#c2e9b2"/><stop offset=".55" stop-color="#78b78c"/><stop offset="1" stop-color="#36887c"/></radialGradient><linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient></defs>
+<rect width="1280" height="720" fill="#f6f0e3"/>
+<g fill="#315d55" font-family="sans-serif"><text x="87" y="113" font-size="37">{{TITLE}}</text><text x="88" y="639" font-size="21" fill="#718b7b">{{CAPTION}}</text></g>
+<path d="M105 522H1175" stroke="#c5ccb5" stroke-width="2"/>
+<g fill="#7d9680" opacity=".14"><ellipse cx="280" cy="526" rx="129" ry="16"/><ellipse cx="640" cy="526" rx="83" ry="14"/><ellipse cx="1000" cy="526" rx="103" ry="15"/></g>
+<g fill="none" stroke="#9eaf94" stroke-opacity=".6" stroke-dasharray="5 8"><path d="M280 244V564M640 244V564M1000 244V564"/><ellipse cx="280" cy="422" rx="100" ry="101"/><ellipse cx="640" cy="422" rx="100" ry="101"/></g>
+<path d="M146 469C140 422 180 385 238 379C303 366 390 388 410 440C436 498 372 522 278 522C202 522 153 509 146 469Z" fill="url(#body)" stroke="#358070" stroke-width="2"/>
+<path d="M559 423C555 351 590 279 634 273C681 266 718 340 720 418C723 492 692 522 640 522C588 522 562 492 559 423Z" fill="url(#body)" stroke="#358070" stroke-width="2"/>
+<path d="M894 421C889 357 938 311 997 310C1055 308 1107 354 1106 419C1105 487 1064 522 1000 522C936 522 899 486 894 421Z" fill="url(#body)" stroke="#358070" stroke-width="2"/>
+<g fill="none" stroke="url(#shine)" stroke-linecap="round"><path d="M179 443C197 411 242 402 280 406" stroke-width="18"/><path d="M587 396C584 350 605 317 626 306" stroke-width="13"/><path d="M921 397C926 359 958 338 989 338" stroke-width="16"/></g>
+<g fill="#255f56"><ellipse cx="251" cy="453" rx="5" ry="6"/><ellipse cx="300" cy="453" rx="5" ry="6"/><ellipse cx="620" cy="403" rx="5" ry="7"/><ellipse cx="663" cy="403" rx="5" ry="7"/><ellipse cx="977" cy="416" rx="5" ry="6"/><ellipse cx="1021" cy="416" rx="5" ry="6"/></g>
+<g fill="none" stroke="#255f56" stroke-width="3" stroke-linecap="round"><path d="M263 471Q277 480 290 471M630 427Q641 434 652 427M988 437Q1000 446 1012 437"/></g>
+<g stroke="#d5aa60" stroke-width="4" stroke-linecap="round"><path d="M251 536H306M617 536H663M974 536H1027"/></g>
+</svg>

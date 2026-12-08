@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">Ink density and protected gaps</title>
+<desc id="desc">An abstract flowing ink field gathers into two connected arcs while preserving their central negative space.</desc>
+<rect width="1200" height="720" fill="#f3f2ed"/>
+<defs>
+<linearGradient id="inkwash" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#334a57" stop-opacity=".03"/><stop offset=".6" stop-color="#334a57" stop-opacity=".18"/><stop offset="1" stop-color="#1c3541" stop-opacity=".38"/></linearGradient>
+</defs>
+<text x="82" y="114" font-family="sans-serif" font-size="38" fill="#223d48">{{TITLE}}</text>
+<path d="M80 479C213 418 243 226 379 286C471 328 385 438 525 452C656 465 683 328 783 309C710 397 735 505 584 530C440 554 422 462 347 436C226 393 179 526 80 479Z" fill="url(#inkwash)"/>
+<path d="M91 467C225 427 238 281 344 304C447 326 351 461 504 485C658 509 673 353 775 322" fill="none" stroke="#4d6570" stroke-width="3" opacity=".28"/>
+<path d="M111 483C231 446 247 304 338 326C414 344 355 448 476 471C610 496 675 378 742 358" fill="none" stroke="#4d6570" stroke-width="2" opacity=".32"/>
+<path d="M137 439C249 398 286 271 362 323C411 357 374 430 506 454C638 479 684 365 761 336" fill="none" stroke="#4d6570" stroke-width="1.5" opacity=".32"/>
+<path d="M893 250C797 242 740 305 741 385C742 480 829 541 915 502L897 467C837 490 785 447 786 386C786 331 827 288 889 292Z" fill="#193742"/>
+<path d="M906 250C1007 252 1056 318 1048 402C1040 481 976 529 917 502L934 466C976 480 1009 445 1012 396C1016 341 979 294 908 292Z" fill="#263f4b"/>
+<path d="M870 342C838 343 817 363 818 392C819 424 846 446 873 434L869 414C849 421 838 409 838 391C838 373 851 363 872 363Z" fill="#193742"/>
+<path d="M947 342C979 343 999 367 996 396C993 425 968 446 942 435L946 414C963 420 975 408 976 392C977 374 964 363 945 363Z" fill="#193742"/>
+<circle cx="367.89" cy="410.17" r="2.13" fill="#2d4753" opacity="0.26"/>
+<circle cx="397.14" cy="369.34" r="1.90" fill="#2d4753" opacity="0.27"/>
+<circle cx="325.35" cy="403.91" r="1.32" fill="#2d4753" opacity="0.24"/>
+<circle cx="661.01" cy="343.73" r="1.86" fill="#2d4753" opacity="0.37"/>
+<circle cx="625.37" cy="508.34" r="3.24" fill="#2d4753" opacity="0.35"/>
+<circle cx="513.23" cy="473.37" r="4.73" fill="#2d4753" opacity="0.31"/>
+<circle cx="596.83" cy="402.56" r="1.24" fill="#2d4753" opacity="0.34"/>
+<circle cx="526.86" cy="502.48" r="2.53" fill="#2d4753" opacity="0.32"/>
+<circle cx="201.38" cy="345.61" r="1.33" fill="#2d4753" opacity="0.19"/>
+<circle cx="577.91" cy="362.88" r="3.58" fill="#2d4753" opacity="0.33"/>
+<circle cx="204.72" cy="409.99" r="1.08" fill="#2d4753" opacity="0.20"/>
+<circle cx="633.70" cy="390.63" r="4.42" fill="#2d4753" opacity="0.36"/>
+<circle cx="447.16" cy="491.32" r="4.35" fill="#2d4753" opacity="0.29"/>
+<circle cx="413.76" cy="373.69" r="2.66" fill="#2d4753" opacity="0.27"/>
+<circle cx="710.41" cy="314.63" r="4.36" fill="#2d4753" opacity="0.38"/>
+<circle cx="601.57" cy="404.91" r="3.96" fill="#2d4753" opacity="0.34"/>
+<circle cx="361.82" cy="444.23" r="1.69" fill="#2d4753" opacity="0.25"/>
+<circle cx="501.43" cy="410.01" r="3.17" fill="#2d4753" opacity="0.31"/>
+<circle cx="223.14" cy="463.43" r="3.28" fill="#2d4753" opacity="0.20"/>
+<circle cx="197.01" cy="477.80" r="2.98" fill="#2d4753" opacity="0.19"/>
+<circle cx="371.56" cy="361.81" r="1.17" fill="#2d4753" opacity="0.26"/>
+<circle cx="483.11" cy="333.10" r="1.21" fill="#2d4753" opacity="0.30"/>
+<circle cx="179.98" cy="451.63" r="3.99" fill="#2d4753" opacity="0.19"/>
+<circle cx="521.78" cy="569.24" r="2.16" fill="#2d4753" opacity="0.31"/>
+<circle cx="607.35" cy="494.53" r="1.33" fill="#2d4753" opacity="0.35"/>
+<circle cx="171.66" cy="468.89" r="4.64" fill="#2d4753" opacity="0.18"/>
+<circle cx="337.33" cy="418.53" r="4.46" fill="#2d4753" opacity="0.25"/>
+<circle cx="547.83" cy="483.62" r="1.26" fill="#2d4753" opacity="0.32"/>
+<circle cx="400.76" cy="445.65" r="2.70" fill="#2d4753" opacity="0.27"/>
+<circle cx="518.98" cy="428.68" r="4.55" fill="#2d4753" opacity="0.31"/>
+<circle cx="652.69" cy="388.21" r="3.04" fill="#2d4753" opacity="0.36"/>
+<circle cx="281.04" cy="459.13" r="1.45" fill="#2d4753" opacity="0.22"/>
+<circle cx="283.75" cy="391.86" r="4.05" fill="#2d4753" opacity="0.23"/>
+<circle cx="236.68" cy="444.85" r="2.95" fill="#2d4753" opacity="0.21"/>
+<circle cx="753.70" cy="397.97" r="1.02" fill="#2d4753" opacity="0.40"/>
+<circle cx="473.82" cy="364.35" r="3.66" fill="#2d4753" opacity="0.30"/>
+<circle cx="515.73" cy="443.54" r="2.88" fill="#2d4753" opacity="0.31"/>
+<circle cx="560.63" cy="378.53" r="1.82" fill="#2d4753" opacity="0.33"/>
+<circle cx="391.23" cy="362.47" r="2.79" fill="#2d4753" opacity="0.27"/>
+<circle cx="214.90" cy="341.87" r="4.54" fill="#2d4753" opacity="0.20"/>
+<circle cx="325.40" cy="358.07" r="3.90" fill="#2d4753" opacity="0.24"/>
+<circle cx="571.86" cy="370.10" r="2.87" fill="#2d4753" opacity="0.33"/>
+<circle cx="720.70" cy="437.11" r="3.35" fill="#2d4753" opacity="0.39"/>
+<circle cx="253.83" cy="316.13" r="1.30" fill="#2d4753" opacity="0.21"/>
+<circle cx="668.24" cy="396.56" r="2.80" fill="#2d4753" opacity="0.37"/>
+<circle cx="334.66" cy="432.56" r="4.36" fill="#2d4753" opacity="0.24"/>
+<circle cx="534.49" cy="529.14" r="1.40" fill="#2d4753" opacity="0.32"/>
+<circle cx="615.41" cy="545.13" r="1.35" fill="#2d4753" opacity="0.35"/>
+<circle cx="743.06" cy="383.96" r="2.54" fill="#2d4753" opacity="0.40"/>
+<circle cx="692.88" cy="308.39" r="1.87" fill="#2d4753" opacity="0.38"/>
+<circle cx="505.60" cy="452.67" r="1.31" fill="#2d4753" opacity="0.31"/>
+<circle cx="256.68" cy="414.84" r="1.00" fill="#2d4753" opacity="0.22"/>
+<circle cx="353.67" cy="403.13" r="3.52" fill="#2d4753" opacity="0.25"/>
+<circle cx="596.48" cy="488.97" r="2.41" fill="#2d4753" opacity="0.34"/>
+<circle cx="453.81" cy="337.26" r="1.49" fill="#2d4753" opacity="0.29"/>
+<circle cx="474.35" cy="470.59" r="2.92" fill="#2d4753" opacity="0.30"/>
+<path d="M907 315V465" stroke="#9caeb0" stroke-width="1.5" stroke-dasharray="4 7"/>
+<text x="82" y="657" font-family="sans-serif" font-size="18" fill="#7a8c90">{{CAPTION}}</text>
+</svg>

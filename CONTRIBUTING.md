@@ -56,6 +56,8 @@ Set `kind` to `visual`, `delivery`, `authoring`, or `orchestrator`. An authoring
 
 Run `npm run catalog:sync` and `npm run bundle:sync` to refresh the index and offline resources bundled with the manual entry point. Every resource is derived from its authoring package; do not edit the bundled copy directly. Run `npm run bundle:check` before publishing. Add the skill to both README tables. Use a new version when its public instructions or assets change in a way that affects the result.
 
+For named visual directions, add optional `style_aliases` with concise English or localized names. IDs and display names already match. Aliases must resolve uniquely across visual packages after Unicode, case and separator normalization. The routing helper uses this metadata for the explicit `style` field; the director resolves free-form intent. Document each new style goal and its production inputs in the director's style-directions reference. Style selection must retain missing-input, exclusion and delivery-stage checks.
+
 ## Verify the result
 
 Run `npm run validate` for package structure and local references. For visual skills, produce a neutral composition or a small motion study and inspect it at delivery size and playback speed. For delivery skills, test the local workflow and verify a previously authorized public asset; run `npm run check:skills` for offline helper tests.

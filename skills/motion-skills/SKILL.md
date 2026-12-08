@@ -37,6 +37,10 @@ Build each new film around the product's actual purpose, audience, behavior, and
 
 ## Explicit style requests
 
+Use [style directions](references/style-directions.md) to select material, graphic, spatial or performance grammar from the brief. Accept an exact skill ID, display name or catalog `style_aliases` value in the routing helper's `style` field, including Chinese names such as `折纸`, `水墨字形` and `微缩景观`. The model resolves free-form descriptions into a style or editorial goals; the helper does not infer every style from prose. A resolved `style` takes precedence over incidental style words in `prompt`. Unknown or ambiguous styles stay unresolved.
+
+Combine styles through explicit ownership: one skill can control geometry, another surface treatment and another a verified interaction. A material request does not require the same material on real evidence, captions and every shot. Keep the product's core action readable, and use each style only where its mechanism contributes.
+
 Within this director, when the user says “做一个 fable 宣传片风格的视频”, “Fable 风格宣传片”, “Fable-style promo” or requests that launch-film style, select `fable-promo` directly. Load its returned instruction path; the single-entry installation does not register a separate Fable trigger. A separately installed Fable package retains its own invocation metadata. Preserve the requested cadence and match-cut grammar while inventing all concrete content for the topic. Load further children only to serve that concept. Do not reinterpret the request as a generic typography montage or the repository's old demonstration.
 
 For the optional routing helper, pass the exact request in `prompt`, a style alias in `style`, or `fable-promo` in `requested_skills`. A product merely named Fable does not request this style. Respect explicit exclusions; delivery-only requests continue to bypass production.

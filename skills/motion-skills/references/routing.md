@@ -1,6 +1,6 @@
 # Routing contract
 
-The model reads the brief, inspects assets and chooses the argument. The local helper makes missing prerequisites and unavailable packages visible. It uses semantic goals supplied by the model. The explicit Fable-style request is also recognized from a style field or a matching production prompt; a product name alone does not select it.
+The model reads the brief, inspects assets and chooses the argument. The local helper makes missing prerequisites and unavailable packages visible. It uses semantic goals supplied by the model. Resolve named visual directions through catalog IDs, display names and `style_aliases`; the Fable production prompt also retains its explicit-language trigger. Product names alone do not choose a visual treatment.
 
 ## Brief input
 
@@ -10,7 +10,7 @@ Pass a JSON object to `node scripts/route-skills.mjs /absolute/brief.json`.
 | --- | --- |
 | `mode` | `produce` (default), `list`, `publish-existing`, or `create-skill`; explicit modes override prompt inference |
 | `goals` | Ordered editorial goals from the table below; derive them from the brief |
-| `style` | Optional explicit style, such as `fable`, `fable-style`, or `fable-promo` |
+| `style` | Optional explicit skill ID, display name or catalog alias, such as `折纸`, `微缩景观`, `paper-fold-engineering` or `fable` |
 | `prompt` | Optional original user request; recognizes explicit Fable video-style language and requests to create or extract a reusable motion skill |
 | `assets` | Array of `{id, type, status}`; `status` is `available` or `planned` |
 | `requested_skills` | Optional skill IDs explicitly requested by the user |
@@ -47,7 +47,11 @@ The authoring child decides what reference material and validations the new tech
 | `contrast-boundary` | `contrast-model` | Maintain subject identity through complementary field regions; verify shared-edge sampling |
 | `typography` | Final copy in the brief | Support a message without becoming the film's universal main effect |
 
-Fable style is selected before supporting goals when explicitly requested. Natural-language negation suppresses this trigger; `avoid_skills` blocks an otherwise requested candidate. A structured `style` field records the operator's resolved intent; preserve the user's exclusions when constructing it. Style selection does not prove product facts or supply assets: inspect the project and author original scenes before rendering. Unknown styles do not produce a fallback.
+See [style directions](style-directions.md) for material, graphic, spatial and performance goals and their required production inputs. A plan or illustrative model may be created during production; declare it available only after inspection. A product brief alone does not supply a fold plan, character rig or scientific model.
+
+A resolved style is selected before supporting goals. The helper matches explicit IDs, display names and aliases after Unicode normalization, case folding and separator normalization. The model resolves free-form language before filling `style`. Natural-language negation suppresses the legacy Fable prompt trigger; `avoid_skills` blocks any otherwise selected candidate. A nonempty structured `style` takes precedence over incidental prompt language. Unknown and ambiguous explicit styles produce requirements without selecting a fallback. Style selection does not verify product facts or supply assets.
+
+The single-entry installation bundles these directions as offline resources. Follow [installation](installation.md), load each resolver result's `path` and resolve resources from `package_root`. Installed siblings and bundled references share the same prerequisite and exclusion checks; no additional global skill installation is required.
 
 The route output contains proposals in requested goal order, blocked goals, explicit requests, excluded packages, and unresolved production requirements. Select the relevant candidates per shot. Do not assemble the catalog table top to bottom. The helper may return several primary candidates for different goals; it never means that all should animate at once.
 

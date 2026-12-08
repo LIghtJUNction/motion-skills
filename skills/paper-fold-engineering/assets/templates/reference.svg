@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">Connected paper faces</title>
+<desc id="desc">A flat face graph and the same connected strip raised around two creases. Neutral geometry only.</desc>
+<rect width="1200" height="720" fill="#f6f7f4"/>
+<path d="M68 567H1132" stroke="#d9e0d8"/>
+<path d="M100 358H460V502H100Z" fill="#fff" stroke="#6c8275" stroke-width="2"/>
+<path d="M220 358V502M340 358V502" fill="none" stroke="#638a76" stroke-width="2" stroke-dasharray="6 8"/>
+<path d="M120 374H200M240 374H320M360 374H440" stroke="#d7e1d8" stroke-width="3"/>
+<path d="M220 347V331M340 347V331" stroke="#749584" stroke-width="2"/>
+<circle cx="220" cy="324" r="4" fill="#749584"/><circle cx="340" cy="324" r="4" fill="#749584"/>
+<path d="M480 392C540 322 590 302 641 315" fill="none" stroke="#749584" stroke-width="2" stroke-dasharray="6 9"/>
+<path d="M631 303L645 316L627 321" fill="none" stroke="#749584" stroke-width="2"/>
+<ellipse cx="866" cy="539" rx="222" ry="22" fill="#dfe5dd"/>
+<polygon points="625.0,495.0 775.0,495.0 847.0,543.0 697.0,543.0" fill="#e6eee7" stroke="#738e7b" stroke-width="2" stroke-linejoin="round"/>
+<path d="M625,499 L775.0,499" stroke="#93a993" stroke-width="2"/>
+<polygon points="775.0,495.0 857.9,351.2 929.9,399.2 847.0,543.0" fill="#afc5b5" stroke="#738e7b" stroke-width="2" stroke-linejoin="round"/>
+<path d="M775.0,499 L857.9,355.25" stroke="#93a993" stroke-width="2"/>
+<polygon points="857.9,351.2 1007.9,351.2 1079.9,399.2 929.9,399.2" fill="#f8faf5" stroke="#738e7b" stroke-width="2" stroke-linejoin="round"/>
+<path d="M857.9,355.25 L1007.9,355.25" stroke="#93a993" stroke-width="2"/>
+<circle cx="775" cy="495" r="4" fill="#476e58"/><circle cx="847" cy="543" r="4" fill="#476e58"/>
+<text x="82" y="127" font-family="sans-serif" font-size="38" fill="#29483a">{{TITLE}}</text>
+<text x="84" y="630" font-family="sans-serif" font-size="18" fill="#6d8074">{{CAPTION}}</text>
+</svg>

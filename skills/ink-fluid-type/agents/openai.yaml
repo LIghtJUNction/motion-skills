@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ink Fluid Type"
+  short_description: "Shape readable marks with bounded ink flow"
+  default_prompt: "Use $ink-fluid-type to animate this product's lettering or motif through original ink flow while preserving a readable settled form."

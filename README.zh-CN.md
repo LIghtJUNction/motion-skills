@@ -20,6 +20,12 @@ https://github.com/user-attachments/assets/e4fe2b5b-26d7-4407-b4eb-aa8d132c8a95
 
 ## 风格预览
 
+新增 [16 种风格及完整 SVG 图谱](docs/style-atlas.md)。每项拥有独立制作规则、输入条件与组合约定，均随唯一主技能内置，按需读取。
+
+| [折纸结构](skills/paper-fold-engineering/SKILL.md) | [水墨字形](skills/ink-fluid-type/SKILL.md) | [复古电视广告](skills/retro-broadcast-design/SKILL.md) | [像素世界](skills/pixel-world-cinema/SKILL.md) |
+| --- | --- | --- | --- |
+| [![折纸结构](skills/paper-fold-engineering/assets/templates/reference.svg)](skills/paper-fold-engineering/assets/templates/reference.svg) | [![水墨字形](skills/ink-fluid-type/assets/templates/reference.svg)](skills/ink-fluid-type/assets/templates/reference.svg) | [![复古电视广告](skills/retro-broadcast-design/assets/templates/reference.svg)](skills/retro-broadcast-design/assets/templates/reference.svg) | [![像素世界](skills/pixel-world-cinema/assets/templates/reference.svg)](skills/pixel-world-cinema/assets/templates/reference.svg) |
+
 六张原创矢量研究图，分别展示形态、空间、节奏与焦点的不同组织方法。点击图片可查看完整、可编辑的 SVG。这些是静态构图，制作视频时需要根据主题重新安排画面关系与时间。
 
 | [点云形态](skills/cinematic-point-cloud/SKILL.md) | [空间层级](skills/spatial-interface-motion/SKILL.md) | [文字节奏](skills/soft-type-reveals/SKILL.md) |
@@ -31,6 +37,8 @@ https://github.com/user-attachments/assets/e4fe2b5b-26d7-4407-b4eb-aa8d132c8a95
 | [![流场线条研究](docs/styles/flow-field.svg)](docs/styles/flow-field.svg) | [![地图聚焦研究](docs/styles/orbital-map.svg)](docs/styles/orbital-map.svg) | [![配色构成研究](docs/styles/palette-composition.svg)](docs/styles/palette-composition.svg) |
 
 ## 技能目录
+
+当前共 **33 个技能包：1 个主技能、30 个视觉技能、1 个发布技能、1 个创作技能**。
 
 | 技能 | 解决的表达问题 |
 | --- | --- |
@@ -50,9 +58,25 @@ https://github.com/user-attachments/assets/e4fe2b5b-26d7-4407-b4eb-aa8d132c8a95
 | [分层遮罩揭示](skills/layered-mask-reveal/SKILL.md) | 用稳定开孔或一致的覆盖层运动，逐步呈现有意义的隐藏内容 |
 | [主体跟随标注](skills/subject-registered-overlays/SKILL.md) | 让特征标注与遮罩随主体运动，并正确处理遮挡和切镜 |
 | [图底反相](skills/figure-ground-inversion/SKILL.md) | 通过互补遮罩，让有意义的轮廓在双明暗区域中保持可辨识 |
+| [折纸结构](skills/paper-fold-engineering/SKILL.md) | 用面、折痕与连接关系表达结构展开。 |
+| [黏土定格](skills/clay-stop-motion/SKILL.md) | 用停格姿态、替换形体和接触关系表达变化。 |
+| [纤维微观世界](skills/fiber-macro-worlds/SKILL.md) | 以线圈、缝线和一致的纤维尺度组织形体。 |
+| [透光布料](skills/fabric-light-sculpture/SKILL.md) | 用固定点、褶皱与透射光表现布料。 |
+| [水墨字形](skills/ink-fluid-type/SKILL.md) | 让墨流汇聚到原创轮廓并稳定可读。 |
+| [粉笔手绘](skills/chalk-drawn-motion/SKILL.md) | 让粉笔颗粒随关节姿态和绘制进度运动。 |
+| [工程手稿](skills/archival-schematic/SKILL.md) | 让原创工程线稿、关节状态和标注一致。 |
+| [复古电视广告](skills/retro-broadcast-design/SKILL.md) | 以清楚的图形表达组织克制的模拟电视质感。 |
+| [微缩景观](skills/miniature-diorama/SKILL.md) | 用微缩空间与局部事件解释有含义的关系。 |
+| [弹性角色表演](skills/elastic-character-performance/SKILL.md) | 以角色意图、接触约束和弹性形变表达响应。 |
+| [机械装配编排](skills/mechanical-assembly-choreography/SKILL.md) | 按部件依赖与间隙展示连接界面。 |
+| [连续地形穿行](skills/continuous-terrain-flight/SKILL.md) | 用连续空间和镜头路线表达距离与尺度。 |
+| [笔触场景](skills/painterly-scene-motion/SKILL.md) | 让色块与笔触附着于运动中的立体表面。 |
+| [像素世界](skills/pixel-world-cinema/SKILL.md) | 以栅格、剪影、离散姿态和分层纵深组织场景。 |
+| [科学微距](skills/scientific-macro-cinema/SKILL.md) | 以稳定焦点、明确尺度与证据边界解释微小结构。 |
+| [抽象场雕塑](skills/abstract-field-sculpture/SKILL.md) | 让连续表面或轮廓承担有意义的形态变化。 |
 | [GitHub Video Embed](skills/github-video-embed/SKILL.md) | 将获准发布的视频嵌入 GitHub README 并验证播放 |
 
-仓库包含 **17 个源技能包：1 个主路由、14 个视觉技法、1 个发布流程、1 个技能创作流程**。默认只安装 `motion-skills`；其余 **16 个方法**随主技能作为内部资源提供，不会注册为一组全局入口。源码包仍可按明确需求单独安装。每个方法保留自己的指令、参考资料和必要脚本。
+仓库包含 **33 个源技能包：1 个主路由、30 个视觉技法、1 个发布流程、1 个技能创作流程**。默认只安装 `motion-skills`；其余 **32 个方法**随主技能作为内部资源提供，不会注册为一组全局入口。源码包仍可按明确需求单独安装。每个方法保留自己的指令、参考资料和必要脚本。
 
 ## 安装、更新与调用
 
@@ -127,7 +151,7 @@ npm run inspect:delivery -- --video dist/project.mp4 \
   --plan /absolute/project/plan.json --out dist/inspection
 ```
 
-编译器与成片检查器随主技能一起携带，安装后也可直接运行其 `scripts/` 目录内的命令。媒体检查使用 FFmpeg 和 FFprobe，没有新增 npm 依赖。报告分别记录技术检查、视觉审阅、完整播放和音画对齐，尚未执行的审阅保持待检查。镜头数量、相机运动、配乐结构与风格均由具体作品决定。
+以上 npm 命令在完整仓库中运行；`npm run render` 使用仓库的渲染引擎。单独安装主技能时，自带计划编译器 `scripts/production-plan.mjs` 和成片检查器 `scripts/inspect-delivery.mjs`，可通过 Node 直接运行，渲染则使用项目自己的引擎。媒体检查使用 FFmpeg 和 FFprobe，没有新增 npm 依赖。报告分别记录技术检查、视觉审阅、完整播放和音画对齐，尚未执行的审阅保持待检查。镜头数量、相机运动、配乐结构与风格均由具体作品决定。
 
 本轮吸收 Lemo-Opuscar 与 iart.ai Motion Skills 的制作方法，具体来源版本、实现映射和复用边界见[研究整合记录](docs/research-integration.md)。
 
@@ -176,7 +200,7 @@ npm ci
 npm run render -- --scene /absolute/product-scene.mjs --duration 30 --output dist/product.mp4
 ```
 
-新场景可以调用选中的子技能模块，也能使用其他渲染器。指定自定义场景时必须提供 `--duration`，避免沿用示例片的时长。项目文案与成片放在技能包之外。需要发布时再调用 `$github-video-embed`，它可以直接处理已有视频。
+新场景可以调用选中的子技能模块，也能使用其他渲染器。指定自定义场景时必须提供 `--duration`，避免沿用示例片的时长。项目文案与成片放在技能包之外。需要发布时通过 `$motion-skills` 提出请求，由主路由读取内置 `github-video-embed` 流程处理已有视频；单独安装过该技能的用户也可直接调用 `$github-video-embed`。
 
 ## 创意多样性回归
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Miniature Diorama"
+  short_description: "Explain a product through a coherent miniature world"
+  default_prompt: "Use $miniature-diorama to design a product-specific miniature scene whose layout, scale and local action reveal useful relationships."

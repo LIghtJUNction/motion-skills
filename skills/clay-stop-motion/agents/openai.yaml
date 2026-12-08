@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clay Stop Motion"
+  short_description: "Shape tactile clay through deliberate held poses"
+  default_prompt: "Use $clay-stop-motion to explain this product through an original tactile scene with purposeful clay poses and visible material continuity."

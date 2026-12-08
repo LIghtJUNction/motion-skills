@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Surface-bound pigment and grouped values study</title><desc id="desc">A folded abstract surface uses broad warm and cool value planes, with directional marks clipped to each plane. The composition demonstrates painted surface attachment without a copied subject.</desc>
+<defs><clipPath id="left"><path d="m170 148 259-49 97 109-251 125Z"/></clipPath><clipPath id="middle"><path d="m275 333 251-125 204 91-279 139Z"/></clipPath><clipPath id="right"><path d="m451 438 279-139 69 130-289 99Z"/></clipPath></defs>
+<rect width="960" height="600" fill="#f2e8d5"/>
+<path d="m107 479 576-39 170 73-496 50Z" fill="#d6cab5"/>
+<path d="m170 148 259-49 97 109-251 125Z" fill="#d4ab4e"/>
+<path d="m275 333 251-125 204 91-279 139Z" fill="#285e69"/>
+<path d="m451 438 279-139 69 130-289 99Z" fill="#b85742"/>
+<g clip-path="url(#left)" stroke-linecap="square"><path d="m174 201 278-89m-223 137 230-85m-212 121 216-76" stroke="#f1d28c" stroke-width="28"/><path d="m190 164 77-18m86-11 101-23m-204 88 142-34" stroke="#956e36" stroke-width="9"/><path d="m225 244 35-8m40-2 44-15m-48 70 50-17" stroke="#c68b41" stroke-width="16"/></g>
+<g clip-path="url(#middle)" stroke-linecap="square"><path d="m294 341 249-104m-199 144 270-117m-200 132 267-110" stroke="#417c7b" stroke-width="29"/><path d="m416 288 60-24m42-1 72-22m-157 103 90-40m-22 64 66-27" stroke="#8ab09b" stroke-width="11"/><path d="m300 359 38-11m241-47 84-40m-201 137 90-27" stroke="#153e52" stroke-width="15"/></g>
+<g clip-path="url(#right)" stroke-linecap="square"><path d="m480 445 252-101m-214 144 243-99" stroke="#da8862" stroke-width="28"/><path d="m490 470 66-28m35-12 81-30m-151 112 92-30" stroke="#883b3d" stroke-width="12"/><path d="m598 438 71-29m19-3 54-24" stroke="#efbe8e" stroke-width="9"/></g>
+<g fill="none" stroke="#433e35" stroke-width="3"><path d="m170 148 105 185 176 105 59 90"/><path d="m429 99 97 109 204 91 69 130"/></g>
+<g transform="translate(76 90)"><path d="m0 0 30-5 8 12-30 5Z" fill="#d4ab4e"/><path d="m0 26 30-5 8 12-30 5Z" fill="#285e69"/><path d="m0 52 30-5 8 12-30 5Z" fill="#b85742"/></g>
+</svg>

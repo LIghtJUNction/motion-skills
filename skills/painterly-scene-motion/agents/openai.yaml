@@ -1,0 +1,4 @@
+interface:
+  display_name: "Painterly Scene Motion"
+  short_description: "Animate surface-bound strokes in dimensional scenes"
+  default_prompt: "Use $painterly-scene-motion to design a product-specific motion study with original subjects, composition and pacing."

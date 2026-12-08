@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chalk Drawn Motion"
+  short_description: "Animate expressive chalk marks with stable pigment"
+  default_prompt: "Use $chalk-drawn-motion to develop a product-specific drawn performance with coherent pigment, readable poses, and a fresh composition."

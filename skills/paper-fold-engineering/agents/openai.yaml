@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Fold Engineering"
+  short_description: "Build paper forms from meaningful fold constraints"
+  default_prompt: "Use $paper-fold-engineering to design an original paper transformation for this product, with a valid hinge plan and a readable final form."

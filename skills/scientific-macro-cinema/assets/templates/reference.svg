@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Editable neutral mechanism study">
+<title>{{TITLE}}</title>
+<defs>
+<radialGradient id="host"><stop stop-color="#d9efeb"/><stop offset="1" stop-color="#a4cac7"/></radialGradient>
+<radialGradient id="unit"><stop stop-color="#ecf7f4"/><stop offset=".72" stop-color="#77aaa6"/><stop offset="1" stop-color="#32776f"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="#f3f7f5"/>
+<path d="M124 376C88 288 145 190 244 174C359 145 442 217 462 313C489 393 433 480 334 498C223 522 147 470 124 376Z" fill="url(#host)" stroke="#629691" stroke-width="2"/>
+<path d="M148 367C119 294 169 213 251 200C346 176 414 237 431 317C453 383 405 455 323 470C232 490 169 446 148 367Z" fill="none" stroke="#e5f6ed" stroke-width="7"/>
+<g transform="translate(421 338) scale(.14)"><path d="M-136 -34C-99 -99 -43 -106 14 -71C73 -96 133 -61 133 4C134 59 85 91 28 73C-24 108 -104 85 -123 30C-149 17 -155 -12 -136 -34Z" fill="url(#unit)" stroke="#31766e" stroke-width="3"/><ellipse cx="7" cy="7" rx="48" ry="28" fill="#bbd9ce"/></g>
+<ellipse cx="409.24" cy="383.55" rx="19" ry="15" transform="rotate(24 409.24 383.55)" fill="url(#unit)"/>
+<ellipse cx="376.00" cy="421.23" rx="19" ry="15" transform="rotate(48 376.00 421.23)" fill="url(#unit)"/>
+<ellipse cx="327.03" cy="444.52" rx="19" ry="15" transform="rotate(72 327.03 444.52)" fill="url(#unit)"/>
+<ellipse cx="270.78" cy="449.39" rx="19" ry="15" transform="rotate(96 270.78 449.39)" fill="url(#unit)"/>
+<ellipse cx="217.00" cy="434.99" rx="19" ry="15" transform="rotate(120 217.00 434.99)" fill="url(#unit)"/>
+<ellipse cx="174.97" cy="403.83" rx="19" ry="15" transform="rotate(144 174.97 403.83)" fill="url(#unit)"/>
+<ellipse cx="151.97" cy="361.29" rx="19" ry="15" transform="rotate(168 151.97 361.29)" fill="url(#unit)"/>
+<ellipse cx="151.97" cy="314.71" rx="19" ry="15" transform="rotate(192 151.97 314.71)" fill="url(#unit)"/>
+<ellipse cx="174.97" cy="272.17" rx="19" ry="15" transform="rotate(216 174.97 272.17)" fill="url(#unit)"/>
+<ellipse cx="217.00" cy="241.01" rx="19" ry="15" transform="rotate(240 217.00 241.01)" fill="url(#unit)"/>
+<ellipse cx="270.78" cy="226.61" rx="19" ry="15" transform="rotate(264 270.78 226.61)" fill="url(#unit)"/>
+<ellipse cx="327.03" cy="231.48" rx="19" ry="15" transform="rotate(288 327.03 231.48)" fill="url(#unit)"/>
+<ellipse cx="376.00" cy="254.77" rx="19" ry="15" transform="rotate(312 376.00 254.77)" fill="url(#unit)"/>
+<ellipse cx="409.24" cy="292.45" rx="19" ry="15" transform="rotate(336 409.24 292.45)" fill="url(#unit)"/>
+<ellipse cx="292" cy="338" rx="54" ry="44" fill="#d0e1d3" stroke="#82aaa0" stroke-width="2"/>
+<ellipse cx="421" cy="338" rx="29" ry="25" fill="none" stroke="#b76631" stroke-width="3"/>
+<path d="M450 326L632 230M450 350L632 472" fill="none" stroke="#b76631" stroke-dasharray="6 7" stroke-width="2"/>
+<circle cx="826" cy="351" r="207" fill="#e6eeeb" stroke="#9bb5ab" stroke-width="1.5"/>
+<g transform="translate(826 351)">
+<path d="M-136 -34C-99 -99 -43 -106 14 -71C73 -96 133 -61 133 4C134 59 85 91 28 73C-24 108 -104 85 -123 30C-149 17 -155 -12 -136 -34Z" fill="url(#unit)" stroke="#31766e" stroke-width="3"/>
+<path d="M-106 -23C-78 -68 -40 -72 1 -49C64 -71 102 -45 105 2C106 42 72 65 25 50C-18 78 -81 61 -96 22" fill="none" stroke="#d8f0e2" stroke-width="12" stroke-linecap="round"/>
+<ellipse cx="7" cy="7" rx="48" ry="28" fill="#bbd9ce"/>
+</g>
+<path d="M738 529H914M738 522V536M914 522V536" fill="none" stroke="#285c55" stroke-width="3"/>
+<text x="826" y="584" fill="#285c55" text-anchor="middle" font-size="19" font-family="DejaVu Sans, Arial, sans-serif">{{ITEM}}</text>
+<g fill="#244c46" font-family="DejaVu Sans, Arial, sans-serif"><text x="56" y="75" font-size="34">{{TITLE}}</text><text x="56" y="631" font-size="21">{{CAPTION}}</text></g>
+</svg>

@@ -12,6 +12,19 @@ function strings(value, field) {
   return [...new Set(value)];
 }
 
+function normalizeStyle(value) {
+  return value.normalize('NFKC').trim().toLowerCase().replace(/[\s_]+/g, '-');
+}
+
+// A style field records resolved user intent. Aliases belong to the catalog,
+// so new style packages do not require another product-specific routing rule.
+function matchStyle(brief, catalog) {
+  const value = normalizeStyle(brief.style ?? '');
+  if (!value) return [];
+  return catalog.skills.filter(item => item.kind === 'visual' &&
+    [item.id, item.name, ...(item.style_aliases ?? [])].some(alias => normalizeStyle(alias) === value));
+}
+
 // This named style is an explicit request, not a guess from a product name.
 function requestsFableStyle(brief) {
   for (const field of ['style', 'prompt']) {
@@ -44,7 +57,21 @@ export function routeBrief(brief, catalog, availability) {
   const goals = strings(brief.goals, 'goals');
   const mode = brief.mode ?? (requested.includes('create-motion-skill') || goals.includes('create-motion-skill') || requestsSkillAuthoring(brief.prompt) ? 'create-skill' : 'produce');
   if (!['produce', 'list', 'publish-existing', 'create-skill'].includes(mode)) throw new Error(`Unknown mode: ${mode}`);
-  if (mode === 'produce' && namedStyle && !goals.includes('style-fable')) goals.unshift('style-fable');
+  const styleMatches = matchStyle(brief, catalog);
+  const hasStyle = Boolean(brief.style?.trim());
+  if (mode === 'produce') {
+    if (styleMatches.length === 1) {
+      const goal = styleMatches[0].routing?.goals?.[0];
+      if (goal) {
+        const existing = goals.indexOf(goal);
+        if (existing >= 0) goals.splice(existing, 1);
+        goals.unshift(goal);
+      }
+      else if (!goal && !requested.includes(styleMatches[0].id)) requested.unshift(styleMatches[0].id);
+    } else if (!hasStyle && namedStyle && !goals.includes('style-fable')) {
+      goals.unshift('style-fable');
+    }
+  }
   const avoided = strings(brief.avoid_skills, 'avoid_skills');
   for (const key of ['reduced_motion', 'publication_authorized']) {
     if (brief[key] !== undefined && typeof brief[key] !== 'boolean') throw new Error(`${key} must be boolean.`);
@@ -101,6 +128,11 @@ export function routeBrief(brief, catalog, availability) {
     if (!delivery?.eligible) result.requirements.push(...(delivery?.reasons ?? ['Delivery package is missing.']));
     if (!result.requirements.length) result.proposals.push({ goal: 'delivery', candidates: [delivery] });
     return result;
+  }
+  if (hasStyle && styleMatches.length !== 1) {
+    result.requirements.push(styleMatches.length
+      ? `Ambiguous explicit style: ${brief.style}. Use a unique skill id.`
+      : `Unknown explicit style: ${brief.style}. Resolve it to a registered style or an original art direction.`);
   }
   for (const id of requested) {
     const item = candidates.find(candidate => candidate.id === id);

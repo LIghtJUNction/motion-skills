@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Component interface and ordered separation study</title><desc id="desc">Three abstract assembly layers retain matching attachment points while separating along a declared axis. A small assembled inset shows the settled relationship.</desc>
+<defs><linearGradient id="metal" x2="0" y2="1"><stop stop-color="#eff1ef"/><stop offset="1" stop-color="#b6bdb8"/></linearGradient><filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="12"/></filter></defs>
+<rect width="960" height="600" fill="#f5f3ed"/>
+<ellipse cx="510" cy="494" rx="215" ry="35" fill="#294342" opacity=".12" filter="url(#shadow)"/>
+<g fill="none" stroke="#aab5ae" stroke-width="2" stroke-dasharray="5 8"><path d="M288 198V406M580 138V346M700 204V412M410 264V472"/></g>
+<g stroke="#344744" stroke-width="2" stroke-linejoin="round">
+<path d="m264 386 312-68 148 78-312 78Z" fill="#2b4843"/><path d="m264 386 148 88v34l-148-86Z" fill="#203630"/><path d="m412 474 312-78v34l-312 78Z" fill="#43665a"/>
+<path d="m307 385 268-57 103 56-269 64Z" fill="#99b49d"/><path d="m348 390 227-48 58 32-227 50Z" fill="#183f38"/>
+<path d="m264 282 312-68 148 78-312 78Z" fill="url(#metal)"/><path d="m264 282 148 88v15l-148-86Z" fill="#8d9a92"/><path d="m412 370 312-78v15l-312 78Z" fill="#c2ccc3"/>
+<path d="m376 286 178-39 56 30-178 41Z" fill="#d5b66c"/><path d="m376 286 56 32v11l-56-32Z" fill="#927748"/>
+<path d="m264 162 312-68 148 78-312 78Z" fill="#ecece5"/><path d="m264 162 148 88v28l-148-86Z" fill="#b9c1b9"/><path d="m412 250 312-78v28l-312 78Z" fill="#d3d8d0"/>
+<path d="m362 166 198-43 67 34-198 46Z" fill="#314f48"/>
+</g>
+<g fill="#d7b969" stroke="#675538" stroke-width="1.5"><ellipse cx="288" cy="160" rx="7" ry="4"/><ellipse cx="580" cy="101" rx="7" ry="4"/><ellipse cx="700" cy="170" rx="7" ry="4"/><ellipse cx="410" cy="236" rx="7" ry="4"/></g>
+<path d="M794 390v-96m-8 11 8-11 8 11" fill="none" stroke="#758c80" stroke-width="3"/>
+<g transform="translate(60 420) scale(.28)" stroke="#496056" stroke-width="3"><path d="m0 0 210-46 104 56-210 52Z" fill="#ecece5"/><path d="m0 0 104 62v48L0 46Z" fill="#9aa99e"/><path d="m104 62 210-52v48l-210 52Z" fill="#3c5d50"/></g>
+</svg>

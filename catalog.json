@@ -5,9 +5,9 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "path": "skills/motion-skills",
-      "description": "Install one manual director with offline technique resources; develop original visual arguments, compose shared production timing, inspect encoded output, and prepare new methods for human review without registering global children.",
+      "description": "Install one manual director with offline technique resources, named style routing, shared geometry/material/camera ownership and production timing; inspect encoded output and prepare new methods for human review.",
       "tags": [
         "orchestrator",
         "manual",
@@ -44,14 +44,24 @@
         ],
         "requires_any": [],
         "role": "primary"
-      }
+      },
+      "style_aliases": [
+        "fable",
+        "fable-style",
+        "fable-style promo",
+        "fable style launch-film",
+        "fable launch-film",
+        "fable 风格",
+        "fable 宣传片风格",
+        "fable-style launch-film"
+      ]
     },
     {
       "id": "cinematic-point-cloud",
       "name": "Cinematic Point Cloud",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "path": "skills/cinematic-point-cloud",
-      "description": "Adapt coherent point geometry with optional rest-pose deformation, raster materials and visibility fields; preserve identity independently of image texture.",
+      "description": "Adapt coherent sampled geometry with stable identities, rest-pose deformation, colored splats, bounded instances and separate visibility fields; preserve material ownership and evidence status.",
       "tags": [
         "point-cloud",
         "morph",
@@ -386,6 +396,542 @@
         ],
         "role": "primary"
       }
+    },
+    {
+      "id": "paper-fold-engineering",
+      "name": "Paper Fold Engineering",
+      "version": "0.1.0",
+      "path": "skills/paper-fold-engineering",
+      "description": "Build product-specific paper transformations, cut-paper structures and folded scenes from explicit faces, creases and attachments. Use when flat-to-volume construction, compactness or crafted structure carries the message. Design the topology and staging for the subject; avoid copied folding sequences, arbitrary paper scenery and physically unsupported assembly claims.",
+      "tags": [
+        "paper",
+        "fold",
+        "construction",
+        "material"
+      ],
+      "preview": "skills/paper-fold-engineering/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "style-paper-fold"
+        ],
+        "requires_any": [
+          [
+            "fold-plan",
+            "hinged-mesh"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "折纸",
+        "纸艺",
+        "origami",
+        "paper fold"
+      ]
+    },
+    {
+      "id": "clay-stop-motion",
+      "name": "Clay Stop Motion",
+      "version": "0.1.0",
+      "path": "skills/clay-stop-motion",
+      "description": "Create product-specific tactile scenes using sculpted clay surfaces, deliberate held poses, replacement parts and readable cross sections. Use when making, reshaping or revealing material carries the story. Design original silhouettes and actions; avoid a universal mascot, cosmetic clay filters and unsupported claims about real material behavior.",
+      "tags": [
+        "clay",
+        "stop-motion",
+        "poses",
+        "material"
+      ],
+      "preview": "skills/clay-stop-motion/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "style-clay"
+        ],
+        "requires_any": [
+          [
+            "pose-design",
+            "clay-model"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "黏土",
+        "黏土定格",
+        "粘土",
+        "clay",
+        "claymation"
+      ]
+    },
+    {
+      "id": "fiber-macro-worlds",
+      "name": "Fiber Macro Worlds",
+      "version": "0.1.0",
+      "path": "skills/fiber-macro-worlds",
+      "description": "Build product-specific textile scenes from coherent stitches, loops, woven strands and close-up material scale. Use when interconnection, softness, repeated construction or craft is central to the message. Design new structures and motion from the product; avoid generic knitted scenery, texture-only reskins and unmeasured material claims.",
+      "tags": [
+        "textile",
+        "fiber",
+        "macro",
+        "material"
+      ],
+      "preview": "skills/fiber-macro-worlds/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "style-fiber"
+        ],
+        "requires_any": [
+          [
+            "surface-design",
+            "surface-model"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "钩针",
+        "编织",
+        "纤维微观",
+        "crochet",
+        "knitted world"
+      ]
+    },
+    {
+      "id": "fabric-light-sculpture",
+      "name": "Fabric Light Sculpture",
+      "version": "0.1.0",
+      "path": "skills/fabric-light-sculpture",
+      "description": "Design product-specific fabric motion through explicit attachments, coherent folds, surface markings and controlled transmitted light. Use when softness, tension, drape or light passing through a surface carries the message. Rebuild the cloth layout and lighting for each brief; avoid generic waving sheets and unsupported physical material claims.",
+      "tags": [
+        "cloth",
+        "drape",
+        "light",
+        "material"
+      ],
+      "preview": "skills/fabric-light-sculpture/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "style-fabric-light"
+        ],
+        "requires_any": [
+          [
+            "cloth-layout",
+            "cloth-model"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "透光布料",
+        "布料光雕",
+        "布料",
+        "fabric light",
+        "cloth light"
+      ]
+    },
+    {
+      "id": "ink-fluid-type",
+      "name": "Ink Fluid Type",
+      "version": "0.1.0",
+      "path": "skills/ink-fluid-type",
+      "description": "Shape product-specific lettering or vector motifs with bounded ink flow, pooling, edge diffusion and deliberate settling. Use when emergence, transformation or a drawn material voice serves the message. Preserve readable final forms and author new flow fields for each brief; avoid generic smoky titles, copied brush compositions and invented fluid-physics claims.",
+      "tags": [
+        "ink",
+        "flow",
+        "typography",
+        "material"
+      ],
+      "preview": "skills/ink-fluid-type/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "style-ink-flow"
+        ],
+        "requires_any": [
+          [
+            "glyph-outlines",
+            "vector-motif"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "水墨字形",
+        "水墨",
+        "墨流",
+        "ink flow",
+        "fluid type"
+      ]
+    },
+    {
+      "id": "chalk-drawn-motion",
+      "name": "Chalk Drawn Motion",
+      "version": "0.1.0",
+      "path": "skills/chalk-drawn-motion",
+      "description": "Animate chalk-like marks, cutout shapes and articulated drawings on a tactile ground. Use for approachable explanations, handmade identity and expressive diagram or character motion when visible drawing helps communicate the product. Design the subjects, stroke behavior and rhythm from the brief; reject copied classroom scenes and template reskins.",
+      "tags": [
+        "chalk",
+        "drawing",
+        "articulation",
+        "handmade"
+      ],
+      "preview": "skills/chalk-drawn-motion/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "drawn-explanation"
+        ],
+        "requires_any": [
+          [
+            "drawing-plan",
+            "vector-artwork"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "粉笔",
+        "粉笔手绘",
+        "chalk",
+        "chalk animation"
+      ]
+    },
+    {
+      "id": "archival-schematic",
+      "name": "Archival Schematic",
+      "version": "0.1.0",
+      "path": "skills/archival-schematic",
+      "description": "Turn original technical drawings into an archival-style moving explanation through linework, restrained paper material, registered annotations and articulated mechanisms. Use for invention, construction or design reasoning when the relationships deserve inspection. Derive geometry and motion from the product; avoid copied historical pages, decorative pseudoscience and fixed notebook templates.",
+      "tags": [
+        "technical-drawing",
+        "paper",
+        "mechanism",
+        "annotation"
+      ],
+      "preview": "skills/archival-schematic/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "mechanical-drawing"
+        ],
+        "requires_any": [
+          [
+            "mechanism-model",
+            "illustrative-mechanism"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "工程手稿",
+        "档案手稿",
+        "archival drawing",
+        "engineering manuscript"
+      ]
+    },
+    {
+      "id": "retro-broadcast-design",
+      "name": "Retro Broadcast Design",
+      "version": "0.1.0",
+      "path": "skills/retro-broadcast-design",
+      "description": "Create an expressive retro broadcast treatment using graphic bursts, bold product staging, character or cutout performance and restrained analog texture. Use for playful launches or culturally appropriate nostalgic communication. Rebuild the visual argument, copy and edit around the product; avoid copied commercials, compulsory mascots and generic VHS overlays.",
+      "tags": [
+        "broadcast",
+        "graphic-staging",
+        "analog",
+        "editing"
+      ],
+      "preview": "skills/retro-broadcast-design/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "playful-broadcast"
+        ],
+        "requires_any": [
+          [
+            "product-scene-plan"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "复古电视",
+        "九十年代广告",
+        "复古广告",
+        "retro broadcast",
+        "retro commercial"
+      ]
+    },
+    {
+      "id": "miniature-diorama",
+      "name": "Miniature Diorama",
+      "version": "0.1.0",
+      "path": "skills/miniature-diorama",
+      "description": "Compose a bounded miniature world with legible layers, a coherent ground plane and selective local motion. Use for systems, places and processes that become clearer as a spatial model. Derive its layout, scale hierarchy and camera from the product; omit decorative cities, copied floating islands and template scene substitutions.",
+      "tags": [
+        "miniature",
+        "spatial-model",
+        "orthographic",
+        "local-events"
+      ],
+      "preview": "skills/miniature-diorama/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "miniature-world"
+        ],
+        "requires_any": [
+          [
+            "semantic-map",
+            "spatial-model"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "微缩景观",
+        "微缩世界",
+        "diorama",
+        "miniature world"
+      ]
+    },
+    {
+      "id": "elastic-character-performance",
+      "name": "Elastic Character Performance",
+      "version": "0.1.0",
+      "path": "skills/elastic-character-performance",
+      "description": "Stage original elastic characters or personified objects with readable intent, squash and stretch, contact-aware motion and coherent translucent or soft material. Use for playful product behavior, onboarding and expressive cause-and-response scenes. Design the cast, action and rhythm from the product; avoid interchangeable mascots, rainbow lineups and copied comedy beats.",
+      "tags": [
+        "character",
+        "elasticity",
+        "acting",
+        "contact"
+      ],
+      "preview": "skills/elastic-character-performance/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "character-response"
+        ],
+        "requires_any": [
+          [
+            "character-plan",
+            "character-rig"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "弹性角色",
+        "果冻角色",
+        "elastic character",
+        "gummy character"
+      ]
+    },
+    {
+      "id": "mechanical-assembly-choreography",
+      "name": "Mechanical Assembly Choreography",
+      "version": "0.1.0",
+      "path": "skills/mechanical-assembly-choreography",
+      "description": "Explain a product through ordered assembly, exploded views, moving housings and visible interfaces. Use when part relationships, service access or modular construction carry the message. Derive part geometry, motion dependencies, camera and rhythm from the actual subject; reject generic flying parts, template reskins and unsupported manufacturing claims.",
+      "tags": [
+        "assembly",
+        "components",
+        "interfaces",
+        "camera"
+      ],
+      "preview": "skills/mechanical-assembly-choreography/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "component-assembly"
+        ],
+        "requires_any": [
+          [
+            "assembly-model",
+            "subject-model"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "机械装配",
+        "机械拆解",
+        "爆炸图",
+        "mechanical assembly",
+        "exploded assembly"
+      ]
+    },
+    {
+      "id": "continuous-terrain-flight",
+      "name": "Continuous Terrain Flight",
+      "version": "0.1.0",
+      "path": "skills/continuous-terrain-flight",
+      "description": "Design continuous journeys through a coherent landscape or spatial scene using grounded camera paths, near-to-far parallax and purposeful landmarks. Use when traversal, scale or a changing environment explains the product or visual brief. Rebuild the world, route and tempo for the subject; prohibit stock flythroughs, arbitrary speed ramps and copied scenery.",
+      "tags": [
+        "world",
+        "camera",
+        "parallax",
+        "continuity"
+      ],
+      "preview": "skills/continuous-terrain-flight/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "continuous-travel"
+        ],
+        "requires_any": [
+          [
+            "spatial-scene",
+            "terrain-model"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "连续飞行",
+        "地形穿行",
+        "terrain flight",
+        "continuous flight"
+      ]
+    },
+    {
+      "id": "painterly-scene-motion",
+      "name": "Painterly Scene Motion",
+      "version": "0.1.0",
+      "path": "skills/painterly-scene-motion",
+      "description": "Create product-specific dimensional scenes with broad pigment planes, surface-bound brush marks and deliberate graphic silhouettes. Use when an expressive painted treatment supports the subject, character or authored world. Derive brush scale, palette, lighting, camera and pacing from the brief; avoid generic paint filters, per-frame texture flicker and template reskins.",
+      "tags": [
+        "pigment",
+        "brush",
+        "surface",
+        "temporal-coherence"
+      ],
+      "preview": "skills/painterly-scene-motion/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "painted-surface"
+        ],
+        "requires_any": [
+          [
+            "subject-model",
+            "layered-artwork"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "笔触场景",
+        "绘画场景",
+        "painterly motion",
+        "painted scene"
+      ]
+    },
+    {
+      "id": "pixel-world-cinema",
+      "name": "Pixel World Cinema",
+      "version": "0.1.0",
+      "path": "skills/pixel-world-cinema",
+      "description": "Build original pixel scenes with deliberate grid resolution, readable silhouettes, stepped poses, and layered depth. Use when discrete states, playful systems, a compact world, or a retro visual identity serves the product. Derive subjects, action, camera and palette from its actual behavior; reject generic game scenery, cosmetic reskins and reused scene sequences.",
+      "tags": [
+        "pixel",
+        "grid",
+        "poses",
+        "parallax"
+      ],
+      "preview": "skills/pixel-world-cinema/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "pixel-world"
+        ],
+        "requires_any": [
+          [
+            "sprite-set",
+            "pixel-scene-model",
+            "custom-geometry"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "像素世界",
+        "像素动画",
+        "pixel world",
+        "pixel cinema"
+      ]
+    },
+    {
+      "id": "scientific-macro-cinema",
+      "name": "Scientific Macro Cinema",
+      "version": "0.1.0",
+      "path": "skills/scientific-macro-cinema",
+      "description": "Reveal small-scale structures and interactions through original macro scenes with stable identities, controlled focus, and explicit scale. Use for microscopic, material, modular or scientific mechanisms when inspection of small parts explains the product. Ground geometry and claims in supplied evidence, distinguish illustration from measurement, and adapt the scene instead of reusing generic cells or particles.",
+      "tags": [
+        "macro",
+        "scale",
+        "focus",
+        "mechanism"
+      ],
+      "preview": "skills/scientific-macro-cinema/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "macro-mechanism"
+        ],
+        "requires_any": [
+          [
+            "subject-model",
+            "scientific-model",
+            "custom-geometry"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "科学微距",
+        "微观结构",
+        "scientific macro",
+        "microscopic cinema"
+      ]
+    },
+    {
+      "id": "abstract-field-sculpture",
+      "name": "Abstract Field Sculpture",
+      "version": "0.1.0",
+      "path": "skills/abstract-field-sculpture",
+      "description": "Make an original continuous field the visual subject through coherent surfaces, contours, flow paths and controlled light. Use for a justified metaphor of connection, tension, emergence or transformation, or for supplied field geometry. Tie form and motion to the product's meaning, label illustrative fields honestly, and reject arbitrary liquid-metal backgrounds or reused attractor scenes.",
+      "tags": [
+        "field",
+        "surface",
+        "sculpture",
+        "light"
+      ],
+      "preview": "skills/abstract-field-sculpture/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "continuous-form"
+        ],
+        "requires_any": [
+          [
+            "scalar-field",
+            "vector-field",
+            "custom-geometry"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "抽象场雕塑",
+        "连续场",
+        "field sculpture",
+        "abstract field"
+      ]
     },
     {
       "id": "github-video-embed",

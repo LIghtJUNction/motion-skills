@@ -1,0 +1,4 @@
+interface:
+  display_name: "Retro Broadcast Design"
+  short_description: "Stage expressive spots with readable broadcast texture"
+  default_prompt: "Use $retro-broadcast-design to create a product-specific broadcast-style spot with original graphic staging, deliberate cuts and readable claims."

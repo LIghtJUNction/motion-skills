@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Macro Cinema"
+  short_description: "Reveal scale and structure through macro scenes"
+  default_prompt: "Use $scientific-macro-cinema to make the supplied small-scale mechanism visible with honest scale, stable identities, and a product-specific scene."

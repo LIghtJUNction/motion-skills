@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "d0a7cf8940e803c3c20e2699493fb10f1d0898a43b74d5877487cfbbd0a7bf01",
+  "catalogDigest": "84e955c9d2a6af3401ac2d8c6b6e1e3c2e873d7f5f9d34a8f95e0b2edb08bd26",
   "techniques": [
     {
       "id": "fable-promo",
@@ -41,7 +41,7 @@
     },
     {
       "id": "cinematic-point-cloud",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "entry": "techniques/cinematic-point-cloud/REFERENCE.md",
       "files": [
         {
@@ -55,6 +55,12 @@
           "sha256": "88ba0ac320cbf13db1e1e8aaf03cb1ea5e6962b9383705443a7dac25110a6aab",
           "source": "assets/templates/reference.svg",
           "sourceSha256": "88ba0ac320cbf13db1e1e8aaf03cb1ea5e6962b9383705443a7dac25110a6aab"
+        },
+        {
+          "path": "references/discrete-samples.md",
+          "sha256": "8551a5aab29264f6797dfe3021381fc773c602ef2d1942709710a2a9c0333bea",
+          "source": "references/discrete-samples.md",
+          "sourceSha256": "8551a5aab29264f6797dfe3021381fc773c602ef2d1942709710a2a9c0333bea"
         },
         {
           "path": "references/motion.md",
@@ -82,9 +88,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "050c739164b27ff52bc53bbe0653e88ad40822958266bcdd7622284e1a28b001",
+          "sha256": "95eb903ad3ea489623b0337c8588b2c7903a97f643ff85933be26453ec5c69db",
           "source": "SKILL.md",
-          "sourceSha256": "5e5729db9a746c8ddc4ee38717e96e64e6495653aee20744e70f6799873dd296"
+          "sourceSha256": "a4f03da3ee5b9feff6752af3634fe1bf33cff466bae17560e6434983a5431ba4"
         }
       ]
     },
@@ -529,6 +535,406 @@
           "sha256": "a1d864121b1eddcc16190c8cc4918b856db08dbd723130baf3168b5d8b39ec58",
           "source": "SKILL.md",
           "sourceSha256": "cb2630ac2deec4cc55490d478b3bf2fde9c9ec1c52e37306ebeb1f3a01b5511f"
+        }
+      ]
+    },
+    {
+      "id": "paper-fold-engineering",
+      "version": "0.1.0",
+      "entry": "techniques/paper-fold-engineering/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "9bb369eeb8fb41e82a61714c76d3ede1f67d14ac6d4183429c01aacf111ad07e",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "9bb369eeb8fb41e82a61714c76d3ede1f67d14ac6d4183429c01aacf111ad07e"
+        },
+        {
+          "path": "references/construction.md",
+          "sha256": "edf38bc79763553c36a4d944ee35ab5ebe01486a53aa5298d4e5d184bcd3f8a9",
+          "source": "references/construction.md",
+          "sourceSha256": "edf38bc79763553c36a4d944ee35ab5ebe01486a53aa5298d4e5d184bcd3f8a9"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "b58ba20b1190b0e4d253aed44d56ad3024e7123fcdd108405216ba8df53d2167",
+          "source": "SKILL.md",
+          "sourceSha256": "2fa27ae599a5c3164b7268bd6050fc7470eb09e35726f14b787c2f035f99b8c6"
+        }
+      ]
+    },
+    {
+      "id": "clay-stop-motion",
+      "version": "0.1.0",
+      "entry": "techniques/clay-stop-motion/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "706597dd51aef1c6e48b2aaf8d9863744b0c4c94a678c03d9d7dab713f2df346",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "706597dd51aef1c6e48b2aaf8d9863744b0c4c94a678c03d9d7dab713f2df346"
+        },
+        {
+          "path": "references/production.md",
+          "sha256": "7dd664de4f095cdde9a685829137eaa14c9284b59b3b42cb939098b1cf6c4a9b",
+          "source": "references/production.md",
+          "sourceSha256": "7dd664de4f095cdde9a685829137eaa14c9284b59b3b42cb939098b1cf6c4a9b"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "5bf4a3f2abdd89ee991077ab79c485207b914c14228a6b6cfb4e59256e3583ce",
+          "source": "SKILL.md",
+          "sourceSha256": "bf1aab0908f4a8b7cc55e9a6d122e274e5c441f75b50fbbb44ff2c0f5b2b70bc"
+        }
+      ]
+    },
+    {
+      "id": "fiber-macro-worlds",
+      "version": "0.1.0",
+      "entry": "techniques/fiber-macro-worlds/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "7444415f51fe7cbd2d436d0cde1688c203cfce6efae8fc8de70ad19ec2586dcc",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "7444415f51fe7cbd2d436d0cde1688c203cfce6efae8fc8de70ad19ec2586dcc"
+        },
+        {
+          "path": "references/production.md",
+          "sha256": "92b7fd1761534b0f99324c9c063af8ead429cb143692645a9037f176d765ce06",
+          "source": "references/production.md",
+          "sourceSha256": "92b7fd1761534b0f99324c9c063af8ead429cb143692645a9037f176d765ce06"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "96f76c143d0de11bc2976a972620e4f998c17bd3b95d241977335ef94fb4b112",
+          "source": "SKILL.md",
+          "sourceSha256": "2e69daf735c3619ad801a2857af2d37b0e2611eb50d75c471155103fb2e8069a"
+        }
+      ]
+    },
+    {
+      "id": "fabric-light-sculpture",
+      "version": "0.1.0",
+      "entry": "techniques/fabric-light-sculpture/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "d8fa03faafad4a8b094c81f9927123b5b289d49503d70f086a8d3664a6fb0829",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "d8fa03faafad4a8b094c81f9927123b5b289d49503d70f086a8d3664a6fb0829"
+        },
+        {
+          "path": "references/production.md",
+          "sha256": "b776c1d14e77ed2fa7ea9b61119353e83605e272aace1105ad6c61c64b9f688e",
+          "source": "references/production.md",
+          "sourceSha256": "b776c1d14e77ed2fa7ea9b61119353e83605e272aace1105ad6c61c64b9f688e"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "db6d79da986e4d288d50acc2c3ae06243122d3d06a5618641795f8a34a353fe8",
+          "source": "SKILL.md",
+          "sourceSha256": "9fb257e83acf4e846476303516b9cbd666db726b07df6ce541294ff389f7fe1a"
+        }
+      ]
+    },
+    {
+      "id": "ink-fluid-type",
+      "version": "0.1.0",
+      "entry": "techniques/ink-fluid-type/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "8ca89f6e6433f2993bb25cc8bad70565ef6fe88859b78bf81a73ffcce8c050bc",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "8ca89f6e6433f2993bb25cc8bad70565ef6fe88859b78bf81a73ffcce8c050bc"
+        },
+        {
+          "path": "references/production.md",
+          "sha256": "20e3e3477a5067535e165f9ec9c45477cfd49aec00d4d14008a2065975dc1429",
+          "source": "references/production.md",
+          "sourceSha256": "20e3e3477a5067535e165f9ec9c45477cfd49aec00d4d14008a2065975dc1429"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "fd051f6682ea1662f7921cdc611ed27112689583bb4fde069085843cefd74375",
+          "source": "SKILL.md",
+          "sourceSha256": "590ddca7cc69283d4ea95776b5dc176884960236d76a62ac314adf35efd19917"
+        }
+      ]
+    },
+    {
+      "id": "chalk-drawn-motion",
+      "version": "0.1.0",
+      "entry": "techniques/chalk-drawn-motion/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "b07c90584e537b0e6035eec2070c86866ffb7e5e10601a283beb6a22901ea29a",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "b07c90584e537b0e6035eec2070c86866ffb7e5e10601a283beb6a22901ea29a"
+        },
+        {
+          "path": "references/production.md",
+          "sha256": "e9581737f6a5bbe4ab9f3d1f75b3d052856ee1915b02f2ca0ea0bb7217f984fa",
+          "source": "references/production.md",
+          "sourceSha256": "e9581737f6a5bbe4ab9f3d1f75b3d052856ee1915b02f2ca0ea0bb7217f984fa"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "b04d2825c9a474e50b4ed7ce20c0b6a3e2fb23124b2cc8dd863cf173c280f706",
+          "source": "SKILL.md",
+          "sourceSha256": "d32ce24ccc00db9af88f22f732d30250d7e452d6943c89d9b58f149422d3939d"
+        }
+      ]
+    },
+    {
+      "id": "archival-schematic",
+      "version": "0.1.0",
+      "entry": "techniques/archival-schematic/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "39d1ec2547295ff48339373320e1c80a9cc2d284f31b236fe1e6cdf64ddbc67f",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "39d1ec2547295ff48339373320e1c80a9cc2d284f31b236fe1e6cdf64ddbc67f"
+        },
+        {
+          "path": "references/production.md",
+          "sha256": "9aa12b0579fd8506bae12132799e72a84938e61769c98873ba0ea5dbacef665a",
+          "source": "references/production.md",
+          "sourceSha256": "9aa12b0579fd8506bae12132799e72a84938e61769c98873ba0ea5dbacef665a"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "63791c3b9a73b523af3d67089e21284245f2492ff8f54aca098867bb0d98d59a",
+          "source": "SKILL.md",
+          "sourceSha256": "f1e9c23eec80d7d51bfdf3eadaca9ef92e961df9947c7f08e2fc49d52cda574e"
+        }
+      ]
+    },
+    {
+      "id": "retro-broadcast-design",
+      "version": "0.1.0",
+      "entry": "techniques/retro-broadcast-design/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "fa98df2486ab2738cff9a20aeb2b053353c3b4df16f21610d8b4a63a8f3efa95",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "fa98df2486ab2738cff9a20aeb2b053353c3b4df16f21610d8b4a63a8f3efa95"
+        },
+        {
+          "path": "references/production.md",
+          "sha256": "16a3891294fb0b70c2fb24ae757db7f1ca6fc1011fc78e85e36078e600862ab5",
+          "source": "references/production.md",
+          "sourceSha256": "16a3891294fb0b70c2fb24ae757db7f1ca6fc1011fc78e85e36078e600862ab5"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "bafbf5945c0a880a3560b6f87696be514b1c2601bcd661d93d6f50ed7d2f2f6b",
+          "source": "SKILL.md",
+          "sourceSha256": "df7ff1978da859554fb326dfc2c3db719a4c917701fe48a0177e5bd2b98da999"
+        }
+      ]
+    },
+    {
+      "id": "miniature-diorama",
+      "version": "0.1.0",
+      "entry": "techniques/miniature-diorama/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "292049b6f536292f8d70a73d5a94e33ccb58f9f5ab632caa2f91e77a830afd48",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "292049b6f536292f8d70a73d5a94e33ccb58f9f5ab632caa2f91e77a830afd48"
+        },
+        {
+          "path": "references/production.md",
+          "sha256": "8bfb34b506f774fc3249a5d0db901cfee15f8ddc40faa234959d34155fa90ce4",
+          "source": "references/production.md",
+          "sourceSha256": "8bfb34b506f774fc3249a5d0db901cfee15f8ddc40faa234959d34155fa90ce4"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "ebc3352f9ff24a0bb9ef40ba858c7e2efbb3f31831315faf62c48a4419f4e1bd",
+          "source": "SKILL.md",
+          "sourceSha256": "b477ed23b806d1666286ede278bbc80b8430d223b2e891ebdbfd0cbfee5c5251"
+        }
+      ]
+    },
+    {
+      "id": "elastic-character-performance",
+      "version": "0.1.0",
+      "entry": "techniques/elastic-character-performance/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "119af63a0976064e27f8d0422380a7def368f8487e252cd7878e7447173d3af1",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "119af63a0976064e27f8d0422380a7def368f8487e252cd7878e7447173d3af1"
+        },
+        {
+          "path": "references/production.md",
+          "sha256": "a249ffc3a79f5d7af6634b9450cfc77499c6ad8ef3ba90e4bfbeb17ef4434900",
+          "source": "references/production.md",
+          "sourceSha256": "a249ffc3a79f5d7af6634b9450cfc77499c6ad8ef3ba90e4bfbeb17ef4434900"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "7937e2bad40aaf6a938c34f1d07df2fae9f20dc488401477841b44eef189d1f2",
+          "source": "SKILL.md",
+          "sourceSha256": "99e3d192cd1c1061c46227e072197da99a99ac06cea06e9cd516cfe836f1db89"
+        }
+      ]
+    },
+    {
+      "id": "mechanical-assembly-choreography",
+      "version": "0.1.0",
+      "entry": "techniques/mechanical-assembly-choreography/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "df3c31bb7e012c0e58b1ff15c854d8051d7f9dfcee76652106eca867a30a112d",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "df3c31bb7e012c0e58b1ff15c854d8051d7f9dfcee76652106eca867a30a112d"
+        },
+        {
+          "path": "references/assembly.md",
+          "sha256": "7cb828e973c0f446fb18d81da5a1eb84fbd5236db7bcbccab4f3a682b279923d",
+          "source": "references/assembly.md",
+          "sourceSha256": "7cb828e973c0f446fb18d81da5a1eb84fbd5236db7bcbccab4f3a682b279923d"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "a93902b3975399d405ceecaa0f55aaabd5f2d1d403162ac81c4783b633de6364",
+          "source": "SKILL.md",
+          "sourceSha256": "8f7119b24fc016fef1119d71144c5aafbb460babf5113158aad80f0320abaa26"
+        }
+      ]
+    },
+    {
+      "id": "continuous-terrain-flight",
+      "version": "0.1.0",
+      "entry": "techniques/continuous-terrain-flight/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "582ced7829b9ef088bf201a5273e677b180626178e7547ba27fd9c828436d35e",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "582ced7829b9ef088bf201a5273e677b180626178e7547ba27fd9c828436d35e"
+        },
+        {
+          "path": "references/flight.md",
+          "sha256": "9f0a6bb8659a6d984d88f06401ffaf9487d34fd9986730cb07eca94ffa019cef",
+          "source": "references/flight.md",
+          "sourceSha256": "9f0a6bb8659a6d984d88f06401ffaf9487d34fd9986730cb07eca94ffa019cef"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "35c66d36258f398d1b1355f01e9a18741b8efac3e078295e88fd0d8fb0863bda",
+          "source": "SKILL.md",
+          "sourceSha256": "9c0eacc8f4a9beb13b917d5f32c188d618698514914f4a95f2604f2c2a13756c"
+        }
+      ]
+    },
+    {
+      "id": "painterly-scene-motion",
+      "version": "0.1.0",
+      "entry": "techniques/painterly-scene-motion/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "4308afa4086b44964b850e0d35a496991bef8f8ef3f3fbc7145f6ab912afe59d",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "4308afa4086b44964b850e0d35a496991bef8f8ef3f3fbc7145f6ab912afe59d"
+        },
+        {
+          "path": "references/paint.md",
+          "sha256": "a37db361be0278d93c2c0726b6c1f81ac0c4be99d1ab8fd04b58a1a254754cdf",
+          "source": "references/paint.md",
+          "sourceSha256": "a37db361be0278d93c2c0726b6c1f81ac0c4be99d1ab8fd04b58a1a254754cdf"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "6877c5e336edfec3a7014a513c6284f0572118a50f1974cd8980a857618ca6e3",
+          "source": "SKILL.md",
+          "sourceSha256": "e763642bd64024f92c672f4884f8f7154f279af2d08b809059dcbdfec4a3a659"
+        }
+      ]
+    },
+    {
+      "id": "pixel-world-cinema",
+      "version": "0.1.0",
+      "entry": "techniques/pixel-world-cinema/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "bf62d36ed67ebf28d0aaead4215a962abf004c706a18b904611ca35537b3763a",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "bf62d36ed67ebf28d0aaead4215a962abf004c706a18b904611ca35537b3763a"
+        },
+        {
+          "path": "references/grid-and-timing.md",
+          "sha256": "85d6ad20882c7e3bc0bacf912a6bb7f0f49f16e4720bfbaee332cf59d1b171a6",
+          "source": "references/grid-and-timing.md",
+          "sourceSha256": "85d6ad20882c7e3bc0bacf912a6bb7f0f49f16e4720bfbaee332cf59d1b171a6"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "07e32d4ea36366ff8af493fe70b83e5fd7c1e8ae73e8f4702b6ef0ff437566d4",
+          "source": "SKILL.md",
+          "sourceSha256": "9ac2b56456a1199679dab3fb7d07b0c122f5439d9e26c645b1cb4ce3cfadbfcf"
+        }
+      ]
+    },
+    {
+      "id": "scientific-macro-cinema",
+      "version": "0.1.0",
+      "entry": "techniques/scientific-macro-cinema/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "9784087ef0823e311d9530464ea7b231b850852f5008a8330e3e398ad54749c9",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "9784087ef0823e311d9530464ea7b231b850852f5008a8330e3e398ad54749c9"
+        },
+        {
+          "path": "references/scale-and-focus.md",
+          "sha256": "f68e369f4d406d215e716525a4342165a333c39103b4bb4a1dda6b2deee13b6d",
+          "source": "references/scale-and-focus.md",
+          "sourceSha256": "f68e369f4d406d215e716525a4342165a333c39103b4bb4a1dda6b2deee13b6d"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "dbf2fb1a237bbb826e42a84296f1c1601c02d31bc8a621d51ba33d3c9c630863",
+          "source": "SKILL.md",
+          "sourceSha256": "fbe73fc6315234ce95ab2dac801dfeebe3919e93faaae1ca0f99f58f0b9a38b7"
+        }
+      ]
+    },
+    {
+      "id": "abstract-field-sculpture",
+      "version": "0.1.0",
+      "entry": "techniques/abstract-field-sculpture/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "2c2709c2d1e338ca391a4394287598b09d7975b55d12fa0a309b9c1063a5a36e",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "2c2709c2d1e338ca391a4394287598b09d7975b55d12fa0a309b9c1063a5a36e"
+        },
+        {
+          "path": "references/field-construction.md",
+          "sha256": "3e24a146c2c125067fdfc0064d36d5a1aa04fb8520a53b3890411c1cce7b57c1",
+          "source": "references/field-construction.md",
+          "sourceSha256": "3e24a146c2c125067fdfc0064d36d5a1aa04fb8520a53b3890411c1cce7b57c1"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "1c69e2dc8b07c0ef49a9b6c2d9ca91433beae3aacb2107a62ad8307b072a0b78",
+          "source": "SKILL.md",
+          "sourceSha256": "b63c0368382fb21d9738285e12b77c729ae653aa87966d79c23396a45a4ba7bc"
         }
       ]
     },

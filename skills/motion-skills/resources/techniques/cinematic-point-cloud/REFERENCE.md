@@ -60,6 +60,8 @@ Render dense regions with alpha-aware accumulation. Reduce point count, diameter
 
 An optional raster material pass may use dots or stable row bands without changing geometric point identity; see [surface treatment](references/style.md). A separate spatial visibility field can reveal fixed geometry without morphing it; see [visibility passes](references/motion.md). Keep both treatments subordinate to the product and preserve a clean reading layer.
 
+For colored sample scenes or finite repeated units, read [discrete samples and instances](references/discrete-samples.md). Preserve the same point identities while choosing world samples, camera-facing splats or bounded meshes deliberately. Use the pixel-world skill when the intended mechanism is a discrete screen grid and staged pixel scene rather than sampled spatial geometry.
+
 ## Reference assets
 
 Inspect the neutral [composition](assets/templates/reference.svg) and [morph stages](assets/templates/morph-stages.svg) to understand silhouette, contrast and correspondence. They demonstrate principles, not layouts to fill in. Rebuild the product's geometry, composition and sequence; replacing their content slots is not an acceptable final design.

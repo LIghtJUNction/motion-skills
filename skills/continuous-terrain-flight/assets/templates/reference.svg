@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Persistent terrain and continuous route study</title><desc id="desc">A continuous route passes through near, middle and distant terrain. Repeated landmark silhouettes change in projected size while the horizon remains stable.</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d7e6ed"/><stop offset="1" stop-color="#fff0d3"/></linearGradient><linearGradient id="ground" x2="0" y2="1"><stop stop-color="#b8bd9e"/><stop offset="1" stop-color="#324f4a"/></linearGradient></defs>
+<rect width="960" height="600" fill="url(#sky)"/><circle cx="690" cy="135" r="54" fill="#fff6d8"/>
+<path d="M0 268 102 206 181 246 284 172 392 238 510 198 602 240 727 184 812 235 960 178V600H0Z" fill="#b6cac5"/>
+<path d="M0 332 146 260 264 315 393 244 519 300 656 262 781 293 960 241V600H0Z" fill="#78988b"/>
+<path d="M0 371 184 325 358 361 485 299 636 337 806 309 960 345V600H0Z" fill="url(#ground)"/>
+<g fill="none" stroke="#e0e3c1" opacity=".45" stroke-width="2"><path d="M0 403Q150 355 287 395T598 377T960 385"/><path d="M0 445Q152 382 305 434T638 409T960 422"/><path d="M0 502Q174 412 362 476T736 448T960 469"/><path d="M0 569Q187 458 404 532T792 495T960 531"/></g>
+<path d="M469 269C429 308 542 315 514 361S313 431 390 600" fill="none" stroke="#eee7cd" stroke-width="38"/>
+<path d="M469 269C429 308 542 315 514 361S313 431 390 600" fill="none" stroke="#88a8ae" stroke-width="24"/>
+<path d="M463 286C432 323 546 334 485 386S341 453 388 551" fill="none" stroke="#fcf8de" stroke-width="3" stroke-dasharray="7 9"/>
+<g fill="#293f3d"><path d="m129 446 33-100 33 100Z"/><path d="m765 391 21-65 21 65Z"/><path d="m556 301 9-31 9 31Z"/></g>
+<g stroke="#e5d4a5" stroke-width="3" fill="none"><path d="m346 511 30-18 38 12-30 19Z"/><path d="m485 363 17-10 21 7-17 10Z"/><path d="m462 296 10-6 12 4-10 6Z"/><path d="M375 493v-22m-7 8 7-8 7 8"/></g>
+<path d="M0 247H960" stroke="#f3f2df" opacity=".5" stroke-width="1.5"/>
+</svg>

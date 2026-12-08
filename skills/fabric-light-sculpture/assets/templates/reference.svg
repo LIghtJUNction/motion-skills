@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">Anchored fabric and light</title>
+<desc id="desc">A translucent abstract panel hangs from two fixed points. Coherent folds and registered stripes reveal the drape.</desc>
+<rect width="1200" height="720" fill="#202b39"/>
+<defs>
+<radialGradient id="light"><stop stop-color="#eac8a0" stop-opacity=".55"/><stop offset=".6" stop-color="#9f7c67" stop-opacity=".15"/><stop offset="1" stop-color="#202b39" stop-opacity="0"/></radialGradient>
+<linearGradient id="cloth" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#9b5f58"/><stop offset=".19" stop-color="#deac8e"/><stop offset=".33" stop-color="#a86b60"/><stop offset=".48" stop-color="#f0c8a1"/><stop offset=".64" stop-color="#b47d6b"/><stop offset=".82" stop-color="#ebbb95"/><stop offset="1" stop-color="#8e5c58"/></linearGradient>
+<clipPath id="clothshape"><path d="M350 205C435 254 510 295 582 290C677 284 779 203 870 186L890 465C787 489 706 565 603 573C495 581 424 533 328 509Z"/></clipPath>
+</defs>
+<ellipse cx="730" cy="330" rx="408" ry="330" fill="url(#light)"/>
+<text x="82" y="114" font-family="sans-serif" font-size="38" fill="#e4ded5">{{TITLE}}</text>
+<path d="M350 155V205M870 136V186" stroke="#afbec0" stroke-width="3"/>
+<path d="M350 205C435 254 510 295 582 290C677 284 779 203 870 186L890 465C787 489 706 565 603 573C495 581 424 533 328 509Z" fill="url(#cloth)" stroke="#deb398" stroke-width="1.5"/>
+<g clip-path="url(#clothshape)" fill="none">
+<path d="M349 205C425 325 338 411 386 532M449 257C512 355 443 441 484 561M558 291C595 393 547 479 588 573M659 267C687 357 653 464 691 552M758 222C795 320 736 423 782 503M847 190C874 283 824 393 870 470" stroke="#5c5154" stroke-width="14" opacity=".22"/>
+<path d="M317 354C424 380 473 420 581 419C686 415 773 336 894 318M314 374C422 400 471 440 580 439C686 435 775 356 896 338" stroke="#f3d5b3" stroke-width="6" opacity=".74"/>
+<path d="M350 205C430 268 482 324 581 317C688 309 789 222 870 186" stroke="#ffe2c0" stroke-width="3" opacity=".6"/>
+</g>
+<circle cx="350" cy="205" r="7" fill="#d5dcd8" stroke="#202b39" stroke-width="3"/>
+<circle cx="870" cy="186" r="7" fill="#d5dcd8" stroke="#202b39" stroke-width="3"/>
+<path d="M282 535C262 473 268 408 287 356" fill="none" stroke="#93aeb4" stroke-width="2" stroke-dasharray="5 8"/>
+<path d="M276 366L289 351L294 370" fill="none" stroke="#93aeb4" stroke-width="2"/>
+<text x="82" y="657" font-family="sans-serif" font-size="18" fill="#adbac0">{{CAPTION}}</text>
+</svg>

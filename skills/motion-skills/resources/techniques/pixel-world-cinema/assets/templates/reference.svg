@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Editable neutral mechanism study">
+<title>{{TITLE}}</title>
+<defs><pattern id="grid" x="56" y="160" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#526177" stroke-opacity=".18" stroke-width="1"/></pattern></defs>
+<rect width="1200" height="675" fill="#101827"/>
+<g shape-rendering="crispEdges">
+<rect x="56" y="160" width="1088" height="400" fill="#18273b"/>
+<path d="M56 368H104V336H152V304H200V272H264V240H328V272H376V320H424V352H472V384H536V352H584V304H648V288H712V320H760V368H824V336H872V288H936V256H1000V288H1064V320H1144V560H56Z" fill="#253e54"/>
+<path d="M56 464H120V432H184V400H248V384H312V416H376V432H440V400H504V384H568V416H632V432H696V400H760V384H824V400H888V432H952V416H1016V432H1080V464H1144V560H56Z" fill="#34616b"/>
+<path d="M56 528H168V512H280V496H424V480H648V496H792V512H936V528H1144V560H56Z" fill="#639282"/>
+<rect x="56" y="160" width="1088" height="400" fill="url(#grid)"/>
+<g fill="#b8e7bb" opacity=".22"><path d="M392 416H408V400H424V384H440V400H456V416H472V432H456V448H440V464H424V448H408V432H392Z"/><path d="M648 384H664V368H680V352H696V368H712V384H728V400H712V416H696V432H680V416H664V400H648Z"/></g>
+<path d="M520 400H536V384H552V368H568V384H584V400H600V416H584V432H568V448H552V432H536V416H520Z" fill="#f4ce78"/>
+<rect x="552" y="400" width="16" height="16" fill="#fff3d0"/>
+<g fill="#a5d5c8"><rect x="856" y="208" width="16" height="16"/><rect x="888" y="208" width="16" height="16"/><rect x="920" y="208" width="16" height="16"/></g>
+<path d="M104 208H264M104 224H216" fill="none" stroke="#b9cbdc" stroke-width="3"/>
+</g>
+<g fill="#e7eff8" font-family="DejaVu Sans, Arial, sans-serif"><text x="56" y="75" font-size="34">{{TITLE}}</text><text x="56" y="631" font-size="21">{{CAPTION}}</text></g>
+</svg>

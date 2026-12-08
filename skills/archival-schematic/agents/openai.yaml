@@ -1,0 +1,4 @@
+interface:
+  display_name: "Archival Schematic"
+  short_description: "Bring original engineering drawings into motion"
+  default_prompt: "Use $archival-schematic to explain this product with original technical drawing, restrained paper material, and mechanically coherent motion."

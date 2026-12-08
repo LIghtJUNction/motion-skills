@@ -1,0 +1,64 @@
+# Select a visual direction
+
+Choose a mechanism that helps the viewer understand this product. A style controls representation; the narrative still follows the actual action, audience and evidence. Compare materially different directions, choose the useful one, then construct its production inputs. A new palette over the same scene sequence fails the originality check.
+
+## Direction and input map
+
+| Direction | Goal | Required inspected input, one of | Communicative use |
+| --- | --- | --- | --- |
+| Paper Fold Engineering / 折纸结构 (`paper-fold-engineering`) | `style-paper-fold` | `fold-plan` or `hinged-mesh` | Let faces and creases explain construction or a change from flat to volume. |
+| Clay Stop Motion / 黏土定格 (`clay-stop-motion`) | `style-clay` | `pose-design` or `clay-model` | Use held poses, replacement forms and coherent contact for tactile change. |
+| Fiber Macro Worlds / 纤维微观世界 (`fiber-macro-worlds`) | `style-fiber` | `surface-design` or `surface-model` | Build readable forms from stitches, loops and coherent fiber scale. |
+| Fabric Light Sculpture / 透光布料 (`fabric-light-sculpture`) | `style-fabric-light` | `cloth-layout` or `cloth-model` | Read attachment, tension and folds through controlled transmitted light. |
+| Ink Fluid Type / 水墨字形 (`ink-fluid-type`) | `style-ink-flow` | `glyph-outlines` or `vector-motif` | Guide ink toward authored contours, then protect a readable settled form. |
+| Chalk Drawn Motion / 粉笔手绘 (`chalk-drawn-motion`) | `drawn-explanation` | `drawing-plan` or `vector-artwork` | Animate attached marks and articulated drawings on a tactile ground. |
+| Archival Schematic / 工程手稿 (`archival-schematic`) | `mechanical-drawing` | `mechanism-model` or `illustrative-mechanism` | Connect original linework, joint state and registered annotations. |
+| Retro Broadcast Design / 复古电视广告 (`retro-broadcast-design`) | `playful-broadcast` | `product-scene-plan` | Stage a clear graphic argument before applying restrained analog texture. |
+| Miniature Diorama / 微缩景观 (`miniature-diorama`) | `miniature-world` | `semantic-map` or `spatial-model` | Explain a meaningful bounded world with readable scale and local events. |
+| Elastic Character Performance / 弹性角色表演 (`elastic-character-performance`) | `character-response` | `character-plan` or `character-rig` | Give an original character intent, contact-aware deformation and readable response. |
+| Mechanical Assembly Choreography / 机械装配编排 (`mechanical-assembly-choreography`) | `component-assembly` | `assembly-model` or `subject-model` | Reveal interfaces through ordered part motion and verified clearance. |
+| Continuous Terrain Flight / 连续地形穿行 (`continuous-terrain-flight`) | `continuous-travel` | `spatial-scene` or `terrain-model` | Explain traversal and scale through a persistent world and grounded camera path. |
+| Painterly Scene Motion / 笔触场景 (`painterly-scene-motion`) | `painted-surface` | `subject-model` or `layered-artwork` | Keep pigment planes and brush marks attached to moving dimensional surfaces. |
+| Pixel World Cinema / 像素世界 (`pixel-world-cinema`) | `pixel-world` | `sprite-set` or `pixel-scene-model` or `custom-geometry` | Use a declared grid, readable silhouettes, stepped poses and layered depth. |
+| Scientific Macro Cinema / 科学微距 (`scientific-macro-cinema`) | `macro-mechanism` | `subject-model` or `scientific-model` or `custom-geometry` | Inspect small structures with stable focus, honest scale and explicit evidence. |
+| Abstract Field Sculpture / 抽象场雕塑 (`abstract-field-sculpture`) | `continuous-form` | `scalar-field` or `vector-field` or `custom-geometry` | Make a continuous surface or contour the subject of a meaningful transformation. |
+
+A production input may be authored from the brief. A planned fold plan, pose design or model becomes `available` only after it exists and its topology, meaning and relevant constraints have been inspected. An illustrative model remains illustrative even when its geometry is correct. Scientific measurements and physical claims require their own evidence.
+
+## Choose boundaries before effects
+
+- Use **material directions** for meaningful construction, tactile change, surface character or translucency. Omit them when they obscure an actual interface or measured result.
+- Use **graphic directions** for approachable drawing, technical reasoning, playful broadcast language or discrete pixel states. Preserve the subject’s content and reading needs.
+- Use **spatial directions** when part interfaces, bounded places, travel or small-scale structure matter. Distinguish a scenic journey from a semantic map and a miniature from a miniature-shaped decoration.
+- Use **performance and field directions** when intent or continuous relationships carry the message. A bouncing mascot and a liquid surface require a product reason.
+
+## Explicit selection
+
+The `style` field accepts a skill ID, display name or catalog alias. Examples include `折纸`, `水墨字形`, `科学微距` and `continuous-terrain-flight`. The director interprets natural language; the helper performs exact normalized matching and preserves prerequisite checks. Use `requested_skills` for several explicitly requested methods and ordered `goals` for their distinct jobs. One chosen style is not a complete storyboard.
+
+```json
+{
+  "style": "折纸",
+  "goals": ["interaction", "typography"],
+  "assets": [
+    {"id": "authored-fold", "type": "fold-plan", "status": "available"},
+    {"id": "verified-action", "type": "ui-capture", "status": "available"}
+  ]
+}
+```
+
+This example routes paper folding and an actual interaction. The asset names are schema examples; supply only resources actually created and inspected. Rebuild the scene relationship for the specific product.
+
+## Distinguish related methods
+
+| Nearby methods | Choose by this difference |
+| --- | --- |
+| Fiber and fabric | Fiber exposes stitch or strand construction; fabric explains attached-sheet drape and transmitted light. |
+| Paper fold and layer reveal | Folding changes connected surface geometry; a reveal changes coverage. Use a shared boundary only when both describe the same event. |
+| Archival drawing and assembly | Drawing owns linework and annotations; assembly owns part transforms and clearance. |
+| Pixel world and point cloud | A pixel world has a discrete display grid and scene layers; point-based geometry preserves sample identities in space. |
+| Field sculpture and field overlay | Sculpture makes an authored continuous form the subject; an overlay encodes a known quantity with units and calibration. |
+| Terrain flight and atlas camera | Flight reveals a persistent environment through travel; atlas navigation explains known semantic locations. |
+| Painterly surface and montage | Surface marks stay attached through a scene; montage connects separate meaningful media views through editing. |
+
+Use [composition](composition.md) for clocks, ownership and state handoff. Load only selected package instructions using [single-entry installation](installation.md).

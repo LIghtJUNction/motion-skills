@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elastic Character Performance"
+  short_description: "Express product behavior through coherent elastic acting"
+  default_prompt: "Use $elastic-character-performance to design original characters and purposeful elastic actions that communicate this product, with coherent contact and material response."

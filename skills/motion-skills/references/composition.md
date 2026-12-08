@@ -46,6 +46,22 @@ These are conditional relationships, not ready-made scene orders.
 | Fixed montage region + annotation | Keep the window mask fixed; map subject callouts with the internal media crop | Dragging global captions or the region edge with a content pan |
 | Geometry + type | Preserve the product shape while the main message becomes readable | A generic shape loop competing with a long paragraph |
 
+## Combining style with an explanatory action
+
+Assign ownership before stacking treatments. A paper, cloth, clay, pigment or pixel style can change the representation while an interaction or assembly technique retains the action's meaning. Use [style directions](style-directions.md) to select a justified combination.
+
+| Combination | Shared state | Preserve |
+| --- | --- | --- |
+| Paper folding + UI evidence | A selected content region and a meaningful boundary | Keep the real UI action unwarped; fold an explanatory layer around it |
+| Mechanical assembly + archival drawing | Part IDs, pivots and joint parameters | Let the assembly own transforms and the drawing own surface/annotation treatment |
+| Diorama + fiber or painterly surface | World layout and stable surface coordinates | Keep spatial relationships readable beneath material detail |
+| Terrain travel + painterly scene | World origin, scene IDs and camera | Let travel own the camera and keep pigment attached to surfaces |
+| Elastic performance + clay cadence | Character pose, contact and separate presentation clocks | Decide whether geometry is held or continuous; do not independently animate two rigs |
+| Ink treatment + readable type | Final glyph outlines and reading interval | Settle ink before the protected hold; preserve counters and a sharp text layer when needed |
+| Macro scene + calibrated field overlay | Subject transforms, units and data clock | Distinguish an illustrative material surface from measured values |
+
+One skill owns geometry, one owns any material treatment, and one owns camera movement. These may be the same skill. Explicitly resolve a conflict before production; do not average two cameras, two contact models or two unrelated time samplers.
+
 ## Attention, rhythm and sound
 
 Budget attention per shot: one primary action, an interpretable response, and enough quiet time to understand it. Let measured data run at its declared clock even when decorative entrances are eased. Align a sound cue with a semantic event rather than every frame or every cut. Record intentional silence as a valid choice.

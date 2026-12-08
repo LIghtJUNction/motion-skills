@@ -20,6 +20,12 @@ https://github.com/user-attachments/assets/e4fe2b5b-26d7-4407-b4eb-aa8d132c8a95
 
 ## Style previews
 
+Explore [sixteen new directions and their SVG atlas](docs/style-atlas.md). Each has distinct production rules, inputs and composition boundaries, bundled with the single director for on-demand reading.
+
+| [Paper Fold Engineering](skills/paper-fold-engineering/SKILL.md) | [Ink Fluid Type](skills/ink-fluid-type/SKILL.md) | [Retro Broadcast Design](skills/retro-broadcast-design/SKILL.md) | [Pixel World Cinema](skills/pixel-world-cinema/SKILL.md) |
+| --- | --- | --- | --- |
+| [![Paper Fold Engineering](skills/paper-fold-engineering/assets/templates/reference.svg)](skills/paper-fold-engineering/assets/templates/reference.svg) | [![Ink Fluid Type](skills/ink-fluid-type/assets/templates/reference.svg)](skills/ink-fluid-type/assets/templates/reference.svg) | [![Retro Broadcast Design](skills/retro-broadcast-design/assets/templates/reference.svg)](skills/retro-broadcast-design/assets/templates/reference.svg) | [![Pixel World Cinema](skills/pixel-world-cinema/assets/templates/reference.svg)](skills/pixel-world-cinema/assets/templates/reference.svg) |
+
 Six original vector studies show different approaches to form, depth, rhythm and focus. Open a preview at full size to inspect the editable SVG. These are static compositions; adapt their relationships to the subject and timing of a new film.
 
 | [Point cloud](skills/cinematic-point-cloud/SKILL.md) | [Spatial layers](skills/spatial-interface-motion/SKILL.md) | [Type rhythm](skills/soft-type-reveals/SKILL.md) |
@@ -31,6 +37,8 @@ Six original vector studies show different approaches to form, depth, rhythm and
 | [![Flow-field study](docs/styles/flow-field.svg)](docs/styles/flow-field.svg) | [![Map-focus study](docs/styles/orbital-map.svg)](docs/styles/orbital-map.svg) | [![Palette-composition study](docs/styles/palette-composition.svg)](docs/styles/palette-composition.svg) |
 
 ## Skills
+
+The collection contains **33 packages: one director, thirty visual techniques, one delivery workflow and one authoring workflow**.
 
 | Skill | Choose it to communicate |
 | --- | --- |
@@ -50,9 +58,25 @@ Six original vector studies show different approaches to form, depth, rhythm and
 | [Layered Mask Reveal](skills/layered-mask-reveal/SKILL.md) | Meaningful hidden content exposed through stable openings or a coherent moving cover |
 | [Subject Registered Overlays](skills/subject-registered-overlays/SKILL.md) | Feature callouts and masks that remain attached to a moving subject |
 | [Figure-ground Inversion](skills/figure-ground-inversion/SKILL.md) | A meaningful silhouette that stays readable across complementary two-tone regions |
+| [Paper Fold Engineering](skills/paper-fold-engineering/SKILL.md) | Let faces and creases explain construction or a change from flat to volume. |
+| [Clay Stop Motion](skills/clay-stop-motion/SKILL.md) | Use held poses, replacement forms and coherent contact for tactile change. |
+| [Fiber Macro Worlds](skills/fiber-macro-worlds/SKILL.md) | Build readable forms from stitches, loops and coherent fiber scale. |
+| [Fabric Light Sculpture](skills/fabric-light-sculpture/SKILL.md) | Read attachment, tension and folds through controlled transmitted light. |
+| [Ink Fluid Type](skills/ink-fluid-type/SKILL.md) | Guide ink toward authored contours, then protect a readable settled form. |
+| [Chalk Drawn Motion](skills/chalk-drawn-motion/SKILL.md) | Animate attached marks and articulated drawings on a tactile ground. |
+| [Archival Schematic](skills/archival-schematic/SKILL.md) | Connect original linework, joint state and registered annotations. |
+| [Retro Broadcast Design](skills/retro-broadcast-design/SKILL.md) | Stage a clear graphic argument before applying restrained analog texture. |
+| [Miniature Diorama](skills/miniature-diorama/SKILL.md) | Explain a meaningful bounded world with readable scale and local events. |
+| [Elastic Character Performance](skills/elastic-character-performance/SKILL.md) | Give an original character intent, contact-aware deformation and readable response. |
+| [Mechanical Assembly Choreography](skills/mechanical-assembly-choreography/SKILL.md) | Reveal interfaces through ordered part motion and verified clearance. |
+| [Continuous Terrain Flight](skills/continuous-terrain-flight/SKILL.md) | Explain traversal and scale through a persistent world and grounded camera path. |
+| [Painterly Scene Motion](skills/painterly-scene-motion/SKILL.md) | Keep pigment planes and brush marks attached to moving dimensional surfaces. |
+| [Pixel World Cinema](skills/pixel-world-cinema/SKILL.md) | Use a declared grid, readable silhouettes, stepped poses and layered depth. |
+| [Scientific Macro Cinema](skills/scientific-macro-cinema/SKILL.md) | Inspect small structures with stable focus, honest scale and explicit evidence. |
+| [Abstract Field Sculpture](skills/abstract-field-sculpture/SKILL.md) | Make a continuous surface or contour the subject of a meaningful transformation. |
 | [GitHub Video Embed](skills/github-video-embed/SKILL.md) | Authorized native README video playback and verified delivery |
 
-The repository contains **17 source packages: one director, fourteen visual techniques, one delivery workflow, and one authoring workflow**. Install only `motion-skills` by default. The other **16 methods** ship as internal resources without registering separate global entry points. Source packages remain independently installable when explicitly needed. Each method keeps its instructions, references and necessary helpers together.
+The repository contains **33 source packages: one director, thirty visual techniques, one delivery workflow, and one authoring workflow**. Install only `motion-skills` by default. The other **32 methods** ship as internal resources without registering separate global entry points. Source packages remain independently installable when explicitly needed. Each method keeps its instructions, references and necessary helpers together.
 
 ## Install, update and invoke
 
@@ -122,7 +146,7 @@ npm run inspect:delivery -- --video dist/project.mp4 \
   --plan /absolute/project/plan.json --out dist/inspection
 ```
 
-The master package carries the compiler and inspector, so those commands also work directly from its `scripts/` directory after installation. FFmpeg and FFprobe perform the media checks. There are no new npm dependencies. The report separates technical results from visual, playback and sound-alignment review; unperformed reviews remain visible. The plan sets no compulsory shot count, camera move, musical arc or style.
+These npm commands run from the complete repository; `npm run render` uses its rendering engine. A standalone director installation carries the plan compiler and delivery inspector as `scripts/production-plan.mjs` and `scripts/inspect-delivery.mjs`; run those with Node and render through the project's own engine. FFmpeg and FFprobe perform the media checks. There are no new npm dependencies. The report separates technical results from visual, playback and sound-alignment review; unperformed reviews remain visible. The plan sets no compulsory shot count, camera move, musical arc or style.
 
 Read the [research integration record](docs/research-integration.md) for the methods studied in Lemo-Opuscar and iart.ai Motion Skills, the exact source revisions and reuse boundaries.
 
@@ -174,7 +198,7 @@ npm ci
 npm run render -- --scene /absolute/product-scene.mjs --duration 30 --output dist/product.mp4
 ```
 
-The scene can use selected child modules or another renderer entirely. A custom scene requires `--duration` so it cannot silently inherit the demonstration's timing. Keep project-specific copy and output outside the reusable packages. Publish only when requested; `$github-video-embed` handles an existing film without rerendering it.
+The scene can use selected child modules or another renderer entirely. A custom scene requires `--duration` so it cannot silently inherit the demonstration's timing. Keep project-specific copy and output outside the reusable packages. Request publication through `$motion-skills`; the director loads the bundled `github-video-embed` workflow to handle an existing film. Users who separately installed that package can also call `$github-video-embed` directly.
 
 ## Creative diversity regression
 

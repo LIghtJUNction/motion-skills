@@ -1,0 +1,4 @@
+interface:
+  display_name: "Continuous Terrain Flight"
+  short_description: "Guide a continuous camera through a coherent world"
+  default_prompt: "Use $continuous-terrain-flight to design a product-specific motion study with original subjects, composition and pacing."

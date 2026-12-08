@@ -302,3 +302,50 @@ test('missing, modified, mismatched and unsafe bundled resources never become re
     assert.throws(() => resolveSkills(catalog, dir, { resourcesRoot }), /Invalid bundled file/);
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
+
+test('named material directions require their actual inspected production inputs', () => {
+  const cases = [
+    ['折纸', 'paper-fold-engineering', 'fold-plan'],
+    ['CLAY STOP MOTION', 'clay-stop-motion', 'pose-design'],
+    ['钩针', 'fiber-macro-worlds', 'surface-design'],
+    ['透光布料', 'fabric-light-sculpture', 'cloth-layout'],
+    ['水墨字形', 'ink-fluid-type', 'glyph-outlines'],
+    ['机械装配', 'mechanical-assembly-choreography', 'assembly-model'],
+    ['连续飞行', 'continuous-terrain-flight', 'spatial-scene'],
+    ['笔触场景', 'painterly-scene-motion', 'subject-model'],
+  ];
+  for (const [style, id, type] of cases) {
+    assert.deepEqual(ids(route({ style })), [], `${style} must not invent production inputs`);
+    assert.deepEqual(ids(route({ style, assets: [asset(type, 'planned')] })), []);
+    assert.deepEqual(ids(route({ style, assets: [asset(type)] })), [id]);
+  }
+});
+
+test('a resolved style composes with an explanation and respects exclusions', () => {
+  const brief = { style: '折纸', prompt: 'A prior draft used Fable-style video', goals: ['typography'], assets: [asset('fold-plan')] };
+  assert.deepEqual(ids(route(brief)), ['paper-fold-engineering', 'soft-type-reveals']);
+  assert.deepEqual(ids(route({ ...brief, goals: ['typography', 'style-paper-fold'] })), ['paper-fold-engineering', 'soft-type-reveals']);
+  const excluded = route({ ...brief, avoid_skills: ['paper-fold-engineering'] });
+  assert.deepEqual(ids(excluded), ['soft-type-reveals']);
+  assert(excluded.blocked_goals[0].candidates[0].reasons.includes('Excluded by the brief'));
+});
+
+test('an unknown or ambiguous style remains unresolved even with supporting goals', () => {
+  const unknown = route({ style: 'unregistered-style', goals: ['typography'] });
+  assert(unknown.requirements.some(item => item.includes('Unknown explicit style')));
+  const ambiguousCatalog = structuredClone(catalog);
+  for (const id of ['paper-fold-engineering', 'clay-stop-motion']) {
+    ambiguousCatalog.skills.find(item => item.id === id).style_aliases.push('shared-alias');
+  }
+  const ambiguous = routeBrief({ style: 'shared-alias', assets: [asset('fold-plan'), asset('pose-design')] }, ambiguousCatalog, available);
+  assert.deepEqual(ids(ambiguous), []);
+  assert(ambiguous.requirements.some(item => item.includes('Ambiguous explicit style')));
+});
+
+test('all registered style directions remain production-only during delivery', () => {
+  for (const style of ['折纸', '黏土', 'unregistered-style']) {
+    const result = route({ mode: 'publish-existing', style, assets: [asset('finished-video')], publication_authorized: true });
+    assert.deepEqual(ids(result), ['github-video-embed']);
+    assert.deepEqual(result.requirements, []);
+  }
+});

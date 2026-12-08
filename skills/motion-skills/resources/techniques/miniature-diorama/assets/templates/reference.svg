@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">Neutral bounded world and local state study</title>
+<desc id="desc">A simple oblique platform holds three connected abstract structures. Height and a localized accent identify the focal relationship without imitating a real place.</desc>
+<defs><linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e7eddf"/><stop offset="1" stop-color="#cedbcc"/></linearGradient></defs>
+<rect width="1280" height="720" fill="#f3f5ee"/>
+<g font-family="sans-serif" fill="#2e4e47"><text x="89" y="111" font-size="37">{{TITLE}}</text><text x="89" y="644" font-size="21" fill="#6a8075">{{CAPTION}}</text></g>
+<ellipse cx="650" cy="558" rx="350" ry="50" fill="#96ac9c" opacity=".16"/>
+<path d="M270 400L651 199L1034 400L650 602Z" fill="url(#ground)"/>
+<path d="M270 400V444L650 645V602Z" fill="#b3c7b9"/><path d="M1034 400V444L650 645V602Z" fill="#8ba99c"/>
+<path d="M270 400L651 199L1034 400L650 602Z" fill="none" stroke="#a8bdac" stroke-width="2"/>
+<path d="M403 421L570 334L838 473L670 560" fill="none" stroke="#f6f8ef" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M403 421L570 334L838 473L670 560" fill="none" stroke="#9db5a6" stroke-width="2" stroke-dasharray="1 12" stroke-linecap="round"/>
+<path d="M441 361L524 317L607 361L524 405Z" fill="#e8eee4"/>
+<path d="M441 361V424L524 469V405Z" fill="#abc1b3"/><path d="M607 361V424L524 469V405Z" fill="#6e9486"/>
+<path d="M450 359L524 320L599 359" fill="none" stroke="#fafcf7" stroke-width="5"/>
+<path d="M680 267L742 234L805 267L742 300Z" fill="#d9e4d7"/>
+<path d="M680 267V366L742 399V300Z" fill="#90ad9d"/><path d="M805 267V366L742 399V300Z" fill="#547e70"/>
+<path d="M727 365L788 333L849 365L788 398Z" fill="#f3ca70"/>
+<path d="M727 365V426L788 459V398Z" fill="#ddb85e"/><path d="M849 365V426L788 459V398Z" fill="#b79243"/>
+<ellipse cx="788" cy="432" rx="96" ry="49" fill="none" stroke="#cf9b32" stroke-width="3" opacity=".7"/>
+<path d="M524 346L651 279L742 327" fill="none" stroke="#5c8376" stroke-width="3" stroke-dasharray="6 7"/>
+<circle cx="651" cy="279" r="8" fill="#5c8376"/><circle cx="788" cy="363" r="8" fill="#fff0be"/>
+<g fill="#7b9b84"><circle cx="368" cy="398" r="10"/><circle cx="654" cy="537" r="10"/><circle cx="919" cy="416" r="10"/></g>
+<g fill="#d9e4d5"><path d="M358 396L368 370L378 396Z"/><path d="M644 535L654 509L664 535Z"/><path d="M909 414L919 388L929 414Z"/></g>
+</svg>

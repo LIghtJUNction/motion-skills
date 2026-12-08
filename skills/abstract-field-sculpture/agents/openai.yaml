@@ -1,0 +1,4 @@
+interface:
+  display_name: "Abstract Field Sculpture"
+  short_description: "Shape a continuous field into a meaningful subject"
+  default_prompt: "Use $abstract-field-sculpture to turn a justified product metaphor or supplied field into an original continuous form with controlled light and motion."

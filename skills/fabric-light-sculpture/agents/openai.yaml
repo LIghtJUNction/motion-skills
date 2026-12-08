@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fabric Light Sculpture"
+  short_description: "Direct anchored cloth through folds and light"
+  default_prompt: "Use $fabric-light-sculpture to design a product-specific fabric scene whose folds, attachments and light communicate the material."

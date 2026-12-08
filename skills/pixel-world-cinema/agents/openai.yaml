@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pixel World Cinema"
+  short_description: "Compose pixel worlds with legible state and depth"
+  default_prompt: "Use $pixel-world-cinema to build an original pixel scene around the product action, with deliberate grid, timing, and layered depth."

@@ -28,6 +28,7 @@ async function main() {
   check(typeof catalog.name === 'string' && catalog.name.trim(), 'catalog.name is required.');
   check(Array.isArray(catalog.skills) && catalog.skills.length > 0, 'catalog.skills must contain at least one skill.');
   const seen = new Set();
+  const styleOwners = new Map();
   for (const entry of catalog.skills || []) {
     const id = entry.id || '(missing id)';
     check(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id), `Invalid skill id: ${id}`);
@@ -35,6 +36,20 @@ async function main() {
     for (const key of ['name', 'description', 'path', 'preview']) check(typeof entry[key] === 'string' && entry[key].trim(), `${id}: ${key} is required.`);
     check(/^\d+\.\d+\.\d+(?:-[a-z0-9.-]+)?$/.test(entry.version || ''), `${id}: version must be a semantic version.`);
     check(Array.isArray(entry.tags) && entry.tags.every(tag => typeof tag === 'string'), `${id}: tags must be a string array.`);
+    if (entry.style_aliases !== undefined) {
+      check(entry.kind === 'visual' && Array.isArray(entry.style_aliases) &&
+        entry.style_aliases.every(alias => typeof alias === 'string' && alias.trim()),
+      `${id}: style_aliases must be nonempty strings on a visual package.`);
+    }
+    if (entry.kind === 'visual') {
+      const aliases = [entry.id, entry.name, ...(Array.isArray(entry.style_aliases) ? entry.style_aliases : [])];
+      for (const alias of aliases.filter(value => typeof value === 'string')) {
+        const key = alias.normalize('NFKC').trim().toLowerCase().replace(/[\s_]+/g, '-');
+        const owner = styleOwners.get(key);
+        check(!owner || owner === id, `${id}: style alias ${alias} also selects ${owner}.`);
+        styleOwners.set(key, id);
+      }
+    }
     check(['orchestrator', 'visual', 'delivery', 'authoring'].includes(entry.kind), `${id}: kind must describe its production role.`);
     check(Array.isArray(entry.routing?.goals) && entry.routing.goals.every(goal => typeof goal === 'string' && goal), `${id}: routing.goals must be a string array.`);
     check(Array.isArray(entry.routing?.requires_any) && entry.routing.requires_any.every(group => Array.isArray(group) && group.length > 0 && group.every(type => typeof type === 'string' && type)), `${id}: routing.requires_any must contain nonempty alternative asset groups.`);
