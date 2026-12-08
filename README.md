@@ -4,11 +4,13 @@ Motion design skills for films shaped by each product's purpose, behavior, and a
 
 [中文](README.zh-CN.md) · [Watch / download the film](https://github.com/LIghtJUNction/motion-skills/releases/latest) · [Add a skill](CONTRIBUTING.md)
 
-https://github.com/user-attachments/assets/49b422c0-364d-483e-9b22-e76a08ba23ab
+https://github.com/user-attachments/assets/adb30190-b0c1-4f99-9421-ee3ded08f22a
 
-[Download the full-resolution MP4](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4)
+[Download the full-resolution MP4](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.3.0/motion-skills-fable.mp4)
 
-**36 seconds · 1080p · 60 fps.** This is the collection's own demonstration film. Read its [storyboard](promo/storyboard.json) alongside the [scene implementation](studio/film.mjs), or reproduce it locally. New product films require their own creative direction and authored scenes.
+**20 seconds · 1080p · 50 fps · original stereo score.** *The Creative Thread* demonstrates the new Fable Promo skill together with six existing motion techniques. One original gesture connects paper, metal, glass, construction lines, typography, points and spatial feedback. Read the [storyboard](promo/fable-storyboard.json), [scene implementation](studio/fable-film.mjs) and [reproduction guide](docs/fable-film.md).
+
+[First demonstration film (36 seconds)](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4) remains available.
 
 ## Skills
 
@@ -162,7 +164,7 @@ The [visual rubric and measurement policy](docs/creative-diversity.md) define a 
 
 The fixed suite tests the detector. For a change to the director's creative behavior, generate new candidates from the three briefs, run the same comparison and complete a fresh visual review. Structural distances are engineering indicators; the full review evaluates whether the differences communicate the products.
 
-## Render the project film
+## Render the first demonstration
 
 Requirements: Node.js 20 or newer, FFmpeg on `PATH`, and DejaVu Sans or a supplied TTF/OTF font. The renderer uses one pinned Node package, `@napi-rs/canvas`.
 

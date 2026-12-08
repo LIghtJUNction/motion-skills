@@ -4,11 +4,13 @@
 
 [English](README.md) · [观看 / 下载宣传片](https://github.com/LIghtJUNction/motion-skills/releases/latest) · [添加技能](CONTRIBUTING.md)
 
-https://github.com/user-attachments/assets/49b422c0-364d-483e-9b22-e76a08ba23ab
+https://github.com/user-attachments/assets/adb30190-b0c1-4f99-9421-ee3ded08f22a
 
-[下载高清 MP4 原片](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4)
+[下载高清 MP4 原片](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.3.0/motion-skills-fable.mp4)
 
-**36 秒 · 1080p · 60fps。** 这是技能库自身的演示宣传片。可以对照[分镜说明](promo/storyboard.json)阅读[场景实现](studio/film.mjs)，或在本地复现。制作其他产品的视频时，必须重新确定创意方向并编写对应场景。
+**20 秒 · 1080p · 50fps · 原创立体声配乐。** 新片 *The Creative Thread* 将 Fable Promo 与六个已有动效技能组合：一条原创运动曲线贯穿纸层、金属、玻璃、构造线、文字、点云与空间反馈。查看[分镜说明](promo/fable-storyboard.json)、[场景源码](studio/fable-film.mjs)和[复现指南](docs/fable-film.md)。
+
+[首版 36 秒演示片](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4)继续提供下载。
 
 ## 技能目录
 
@@ -165,7 +167,7 @@ node tools/check-creativity.mjs --candidates /absolute/candidates --review /abso
 
 固定场景负责检测器回归。修改主技能的创意行为时，需要从相同产品输入重新创作三份候选，重新运行检测并完成视觉评审。机器距离用于发现结构复用，完整评审负责判断差异是否让产品表达更清楚。
 
-## 渲染项目宣传片
+## 渲染首版演示片
 
 需要 Node.js 20 或更新版本、可以从 `PATH` 调用的 FFmpeg，以及 DejaVu Sans 或自行提供的 TTF/OTF 字体。渲染器只使用一个固定版本的 Node 依赖：`@napi-rs/canvas`。
 
