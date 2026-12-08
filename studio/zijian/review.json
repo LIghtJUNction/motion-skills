@@ -1,0 +1,39 @@
+{
+  "title": "字间",
+  "deliverable": "zijian-1080p60.mp4",
+  "sha256": "cc07b28da88e8fe39d6a163225d8d2bcce7f52f4d52097f3af6ea003a66b6b06",
+  "brief": "Original Fable-inspired, typography-only flash film",
+  "format": {"duration_seconds":20,"width":1920,"height":1080,"fps":60,"decoded_frames":1200,"video":"H.264, 8-bit 4:2:0, full range BT.709","audio":"AAC, 48000 Hz, stereo","bytes":7631897},
+  "visual_review": {
+    "source_proof_frames":24,
+    "encoded_selected_frames":22,
+    "encoded_adjacent_cut_pairs":19,
+    "reviewed":"Source proofs, selected encoded frames, every adjacent cut pair, final encoded frame",
+    "invariant":"Central 门 radical and a consistent type scale across most hard cuts",
+    "typography_only":"All foreground marks are glyph shapes, outline history, sampled microtype, or glyph deformations",
+    "refinements":["Fixed microtype cell positions and added a low-contrast source silhouette","Strengthened the peak into a dense filled character wall","Reduced the peak twist to retain more interior stroke structure"],
+    "ending":"Fully sharp 字间 title held for 2.4 seconds",
+    "minimum_decoded_frame_spatial_std":13.65696,
+    "maximum_final_hold_frame_rms":0.25836,
+    "full_speed_perceptual_playback":"not performed"
+  },
+  "audio_review": {
+    "source":"Original deterministic NumPy/SciPy synthesis; no sampled recordings or voice",
+    "source_lufs_ebur128":-14.1,
+    "source_true_peak_dbtp_4x":-1.161,
+    "delivery_gain_db":-0.4,
+    "encoded_lufs_loudnorm":-14.88,
+    "encoded_true_peak_dbtp":-1.57,
+    "source_last_100ms_rms_dbfs":-98.732,
+    "source_clipped_samples":0,
+    "listening_review":"not performed; measurements do not establish listening quality"
+  },
+  "implementation": {
+    "source":"Editable font paths, Canvas compositing, shared deterministic type-field primitives and WebGL2",
+    "actual_backend":"ANGLE Vulkan SwiftShader Device (Subzero); software rendering",
+    "full_decode":"passed",
+    "transfer_hash":"verified",
+    "font":"Noto Sans CJK SC Bold, SIL Open Font License 1.1; see NOTICE.txt",
+    "generated_media_in_git":false
+  }
+}
