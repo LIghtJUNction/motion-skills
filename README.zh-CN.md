@@ -29,55 +29,7 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/parameter-study-2026-12-09/one-signal-preview.gif" alt="One Signal, Three Forms — rotation, shear and reciprocal stretch share one angle, camera and scale. Formulas, basis arrows, cubes and curved surfaces remain linked. A six-second loop opens the method and full 18-second silent film. 同一输入、三种形变：点击查看制作方法与完整示例。" width="100%" />
 </a>
 
-<a href="docs/guide.zh-CN.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/motion-skills.gif" alt="An ivory architectural shell opens a deep cobalt aperture, revealing a warm cut surface. Explore the Motion Skills collection. 打开动效技能指南。" width="100%" />
-</a>
-
-<a href="docs/guide.zh-CN.md#安装主技能">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/install.gif" alt="A keyed blue insert travels into a matching recessed opening and seats precisely. Open copyable installation commands. 查看可复制的安装命令。" width="100%" />
-</a>
-
-<a href="skills/cinematic-point-cloud/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/point-cloud.gif" alt="A reconstruction front turns a coarse sampled sail into a dense folded surface while a vermilion seam remains fixed. Explore point-cloud sculpture. 查看点云曲面重建技能。" width="100%" />
-</a>
-
-<a href="skills/spatial-interface-motion/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/spatial-layers.gif" alt="Sculpted layers separate around one aligned opening, with small registered edge marks. Explore spatial layers. 查看空间分层技能。" width="100%" />
-</a>
-
-<a href="skills/soft-type-reveals/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/kinetic-type.gif" alt="A constructed R separates into aligned ivory and graphite laminae, exposing one warm inner layer. Explore typographic reveals. 查看字形构造与显影技能。" width="100%" />
-</a>
-
-<a href="skills/field-flow-overlay/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/flow-field.gif" alt="Broad paths and cobalt tracers bend around a solid obstacle in one stable flow field. Explore flow motion. 查看流场动效技能。" width="100%" />
-</a>
-
-<a href="skills/semantic-atlas-camera/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/semantic-atlas.gif" alt="A camera visits stable landmarks across one relief territory, from the whole island to its structures and bridge. Explore the semantic atlas. 查看地图镜头技能。" width="100%" />
-</a>
-
-<a href="skills/palette-led-montage/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/color-montage.gif" alt="Whole, surface-detail and end-on views track the same twisted lacquer ribbon. Explore palette-led montage. 查看多视角蒙太奇技能。" width="100%" />
-</a>
-
-<a href="skills/figure-ground-inversion/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/mask-reveal.gif" alt="Broad optical contours retain their silhouette as a moving field reverses positive and negative space. Explore figure-ground inversion. 查看图底反转技能。" width="100%" />
-</a>
-
-<a href="skills/cursor-led-ui-demo/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/interaction.gif" alt="An illustrative cursor drags an iris handle and the coupled blades open a luminous aperture. Explore cursor-led interaction. 查看交互动效技能。" width="100%" />
-</a>
-
-<a href="skills/causal-scan-trace/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/causal-trace.gif" alt="A sphere touches the first hinged element and a contact response travels through the line. Explore causal motion. 查看因果动效技能。" width="100%" />
-</a>
-
-<a href="skills/motion-skills/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/director.gif" alt="Three distinct curved paths join into one continuous form. Explore the Motion Skills director. 查看主技能与创作流程。" width="100%" />
-</a>
-
-<a href="CONTRIBUTING.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-rebuilt/open-studio.gif" alt="A continuous spiral cut lifts from a flat sheet into a dimensional ribbon. Open the contribution guide. 查看贡献指南。" width="100%" />
+<a href="docs/gallery-index.zh-CN.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-compact-2026-12-09/motion-skills-grid.gif" alt="十三种动态视觉研究，点击打开技能索引。" width="100%" />
 </a>
 <!-- github-gif-gallery:end -->

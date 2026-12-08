@@ -1,6 +1,6 @@
 # Making the animated exhibition
 
-The README is a curated sequence of full-width, linked GIFs. Each panel communicates one idea through the corresponding motion mechanism. The artwork carries a visible action; explanations and navigation context live in alternative text and linked documents. The HTML surrounding each image carries one real link.
+The README preserves the full-width featured films and ends with one compact, linked animated mosaic of the thirteen skill studies. Clicking the mosaic opens the [skill index](gallery-index.md) or [中文索引](gallery-index.zh-CN.md); all original document destinations remain available. A GIF can carry only one surrounding link on GitHub, so the individual links live in the index.
 
 ## Sources and composition
 
@@ -16,7 +16,26 @@ All scenes use a 1200 × 720 coordinate system and a six-second cycle calculated
 
 Each technique supplies a different relationship or movement. Do not convert the collection into identical compositions with different colors. Design additional panels from the current skill's mechanism and the exhibition's reading rhythm.
 
-## Render
+## Render the compact gallery
+
+```bash
+node tools/render-compact-gallery.mjs
+node tools/check-gallery.mjs --compact-assets dist/gallery-compact --readme
+```
+
+The compact renderer reads the same scene exports directly. Its 800 × 480, 8 fps, six-second loop uses a 64-color shared palette and no dithering, with a 1 MiB hard byte budget. The lead panel occupies a 2 × 2 area and the remaining twelve studies fill the rest of the grid. Generated media remains under ignored `dist/`.
+
+Publish a new fixed compact Release and regenerate the navigation:
+
+```bash
+python3 tools/publish-gallery.py --compact --publish
+node tools/gallery-readme.mjs --assets dist/gallery-compact/published-release.json
+node tools/check-gallery.mjs --readme
+```
+
+The release workflow now publishes the compact mosaic. A new edition requires a new `compact.release` tag in the manifest; existing release assets remain immutable. The README generator replaces only the skill gallery tail and never rewrites the featured films.
+
+## Render the archived individual studies
 
 Requirements: Node.js 20+, the pinned Canvas dependency and FFmpeg. These scenes draw geometry directly and have no system-font dependency.
 
@@ -35,7 +54,7 @@ Dense moving edges are expensive in GIF. First reduce unnecessary edge movement 
 
 ## Publish and generate the README
 
-Choose a new fixed Release tag for a changed published exhibition. Do not overwrite existing GIF assets or repoint an old tag. The [official publication workflow](../.github/workflows/gallery-release.yml) renders on GitHub, checks every GIF and publishes through the repository's authorized Actions token. It starts with a draft and makes the release public after all assets are present. The source and finished binaries do not need to pass through a developer's computer.
+Choose a new fixed Release tag for a changed published exhibition. Do not overwrite existing GIF assets or repoint an old tag. The [official publication workflow](../.github/workflows/gallery-release.yml) now publishes the compact mosaic on GitHub. The historical individual-panel renderer and publisher remain available for archival reproduction. It starts with a draft and makes the release public after all assets are present. The source and finished binaries do not need to pass through a developer's computer.
 
 For an already authorized local publication using an authenticated GitHub CLI:
 
@@ -45,16 +64,16 @@ python3 tools/publish-gallery.py --publish
 
 The publisher calls the reusable delivery skill's helper, comparing existing assets by hash and preserving the first render receipt. The resulting `published-release.json` contains the actual API download URLs.
 
-Only after the release is public, generate both READMEs:
+For the current compact gallery, generate both READMEs only after the compact Release is public:
 
 ```bash
-node tools/gallery-readme.mjs --assets dist/gallery/published-release.json
+node tools/gallery-readme.mjs --assets dist/gallery-compact/published-release.json
 node tools/check-gallery.mjs --readme
 ```
 
 The generator refuses draft, missing or mismatched assets. Every output image has `width="100%"`, meaningful `alt` text and one anchor. This fills GitHub's README content column. It does not change GitHub's outer page layout. GIF pixels do not contain independently clickable controls.
 
-The [English guide](guide.md) and [Chinese guide](guide.zh-CN.md) preserve copyable commands, an accessible text route, technique explanations and production links. The first panel leads directly to that route. GitHub GIF images have no page-level pause control; avoid flashes and aggressive camera movement.
+The [English guide](guide.md) and [Chinese guide](guide.zh-CN.md) preserve copyable commands, an accessible text route, technique explanations and production links. The mosaic leads to the skill index, which links to that route. GitHub GIF images have no page-level pause control; avoid flashes and aggressive camera movement.
 
 ## Review and delivery
 

@@ -28,18 +28,18 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg
       - name: Render the exhibition
-        run: node tools/render-gallery.mjs
-      - name: Decode and inspect every GIF
-        run: node tools/check-gallery.mjs --assets dist/gallery
+        run: node tools/render-compact-gallery.mjs
+      - name: Decode and inspect the mosaic GIF
+        run: node tools/check-gallery.mjs --compact-assets dist/gallery-compact
       - name: Publish immutable Release assets
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 tools/publish-gallery.py --publish
+        run: python3 tools/publish-gallery.py --compact --publish
       - name: Retain the publication receipt
         uses: actions/upload-artifact@v4
         with:
           name: gallery-publication
           path: |
-            dist/gallery/manifest.json
-            dist/gallery/published-release.json
+            dist/gallery-compact/manifest.json
+            dist/gallery-compact/published-release.json
           retention-days: 14

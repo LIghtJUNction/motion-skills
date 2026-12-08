@@ -34,12 +34,17 @@ def tag_commit(repo, tag):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--publish", action="store_true", help="Execute the already authorized publication")
-    parser.add_argument("--assets", default="dist/gallery")
+    parser.add_argument("--assets", default=None)
+    parser.add_argument("--compact", action="store_true", help="Publish the compact mosaic instead of the archival individual panels")
     args = parser.parse_args()
     if not args.publish:
         parser.error("Pass --publish to execute the authorized Release publication.")
     config = json.loads((ROOT / "studio/gallery/manifest.json").read_text())
-    folder = (ROOT / args.assets).resolve()
+    if args.compact:
+        compact = config["compact"]
+        config = {**config, **compact, "panels": [{"id": Path(compact["asset"]).stem}],
+                  "max_asset_bytes": compact["max_bytes"], "title": "Motion Skills — Compact animated gallery"}
+    folder = (ROOT / (args.assets or ("dist/gallery-compact" if args.compact else "dist/gallery"))).resolve()
     report = json.loads((folder / "manifest.json").read_text())
     subprocess.run(["node", str(ROOT / "tools/gallery-disposition.mjs"), str(folder / "manifest.json")], check=True)
     repo, tag = config["repository"], config["release"]
@@ -69,7 +74,7 @@ def main():
         release = json.loads(gh("api", "--method", "POST", "repos/" + repo + "/releases", "--input", "-",
                                 input=json.dumps({"tag_name": tag, "target_commitish": report["source"],
                                     "name": config.get("title", "Motion Skills — The animated exhibition"),
-                                    "body": (ROOT / "docs/gallery-release.md").read_text(),
+                                    "body": ("A lightweight looping mosaic of the original thirteen motion studies. The complete films and linked skill documentation are unchanged." if args.compact else (ROOT / "docs/gallery-release.md").read_text()),
                                     "draft": True, "make_latest": "false"})))
     if release["tag_name"] != tag:
         raise ValueError("Release identity differs from the configured tag.")

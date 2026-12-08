@@ -140,5 +140,17 @@
       "alt": "One Signal, Three Forms — rotation, shear and reciprocal stretch share one angle, camera and scale. Formulas, basis arrows, cubes and curved surfaces remain linked. A six-second loop opens the method and full 18-second silent film. 同一输入、三种形变：点击查看制作方法与完整示例。"
     }
   ],
-  "title": "Motion Skills — Rebuilt visual studies"
+  "title": "Motion Skills — Rebuilt visual studies",
+  "compact": {
+    "release": "gallery-compact-2026-12-09",
+    "asset": "motion-skills-grid.gif",
+    "width": 800,
+    "height": 480,
+    "fps": 8,
+    "duration": 6,
+    "colors": 64,
+    "max_bytes": 1048576,
+    "href": "docs/gallery-index.md",
+    "href_zh": "docs/gallery-index.zh-CN.md"
+  }
 }

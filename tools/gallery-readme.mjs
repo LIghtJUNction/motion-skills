@@ -2,6 +2,7 @@
 import { access, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { writeCompactReadmes, compactSource } from './compact-gallery-layout.mjs';
 import { assertGalleryEligible } from './gallery-disposition.mjs';
 
 const root=resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -10,6 +11,19 @@ assertGalleryEligible({release:manifest.release});
 const escape=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const base='https://github.com/'+manifest.repository+'/releases/download/'+manifest.release+'/';
 const args=process.argv.slice(2), pathArg=args.indexOf('--assets');
+if(manifest.compact){
+  if(pathArg<0||!args[pathArg+1])throw new Error('Pass --assets /path/to/published-release.json.');
+  const published=JSON.parse(await readFile(resolve(args[pathArg+1]),'utf8'));
+  assertGalleryEligible({release:published.tag_name,assets:published.assets});
+  const c=manifest.compact;
+  const assets=(published.assets||[]).filter(a=>a.name===c.asset);
+  const a=assets[0];
+  if(published.draft!==false||published.tag_name!==c.release||assets.length!==1||a.browser_download_url!==compactSource(manifest)||a.size<20||a.size>c.max_bytes||a.content_type!=='image/gif'||a.state!=='uploaded')throw new Error('Published compact gallery asset is missing or invalid.');
+  await writeCompactReadmes(root,manifest);
+  console.log('Updated both READMEs: one animated skill mosaic; featured films preserved.');
+  process.exit(0);
+}
+
 const localize=(href,lang)=> {
   if(lang==='zh' && href==='docs/guide.md') return 'docs/guide.zh-CN.md';
   if(lang==='zh' && href.startsWith('docs/guide.md#install')) return 'docs/guide.zh-CN.md#安装主技能';

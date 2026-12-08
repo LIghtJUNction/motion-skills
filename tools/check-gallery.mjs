@@ -4,6 +4,7 @@ import { dirname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
+import { checkCompactReadme } from './compact-gallery-layout.mjs';
 import { assertGalleryEligible } from './gallery-disposition.mjs';
 
 const root=resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -71,6 +72,11 @@ if(args.includes('--readme')) {
   for(const file of ['README.md','README.zh-CN.md']) {
     const html=await readFile(join(root,file),'utf8');
     check(!/<video\b|user-attachments\/assets|\.mp4(?:["\s<]|$)/i.test(html),file+': embedded video is forbidden.');
+    if(m.compact){
+      try{await checkCompactReadme(root,m,file,html,films);}catch(e){errors.push(e.message);}
+      check(html.startsWith('```bash\nnpx skills add LIghtJUNction/motion-skills --skill motion-skills --global\n```\n\n'),file+': the director install command must lead the gallery.');
+      continue;
+    }
     const images=[...html.matchAll(/<img\s+([^>]+)>/g)];
     check(images.length===entries.length,file+': gallery count differs from manifest.');
     for(let i=0;i<images.length;i++) {
@@ -104,6 +110,22 @@ if(hi>=0) {
       console.log('Showreel hero: '+inspected.frames+' decoded frames, '+(inspected.size/1048576).toFixed(2)+' MiB');
     } catch(e) {errors.push('Showreel hero: '+e.message);}
   }
+}
+const ci=args.indexOf('--compact-assets');
+if(ci>=0){
+  try{
+    const c=m.compact,dir=resolve(args[ci+1]||'dist/gallery-compact'),file=join(dir,c.asset);
+    const bytes=await readFile(file);
+    const report=JSON.parse(await readFile(join(dir,'manifest.json'),'utf8'));
+    assertGalleryEligible({release:c.release,assets:[{name:c.asset,sha256:createHash('sha256').update(bytes).digest('hex')}]});
+    check(report.release===c.release&&report.assets.length===1&&report.assets[0].size===bytes.length&&report.assets[0].sha256===createHash('sha256').update(bytes).digest('hex'),'Compact gallery receipt mismatch.');
+    const inspected=JSON.parse(execFileSync('python3',[join(root,'skills/github-video-embed/scripts/video-embed.py'),'inspect',file,'--max-bytes',String(c.max_bytes)],{encoding:'utf8'}));
+    check(inspected.width===c.width&&inspected.height===c.height,'Compact gallery dimensions differ.');
+    check(inspected.frames>1&&inspected.infinite_loop,'Compact gallery must be a looping animation.');
+    check(Math.abs(inspected.duration_seconds-c.duration)<0.15,'Compact gallery duration differs.');
+    execFileSync('ffmpeg',['-v','error','-xerror','-i',file,'-f','null','-'],{stdio:['ignore','ignore','pipe']});
+    console.log('Compact gallery: '+inspected.frames+' decoded frames, '+bytes.length+' bytes.');
+  }catch(e){errors.push('Compact gallery: '+e.message);}
 }
 const ai=args.indexOf('--assets');
 if(ai>=0) {
