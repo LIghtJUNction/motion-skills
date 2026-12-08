@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Manually invoke this director to create a product-specific promotional video, explain a technical mechanism, demonstrate real interactions, design voiceover and sound, create a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; prohibit template substitution and decorative effects without a purpose.
+description: Manually invoke this director to create a product-specific promotional video, create a science or educational explainer, explain a technical mechanism, demonstrate real interactions, design voiceover, captions and sound, create a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; prohibit template substitution and decorative effects without a purpose.
 disable-model-invocation: true
 ---
 
@@ -17,6 +17,7 @@ Accept natural language after the skill name. The user can provide a product or 
 - `$motion-skills` followed by a request to create or extract a reusable skill: select `create-motion-skill` and follow its authoring workflow.
 - `$motion-skills` followed by an existing GIF or film and a README publication request: route to the delivery child; publish a full-width Release-hosted GIF, converting a film excerpt when necessary.
 - For video 配音, 旁白, sound design or soundtrack work, select `motion-sound-design`. Use `score-existing` with inspected picture when the task changes only sound; during new-film production, compose audio and visual methods through their shared event clock. GIF delivery remains silent; retain an audio-capable film for listening.
+- For 科普、解说 or educational video work, read [the narrated-explanation method](references/explainer-production.md). Map claims to inspected evidence and visible mechanisms, choose a topic-specific visual treatment, then align the chosen voice, display copy and full caption track.
 - A direct child invocation can pin a technique. Adapt the story and composition to the product and explain any missing input that prevents its use.
 
 Read [references/catalog.json](references/catalog.json). Run `node scripts/list-skills.mjs` from this package for availability. Installing only this entry point includes an offline technique resource library; its children are not registered as additional global skills. Load the returned `path` for each selected technique, then only its relevant linked references. Resolve helper and asset paths relative to `package_root`. Do not assume that a child is a sibling or that its instruction file is named `SKILL.md`.
@@ -104,6 +105,12 @@ Translate the brief into editorial goals and available asset types using [refere
 | Which spoken idea or action should the viewer hear and feel? | `motion-sound-design` | A production plan or inspected picture; choose voice, music, action sounds and quiet from the brief |
 
 Use one primary technique per shot and only necessary supports. The film may have different primary techniques across shots. A technique can be omitted even when available. No default point-cloud opening, three-card feature section, text reveal on every cut, or obligatory logo ending. A delivery-only request skips visual routing. Publishing still requires authorization in the user's task.
+
+## Make a narrated explanation
+
+Use [references/explainer-production.md](references/explainer-production.md) for the argument, claim-to-picture table and review. Choose the explanation first: a causal model, controlled comparison, annotated drawing or meaningful map. Use `archival-schematic` for editorial paper layers only when appropriate, and `semantic-atlas-camera` for a persistent relationship space. Their editorial-explanation and narrated-navigation references define text and camera ownership.
+
+Load `motion-sound-design` for spoken delivery and complete captions. Follow its explainer-voice reference and compile already-aligned narration through its narration-captions helper. Keep artistic statement cards, object labels and the complete spoken caption track separate. Time important visual changes from the chosen take, then count reading holds after the complete text is readable. The same method supports a clean scientific diagram without a paper or map treatment.
 
 ## Compose and produce
 

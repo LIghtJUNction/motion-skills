@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Explanation layers template</title>
+  <desc id="desc">An original schematic demonstrates a world-space mechanism with anchored labels, a separate evidence inset, a stable claim card, and a complete-caption area. The abstract mechanism is illustrative and does not represent a measured process. Adapt its composition and labels to the actual subject.</desc>
+  <rect width="960" height="540" fill="#f0eee5"/>
+  <path d="M24 29h18M870 64h24M64 144h19M28 434h16M916 416h12M73 528h23M875 134h17" stroke="#272623" stroke-width="1" opacity="0.07"/>
+
+  <g id="world-layer" stroke="#272623" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M98 218h458M98 390h458" fill="none" stroke="#bdb9ac" stroke-width="1"/>
+    <circle cx="156" cy="304" r="49" fill="#f8f6ed" stroke-width="2.4"/>
+    <circle cx="156" cy="304" r="31" fill="none" stroke-width="1"/>
+    <path d="M205 304h72m-8-6 8 6-8 6" fill="none" stroke-width="2.4"/>
+    <rect x="296" y="250" width="110" height="108" rx="5" fill="#f8f6ed" stroke-width="2.4"/>
+    <path d="M321 269v70M340 269v70M359 269v70M378 269v70" fill="none" stroke-width="1.4"/>
+    <path d="M406 304h72m-8-6 8 6-8 6" fill="none" stroke-width="2.4"/>
+    <circle cx="526" cy="304" r="32" fill="#c69a2e" stroke-width="2.4"/>
+    <circle cx="526" cy="304" r="10" fill="#f8f6ed" stroke-width="1.4"/>
+    <path d="M156 355v25M351 359v21M526 338v42" fill="none" stroke-width="1"/>
+    <path d="M351 248v-31h283" fill="none" stroke-width="1" stroke-dasharray="4 5"/>
+  </g>
+
+  <g id="object-labels" fill="#272623" text-anchor="middle" font-family="sans-serif" font-size="17">
+    <text x="156" y="414" fill="#272623" text-anchor="middle" font-family="sans-serif" font-size="17">{{ITEM}}</text>
+    <text x="351" y="414" fill="#272623" text-anchor="middle" font-family="sans-serif" font-size="17">{{ITEM}}</text>
+    <text x="526" y="414" fill="#272623" text-anchor="middle" font-family="sans-serif" font-size="17">{{ITEM}}</text>
+    <rect x="300" y="179" width="102" height="29" rx="1" fill="#c69a2e" opacity="0.75"/>
+    <text x="351" y="200" fill="#272623" text-anchor="middle" font-family="sans-serif" font-size="17">{{ITEM}}</text>
+  </g>
+
+  <g id="evidence-inset">
+    <path d="M653 173l250-3 2 204-252 4z" fill="#272623" opacity="0.07"/>
+    <path d="M647 167l250-3 2 204-252 4z" fill="#f8f6ed"/>
+    <path d="M675 290h192M675 262h192M675 234h192" stroke="#d8d4c7" stroke-width="1"/>
+    <path d="M684 294c21-1 28-1 43-14s35-17 48-22 24-24 38-28 34-4 43-16" fill="none" stroke="#272623" stroke-width="2.2"/>
+    <circle cx="813" cy="230" r="6" fill="#c69a2e" stroke="#272623" stroke-width="1.2"/>
+    <path d="M785 320h83" stroke="#c69a2e" stroke-width="7" opacity="0.75"/>
+    <text x="772" y="346" fill="#272623" text-anchor="middle" font-family="sans-serif" font-size="18">{{CAPTION}}</text>
+  </g>
+
+  <g id="screen-layer">
+    <path d="M179 44l610 2 0 83-611-3z" fill="#272623" opacity="0.065"/>
+    <path d="M172 38l610 2 0 83-611-3z" fill="#f8f6ed"/>
+    <path d="M205 99h55" stroke="#c69a2e" stroke-width="5"/>
+    <text x="480" y="92" fill="#272623" text-anchor="middle" font-family="serif" font-size="38">{{TITLE}}</text>
+    <rect x="48" y="471" width="864" height="45" rx="3" fill="#272623"/>
+    <text x="480" y="501" fill="#f8f6ed" text-anchor="middle" font-family="sans-serif" font-size="24">{{CAPTION}}</text>
+  </g>
+</svg>

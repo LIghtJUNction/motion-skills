@@ -1,6 +1,6 @@
 ---
 name: archival-schematic
-description: Turn original technical drawings into an archival-style moving explanation through linework, restrained paper material, registered annotations and articulated mechanisms. Use for invention, construction or design reasoning when the relationships deserve inspection. Derive geometry and motion from the product; avoid copied historical pages, decorative pseudoscience and fixed notebook templates.
+description: Turn original technical drawings into an archival-style moving explanation through linework, restrained paper material, registered annotations, editorial explanation layers and articulated mechanisms. Use for invention, construction or design reasoning when the relationships deserve inspection. Derive geometry and motion from the product; avoid copied historical pages, decorative pseudoscience and fixed notebook templates.
 ---
 
 # Archival Schematic
@@ -31,6 +31,10 @@ Provide a stable page landmark before moving into detail. Direct attention throu
 Let page travel follow the conceptual argument rather than an arbitrary scroll. A change of scale should preserve a component anchor. When a part leaves an exploded view, preserve the relationship between its assembled and displaced positions.
 
 For reduced motion, use assembled, sectional or displaced still states with persistent component IDs. Replace page sweeps and continuous revolutions with a few readable positions.
+
+## Editorial explanation layers
+
+For an evidence-led educational passage, read [editorial explanation](references/editorial-explanation.md). Separate the current statement, object labels, selective expressive emphasis and complete synchronized captions. Keep screen-space reading cards stable while drawing-space evidence moves; let figures and their units finish arriving before the reading hold begins. Use the [neutral explanation-layer study](assets/templates/explanation-layers.svg) to inspect hierarchy and ownership, then recompose for the subject.
 
 ## Composition contract
 

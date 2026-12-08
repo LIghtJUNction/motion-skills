@@ -1,6 +1,6 @@
 interface:
   display_name: "Motion Skills"
-  short_description: "Direct original films or author reusable motion skills"
-  default_prompt: "Use $motion-skills to understand my product, choose an original visual argument, combine its bundled methods, share event and text timing, then render and inspect the actual film. For a new reusable skill, prepare exact-source human review before registration and authorized publication. Reject template reuse and keep unperformed checks pending."
+  short_description: "Direct original films, clear explainers and audible stories"
+  default_prompt: "Use $motion-skills to build an original explanation with visible evidence, purposeful motion, clear narration and aligned captions."
 policy:
   allow_implicit_invocation: false

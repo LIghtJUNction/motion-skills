@@ -47,6 +47,8 @@ Use explicit gain envelopes when the intended phrase timing is known. Start a mu
 
 Listen to the final mix without reading the script. The key sentence should remain understandable at modest volume and in the intended playback context. Record pronunciation or comprehension failures by phrase and timestamp, then replace or remix the affected material.
 
+For science and educational narration, use [explainer voice direction](explainer-voice.md) for sentence-level performance choices. After selecting and aligning the take, use [narration captions](narration-captions.md) to export the full spoken track while retaining independent artistic display copy.
+
 ## Narrated exercise
 
 For a short spatial-data explanation, let the voice distinguish an observed measurement from a prediction. Hold a measured value while the sentence establishes its meaning, move to the projected region on the relevant phrase, and leave a pause for comparison. Keep transition effects sparse and subdued; use a small tonal change only if it clarifies the change in evidence status.

@@ -27,6 +27,12 @@ Foreground can change over time. A film need not use every layer. Omit this skil
 
 Read [material actions and optional voice](references/material-action-voice.md) for removal, tension, closure and contact passages with distinct material envelopes and optional narration. Read [voiceover](references/voiceover.md) for spoken delivery, [short phrases and rhythmic voice](references/rhythmic-voice.md) for selecting a vocal role and editing original recordings, [sound design](references/sound-design.md) for action cues and continuous passages, [the reference-audio report](references/reference-audio.md) for local level, spectral and stereo measurements, [the audio-plan contract](references/audio-plan.md) for cue rendering, and [listening review](references/listening-review.md) for acceptance. The [neutral timing study](assets/templates/reference.svg) illustrates event and audio-anchor relationships; it prescribes no film structure.
 
+## Narration and captions for an explanation
+
+Read [explainer voice direction](references/explainer-voice.md) when speech carries scientific, educational or evidence-led reasoning. Pilot the hardest terminology, direct complete thoughts, select the take and verify its phrase boundaries and semantic stresses before locking picture. Keep useful sentence pauses available for a camera handoff or a comprehension hold.
+
+Use [narration captions](references/narration-captions.md) to export already-aligned complete speech as SRT and WebVTT, with separate display copy and readable intervals. It preserves supplied times and line breaks, checks invalid intervals and reports project-specific reading warnings. It does not generate speech, infer word times or perform listening review. Re-align after editing the voice.
+
 ## Share semantic events with the picture
 
 Use the project's visual event IDs and clock as the timing source. Record the frame or timestamp of the actual contact, completed transformation, spoken key word or fully readable title. Avoid maintaining a second handwritten copy of the event times.

@@ -27,6 +27,10 @@ Use the production's shared clock in seconds. Record the scene start and end tim
 
 Hand the same coordinates and object ID to the next skill. If the next scene uses another coordinate system, define the mapping before the cut. Keep the camera settled while an interaction or causal change needs attention. Do not combine a map move with a major text reveal, another camera owner, or a broad field burst in the same reading interval.
 
+## Navigate a spoken explanation
+
+Read [narrated navigation](references/narrated-navigation.md) when voice leads an educational or evidence-led passage. Move between persistent targets according to the explanation, settle before a mechanism or comparison needs attention, and keep short screen-space statements separate from world-space labels. Share the selected voice take's verified phrase and stress events with picture; preserve time to read the completed evidence.
+
 ## Adaptation and restraint
 
 Treat travel of roughly 0.35–0.8 seconds and detail holds of roughly 1.5–5 seconds as starting ranges, not a cadence. Recalculate them for reading load, distance, aspect ratio, and audience. Tune scale, palette, geometry, and route to the product. Compare the proposed scene against the most recent work: changing only text or color does not create a new concept.

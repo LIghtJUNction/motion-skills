@@ -5,15 +5,16 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.5.5",
+      "version": "0.5.6",
       "path": "skills/motion-skills",
-      "description": "Direct original product films with offline visual, voiceover and music methods, shared event timing, representation continuity, material response and editable soundtrack production.",
+      "description": "Direct original product films and educational explanations with visible evidence, shared event timing, aligned narration and captions, and editable sound.",
       "tags": [
         "orchestrator",
         "manual",
         "workflow",
         "production-plan",
-        "delivery-inspection"
+        "delivery-inspection",
+        "educational-explainer"
       ],
       "preview": "skills/motion-skills/assets/templates/reference.svg",
       "kind": "orchestrator",
@@ -253,14 +254,15 @@
     {
       "id": "semantic-atlas-camera",
       "name": "Semantic Atlas Camera",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "path": "skills/semantic-atlas-camera",
-      "description": "Preserve identity through nested maps, perspective views, inspection windows and registered relief; distinguish map imagery, height evidence and semantic focus.",
+      "description": "Guide narrated explanations through persistent spatial relationships, settled evidence views, registered representations and readable screen/world text layers.",
       "tags": [
         "map",
         "camera",
         "relationships",
-        "structure"
+        "structure",
+        "narrated-navigation"
       ],
       "preview": "skills/semantic-atlas-camera/assets/templates/reference.svg",
       "kind": "visual",
@@ -625,14 +627,15 @@
     {
       "id": "archival-schematic",
       "name": "Archival Schematic",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "skills/archival-schematic",
-      "description": "Turn original technical drawings into an archival-style moving explanation through linework, restrained paper material, registered annotations and articulated mechanisms. Use for invention, construction or design reasoning when the relationships deserve inspection. Derive geometry and motion from the product; avoid copied historical pages, decorative pseudoscience and fixed notebook templates.",
+      "description": "Explain mechanisms through original drawings and readable editorial layers; separate statement cards, anchored labels, expressive emphasis and complete captions.",
       "tags": [
         "technical-drawing",
         "paper",
         "mechanism",
-        "annotation"
+        "annotation",
+        "editorial-explanation"
       ],
       "preview": "skills/archival-schematic/assets/templates/reference.svg",
       "kind": "visual",
@@ -1205,23 +1208,26 @@
     {
       "id": "motion-sound-design",
       "name": "Motion Sound Design",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "path": "skills/motion-sound-design",
-      "description": "Design voiceover, short vocal cues, rhythmic voice material, action sound, music and quiet around shared semantic events; preserve editable stems and separate measured from heard review.",
+      "description": "Direct explanation voice, align complete captions separately from artistic copy, and mix vocal cues, action sound, music and quiet around semantic events.",
       "tags": [
         "audio",
         "voiceover",
         "sound-design",
         "synchronization",
         "mixing",
-        "reference-analysis"
+        "reference-analysis",
+        "captions",
+        "narration"
       ],
       "preview": "skills/motion-sound-design/assets/templates/reference.svg",
       "kind": "audio",
       "routing": {
         "goals": [
           "voiceover",
-          "sound-design"
+          "sound-design",
+          "captions"
         ],
         "requires_any": [
           [

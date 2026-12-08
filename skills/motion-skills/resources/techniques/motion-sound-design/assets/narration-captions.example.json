@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "duration": 12,
+  "units": [
+    {
+      "id": "operation",
+      "start": 0.4,
+      "end": 4.1,
+      "spoken_text": "把三个样本相加，再除以三。",
+      "display_text": "三点平均",
+      "fully_readable_at": 1.0,
+      "display_end": 4.6,
+      "stress": [
+        { "text": "三个样本", "time": 1.0 },
+        { "text": "除以三", "time": 3.2 }
+      ]
+    },
+    {
+      "id": "result",
+      "start": 4.8,
+      "end": 9.8,
+      "spoken_text": "The three values are zero, six, and zero.\nTheir mean is two.",
+      "display_text": "(0 + 6 + 0) / 3 = 2",
+      "fully_readable_at": 8.4,
+      "display_end": 11.6,
+      "captions": [
+        { "start": 4.8, "end": 7.8, "text": "The three values are zero, six, and zero." },
+        { "start": 8.1, "end": 9.8, "text": "Their mean is two." }
+      ],
+      "stress": [
+        { "text": "two", "time": 9.1 }
+      ]
+    }
+  ]
+}

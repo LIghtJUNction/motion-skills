@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "5b2531130d27bf76382655dd56a1f23581a1c50270e8d879296d6d64a05f7480",
+  "catalogDigest": "06f782c750a57236e5f1f9275533046e8b3ec5177feffe3d95745313329ca1cb",
   "techniques": [
     {
       "id": "fable-promo",
@@ -390,7 +390,7 @@
     },
     {
       "id": "semantic-atlas-camera",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "entry": "techniques/semantic-atlas-camera/REFERENCE.md",
       "files": [
         {
@@ -410,6 +410,12 @@
           "sha256": "4431c5c2086b62ce0afc7f83bdfeb57f1cafc330dd8eb1bb184663965b9ad665",
           "source": "references/causal-construction.md",
           "sourceSha256": "4431c5c2086b62ce0afc7f83bdfeb57f1cafc330dd8eb1bb184663965b9ad665"
+        },
+        {
+          "path": "references/narrated-navigation.md",
+          "sha256": "763d3e5207530e6ba1736db2c8319ca028b1484f2dc2008c3fe39f73059a4867",
+          "source": "references/narrated-navigation.md",
+          "sourceSha256": "763d3e5207530e6ba1736db2c8319ca028b1484f2dc2008c3fe39f73059a4867"
         },
         {
           "path": "references/nested-region-handoff.md",
@@ -443,9 +449,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "fa3debde3cdc6cb0b239ebc091f879a84afe7d850d68d28e436b7122400fddbe",
+          "sha256": "b9049c5d378ebb2838c8e07ba77ff7ed1af893ee0995ea40f823a8c48e1f21ce",
           "source": "SKILL.md",
-          "sourceSha256": "8d219b9c1333db995443064bd4f4db7c1f6bc5def7d2e2f5d28ee44524add2c2"
+          "sourceSha256": "0361b5358101981ef5b55d5c27b2f6ac529025279146a6b7b6617eab0d5577ed"
         }
       ]
     },
@@ -828,14 +834,26 @@
     },
     {
       "id": "archival-schematic",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "entry": "techniques/archival-schematic/REFERENCE.md",
       "files": [
+        {
+          "path": "assets/templates/explanation-layers.svg",
+          "sha256": "2dce135138711a4fa7b6447ad4383d323e83d5c9ec0f9c36bcdbc99800a024a1",
+          "source": "assets/templates/explanation-layers.svg",
+          "sourceSha256": "2dce135138711a4fa7b6447ad4383d323e83d5c9ec0f9c36bcdbc99800a024a1"
+        },
         {
           "path": "assets/templates/reference.svg",
           "sha256": "39d1ec2547295ff48339373320e1c80a9cc2d284f31b236fe1e6cdf64ddbc67f",
           "source": "assets/templates/reference.svg",
           "sourceSha256": "39d1ec2547295ff48339373320e1c80a9cc2d284f31b236fe1e6cdf64ddbc67f"
+        },
+        {
+          "path": "references/editorial-explanation.md",
+          "sha256": "50d3571b978ba164b0651e8fbca4a1bfd0aa722991ed15bb873dc4941bd5ec73",
+          "source": "references/editorial-explanation.md",
+          "sourceSha256": "50d3571b978ba164b0651e8fbca4a1bfd0aa722991ed15bb873dc4941bd5ec73"
         },
         {
           "path": "references/production.md",
@@ -845,9 +863,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "63791c3b9a73b523af3d67089e21284245f2492ff8f54aca098867bb0d98d59a",
+          "sha256": "f19dfe7f91a182c1ce1ed0675efa31f13f6a3eda678da0b2c71f73a9ab7b9c9d",
           "source": "SKILL.md",
-          "sourceSha256": "f1e9c23eec80d7d51bfdf3eadaca9ef92e961df9947c7f08e2fc49d52cda574e"
+          "sourceSha256": "fa7818a6431bcb84a8224e54a580521c6d12406fbef4022995bfcf9b3d534b24"
         }
       ]
     },
@@ -1446,9 +1464,15 @@
     },
     {
       "id": "motion-sound-design",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "entry": "techniques/motion-sound-design/REFERENCE.md",
       "files": [
+        {
+          "path": "assets/narration-captions.example.json",
+          "sha256": "9104e4326ed9d532f1f7aef3ac3bee41c28f0e5cf3ccb7ad11cf01650ae5f899",
+          "source": "assets/narration-captions.example.json",
+          "sourceSha256": "9104e4326ed9d532f1f7aef3ac3bee41c28f0e5cf3ccb7ad11cf01650ae5f899"
+        },
         {
           "path": "assets/templates/reference.svg",
           "sha256": "584f7a84824df72293521dd6114d9066fdb8c89c0f1394762588b17b42b4fe8b",
@@ -1462,6 +1486,12 @@
           "sourceSha256": "ce5ef5071241354a60d3c1530dd7eea7e5860d81765ff9708b0e1128e1aa0458"
         },
         {
+          "path": "references/explainer-voice.md",
+          "sha256": "d92002e4036bffb12e8a0a9b2089feb8d458409e9e3468edaab5efba844fe3d0",
+          "source": "references/explainer-voice.md",
+          "sourceSha256": "d92002e4036bffb12e8a0a9b2089feb8d458409e9e3468edaab5efba844fe3d0"
+        },
+        {
           "path": "references/listening-review.md",
           "sha256": "a05c85b105f7a387bd40be960299bc9dd8931930d86c316f06286cdede6070a5",
           "source": "references/listening-review.md",
@@ -1472,6 +1502,12 @@
           "sha256": "8114c363dd1a4e9c5879c14c00cede9350d63b43a87ce384acc0eeb33901ce9e",
           "source": "references/material-action-voice.md",
           "sourceSha256": "8114c363dd1a4e9c5879c14c00cede9350d63b43a87ce384acc0eeb33901ce9e"
+        },
+        {
+          "path": "references/narration-captions.md",
+          "sha256": "9382cffb9b84dd785dbf6f7b1bca9656c74aa0da2e972960cdf1a9d4d8ae25de",
+          "source": "references/narration-captions.md",
+          "sourceSha256": "9382cffb9b84dd785dbf6f7b1bca9656c74aa0da2e972960cdf1a9d4d8ae25de"
         },
         {
           "path": "references/reference-analysis.md",
@@ -1499,15 +1535,21 @@
         },
         {
           "path": "references/voiceover.md",
-          "sha256": "9639a98bd024f5be0d6ba6b8ed1773d15d6d64eb18da6c0c99289cde2b2d445f",
+          "sha256": "8a7dae238dafefd909f9c24cb05b92b733f7cc5be408a5e287d6fe47a052b7fc",
           "source": "references/voiceover.md",
-          "sourceSha256": "9639a98bd024f5be0d6ba6b8ed1773d15d6d64eb18da6c0c99289cde2b2d445f"
+          "sourceSha256": "8a7dae238dafefd909f9c24cb05b92b733f7cc5be408a5e287d6fe47a052b7fc"
         },
         {
           "path": "scripts/audio-plan.py",
           "sha256": "a24346488b9f07492c032c90746c12a61e5d6193acf7005ee616fc6382f9049a",
           "source": "scripts/audio-plan.py",
           "sourceSha256": "a24346488b9f07492c032c90746c12a61e5d6193acf7005ee616fc6382f9049a"
+        },
+        {
+          "path": "scripts/narration-captions.py",
+          "sha256": "418211b45517dcbe6469d9d62bafc543798109989e2d23daee521613c1fb1736",
+          "source": "scripts/narration-captions.py",
+          "sourceSha256": "418211b45517dcbe6469d9d62bafc543798109989e2d23daee521613c1fb1736"
         },
         {
           "path": "scripts/reference-audio.py",
@@ -1522,6 +1564,12 @@
           "sourceSha256": "c93ec34795b6b65d201f26b4a844777559d66c84c6dcfa31a961ecdef1b7b29b"
         },
         {
+          "path": "scripts/test_narration_captions.py",
+          "sha256": "8f7b508f5b0590651ff0b0a5f0585a6e64dc28d9feb08174aeb9aef7d9676a22",
+          "source": "scripts/test_narration_captions.py",
+          "sourceSha256": "8f7b508f5b0590651ff0b0a5f0585a6e64dc28d9feb08174aeb9aef7d9676a22"
+        },
+        {
           "path": "scripts/test_reference_audio.py",
           "sha256": "abee69b334c578dcbe1133ddebb1ce6c57ca53c9ecb113a861249a30079b3a99",
           "source": "scripts/test_reference_audio.py",
@@ -1529,9 +1577,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "29f5c23404a41ba804bd57556fdc20a9d6a7c1e0b4169beaebea9499d30e9e1c",
+          "sha256": "af148d1a13e6c36b2db21f0af0b9e49959b9401c6487229717d491043fccd9ca",
           "source": "SKILL.md",
-          "sourceSha256": "8b6f22a256dd1f253a3f203f3bf859fe8682c8df2a2e0def6ea7a51d571c7236"
+          "sourceSha256": "1748eb2e79b626cc3c692f64362c8e5b9cf758d6491d10ac0b682dd424749e15"
         }
       ]
     },

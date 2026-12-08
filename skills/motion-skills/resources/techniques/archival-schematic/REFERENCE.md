@@ -29,6 +29,10 @@ Let page travel follow the conceptual argument rather than an arbitrary scroll. 
 
 For reduced motion, use assembled, sectional or displaced still states with persistent component IDs. Replace page sweeps and continuous revolutions with a few readable positions.
 
+## Editorial explanation layers
+
+For an evidence-led educational passage, read [editorial explanation](references/editorial-explanation.md). Separate the current statement, object labels, selective expressive emphasis and complete synchronized captions. Keep screen-space reading cards stable while drawing-space evidence moves; let figures and their units finish arriving before the reading hold begins. Use the [neutral explanation-layer study](assets/templates/explanation-layers.svg) to inspect hierarchy and ownership, then recompose for the subject.
+
 ## Composition contract
 
 Receive component IDs, evidence status, geometry units, parent relations, pivots or motion axes, annotation anchors, document transform, timeline in seconds and one camera owner. Return the final mechanism state, displayed annotation set, document position and retained component anchor. Optional overlay skills may own labels; they must use these anchors and yield camera control.

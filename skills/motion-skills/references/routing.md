@@ -53,7 +53,7 @@ The authoring child decides what reference material and validations the new tech
 | `gesture-response` | `gesture-field`, `scalar-field`, `vector-field` or `custom-geometry` | Map inputs into material coordinates and preserve independent decaying histories |
 | `soundtrack` | `production-plan`, `event-timeline`, `edited-video`, `finished-video` or `animatic` | Compose original music and synthesized effects from the shared event clock |
 | `typography` | Final copy in the brief | Support a message without becoming the film's universal main effect |
-| `voiceover` or `sound-design` | `production-plan`, `edited-video`, `finished-video` or `animatic` | Design spoken phrasing, action-linked sounds, music and deliberate quiet from semantic events; choose only the layers the brief needs |
+| `voiceover`, `sound-design` or `captions` | `production-plan`, `edited-video`, `finished-video` or `animatic` | Design spoken phrasing, action-linked sounds, music and deliberate quiet from semantic events; choose only the layers the brief needs |
 
 See [style directions](style-directions.md) for material, graphic, spatial and performance goals and their required production inputs. A plan or illustrative model may be created during production; declare it available only after inspection. A product brief alone does not supply a fold plan, character rig or scientific model.
 
@@ -62,6 +62,12 @@ A resolved style is selected before supporting goals. The helper matches explici
 The single-entry installation bundles these directions as offline resources. Follow [installation](installation.md), load each resolver result's `path` and resolve resources from `package_root`. Installed siblings and bundled references share the same prerequisite and exclusion checks; no additional global skill installation is required.
 
 The route output contains proposals in requested goal order, blocked goals, explicit requests, excluded packages, and unresolved production requirements. Select the relevant candidates per shot. Do not assemble the catalog table top to bottom. The helper may return several primary candidates for different goals; it never means that all should animate at once.
+
+## Science and educational explanations
+
+Use [narrated explanations](explainer-production.md) to map the audience's question to evidence and a visible mechanism. Select visual goals from that relationship; a request for science communication does not select an archival or map style automatically. Combine `mechanism` with an inspected `equation-model` or `process-trace`, `spatial-navigation` with a meaningful `semantic-map`, or `comparison` with its declared evidence. Add `voiceover` and `captions` with an inspected `production-plan` or picture asset. These audio goals resolve to the same package; load it once.
+
+The `captions` goal opens the final-take alignment and export workflow. It does not certify a transcript or produce speech. Keep display statements separate from full captions, then verify the resulting SRT/VTT against the encoded picture and voice. `score-existing` accepts this goal when its existing-picture prerequisite is met.
 
 ## Incomplete briefs
 
