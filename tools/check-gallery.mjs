@@ -16,6 +16,7 @@ const localize=(href,file)=> {
   if(file==='README.zh-CN.md' && (href==='docs/showreel.md' || href?.startsWith('docs/showreel.md#'))) return href.replace('docs/showreel.md','docs/showreel.zh-CN.md');
   if(file==='README.zh-CN.md' && (href==='docs/math-film.md' || href?.startsWith('docs/math-film.md#'))) return href.replace('docs/math-film.md','docs/math-film.zh-CN.md');
   if(file==='README.zh-CN.md' && (href==='docs/language-film.md' || href?.startsWith('docs/language-film.md#'))) return href.replace('docs/language-film.md','docs/language-film.zh-CN.md');
+  if(file==='README.zh-CN.md' && (href==='docs/motion-studies.md' || href?.startsWith('docs/motion-studies.md#'))) return href.replace('docs/motion-studies.md','docs/motion-studies.zh-CN.md');
   return href;
 };
 let hero=null;

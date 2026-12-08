@@ -14,6 +14,7 @@ const localize=(href,lang)=> {
   if(lang==='zh' && (href==='docs/showreel.md' || href.startsWith('docs/showreel.md#'))) return href.replace('docs/showreel.md','docs/showreel.zh-CN.md');
   if(lang==='zh' && (href==='docs/math-film.md' || href.startsWith('docs/math-film.md#'))) return href.replace('docs/math-film.md','docs/math-film.zh-CN.md');
   if(lang==='zh' && (href==='docs/language-film.md' || href.startsWith('docs/language-film.md#'))) return href.replace('docs/language-film.md','docs/language-film.zh-CN.md');
+  if(lang==='zh' && (href==='docs/motion-studies.md' || href.startsWith('docs/motion-studies.md#'))) return href.replace('docs/motion-studies.md','docs/motion-studies.zh-CN.md');
   return href;
 };
 async function filmAsset(h, release) {
