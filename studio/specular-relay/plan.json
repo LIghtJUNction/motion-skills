@@ -1,0 +1,95 @@
+{
+  "title": "Specular Relay",
+  "title_zh": "折光接力",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 30
+  },
+  "intent": "Let a chrome edge reveal an assembled sculpture, separate into an aperture, become a traversable corridor and resolve through a gathering of cut-glass facets.",
+  "events": [
+    {
+      "id": "edge-reveal",
+      "at": 0
+    },
+    {
+      "id": "orbit-open",
+      "at": 4
+    },
+    {
+      "id": "segment-release",
+      "at": 9
+    },
+    {
+      "id": "aperture-pass",
+      "at": 14
+    },
+    {
+      "id": "facet-order",
+      "at": 18.5
+    },
+    {
+      "id": "reassembly",
+      "at": 23
+    },
+    {
+      "id": "settle",
+      "at": 27.5
+    },
+    {
+      "id": "end",
+      "at": 30
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 4,
+      "purpose": "A close bevel becomes an asymmetric nonplanar ribbon; moving reflections expose width and thickness.",
+      "id": "edge-reveal"
+    },
+    {
+      "start": 4,
+      "end": 9,
+      "purpose": "A purposeful orbit changes the overlap between chrome, clear core and sparse foreground prisms.",
+      "id": "orbit-open"
+    },
+    {
+      "start": 9,
+      "end": 14,
+      "purpose": "Eight real segments move apart, the core clears the path, and the opening becomes traversable.",
+      "id": "segment-release"
+    },
+    {
+      "start": 14,
+      "end": 18.5,
+      "purpose": "The camera passes through a sequence of differently oriented metal and glass apertures.",
+      "id": "aperture-pass"
+    },
+    {
+      "start": 18.5,
+      "end": 23,
+      "purpose": "Stable cut facets converge from a wide constellation into a compact optical structure.",
+      "id": "facet-order"
+    },
+    {
+      "start": 23,
+      "end": 27.5,
+      "purpose": "The primary segments close while supporting facets yield space; identity returns with a different reflection.",
+      "id": "reassembly"
+    },
+    {
+      "start": 27.5,
+      "end": 30,
+      "purpose": "A restrained finishing view lets the reassembled contour and moving pin-light glints resolve.",
+      "id": "settle"
+    }
+  ],
+  "picture_rules": [
+    "No explanatory copy, persistent labels or full-frame white strobe.",
+    "Generate star streaks from visible HDR reflection; preserve the subject's dark reflection gaps.",
+    "Keep geometry identity, camera motion, illumination and image finish separate.",
+    "The stage is an illustrative motion-skills artwork, not product-construction evidence."
+  ]
+}
