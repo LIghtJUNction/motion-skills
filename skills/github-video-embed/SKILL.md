@@ -22,6 +22,8 @@ Keep generated GIFs and other rendered media in an ignored output directory. Sto
 4. Start with a short loop, approximately 4–7 seconds at 16–20 fps and a canvas around 1200 pixels wide. Choose the final size, cadence and palette from the artwork. Budget the complete gallery, then measure every actual export; many simultaneous GIFs can load slowly. Prefer stable backgrounds, local movement and carefully quantized color while retaining the focal contour and visible motion.
 5. Inspect the complete loop, its seam, first frame and a mobile-sized preview. A static contact sheet does not assess animation timing. For a requested reduced-motion view, provide a linked static document or poster gallery; README GIFs do not supply a controllable pause interface.
 
+When available, use `video-gif-preview` to select and encode a video excerpt with explicit palette, timing and byte-budget decisions. Pass its verified GIF and hash into this publication workflow. This package remains usable independently through the FFmpeg procedure.
+
 Read [the procedure](references/procedure.md) for video conversion, CLI usage and verification. The [vector study](assets/templates/reference.svg) explains a full-width image and its single link, without prescribing the artwork.
 
 ## Inspect and publish the GIF

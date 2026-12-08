@@ -30,5 +30,6 @@ jobs:
       - run: npm run check:queue
       - run: npm run check:skills
       - run: npm run check:video-art
+      - run: npm run check:gif-preview
       - run: node tools/check-gallery.mjs --readme
       - run: npm run check:motion

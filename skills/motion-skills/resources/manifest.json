@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "91c5eef07f2cb7948c2383bfa5ffb9ae9de8f837e0fe4b3ba058f022339c900c",
+  "catalogDigest": "ffa1305f5c16e8d052e50b92027a281cd1556f438d9fe40549d6a44a156cbf6f",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -1636,6 +1636,49 @@
       ]
     },
     {
+      "id": "video-gif-preview",
+      "version": "0.1.0",
+      "entry": "techniques/video-gif-preview/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "792413b3446acd422846314e11aa23db8e7c6d7ee1d61bb2688fff84721b06f2",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "792413b3446acd422846314e11aa23db8e7c6d7ee1d61bb2688fff84721b06f2"
+        },
+        {
+          "path": "references/conversion.md",
+          "sha256": "2d8bb511c8f0a9db4add2e20a94c696030f49a5f4fc9ce178cf174ca0011e9ac",
+          "source": "references/conversion.md",
+          "sourceSha256": "2d8bb511c8f0a9db4add2e20a94c696030f49a5f4fc9ce178cf174ca0011e9ac"
+        },
+        {
+          "path": "scripts/gif_container.py",
+          "sha256": "d1a22cdfadbbe958e9c9c60748342f61d27ff9b63d934a0bd9056ec69b1fc4e3",
+          "source": "scripts/gif_container.py",
+          "sourceSha256": "d1a22cdfadbbe958e9c9c60748342f61d27ff9b63d934a0bd9056ec69b1fc4e3"
+        },
+        {
+          "path": "scripts/test_preview.py",
+          "sha256": "1615a396089d318bc8f4eb43b241249ccdcef7270ab3a9b13fd9497f07e61079",
+          "source": "scripts/test_preview.py",
+          "sourceSha256": "1615a396089d318bc8f4eb43b241249ccdcef7270ab3a9b13fd9497f07e61079"
+        },
+        {
+          "path": "scripts/video-gif-preview.py",
+          "sha256": "b2e8ee7c6853aeaa6b3032892d47d9eb093f4b8cc19a6df8130bb7fb01aaad5e",
+          "source": "scripts/video-gif-preview.py",
+          "sourceSha256": "b2e8ee7c6853aeaa6b3032892d47d9eb093f4b8cc19a6df8130bb7fb01aaad5e"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "d9f4f4978ebafc2362ac641ef529c40e9ac4926826825b4ff9cf306418225b90",
+          "source": "SKILL.md",
+          "sourceSha256": "cb58e1520d838beca59345ec2b323396c2182403db941020c063f448f67e5a46"
+        }
+      ]
+    },
+    {
       "id": "github-video-embed",
       "version": "0.2.2",
       "entry": "techniques/github-video-embed/REFERENCE.md",
@@ -1666,9 +1709,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "10b9a3a3a9b4eddcc9e74cef082099ddea2b902b6fdaac2f9ee7aa1669d09f2b",
+          "sha256": "e438abe71d136b10b2d6d3b236eaa70638dad98750ca183df554325f2dc1f129",
           "source": "SKILL.md",
-          "sourceSha256": "3bdb2af88228a99246774def4283045c5e3ba59f5855ad204f0c4a01d88e7f73"
+          "sourceSha256": "28b573499d09d63493a488e81c7ccf07517bbc06f1c26020cb769d73e70195b8"
         }
       ]
     },

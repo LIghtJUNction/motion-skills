@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.7.2",
+      "version": "0.8.0",
       "path": "skills/motion-skills",
       "description": "Direct original films with product-specific visual targets, inspected production tools, a seekable event timeline, regional motion measurements, and separate playback, sound and taste review.",
       "tags": [
@@ -21,7 +21,8 @@
         "reflective-object-staging",
         "virtual-character-direction",
         "adaptive-video-art",
-        "production-process"
+        "production-process",
+        "gif-preview"
       ],
       "preview": "skills/motion-skills/assets/templates/reference.svg",
       "kind": "orchestrator",
@@ -1244,6 +1245,35 @@
           ]
         ],
         "role": "audio"
+      }
+    },
+    {
+      "id": "video-gif-preview",
+      "name": "Video GIF Preview",
+      "version": "0.1.0",
+      "path": "skills/video-gif-preview",
+      "description": "Choose a useful video excerpt, encode a palette-aware GIF within an explicit byte budget, and verify pixel decoding, timing, looping, transparency and disposal before delivery.",
+      "tags": [
+        "gif",
+        "video-preview",
+        "palette",
+        "file-budget",
+        "local-conversion"
+      ],
+      "preview": "skills/video-gif-preview/assets/templates/reference.svg",
+      "kind": "delivery",
+      "routing": {
+        "goals": [
+          "gif-preview"
+        ],
+        "requires_any": [
+          [
+            "source-video",
+            "edited-video",
+            "finished-video"
+          ]
+        ],
+        "role": "delivery"
       }
     },
     {

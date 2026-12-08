@@ -55,8 +55,11 @@ export function routeBrief(brief, catalog, availability) {
   const namedStyle = requestsFableStyle(brief);
   const requested = strings(brief.requested_skills, 'requested_skills');
   const goals = strings(brief.goals, 'goals');
-  const mode = brief.mode ?? (requested.includes('create-motion-skill') || goals.includes('create-motion-skill') || requestsSkillAuthoring(brief.prompt) ? 'create-skill' : 'produce');
-  if (!['produce', 'list', 'publish-existing', 'create-skill', 'score-existing'].includes(mode)) throw new Error(`Unknown mode: ${mode}`);
+  const previewOnly = (requested.includes('video-gif-preview') || goals.includes('gif-preview')) &&
+    requested.every(id => id === 'video-gif-preview') && goals.every(goal => goal === 'gif-preview');
+  const mode = brief.mode ?? (requested.includes('create-motion-skill') || goals.includes('create-motion-skill') || requestsSkillAuthoring(brief.prompt)
+    ? 'create-skill' : previewOnly ? 'preview-existing' : 'produce');
+  if (!['produce', 'list', 'publish-existing', 'preview-existing', 'create-skill', 'score-existing'].includes(mode)) throw new Error(`Unknown mode: ${mode}`);
   const styleMatches = matchStyle(brief, catalog);
   const hasStyle = Boolean(brief.style?.trim());
   if (mode === 'produce') {
@@ -121,6 +124,18 @@ export function routeBrief(brief, catalog, availability) {
     else result.requirements.push(...(author?.reasons ?? ['Authoring package is missing.']));
     return result;
   }
+  if (mode === 'preview-existing') {
+    result.note = 'Create and verify a local GIF excerpt from inspected video. This stage neither uploads nor publishes media.';
+    const preview = candidates.find(item => item.id === 'video-gif-preview');
+    if (!preview?.eligible) result.requirements.push(...(preview?.reasons ?? ['GIF preview package is missing.']));
+    for (const id of requested) {
+      const item = candidates.find(candidate => candidate.id === id);
+      result.explicit_requests.push(id === 'video-gif-preview' && item ? item
+        : { id, eligible: false, reasons: ['Only video-gif-preview belongs to preview-existing mode.'] });
+    }
+    if (!result.requirements.length) result.proposals.push({ goal: 'gif-preview', candidates: [preview] });
+    return result;
+  }
   if (mode === 'publish-existing') {
     if (brief.publication_authorized !== true) result.requirements.push('Explicit publication authorization is required.');
     if (!types.has('finished-gif') && !types.has('finished-video')) result.requirements.push('An inspected finished-gif or finished-video source is required.');
@@ -160,7 +175,9 @@ export function routeBrief(brief, catalog, availability) {
     if (!item) result.explicit_requests.push({ id, eligible: false, reasons: ['Unknown child skill'] });
     else if (['delivery', 'authoring'].includes(entries.find(entry => entry.id === id)?.kind)) {
       result.explicit_requests.push({ ...item, eligible: false, reasons: [item.role === 'author'
-        ? 'Use create-skill mode to author a reusable skill.' : 'Run the delivery stage after production and authorization.'] });
+        ? 'Use create-skill mode to author a reusable skill.' : id === 'video-gif-preview'
+          ? 'Use preview-existing mode with inspected video to create a local GIF.'
+          : 'Run the delivery stage after production and authorization.'] });
     } else result.explicit_requests.push(item);
   }
   for (const goal of goals) {

@@ -8,7 +8,7 @@ Pass a JSON object to `node scripts/route-skills.mjs /absolute/brief.json`.
 
 | Field | Values and meaning |
 | --- | --- |
-| `mode` | `produce` (default), `score-existing`, `list`, `publish-existing`, or `create-skill`; explicit modes override prompt inference |
+| `mode` | `produce` (default), `score-existing`, `preview-existing`, `list`, `publish-existing`, or `create-skill`; explicit modes override prompt inference |
 | `goals` | Ordered editorial goals from the table below; derive them from the brief |
 | `style` | Optional explicit skill ID, display name or catalog alias, such as `折纸`, `微缩景观`, `paper-fold-engineering` or `fable` |
 | `prompt` | Optional original user request; recognizes explicit Fable video-style language and requests to create or extract a reusable motion skill |
@@ -110,3 +110,9 @@ Add `production-process` only when the user asks to include making-of footage, c
 A `production-stage-set` contains inspected production checkpoints and their subject, stage and viewpoint correspondence. A `reconstructed-stage-set` contains newly authored and inspected presentation stages, with their reconstruction status, dependencies and final-state correspondence declared. Neither a generic subject model nor a finished video supplies these stages by itself. Keep proposed stages `planned` until generated and inspected.
 
 Keep fixed-view records distinct from navigable 3D scenes; inspect available geometry before designing camera travel. The director can author missing presentation stages within an authorized video task. `process-to-film` may carry one passage or a complete making-of film. The helper checks declared readiness; the director inspects the stages and chooses the screen time.
+
+## Local GIF previews
+
+Use `preview-existing` with an inspected `source-video`, `edited-video` or `finished-video`. A request containing only the `gif-preview` goal or `video-gif-preview` skill selects this mode when no explicit mode or authoring request takes precedence. A combined production request remains in `produce` until its picture is finished. The helper resolves only the conversion package, honours exclusions and refuses planned or missing media. It does not need publication authorization and cannot select a publication child.
+
+Inspect the video before choosing start, duration, crop, width, frame rate, palette, dither, background, loop behavior and maximum bytes. The converter reports the encoded result and fails cleanly if the candidate exceeds its budget; choose the next candidate deliberately. Keep conversion distinct from `publish-existing`, which still requires an available finished asset and authorization. For a combined new-film and README request, finish the picture, create and inspect its GIF, then publish the fixed Release assets.

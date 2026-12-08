@@ -27,6 +27,35 @@ test('reveals and feature annotations require inspected geometry or tracks', () 
 });
 const ids = result => result.proposals.flatMap(item => item.candidates.map(candidate => candidate.id));
 
+test('local GIF conversion accepts inspected video without publication authorization', () => {
+  for (const type of ['source-video', 'edited-video', 'finished-video']) {
+    const result = route({ mode: 'preview-existing', assets: [asset(type)], publication_authorized: false });
+    assert.deepEqual(ids(result), ['video-gif-preview']);
+    assert.deepEqual(result.requirements, []);
+    assert.deepEqual(ids(route({ mode: 'preview-existing', assets: [asset(type, 'planned')] })), []);
+  }
+  assert.deepEqual(ids(route({ goals: ['gif-preview'], assets: [asset('source-video')] })), ['video-gif-preview']);
+  assert.deepEqual(ids(route({ requested_skills: ['video-gif-preview'], assets: [asset('finished-video')] })), ['video-gif-preview']);
+});
+
+test('GIF preview preserves missing packages, exclusions and workflow boundaries', () => {
+  const brief = { mode: 'preview-existing', assets: [asset('finished-video')] };
+  assert.deepEqual(ids(route({ ...brief, assets: [] })), []);
+  assert.deepEqual(ids(route({ ...brief, avoid_skills: ['video-gif-preview'] })), []);
+  assert.deepEqual(ids(routeBrief(brief, catalog, available.filter(item => item.id !== 'video-gif-preview'))), []);
+  assert.deepEqual(ids(route({ ...brief, requested_skills: ['github-video-embed'] })), ['video-gif-preview']);
+  assert.equal(route({ ...brief, requested_skills: ['github-video-embed'] }).explicit_requests[0].eligible, false);
+  assert.deepEqual(ids(route({ ...brief, mode: 'publish-existing', publication_authorized: false })), []);
+  assert.deepEqual(ids(route({ ...brief, mode: 'publish-existing', publication_authorized: true })), ['github-video-embed']);
+  assert.deepEqual(ids(route({ ...brief, mode: undefined, prompt: '新增一个视频转GIF技能', goals: ['gif-preview'] })), ['create-motion-skill']);
+  const production = route({ ...brief, mode: 'produce', requested_skills: ['video-gif-preview'] });
+  assert.equal(production.explicit_requests[0].eligible, false);
+  const combined = route({ goals: ['video-art', 'gif-preview'], assets: [asset('source-video')] });
+  assert.equal(combined.mode, 'produce');
+  assert.deepEqual(ids(combined), ['adaptive-video-art']);
+  assert.equal(route({ goals: ['video-art'], requested_skills: ['video-gif-preview'], assets: [asset('source-video')] }).mode, 'produce');
+});
+
 test('video art requires inspected footage and preserves production-stage boundaries', () => {
   for (const type of ['source-video', 'edited-video', 'finished-video']) {
     assert.deepEqual(ids(route({ goals: ['video-art'], assets: [asset(type)] })), ['adaptive-video-art']);

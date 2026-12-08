@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video GIF Preview"
+  short_description: "Create compact, verified GIF previews from video"
+  default_prompt: "Use $video-gif-preview to choose a useful excerpt from this video, encode a clear animated GIF within the delivery budget and verify the result."
