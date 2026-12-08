@@ -1,4 +1,4 @@
 interface:
   display_name: "Synchronized Comparison"
-  short_description: "Compare traces and outcomes on one honest clock"
-  default_prompt: "Use $synchronized-comparison to turn my supplied evidence into a fair visual comparison with shared time and readable outcomes."
+  short_description: "Link comparisons and scientific panels to one input"
+  default_prompt: "Use $synchronized-comparison to compare my evidence or mathematical responses with one shared input, matched views, coupled readouts and readable focus changes."

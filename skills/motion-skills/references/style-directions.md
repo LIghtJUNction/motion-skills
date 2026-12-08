@@ -20,6 +20,7 @@ Choose a mechanism that helps the viewer understand this product. A style contro
 | Continuous Terrain Flight / 连续地形穿行 (`continuous-terrain-flight`) | `continuous-travel` | `spatial-scene` or `terrain-model` | Explain traversal and scale through a persistent world and grounded camera path. |
 | Painterly Scene Motion / 笔触场景 (`painterly-scene-motion`) | `painted-surface` | `subject-model` or `layered-artwork` | Keep pigment planes and brush marks attached to moving dimensional surfaces. |
 | Pixel World Cinema / 像素世界 (`pixel-world-cinema`) | `pixel-world` | `sprite-set` or `pixel-scene-model` or `custom-geometry` | Use a declared grid, readable silhouettes, stepped poses and layered depth. |
+| Synchronized Comparison / 科学小多图、参数联动 (`synchronized-comparison`) | `comparison` | `equation-model`, paired measurements, paired simulation or categorical measurements | Link a visible input to matched views, formulas and geometry; keep scale, projection and ongoing state stable while attention shifts. |
 | Scientific Macro Cinema / 科学微距、写实微距 (`scientific-macro-cinema`) | `macro-mechanism` | `subject-model` or `scientific-model` or `custom-geometry` | Observe small structures with coherent support contact, refraction, depth and focus; distinguish authored material imagery from measured evidence. |
 | Abstract Field Sculpture / 抽象场雕塑 (`abstract-field-sculpture`) | `continuous-form` | `scalar-field` or `vector-field` or `custom-geometry` | Make a continuous surface or contour the subject of a meaningful transformation; declare material and background models when imagery carries the form. |
 | Halftone Focus Stage / 半调焦点舞台 (`halftone-focus-stage`) | `background-focus` | `backdrop-model` | Keep a screen-space lattice stable while backdrop contrast and filtering yield attention to untouched foreground content. |
@@ -71,6 +72,7 @@ This example routes paper folding and an actual interaction. The asset names are
 | Halftone stage and point cloud | Halftone samples an authored image field on a fixed screen lattice; point clouds keep geometry samples in world space. Draw foreground reading content after the halftone pass. |
 | Selection reel and semantic text replacement | A reel resolves a finite set of named candidates and transfers the selected object into the next action; text replacement changes wording within a continuing phrase. |
 | Context detail and spatial panels | Context detail preserves one fragment's origin, identity and content during extraction; spatial panels explain relationships among multiple planes. |
+| Parameter comparison and causal trace | Comparison puts alternative operators or outcomes under the same input; causal trace follows one process and its dependent histories. They can share the same computed state when both questions matter. |
 | Scientific macro and material event | Macro owns support contact, optical appearance, focus and scale; material event owns preparation, response and aftermath. Combine them through one event state and clock. |
 
 Use [composition](composition.md) for clocks, ownership and state handoff. Load only selected package instructions using [single-entry installation](installation.md).

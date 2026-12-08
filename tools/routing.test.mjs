@@ -27,6 +27,16 @@ test('reveals and feature annotations require inspected geometry or tracks', () 
 });
 const ids = result => result.proposals.flatMap(item => item.candidates.map(candidate => candidate.id));
 
+test('parameter-panel directions require an inspected model and preserve exclusions', () => {
+  for (const style of ['科学小多图', '参数联动', '同步参数面板', 'mathematical small multiples', 'parameter-linked panels']) {
+    assert.deepEqual(ids(route({ style, assets: [] })), []);
+    assert.deepEqual(ids(route({ style, assets: [asset('equation-model', 'planned')] })), []);
+    assert.deepEqual(ids(route({ style, assets: [asset('equation-model')] })), ['synchronized-comparison']);
+    assert.deepEqual(ids(route({ style, assets: [asset('equation-model')], avoid_skills: ['synchronized-comparison'] })), []);
+  }
+  assert.deepEqual(ids(route({ goals: ['comparison'], assets: [asset('equation-model')] })), ['synchronized-comparison']);
+});
+
 test('representation, material and gesture methods retain their inspected prerequisites', () => {
   const goals = ['representation-change', 'material-event', 'gesture-response'];
   assert.deepEqual(ids(route({ goals, assets: [] })), []);

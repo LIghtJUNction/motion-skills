@@ -74,6 +74,18 @@ The [machine-readable catalog](../catalog.json) is the complete, current index. 
 
 The delivery package retains the invocation `$github-video-embed`; its workflow now publishes GIFs to Releases and embeds full-width images. A finished film can supply a short GIF excerpt. README publication uses GIFs.
 
+## Compare one mathematical input
+
+Use `科学小多图`, `参数联动`, or `parameter-linked panels` to request the expanded [Synchronized Comparison method](../skills/synchronized-comparison/references/parameter-linked-panels.md). State the equations and the question to explain; the director uses one computed input for every formula, geometric object and readout. Nonfocused panels keep moving on the same clock.
+
+```text
+$motion-skills Explain how these three operators respond to the same input.
+Use parameter-linked panels with fixed views and readable formulas.
+Define the model, keep the scales equal, and inspect the geometric invariants.
+```
+
+Choose the number of views, source objects and attention order for the subject. The method does not prescribe a particular grid or theme. It is already bundled with the single director installation.
+
 ## Motion with original sound
 
 The [archived scored studies](motion-studies.md) preserve technical examples of continuous input, item identity and material-event timing. The user rejected this collection's visual presentation; it is excluded from the showcase. Consult the [review](motion-studies-critique.zh-CN.md) before reusing its layouts. The [Motion Soundtrack skill](../skills/motion-soundtrack/SKILL.md) composes new music and effects from the shared event timeline and exports editable stems. It supplies no default melody or repeating arrangement.

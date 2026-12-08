@@ -1,6 +1,6 @@
 ---
 name: synchronized-comparison
-description: Build evidence-led comparison sequences with a shared clock, matched visual scales, live traces, intervention intervals, and readable completion states. Use for measured product benchmarks, categorical comparisons, before/after demonstrations, controlled simulations, and performance claims. Choose the comparison structure from the actual product question; never invent results or reuse a fixed race layout for every product.
+description: Build evidence-led comparisons and parameter-linked scientific panels with one shared input, matched scales, coupled formulas and geometry, and readable focus changes. Use for measured benchmarks, controlled simulations, mathematical transformations, categorical comparisons, and before/after demonstrations. Choose the structure from the actual question; never invent results or reuse a fixed grid or race layout for every product.
 ---
 
 # Synchronized Comparison
@@ -28,6 +28,12 @@ Read [references/evidence-and-timing.md](references/evidence-and-timing.md) befo
 
 For a fixed categorical chart, compute the complete final layout before revealing it. Keep the zero baseline, category positions, signs and scales fixed; mask or emphasize verified values instead of treating temporary animated heights as observations. Read the categorical reveal rules in [evidence-and-timing.md](references/evidence-and-timing.md).
 
+## Compare responses to one parameter
+
+Use [parameter-linked panels](references/parameter-linked-panels.md) when several mathematical or simulated responses share one input. Declare each response law, coordinate convention and invariant. Compute one input and one result per panel per frame, then derive its formula readouts, geometry and annotations from that result.
+
+Keep camera orientation and world scale matched across comparable cells. Retain stable panel identities and use opacity to direct attention while every cell continues to evaluate. Choose geometry, grid density, layout and reading time for the subject and final viewing size. Check matrix-to-basis correspondence and the declared pivot before polishing linework. A reduced-motion version uses shared scrubbing or labeled sampled states.
+
 ## Motion and composition
 
 - Keep the evidence viewport stable during the interval being compared. Reserve camera movement for establishing context or the later handoff.
@@ -54,5 +60,7 @@ Combine a workflow demonstration before this shot when the input needs explanati
 ## Helpers and acceptance
 
 Use the dependency-free helpers in [scripts/comparison.mjs](scripts/comparison.mjs), documented in [references/helper-api.md](references/helper-api.md). They map one clock, sample discrete observations, and animate completion decoration; they do not manufacture measurements.
+
+Use [scripts/parameter-grid.mjs](scripts/parameter-grid.mjs) for periodic authored models and independent focus opacity. It evaluates every panel from the same immutable input; response laws and mathematical correctness belong to the scene. The [neutral panel study](assets/templates/parameter-grid.svg) illustrates shared input and matched views without prescribing a scene.
 
 Verify the first shared state, each intervention boundary, every completion frame, and the final hold. Reject unmatched time maps, clipped units, unsupported ratios, hidden failures, unexplained baseline changes, and decorative numbers that diverge from the data. Export a mute-readable sequence with its evidence labels intact.

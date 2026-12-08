@@ -160,14 +160,17 @@
     {
       "id": "synchronized-comparison",
       "name": "Synchronized Comparison",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "path": "skills/synchronized-comparison",
-      "description": "Compare observed or simulated outcomes with matched conditions, units and scales; separate categorical reveals from evidence time.",
+      "description": "Compare observed, simulated or explicitly modeled outcomes on one clock; connect parameter-driven panels, formulas and geometry while preserving common scales and continuing motion during focus.",
       "tags": [
         "comparison",
         "benchmark",
         "simulation",
-        "evidence"
+        "evidence",
+        "mathematics",
+        "small-multiples",
+        "shared-parameter"
       ],
       "preview": "skills/synchronized-comparison/assets/templates/reference.svg",
       "kind": "visual",
@@ -179,11 +182,19 @@
           [
             "paired-measurements",
             "paired-simulation",
-            "category-measurements"
+            "category-measurements",
+            "equation-model"
           ]
         ],
         "role": "primary"
-      }
+      },
+      "style_aliases": [
+        "parameter-linked panels",
+        "mathematical small multiples",
+        "科学小多图",
+        "参数联动",
+        "同步参数面板"
+      ]
     },
     {
       "id": "causal-scan-trace",

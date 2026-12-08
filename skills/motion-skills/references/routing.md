@@ -34,7 +34,7 @@ The authoring child decides what reference material and validations the new tech
 | --- | --- | --- |
 | `style-fable` | Actual product brief, then newly authored subjects and media | Preserve a recognizable invariant across match cuts with a tightening middle and a long resolution |
 | `interaction` | `ui-capture` or `ui-model` | Show an action and visible response; label a model as illustrative |
-| `comparison` | `paired-measurements`, `paired-simulation` or `category-measurements` | Match conditions and scales; synchronize evolving evidence and keep categorical reveals separate from observation time |
+| `comparison` | `paired-measurements`, `paired-simulation`, `category-measurements` or `equation-model` | Match conditions and scales; use one input state for mathematical panels, keep dimmed states running, and separate categorical reveals from observation time |
 | `mechanism` | `process-trace` or `equation-model` | Show an operation and dependent output histories; derive several channels from one state with explicit units and transforms |
 | `spatial-navigation` | `semantic-map` | Navigate stable relationships; preserve construction state across changes of scale and verify imagery/height registration before using relief |
 | `field-dynamics` | `scalar-field` or `vector-field` | Encode known quantities as color or calibrated geometry; paired views share values and normalization, and a scalar field supplies no flow direction |

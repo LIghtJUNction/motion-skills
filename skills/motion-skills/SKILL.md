@@ -42,6 +42,8 @@ Use [style directions](references/style-directions.md) to select material, graph
 
 Combine styles through explicit ownership: one skill can control geometry, another surface treatment and another a verified interaction. A material request does not require the same material on real evidence, captions and every shot. Keep the product's core action readable, and use each style only where its mechanism contributes.
 
+For a scientific small-multiple or shared-parameter comparison, select `synchronized-comparison` and read its parameter-linked-panels reference. Declare the mathematical model, input units, coordinate convention and common scale. Compute the input once per frame, then derive every formula, geometric state and readout from that state. Keep comparison cameras fixed and let dimmed panels continue evolving. Choose the panel count and geometry from the question; preserve an explicitly requested visual grammar without copying a reference scene.
+
 For observational or realistic macro requests, select `scientific-macro-cinema` for the support, optical appearance, focus and framing. Add `material-event-cinema` when contact, spreading or another continuous material change needs phase control. Read the macro package's observational-realism reference, then give both techniques one event state and clock. A general realism request does not require a microscopic subject; choose this route only when the supplied reference or brief calls for that scale.
 
 For fine strands connecting separated product surfaces, select `fiber-macro-worlds` and read its tethered-material-layer reference. Keep its two endpoint anchors attached to the current surfaces, with the product's distinguishing silhouette intact. Add `parametric-curve-anatomy` when shared contours need construction control and `scientific-macro-cinema` when optical realism needs dedicated focus and material work. Treat unsupported internal connections as illustrative. Reuse an explicitly requested material and editing grammar while designing the particular details and shot plan for the current subject.
@@ -74,7 +76,7 @@ Translate the brief into editorial goals and available asset types using [refere
 | --- | --- | --- |
 | A Fable-style promo with a matched visual invariant and tightening rhythm | `fable-promo` | Actual product brief; author its subjects and media treatments |
 | What action produces the useful result? | `cursor-led-ui-demo` | Real UI capture or explicitly illustrative UI model |
-| Which outcome differs under shared conditions? | `synchronized-comparison` | Paired measurements, paired simulation or categorical measurements |
+| Which outcome differs under shared conditions or the same mathematical input? | `synchronized-comparison` | Paired measurements, paired simulation, categorical measurements or an explicit equation model |
 | How does one operation produce dependent output histories or several derived views? | `causal-scan-trace` | Process trace or an explicit mathematical model with declared channel units |
 | How do parts relate across regions, scales or views? | `semantic-atlas-camera` | A meaningful map with stable identities and registered representations |
 | Where does a spatial quantity or surface response change? | `field-flow-overlay` | Scalar or vector field data with an explicit encoding |
