@@ -40,6 +40,8 @@ Give semantic structure a visible hierarchy: origin and basis arrows, main silho
 
 Choose line widths, grid density and type size at the final playback size. Thin source lines can disappear after scaling and encoding. Reduce interior subdivisions before enlarging the canvas or adding glow. Keep tabular numerals and stable formula slots so changing values do not move their neighbours.
 
+Reserve semantic accents when quantizing a GIF. Small colored arrows and matrix entries may occupy too few pixels for a frequency-based palette to preserve them. Include their full and dimmed shades deliberately, then inspect the encoded colors and labels at viewing size.
+
 Move attention with a slow opacity envelope while preserving the layout. Treat a dim level around one quarter and short smooth fades as adjustable study values. Raise the dim level when the secondary panels carry information needed for comparison. Keep headers and the shared input readout stable; avoid a new entrance animation on every focus change.
 
 ## Adapt and inspect
