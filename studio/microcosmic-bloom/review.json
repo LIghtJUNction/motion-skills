@@ -1,0 +1,185 @@
+{
+  "title": "Microcosmic Bloom",
+  "review_date": "2026-12-09",
+  "source_revision": "e46135e7e667b22e93cc8f78a3855ffb072c622c",
+  "release": {
+    "id": 474327171,
+    "tag": "microcosmic-bloom-2026-12-09",
+    "url": "https://github.com/LIghtJUNction/motion-skills/releases/tag/microcosmic-bloom-2026-12-09"
+  },
+  "video": {
+    "title": "Microcosmic Bloom",
+    "duration": 32,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "art_interval": [
+      0,
+      24
+    ],
+    "comparison_interval": [
+      24,
+      32
+    ],
+    "source_sha256": "4f25d5da9532521b5b547435bbcd66d526c0419d1f267848e350c870b9099f85",
+    "art_sha256": "eede160be9f2dc20ae4d8e94030e3bff1866e5deb461d62554b18450b7a37b49",
+    "score_sha256": "55a897efd58dc9581eb7fa6742abaafed77f7b6299f54de7e0cc3f26183e49bc",
+    "output_sha256": "495344e36e844a2c119bef052e50111d5ba8f8925472eb4958b73016682ee4f9",
+    "output_bytes": 23471172,
+    "comparison": {
+      "source_crop_size": [
+        400,
+        400
+      ],
+      "source_centers": [
+        [
+          360,
+          620
+        ],
+        [
+          365,
+          675
+        ],
+        [
+          360,
+          620
+        ],
+        [
+          360,
+          625
+        ]
+      ],
+      "frame_mapping": "Every third frame of each 180-frame art phase and the identically retimed source phase; 60 paired frames per phase.",
+      "original_treatment": "Crop and Lanczos scale only. Art fields include their declared spatial and temporal smoothing.",
+      "source_ranges": [
+        [
+          7.0,
+          15.1
+        ],
+        [
+          22.0,
+          30.18
+        ],
+        [
+          37.0,
+          44.84
+        ],
+        [
+          49.0,
+          56.9
+        ]
+      ]
+    },
+    "full_decode": "passed",
+    "playback_review": "not performed",
+    "listening_review": "not performed"
+  },
+  "render": {
+    "renderer": "5.3.0",
+    "engine": "BLENDER_EEVEE",
+    "device": "OPTIX",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "scene_sha256": "138cd42ff49adaf5901cce630eee58acf4ca42634be3c9e9a8121048afcc0a7b"
+  },
+  "assets": [
+    {
+      "file": "microcosmic-bloom.mp4",
+      "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/microcosmic-bloom-2026-12-09/microcosmic-bloom.mp4",
+      "bytes": 23471172,
+      "sha256": "495344e36e844a2c119bef052e50111d5ba8f8925472eb4958b73016682ee4f9"
+    },
+    {
+      "file": "microcosmic-bloom-preview.gif",
+      "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/microcosmic-bloom-2026-12-09/microcosmic-bloom-preview.gif",
+      "bytes": 6357252,
+      "sha256": "5dd9e30741c95e4ec6f30c545733cc04bb687a882de38f63f5f0796cfdea1bd2"
+    }
+  ],
+  "preview": {
+    "start": 25,
+    "duration": 7,
+    "width": 720,
+    "height": 405,
+    "fps": 10,
+    "frames": 70,
+    "palette": "global",
+    "colors": 256,
+    "dither": "bayer scale 3",
+    "max_bytes": 8388608,
+    "loop": "infinite; intentional editorial cut"
+  },
+  "encoded_audio": {
+    "integrated_lufs": -18.9,
+    "true_peak_dbtp": -7.1,
+    "loudness_range_lu": 4.7
+  },
+  "review_scope": {
+    "complete_pixel_decode": "passed for MP4 and GIF",
+    "sampled_encoded_video_frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "sampled_gif_frames": [
+      0,
+      9,
+      10,
+      19,
+      29,
+      39,
+      49,
+      59,
+      69
+    ],
+    "independent_static_review": "four representative frames, twelve revised phase samples and final bloom peak; framing, mask residue, fill light and bead geometry corrections checked",
+    "normal_speed_complete_playback": "not performed",
+    "listening": "not performed",
+    "owner_aesthetic_acceptance": "not claimed"
+  },
+  "resolved_picture_findings": [
+    "Removed the distracting wire lattice and large extraction fragments.",
+    "Added fill to make blue folds readable.",
+    "Replaced polygonal bead silhouettes and corrected attachment to the membrane transform.",
+    "Removed incoherent warm patches from the blue climax.",
+    "Widened the final camera; final peak silhouette has visible margins."
+  ],
+  "gif_decision": {
+    "rejected_candidate": {
+      "colors": 96,
+      "bytes": 4527322,
+      "reason": "Visible contour bands across gold highlights and the gray source background."
+    },
+    "retained_candidate": "256-color global palette preserves more highlight transitions while retaining stable palette allocation and a bounded 8 MiB budget."
+  }
+}

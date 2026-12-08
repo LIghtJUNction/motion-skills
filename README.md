@@ -5,6 +5,10 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
+<a href="docs/microcosmic-bloom.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/microcosmic-bloom-2026-12-09/microcosmic-bloom-preview.gif" alt="Microcosmic Bloom — supplied droplet footage becomes growing gold, blue-violet, layered cyan and glass-bead sculptures. This seven-second synchronized source/result preview opens the complete 32-second film with original sound." width="100%" />
+</a>
+
 <a href="docs/loss-film.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/loss-film-2026-12-09/LOSS-preview.gif" alt="LOSS — The Cost of Prediction. A probability becomes a cost, decomposes into information and entropy, and returns as a gradient. This 14.8-second silent excerpt opens the complete 90-second film with original music." width="100%" />
 </a>

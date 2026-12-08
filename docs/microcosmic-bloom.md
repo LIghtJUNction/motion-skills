@@ -4,6 +4,21 @@
 
 32 秒影片包含原创配乐。前 24 秒展示艺术化画面，最后 8 秒把原片局部与处理结果按相同源时间并排呈现。对比左侧只作裁切和缩放，右侧展示艺术化结果；“ORIGINAL / DETAIL”明确表示原片的局部放大。
 
+## 观看
+
+[播放或下载完整影片（32 秒，含配乐和原片对比）](https://github.com/LIghtJUNction/motion-skills/releases/download/microcosmic-bloom-2026-12-09/microcosmic-bloom.mp4) · [GitHub Release](https://github.com/LIghtJUNction/motion-skills/releases/tag/microcosmic-bloom-2026-12-09)
+
+[![原片与艺术化结果的同步对比](https://github.com/LIghtJUNction/motion-skills/releases/download/microcosmic-bloom-2026-12-09/microcosmic-bloom-preview.gif)](https://github.com/LIghtJUNction/motion-skills/releases/download/microcosmic-bloom-2026-12-09/microcosmic-bloom.mp4)
+
+| 文件 | 实际规格 |
+| --- | --- |
+| 完整影片 | 1920 × 1080，30 fps，32 秒，23,471,172 字节；H.264 与立体声 AAC |
+| GIF 预览 | 720 × 405，10 fps，7 秒、70 帧，6,357,252 字节；256 色全局调色板 |
+
+预览选取影片的 25–32 秒，首帧从已经展开的金色形态开始。末尾回到开头采用明确的剪辑跳转。较小的 96 色候选出现了明显色阶断层，因此最终保留更多颜色，采用 8 MiB 的预览预算。
+
+完整像素解码、关键帧、同源时间映射和音轨数值检查已执行；完整正常速度播放、主观试听和用户审美验收没有记作完成。[审查记录](../studio/microcosmic-bloom/review.json)将这些范围分别保存。
+
 ## 从素材到作品
 
 | 原片里真实存在的特征 | 这次采用的处理 |

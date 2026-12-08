@@ -43,3 +43,16 @@ For a keyframe check, replace `--frames 1:720` with `--frames 12,120,300,480,660
 This is one custom application of [Adaptive Video Art](../../skills/adaptive-video-art/SKILL.md). Its particular chemistry subject, palette and sculpture sequence belong to this project. Another source requires its own inspection and algorithm.
 
 [Video GIF Preview](../../skills/video-gif-preview/SKILL.md) converts an explicitly chosen excerpt into a silent preview. Set the actual excerpt, dimensions, cadence, palette, dither, loop and byte budget; its CLI verifies the resulting GIF and reports a budget failure without silently degrading the requested quality. Publication remains the job of [GitHub GIF Gallery](../../skills/github-video-embed/SKILL.md).
+
+The published GIF is reproduced with the independent converter:
+
+```bash
+python3 skills/video-gif-preview/scripts/video-gif-preview.py convert \
+  dist/microcosmic-bloom/delivery/microcosmic-bloom.mp4 \
+  --output dist/microcosmic-bloom/delivery/microcosmic-bloom-preview.gif \
+  --start 25 --duration 7 --width 720 --fps 10 \
+  --palette global --colors 256 --dither bayer --bayer-scale 3 \
+  --background 030609 --loop infinite --max-bytes 8388608
+```
+
+The preview begins with an established gold form and returns to it through an intentional editorial cut. Its 6,357,252 bytes fit the chosen 8 MiB budget. The actual source/result comparison remains eight seconds in the full film. The [review record](review.json) binds both media files to their hashes and keeps static inspection, decoding, playback and listening separate.

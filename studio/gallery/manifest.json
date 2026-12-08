@@ -109,12 +109,18 @@
     }
   ],
   "hero": {
-    "release": "loss-film-2026-12-09",
-    "asset": "LOSS-preview.gif",
-    "href": "docs/loss-film.md",
-    "alt": "LOSS — The Cost of Prediction. A probability becomes a cost, decomposes into information and entropy, and returns as a gradient. This 14.8-second silent excerpt opens the complete 90-second film with original music."
+    "release": "microcosmic-bloom-2026-12-09",
+    "asset": "microcosmic-bloom-preview.gif",
+    "href": "docs/microcosmic-bloom.md",
+    "alt": "Microcosmic Bloom — supplied droplet footage becomes growing gold, blue-violet, layered cyan and glass-bead sculptures. This seven-second synchronized source/result preview opens the complete 32-second film with original sound."
   },
   "featured": [
+    {
+      "release": "loss-film-2026-12-09",
+      "asset": "LOSS-preview.gif",
+      "href": "docs/loss-film.md",
+      "alt": "LOSS — The Cost of Prediction. A probability becomes a cost, decomposes into information and entropy, and returns as a gradient. This 14.8-second silent excerpt opens the complete 90-second film with original music."
+    },
     {
       "release": "specular-relay-2026-12-09",
       "asset": "specular-relay-preview.gif",

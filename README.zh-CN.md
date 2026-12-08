@@ -5,6 +5,10 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
+<a href="docs/microcosmic-bloom.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/microcosmic-bloom-2026-12-09/microcosmic-bloom-preview.gif" alt="微观绽放：原片液滴变成金色卷片、蓝紫折叠、青蓝层片与玻璃泡群。7 秒同步原片/成片对比预览，点击观看完整 32 秒有声影片与制作方法。" width="100%" />
+</a>
+
 <a href="docs/loss-film.zh-CN.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/loss-film-2026-12-09/LOSS-preview.gif" alt="LOSS · 预测的代价：概率化作代价，熵聚合成字形，KL 收缩，数学符号快闪。14.8 秒无声节选，点击观看完整 90 秒有声影片。" width="100%" />
 </a>
