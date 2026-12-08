@@ -18,6 +18,8 @@ Use the requested style directly, including its editorial rhythm. The collection
 
 A substitution test is required: cover the title and ask whether the principal visual transformations still explain this product. If any unrelated repository, service or object could replace it unchanged, rebuild the concept. A reusable silhouette mechanism is legitimate; an interchangeable film is not.
 
+For mathematical, proportion-led or recursive subjects, read [ratio-driven montage](references/ratio-driven-montage.md). Declare the mathematical relation and its visible cut anchors separately. Let the relation survive changes of contour, topology, composition and material. Use the [ratio geometry helper](scripts/ratio-geometry.mjs) for golden division, a golden logarithmic spiral or an authored golden-angle disk arrangement when those constructions serve the subject.
+
 ## Shape the rhythm
 
 Read [rhythm and continuity](references/rhythm-and-continuity.md). Author an explicit shot plan in seconds with a purpose, focal invariant, media treatment, cut condition, internal motion and readable hold for every shot.

@@ -1,0 +1,948 @@
+{
+  "schema_version": 1,
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 48,
+    "audio": "required",
+    "codec": "h264",
+    "pixel_format": "yuv420p"
+  },
+  "title": "Between Ratios / 比例之间",
+  "duration": 48,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "shots": [
+    {
+      "id": "ratio-01",
+      "mode": "title",
+      "variant": 0,
+      "start": 0,
+      "end": 3.2,
+      "frames": 96,
+      "purpose": "Introduce the exact ratio as constructed typography.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-02",
+      "mode": "division",
+      "variant": 0,
+      "start": 3.2,
+      "end": 6.4,
+      "frames": 96,
+      "purpose": "Divide a line so whole/large equals large/small.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-03",
+      "mode": "rectangles",
+      "variant": 0,
+      "start": 6.4,
+      "end": 8.8,
+      "frames": 72,
+      "purpose": "Turn the division into recursively similar rectangles.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-04",
+      "mode": "spiral",
+      "variant": 0,
+      "start": 8.8,
+      "end": 11.2,
+      "frames": 72,
+      "purpose": "Let radius grow by phi for each quarter-turn.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-05",
+      "mode": "paper",
+      "variant": 0,
+      "start": 11.2,
+      "end": 12,
+      "frames": 24,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-06",
+      "mode": "ink",
+      "variant": 0,
+      "start": 12,
+      "end": 12.8,
+      "frames": 24,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [
+        "figure-ground-inversion"
+      ],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-07",
+      "mode": "orbit",
+      "variant": 0,
+      "start": 12.8,
+      "end": 13.6,
+      "frames": 24,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-08",
+      "mode": "ribbon",
+      "variant": 0,
+      "start": 13.6,
+      "end": 14.4,
+      "frames": 24,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-09",
+      "mode": "relief",
+      "variant": 0,
+      "start": 14.4,
+      "end": 15.2,
+      "frames": 24,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-10",
+      "mode": "wire",
+      "variant": 0,
+      "start": 15.2,
+      "end": 16,
+      "frames": 24,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-11",
+      "mode": "type",
+      "variant": 0,
+      "start": 16,
+      "end": 16.8,
+      "frames": 24,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-12",
+      "mode": "halftone",
+      "variant": 0,
+      "start": 16.8,
+      "end": 17.6,
+      "frames": 24,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-13",
+      "mode": "tiles",
+      "variant": 0,
+      "start": 17.6,
+      "end": 18.4,
+      "frames": 24,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-14",
+      "mode": "weave",
+      "variant": 0,
+      "start": 18.4,
+      "end": 19.2,
+      "frames": 24,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-15",
+      "mode": "glass",
+      "variant": 0,
+      "start": 19.2,
+      "end": 20,
+      "frames": 24,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-16",
+      "mode": "sculpture",
+      "variant": 0,
+      "start": 20,
+      "end": 20.8,
+      "frames": 24,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-17",
+      "mode": "tableau",
+      "variant": 0,
+      "start": 20.8,
+      "end": 24,
+      "frames": 96,
+      "purpose": "Show multiple materials sharing one recursive layout.",
+      "primary": "fable-promo",
+      "supports": [
+        "palette-led-montage"
+      ],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-18",
+      "mode": "contours",
+      "variant": 1,
+      "start": 24,
+      "end": 24.7,
+      "frames": 21,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-19",
+      "mode": "folds",
+      "variant": 1,
+      "start": 24.7,
+      "end": 25.4,
+      "frames": 21,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-20",
+      "mode": "aperture",
+      "variant": 1,
+      "start": 25.4,
+      "end": 26.1,
+      "frames": 21,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-21",
+      "mode": "swiss",
+      "variant": 1,
+      "start": 26.1,
+      "end": 26.8,
+      "frames": 21,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-22",
+      "mode": "bars",
+      "variant": 1,
+      "start": 26.8,
+      "end": 27.5,
+      "frames": 21,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-23",
+      "mode": "sculpture",
+      "variant": 1,
+      "start": 27.5,
+      "end": 28.2,
+      "frames": 21,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-24",
+      "mode": "ink",
+      "variant": 2,
+      "start": 28.2,
+      "end": 28.7,
+      "frames": 15,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [
+        "figure-ground-inversion"
+      ],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-25",
+      "mode": "pixels",
+      "variant": 2,
+      "start": 28.7,
+      "end": 29.2,
+      "frames": 15,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-26",
+      "mode": "type",
+      "variant": 2,
+      "start": 29.2,
+      "end": 29.7,
+      "frames": 15,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-27",
+      "mode": "weave",
+      "variant": 2,
+      "start": 29.7,
+      "end": 30.2,
+      "frames": 15,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-28",
+      "mode": "glass",
+      "variant": 2,
+      "start": 30.2,
+      "end": 30.7,
+      "frames": 15,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-29",
+      "mode": "arcs",
+      "variant": 2,
+      "start": 30.7,
+      "end": 31.2,
+      "frames": 15,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-30",
+      "mode": "ribbon",
+      "variant": 2,
+      "start": 31.2,
+      "end": 31.7,
+      "frames": 15,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-31",
+      "mode": "lens",
+      "variant": 2,
+      "start": 31.7,
+      "end": 32.2,
+      "frames": 15,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-32",
+      "mode": "halftone",
+      "variant": 3,
+      "start": 32.2,
+      "end": 32.53333333333333,
+      "frames": 10,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-33",
+      "mode": "folds",
+      "variant": 3,
+      "start": 32.53333333333333,
+      "end": 32.86666666666667,
+      "frames": 10,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-34",
+      "mode": "type",
+      "variant": 3,
+      "start": 32.86666666666667,
+      "end": 33.2,
+      "frames": 10,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-35",
+      "mode": "paper",
+      "variant": 3,
+      "start": 33.2,
+      "end": 33.53333333333333,
+      "frames": 10,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-36",
+      "mode": "glass",
+      "variant": 3,
+      "start": 33.53333333333333,
+      "end": 33.86666666666667,
+      "frames": 10,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-37",
+      "mode": "arcs",
+      "variant": 3,
+      "start": 33.86666666666667,
+      "end": 34.2,
+      "frames": 10,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-38",
+      "mode": "bars",
+      "variant": 3,
+      "start": 34.2,
+      "end": 34.53333333333333,
+      "frames": 10,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-39",
+      "mode": "orbit",
+      "variant": 3,
+      "start": 34.53333333333333,
+      "end": 34.86666666666667,
+      "frames": 10,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-40",
+      "mode": "wire",
+      "variant": 3,
+      "start": 34.86666666666667,
+      "end": 35.2,
+      "frames": 10,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-41",
+      "mode": "sculpture",
+      "variant": 3,
+      "start": 35.2,
+      "end": 35.53333333333333,
+      "frames": 10,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-42",
+      "mode": "ribbon",
+      "variant": 3,
+      "start": 35.53333333333333,
+      "end": 35.86666666666667,
+      "frames": 10,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-43",
+      "mode": "aperture",
+      "variant": 3,
+      "start": 35.86666666666667,
+      "end": 36.2,
+      "frames": 10,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-44",
+      "mode": "weave",
+      "variant": 4,
+      "start": 36.2,
+      "end": 36.43333333333333,
+      "frames": 7,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-45",
+      "mode": "glass",
+      "variant": 4,
+      "start": 36.43333333333333,
+      "end": 36.666666666666664,
+      "frames": 7,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-46",
+      "mode": "tiles",
+      "variant": 4,
+      "start": 36.666666666666664,
+      "end": 36.9,
+      "frames": 7,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-47",
+      "mode": "type",
+      "variant": 4,
+      "start": 36.9,
+      "end": 37.13333333333333,
+      "frames": 7,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-48",
+      "mode": "paper",
+      "variant": 4,
+      "start": 37.13333333333333,
+      "end": 37.36666666666667,
+      "frames": 7,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-49",
+      "mode": "arcs",
+      "variant": 4,
+      "start": 37.36666666666667,
+      "end": 37.6,
+      "frames": 7,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-50",
+      "mode": "orbit",
+      "variant": 4,
+      "start": 37.6,
+      "end": 37.833333333333336,
+      "frames": 7,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-51",
+      "mode": "pixels",
+      "variant": 4,
+      "start": 37.833333333333336,
+      "end": 38.06666666666667,
+      "frames": 7,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-52",
+      "mode": "wire",
+      "variant": 4,
+      "start": 38.06666666666667,
+      "end": 38.3,
+      "frames": 7,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-53",
+      "mode": "sculpture",
+      "variant": 4,
+      "start": 38.3,
+      "end": 38.53333333333333,
+      "frames": 7,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-54",
+      "mode": "ribbon",
+      "variant": 4,
+      "start": 38.53333333333333,
+      "end": 38.766666666666666,
+      "frames": 7,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-55",
+      "mode": "lens",
+      "variant": 4,
+      "start": 38.766666666666666,
+      "end": 39,
+      "frames": 7,
+      "purpose": "Reveal another construction of the same proportion.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Inspect the construction at a new scale and crop."
+    },
+    {
+      "id": "ratio-56",
+      "mode": "return",
+      "variant": 0,
+      "start": 39,
+      "end": 42.4,
+      "frames": 102,
+      "purpose": "Collapse the worlds back into a single divided line.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    },
+    {
+      "id": "ratio-57",
+      "mode": "end",
+      "variant": 0,
+      "start": 42.4,
+      "end": 48,
+      "frames": 168,
+      "purpose": "Resolve into Motion Skills with a stable readable destination.",
+      "primary": "fable-promo",
+      "supports": [],
+      "focal_subject": "The golden division and its changing geometric representation",
+      "camera_reason": "Hold the frame while the relationship changes."
+    }
+  ],
+  "concept": "A golden division becomes recursive space, then many materials, and returns to one relationship.",
+  "mathematicalModel": {
+    "phi": "(1 + sqrt(5)) / 2",
+    "split": "large = whole / phi",
+    "spiral": "radius(angle + pi/2) = phi * radius(angle)",
+    "goldenAngle": "2*pi / phi^2"
+  },
+  "events": [
+    {
+      "id": "recognize",
+      "time": 0,
+      "at": 0,
+      "kind": "recognize"
+    },
+    {
+      "id": "divide",
+      "time": 3.2,
+      "at": 3.2,
+      "kind": "divide"
+    },
+    {
+      "id": "recurse",
+      "time": 6.4,
+      "at": 6.4,
+      "kind": "recurse"
+    },
+    {
+      "id": "curve",
+      "time": 8.8,
+      "at": 8.8,
+      "kind": "curve"
+    },
+    {
+      "id": "materials",
+      "time": 11.2,
+      "at": 11.2,
+      "kind": "materials"
+    },
+    {
+      "id": "breathe",
+      "time": 20.8,
+      "at": 20.8,
+      "kind": "breathe"
+    },
+    {
+      "id": "accelerate",
+      "time": 24,
+      "at": 24,
+      "kind": "accelerate"
+    },
+    {
+      "id": "tighten",
+      "time": 28.2,
+      "at": 28.2,
+      "kind": "tighten"
+    },
+    {
+      "id": "burst",
+      "time": 32.2,
+      "at": 32.2,
+      "kind": "burst"
+    },
+    {
+      "id": "cascade",
+      "time": 36.2,
+      "at": 36.2,
+      "kind": "cascade"
+    },
+    {
+      "id": "resolve",
+      "time": 39,
+      "at": 39,
+      "kind": "resolve"
+    },
+    {
+      "id": "signature",
+      "time": 42.4,
+      "at": 42.4,
+      "kind": "signature"
+    }
+  ],
+  "sound_cues": [
+    {
+      "id": "sound-divide",
+      "event": "divide",
+      "duration": 0.7
+    },
+    {
+      "id": "sound-recurse",
+      "event": "recurse",
+      "duration": 0.7
+    },
+    {
+      "id": "sound-curve",
+      "event": "curve",
+      "duration": 0.7
+    },
+    {
+      "id": "sound-breathe",
+      "event": "breathe",
+      "duration": 2
+    },
+    {
+      "id": "sound-accelerate",
+      "event": "accelerate",
+      "duration": 0.7
+    },
+    {
+      "id": "sound-resolve",
+      "event": "resolve",
+      "duration": 1.5
+    },
+    {
+      "id": "sound-signature",
+      "event": "signature",
+      "duration": 2.5
+    }
+  ],
+  "text": [
+    {
+      "id": "ratio",
+      "text": "1.618",
+      "enter": 0,
+      "readable_from": 1.3,
+      "readable_until": 3.2,
+      "exit": 3.2,
+      "min_hold": 1.8,
+      "bounds": {
+        "x": 120,
+        "y": 150,
+        "width": 1400,
+        "height": 380
+      }
+    },
+    {
+      "id": "division",
+      "text": "A / B = 1.618",
+      "enter": 3.2,
+      "readable_from": 3.2,
+      "readable_until": 6.4,
+      "exit": 6.4,
+      "min_hold": 3,
+      "bounds": {
+        "x": 170,
+        "y": 170,
+        "width": 850,
+        "height": 90
+      }
+    },
+    {
+      "id": "brand",
+      "text": "MOTION SKILLS",
+      "enter": 42.4,
+      "readable_from": 43.2,
+      "readable_until": 48,
+      "exit": 48,
+      "min_hold": 4,
+      "bounds": {
+        "x": 140,
+        "y": 210,
+        "width": 1050,
+        "height": 480
+      }
+    },
+    {
+      "id": "destination",
+      "text": "LIghtJUNction/motion-skills",
+      "enter": 42.4,
+      "readable_from": 42.4,
+      "readable_until": 48,
+      "exit": 48,
+      "min_hold": 4,
+      "bounds": {
+        "x": 150,
+        "y": 875,
+        "width": 1150,
+        "height": 80
+      }
+    }
+  ],
+  "typography": "Original geometric line glyphs authored as Canvas paths; no font binary required for principal titles.",
+  "referenceBoundary": "Reference informed continuous proportion-based movement; no source footage, clock composition, melody or scene order is used."
+}
