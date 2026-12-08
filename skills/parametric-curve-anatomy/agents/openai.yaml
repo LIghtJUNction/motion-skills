@@ -1,0 +1,4 @@
+interface:
+  display_name: "Parametric Curve Anatomy"
+  short_description: "Reveal how curves become coherent 3D surfaces"
+  default_prompt: "Use $parametric-curve-anatomy to turn this subject's geometry into an original 3D construction study with stable frames and registered layers."

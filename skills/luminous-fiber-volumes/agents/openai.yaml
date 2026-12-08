@@ -1,0 +1,4 @@
+interface:
+  display_name: "Luminous Fiber Volumes"
+  short_description: "Build luminous shells with stable surface fibers"
+  default_prompt: "Use $luminous-fiber-volumes to build a project-specific 3D fiber shell with readable inner light, stable geometry and a purposeful light event."

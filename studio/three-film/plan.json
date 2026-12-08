@@ -1,0 +1,75 @@
+{
+  "title": "A Curve Becomes a World",
+  "duration": 48,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "renderer": "Three.js 0.187.0",
+  "subject": "One sampled open stroke becomes a ribbon, registered layers, a luminous fiber shell and a coordinated array.",
+  "shots": [
+    {
+      "start": 0,
+      "end": 6,
+      "name": "Curve",
+      "action": "Trace an original spatial stroke and its real sample controls."
+    },
+    {
+      "start": 6,
+      "end": 12,
+      "name": "Surface",
+      "action": "Reveal a metal ribbon with transported width directions on a pale stage."
+    },
+    {
+      "start": 12,
+      "end": 18,
+      "name": "Anatomy",
+      "action": "Separate registered strips while the camera explains their depth."
+    },
+    {
+      "start": 18,
+      "end": 26,
+      "name": "Ignition",
+      "action": "Corresponding line samples gather into a stable surface fiber shell and receive inner light."
+    },
+    {
+      "start": 26,
+      "end": 30,
+      "name": "Material",
+      "action": "Move close enough to read actual fibers and negative space."
+    },
+    {
+      "start": 30,
+      "end": 34,
+      "name": "Scale",
+      "action": "Pull back from the same shell to its spatial context."
+    },
+    {
+      "start": 34,
+      "end": 42,
+      "name": "Composition",
+      "action": "A finite array responds in sequence and forms the original stroke."
+    },
+    {
+      "start": 42,
+      "end": 48,
+      "name": "Resolution",
+      "action": "Hold the project title and one repository address."
+    }
+  ],
+  "audio": {
+    "source": "Original procedural stereo synthesis",
+    "seed": 39803981,
+    "file": "score.py"
+  },
+  "techniques": [
+    "parametric-curve-anatomy",
+    "luminous-fiber-volumes"
+  ],
+  "review": {
+    "referenceFootageCopied": false,
+    "physicalLightSimulationClaimed": false,
+    "cameraOwner": "scene.mjs",
+    "timeConvention": "absolute seconds",
+    "publication": "Versioned GitHub Release MP4 and full-width README GIF"
+  }
+}

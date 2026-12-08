@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "6af30c3485ea689d213aaad5f7974341241ddb093a5c0288c06c3ab4b1525719",
+  "catalogDigest": "eea4d11ab9d860c5c13584284ad0b8e290ee3ac20f5271dc635428d582fbb721",
   "techniques": [
     {
       "id": "fable-promo",
@@ -1364,6 +1364,68 @@
           "sha256": "af64db27cf722130aba4d01e55c26cac0daad263c23142146faf6633a5a31595",
           "source": "SKILL.md",
           "sourceSha256": "659ed057f3fd6e83baedd7cecc26b7e84ecf6328b64b4da007b159c27b1ef041"
+        }
+      ]
+    },
+    {
+      "id": "parametric-curve-anatomy",
+      "version": "0.1.0",
+      "entry": "techniques/parametric-curve-anatomy/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "bd946171cfdc90850165d0a797fb7413a011e2a1e2cdd2de1cfe0cc0b1b01e9a",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "bd946171cfdc90850165d0a797fb7413a011e2a1e2cdd2de1cfe0cc0b1b01e9a"
+        },
+        {
+          "path": "references/production.md",
+          "sha256": "32c6f6e4adf33c360e9ae25a735398a6188a9fde84ccb0e51787558a3852e472",
+          "source": "references/production.md",
+          "sourceSha256": "32c6f6e4adf33c360e9ae25a735398a6188a9fde84ccb0e51787558a3852e472"
+        },
+        {
+          "path": "scripts/curve-frames.mjs",
+          "sha256": "16ef125d4cb5aff03b38eccefb6ed0407cb4f71cf961f49af22c3dd0ff7022e5",
+          "source": "scripts/curve-frames.mjs",
+          "sourceSha256": "16ef125d4cb5aff03b38eccefb6ed0407cb4f71cf961f49af22c3dd0ff7022e5"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "115227127e6b1012131ca5ecf6c107258a0606c18b2bab978e368cb60b17f148",
+          "source": "SKILL.md",
+          "sourceSha256": "c70bd56c0440c0e1374ed706e641200172febe5aedd63f3974926cf9c8b02744"
+        }
+      ]
+    },
+    {
+      "id": "luminous-fiber-volumes",
+      "version": "0.1.0",
+      "entry": "techniques/luminous-fiber-volumes/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "76c072d8485205c807045128368c68c9c47d8e8d45845e2f9e1fed709799530d",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "76c072d8485205c807045128368c68c9c47d8e8d45845e2f9e1fed709799530d"
+        },
+        {
+          "path": "references/production.md",
+          "sha256": "f9f63933ffe6bfa1bbfc4b4696ed255f786be881851a6229a77c6f3847f3a0f9",
+          "source": "references/production.md",
+          "sourceSha256": "f9f63933ffe6bfa1bbfc4b4696ed255f786be881851a6229a77c6f3847f3a0f9"
+        },
+        {
+          "path": "scripts/fiber-shell.mjs",
+          "sha256": "60b1bab80a6e0b39c0039199d66def7208e8699c53d14547e3d079c48bc569cb",
+          "source": "scripts/fiber-shell.mjs",
+          "sourceSha256": "60b1bab80a6e0b39c0039199d66def7208e8699c53d14547e3d079c48bc569cb"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "b4ad0de6f1deda77251aee63999245dbe06295e68beba48f83eae26c24f35253",
+          "source": "SKILL.md",
+          "sourceSha256": "c49de16c620d1d4526d9c1f39fc3dd216cc4cc07b48aec8b718438dac32cc82e"
         }
       ]
     }

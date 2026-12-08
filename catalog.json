@@ -1202,6 +1202,84 @@
         ],
         "role": "audio"
       }
+    },
+    {
+      "id": "parametric-curve-anatomy",
+      "name": "Parametric Curve Anatomy",
+      "version": "0.1.0",
+      "path": "skills/parametric-curve-anatomy",
+      "description": "Explain how a continuous shape becomes a spatial surface through control points, stable curve frames, registered construction layers and planar-to-volume motion. Use for original 3D form studies, shape tools, typographic geometry and procedural motion when exposing the construction clarifies the subject. Derive the curve and its transformations from the brief instead of reusing a fixed glyph or technical display.",
+      "tags": [
+        "threejs",
+        "curve",
+        "surface",
+        "construction",
+        "parallel-transport"
+      ],
+      "preview": "skills/parametric-curve-anatomy/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "geometric-construction",
+          "shape-transformation"
+        ],
+        "requires_any": [
+          [
+            "curve-geometry"
+          ],
+          [
+            "procedural-geometry"
+          ],
+          [
+            "illustrative-geometry"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "曲线解剖",
+        "参数曲线",
+        "曲线构造",
+        "curve anatomy",
+        "parametric surface"
+      ]
+    },
+    {
+      "id": "luminous-fiber-volumes",
+      "name": "Luminous Fiber Volumes",
+      "version": "0.1.0",
+      "path": "skills/luminous-fiber-volumes",
+      "description": "Construct luminous three-dimensional shells from surface-attached fibers, an inner light and controlled edge detail. Use for material transformations, translucent objects and close-up spatial films where inner structure matters. Author the silhouette, fiber paths and light event for the brief; avoid random glowing clouds, texture-only shells and bloom that erases the material.",
+      "tags": [
+        "threejs",
+        "fiber",
+        "emission",
+        "material",
+        "deterministic"
+      ],
+      "preview": "skills/luminous-fiber-volumes/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "luminous-material",
+          "material-detail"
+        ],
+        "requires_any": [
+          [
+            "surface-model"
+          ],
+          [
+            "procedural-geometry"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "发光纤维体",
+        "纤维光壳",
+        "luminous fiber shell",
+        "luminous fiber volume"
+      ]
     }
   ]
 }

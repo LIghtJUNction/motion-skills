@@ -3,7 +3,7 @@
   "version": "0.4.0",
   "private": true,
   "type": "module",
-  "description": "Reusable motion design skills and a deterministic Canvas animation studio.",
+  "description": "Reusable motion design skills with deterministic Canvas and Three.js film production.",
   "license": "MIT",
   "engines": {
     "node": ">=20"
@@ -37,9 +37,14 @@
     "test:curation": "node --test tools/check-curation.test.mjs",
     "check:curation": "node tools/check-curation.mjs --plan studio/showreel/plan.json --review studio/showreel/curation.json --video dist/showreel/motion-skills-film.mp4",
     "check:soundtrack": "node --test skills/motion-soundtrack/scripts/render-score.test.mjs",
-    "render:studies": "node tools/render-motion-studies.mjs"
+    "render:studies": "node tools/render-motion-studies.mjs",
+    "render:three": "python3 studio/three-film/score.py --output dist/three-film/score.wav --report dist/three-film/soundtrack-report.json && node tools/render-three-film.mjs --audio dist/three-film/score.wav --name motion-skills-three.mp4"
   },
   "dependencies": {
-    "@napi-rs/canvas": "0.1.100"
+    "@napi-rs/canvas": "0.1.100",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
   }
 }

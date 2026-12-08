@@ -1,0 +1,51 @@
+name: Publish the Three.js motion film
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: motion-skills-three-film-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'LIghtJUNction/motion-skills' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install production tools
+        run: |
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg python3-numpy python3-scipy
+      - name: Render the committed film and original soundtrack
+        run: |
+          /usr/bin/python3 studio/three-film/score.py --output dist/three-film/score.wav --report dist/three-film/soundtrack-report.json
+          node tools/render-three-film.mjs --audio dist/three-film/score.wav --name motion-skills-three.mp4
+      - name: Build the README preview
+        run: python3 tools/three-film-preview.py dist/three-film/motion-skills-three.mp4 dist/three-film/motion-skills-three-preview.gif
+      - name: Verify and publish the Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/publish-three-film.py --publish
+      - name: Retain the publication record
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: three-film-publication-record
+          path: |
+            dist/three-film/manifest.json
+            dist/three-film/publication.json
+            dist/three-film/soundtrack-report.json
+            dist/three-film/motion-skills-three.mp4.json
+          if-no-files-found: warn
+          retention-days: 14
