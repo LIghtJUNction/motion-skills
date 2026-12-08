@@ -83,7 +83,7 @@ def main():
     preview = output / 'specular-relay-preview.gif'
     run(['ffmpeg', '-hide_banner', '-loglevel', 'warning', '-y', '-ss', args.gif_start,
          '-t', args.gif_duration, '-i', film, '-filter_complex',
-         'fps=16,scale=960:-1:flags=lanczos,split[v][p];[p]palettegen=max_colors=192:stats_mode=diff[pal];[v][pal]paletteuse=dither=bayer:bayer_scale=3:diff_mode=rectangle',
+         'fps=10,scale=720:-1:flags=lanczos,split[v][p];[p]palettegen=max_colors=96:stats_mode=diff[pal];[v][pal]paletteuse=dither=bayer:bayer_scale=5:diff_mode=rectangle',
          '-an', '-loop', '0', preview])
     probe = json.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', film], text=True))
     if abs(float(probe['format']['duration']) - video['duration']) > .04:
@@ -94,8 +94,10 @@ def main():
     run(['ffmpeg', '-hide_banner', '-v', 'error', '-xerror', '-i', film, '-f', 'null', '-'])
     run(['ffmpeg', '-hide_banner', '-v', 'error', '-xerror', '-i', preview, '-f', 'null', '-'])
     assets = [{'file': path.name, 'bytes': path.stat().st_size, 'sha256': hashlib.sha256(path.read_bytes()).hexdigest()} for path in [film, preview]]
+    if preview.stat().st_size > 8 * 1024 * 1024:
+        raise RuntimeError('The README preview exceeds its 8 MiB publication budget. Shorten the excerpt before publishing.')
     report = {'render': contract, 'frames': total, 'assets': assets,
-              'preview': {'start': args.gif_start, 'duration': args.gif_duration, 'fps': 16, 'width': 960, 'loop': 'deliberate excerpt cut'},
+              'preview': {'start': args.gif_start, 'duration': args.gif_duration, 'fps': 10, 'width': 720, 'colors': 96, 'dither': 'bayer scale 5', 'loop': 'deliberate excerpt cut'},
               'decode': 'passed', 'visual_review': 'pending', 'playback_review': 'pending', 'listening_review': 'pending'}
     (output / 'export-report.json').write_text(json.dumps(report, indent=2) + '\n')
     print(json.dumps(report))
