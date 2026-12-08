@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "title": "TYPE / SHIFT — 字形变奏",
+  "delivery": {
+    "video": {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+      "profile": "High",
+      "codec_type": "video",
+      "codec_tag_string": "avc1",
+      "codec_tag": "0x31637661",
+      "width": 1920,
+      "height": 1080,
+      "coded_width": 1920,
+      "coded_height": 1080,
+      "closed_captions": 0,
+      "film_grain": 0,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 42,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "refs": 1,
+      "is_avc": "true",
+      "nal_length_size": "4",
+      "id": "0x1",
+      "r_frame_rate": "60/1",
+      "avg_frame_rate": "60/1",
+      "time_base": "1/15360",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 491520,
+      "duration": "32.000000",
+      "bit_rate": "3771172",
+      "bits_per_raw_sample": "8",
+      "nb_frames": "1920",
+      "extradata_size": 50,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "vendor_id": "[0][0][0][0]",
+        "encoder": "Lavc61.19.101 libx264"
+      }
+    },
+    "audio": {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_long_name": "AAC (Advanced Audio Coding)",
+      "profile": "LC",
+      "codec_type": "audio",
+      "codec_tag_string": "mp4a",
+      "codec_tag": "0x6134706d",
+      "sample_fmt": "fltp",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bits_per_sample": 0,
+      "initial_padding": 0,
+      "id": "0x2",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/48000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 1536000,
+      "duration": "32.000000",
+      "bit_rate": "223226",
+      "nb_frames": "1501",
+      "extradata_size": 5,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "SoundHandler",
+        "vendor_id": "[0][0][0][0]"
+      }
+    },
+    "loudness": {
+      "input_i": "-16.63",
+      "input_tp": "-2.39",
+      "input_lra": "6.20",
+      "input_thresh": "-26.95"
+    },
+    "preview": {
+      "source_intervals": [
+        [
+          30.5,
+          31.05
+        ],
+        [
+          6.05,
+          7.05
+        ],
+        [
+          10.2,
+          11.45
+        ],
+        [
+          15.7,
+          16.6
+        ],
+        [
+          18.8,
+          19.65
+        ],
+        [
+          20.35,
+          21.2
+        ],
+        [
+          30.5,
+          31.5
+        ]
+      ],
+      "planned_duration": 6.399999999999999,
+      "fps": 16,
+      "width": 800,
+      "encoded_duration": 6.32,
+      "encoded_frames": 102,
+      "seam": "The poster matches at the loop seam; excerpt joins are intentional cuts."
+    },
+    "assets": [
+      {
+        "name": "type-shift.mp4",
+        "bytes": 16028626,
+        "sha256": "398b8efb2fc37ce34ee2697303f0158642211b3cb349755f59cd88313f017986"
+      },
+      {
+        "name": "type-shift-preview.gif",
+        "bytes": 4532063,
+        "sha256": "f50c40782d9799cadb7e4a840ee6cf08db90ef9d3ab45ead16bcd0ff85706288"
+      },
+      {
+        "name": "type-shift-poster.png",
+        "bytes": 182404,
+        "sha256": "83c41a9784efac3bf1e793bb2be0553fc3c7217cebe0206692a8c9c70f5b2a95"
+      },
+      {
+        "name": "type-shift-live.html",
+        "bytes": 89139,
+        "sha256": "b03af93528930a3f1a86590d3cc97297265e663aa6a6c94a4d8a25e6e0af9a9c"
+      }
+    ],
+    "decode": "passed",
+    "playback": "not reviewed",
+    "listening": "not reviewed"
+  },
+  "gif": {
+    "file": "type-shift-preview.gif",
+    "size": 4532063,
+    "sha256": "f50c40782d9799cadb7e4a840ee6cf08db90ef9d3ab45ead16bcd0ff85706288",
+    "width": 800,
+    "height": 450,
+    "frames": 102,
+    "duration_seconds": 6.32,
+    "loop_count": 0,
+    "infinite_loop": true,
+    "container_valid": true,
+    "pixels_decoded": true,
+    "first_last_identical": false
+  },
+  "source_determinism": {
+    "status": "passed",
+    "samples": [
+      {
+        "at": 6.35,
+        "sha256": "ac135719576a38c0acbaf2457147daa1b6ca48da589836e02d2f800db3fc221a"
+      },
+      {
+        "at": 10.75,
+        "sha256": "3196aac6bd2ade40ad8f5c3fd92ace6761d314151ad2803d8f70170d6e45ad32"
+      },
+      {
+        "at": 13.8,
+        "sha256": "9272e6bffd5c979debe466253b543df8300594507dee82f5ccb343f40eefcf3e"
+      },
+      {
+        "at": 16.6,
+        "sha256": "af16fdce160a6d88780ee3b73a9f3a68fd7c29d6432b970d001806c9083b1f17"
+      },
+      {
+        "at": 19.3,
+        "sha256": "e31b3059d8ba09b0e43c01a7fbf092c7ca4f30019382624e936e98bc7790e2a2"
+      },
+      {
+        "at": 21.2,
+        "sha256": "b87fd5edad3f2a1a2d9c10ab95029662a44bcf4b289a8485381e98c78b71a3e0"
+      },
+      {
+        "at": 27.3,
+        "sha256": "2985c78c487858c0423090adede2baec89fbdb6cf47b65c155a71aab835a7be3"
+      }
+    ],
+    "comparison": "PNG bytes match after unrelated seeks"
+  },
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "visual": {
+    "status": "reviewed",
+    "encoded_plan_frames": 72,
+    "scope": "All 72 encoded plan samples, selected full-resolution optical/material/closing frames, and a mobile-width GIF contact sheet.",
+    "observations": [
+      "The pixel replacement resolves into a sharp SHAPE with no residual cells.",
+      "Optical windows displace the original glyph image while surrounding letters remain registered.",
+      "Swollen contours restore their counters before the reflective passage.",
+      "Distance-field smoothing removes the original high-frequency edge faceting in the close-up.",
+      "The italic closing word is complete after correcting its reveal clip.",
+      "The current Aa remains visually distinct from older outline poses."
+    ],
+    "intentional_crops": "The repeated lattice and the metallic macro intentionally extend beyond the frame. Reading intervals and the final title remain within their declared bounds."
+  },
+  "normal_speed_complete_playback": {
+    "status": "not-performed"
+  },
+  "heard_audio_review": {
+    "status": "not-performed"
+  },
+  "owner_aesthetic_acceptance": {
+    "status": "not-requested-or-inferred"
+  },
+  "publication": {
+    "status": "pending",
+    "tag": "type-shift-2026-12-09"
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "title": "TYPE / SHIFT — 字形变奏",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration": 32,
+    "audio": "required",
+    "codec": "h264",
+    "pixel_format": "yuv420p"
+  },
+  "intent": "Turn shaped letters into a material performance: scale, fracture, refract, pool, echo and return to a crisp typographic identity.",
+  "evidence": "Original illustrative typography artwork. Optical and metallic passages are authored image fields, not a claim of physical simulation.",
+  "palette": {
+    "paper": "#F3F1EB",
+    "ink": "#111114",
+    "violet": "#6253F0",
+    "acid": "#D7FF46"
+  },
+  "music": {
+    "bpm": 120,
+    "foreground": "Original electronic score and selective material accents; no speech."
+  },
+  "shots": [
+    {
+      "id": "contact",
+      "start": 0,
+      "end": 1.5,
+      "purpose": "A compressed black stroke opens into a large TYPE.",
+      "focal_subject": "The word TYPE",
+      "camera_reason": "Fixed frontal view exposes the letter construction."
+    },
+    {
+      "id": "elastic",
+      "start": 1.5,
+      "end": 3.75,
+      "purpose": "The word changes width and weight while its baseline remains recognizable.",
+      "focal_subject": "Four connected letter rhythms",
+      "camera_reason": "A scale change follows the word, rather than adding an independent camera."
+    },
+    {
+      "id": "lattice",
+      "start": 3.75,
+      "end": 5.5,
+      "purpose": "One word becomes a dense typographic lattice.",
+      "focal_subject": "A selected TYPE row inside repeated outlines",
+      "camera_reason": "Pullback reveals the source of the repeated structure."
+    },
+    {
+      "id": "lens",
+      "start": 5.5,
+      "end": 8,
+      "purpose": "A bounded ribbed field refracts the lattice before it resolves.",
+      "focal_subject": "Displaced letter strokes in a moving optical window",
+      "camera_reason": "Fixed source coordinates keep outside letters stable."
+    },
+    {
+      "id": "italic",
+      "start": 8,
+      "end": 10,
+      "purpose": "A traveling strip becomes a giant italic shift.",
+      "focal_subject": "The contrast between grotesk and serif curves",
+      "camera_reason": "A registered central baseline carries the cut."
+    },
+    {
+      "id": "replace",
+      "start": 10,
+      "end": 12.5,
+      "purpose": "Deterministic pixel thresholds replace SHIFT with SHAPE in a stable slot.",
+      "focal_subject": "The changing word with crisp endpoints",
+      "camera_reason": "No camera motion during the local replacement."
+    },
+    {
+      "id": "ink",
+      "start": 12.5,
+      "end": 15.25,
+      "purpose": "The letters swell into connected ink, then restore their counters.",
+      "focal_subject": "SHAPE as one correlated contour field",
+      "camera_reason": "Tight framing makes contour growth visible."
+    },
+    {
+      "id": "metal",
+      "start": 15.25,
+      "end": 18.5,
+      "purpose": "A sharp typographic contour acquires a reflective relief and a traveling light.",
+      "focal_subject": "A large sculpted S and its inherited SHAPE contour",
+      "camera_reason": "A close-up discovers the stroke edge before pulling out."
+    },
+    {
+      "id": "echo",
+      "start": 18.5,
+      "end": 20.25,
+      "purpose": "A letter travels along an arc and leaves true sampled pose outlines.",
+      "focal_subject": "Aa and its diminishing temporal echoes",
+      "camera_reason": "Fixed stage exposes actual direction change."
+    },
+    {
+      "id": "sample",
+      "start": 20.25,
+      "end": 23.25,
+      "purpose": "Letters become a dot grid, then resample into one large TYPE.",
+      "focal_subject": "TYPE identity across discrete representations",
+      "camera_reason": "Cell scale changes while the final word remains registered."
+    },
+    {
+      "id": "coda",
+      "start": 23.25,
+      "end": 26.5,
+      "purpose": "Short registered variations accelerate into a single oversized form.",
+      "focal_subject": "TYPE under alternating figure-ground, width and ripple treatments",
+      "camera_reason": "Shared alignment connects the intentional cuts."
+    },
+    {
+      "id": "title",
+      "start": 26.5,
+      "end": 29,
+      "purpose": "The accumulated motion resolves into a two-line TYPE / SHIFT poster.",
+      "focal_subject": "The final typographic identity",
+      "camera_reason": "A short settling move establishes the final scale."
+    },
+    {
+      "id": "signature",
+      "start": 29,
+      "end": 32,
+      "purpose": "The title rests and the score releases into the project signature.",
+      "focal_subject": "TYPE SHIFT and motion-skills",
+      "camera_reason": "Fixed final composition protects the reading interval."
+    }
+  ],
+  "events": [
+    {
+      "id": "open",
+      "at": 0.15,
+      "kind": "stroke-arrival"
+    },
+    {
+      "id": "type-ready",
+      "at": 0.85,
+      "kind": "readable"
+    },
+    {
+      "id": "stretch",
+      "at": 1.5,
+      "kind": "elastic-release"
+    },
+    {
+      "id": "multiply",
+      "at": 3.75,
+      "kind": "lattice"
+    },
+    {
+      "id": "refract",
+      "at": 5.5,
+      "kind": "optical-pass"
+    },
+    {
+      "id": "serif",
+      "at": 8,
+      "kind": "contrast-cut"
+    },
+    {
+      "id": "pixel",
+      "at": 10,
+      "kind": "word-replacement"
+    },
+    {
+      "id": "shape-ready",
+      "at": 11.5,
+      "kind": "readable"
+    },
+    {
+      "id": "pool",
+      "at": 12.5,
+      "kind": "contour-growth"
+    },
+    {
+      "id": "light",
+      "at": 15.25,
+      "kind": "material-change"
+    },
+    {
+      "id": "echo",
+      "at": 18.5,
+      "kind": "outline-trail"
+    },
+    {
+      "id": "sample",
+      "at": 20.25,
+      "kind": "representation-change"
+    },
+    {
+      "id": "drive",
+      "at": 23.25,
+      "kind": "accelerated-coda"
+    },
+    {
+      "id": "title",
+      "at": 26.5,
+      "kind": "poster-arrival"
+    },
+    {
+      "id": "lock",
+      "at": 28.1,
+      "kind": "readable"
+    },
+    {
+      "id": "signature",
+      "at": 29,
+      "kind": "identity"
+    }
+  ],
+  "sound_cues": [
+    {
+      "id": "opening-contact",
+      "event": "open"
+    },
+    {
+      "id": "elastic-release",
+      "event": "stretch"
+    },
+    {
+      "id": "lattice-contact",
+      "event": "multiply"
+    },
+    {
+      "id": "optical-glide",
+      "event": "refract"
+    },
+    {
+      "id": "serif-cut",
+      "event": "serif"
+    },
+    {
+      "id": "pixel-grains",
+      "event": "pixel"
+    },
+    {
+      "id": "ink-bloom",
+      "event": "pool"
+    },
+    {
+      "id": "light-chime",
+      "event": "light"
+    },
+    {
+      "id": "outline-echo",
+      "event": "echo"
+    },
+    {
+      "id": "sample-clicks",
+      "event": "sample"
+    },
+    {
+      "id": "coda-attack",
+      "event": "drive"
+    },
+    {
+      "id": "title-accent",
+      "event": "title"
+    },
+    {
+      "id": "release",
+      "event": "signature"
+    }
+  ],
+  "text": [
+    {
+      "id": "opening-word",
+      "text": "TYPE",
+      "enter": 0,
+      "readable_from": 0.85,
+      "readable_until": 1.5,
+      "exit": 3.75,
+      "min_hold": 0.6,
+      "bounds": {
+        "x": 160,
+        "y": 260,
+        "width": 1600,
+        "height": 550
+      }
+    },
+    {
+      "id": "serif-word",
+      "text": "shift",
+      "enter": 8,
+      "readable_from": 8.7,
+      "readable_until": 9.6,
+      "exit": 10,
+      "min_hold": 0.8,
+      "bounds": {
+        "x": 220,
+        "y": 190,
+        "width": 1480,
+        "height": 720
+      }
+    },
+    {
+      "id": "resolved-shape",
+      "text": "SHAPE",
+      "enter": 10,
+      "readable_from": 11.5,
+      "readable_until": 12.5,
+      "exit": 15.25,
+      "min_hold": 0.9,
+      "bounds": {
+        "x": 160,
+        "y": 280,
+        "width": 1600,
+        "height": 490
+      }
+    },
+    {
+      "id": "title-type",
+      "text": "TYPE SHIFT",
+      "enter": 26.5,
+      "readable_from": 28.1,
+      "readable_until": 32,
+      "exit": 32,
+      "min_hold": 3,
+      "bounds": {
+        "x": 130,
+        "y": 170,
+        "width": 1630,
+        "height": 730
+      }
+    },
+    {
+      "id": "signature",
+      "text": "motion-skills",
+      "enter": 29,
+      "readable_from": 29.5,
+      "readable_until": 32,
+      "exit": 32,
+      "min_hold": 2,
+      "bounds": {
+        "x": 145,
+        "y": 920,
+        "width": 500,
+        "height": 70
+      }
+    }
+  ],
+  "creative_decisions": {
+    "selected": "One recurring word becomes a material; large scale changes and two type voices organize the sequence.",
+    "rejected": "An equal-duration catalog of labeled effects would hide the lettering behind explanation. Repeating the earlier diagnostic two-panel study would not meet the film brief.",
+    "reference_transfer": "Preserve local source coordinates, crisp end states, temporal outline sampling and a stable semantic slot; redesign copy, layouts, field controls and sequence.",
+    "differences": "Typography is the whole subject; no product sculpture, golden-ratio diagram, spatial grid narrative or persistent captions.",
+    "review_scope": "Review encoded frames, deterministic seeking and signal measurements separately from normal-speed viewing, listening and user acceptance."
+  }
+}
