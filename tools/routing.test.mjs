@@ -174,6 +174,23 @@ test('authoring inference respects exclusions, negation and explicit task stages
   assert.equal(route({ mode: 'list', prompt: '新增一个技能' }).mode, 'list');
 });
 
+test('mixed Chinese and English authoring requests preserve negation and explicit modes', () => {
+  for (const prompt of ['创建一个新的 motion skill', '创建全新的 motion skills']) {
+    const result = route({ prompt });
+    assert.equal(result.mode, 'create-skill');
+    assert.deepEqual(ids(result), ['create-motion-skill']);
+    for (const mode of ['produce', 'list', 'publish-existing']) {
+      assert.equal(route({ prompt, mode }).mode, mode);
+    }
+  }
+  for (const prompt of [
+    '不要创建新的 motion skill，只做这个视频',
+    '不要创建新的 motion skills，只做这个视频',
+    '不需要新增 motion skills，请制作视频',
+    '创建一个视频，使用 motion skills',
+  ]) assert.equal(route({ prompt }).mode, 'produce');
+});
+
 function walkFiles(dir) {
   return readdirSync(dir, { withFileTypes: true }).flatMap(entry =>
     entry.isDirectory() ? walkFiles(join(dir, entry.name)) : [join(dir, entry.name)]);

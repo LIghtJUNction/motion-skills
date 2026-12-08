@@ -30,11 +30,11 @@ function requestsFableStyle(brief) {
 
 function requestsSkillAuthoring(prompt = '') {
   prompt = prompt.normalize('NFKC');
-  const negative = /(?:不要|不需要|无需|别|\b(?:don't|do not|no need to)\b)[^，。！？,.;!?\n]{0,24}(?:创建|新增|添加|编写|制作|开发|提取|封装|create|add|author|build|write|develop|extract)[^，。！？,.;!?\n]{0,30}(?:技能|\bskill\b)/i;
+  const negative = /(?:不要|不需要|无需|别|\b(?:don't|do not|no need to)\b)[^，。！？,.;!?\n]{0,24}(?:创建|新增|添加|编写|制作|开发|提取|封装|create|add|author|build|write|develop|extract)[^，。！？,.;!?\n]{0,30}(?:技能|\bskills?\b)/i;
   if (negative.test(prompt)) return false;
-  return /(?:创建|新增|添加|编写|开发|提取|抽取|抽离|封装|制作(?=一个|新的|新|可复用))[^，。！？,.;!?\n]{0,24}技能/.test(prompt) ||
-    /\b(?:create|add|author|build|write|develop|extract)\s+(?:(?:a|an|the|new|reusable|custom|independent|motion|animation|video)\s+){0,6}skill\b/i.test(prompt) ||
-    /\b(?:turn|convert|extract)\b[^.!?,;\n]{0,60}\b(?:into|as)\s+(?:(?:a|an|new|reusable|motion|animation|video)\s+){0,5}skill\b/i.test(prompt);
+  return /(?:创建|新增|添加|编写|开发|提取|抽取|抽离|封装|制作(?=一个|新的|新|可复用))[^，。！？,.;!?\n]{0,24}(?:技能|\bskills?\b)/i.test(prompt) ||
+    /\b(?:create|add|author|build|write|develop|extract)\s+(?:(?:a|an|the|new|reusable|custom|independent|motion|animation|video)\s+){0,6}skills?\b/i.test(prompt) ||
+    /\b(?:turn|convert|extract)\b[^.!?,;\n]{0,60}\b(?:into|as)\s+(?:(?:a|an|new|reusable|motion|animation|video)\s+){0,5}skills?\b/i.test(prompt);
 }
 
 export function routeBrief(brief, catalog, availability) {
