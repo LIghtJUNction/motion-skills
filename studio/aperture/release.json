@@ -1,0 +1,24 @@
+{
+  "tag": "aperture-2026-12-09",
+  "url": "https://github.com/LIghtJUNction/motion-skills/releases/tag/aperture-2026-12-09",
+  "id": 474345689,
+  "draft": false,
+  "sourceCommit": "0d2cb7d802a66beafe7989bbed801ee2c9bb7345",
+  "publishedAt": "2026-12-08T21:16:49Z",
+  "assets": [
+    {
+      "name": "aperture-preview.gif",
+      "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/aperture-2026-12-09/aperture-preview.gif",
+      "size": 6848008,
+      "digest": "sha256:04253ba01391be24c64b1bcda3cd209aaad18212bbae58ad3bd9de39923ec3cf",
+      "contentType": "image/gif"
+    },
+    {
+      "name": "aperture.mp4",
+      "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/aperture-2026-12-09/aperture.mp4",
+      "size": 29537733,
+      "digest": "sha256:64a8782bed1e505bf985b334853156fd3390c5ce91a65e4ae5818ad405b4bec0",
+      "contentType": "video/mp4"
+    }
+  ]
+}

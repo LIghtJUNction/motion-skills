@@ -5,6 +5,10 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
+<a href="docs/aperture.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/aperture-2026-12-09/aperture-preview.gif" alt="APERTURE — spatial lines become a structural frame, precision iris, finished materials and light. This chronological preview opens the complete 40-second film with original sound. 从线到光：点击观看完整制作过程与最终成品。" width="100%" />
+</a>
+
 <a href="docs/microcosmic-bloom.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/microcosmic-bloom-2026-12-09/microcosmic-bloom-preview.gif" alt="微观绽放：原片液滴变成金色卷片、蓝紫折叠、青蓝层片与玻璃泡群。7 秒同步原片/成片对比预览，点击观看完整 32 秒有声影片与制作方法。" width="100%" />
 </a>

@@ -116,6 +116,12 @@
   },
   "featured": [
     {
+      "release": "aperture-2026-12-09",
+      "asset": "aperture-preview.gif",
+      "href": "docs/aperture.md",
+      "alt": "APERTURE — spatial lines become a structural frame, precision iris, finished materials and light. This chronological preview opens the complete 40-second film with original sound. 从线到光：点击观看完整制作过程与最终成品。"
+    },
+    {
       "release": "loss-film-2026-12-09",
       "asset": "LOSS-preview.gif",
       "href": "docs/loss-film.md",
