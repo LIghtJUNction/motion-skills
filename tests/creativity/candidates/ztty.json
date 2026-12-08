@@ -1,0 +1,1247 @@
+{
+  "schemaVersion": 1,
+  "product": "ztty",
+  "title": "ztty · From input to reading",
+  "duration": 18,
+  "palette": {
+    "background": "#111111",
+    "foreground": "#ededed",
+    "accent": "#9a9a9a"
+  },
+  "fontFamily": "DejaVu Sans",
+  "shots": [
+    {
+      "id": "input",
+      "start": 0,
+      "end": 2,
+      "beat": "action",
+      "purpose": "Start with a user input taking space on a terminal row, without opening with a logo animation.",
+      "camera": {
+        "from": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1,
+          "rotation": 0
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1,
+          "rotation": 0
+        }
+      },
+      "elements": [
+        {
+          "id": "product",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.095,
+          "w": 0,
+          "h": 0,
+          "text": "ztty",
+          "fontSize": 0.035,
+          "ink": "accent"
+        },
+        {
+          "id": "headline",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.18,
+          "w": 0,
+          "h": 0,
+          "text": "An input becomes visible.",
+          "fontSize": 0.052
+        },
+        {
+          "id": "evidence",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.94,
+          "w": 0,
+          "h": 0,
+          "text": "ILLUSTRATIVE STUDY / NO PERFORMANCE CLAIM",
+          "fontSize": 0.025,
+          "ink": "accent"
+        },
+        {
+          "id": "prompt-chevron-a",
+          "shape": "line",
+          "x": 0.12,
+          "y": 0.42,
+          "w": 0.024,
+          "h": 0.035
+        },
+        {
+          "id": "prompt-chevron-b",
+          "shape": "line",
+          "x": 0.144,
+          "y": 0.455,
+          "w": -0.024,
+          "h": 0.035
+        },
+        {
+          "id": "run-a",
+          "shape": "rect",
+          "x": 0.19,
+          "y": 0.42,
+          "w": 0.065,
+          "h": 0.07,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0,
+              "opacity": 0
+            },
+            {
+              "at": 0.12,
+              "opacity": 0
+            },
+            {
+              "at": 0.18,
+              "opacity": 1
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "run-b",
+          "shape": "rect",
+          "x": 0.28,
+          "y": 0.42,
+          "w": 0.1,
+          "h": 0.07,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0,
+              "opacity": 0
+            },
+            {
+              "at": 0.3,
+              "opacity": 0
+            },
+            {
+              "at": 0.36,
+              "opacity": 1
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "run-c",
+          "shape": "rect",
+          "x": 0.405,
+          "y": 0.42,
+          "w": 0.075,
+          "h": 0.07,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0,
+              "opacity": 0
+            },
+            {
+              "at": 0.48,
+              "opacity": 0
+            },
+            {
+              "at": 0.54,
+              "opacity": 1
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "cursor",
+          "shape": "rect",
+          "x": 0.18,
+          "y": 0.4,
+          "w": 0.009,
+          "h": 0.11,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0
+            },
+            {
+              "at": 0.65,
+              "x": 0.52
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "input-baseline",
+          "shape": "line",
+          "x": 0.11,
+          "y": 0.56,
+          "w": 0.72,
+          "h": 0,
+          "ink": "accent"
+        },
+        {
+          "id": "input-note",
+          "shape": "text",
+          "x": 0.11,
+          "y": 0.7,
+          "w": 0,
+          "h": 0,
+          "text": "type",
+          "fontSize": 0.035
+        }
+      ]
+    },
+    {
+      "id": "cell",
+      "start": 2,
+      "end": 7,
+      "beat": "mechanism",
+      "purpose": "Hold a character cell and its neighboring grid to show that terminal content occupies a stable spatial unit.",
+      "camera": {
+        "from": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1,
+          "rotation": 0
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1,
+          "rotation": 0
+        }
+      },
+      "elements": [
+        {
+          "id": "product",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.095,
+          "w": 0,
+          "h": 0,
+          "text": "ztty",
+          "fontSize": 0.035,
+          "ink": "accent"
+        },
+        {
+          "id": "headline",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.18,
+          "w": 0,
+          "h": 0,
+          "text": "A cell keeps its place.",
+          "fontSize": 0.052
+        },
+        {
+          "id": "evidence",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.94,
+          "w": 0,
+          "h": 0,
+          "text": "ILLUSTRATIVE STUDY / NO PERFORMANCE CLAIM",
+          "fontSize": 0.025,
+          "ink": "accent"
+        },
+        {
+          "id": "large-cell",
+          "shape": "rect",
+          "x": 0.14,
+          "y": 0.3,
+          "w": 0.24,
+          "h": 0.43
+        },
+        {
+          "id": "glyph-a",
+          "shape": "polyline",
+          "x": 0.18,
+          "y": 0.65,
+          "w": 0,
+          "h": 0,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              0.08,
+              -0.28
+            ],
+            [
+              0.16,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "glyph-bar",
+          "shape": "line",
+          "x": 0.21,
+          "y": 0.55,
+          "w": 0.1,
+          "h": 0
+        },
+        {
+          "id": "cell-baseline",
+          "shape": "line",
+          "x": 0.14,
+          "y": 0.68,
+          "w": 0.24,
+          "h": 0,
+          "ink": "accent"
+        },
+        {
+          "id": "cell-to-grid",
+          "shape": "line",
+          "x": 0.4,
+          "y": 0.52,
+          "w": 0.11,
+          "h": 0,
+          "ink": "accent"
+        },
+        {
+          "id": "selected-cell",
+          "shape": "rect",
+          "x": 0.654,
+          "y": 0.44,
+          "w": 0.047,
+          "h": 0.105,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0,
+              "opacity": 0
+            },
+            {
+              "at": 0.23
+            },
+            {
+              "at": 0.32,
+              "opacity": 1
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "cell-note",
+          "shape": "text",
+          "x": 0.15,
+          "y": 0.81,
+          "w": 0,
+          "h": 0,
+          "text": "character cell",
+          "fontSize": 0.034
+        },
+        {
+          "id": "grid-note",
+          "shape": "text",
+          "x": 0.56,
+          "y": 0.81,
+          "w": 0,
+          "h": 0,
+          "text": "stable grid",
+          "fontSize": 0.034
+        },
+        {
+          "id": "cell-0-0",
+          "shape": "rect",
+          "x": 0.55,
+          "y": 0.32,
+          "w": 0.047,
+          "h": 0.105,
+          "ink": "accent"
+        },
+        {
+          "id": "cell-0-1",
+          "shape": "rect",
+          "x": 0.6020000000000001,
+          "y": 0.32,
+          "w": 0.047,
+          "h": 0.105,
+          "ink": "accent"
+        },
+        {
+          "id": "cell-0-2",
+          "shape": "rect",
+          "x": 0.654,
+          "y": 0.32,
+          "w": 0.047,
+          "h": 0.105,
+          "ink": "accent"
+        },
+        {
+          "id": "cell-0-3",
+          "shape": "rect",
+          "x": 0.7060000000000001,
+          "y": 0.32,
+          "w": 0.047,
+          "h": 0.105,
+          "ink": "accent"
+        },
+        {
+          "id": "cell-0-4",
+          "shape": "rect",
+          "x": 0.758,
+          "y": 0.32,
+          "w": 0.047,
+          "h": 0.105,
+          "ink": "accent"
+        },
+        {
+          "id": "cell-1-0",
+          "shape": "rect",
+          "x": 0.55,
+          "y": 0.44,
+          "w": 0.047,
+          "h": 0.105,
+          "ink": "accent"
+        },
+        {
+          "id": "cell-1-1",
+          "shape": "rect",
+          "x": 0.6020000000000001,
+          "y": 0.44,
+          "w": 0.047,
+          "h": 0.105,
+          "ink": "accent"
+        },
+        {
+          "id": "cell-1-2",
+          "shape": "rect",
+          "x": 0.654,
+          "y": 0.44,
+          "w": 0.047,
+          "h": 0.105,
+          "ink": "accent"
+        },
+        {
+          "id": "cell-1-3",
+          "shape": "rect",
+          "x": 0.7060000000000001,
+          "y": 0.44,
+          "w": 0.047,
+          "h": 0.105,
+          "ink": "accent"
+        },
+        {
+          "id": "cell-1-4",
+          "shape": "rect",
+          "x": 0.758,
+          "y": 0.44,
+          "w": 0.047,
+          "h": 0.105,
+          "ink": "accent"
+        },
+        {
+          "id": "cell-2-0",
+          "shape": "rect",
+          "x": 0.55,
+          "y": 0.56,
+          "w": 0.047,
+          "h": 0.105,
+          "ink": "accent"
+        },
+        {
+          "id": "cell-2-1",
+          "shape": "rect",
+          "x": 0.6020000000000001,
+          "y": 0.56,
+          "w": 0.047,
+          "h": 0.105,
+          "ink": "accent"
+        },
+        {
+          "id": "cell-2-2",
+          "shape": "rect",
+          "x": 0.654,
+          "y": 0.56,
+          "w": 0.047,
+          "h": 0.105,
+          "ink": "accent"
+        },
+        {
+          "id": "cell-2-3",
+          "shape": "rect",
+          "x": 0.7060000000000001,
+          "y": 0.56,
+          "w": 0.047,
+          "h": 0.105,
+          "ink": "accent"
+        },
+        {
+          "id": "cell-2-4",
+          "shape": "rect",
+          "x": 0.758,
+          "y": 0.56,
+          "w": 0.047,
+          "h": 0.105,
+          "ink": "accent"
+        }
+      ]
+    },
+    {
+      "id": "output",
+      "start": 7,
+      "end": 10,
+      "beat": "action",
+      "purpose": "Let output arrive in rows rather than transform the terminal into floating feature cards.",
+      "camera": {
+        "from": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1,
+          "rotation": 0
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1,
+          "rotation": 0
+        }
+      },
+      "elements": [
+        {
+          "id": "product",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.095,
+          "w": 0,
+          "h": 0,
+          "text": "ztty",
+          "fontSize": 0.035,
+          "ink": "accent"
+        },
+        {
+          "id": "headline",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.18,
+          "w": 0,
+          "h": 0,
+          "text": "Output arrives in rows.",
+          "fontSize": 0.052
+        },
+        {
+          "id": "evidence",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.94,
+          "w": 0,
+          "h": 0,
+          "text": "ILLUSTRATIVE STUDY / NO PERFORMANCE CLAIM",
+          "fontSize": 0.025,
+          "ink": "accent"
+        },
+        {
+          "id": "left-guide",
+          "shape": "line",
+          "x": 0.105,
+          "y": 0.29,
+          "w": 0,
+          "h": 0.47,
+          "ink": "accent"
+        },
+        {
+          "id": "bottom-guide",
+          "shape": "line",
+          "x": 0.105,
+          "y": 0.76,
+          "w": 0.71,
+          "h": 0,
+          "ink": "accent"
+        },
+        {
+          "id": "output-cursor",
+          "shape": "rect",
+          "x": 0.14,
+          "y": 0.74,
+          "w": 0.012,
+          "h": 0.045,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0,
+              "y": 0.31
+            },
+            {
+              "at": 0.2,
+              "y": 0.42
+            },
+            {
+              "at": 0.43,
+              "y": 0.53
+            },
+            {
+              "at": 0.65,
+              "y": 0.64
+            },
+            {
+              "at": 1,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "id": "row-0-a",
+          "shape": "rect",
+          "x": 0.14,
+          "y": 0.32,
+          "w": 0.31,
+          "h": 0.026,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0,
+              "opacity": 0
+            },
+            {
+              "at": 0.06,
+              "opacity": 0
+            },
+            {
+              "at": 0.12,
+              "opacity": 1
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "row-0-b",
+          "shape": "rect",
+          "x": 0.48,
+          "y": 0.32,
+          "w": 0.19,
+          "h": 0.026,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0,
+              "opacity": 0
+            },
+            {
+              "at": 0.1,
+              "opacity": 0
+            },
+            {
+              "at": 0.16,
+              "opacity": 1
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "row-1-a",
+          "shape": "rect",
+          "x": 0.14,
+          "y": 0.43,
+          "w": 0.23,
+          "h": 0.026,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0,
+              "opacity": 0
+            },
+            {
+              "at": 0.19,
+              "opacity": 0
+            },
+            {
+              "at": 0.25,
+              "opacity": 1
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "row-1-b",
+          "shape": "rect",
+          "x": 0.4,
+          "y": 0.43,
+          "w": 0.41000000000000003,
+          "h": 0.026,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0,
+              "opacity": 0
+            },
+            {
+              "at": 0.23,
+              "opacity": 0
+            },
+            {
+              "at": 0.29000000000000004,
+              "opacity": 1
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "row-2-a",
+          "shape": "rect",
+          "x": 0.14,
+          "y": 0.54,
+          "w": 0.36,
+          "h": 0.026,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0,
+              "opacity": 0
+            },
+            {
+              "at": 0.32,
+              "opacity": 0
+            },
+            {
+              "at": 0.38,
+              "opacity": 1
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "row-2-b",
+          "shape": "rect",
+          "x": 0.53,
+          "y": 0.54,
+          "w": 0.04999999999999999,
+          "h": 0.026,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0,
+              "opacity": 0
+            },
+            {
+              "at": 0.36,
+              "opacity": 0
+            },
+            {
+              "at": 0.42,
+              "opacity": 1
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "row-3-a",
+          "shape": "rect",
+          "x": 0.14,
+          "y": 0.65,
+          "w": 0.28,
+          "h": 0.026,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0,
+              "opacity": 0
+            },
+            {
+              "at": 0.45,
+              "opacity": 0
+            },
+            {
+              "at": 0.51,
+              "opacity": 1
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "row-3-b",
+          "shape": "rect",
+          "x": 0.45000000000000007,
+          "y": 0.65,
+          "w": 0.29999999999999993,
+          "h": 0.026,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0,
+              "opacity": 0
+            },
+            {
+              "at": 0.49,
+              "opacity": 0
+            },
+            {
+              "at": 0.55,
+              "opacity": 1
+            },
+            {
+              "at": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "read",
+      "start": 10,
+      "end": 15.5,
+      "beat": "proof",
+      "purpose": "Pause on a spatial reading surface, move the row stack together, and keep a reading position distinguishable.",
+      "camera": {
+        "from": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1,
+          "rotation": 0
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1,
+          "rotation": 0
+        }
+      },
+      "elements": [
+        {
+          "id": "product",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.095,
+          "w": 0,
+          "h": 0,
+          "text": "ztty",
+          "fontSize": 0.035,
+          "ink": "accent"
+        },
+        {
+          "id": "headline",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.18,
+          "w": 0,
+          "h": 0,
+          "text": "Scroll, then stop and read.",
+          "fontSize": 0.052
+        },
+        {
+          "id": "evidence",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.94,
+          "w": 0,
+          "h": 0,
+          "text": "ILLUSTRATIVE STUDY / NO PERFORMANCE CLAIM",
+          "fontSize": 0.025,
+          "ink": "accent"
+        },
+        {
+          "id": "viewport",
+          "shape": "rect",
+          "x": 0.12,
+          "y": 0.25,
+          "w": 0.74,
+          "h": 0.53
+        },
+        {
+          "id": "reading-marker",
+          "shape": "line",
+          "x": 0.1,
+          "y": 0.51,
+          "w": 0.035,
+          "h": 0
+        },
+        {
+          "id": "scroll-track",
+          "shape": "line",
+          "x": 0.89,
+          "y": 0.27,
+          "w": 0,
+          "h": 0.49,
+          "ink": "accent"
+        },
+        {
+          "id": "scroll-thumb",
+          "shape": "rect",
+          "x": 0.882,
+          "y": 0.31,
+          "w": 0.016,
+          "h": 0.13,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0
+            },
+            {
+              "at": 0.24
+            },
+            {
+              "at": 0.5,
+              "y": 0.4
+            },
+            {
+              "at": 0.66
+            },
+            {
+              "at": 0.86,
+              "y": 0.51
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "reading-note",
+          "shape": "text",
+          "x": 0.15,
+          "y": 0.86,
+          "w": 0,
+          "h": 0,
+          "text": "one reading position",
+          "fontSize": 0.032
+        },
+        {
+          "id": "scroll-row-0",
+          "shape": "rect",
+          "x": 0.15,
+          "y": 0.34,
+          "w": 0.64,
+          "h": 0.023,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0
+            },
+            {
+              "at": 0.24
+            },
+            {
+              "at": 0.5,
+              "y": 0.31
+            },
+            {
+              "at": 0.66
+            },
+            {
+              "at": 0.86,
+              "y": 0.265
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "scroll-row-1",
+          "shape": "rect",
+          "x": 0.15,
+          "y": 0.405,
+          "w": 0.43,
+          "h": 0.023,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0
+            },
+            {
+              "at": 0.24
+            },
+            {
+              "at": 0.5,
+              "y": 0.375
+            },
+            {
+              "at": 0.66
+            },
+            {
+              "at": 0.86,
+              "y": 0.33
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "scroll-row-2",
+          "shape": "rect",
+          "x": 0.15,
+          "y": 0.47000000000000003,
+          "w": 0.7,
+          "h": 0.023,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0
+            },
+            {
+              "at": 0.24
+            },
+            {
+              "at": 0.5,
+              "y": 0.44
+            },
+            {
+              "at": 0.66
+            },
+            {
+              "at": 0.86,
+              "y": 0.395
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "scroll-row-3",
+          "shape": "rect",
+          "x": 0.15,
+          "y": 0.535,
+          "w": 0.56,
+          "h": 0.023,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0
+            },
+            {
+              "at": 0.24
+            },
+            {
+              "at": 0.5,
+              "y": 0.505
+            },
+            {
+              "at": 0.66
+            },
+            {
+              "at": 0.86,
+              "y": 0.46
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "scroll-row-4",
+          "shape": "rect",
+          "x": 0.15,
+          "y": 0.6000000000000001,
+          "w": 0.47,
+          "h": 0.023,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0
+            },
+            {
+              "at": 0.24
+            },
+            {
+              "at": 0.5,
+              "y": 0.57
+            },
+            {
+              "at": 0.66
+            },
+            {
+              "at": 0.86,
+              "y": 0.525
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "scroll-row-5",
+          "shape": "rect",
+          "x": 0.15,
+          "y": 0.665,
+          "w": 0.68,
+          "h": 0.023,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0
+            },
+            {
+              "at": 0.24
+            },
+            {
+              "at": 0.5,
+              "y": 0.635
+            },
+            {
+              "at": 0.66
+            },
+            {
+              "at": 0.86,
+              "y": 0.59
+            },
+            {
+              "at": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "continue",
+      "start": 15.5,
+      "end": 18,
+      "beat": "resolution",
+      "purpose": "Return to a ready input position after reading, ending on the product interaction.",
+      "camera": {
+        "from": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1,
+          "rotation": 0
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1,
+          "rotation": 0
+        }
+      },
+      "elements": [
+        {
+          "id": "product",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.095,
+          "w": 0,
+          "h": 0,
+          "text": "ztty",
+          "fontSize": 0.035,
+          "ink": "accent"
+        },
+        {
+          "id": "headline",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.18,
+          "w": 0,
+          "h": 0,
+          "text": "Ready for the next input.",
+          "fontSize": 0.052
+        },
+        {
+          "id": "evidence",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.94,
+          "w": 0,
+          "h": 0,
+          "text": "ILLUSTRATIVE STUDY / NO PERFORMANCE CLAIM",
+          "fontSize": 0.025,
+          "ink": "accent"
+        },
+        {
+          "id": "last-output",
+          "shape": "line",
+          "x": 0.14,
+          "y": 0.35,
+          "w": 0.58,
+          "h": 0,
+          "ink": "accent"
+        },
+        {
+          "id": "last-output-small",
+          "shape": "line",
+          "x": 0.14,
+          "y": 0.41,
+          "w": 0.38,
+          "h": 0,
+          "ink": "accent"
+        },
+        {
+          "id": "ready-prompt",
+          "shape": "polyline",
+          "x": 0.14,
+          "y": 0.58,
+          "w": 0,
+          "h": 0,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              0.025,
+              0.035
+            ],
+            [
+              0,
+              0.07
+            ]
+          ]
+        },
+        {
+          "id": "ready-cursor",
+          "shape": "rect",
+          "x": 0.2,
+          "y": 0.575,
+          "w": 0.012,
+          "h": 0.09,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0,
+              "opacity": 1
+            },
+            {
+              "at": 0.3
+            },
+            {
+              "at": 0.45,
+              "opacity": 0.3
+            },
+            {
+              "at": 0.6,
+              "opacity": 1
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "ready-note",
+          "shape": "text",
+          "x": 0.14,
+          "y": 0.8,
+          "w": 0,
+          "h": 0,
+          "text": "input / output / reading",
+          "fontSize": 0.034
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "candidateDigest": null,
+  "rendererDigest": null,
+  "reviewer": null,
+  "reviewedAt": null,
+  "products": {
+    "ssmcp": {
+      "accurate": null,
+      "readable": null,
+      "productSpecific": null,
+      "notes": null
+    },
+    "ztty": {
+      "accurate": null,
+      "readable": null,
+      "productSpecific": null,
+      "notes": null
+    },
+    "lmm-api": {
+      "accurate": null,
+      "readable": null,
+      "productSpecific": null,
+      "notes": null
+    }
+  },
+  "pairs": [
+    {
+      "products": ["ssmcp", "ztty"],
+      "scores": {
+        "narrative": null,
+        "composition": null,
+        "visualLanguage": null,
+        "camera": null,
+        "rhythm": null
+      },
+      "evidence": {
+        "narrative": {"left": [], "right": [], "reason": null},
+        "composition": {"left": [], "right": [], "reason": null},
+        "visualLanguage": {"left": [], "right": [], "reason": null},
+        "camera": {"left": [], "right": [], "reason": null},
+        "rhythm": {"left": [], "right": [], "reason": null}
+      }
+    },
+    {
+      "products": ["ssmcp", "lmm-api"],
+      "scores": {
+        "narrative": null,
+        "composition": null,
+        "visualLanguage": null,
+        "camera": null,
+        "rhythm": null
+      },
+      "evidence": {
+        "narrative": {"left": [], "right": [], "reason": null},
+        "composition": {"left": [], "right": [], "reason": null},
+        "visualLanguage": {"left": [], "right": [], "reason": null},
+        "camera": {"left": [], "right": [], "reason": null},
+        "rhythm": {"left": [], "right": [], "reason": null}
+      }
+    },
+    {
+      "products": ["ztty", "lmm-api"],
+      "scores": {
+        "narrative": null,
+        "composition": null,
+        "visualLanguage": null,
+        "camera": null,
+        "rhythm": null
+      },
+      "evidence": {
+        "narrative": {"left": [], "right": [], "reason": null},
+        "composition": {"left": [], "right": [], "reason": null},
+        "visualLanguage": {"left": [], "right": [], "reason": null},
+        "camera": {"left": [], "right": [], "reason": null},
+        "rhythm": {"left": [], "right": [], "reason": null}
+      }
+    }
+  ]
+}

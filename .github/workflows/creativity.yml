@@ -1,0 +1,39 @@
+name: Creative diversity detector
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  creativity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: sudo apt-get update && sudo apt-get install -y fonts-dejavu-core
+      - name: Reject cosmetic changes and reused shot structures
+        run: npm run test:creativity
+      - name: Compare the three fixed detector studies
+        if: always()
+        run: npm run check:creativity
+      - name: Retain pair scores and visual review evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: creative-diversity-evidence
+          path: |
+            dist/creativity/report.json
+            dist/creativity/report.html
+            dist/creativity/contact-sheet.svg
+            dist/creativity/neutral-contact-sheet.svg
+          if-no-files-found: warn
+          retention-days: 14

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "product": "lmm-api",
+  "productName": "LMM API",
+  "audience": "Developers evaluating the product for the first time.",
+  "communicationGoal": "Explain how one model request relates to route choice, its response and a usage trail.",
+  "facts": [
+    "The Core architecture owns identity, ledger and model routing.",
+    "Extensions use authorized RPC calls to Core services.",
+    "Route availability and usage fields in this study are illustrations, not live measurements or deployment promises."
+  ],
+  "sources": [
+    "https://github.com/TokenNotIncluded/lmm-api-source/blob/main/README.md"
+  ],
+  "evidenceStatus": "illustrative",
+  "evidenceBoundary": "Authored explanatory geometry. No captured session, benchmark, live account, real transaction or production availability is asserted.",
+  "deliverable": {
+    "durationSeconds": 18,
+    "aspectRatio": "16:9",
+    "format": "deterministic renderable study"
+  },
+  "creativeConstraints": [
+    "Research the mechanism before selecting a visual concept.",
+    "Design the narrative, spatial arrangement, motion and pacing for this product.",
+    "Do not reuse another product study by replacing names, colors, typefaces or copy.",
+    "Use the same monochrome palette and typeface for this regression comparison."
+  ],
+  "evaluation": "Pairwise narrative, composition, visual language, camera and rhythm; human review also checks product fit and legibility."
+}

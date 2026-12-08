@@ -126,6 +126,45 @@ npm run render -- --scene /absolute/product-scene.mjs --duration 30 --output dis
 
 新场景可以调用选中的子技能模块，也能使用其他渲染器。指定自定义场景时必须提供 `--duration`，避免沿用示例片的时长。项目文案与成片放在技能包之外。需要发布时再调用 `$github-video-embed`，它可以直接处理已有视频。
 
+## 创意多样性回归
+
+SSMCP、ztty、LMM API 各有独立、可渲染的回归场景，三者统一使用**相同黑白灰配色与同一种字体**。新增检测对比叙事标注、实际构图、图形结构、镜头变换和相对节奏，与原有 `check:motion` 的几何及确定性测试并行。
+
+![同一配色下的三种产品机制](docs/creativity/contact-sheet.svg)
+
+| 产品 | 决定场景设计的机制 |
+| --- | --- |
+| SSMCP | 私有资源边界 → 显式授权 → 允许的路径 → 可检查的结果 |
+| ztty | 输入 → 字符单元 → 输出行 → 滚动阅读 → 下一次输入 |
+| LMM API | 请求 → 路由选择 → 不可用分支 → 选定路径 → 结果与用量回执 |
+
+这些场景用于检测器回归，均为示意，不是实机录像或性能测试，也不能当作后续宣传片的固定分镜。[三份产品输入](tests/creativity/briefs)只规定产品事实与沟通目标，不预设上述镜头方案。
+
+```bash
+npm run test:creativity
+npm run check:creativity
+
+# 检查重新创作的三份候选，再提交对应的完整视觉评审。
+node tools/check-creativity.mjs --candidates /absolute/candidates --output dist/creativity
+node tools/check-creativity.mjs --candidates /absolute/candidates --review /absolute/review.json
+```
+
+打开 `dist/creativity/report.html`，可以同步播放、拖动时间轴并切换去色去字形的中性视图。`report.json` 保存三组两两比较，SVG 接触表用于检查构图。[独立 CI](.github/workflows/creativity.yml)会保存这些评审材料。
+
+**基准场景的结构距离**，0 表示相同，数值越大表示差异越大：
+
+| 产品对 | 叙事¹ | 构图 | 视觉语言 | 镜头 | 节奏 | 结构检查 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| SSMCP / ztty | 0.600 | 0.445 | 0.386 | 0.013 | 0.574 | 通过 |
+| SSMCP / LMM API | 0.667 | 0.458 | 0.347 | 0.020 | 0.505 | 通过 |
+| ztty / LMM API | 0.500 | 0.518 | 0.367 | 0.014 | 0.482 | 通过 |
+
+¹ 叙事距离比较声明的镜头功能，不计入自动通过票数。每个产品对必须在**四个实测维度中至少三项**达到实质差异门槛，并包含构图或图形结构。三份场景有意保留较稳定的镜头，所以镜头距离很低。即使重排顺序，只要相似镜头覆盖双方至少 65% 的时长，也会失败。反例覆盖换色、换字体、改文案或名称、整体变速、轻微抖动、只换片头，以及装饰噪声叠加叙事标签改名。
+
+[视觉评分标准与测量规则](docs/creative-diversity.md)另设五维 0–4 分：每对总分至少 15/20，叙事至少 3 分，另外至少两维达到 3 分，每项必须写双方时间戳及理由。产品准确性、可读性和产品针对性各自验收。[评审表](tests/creativity/review-template.json)初始未评分；缺少评审会明确保留 **pending**，不会自动算作创意验收通过。已完成的评分绑定候选源码、渲染器、检测规则和技能内容，修改后需要重新评审。
+
+固定场景负责检测器回归。修改主技能的创意行为时，需要从相同产品输入重新创作三份候选，重新运行检测并完成视觉评审。机器距离用于发现结构复用，完整评审负责判断差异是否让产品表达更清楚。
+
 ## 渲染项目宣传片
 
 需要 Node.js 20 或更新版本、可以从 `PATH` 调用的 FFmpeg，以及 DejaVu Sans 或自行提供的 TTF/OTF 字体。渲染器只使用一个固定版本的 Node 依赖：`@napi-rs/canvas`。

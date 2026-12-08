@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "product": "ztty",
+  "productName": "ztty",
+  "audience": "Developers evaluating the product for the first time.",
+  "communicationGoal": "Explain the terminal interaction: input occupies character cells, output forms rows, and a user scrolls to read.",
+  "facts": [
+    "A Linux terminal presents text in character cells and supports terminal interaction.",
+    "Input, output, cursor position and scrolling are meaningful visual subjects.",
+    "No comparative speed, memory or latency measurement is supplied."
+  ],
+  "sources": [
+    "https://github.com/LIghtJUNction/ztty/blob/main/README.md"
+  ],
+  "evidenceStatus": "illustrative",
+  "evidenceBoundary": "Authored explanatory geometry. No captured session, benchmark, live account, real transaction or production availability is asserted.",
+  "deliverable": {
+    "durationSeconds": 18,
+    "aspectRatio": "16:9",
+    "format": "deterministic renderable study"
+  },
+  "creativeConstraints": [
+    "Research the mechanism before selecting a visual concept.",
+    "Design the narrative, spatial arrangement, motion and pacing for this product.",
+    "Do not reuse another product study by replacing names, colors, typefaces or copy.",
+    "Use the same monochrome palette and typeface for this regression comparison."
+  ],
+  "evaluation": "Pairwise narrative, composition, visual language, camera and rhythm; human review also checks product fit and legibility."
+}

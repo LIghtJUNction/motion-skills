@@ -1,0 +1,1200 @@
+{
+  "schemaVersion": 1,
+  "product": "lmm-api",
+  "title": "LMM API · A request and its usage trail",
+  "duration": 18,
+  "palette": {
+    "background": "#111111",
+    "foreground": "#ededed",
+    "accent": "#9a9a9a"
+  },
+  "fontFamily": "DejaVu Sans",
+  "shots": [
+    {
+      "id": "request",
+      "start": 0,
+      "end": 2.7,
+      "beat": "mechanism",
+      "purpose": "Introduce a single request with identity and carry it into a routing decision.",
+      "camera": {
+        "from": {
+          "x": 0.5,
+          "y": 0.47,
+          "zoom": 1,
+          "rotation": 0
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1,
+          "rotation": 0
+        }
+      },
+      "elements": [
+        {
+          "id": "product",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.095,
+          "w": 0,
+          "h": 0,
+          "text": "LMM API",
+          "fontSize": 0.035,
+          "ink": "accent"
+        },
+        {
+          "id": "headline",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.18,
+          "w": 0,
+          "h": 0,
+          "text": "One request enters the system.",
+          "fontSize": 0.052
+        },
+        {
+          "id": "evidence",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.94,
+          "w": 0,
+          "h": 0,
+          "text": "ILLUSTRATIVE STUDY / NO PERFORMANCE CLAIM",
+          "fontSize": 0.025,
+          "ink": "accent"
+        },
+        {
+          "id": "request-envelope",
+          "shape": "rect",
+          "x": 0.405,
+          "y": 0.3,
+          "w": 0.19,
+          "h": 0.21
+        },
+        {
+          "id": "request-field-1",
+          "shape": "line",
+          "x": 0.435,
+          "y": 0.36,
+          "w": 0.11,
+          "h": 0
+        },
+        {
+          "id": "request-field-2",
+          "shape": "line",
+          "x": 0.435,
+          "y": 0.41,
+          "w": 0.075,
+          "h": 0,
+          "ink": "accent"
+        },
+        {
+          "id": "ingress",
+          "shape": "line",
+          "x": 0.5,
+          "y": 0.54,
+          "w": 0,
+          "h": 0.25
+        },
+        {
+          "id": "request-token",
+          "shape": "rect",
+          "x": 0.484,
+          "y": 0.53,
+          "w": 0.032,
+          "h": 0.057,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0
+            },
+            {
+              "at": 0.7,
+              "y": 0.71
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "request-id",
+          "shape": "text",
+          "x": 0.38,
+          "y": 0.84,
+          "w": 0,
+          "h": 0,
+          "text": "request identity",
+          "fontSize": 0.032
+        }
+      ]
+    },
+    {
+      "id": "choices",
+      "start": 2.7,
+      "end": 5.3,
+      "beat": "question",
+      "purpose": "Expose alternative routes as branches of the same request rather than as interchangeable product feature cards.",
+      "camera": {
+        "from": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 0.94,
+          "rotation": 0
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1,
+          "rotation": 0
+        }
+      },
+      "elements": [
+        {
+          "id": "product",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.095,
+          "w": 0,
+          "h": 0,
+          "text": "LMM API",
+          "fontSize": 0.035,
+          "ink": "accent"
+        },
+        {
+          "id": "headline",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.18,
+          "w": 0,
+          "h": 0,
+          "text": "Which route is available?",
+          "fontSize": 0.052
+        },
+        {
+          "id": "evidence",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.94,
+          "w": 0,
+          "h": 0,
+          "text": "ILLUSTRATIVE STUDY / NO PERFORMANCE CLAIM",
+          "fontSize": 0.025,
+          "ink": "accent"
+        },
+        {
+          "id": "decision",
+          "shape": "polyline",
+          "x": 0.5,
+          "y": 0.26,
+          "w": 0,
+          "h": 0,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              0.055,
+              0.07
+            ],
+            [
+              0,
+              0.14
+            ],
+            [
+              -0.055,
+              0.07
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "request-token",
+          "shape": "rect",
+          "x": 0.484,
+          "y": 0.3,
+          "w": 0.032,
+          "h": 0.057,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0
+            },
+            {
+              "at": 0.7,
+              "y": 0.4
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "fork",
+          "shape": "polyline",
+          "x": 0.5,
+          "y": 0.32,
+          "w": 0,
+          "h": 0,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.11
+            ],
+            [
+              -0.25,
+              0.24
+            ],
+            [
+              -0.25,
+              0.35
+            ]
+          ]
+        },
+        {
+          "id": "fork-right",
+          "shape": "polyline",
+          "x": 0.5,
+          "y": 0.43,
+          "w": 0,
+          "h": 0,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              0.25,
+              0.13
+            ],
+            [
+              0.25,
+              0.24
+            ]
+          ]
+        },
+        {
+          "id": "fork-middle",
+          "shape": "line",
+          "x": 0.5,
+          "y": 0.43,
+          "w": 0,
+          "h": 0.24
+        },
+        {
+          "id": "route-a",
+          "shape": "rect",
+          "x": 0.19,
+          "y": 0.68,
+          "w": 0.12,
+          "h": 0.12
+        },
+        {
+          "id": "route-b",
+          "shape": "rect",
+          "x": 0.44,
+          "y": 0.68,
+          "w": 0.12,
+          "h": 0.12
+        },
+        {
+          "id": "route-c",
+          "shape": "rect",
+          "x": 0.69,
+          "y": 0.68,
+          "w": 0.12,
+          "h": 0.12
+        },
+        {
+          "id": "route-label",
+          "shape": "text",
+          "x": 0.34,
+          "y": 0.87,
+          "w": 0,
+          "h": 0,
+          "text": "illustrative route choices",
+          "fontSize": 0.03
+        }
+      ]
+    },
+    {
+      "id": "unavailable",
+      "start": 5.3,
+      "end": 8.8,
+      "beat": "obstacle",
+      "purpose": "Mark one unavailable route without inventing an outage benchmark or suggesting every configured route succeeded.",
+      "camera": {
+        "from": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1,
+          "rotation": 0
+        },
+        "to": {
+          "x": 0.53,
+          "y": 0.53,
+          "zoom": 1.04,
+          "rotation": 0
+        }
+      },
+      "elements": [
+        {
+          "id": "product",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.095,
+          "w": 0,
+          "h": 0,
+          "text": "LMM API",
+          "fontSize": 0.035,
+          "ink": "accent"
+        },
+        {
+          "id": "headline",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.18,
+          "w": 0,
+          "h": 0,
+          "text": "Availability shapes the choice.",
+          "fontSize": 0.052
+        },
+        {
+          "id": "evidence",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.94,
+          "w": 0,
+          "h": 0,
+          "text": "ILLUSTRATIVE STUDY / NO PERFORMANCE CLAIM",
+          "fontSize": 0.025,
+          "ink": "accent"
+        },
+        {
+          "id": "fork",
+          "shape": "polyline",
+          "x": 0.5,
+          "y": 0.32,
+          "w": 0,
+          "h": 0,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.11
+            ],
+            [
+              -0.25,
+              0.24
+            ],
+            [
+              -0.25,
+              0.35
+            ]
+          ]
+        },
+        {
+          "id": "fork-right",
+          "shape": "polyline",
+          "x": 0.5,
+          "y": 0.43,
+          "w": 0,
+          "h": 0,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              0.25,
+              0.13
+            ],
+            [
+              0.25,
+              0.24
+            ]
+          ]
+        },
+        {
+          "id": "fork-middle",
+          "shape": "line",
+          "x": 0.5,
+          "y": 0.43,
+          "w": 0,
+          "h": 0.24
+        },
+        {
+          "id": "route-a",
+          "shape": "rect",
+          "x": 0.19,
+          "y": 0.68,
+          "w": 0.12,
+          "h": 0.12
+        },
+        {
+          "id": "route-b",
+          "shape": "rect",
+          "x": 0.44,
+          "y": 0.68,
+          "w": 0.12,
+          "h": 0.12
+        },
+        {
+          "id": "route-c",
+          "shape": "rect",
+          "x": 0.69,
+          "y": 0.68,
+          "w": 0.12,
+          "h": 0.12
+        },
+        {
+          "id": "route-label",
+          "shape": "text",
+          "x": 0.34,
+          "y": 0.87,
+          "w": 0,
+          "h": 0,
+          "text": "illustrative route choices",
+          "fontSize": 0.03
+        },
+        {
+          "id": "unavailable-a",
+          "shape": "line",
+          "x": 0.708,
+          "y": 0.704,
+          "w": 0.084,
+          "h": 0.07
+        },
+        {
+          "id": "unavailable-b",
+          "shape": "line",
+          "x": 0.792,
+          "y": 0.704,
+          "w": -0.084,
+          "h": 0.07
+        },
+        {
+          "id": "request-token",
+          "shape": "rect",
+          "x": 0.484,
+          "y": 0.4,
+          "w": 0.032,
+          "h": 0.057,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0
+            },
+            {
+              "at": 0.25,
+              "x": 0.66,
+              "y": 0.49
+            },
+            {
+              "at": 0.38
+            },
+            {
+              "at": 0.65,
+              "x": 0.484,
+              "y": 0.4
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "unavailable-note",
+          "shape": "text",
+          "x": 0.69,
+          "y": 0.62,
+          "w": 0,
+          "h": 0,
+          "text": "unavailable",
+          "fontSize": 0.03,
+          "ink": "accent"
+        }
+      ]
+    },
+    {
+      "id": "selected",
+      "start": 8.8,
+      "end": 11,
+      "beat": "action",
+      "purpose": "Follow a selected route to a response, presenting a routing illustration rather than measured failover behavior.",
+      "camera": {
+        "from": {
+          "x": 0.47,
+          "y": 0.5,
+          "zoom": 1,
+          "rotation": 0
+        },
+        "to": {
+          "x": 0.53,
+          "y": 0.52,
+          "zoom": 1.03,
+          "rotation": 0
+        }
+      },
+      "elements": [
+        {
+          "id": "product",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.095,
+          "w": 0,
+          "h": 0,
+          "text": "LMM API",
+          "fontSize": 0.035,
+          "ink": "accent"
+        },
+        {
+          "id": "headline",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.18,
+          "w": 0,
+          "h": 0,
+          "text": "Follow the selected path.",
+          "fontSize": 0.052
+        },
+        {
+          "id": "evidence",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.94,
+          "w": 0,
+          "h": 0,
+          "text": "ILLUSTRATIVE STUDY / NO PERFORMANCE CLAIM",
+          "fontSize": 0.025,
+          "ink": "accent"
+        },
+        {
+          "id": "selected-path",
+          "shape": "polyline",
+          "x": 0.22,
+          "y": 0.34,
+          "w": 0,
+          "h": 0,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              0.27,
+              0
+            ],
+            [
+              0.27,
+              0.27
+            ],
+            [
+              0.49,
+              0.27
+            ]
+          ]
+        },
+        {
+          "id": "request-token",
+          "shape": "rect",
+          "x": 0.204,
+          "y": 0.31,
+          "w": 0.032,
+          "h": 0.057,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0
+            },
+            {
+              "at": 0.26,
+              "x": 0.474
+            },
+            {
+              "at": 0.56,
+              "y": 0.58
+            },
+            {
+              "at": 0.8,
+              "x": 0.694
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "selected-route",
+          "shape": "polyline",
+          "x": 0.49,
+          "y": 0.34,
+          "w": 0,
+          "h": 0,
+          "points": [
+            [
+              0,
+              -0.075
+            ],
+            [
+              0.06,
+              0
+            ],
+            [
+              0,
+              0.075
+            ],
+            [
+              -0.06,
+              0
+            ],
+            [
+              0,
+              -0.075
+            ]
+          ]
+        },
+        {
+          "id": "response",
+          "shape": "rect",
+          "x": 0.73,
+          "y": 0.53,
+          "w": 0.11,
+          "h": 0.17
+        },
+        {
+          "id": "response-label",
+          "shape": "text",
+          "x": 0.72,
+          "y": 0.79,
+          "w": 0,
+          "h": 0,
+          "text": "result",
+          "fontSize": 0.035
+        },
+        {
+          "id": "selected-label",
+          "shape": "text",
+          "x": 0.38,
+          "y": 0.27,
+          "w": 0,
+          "h": 0,
+          "text": "selected route",
+          "fontSize": 0.035
+        }
+      ]
+    },
+    {
+      "id": "receipt",
+      "start": 11,
+      "end": 15.8,
+      "beat": "proof",
+      "purpose": "Hold result and accounting trail side by side; fields are illustrative with no prices, token totals or latency claims.",
+      "camera": {
+        "from": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 0.97,
+          "rotation": 0
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1,
+          "rotation": 0
+        }
+      },
+      "elements": [
+        {
+          "id": "product",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.095,
+          "w": 0,
+          "h": 0,
+          "text": "LMM API",
+          "fontSize": 0.035,
+          "ink": "accent"
+        },
+        {
+          "id": "headline",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.18,
+          "w": 0,
+          "h": 0,
+          "text": "A result has a usage trail.",
+          "fontSize": 0.052
+        },
+        {
+          "id": "evidence",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.94,
+          "w": 0,
+          "h": 0,
+          "text": "ILLUSTRATIVE STUDY / NO PERFORMANCE CLAIM",
+          "fontSize": 0.025,
+          "ink": "accent"
+        },
+        {
+          "id": "result-surface",
+          "shape": "polyline",
+          "x": 0.13,
+          "y": 0.37,
+          "w": 0,
+          "h": 0,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              0.3,
+              0
+            ],
+            [
+              0.3,
+              0.34
+            ],
+            [
+              0.02,
+              0.34
+            ],
+            [
+              0,
+              0.3
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "result-line-1",
+          "shape": "rect",
+          "x": 0.17,
+          "y": 0.43,
+          "w": 0.21,
+          "h": 0.022,
+          "fill": true
+        },
+        {
+          "id": "result-line-2",
+          "shape": "rect",
+          "x": 0.17,
+          "y": 0.51,
+          "w": 0.17,
+          "h": 0.022,
+          "fill": true
+        },
+        {
+          "id": "result-line-3",
+          "shape": "rect",
+          "x": 0.17,
+          "y": 0.59,
+          "w": 0.2,
+          "h": 0.022,
+          "fill": true
+        },
+        {
+          "id": "receipt-surface",
+          "shape": "polyline",
+          "x": 0.59,
+          "y": 0.3,
+          "w": 0,
+          "h": 0,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              0.25,
+              0
+            ],
+            [
+              0.25,
+              0.47
+            ],
+            [
+              0.218,
+              0.44
+            ],
+            [
+              0.187,
+              0.47
+            ],
+            [
+              0.156,
+              0.44
+            ],
+            [
+              0.125,
+              0.47
+            ],
+            [
+              0.094,
+              0.44
+            ],
+            [
+              0.063,
+              0.47
+            ],
+            [
+              0.031,
+              0.44
+            ],
+            [
+              0,
+              0.47
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "receipt-rule",
+          "shape": "line",
+          "x": 0.62,
+          "y": 0.39,
+          "w": 0.19,
+          "h": 0
+        },
+        {
+          "id": "receipt-title",
+          "shape": "text",
+          "x": 0.62,
+          "y": 0.36,
+          "w": 0,
+          "h": 0,
+          "text": "USAGE",
+          "fontSize": 0.034
+        },
+        {
+          "id": "receipt-identity",
+          "shape": "text",
+          "x": 0.62,
+          "y": 0.46,
+          "w": 0,
+          "h": 0,
+          "text": "request",
+          "fontSize": 0.031
+        },
+        {
+          "id": "receipt-identity-value",
+          "shape": "line",
+          "x": 0.736,
+          "y": 0.45,
+          "w": 0.065,
+          "h": 0
+        },
+        {
+          "id": "receipt-route",
+          "shape": "text",
+          "x": 0.62,
+          "y": 0.55,
+          "w": 0,
+          "h": 0,
+          "text": "route",
+          "fontSize": 0.031
+        },
+        {
+          "id": "receipt-route-value",
+          "shape": "line",
+          "x": 0.736,
+          "y": 0.54,
+          "w": 0.065,
+          "h": 0
+        },
+        {
+          "id": "receipt-units",
+          "shape": "text",
+          "x": 0.62,
+          "y": 0.64,
+          "w": 0,
+          "h": 0,
+          "text": "units",
+          "fontSize": 0.031
+        },
+        {
+          "id": "receipt-units-value",
+          "shape": "line",
+          "x": 0.736,
+          "y": 0.63,
+          "w": 0.065,
+          "h": 0
+        },
+        {
+          "id": "result-to-receipt",
+          "shape": "line",
+          "x": 0.46,
+          "y": 0.53,
+          "w": 0.09,
+          "h": 0,
+          "ink": "accent",
+          "keyframes": [
+            {
+              "at": 0,
+              "opacity": 0
+            },
+            {
+              "at": 0.15,
+              "opacity": 0
+            },
+            {
+              "at": 0.21,
+              "opacity": 1
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "result-note",
+          "shape": "text",
+          "x": 0.23,
+          "y": 0.83,
+          "w": 0,
+          "h": 0,
+          "text": "result",
+          "fontSize": 0.035
+        },
+        {
+          "id": "receipt-note",
+          "shape": "text",
+          "x": 0.61,
+          "y": 0.83,
+          "w": 0,
+          "h": 0,
+          "text": "illustrative fields",
+          "fontSize": 0.03
+        }
+      ]
+    },
+    {
+      "id": "joined",
+      "start": 15.8,
+      "end": 18,
+      "beat": "resolution",
+      "purpose": "Join the response and its usage record at the originating request identity.",
+      "camera": {
+        "from": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1,
+          "rotation": 0
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.53,
+          "zoom": 0.94,
+          "rotation": 0
+        }
+      },
+      "elements": [
+        {
+          "id": "product",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.095,
+          "w": 0,
+          "h": 0,
+          "text": "LMM API",
+          "fontSize": 0.035,
+          "ink": "accent"
+        },
+        {
+          "id": "headline",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.18,
+          "w": 0,
+          "h": 0,
+          "text": "Keep the result and its trail.",
+          "fontSize": 0.052
+        },
+        {
+          "id": "evidence",
+          "shape": "text",
+          "x": 0.09,
+          "y": 0.94,
+          "w": 0,
+          "h": 0,
+          "text": "ILLUSTRATIVE STUDY / NO PERFORMANCE CLAIM",
+          "fontSize": 0.025,
+          "ink": "accent"
+        },
+        {
+          "id": "joined-result",
+          "shape": "rect",
+          "x": 0.2,
+          "y": 0.31,
+          "w": 0.12,
+          "h": 0.15
+        },
+        {
+          "id": "joined-receipt",
+          "shape": "polyline",
+          "x": 0.68,
+          "y": 0.31,
+          "w": 0,
+          "h": 0,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              0.12,
+              0
+            ],
+            [
+              0.12,
+              0.15
+            ],
+            [
+              0.09,
+              0.13
+            ],
+            [
+              0.06,
+              0.15
+            ],
+            [
+              0.03,
+              0.13
+            ],
+            [
+              0,
+              0.15
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "result-return",
+          "shape": "polyline",
+          "x": 0.26,
+          "y": 0.49,
+          "w": 0,
+          "h": 0,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.1
+            ],
+            [
+              0.24,
+              0.12
+            ],
+            [
+              0.24,
+              0.21
+            ]
+          ]
+        },
+        {
+          "id": "receipt-return",
+          "shape": "polyline",
+          "x": 0.74,
+          "y": 0.49,
+          "w": 0,
+          "h": 0,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.1
+            ],
+            [
+              -0.24,
+              0.12
+            ]
+          ]
+        },
+        {
+          "id": "request-identity",
+          "shape": "rect",
+          "x": 0.455,
+          "y": 0.71,
+          "w": 0.09,
+          "h": 0.1,
+          "fill": true,
+          "keyframes": [
+            {
+              "at": 0,
+              "opacity": 0
+            },
+            {
+              "at": 0.45,
+              "opacity": 0
+            },
+            {
+              "at": 0.51,
+              "opacity": 1
+            },
+            {
+              "at": 1
+            }
+          ]
+        },
+        {
+          "id": "joined-result-label",
+          "shape": "text",
+          "x": 0.2,
+          "y": 0.26,
+          "w": 0,
+          "h": 0,
+          "text": "result",
+          "fontSize": 0.034
+        },
+        {
+          "id": "joined-receipt-label",
+          "shape": "text",
+          "x": 0.68,
+          "y": 0.26,
+          "w": 0,
+          "h": 0,
+          "text": "usage",
+          "fontSize": 0.034
+        },
+        {
+          "id": "joined-label",
+          "shape": "text",
+          "x": 0.36,
+          "y": 0.87,
+          "w": 0,
+          "h": 0,
+          "text": "one request identity",
+          "fontSize": 0.033
+        }
+      ]
+    }
+  ]
+}

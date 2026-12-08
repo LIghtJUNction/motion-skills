@@ -123,6 +123,45 @@ npm run render -- --scene /absolute/product-scene.mjs --duration 30 --output dis
 
 The scene can use selected child modules or another renderer entirely. A custom scene requires `--duration` so it cannot silently inherit the demonstration's timing. Keep project-specific copy and output outside the reusable packages. Publish only when requested; `$github-video-embed` handles an existing film without rerendering it.
 
+## Creative diversity regression
+
+SSMCP, ztty and LMM API have independent, renderable regression studies. All three use the **same monochrome palette and font**. The detector compares their story annotations, rendered composition, shape structure, camera transforms and relative rhythm, alongside the existing `check:motion` geometry and determinism checks.
+
+![Three product mechanisms in the same palette](docs/creativity/contact-sheet.svg)
+
+| Product | Mechanism that determines the scenes |
+| --- | --- |
+| SSMCP | Private resource boundary → explicit authorization → permitted route → inspectable result |
+| ztty | Input → character cell → output rows → scrolling and reading → next input |
+| LMM API | Request → route choice → unavailable branch → selected route → result and usage trail |
+
+These are illustrative detector fixtures, not recordings, performance measurements or storyboards to reuse in commissions. The [three briefs](tests/creativity/briefs) specify product facts and communication goals without prescribing those scenes.
+
+```bash
+npm run test:creativity
+npm run check:creativity
+
+# Evaluate a fresh set and apply its completed visual review.
+node tools/check-creativity.mjs --candidates /absolute/candidates --output dist/creativity
+node tools/check-creativity.mjs --candidates /absolute/candidates --review /absolute/review.json
+```
+
+Open `dist/creativity/report.html` for synchronized playback, timeline scrubbing and a neutral-geometry view. `report.json` records all three pair comparisons; vector contact sheets support composition review. The [dedicated CI job](.github/workflows/creativity.yml) retains this evidence as an artifact.
+
+**Baseline structural distances** (0 = same; larger = more different):
+
+| Pair | Narrative¹ | Composition | Visual language | Camera | Rhythm | Structure |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| SSMCP / ztty | 0.600 | 0.445 | 0.386 | 0.013 | 0.574 | Pass |
+| SSMCP / LMM API | 0.667 | 0.458 | 0.347 | 0.020 | 0.505 | Pass |
+| ztty / LMM API | 0.500 | 0.518 | 0.367 | 0.014 | 0.482 | Pass |
+
+¹ Narrative distance compares declared editorial beats and supplies no automatic passing vote. Every pair must differ materially in **three of the four measured dimensions**, including composition or shape structure. The studies deliberately share a mostly fixed camera. Shot reuse covering at least 65% of both timelines fails even after reordering. Palette, font, copy, product names, uniform speed changes, slight jitter and a new opening do not rescue a reused film; regression controls exercise those cases and combined decorative-noise/relabeling attempts.
+
+The [visual rubric and measurement policy](docs/creative-diversity.md) define a separate 0–4 score for each dimension. Each pair needs at least 15/20, narrative at least 3, and two other dimensions at least 3, with timestamps and reasons. Accuracy, readability and product fit are independent gates. The [review form](tests/creativity/review-template.json) starts unscored; missing review stays **pending**. A completed review is bound to the evaluated sources, renderer, policy and skills so a later edit invalidates it.
+
+The fixed suite tests the detector. For a change to the director's creative behavior, generate new candidates from the three briefs, run the same comparison and complete a fresh visual review. Structural distances are engineering indicators; the full review evaluates whether the differences communicate the products.
+
 ## Render the project film
 
 Requirements: Node.js 20 or newer, FFmpeg on `PATH`, and DejaVu Sans or a supplied TTF/OTF font. The renderer uses one pinned Node package, `@napi-rs/canvas`.
