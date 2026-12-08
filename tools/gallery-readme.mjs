@@ -15,6 +15,7 @@ const localize=(href,lang)=> {
   if(lang==='zh' && (href==='docs/math-film.md' || href.startsWith('docs/math-film.md#'))) return href.replace('docs/math-film.md','docs/math-film.zh-CN.md');
   if(lang==='zh' && (href==='docs/language-film.md' || href.startsWith('docs/language-film.md#'))) return href.replace('docs/language-film.md','docs/language-film.zh-CN.md');
   if(lang==='zh' && (href==='docs/motion-studies.md' || href.startsWith('docs/motion-studies.md#'))) return href.replace('docs/motion-studies.md','docs/motion-studies.zh-CN.md');
+  if(lang==='zh' && (href==='docs/three-film.md' || href?.startsWith('docs/three-film.md#'))) return href.replace('docs/three-film.md','docs/three-film.zh-CN.md');
   return href;
 };
 async function filmAsset(h, release) {
@@ -76,7 +77,7 @@ for(const [name,lang] of [['README.md','en'],['README.zh-CN.md','zh']]) {
     return '<a href="'+escape(href)+'">\n  <img src="'+escape(assets.get(panel.id+'.gif').browser_download_url)+'" alt="'+escape(panel.alt)+'" width="100%" />\n</a>';
   });
   blocks.unshift(...films.map(({film,asset})=>'<a href="'+escape(localize(film.href,lang))+'">\n  <img src="'+escape(asset.browser_download_url)+'" alt="'+escape(film.alt)+'" width="100%" />\n</a>'));
-  const body='<!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->\n\n<!-- github-gif-gallery:start -->\n'+blocks.join('\n\n')+'\n<!-- github-gif-gallery:end -->\n';
+  const body='```bash\nnpx skills add LIghtJUNction/motion-skills --skill motion-skills --global\n```\n\n<!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->\n\n<!-- github-gif-gallery:start -->\n'+blocks.join('\n\n')+'\n<!-- github-gif-gallery:end -->\n';
   await writeFile(join(root,name),body);
   console.log('Generated '+name+': '+blocks.length+' full-width GIF links.');
 }

@@ -105,12 +105,18 @@
     }
   ],
   "hero": {
-    "release": "golden-ratio-2026-12-08",
-    "asset": "between-ratios-preview.gif",
-    "href": "docs/golden-ratio.md",
-    "alt": "Between Ratios — a golden division becomes recursive space, paper, thread, relief, refraction and geometric lettering through 57 original shots. This silent 12-second preview links to the complete 48-second film with original sound. 比例之间：点击观看完整有声影片。"
+    "release": "three-film-2026-12-08",
+    "asset": "motion-skills-three-preview.gif",
+    "href": "docs/three-film.md",
+    "alt": "A Curve Becomes a World — a curve gains width, opens into layers and becomes a luminous fiber volume. A silent 10-second preview links to the complete 48-second Three.js film with original sound. 曲线成境：点击观看完整 3D 影片，含原创配乐。"
   },
   "featured": [
+    {
+      "release": "golden-ratio-2026-12-08",
+      "asset": "between-ratios-preview.gif",
+      "href": "docs/golden-ratio.md",
+      "alt": "Between Ratios — a golden division becomes recursive space, paper, thread, relief, refraction and geometric lettering through 57 original shots. This silent 12-second preview links to the complete 48-second film with original sound. 比例之间：点击观看完整有声影片。"
+    },
     {
       "release": "showreel-2026-12-08-v3",
       "asset": "motion-skills-film.gif",

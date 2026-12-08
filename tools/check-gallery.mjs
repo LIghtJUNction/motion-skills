@@ -17,6 +17,7 @@ const localize=(href,file)=> {
   if(file==='README.zh-CN.md' && (href==='docs/math-film.md' || href?.startsWith('docs/math-film.md#'))) return href.replace('docs/math-film.md','docs/math-film.zh-CN.md');
   if(file==='README.zh-CN.md' && (href==='docs/language-film.md' || href?.startsWith('docs/language-film.md#'))) return href.replace('docs/language-film.md','docs/language-film.zh-CN.md');
   if(file==='README.zh-CN.md' && (href==='docs/motion-studies.md' || href?.startsWith('docs/motion-studies.md#'))) return href.replace('docs/motion-studies.md','docs/motion-studies.zh-CN.md');
+  if(file==='README.zh-CN.md' && (href==='docs/three-film.md' || href?.startsWith('docs/three-film.md#'))) return href.replace('docs/three-film.md','docs/three-film.zh-CN.md');
   return href;
 };
 let hero=null;
@@ -82,7 +83,9 @@ if(args.includes('--readme')) {
       check(anchor[1]===target,file+': navigation target differs for panel '+entries[i]?.id);
       check(anchor[0].includes('src="'+entries[i]?.source+'"'),file+': navigation wraps the wrong panel.');
     });
-    const visible=html.replace(/<!--[\s\S]*?-->/g,'').replace(/<[^>]+>/g,'').trim();
+    const installation='```bash\nnpx skills add LIghtJUNction/motion-skills --skill motion-skills --global\n```\n\n';
+    check(html.startsWith(installation),file+': the director install command must lead the gallery.');
+    const visible=html.replace(installation,'').replace(/<!--[\s\S]*?-->/g,'').replace(/<[^>]+>/g,'').trim();
     check(!visible,file+': visible copy belongs in the GIF or its linked guide.');
   }
 }
