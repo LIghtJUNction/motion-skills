@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "ffa1305f5c16e8d052e50b92027a281cd1556f438d9fe40549d6a44a156cbf6f",
+  "catalogDigest": "eff38604938ad3c95fc09c2e75b5fd35e6e51c73343f9fc2c0382ef57415824c",
   "techniques": [
     {
       "id": "adaptive-video-art",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "entry": "techniques/adaptive-video-art/REFERENCE.md",
       "files": [
         {
@@ -21,9 +21,9 @@
         },
         {
           "path": "references/art-review.md",
-          "sha256": "1ff565b0eac73dac94ef4a176ab693e2cddda98097240342fde7cd703c0476c3",
+          "sha256": "ae7c96fa409be419ae70a07911d263da199f5f685ed3890fd3c60459a5116b3f",
           "source": "references/art-review.md",
-          "sourceSha256": "1ff565b0eac73dac94ef4a176ab693e2cddda98097240342fde7cd703c0476c3"
+          "sourceSha256": "ae7c96fa409be419ae70a07911d263da199f5f685ed3890fd3c60459a5116b3f"
         },
         {
           "path": "references/footage-analysis.md",

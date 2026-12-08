@@ -6,6 +6,10 @@ Judge the rendered work against its source-specific intention. Technical success
 
 Compare the original, the candidate and a simpler candidate at aligned moments. Preserve the same crop when evaluating an operator; evaluate a changed crop separately when reframing is the proposed improvement. Use a split view for internal review when helpful, then deliver the composition the work actually needs.
 
+When the user requests a before/after passage in the finished film, make it part of the edit. Derive both sides from one explicit source-time map, including retiming and any selected frames. Identify a detail crop as a detail, and retain the unprocessed source pixels apart from the declared crop, scale and encoding. Do not pair a weak unrelated moment with a strong processed moment. Record temporal smoothing or delayed samples when they change the relationship to the nominal source time.
+
+Inspect source-derived geometry at its most revealing angle as well as its silhouette. Remove extraction residue that reads as grid fragments; keep deliberate separated structures attached to the same subject transform. A sampled colour or brightness field can drive an authored depth mapping, but does not establish measured depth. Finish the artwork and its comparison before using `video-gif-preview` to prepare a compact excerpt for a requested destination.
+
 | Review question | Useful evidence | Rework action |
 | --- | --- | --- |
 | Does the work have a clear focal relationship? | The dominant shape or gesture survives representative frames | Change the region, representation, crop or density |

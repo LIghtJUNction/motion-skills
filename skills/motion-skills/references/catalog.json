@@ -35,7 +35,7 @@
     {
       "id": "adaptive-video-art",
       "name": "Adaptive Video Art",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "skills/adaptive-video-art",
       "description": "Inspect ordinary footage, design and implement a footage-specific artistic transformation, and curate the encoded result with explicit temporal and review decisions.",
       "tags": [
