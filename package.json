@@ -17,7 +17,7 @@
     "catalog:sync": "node tools/sync-catalog.mjs && node tools/sync-master-resources.mjs",
     "check:skills": "python3 -B -m unittest discover -s skills/github-video-embed/scripts -p 'test_*.py'",
     "check:routing": "node --test tools/routing.test.mjs",
-    "check:techniques": "node --test tools/techniques.test.mjs tools/promo-film.test.mjs",
+    "check:techniques": "node --test tools/techniques.test.mjs tools/promo-film.test.mjs skills/halftone-focus-stage/scripts/halftone-stage.test.mjs skills/selection-reel-handoff/scripts/selection-reel.test.mjs skills/context-detail-handoff/scripts/handoff.test.mjs",
     "check:render": "node --test tools/render.test.mjs",
     "check:queue": "python3 -B -m unittest discover -s tools -p 'test_reference_*.py'",
     "test:creativity": "node --test tools/creativity.test.mjs",

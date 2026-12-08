@@ -63,11 +63,12 @@ try{
  expect(baseLooks.length===135&&hybridLooks.length===9,'The registry must contain 135 family constructions and 9 authored combinations.');
  expect(lookShots.length===144&&new Set(lookShots.map(s=>s.look)).size===144&&equalSet(lookShots.map(s=>s.look),LOOKS.map(l=>l.id)),'Every authored look must be consumed exactly once in the film.');
  expect(plan.shots.length===145&&ending.style==='ending'&&!ending.look,'One closing shot must follow the 144 visual constructions.');
- const familyIds=[...new Set(baseLooks.map(l=>l.family))],visualIds=catalog.skills.filter(s=>s.kind==='visual').map(s=>s.id),globals=['fable-promo','palette-led-montage','soft-type-reveals'];
- expect(familyIds.length===27&&visualIds.length===30&&equalSet([...familyIds,...globals],visualIds),'The 27 construction families and 3 global roles must cover all 30 current visual skills.');
+ const familyIds=[...new Set(baseLooks.map(l=>l.family))],visualIds=coverage.visual_skills,currentVisualIds=catalog.skills.filter(s=>s.kind==='visual').map(s=>s.id),globals=['fable-promo','palette-led-montage','soft-type-reveals'];
+ expect(Array.isArray(visualIds)&&visualIds.every(id=>currentVisualIds.includes(id)),'Every visual skill recorded for the released film must remain available in the current catalog.');
+ expect(familyIds.length===27&&visualIds.length===30&&equalSet([...familyIds,...globals],visualIds),'The 27 construction families and 3 global roles must cover all 30 visual skills recorded for this released film.');
  for(const family of familyIds){const group=baseLooks.filter(l=>l.family===family);expect(group.length===5&&new Set(group.map(l=>l.variant)).size===5,`Family ${family} needs five distinct variants.`);}
  for(const look of LOOKS){expect(typeof look.construction==='string'&&look.construction.trim().length>=24,`Look ${look.id} lacks an explicit construction description.`);expect(Array.isArray(look.skills)&&look.skills.length>0&&look.skills.every(id=>visualIds.includes(id)),`Look ${look.id} declares invalid visual skills.`);}
- expect(equalSet(plan.creative.selected_skills,visualIds)&&equalSet(coverage.visual_skills,visualIds),'Plan and coverage must record the complete visual catalog.');
+ expect(equalSet(plan.creative.selected_skills,visualIds)&&equalSet(coverage.visual_skills,visualIds),'Plan and coverage must record the same complete visual catalog for this released film.');
  expect(coverage.look_count===144&&equalSet(coverage.families.map(f=>f.id),familyIds)&&equalSet(Object.keys(coverage.global_roles),globals),'Coverage must describe all construction families and global roles.');
  expect(equalSet(coverage.families.flatMap(f=>f.looks.map(l=>l.id)),baseLooks.map(l=>l.id))&&equalSet(coverage.combinations.map(l=>l.id),hybridLooks.map(l=>l.id)),'Coverage must account for every exact authored look ID.');
  expect(JSON.stringify(sourcePlan)===JSON.stringify(plan),'The scene must load the same production plan inspected by this checker.');

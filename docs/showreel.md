@@ -10,7 +10,7 @@
 
 **One abstract loop, 144 visual constructions.** The same shape becomes folded paper, sculpted clay, woven yarn, transmitted light, moving ink, painted marks, miniature worlds, mechanical parts, sampled points and spatial fields. Its center, opening and contour remain the common reference as the construction changes.
 
-The film covers **all 30 visual skills** in the current collection: 27 construction families supply five looks each, nine further looks combine techniques, and Fable editing, palette direction and the final type reveal govern the film as a whole. These are 144 authored interpretations of the collection, rather than 144 new skill packages. The [coverage record](../studio/showreel/coverage.json) maps every construction to its techniques.
+The film covers **the 30 visual skills available when it was produced**: 27 construction families supply five looks each, nine further looks combine techniques, and Fable editing, palette direction and the final type reveal govern the film as a whole. These are 144 authored interpretations of the collection, rather than 144 new skill packages. The [coverage record](../studio/showreel/coverage.json) maps every construction to its techniques.
 
 The edit gets faster in six stages: **1.2 → 0.9 → 0.6 → 0.4 → 0.2 → 0.1 seconds per look**, with 24 looks in each stage. Hard match cuts carry the same abstract form through the changes. The picture contains no titles or explanatory labels; the repository address appears once, during the final hold.
 

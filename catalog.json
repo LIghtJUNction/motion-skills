@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.4.4",
+      "version": "0.4.5",
       "path": "skills/motion-skills",
       "description": "Install one manual director with offline technique resources, named style routing, shared geometry/material/camera ownership and production timing; inspect encoded output and prepare new methods for human review.",
       "tags": [
@@ -931,6 +931,99 @@
         "连续场",
         "field sculpture",
         "abstract field"
+      ]
+    },
+    {
+      "id": "halftone-focus-stage",
+      "name": "Halftone Focus Stage",
+      "version": "0.1.0",
+      "path": "skills/halftone-focus-stage",
+      "description": "Author a stable screen-space halftone backdrop and hand attention to a crisp foreground by filtering and reducing background detail. Use when an illustrated surface, contour map or other authored backdrop needs to remain visually continuous while a title, glyph or explanatory line becomes readable. Choose composition and focus timing for the subject; keep geometric sampling, world travel and real data interpretation with their respective skills.",
+      "tags": [
+        "halftone",
+        "screen-space",
+        "focus",
+        "compositing"
+      ],
+      "preview": "skills/halftone-focus-stage/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "background-focus"
+        ],
+        "requires_any": [
+          [
+            "backdrop-model"
+          ]
+        ],
+        "role": "support"
+      },
+      "style_aliases": [
+        "半调焦点舞台",
+        "半调背景",
+        "halftone focus"
+      ]
+    },
+    {
+      "id": "selection-reel-handoff",
+      "name": "Selection Reel Handoff",
+      "version": "0.1.0",
+      "path": "skills/selection-reel-handoff",
+      "description": "Show an ordered set of meaningful candidates passing through a fixed selection aperture, then carry the chosen object into its next action with the same identity and pose. Use for category selection, symbolic operations or material choices when the choice explains what follows. Derive candidates, layout, timing and destination from the product; omit decorative roulette, cosmetic reskins and unsupported claims of real selection.",
+      "tags": [
+        "selection",
+        "identity",
+        "aperture",
+        "handoff"
+      ],
+      "preview": "skills/selection-reel-handoff/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "selection-handoff"
+        ],
+        "requires_any": [
+          [
+            "selection-model"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "选择轮盘",
+        "选项接力",
+        "selection reel"
+      ]
+    },
+    {
+      "id": "context-detail-handoff",
+      "name": "Context Detail Handoff",
+      "version": "0.1.0",
+      "path": "skills/context-detail-handoff",
+      "description": "Promote one meaningful fragment from its exact location in a larger composition into a readable detail stage, then return it or hand it onward without changing its identity or data. Use for interface explanations, code inspection, diagram details and evidence-led editorial sequences. Derive the selected fragment, explanation, framing and timing from the subject; reject generic floating metric cards and copied extraction sequences.",
+      "tags": [
+        "context",
+        "detail",
+        "identity",
+        "continuity"
+      ],
+      "preview": "skills/context-detail-handoff/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "context-detail"
+        ],
+        "requires_any": [
+          [
+            "registered-fragment"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "上下文细节接力",
+        "局部提取讲解",
+        "context detail"
       ]
     },
     {

@@ -45,6 +45,9 @@ The authoring child decides what reference material and validations the new tech
 | `layer-reveal` | `layered-content` | Expose a meaningful hidden layer with shared coverage and subject coordinates |
 | `feature-annotation` | `tracked-footage` or `subject-model` | Attach callouts to verified features with explicit identity and occlusion handling |
 | `contrast-boundary` | `contrast-model` | Maintain subject identity through complementary field regions; verify shared-edge sampling |
+| `background-focus` | `backdrop-model` | Keep a screen-space lattice stable while backdrop contrast and filtering yield attention to untouched foreground content |
+| `selection-handoff` | `selection-model` | Resolve ordered candidates in one fixed aperture and preserve the selected identity through a single ownership handoff |
+| `context-detail` | `registered-fragment` | Preserve one fragment, its data and aspect ratio while moving it from known source bounds to an explanation area |
 | `typography` | Final copy in the brief | Support a message without becoming the film's universal main effect |
 
 See [style directions](style-directions.md) for material, graphic, spatial and performance goals and their required production inputs. A plan or illustrative model may be created during production; declare it available only after inspection. A product brief alone does not supply a fold plan, character rig or scientific model.

@@ -22,6 +22,9 @@ Choose a mechanism that helps the viewer understand this product. A style contro
 | Pixel World Cinema / 像素世界 (`pixel-world-cinema`) | `pixel-world` | `sprite-set` or `pixel-scene-model` or `custom-geometry` | Use a declared grid, readable silhouettes, stepped poses and layered depth. |
 | Scientific Macro Cinema / 科学微距 (`scientific-macro-cinema`) | `macro-mechanism` | `subject-model` or `scientific-model` or `custom-geometry` | Inspect small structures with stable focus, honest scale and explicit evidence. |
 | Abstract Field Sculpture / 抽象场雕塑 (`abstract-field-sculpture`) | `continuous-form` | `scalar-field` or `vector-field` or `custom-geometry` | Make a continuous surface or contour the subject of a meaningful transformation; declare material and background models when imagery carries the form. |
+| Halftone Focus Stage / 半调焦点舞台 (`halftone-focus-stage`) | `background-focus` | `backdrop-model` | Keep a screen-space lattice stable while backdrop contrast and filtering yield attention to untouched foreground content. |
+| Selection Reel Handoff / 选择轮盘 (`selection-reel-handoff`) | `selection-handoff` | `selection-model` | Resolve ordered candidates in one fixed aperture and preserve the selected identity through a single ownership handoff. |
+| Context Detail Handoff / 上下文细节接力 (`context-detail-handoff`) | `context-detail` | `registered-fragment` | Preserve one fragment, its data and aspect ratio while moving it from known source bounds to an explanation area. |
 
 A production input may be authored from the brief. A planned fold plan, pose design or model becomes `available` only after it exists and its topology, meaning and relevant constraints have been inspected. An illustrative model remains illustrative even when its geometry is correct. Scientific measurements and physical claims require their own evidence.
 
@@ -60,5 +63,8 @@ This example routes paper folding and an actual interaction. The asset names are
 | Field sculpture and field overlay | Sculpture makes an authored continuous form the subject; an overlay encodes a known quantity with units and calibration. |
 | Terrain flight and atlas camera | Flight reveals a persistent environment through travel; atlas navigation explains known semantic locations. |
 | Painterly surface and montage | Surface marks stay attached through a scene; montage connects separate meaningful media views through editing. |
+| Halftone stage and point cloud | Halftone samples an authored image field on a fixed screen lattice; point clouds keep geometry samples in world space. Draw foreground reading content after the halftone pass. |
+| Selection reel and semantic text replacement | A reel resolves a finite set of named candidates and transfers the selected object into the next action; text replacement changes wording within a continuing phrase. |
+| Context detail and spatial panels | Context detail preserves one fragment's origin, identity and content during extraction; spatial panels explain relationships among multiple planes. |
 
 Use [composition](composition.md) for clocks, ownership and state handoff. Load only selected package instructions using [single-entry installation](installation.md).

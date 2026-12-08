@@ -1,0 +1,4 @@
+interface:
+  display_name: "Selection Reel Handoff"
+  short_description: "Carry one selected identity into its next action"
+  default_prompt: "Use $selection-reel-handoff to show a meaningful choice and carry the chosen object into an original product-specific explanation."

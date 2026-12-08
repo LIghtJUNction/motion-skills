@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">{{TITLE}}</title>
+  <desc id="desc">{{CAPTION}}</desc>
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="2.1" fill="#647786"/></pattern>
+    <clipPath id="left"><rect x="64" y="190" width="544" height="360" rx="16"/></clipPath>
+    <clipPath id="right"><rect x="672" y="190" width="544" height="360" rx="16"/></clipPath>
+  </defs>
+  <rect width="1280" height="720" fill="#f5f3ee"/>
+  <g font-family="sans-serif" fill="#273a49"><text x="64" y="104" font-size="36">{{TITLE}}</text><text x="64" y="640" font-size="18" fill="#6a7b87">{{CAPTION}}</text></g>
+  <g clip-path="url(#left)">
+    <rect x="64" y="190" width="544" height="360" fill="#d4dfe3"/>
+    <path d="M40 420 Q190 280 330 400 T630 350 V570 H40Z" fill="#91a8b8"/>
+    <path d="M40 500 Q240 340 390 490 T650 430 V570 H40Z" fill="#5a7b95"/>
+    <rect x="64" y="190" width="544" height="360" fill="url(#dots)" opacity=".55"/>
+  </g>
+  <g clip-path="url(#right)">
+    <rect x="672" y="190" width="544" height="360" fill="#e9edeb"/>
+    <path d="M640 430 Q810 330 960 410 T1240 380 V570 H640Z" fill="#d5dee1"/>
+    <path d="M640 500 Q840 400 990 490 T1240 460 V570 H640Z" fill="#ccd6db"/>
+    <rect x="672" y="190" width="544" height="360" fill="url(#dots)" opacity=".06"/>
+  </g>
+  <g fill="#fdfcf8" stroke="#35546b" stroke-width="2"><circle cx="336" cy="350" r="72"/><circle cx="944" cy="350" r="72"/></g>
+  <g fill="none" stroke="#35546b" stroke-width="2"><path d="M306 350h60m-30-30v60"/><path d="M914 350h60m-30-30v60"/></g>
+  <g font-family="sans-serif" font-size="18" fill="#273a49" text-anchor="middle"><text x="336" y="466">{{ITEM}}</text><text x="944" y="466">{{ITEM}}</text></g>
+  <path d="M624 350h32m-8-8 8 8-8 8" fill="none" stroke="#7d8b94" stroke-width="1.5"/>
+</svg>

@@ -65,6 +65,9 @@ The [machine-readable catalog](../catalog.json) is the complete, current index. 
 | How an operation produces an output history | [Causal Scan Trace](../skills/causal-scan-trace/SKILL.md) |
 | An annotation that stays attached to a moving feature | [Subject Registered Overlays](../skills/subject-registered-overlays/SKILL.md) |
 | Outcomes compared on an honest shared scale | [Synchronized Comparison](../skills/synchronized-comparison/SKILL.md) |
+| An authored halftone backdrop gives attention to a crisp foreground | [Halftone Focus Stage](../skills/halftone-focus-stage/SKILL.md) |
+| An ordered choice resolves and the selected object continues into the next action | [Selection Reel Handoff](../skills/selection-reel-handoff/SKILL.md) |
+| A registered fragment moves from its context into a readable detail view | [Context Detail Handoff](../skills/context-detail-handoff/SKILL.md) |
 | Author a new technique and prepare it for human review | [Create Motion Skill](../skills/create-motion-skill/SKILL.md) |
 | Release-hosted, full-width README animation | [GitHub GIF Gallery](../skills/github-video-embed/SKILL.md) |
 

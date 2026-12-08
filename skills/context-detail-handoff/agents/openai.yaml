@@ -1,0 +1,4 @@
+interface:
+  display_name: "Context Detail Handoff"
+  short_description: "Promote one detail while preserving its origin"
+  default_prompt: "Use $context-detail-handoff to explain a selected object while preserving its identity and return path."

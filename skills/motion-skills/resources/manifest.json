@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "14e07a3d4d4803f569f7eecd45ee30902c7e07d2d5d9d49dfba89d405b00a67c",
+  "catalogDigest": "55e0cd3012011695bef898405f197b98536ac62b1970e7bc63f6e5b48ce2d4a9",
   "techniques": [
     {
       "id": "fable-promo",
@@ -971,6 +971,117 @@
           "sha256": "3398fa0c8c9c26ebb0694ff2d30053a173934ea30acdcd29d76ba61def303955",
           "source": "SKILL.md",
           "sourceSha256": "7413fc7f6f092c43475f6d201294c83d4dd12b0ccc7cc6bd4f065be77fecb2d6"
+        }
+      ]
+    },
+    {
+      "id": "halftone-focus-stage",
+      "version": "0.1.0",
+      "entry": "techniques/halftone-focus-stage/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "ebfaf90a92a9a18509fcdfbc1caa1887b1a870674a7a6f6f0845e069742f060a",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "ebfaf90a92a9a18509fcdfbc1caa1887b1a870674a7a6f6f0845e069742f060a"
+        },
+        {
+          "path": "references/sampling.md",
+          "sha256": "0b5553f54d380777fe6fbcd5f816b601f7c3c75e68a6b8f4aa5ff0648f4acef1",
+          "source": "references/sampling.md",
+          "sourceSha256": "0b5553f54d380777fe6fbcd5f816b601f7c3c75e68a6b8f4aa5ff0648f4acef1"
+        },
+        {
+          "path": "scripts/halftone-stage.mjs",
+          "sha256": "dc79b7e88676a260db513b078b20df32ba8be2fcac640be88cdaa3df1c03ecb2",
+          "source": "scripts/halftone-stage.mjs",
+          "sourceSha256": "dc79b7e88676a260db513b078b20df32ba8be2fcac640be88cdaa3df1c03ecb2"
+        },
+        {
+          "path": "scripts/halftone-stage.test.mjs",
+          "sha256": "9eb349f58ac2635ce6148a7e5a185d2cbc6ef5b0bc95e573a70e3b1b36438bd0",
+          "source": "scripts/halftone-stage.test.mjs",
+          "sourceSha256": "9eb349f58ac2635ce6148a7e5a185d2cbc6ef5b0bc95e573a70e3b1b36438bd0"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "a8133d2e71a0e2f914c41b9f9b72108ea21825a524ff6c0c98adfa36830333d1",
+          "source": "SKILL.md",
+          "sourceSha256": "6bc5fcf52ee88deebbb6c29e64d4d2b11a90b13d262f7b03cbad592579f85211"
+        }
+      ]
+    },
+    {
+      "id": "selection-reel-handoff",
+      "version": "0.1.0",
+      "entry": "techniques/selection-reel-handoff/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "2cb58f0bbbaae24bb31db1348a20e2a455d1f069ea493f68450ca6404774947d",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "2cb58f0bbbaae24bb31db1348a20e2a455d1f069ea493f68450ca6404774947d"
+        },
+        {
+          "path": "references/mechanism.md",
+          "sha256": "f45fee98917ec97c92fbd0d7725bc5a8fe5caa959305d3c79691816514a1e2f4",
+          "source": "references/mechanism.md",
+          "sourceSha256": "f45fee98917ec97c92fbd0d7725bc5a8fe5caa959305d3c79691816514a1e2f4"
+        },
+        {
+          "path": "scripts/selection-reel.mjs",
+          "sha256": "2737627c29ffe4c11bdbc5957beb2223e4f56f225551b7fda9e40eb707b71406",
+          "source": "scripts/selection-reel.mjs",
+          "sourceSha256": "2737627c29ffe4c11bdbc5957beb2223e4f56f225551b7fda9e40eb707b71406"
+        },
+        {
+          "path": "scripts/selection-reel.test.mjs",
+          "sha256": "414951f8f4a7a51ff6ea994fe4e3e2c829f45694411bd05c2727406f21a95ea4",
+          "source": "scripts/selection-reel.test.mjs",
+          "sourceSha256": "414951f8f4a7a51ff6ea994fe4e3e2c829f45694411bd05c2727406f21a95ea4"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "30172f1acc760db9b01a48bad0eeed81440282bc52b2d09d9353754766a5dc2b",
+          "source": "SKILL.md",
+          "sourceSha256": "72ba404ac8f0e04fc393e25834254dd6cd590a87ca4f6280f86660ca28068cfc"
+        }
+      ]
+    },
+    {
+      "id": "context-detail-handoff",
+      "version": "0.1.0",
+      "entry": "techniques/context-detail-handoff/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "2f03ee3d8a130b9d484add3722209abdd7b55da7869b4d0e3cba36d8d77c08db",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "2f03ee3d8a130b9d484add3722209abdd7b55da7869b4d0e3cba36d8d77c08db"
+        },
+        {
+          "path": "references/continuity.md",
+          "sha256": "95c8711a4280f30972bb648c23b0fc8c091cf6591b46a8ee13742d50b0d6aefb",
+          "source": "references/continuity.md",
+          "sourceSha256": "95c8711a4280f30972bb648c23b0fc8c091cf6591b46a8ee13742d50b0d6aefb"
+        },
+        {
+          "path": "scripts/handoff.mjs",
+          "sha256": "aa54d3be8f1c455501e60e970b3ea3ef73b55949e3115a21675c60d98e061d15",
+          "source": "scripts/handoff.mjs",
+          "sourceSha256": "aa54d3be8f1c455501e60e970b3ea3ef73b55949e3115a21675c60d98e061d15"
+        },
+        {
+          "path": "scripts/handoff.test.mjs",
+          "sha256": "51071ef7847716f4d0ae8b46a6c2b4d5173053be19e2b52109216e7c7ab0f857",
+          "source": "scripts/handoff.test.mjs",
+          "sourceSha256": "51071ef7847716f4d0ae8b46a6c2b4d5173053be19e2b52109216e7c7ab0f857"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "dbb26edb500446d9ecc5761891bb401f752860895f1e5e75fc0e254b53f42af8",
+          "source": "SKILL.md",
+          "sourceSha256": "826c5ca56e7be4a3643a0b5a8e46876d09cd39bac30ea8bcf4138c5a4bcd1b36"
         }
       ]
     },

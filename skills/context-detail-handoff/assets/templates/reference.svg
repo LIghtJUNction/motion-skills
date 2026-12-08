@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Context to detail continuity</title>
+  <desc id="desc">Three stages show the same outlined rectangle at its source, moving to a larger inspection region, and returning to its original location. Aspect ratio and the anchor position stay fixed relative to the object.</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#456b58" stroke-width="1.4"/></marker></defs>
+  <rect width="1200" height="680" fill="#f5f5ee"/>
+  <g font-family="sans-serif" fill="#222b29"><text x="56" y="72" font-size="18" letter-spacing="2">{{CAPTION}}</text><text x="56" y="117" font-size="30">{{TITLE}}</text></g>
+  <g fill="#fff" stroke="#d1d7ce" stroke-width="1.5"><rect x="56" y="198" width="300" height="312" rx="16"/><rect x="450" y="198" width="300" height="312" rx="16"/><rect x="844" y="198" width="300" height="312" rx="16"/></g>
+  <g fill="#e8ece6"><rect x="80" y="226" width="250" height="30" rx="5"/><rect x="80" y="274" width="70" height="185" rx="5"/><rect x="474" y="226" width="250" height="30" rx="5"/><rect x="868" y="226" width="250" height="30" rx="5"/><rect x="868" y="274" width="70" height="185" rx="5"/></g>
+  <g fill="#edf1e5" stroke="#456b58" stroke-width="2"><rect x="172" y="298" width="155" height="108.5" rx="8"/><rect x="482" y="290" width="236" height="165.2" rx="12"/><rect x="960" y="298" width="155" height="108.5" rx="8"/></g>
+  <g stroke="#456b58" fill="none" stroke-width="2"><path d="M190 377L215 350L245 360L277 325L308 341"/><path d="M509 410L547 369L593 384L641 331L689 355"/><path d="M978 377L1003 350L1033 360L1065 325L1096 341"/></g>
+  <g fill="#d27742"><circle cx="277" cy="325" r="5"/><circle cx="641" cy="331" r="7.6"/><circle cx="1065" cy="325" r="5"/></g>
+  <g stroke="#456b58" fill="none" stroke-width="2" marker-end="url(#arrow)"><path d="M370 350C390 329 409 329 434 350"/><path d="M764 350C784 329 803 329 828 350"/></g>
+  <g font-family="sans-serif" fill="#3d4b44" font-size="17"><text x="56" y="550">{{ITEM}}</text><text x="450" y="550">{{ITEM}}</text><text x="844" y="550">{{ITEM}}</text><text x="56" y="623" font-size="14">{{CAPTION}}</text></g>
+</svg>

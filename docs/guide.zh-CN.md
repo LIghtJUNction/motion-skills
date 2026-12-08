@@ -56,6 +56,14 @@ $motion-skills list
 - [参考素材流水线](reference-pipeline.md)：持续提取通用方法。
 - [历史成片下载](https://github.com/LIghtJUNction/motion-skills/releases)：保留以前的完整影片。
 
+## 聚焦、选择与局部讲解
+
+| 想表达的关系 | 制作方法 |
+| --- | --- |
+| 让半调背景适时退后，保留清晰的前景主体 | [Halftone Focus Stage](../skills/halftone-focus-stage/SKILL.md) |
+| 在固定窗口中选择对象，并让选中对象连续进入下一步 | [Selection Reel Handoff](../skills/selection-reel-handoff/SKILL.md) |
+| 把原位置的局部内容连续提取到可读的讲解区域 | [Context Detail Handoff](../skills/context-detail-handoff/SKILL.md) |
+
 GIF 内的字、按钮外观和图形都属于图像。真正的导航由包裹图片的链接实现，每幅图只有一个目的地。GitHub 的 README GIF 没有页面级暂停控制；需要静态阅读时，可直接使用本指南。
 
 代码、技能文字和原创矢量模板使用 [MIT 许可证](../LICENSE)。外部字体和媒体遵循各自的许可证。

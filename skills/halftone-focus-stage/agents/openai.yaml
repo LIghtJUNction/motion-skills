@@ -1,0 +1,4 @@
+interface:
+  display_name: "Halftone Focus Stage"
+  short_description: "Hand focus from a dotted backdrop to a crisp subject"
+  default_prompt: "Use $halftone-focus-stage to author a coherent dotted backdrop that yields attention to the foreground."
