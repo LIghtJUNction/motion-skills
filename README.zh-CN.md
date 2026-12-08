@@ -9,6 +9,10 @@
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/math-film-2026-12-08/one-function-many-forms-preview.gif" alt="One Function, Many Forms — x ↦ x² + 1 becomes mathematical notation, code and logic through 27 glyph constructions. A silent 12-second preview of the complete 60-second film with sound. 同一个函数，27 种字形构造，点击观看完整影片。" width="100%" />
 </a>
 
+<a href="docs/language-film.zh-CN.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/language-film-2026-12-08/beyond-the-period-preview.gif" alt="Beyond the Period — one comma travels through language, typography and logic in 77 segments and 16 constructions. The silent 16-second preview links to the full 52-second film with original sound. 句点之外：点击观看完整影片。" width="100%" />
+</a>
+
 <a href="docs/guide.zh-CN.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/motion-skills.gif" alt="Motion Skills — a collection of creative possibilities. 让每个想法找到自己的运动方式。Open the collection and its accessible text guide." width="100%" />
 </a>

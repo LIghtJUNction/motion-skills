@@ -13,6 +13,7 @@ const localize=(href,lang)=> {
   if(lang==='zh' && href.startsWith('docs/guide.md#install')) return 'docs/guide.zh-CN.md#安装主技能';
   if(lang==='zh' && (href==='docs/showreel.md' || href.startsWith('docs/showreel.md#'))) return href.replace('docs/showreel.md','docs/showreel.zh-CN.md');
   if(lang==='zh' && (href==='docs/math-film.md' || href.startsWith('docs/math-film.md#'))) return href.replace('docs/math-film.md','docs/math-film.zh-CN.md');
+  if(lang==='zh' && (href==='docs/language-film.md' || href.startsWith('docs/language-film.md#'))) return href.replace('docs/language-film.md','docs/language-film.zh-CN.md');
   return href;
 };
 async function filmAsset(h, release) {
