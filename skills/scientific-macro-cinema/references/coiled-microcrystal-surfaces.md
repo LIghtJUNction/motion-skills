@@ -70,7 +70,10 @@ Render a proof containing the narrowest cavity, bright grain highlights and an o
 | Fine detail flickers or disappears after denoising | Inspect consecutive rendered frames, increase necessary samples and enlarge or simplify detail at the delivered size. |
 | The glowing opening looks pasted on | Rebuild cavity depth, source placement and occlusion; inspect without glare. |
 | Nothing important stays sharp | Move the focal target or broaden focal depth until the intended relationship is readable. |
+| Export shifts contrast or hue | Inspect the decoded source range and matrix, perform the required pixel conversion, and verify the final encoded color properties. |
 | New sections repeat the same action in another color | Change the material event, topology, viewing question or consequence. Keep color serving that change. |
+
+Read the actual decoded source range and matrix before encoding; resolve missing color properties from the renderer's output settings rather than assuming them from the file type. Convert pixel values when the delivery space requires it, and preserve correctly converted intermediates during compositing. Changing labels alone leaves those values unchanged; repeating a full-to-limited conversion compresses contrast. Probe the final `pix_fmt`, `color_range`, `color_space`, `color_primaries` and `color_transfer`, and compare a known dark or light region when investigating a mismatch.
 
 Check a short consecutive-frame passage at the densest detail and fastest movement, plus the held result. Review the final compression at normal size. Keep selected-frame review, full playback and actual sound listening as separate records. A neutral [surface diagram](../assets/templates/coiled-microcrystal-surfaces.svg) can explain the construction; rendered evidence is required to judge the photographic result.
 
@@ -79,3 +82,4 @@ Check a short consecutive-frame passage at the densest detail and fastest moveme
 - [Blender: Distribute Points on Faces](https://docs.blender.org/manual/en/5.4/modeling/geometry_nodes/point/distribute_points_on_faces.html) describes transferred attributes, stable point IDs and distribution controls. Check the installed version's interface before wiring nodes.
 - [Blender: camera depth of field](https://docs.blender.org/manual/en/4.4/render/cameras.html) documents focus-object, focus-distance and aperture controls.
 - [Blender: Cycles sampling](https://docs.blender.org/manual/en/5.4/render/cycles/render_settings/sampling.html) documents adaptive sampling and denoising controls. Inspect detail after denoising rather than treating a sample count as an image-quality verdict.
+- [FFmpeg: scale](https://ffmpeg.org/ffmpeg-filters.html#scale-1) documents pixel conversion with explicit input/output matrices and ranges; [setparams](https://ffmpeg.org/ffmpeg-filters.html#setparams) sets frame properties for downstream processing.

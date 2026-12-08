@@ -12,6 +12,11 @@ import subprocess
 from pathlib import Path
 
 HERE=Path(__file__).resolve().parent
+# Blender JPEGs decode as full-range YCbCr with the BT.601 matrix. Convert
+# the pixel values before declaring limited-range BT.709 in the video header.
+JPEG_TO_BT709=('scale=in_range=full:out_range=limited:'
+               'in_color_matrix=bt601:out_color_matrix=bt709,format=yuv420p,'
+               'setparams=range=limited:color_primaries=bt709:color_trc=bt709:colorspace=bt709')
 
 def build_contract(plan, *, blender_version, samples=48, device='OPTIX', scene_path=HERE/'scene.py'):
     """Describe the exact picture inputs; typography and audio do not alter frames."""
@@ -154,8 +159,9 @@ def main():
                     '-framerate',str(plan['video']['fps']),'-start_number','1',
                     '-err_detect','explode',
                     '-i',str(frames/'%05d.jpg'),'-frames:v',str(total),
+                    '-vf',JPEG_TO_BT709,
                     '-c:v','libx264','-preset','slow','-crf','17','-pix_fmt','yuv420p',
-                    '-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709',
+                    '-color_range','tv','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709',
                     '-movflags','+faststart',str(picture)],capture_output=True,text=True)
     if encoded.returncode:
         _raise_encoding_error(frames,total,encoded,picture)

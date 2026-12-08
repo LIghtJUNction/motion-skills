@@ -12,6 +12,11 @@ import urllib.request
 
 HERE=Path(__file__).resolve().parent
 FONT_URL='https://raw.githubusercontent.com/google/fonts/main/ofl/spacegrotesk/SpaceGrotesk%5Bwght%5D.ttf'
+# The picture input has already been converted from Blender JPEGs. Preserve
+# its limited range while finishing, rather than applying a second full-range squeeze.
+BT709_FINISH_FILTER=('scale=in_range=limited:out_range=limited:'
+                     'in_color_matrix=bt709:out_color_matrix=bt709,format=yuv420p,'
+                     'setparams=range=limited:color_primaries=bt709:color_trc=bt709:colorspace=bt709')
 
 def run(args):
     result=subprocess.run([str(x) for x in args],capture_output=True,text=True)
@@ -73,6 +78,8 @@ def main():
     work.mkdir(exist_ok=True)
     font_dir=Path(args.font_dir).resolve() if args.font_dir else work/'fonts'
     filters=filter_text(plan,font_dir,work,args.at if args.still else None)
+    if not args.still:
+        filters+=','+BT709_FINISH_FILTER
     filter_file=work/'finish.ffmpeg'
     filter_file.write_text(filters)
     command=['ffmpeg','-hide_banner','-loglevel','error','-y']
@@ -84,7 +91,7 @@ def main():
                   '-map','0:v:0','-map','1:a:0','-c:v','libx264','-preset','slow',
                   '-crf','19','-pix_fmt','yuv420p','-r',str(plan['video']['fps']),
                   '-c:a','aac','-b:a','320k','-ar','48000','-ac','2',
-                  '-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709',
+                  '-color_range','tv','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709',
                   '-t',str(plan['video']['duration']),'-movflags','+faststart',out]
     run(command)
     print(json.dumps({'output':str(out),'bytes':out.stat().st_size,'typography':'Space Grotesk','mode':'poster' if args.still else 'film'}))
