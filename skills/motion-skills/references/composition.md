@@ -37,6 +37,8 @@ These are conditional relationships, not ready-made scene orders.
 | Categorical comparison + type | Hold the fully revealed verified chart before stating its scoped conclusion | Presentation order treated as observation time |
 | Persistent sentence + montage | Retain sharp text and its anchor while imagery changes; schedule new language from meaning | Replaying the full text entrance or accidental wrapping at every cut |
 | Local feedback + state views | Derive auxiliary readouts from the same event state; use causal traces when an operation must explain dependent history | Unrelated numbers, an unverified waveform or decorative material motion presented as measurement |
+| Contrast field + reveal | Keep polarity and visibility as separate operations with shared subject coordinates | Treating color inversion as alpha uncovering or changing evidence colors |
+| Spatial media + boundary feedback | Share media and target transforms; retain a crisp reading layer | Independent reflection timing or a decorative halo presented as progress |
 | Geometry + type | Preserve the product shape while the main message becomes readable | A generic shape loop competing with a long paragraph |
 
 ## Attention, rhythm and sound

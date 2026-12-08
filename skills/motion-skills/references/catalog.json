@@ -73,9 +73,9 @@
     {
       "id": "spatial-interface-motion",
       "name": "Spatial Interface Motion",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "path": "skills/spatial-interface-motion",
-      "description": "Design spatial motion around real product content and relationships. Rebuild layout, camera, and timing for the brief; prohibit copied card walls or panel stacks and omit depth when it adds no meaning.",
+      "description": "Explain real spatial relationships with coherent group/local transforms, content-bound surfaces and shared media timing; design geometry and viewpoint for the product.",
       "tags": [
         "interface",
         "panels",
@@ -256,9 +256,9 @@
     {
       "id": "reactive-icon-field",
       "name": "Reactive Icon Field",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "path": "skills/reactive-icon-field",
-      "description": "Connect verified events to bounded local and surrounding feedback, optional material response and auxiliary views derived from shared event state.",
+      "description": "Connect verified events to bounded local and surrounding feedback, coherent boundary treatments and auxiliary views; separate activity, material motion and measured progress.",
       "tags": [
         "interaction",
         "feedback",
@@ -354,6 +354,32 @@
           [
             "tracked-footage",
             "subject-model"
+          ]
+        ],
+        "role": "primary"
+      }
+    },
+    {
+      "id": "figure-ground-inversion",
+      "name": "Figure-ground Inversion",
+      "version": "0.1.0",
+      "path": "skills/figure-ground-inversion",
+      "description": "Preserve a meaningful silhouette across two-tone fields with complementary masks, shared coordinates and explicit sampling and color-space rules.",
+      "tags": [
+        "contrast",
+        "mask",
+        "identity",
+        "compositing"
+      ],
+      "preview": "skills/figure-ground-inversion/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "contrast-boundary"
+        ],
+        "requires_any": [
+          [
+            "contrast-model"
           ]
         ],
         "role": "primary"

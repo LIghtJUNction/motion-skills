@@ -37,3 +37,11 @@ Do not rotate text through an unreadable angle when a new sentence must be read.
 Inspect the nearest approach to the camera, the most oblique angle, the largest overlap, and the settled pose. Then watch the clip at normal speed. Correct clipping, depth popping, sudden scale changes, and unreadable holds before adding decoration.
 
 Compare the narrative and camera progression with inspected examples, not only the final colors or card count. If a new product name is the main difference, return to the product relationship and redesign the affected shots. Record unavailable historical comparisons honestly; technical continuity checks do not certify originality.
+
+## Repeated-unit assembly
+
+Use repeated units only when they express meaningful membership, grouping or hierarchy. Define an explicit unit ID and local coordinates within the parent group, then transform the group through one shared basis. Keep an individual unit's rotation or local movement separate from the group's position, scale and layer separation.
+
+Choose which dimensions the audience needs to understand. A row, plane or volume can disclose different relationships, but a unit-to-row-to-cube progression is not a required sequence. Derive membership and counts from supplied content; for an abstract study, label them as a compositional choice. Do not let decorative duplication imply measured throughput or capacity.
+
+Give newly introduced units a deliberate birth state and destination. Preserve retained units' identities, depth order and shared spacing, and define how units leave or collapse. Check the first new member, the densest overlap, each dimensional handoff and the settled pose. Reframe only as needed to keep the relationship readable rather than hiding an uncontrolled increase in density. Use a simpler arrangement when the extra dimension adds no information.

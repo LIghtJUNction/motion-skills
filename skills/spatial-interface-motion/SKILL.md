@@ -57,6 +57,8 @@ If separation explains a real hierarchy, place its planes along one shared norma
 
 For assembly, animate the separation toward its final value while maintaining layer order. For disassembly, reverse the geometric process with suitable timing; avoid a sudden random burst.
 
+Read [screen content in a spatial setting](references/scene-surfaces.md) when a display's placement or scale matters. Keep the media clock, display mapping, reflected content and environment response coherent, and identify rendered or composited mockups explicitly.
+
 ## Reference assets
 
 Inspect the neutral [card field](assets/templates/reference.svg) and [panel stack](assets/templates/layers.svg) to understand projection, overlap and hierarchy. They explain techniques; they are not production layouts to fill with new labels. Rebuild the product's content relationships, framing and sequence.

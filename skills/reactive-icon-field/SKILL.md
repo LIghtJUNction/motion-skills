@@ -39,6 +39,8 @@ When a local feedback event needs auxiliary spatial or signal views, read [coupl
 
 A deforming local material can acknowledge an event while the semantic target and hit bounds remain stable. Follow the bounded-response and interruption rules in [propagation and state](references/propagation.md). Deformation never establishes physical accuracy or successful completion.
 
+For local feedback carried by a target's surface or edge, read [boundary-local status feedback](references/boundary-feedback.md). Keep the contour, diffuse layer and content attached to the same target, and separate decorative activity from measured task progress.
+
 ## Resources
 
 - [Propagation and state](references/propagation.md): causal timing, concurrency, helper API, and handoff checks.

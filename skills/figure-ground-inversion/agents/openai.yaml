@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figure-ground Inversion"
+  short_description: "Keep a meaningful silhouette readable across two-tone fields"
+  default_prompt: "Use $figure-ground-inversion to design a product-specific complementary-mask transition with a stable contour and restrained field motion."

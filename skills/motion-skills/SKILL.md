@@ -62,6 +62,7 @@ Translate the brief into editorial goals and available asset types using [refere
 | How can several meaningful media views express one identity? | `palette-led-montage` | A curated or explicitly illustrative media set |
 | Which hidden layer needs to become visible? | `layered-mask-reveal` | Product content, opening/cover geometry and a meaningful reveal order |
 | Which moving feature needs an attached explanation? | `subject-registered-overlays` | Tracked footage or a subject model with verified feature anchors |
+| Which silhouette must stay readable across contrasting regions? | `figure-ground-inversion` | Subject/field masks and a meaningful two-tone relationship |
 | What wording needs a readable arrival? | `soft-type-reveals` | Final copy; use as a supporting treatment |
 
 Use one primary technique per shot and only necessary supports. The film may have different primary techniques across shots. A technique can be omitted even when available. No default point-cloud opening, three-card feature section, text reveal on every cut, or obligatory logo ending. A delivery-only request skips visual routing. Publishing still requires authorization in the user's task.

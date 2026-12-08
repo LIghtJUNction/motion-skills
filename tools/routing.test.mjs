@@ -20,6 +20,8 @@ test('reveals and feature annotations require inspected geometry or tracks', () 
   const result = route({ goals, assets: [asset('layered-content'), asset('subject-model')] });
   assert.deepEqual(ids(result), ['layered-mask-reveal', 'subject-registered-overlays']);
   assert.deepEqual(ids(route({ goals: ['comparison'], assets: [asset('category-measurements')] })), ['synchronized-comparison']);
+  assert.deepEqual(ids(route({ goals: ['contrast-boundary'], assets: [] })), []);
+  assert.deepEqual(ids(route({ goals: ['contrast-boundary'], assets: [asset('contrast-model')] })), ['figure-ground-inversion']);
 });
 const ids = result => result.proposals.flatMap(item => item.candidates.map(candidate => candidate.id));
 

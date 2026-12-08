@@ -7,8 +7,22 @@ import { normalizeFieldValue, seedParticles, advectParticles, buildFlowCache } f
 import { fitBounds, cameraAt, projectPoint as atlasPoint } from '../skills/semantic-atlas-camera/scripts/atlas-camera.mjs';
 import { selectionAt, waveAt, fieldAt } from '../skills/reactive-icon-field/scripts/reactive-field.mjs';
 import { revealAlpha, halfPlaneCoverage, projectPoint as maskPoint, unprojectPoint } from '../skills/layered-mask-reveal/scripts/coverage.mjs';
+import { polarityCoverage } from '../skills/figure-ground-inversion/scripts/polarity.mjs';
 
 const near = (a, b, tolerance = 1e-10) => assert(Math.abs(a - b) <= tolerance, `${a} differs from ${b}`);
+
+test('complementary masks preserve both field polarities and expose sampling limits', () => {
+  for (const field of [0, 1]) {
+    assert.equal(polarityCoverage(0, field), field);
+    assert.equal(polarityCoverage(1, field), 1 - field);
+  }
+  for (const subject of [0, 0.25, 0.75, 1]) assert.equal(polarityCoverage(subject, 0.5), 0.5);
+  // A shared binary edge disappears; mixing independently averaged coverages does not.
+  const sharedEdge = [[0, 0], [1, 1]];
+  assert.equal(sharedEdge.reduce((sum, pair) => sum + polarityCoverage(...pair), 0) / 2, 0);
+  assert.equal(polarityCoverage(0.5, 0.5), 0.5);
+  for (const invalid of [-0.01, 1.01, NaN, Infinity]) assert.throws(() => polarityCoverage(invalid, 0), /Coverage/);
+});
 
 test('reveal coverage stays on the same subject points under camera changes', () => {
   const boundary = { normal: [3, 4], offset: 0.4, feather: 0.2 };

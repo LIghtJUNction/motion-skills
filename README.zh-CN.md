@@ -35,16 +35,17 @@ https://github.com/user-attachments/assets/adb30190-b0c1-4f99-9421-ee3ded08f22a
 | [Causal Scan Trace](skills/causal-scan-trace/SKILL.md) | 由同一处理状态驱动累积输出或多个派生视图，明确各自单位与坐标映射 |
 | [Field Flow Overlay](skills/field-flow-overlay/SKILL.md) | 用明确的颜色标尺和方向表达空间数据 |
 | [Semantic Atlas Camera](skills/semantic-atlas-camera/SKILL.md) | 在稳定的系统地图中聚焦、巡视并交代各部分关系 |
-| [Reactive Icon Field](skills/reactive-icon-field/SKILL.md) | 真实事件的局部反馈、有限材质响应，以及共享状态驱动的辅助视图 |
+| [Reactive Icon Field](skills/reactive-icon-field/SKILL.md) | 真实事件的局部、边界与材质反馈，区分活动提示和实测进度 |
 | [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | 以稳定点身份组织产品几何，按需加入栅格材质与独立的可见性扫过 |
-| [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | 展示具有实际含义的界面层级、空间与透视 |
+| [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | 用共享坐标组织单元、层级和空间显示面，让内容、反射与环境响应共用时间 |
 | [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | 清晰的文字入场、局部语义替换，以及跨镜头保持稳定的句子 |
 | [Palette-led Montage](skills/palette-led-montage/SKILL.md) | 用配色角色、取景关系和剪辑节奏组织有意义的素材 |
 | [分层遮罩揭示](skills/layered-mask-reveal/SKILL.md) | 用稳定开孔或一致的覆盖层运动，逐步呈现有意义的隐藏内容 |
 | [主体跟随标注](skills/subject-registered-overlays/SKILL.md) | 让特征标注与遮罩随主体运动，并正确处理遮挡和切镜 |
+| [图底反相](skills/figure-ground-inversion/SKILL.md) | 通过互补遮罩，让有意义的轮廓在双明暗区域中保持可辨识 |
 | [GitHub Video Embed](skills/github-video-embed/SKILL.md) | 将获准发布的视频嵌入 GitHub README 并验证播放 |
 
-当前共 **15 个技能包：1 个主技能、13 个视觉技能、1 个发布技能**。视觉技能均包含原创中性矢量参考图；适合确定性计算的操作提供独立 JavaScript 辅助模块，剪辑与跟踪方法保留明确的操作和检查规则。分层遮罩揭示新增覆盖率与坐标计算辅助函数。每项也能单独使用。
+当前共 **16 个技能包：1 个主技能、14 个视觉技能、1 个发布技能**。视觉技能均包含原创中性矢量参考图；适合确定性计算的操作提供独立 JavaScript 辅助模块，剪辑与跟踪方法保留明确的操作和检查规则。分层遮罩揭示新增覆盖率与坐标计算辅助函数。每项也能单独使用。
 
 ## 安装与手动调用
 

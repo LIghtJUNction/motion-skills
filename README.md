@@ -35,16 +35,17 @@ Six original vector studies show different approaches to form, depth, rhythm and
 | [Causal Scan Trace](skills/causal-scan-trace/SKILL.md) | How one operation drives output histories or several derived views with explicit units and transforms |
 | [Field Flow Overlay](skills/field-flow-overlay/SKILL.md) | Spatial quantities and data-derived direction |
 | [Semantic Atlas Camera](skills/semantic-atlas-camera/SKILL.md) | Relationships in a stable map through purposeful camera movement |
-| [Reactive Icon Field](skills/reactive-icon-field/SKILL.md) | Verified event feedback, bounded material response and auxiliary views driven by shared state |
+| [Reactive Icon Field](skills/reactive-icon-field/SKILL.md) | Verified local, boundary and material feedback that distinguishes activity from measured progress |
 | [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | Coherent product geometry with optional raster materials and independent visibility passes |
-| [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | Meaningful interface layers, hierarchy and perspective |
+| [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | Meaningful groups, layers and spatial media surfaces with coherent transforms and shared content time |
 | [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | Readable text arrivals, local semantic replacements and sentence continuity across cuts |
 | [Palette-led Montage](skills/palette-led-montage/SKILL.md) | Meaningful media views connected by palette, framing and deliberate cuts |
 | [Layered Mask Reveal](skills/layered-mask-reveal/SKILL.md) | Meaningful hidden content exposed through stable openings or a coherent moving cover |
 | [Subject Registered Overlays](skills/subject-registered-overlays/SKILL.md) | Feature callouts and masks that remain attached to a moving subject |
+| [Figure-ground Inversion](skills/figure-ground-inversion/SKILL.md) | A meaningful silhouette that stays readable across complementary two-tone regions |
 | [GitHub Video Embed](skills/github-video-embed/SKILL.md) | Authorized native README video playback and verified delivery |
 
-The collection contains **15 packages: one director, thirteen visual techniques, and one delivery workflow**. Each visual technique has original neutral vector studies. Deterministic operations include independent JavaScript helpers where useful; editorial and tracking methods retain explicit operating and review rules. Layered Mask Reveal adds reusable coverage and coordinate calculations. Use any package independently.
+The collection contains **16 packages: one director, fourteen visual techniques, and one delivery workflow**. Each visual technique has original neutral vector studies. Deterministic operations include independent JavaScript helpers where useful; editorial and tracking methods retain explicit operating and review rules. Layered Mask Reveal adds reusable coverage and coordinate calculations. Use any package independently.
 
 ## Install and manually invoke
 
