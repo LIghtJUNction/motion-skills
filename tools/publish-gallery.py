@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Publish the inspected exhibition to its fixed Release without overwriting assets."""
+import argparse
+import hashlib
+import importlib.util
+import json
+import os
+import subprocess
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def gh(*args):
+    return subprocess.check_output(["gh", *args], text=True)
+
+
+def tag_commit(repo, tag):
+    result = subprocess.run(["gh", "api", "repos/" + repo + "/git/ref/tags/" + tag], capture_output=True, text=True)
+    if result.returncode:
+        if "HTTP 404" in result.stderr:
+            return None
+        raise RuntimeError(result.stderr)
+    obj = json.loads(result.stdout)["object"]
+    for _ in range(8):
+        if obj["type"] == "commit":
+            return obj["sha"]
+        if obj["type"] != "tag":
+            raise ValueError("The release tag does not identify a commit.")
+        obj = json.loads(gh("api", "repos/" + repo + "/git/tags/" + obj["sha"]))["object"]
+    raise ValueError("Too many nested annotated tags.")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--publish", action="store_true", help="Execute the already authorized publication")
+    parser.add_argument("--assets", default="dist/gallery")
+    args = parser.parse_args()
+    if not args.publish:
+        parser.error("Pass --publish to execute the authorized Release publication.")
+    config = json.loads((ROOT / "studio/gallery/manifest.json").read_text())
+    folder = (ROOT / args.assets).resolve()
+    report = json.loads((folder / "manifest.json").read_text())
+    repo, tag = config["repository"], config["release"]
+    head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
+    if report["source"] != head:
+        raise ValueError("Render again from the current source before publishing.")
+    if os.environ.get("GITHUB_REPOSITORY", repo).lower() != repo.lower():
+        raise ValueError("The workflow repository differs from the configured publication target.")
+    if report["release"] != tag or {a["name"] for a in report["assets"]} != {p["id"] + ".gif" for p in config["panels"]}:
+        raise ValueError("Render report does not describe this complete exhibition.")
+    for asset in report["assets"]:
+        data = (folder / asset["name"]).read_bytes()
+        if len(data) != asset["size"] or hashlib.sha256(data).hexdigest() != asset["sha256"]:
+            raise ValueError("Rendered file changed after inspection: " + asset["name"])
+    result = subprocess.run(["gh", "api", "repos/" + repo + "/releases/tags/" + tag], capture_output=True, text=True)
+    if result.returncode:
+        if "HTTP 404" not in result.stderr:
+            raise RuntimeError(result.stderr)
+        existing_commit = tag_commit(repo, tag)
+        if existing_commit is not None and existing_commit != report["source"]:
+            raise ValueError("The existing release tag points to different source; choose a new tag.")
+        gh("release", "create", tag, "--repo", repo, "--target", report["source"], "--draft", "--latest=false",
+           "--title", "Motion Skills — The animated exhibition", "--notes-file", str(ROOT / "docs/gallery-release.md"))
+    module_path = ROOT / "skills/github-video-embed/scripts/video-embed.py"
+    spec = importlib.util.spec_from_file_location("gallery_delivery", module_path)
+    delivery = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(delivery)
+    release = delivery.release_info(repo, tag)
+    existing_manifest = next((a for a in release["assets"] if a["name"] == "manifest.json"), None)
+    prior = None
+    if existing_manifest:
+        raw = subprocess.check_output(["gh", "api", "-H", "Accept: application/octet-stream",
+                                      "repos/" + repo + "/releases/assets/" + str(existing_manifest["id"])])
+        prior = json.loads(raw)
+        if prior["assets"] != report["assets"]:
+            raise ValueError("The existing render manifest differs; publish a new version instead.")
+    source = prior["source"] if prior else report["source"]
+    resolved = tag_commit(repo, tag)
+    if resolved is not None and resolved != source:
+        raise ValueError("Release tag differs from its recorded render source.")
+    if resolved is None and (not release["draft"] or release["target_commitish"] != source):
+        raise ValueError("The draft must explicitly target the recorded source commit.")
+    receipts = []
+    for panel in config["panels"]:
+        receipt = delivery.upload(repo, tag, str(folder / (panel["id"] + ".gif")), True, config["max_asset_bytes"])
+        receipts.append(receipt)
+        print(("Reused " if receipt["reused"] else "Uploaded ") + panel["id"] + ".gif", flush=True)
+    release = delivery.release_info(repo, tag)
+    if not existing_manifest:
+        gh("release", "upload", tag, str(folder / "manifest.json"), "--repo", repo)
+    if release["draft"]:
+        gh("release", "edit", tag, "--repo", repo, "--draft=false", "--latest=false")
+    published = delivery.release_info(repo, tag)
+    if published["draft"]:
+        raise RuntimeError("Release is still a draft.")
+    if tag_commit(repo, tag) != source:
+        raise RuntimeError("Published release tag differs from its recorded source commit.")
+    (folder / "published-release.json").write_text(json.dumps(published, indent=2) + "\n")
+    print(published["html_url"])
+
+
+if __name__ == "__main__":
+    main()

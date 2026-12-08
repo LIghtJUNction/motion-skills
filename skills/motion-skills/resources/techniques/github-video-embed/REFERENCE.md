@@ -1,40 +1,49 @@
 <!-- Generated technique reference. Edit skills/github-video-embed/SKILL.md and run npm run bundle:sync. -->
 
-# GitHub Video Embed
+# GitHub GIF Gallery
 
-Use this workflow for a user-authorized GitHub video publication or an existing README player repair. A release download link, a poster linked to an MP4, and a native inline player serve different purposes. The player uses a GitHub-generated user-attachment URL on its own Markdown line.
+Use the existing `$github-video-embed` entry point to deliver **Release-hosted GIFs**. The historical identifier remains stable; the output format and publication workflow are GIF only. A supplied MP4 is production input for selecting and converting a short loop. Preserve any requested full-resolution film as a separate Release download.
 
-## Establish the target
+## Establish the publication
 
-Confirm the intended repository, branch, README paths, video file or existing authorized attachment, and visibility. Do not disclose a private video in a public issue. Reuse an existing working attachment when possible. Verify access with `gh auth status` and inspect the target repository; do not expose tokens. Do not move tags, create branches, or rewrite history by default.
+Inspect the intended repository, current branch, README locales, publication visibility and supplied media. Reuse authorization in the user's request. Continue authorized editing and publication without asking again. Keep work on the existing branch and preserve unrelated changes. Inspect `gh auth status` without displaying credentials.
 
-## Prepare the video
+Keep generated GIFs and other rendered media in an ignored output directory. Store editable scene code, instructions and text manifests in Git. Use an explicit versioned Release tag and unique asset filenames; never build README URLs from `latest/download`, a transient signed redirect, an issue attachment, or a presumed asset name.
 
-Inspect the actual media with `ffprobe`. Prefer MP4 containing H.264 (8-bit yuv420p for broad compatibility) and optional AAC audio, with fast-start metadata for streaming. Preserve the original high-quality release file if a smaller compatible playback copy is needed. Check GitHub's current attachment size limits for the target account. Keep the media in an ignored output directory or outside the checkout.
+## Design a readable moving exhibition
 
-## Upload or reuse
+1. Give each panel one communication goal: project identity, a distinct technique, installation, usage, documentation or contribution. Compose its title, concise explanation and navigation invitation inside the GIF. Use actual motion mechanisms and product facts; changing colors in the same layout does not create another style.
+2. Make the first frame informative. Keep essential copy visible for a readable hold while the main subject moves. At the intended mobile width, inspect text size, contrast, cropping and visual hierarchy. Avoid strobing, unreadable full-screen flicker and perpetual camera acceleration.
+3. Make each navigation panel one real link. Wrap its image in one `<a href>`; a GIF cannot contain several independently clickable controls. Match its drawn invitation to its actual destination. Link the installation panel to a page containing copyable commands. Keep detailed text documentation available through the gallery.
+4. Start with a short loop, approximately 4–7 seconds at 16–20 fps and a canvas around 1200 pixels wide. Choose the final size, cadence and palette from the artwork. Budget the complete gallery, then measure every actual export; many simultaneous GIFs can load slowly. Prefer stable backgrounds, local movement and carefully quantized color over reducing essential text clarity.
+5. Inspect the complete loop, its seam, first frame and a mobile-sized preview. A static contact sheet does not assess animation timing. For a requested reduced-motion view, provide a linked static document or poster gallery; README GIFs do not supply a controllable pause interface.
 
-On a GitHub CLI version supporting attachments, the documented command is:
+Read [the procedure](references/procedure.md) for video conversion, CLI usage and verification. The [vector study](assets/templates/reference.svg) explains a full-width image and its single link, without prescribing the artwork.
 
-```bash
-gh issue create --repo "$REPO" \
-  --title "Project video playback asset" \
-  --body "Authorized project video for inline README playback." \
-  --attach "$VIDEO"
+## Inspect and publish the GIF
+
+Run `scripts/video-embed.py inspect FILE.gif`. The helper walks actual GIF blocks and reports canvas size, image-frame count, declared duration, loop count, byte size and SHA-256. It rejects a static image, renamed video, truncated structure or an exceeded file budget. Container inspection does not decode pixels; decode the export with FFmpeg and inspect its visual playback as well.
+
+Create or reuse the authorized Release. Upload using its fixed tag; the helper requires `--publish` to execute the already authorized mutation. It reads `browser_download_url` from the API and compares actual bytes or the API's SHA-256 digest. It reuses a same-name asset only if the content matches. It never passes `--clobber`; choose a new versioned filename or tag for changed media. Re-read state after an interrupted upload before retrying.
+
+A draft Release is useful for staging, but publish it before placing its asset links in a public README. Verify every required asset before replacing the current gallery. Do not create an issue to host GIFs.
+
+## Embed at full width
+
+Use this structure for each panel, with a meaningful `alt` description:
+
+```html
+<a href="docs/getting-started.md"><img src="https://github.com/OWNER/REPO/releases/download/v1.0.0/installation.gif" alt="Install the director and start a product-specific film. Open copyable commands." width="100%" /></a>
 ```
 
-Inspect `gh issue create --help` first. Obtain the exact attachment URL from `gh issue view "$ISSUE" --repo "$REPO" --json body,url`. Do not synthesize a UUID or persist an expiring signed CDN URL. If an upload partially fails, inspect the returned issue before retrying; a nonzero exit may still have created an issue. Older clients can use the official GitHub issue editor's attachment upload. Do not scrape undocumented upload tokens or bypass access controls.
+Take the real `src` from the Release API. The `100%` width fills the README content column. Keep each image on its own block; do not constrain it inside a thumbnail table or narrow wrapper. Use a separate image for a separate destination. The helper accepts a JSON manifest to update a managed gallery atomically and idempotently, preserving content outside its markers.
 
-The optional [helper](scripts/video-embed.py) implements inspection, explicit upload, local README editing and public HTTP verification with Python 3, gh and ffprobe. See [the procedure](references/procedure.md) for exact commands. For private repositories, use an authenticated browser to verify access and playback instead of treating public HTTP failure as a defect.
+If the user requests a wholly visual README, move detailed prose and copyable examples to linked documentation. Put visible headings, short explanations and link invitations inside the GIFs; keep descriptive `alt` attributes for image failure and assistive reading. Remove previous native video embeds and obsolete attachment links from the requested README pages.
 
-## Embed and deliver
+## Validate and deliver
 
-Put the stable `https://github.com/user-attachments/assets/UUID` URL on a line of its own, separated by blank lines. Do not wrap it in image syntax, a Markdown link, a code fence or an HTML video element. Keep an ordinary download link separately when an original release exists. Apply the change to every requested README, preserving unrelated copy and content.
+Check the exact staged paths for rendered binaries or LFS pointers. Review all README locales, internal destinations, `width="100%"`, alt text, panel order and the fixed Release URLs. Commit and push the authorized source changes on the existing branch.
 
-Review the exact diff, confirm there are no media blobs or LFS pointers being staged, and commit on the intended branch. Push normally. If the user explicitly requests a force push, inspect the remote head and use an explicit SHA lease; abort if the lease fails. Do not alter release tags or existing content unnecessarily.
+After publication, run the helper's `verify` for every asset and README, supplying expected size/hash and link when available. It checks rendered image markup, including GitHub's image proxy, then fetches and inspects the complete GIF. It reports container/HTTP checks separately from browser playback. Inspect the actual public README in a browser for animation, mobile readability and clickable navigation; use an authorized signed-in session for a private repository.
 
-## Verify the public result
-
-Verify the actual rendered GitHub page for each README. A successful check finds a native `video` element with the expected attachment identity, then retrieves a small byte range from the media URL and checks status, media type and total size when known. Test playback in a browser when available; HTML and HTTP checks alone are not playback. Close a dedicated attachment issue only after successful verification and if authorized; do not delete the attachment or its host issue.
-
-Return the repository/commit, stable attachment and optional release URLs, issue disposition, and the checks actually performed. See [troubleshooting](references/procedure.md) and the [neutral layout template](assets/templates/reference.svg).
+Return the updated repository, Release, source change and measured asset sizes. State which checks ran. Report a blocked upload or inaccessible image plainly; do not describe a local render as a published gallery.

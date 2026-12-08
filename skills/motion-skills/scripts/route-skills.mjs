@@ -96,7 +96,7 @@ export function routeBrief(brief, catalog, availability) {
   }
   if (mode === 'publish-existing') {
     if (brief.publication_authorized !== true) result.requirements.push('Explicit publication authorization is required.');
-    if (!types.has('finished-video')) result.requirements.push('An inspected finished-video asset is required.');
+    if (!types.has('finished-gif') && !types.has('finished-video')) result.requirements.push('An inspected finished-gif or finished-video source is required.');
     const delivery = candidates.find(item => item.id === 'github-video-embed');
     if (!delivery?.eligible) result.requirements.push(...(delivery?.reasons ?? ['Delivery package is missing.']));
     if (!result.requirements.length) result.proposals.push({ goal: 'delivery', candidates: [delivery] });

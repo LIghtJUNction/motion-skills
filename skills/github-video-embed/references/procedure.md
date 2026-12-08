@@ -1,84 +1,141 @@
-# Reusable procedure
+# Release GIF gallery procedure
 
-## Requirements and preflight
+## Contents
 
-Use Python 3, Git, GitHub CLI and FFmpeg/ffprobe. The CLI attachment capability is version-dependent; inspect local help rather than assuming it is available. Verify the repository's visibility and the user's publication intent. See the official [attachment documentation](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/attaching-files) and [gh issue create manual](https://cli.github.com/manual/gh_issue_create) for supported formats and current limits.
+- [Prepare a loop](#prepare-a-loop)
+- [Publish immutable assets](#publish-immutable-assets)
+- [Build the README](#build-the-readme)
+- [Verify the result](#verify-the-result)
+- [Diagnose failures](#diagnose-failures)
 
-Set `REPO` to the explicit owner/repository, `VIDEO` to an authorized local file, and `HELPER` to the installed skill's `scripts/video-embed.py` path. Inspect the file:
+## Prepare a loop
 
-```bash
-python3 "$HELPER" inspect "$VIDEO"
-```
+Use Python 3 for the helper, GitHub CLI for publication, and FFmpeg for video conversion and pixel decoding. The helper has no Python package dependencies. Its historical filename remains `scripts/video-embed.py`; all commands now operate on GIF galleries.
 
-If required, create a separate compatible playback copy; retain the master. This is a starting recipe, not a universal quality target:
-
-```bash
-ffmpeg -i "$VIDEO" -map 0:v:0 -map '0:a:0?' \
-  -c:v libx264 -pix_fmt yuv420p -crf 20 -preset medium \
-  -c:a aac -b:a 128k -movflags +faststart playback.mp4
-```
-
-## Upload
-
-The helper's upload operation requires `--publish`, checks the media and CLI, creates one dedicated issue, reads it back, and emits the issue and stable asset URLs as JSON. It does not commit, push, or close the issue.
+Set `REPO` to the authorized `OWNER/REPO`, `TAG` to an explicit versioned Release tag, `GIF` to the output file and `HELPER` to the installed script path. A supplied video is an input. Select a meaningful excerpt rather than converting a long film wholesale. This example creates a six-second loop from a selected start time:
 
 ```bash
-python3 "$HELPER" upload --repo "$REPO" --publish "$VIDEO"
+mkdir -p dist/gallery
+ffmpeg -ss 3 -t 6 -i input.mp4 \
+  -filter_complex '[0:v]fps=20,scale=1200:-1:flags=lanczos,split[v][p];[p]palettegen=max_colors=192:stats_mode=diff[pal];[v][pal]paletteuse=dither=bayer:bayer_scale=3:diff_mode=rectangle' \
+  -loop 0 dist/gallery/scene.gif
 ```
 
-If the operation partially succeeds, inspect its issue URL and reuse a working attachment. Do not repeatedly create issues. If CLI attachments are unsupported, use the authorized GitHub web UI. Do not use a temporary signed URL copied from the rendered player.
+Tune frame rate, palette and dithering from the rendered result. Recompose a scene if its first and last poses cannot form a deliberate loop. Keep the text and focal object clear at the actual mobile display size. Titles, explanations and navigation invitations belong in the artwork; a click target belongs on its enclosing HTML anchor.
 
-## Edit Markdown
+```bash
+python3 "$HELPER" inspect "$GIF"
+ffmpeg -v error -i "$GIF" -f null -
+```
 
-A valid player location consists of the attachment URL alone on a Markdown line, outside fenced code. Optionally keep a separate release download below it. To update repeatedly without duplicate players, create a managed region in each README once, or replace a known existing line using the helper's exact-match option. The markers are:
+The first command validates the GIF container, counts image frames and reads timing/loop metadata. The second decodes pixels. Review the entire animated result separately. The helper defaults to a **20 MiB per-file ceiling**, an operational limit rather than a platform maximum; override `--max-bytes` only after choosing an explicit budget. Also total all panels: an individual ceiling does not make a large gallery economical.
+
+## Publish immutable assets
+
+Use the existing authorization and intended visibility. Check the official [Release assets API](https://docs.github.com/en/rest/releases/assets) and [GitHub CLI release upload manual](https://cli.github.com/manual/gh_release_upload) when the installed tools behave differently from this procedure.
+
+Inspect the Release first:
+
+```bash
+gh release view "$TAG" --repo "$REPO"
+```
+
+If this task requires a new Release, create it at the intended committed source revision. Write its exact description to a file, then pass `--notes-file`; do not alter an existing tag to repoint asset URLs.
+
+```bash
+gh release create "$TAG" --repo "$REPO" --target "$SOURCE_COMMIT" \
+  --title "Motion gallery" --notes-file release-notes.md
+python3 "$HELPER" upload --repo "$REPO" --tag "$TAG" --publish "$GIF"
+```
+
+The helper requires an existing Release. It inspects the GIF, uploads without `--clobber`, reads the returned asset metadata and verifies the content digest. If the filename already exists with identical bytes, it returns that asset without uploading again. A differing asset is left untouched; use a new filename or a new Release tag. If the API omits a digest, the helper downloads the authenticated asset to compare SHA-256.
+
+The JSON result includes the real `asset` URL, Release URL, draft state, reuse status and inspected media metadata. Persist those text values with the release record. For a draft, finish the authorized publication before linking it from a public README. For an uncertain upload result, list the Release and reuse its matching asset on the next invocation.
+
+## Build the README
+
+Use one image per destination. An image can show a documentation invitation or command, but users need a real linked document for copying commands and reading details. Do not draw several buttons in one image and imply they are separate links.
+
+An example manifest is a JSON array:
+
+```json
+[
+  {
+    "asset": "https://github.com/OWNER/REPO/releases/download/v1.0.0/installation.gif",
+    "href": "docs/getting-started.md",
+    "alt": "Install the director, invoke it manually and open the copyable commands."
+  },
+  {
+    "asset": "https://github.com/OWNER/REPO/releases/download/v1.0.0/point-cloud.gif",
+    "href": "skills/cinematic-point-cloud/SKILL.md",
+    "alt": "A rotating point sculpture reveals coherent volume. Explore the point-cloud skill."
+  }
+]
+```
+
+Substitute API-returned URLs and actual local destinations. `href` is optional for an artwork without navigation. `alt` is required and should describe the message and destination, not merely say “GIF”. Every image uses `width="100%"`.
+
+Place one pair of markers on standalone lines outside a code fence:
 
 ```text
-<!-- github-video-embed:start -->
-<!-- github-video-embed:end -->
+<!-- github-gif-gallery:start -->
+<!-- github-gif-gallery:end -->
 ```
 
+Then update the managed region:
+
 ```bash
-python3 "$HELPER" embed --asset "$ASSET" --readme README.md
-# Repeat for each required README. To keep a separate download link:
-python3 "$HELPER" embed --asset "$ASSET" --readme README.md \
-  --download "$DOWNLOAD" --label "Download original MP4"
+python3 "$HELPER" embed --readme README.md --manifest gallery.json
 ```
 
-The helper refuses ambiguous/missing markers, unless `--replace-line` names exactly one existing line. Re-running with the same inputs is idempotent. Review all edits, including placement outside code fences.
+For a single panel, use:
 
 ```bash
-git diff -- README.md
+python3 "$HELPER" embed --readme README.md --asset "$ASSET" \
+  --href docs/getting-started.md \
+  --alt "Open copyable installation and invocation commands."
+```
+
+To migrate a specific old video URL line, add `--replace-line` with its exact existing text. The helper requires exactly one match. It refuses missing, ambiguous, reversed or fenced markers; repeated updates with identical inputs do not rewrite the file. It preserves line endings and content outside the gallery region. For a complete visual redesign, move useful prose into linked documents and deliberately replace the old sections instead of keeping redundant players or text tables.
+
+Review and save only source files:
+
+```bash
+git diff -- README.md README.zh-CN.md
 git status --short
-git add -- README.md
+git add -- README.md README.zh-CN.md
 git diff --cached --name-only
-git commit -m "Embed native README video player"
+git commit -m "Present motion skills as a full-width GIF gallery"
 git push origin HEAD
 ```
 
-For a user-requested forced update, capture the target branch's actual remote SHA before editing and use `git push --force-with-lease=refs/heads/<branch>:<observed-sha> origin HEAD:refs/heads/<branch>`, substituting the confirmed values. Never use bare `--force` or automatically refresh a rejected lease. Preserve unrelated changes and stop if the target branch differs.
+Check all selected paths for generated GIF, PNG, MP4 and LFS media before committing. Keep current branches and unrelated changes intact.
 
-## Verify
+## Verify the result
 
-After the push, verify the public page and attachment. Set `BRANCH` to the confirmed target branch.
+After upload and source publication, verify each image and each requested README locale:
 
 ```bash
 python3 "$HELPER" verify --repo "$REPO" --branch "$BRANCH" \
-  --asset "$ASSET" --readme README.md
+  --asset "$ASSET" --readme README.md --readme README.zh-CN.md \
+  --href docs/getting-started.md --expected-size "$BYTES" --sha256 "$SHA256"
 ```
 
-Pass another `--readme` for each locale and optionally `--expected-size` with the uploaded file's byte count. The helper checks native video markup on each public README page, HTTP 206, MP4 media type, content-range and file signature. It does not decode or click play. Use an actual browser for playback and audio acceptance. An authenticated browser is necessary for private or access-restricted repositories.
+Run separate commands when the locales use different destinations. The verifier finds the actual rendered `<img>` by `src` or GitHub's `data-canonical-src`, checks full width and nonempty alt text, and checks the surrounding link when `--href` is supplied. It follows the Release redirect, accepts GIF media or generic binary transport, validates the GIF signature and full block structure, counts animation frames, checks infinite looping, and compares size/hash when supplied. It rejects HTML error pages even if the HTTP request succeeded.
 
-If authorized, close the dedicated issue using `gh issue close "$ISSUE" --repo "$REPO" --reason completed` after verification. Keep the issue and attached media intact; closing is not deletion. Recheck the player after closing.
+These checks record `browser_animation_tested: false` and `pixels_decoded: false`. Decode and inspect the actual animation and public README before claiming those checks. View the first frame, complete loop and seam; inspect desktop/mobile layout, relative destinations and any content clipped by the GitHub column. Private repositories require a permitted authenticated browser. Do not loosen access controls to make public HTTP checks pass.
 
-## Diagnose
+## Diagnose failures
 
 | Symptom | Check and correction |
 | --- | --- |
-| Clicking the poster downloads a file | Use a standalone stable user-attachment URL, keep download separate. |
-| GitHub shows text or a broken image | Check placement outside fences and Markdown link/image syntax. Check the URL against the source issue. |
-| Player exists but cannot seek or decode | Inspect media type, range support, codec/pixel format, audio, and fast-start placement. |
-| Upload fails or issue exists without an attachment | Inspect local CLI help, authentication, visibility, account limits, and the returned issue. Do not retry blindly. |
-| Public HTTP verification fails for a restricted repository | Verify authenticated page and actual browser playback; do not weaken access controls. |
-| Existing issue was removed or asset unavailable | Request a new authorized attachment, replace the stable URL, and reverify. |
-
-Keep checksums and full-resolution downloads in Release assets when requested. A native attachment has a separate storage lifecycle; it is not a Git blob or a Git LFS object.
+| GIF is broken or unavailable | Inspect the exact Release asset, public/draft visibility and its API-returned URL. Do not use an expiring redirect or `latest/download`. |
+| Image stays small | Keep `width="100%"`; remove surrounding tables and fixed-width containers. This fills the README column. |
+| Screenshot appears static | Inspect actual image-frame count, delay and loop extension; decode and play the file. Some readers may intentionally suppress animation. |
+| Text is unreadable on mobile | Enlarge the type, shorten the message and give it a stable hold. Link to detailed documentation. |
+| Drawn buttons all open one page | Split the destinations into separate GIFs; each image has one real anchor. |
+| Installation instructions cannot be copied | Link the installation GIF to copyable commands in a document. |
+| GIF is too large or takes too long to load | Measure total gallery bytes; reduce moving area, duration, palette or frame rate without sacrificing the core idea and text. |
+| Same filename has different content | Keep the old asset intact and publish a new versioned filename or tag. |
+| HTML checks pass but motion is wrong | Review decoded animation, loop seam and timing; fix and export a new version before updating the links. |
+| Public checks fail for private content | Verify the actual authorized signed-in view and report that scope. |

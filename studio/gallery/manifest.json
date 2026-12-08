@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "repository": "LIghtJUNction/motion-skills",
+  "release": "gallery-2026-12-08",
+  "width": 1200,
+  "height": 720,
+  "duration": 6,
+  "fps": 20,
+  "max_asset_bytes": 5242880,
+  "max_total_bytes": 31457280,
+  "panels": [
+    {
+      "id": "motion-skills",
+      "module": "entrance.mjs",
+      "export": "entrance",
+      "href": "docs/guide.md",
+      "alt": "Motion Skills — a collection of creative possibilities. 让每个想法找到自己的运动方式。Open the collection and its accessible text guide.",
+      "colors": 64
+    },
+    {
+      "id": "install",
+      "module": "entrance.mjs",
+      "export": "install",
+      "href": "docs/guide.md#install-the-director",
+      "alt": "Start with a spark. Install only the director: npx skills add LIghtJUNction/motion-skills --skill motion-skills --global. 点击获取可复制命令。"
+    },
+    {
+      "id": "point-cloud",
+      "module": "sculptures.mjs",
+      "export": "pointCloud",
+      "href": "skills/cinematic-point-cloud/SKILL.md",
+      "alt": "Point-cloud sculpture — stable points form a rotating volume. 点云雕塑：保持点的身份，让形体在运动中连续。Explore Cinematic Point Cloud.",
+      "colors": 96
+    },
+    {
+      "id": "spatial-layers",
+      "module": "sculptures.mjs",
+      "export": "spatial",
+      "href": "skills/spatial-interface-motion/SKILL.md",
+      "alt": "Depth with purpose — geometric layers open and return in a shared perspective. 空间层次与视差。Explore Spatial Interface Motion."
+    },
+    {
+      "id": "kinetic-type",
+      "module": "graphic.mjs",
+      "export": "typography",
+      "href": "skills/soft-type-reveals/SKILL.md",
+      "alt": "Type has timing — large readable words change with a deliberate rhythm. 让字义、停顿与节拍一起到达。Explore Soft Type Reveals."
+    },
+    {
+      "id": "flow-field",
+      "module": "sculptures.mjs",
+      "export": "flow",
+      "href": "skills/field-flow-overlay/SKILL.md",
+      "alt": "Follow the field — continuous cyan and violet flow lines form a moving fabric. 顺着流场看见方向。Explore Field Flow Overlay.",
+      "colors": 96
+    },
+    {
+      "id": "semantic-atlas",
+      "module": "sculptures.mjs",
+      "export": "atlas",
+      "href": "skills/semantic-atlas-camera/SKILL.md",
+      "alt": "Find the relationship — a stable map connects motion capabilities as the camera changes focus. 在稳定地图中寻找关系。Explore Semantic Atlas Camera."
+    },
+    {
+      "id": "color-montage",
+      "module": "graphic.mjs",
+      "export": "montage",
+      "href": "skills/palette-led-montage/SKILL.md",
+      "alt": "Cut on meaning — original geometric compositions change color and material while preserving a focal relationship. 在变化中保留视觉线索。Explore Palette-led Montage."
+    },
+    {
+      "id": "mask-reveal",
+      "module": "graphic.mjs",
+      "export": "masks",
+      "href": "skills/figure-ground-inversion/SKILL.md",
+      "alt": "Reveal the hidden — complementary black and white masks preserve a moving silhouette. 遮罩显影与图底反转。Explore Figure-ground Inversion."
+    },
+    {
+      "id": "interaction",
+      "module": "graphic.mjs",
+      "export": "interaction",
+      "href": "skills/cursor-led-ui-demo/SKILL.md",
+      "alt": "Action becomes response — an illustrative interface connects a cursor action with local visual feedback. 概念演示：动作与结果清晰相连。Explore Cursor-led UI Demo."
+    },
+    {
+      "id": "causal-trace",
+      "module": "entrance.mjs",
+      "export": "causality",
+      "href": "skills/causal-scan-trace/SKILL.md",
+      "alt": "See the cause — a shared clock couples a sine-wave input, fixed probe and output history. 数学模型 y = sin(x)，输入与结果对应。Explore Causal Scan Trace."
+    },
+    {
+      "id": "director",
+      "module": "entrance.mjs",
+      "export": "director",
+      "href": "skills/motion-skills/SKILL.md",
+      "alt": "One brief. Your film. Manually invoke $motion-skills with your product brief, then select and combine suitable available techniques. 一个入口，按内容选择与组合。Explore the director."
+    },
+    {
+      "id": "open-studio",
+      "module": "entrance.mjs",
+      "export": "studio",
+      "href": "CONTRIBUTING.md",
+      "alt": "Make it yours. Create a skill and share a new motion language. 把新的运动语言带进这座展厅。Open the contribution guide. Code, skills and authored vectors: MIT."
+    }
+  ]
+}

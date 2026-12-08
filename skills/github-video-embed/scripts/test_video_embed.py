@@ -1,74 +1,139 @@
 import importlib.util
+from email.message import Message
+import io
 import json
 from pathlib import Path
-import subprocess
+import struct
 import tempfile
 import unittest
 from unittest.mock import patch
 
-spec = importlib.util.spec_from_file_location("video_embed", Path(__file__).with_name("video-embed.py"))
+spec = importlib.util.spec_from_file_location("gif_gallery", Path(__file__).with_name("video-embed.py"))
 m = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(m)
-ASSET = "https://github.com/user-attachments/assets/00000000-0000-0000-0000-000000000001"
-ISSUE = "https://github.com/owner/repo/issues/42"
+ASSET = "https://github.com/owner/repo/releases/download/v1.2.0/point-cloud.gif"
+ENTRY = {"asset": ASSET, "href": "docs/guide.md", "alt": "Point sculpture — open the skill"}
+
+
+def gif(frames=2):
+    head = b"GIF89a" + struct.pack("<HHBBB", 1, 1, 0x80, 0, 0) + b"\0\0\0\xff\xff\xff"
+    loop = b"\x21\xff\x0bNETSCAPE2.0\x03\x01\x00\x00\x00"
+    frame = b"\x21\xf9\x04\x00\x0a\x00\x00\x00\x2c" + struct.pack("<HHHHB", 0, 0, 1, 1, 0) + b"\x02\x02\x44\x01\x00"
+    return head + loop + frame * frames + b"\x3b"
+
+
+class GifTests(unittest.TestCase):
+    def test_real_frames_and_loop(self):
+        info = m.inspect_gif_bytes(gif())
+        self.assertEqual((info["frames"], info["width"], info["height"]), (2, 1, 1))
+        self.assertEqual(info["duration_seconds"], 0.2)
+        self.assertTrue(info["infinite_loop"])
+        self.assertFalse(info["pixels_decoded"])
+
+    def test_static_wrong_type_and_truncation_rejected(self):
+        for data in (gif(1), b"\x89PNG\r\n\x1a\n", gif()[:-2], gif() + b"junk"):
+            with self.subTest(data=data[:12]):
+                with self.assertRaises(ValueError):
+                    m.inspect_gif_bytes(data)
+
+    def test_actual_file_budget(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "scene.gif"
+            path.write_bytes(gif())
+            self.assertEqual(m.inspect_gif(path)["frames"], 2)
+            with self.assertRaises(ValueError):
+                m.inspect_gif(path, max_bytes=20)
+
 
 class EmbedTests(unittest.TestCase):
-    def test_managed_region_idempotent(self):
+    def test_managed_region_idempotent_and_escaped(self):
         original = "# Title\n\n" + m.START + "\nold\n" + m.END + "\n\n## Keep\n"
-        result = m.update_markdown(original, ASSET, "https://example.org/movie.mp4", "Download")
-        self.assertIn("\n\n" + ASSET + "\n\n[Download]", result)
-        self.assertEqual(m.update_markdown(result, ASSET, "https://example.org/movie.mp4", "Download"), result)
+        entry = {**ENTRY, "alt": 'Use "motion" & <type>'}
+        result = m.update_markdown(original, [entry])
+        self.assertIn('alt="Use &quot;motion&quot; &amp; &lt;type&gt;" width="100%"', result)
+        self.assertIn('<a href="docs/guide.md"><img ', result)
+        self.assertNotIn("<video", result)
+        self.assertEqual(m.update_markdown(result, [entry]), result)
         self.assertTrue(result.endswith("\n\n## Keep\n"))
-    def test_exact_replace_and_crlf(self):
-        text = "# Title\r\n\r\nold-player\r\n\r\n## Keep\r\n"
-        out = m.update_markdown(text, ASSET, replace_line="old-player")
+
+    def test_exact_replace_preserves_crlf(self):
+        text = "# Title\r\nold-player\r\n## Keep\r\n"
+        out = m.update_markdown(text, [ENTRY], replace_line="old-player")
         self.assertNotIn("old-player", out)
         self.assertNotIn("\n", out.replace("\r\n", ""))
-        self.assertTrue(out.endswith("## Keep\r\n"))
-    def test_ambiguous_or_missing_rejected(self):
-        for text, line in [("x\nx\n", "x"), ("x\n", None), (m.START+"\n"+m.START+"\n"+m.END, None), (m.END+"\n"+m.START, None)]:
+
+    def test_ambiguous_and_fenced_regions_rejected(self):
+        for text, line in [("x\nx\n", "x"), ("x\n", None), (m.START+"\n"+m.START+"\n"+m.END, None),
+                           (m.END+"\n"+m.START, None), ("~~~md\n"+m.START+"\n"+m.END+"\n~~~\n", None)]:
             with self.subTest(text=text):
                 with self.assertRaises(ValueError):
-                    m.update_markdown(text, ASSET, replace_line=line)
-    def test_fenced_region_rejected(self):
-        with self.assertRaises(ValueError):
-            m.update_markdown("~~~md\n" + m.START + "\n" + m.END + "\n~~~\n", ASSET)
-    def test_invalid_url_rejected(self):
-        for bad in ("https://example.org/video.mp4", ASSET+"?token=secret", "http://github.com/user-attachments/assets/00000000-0000-0000-0000-000000000001"):
-            with self.assertRaises(ValueError):
-                m.make_block(bad)
-    def test_real_file_roundtrip(self):
+                    m.update_markdown(text, [ENTRY], replace_line=line)
+
+    def test_fixed_release_and_safe_links_required(self):
+        for bad in (ASSET.replace("v1.2.0", "latest"), ASSET + "?token=secret", ASSET.replace(".gif", ".mp4"),
+                    ASSET.replace("github.com", "github.com@evil.example"), ASSET.replace("https:", "http:")):
+            with self.subTest(asset=bad):
+                with self.assertRaises(ValueError):
+                    m.make_block([{**ENTRY, "asset": bad}])
+        for bad in ("javascript:alert(1)", "//evil.example/a", "../private.md", "%2e%2e/private.md", "x\nonclick=x"):
+            with self.subTest(href=bad):
+                with self.assertRaises(ValueError):
+                    m.make_block([{**ENTRY, "href": bad}])
+
+    def test_real_file_roundtrip_and_symlink_rejection(self):
         with tempfile.TemporaryDirectory() as tmp:
-            p = Path(tmp) / "README.md"
-            p.write_bytes(b"# title\nold\n")
-            self.assertTrue(m.embed(p, ASSET, None, "Download", "old")["changed"])
-            self.assertFalse(m.embed(p, ASSET, None, "Download", None)["changed"])
-    def test_native_parser(self):
-        parser = m.VideoParser(m.asset_id(ASSET))
-        parser.feed('<a href="'+ASSET+'">not a player</a>')
-        self.assertFalse(parser.found)
-        parser.feed('<video controls><source src="https://cdn.example/'+m.asset_id(ASSET)+'.mp4"></video>')
-        self.assertTrue(parser.found)
+            path = Path(tmp) / "README.md"
+            path.write_text("# title\nold\n", encoding="utf-8")
+            self.assertTrue(m.embed(path, [ENTRY], "old")["changed"])
+            self.assertFalse(m.embed(path, [ENTRY])["changed"])
+            link = Path(tmp) / "alias.md"
+            link.symlink_to(path)
+            with self.assertRaises(ValueError):
+                m.embed(link, [ENTRY])
+
+    def test_camo_and_real_navigation(self):
+        parser = m.GalleryParser(ASSET)
+        parser.feed('<a href="docs/guide.md"><img src="https://camo.example/a" data-canonical-src="'+ASSET+'" alt="A sculpture" width="100%" /></a>')
+        self.assertEqual(parser.matches, [{"width": "100%", "alt": "A sculpture", "href": "docs/guide.md"}])
+        parser.feed('<img src="'+ASSET+'" alt="unlinked" width="100%">')
+        self.assertIsNone(parser.matches[-1]["href"])
+
+
+class VerifyTests(unittest.TestCase):
+    def test_rendered_root_relative_link_and_real_gif_bytes(self):
+        page = ('<a href="/owner/repo/blob/main/docs/guide.md"><img src="https://camo.example/gif" '
+                'data-canonical-src="' + ASSET + '" alt="Point sculpture" width="100%" /></a>').encode()
+        class Response(io.BytesIO):
+            status = 200
+            headers = Message()
+        source = Response(gif())
+        source.headers["Content-Type"] = "image/gif"
+        with patch.object(m, "urlopen", side_effect=[Response(page), source]):
+            result = m.verify("owner/repo", "main", ASSET, ["README.md"], href="docs/guide.md", expected_size=len(gif()))
+        self.assertTrue(result["pages"][0]["link_checked"])
+        self.assertEqual(result["frames"], 2)
+        self.assertFalse(result["browser_animation_tested"])
+
 
 class UploadTests(unittest.TestCase):
-    def test_explicit_publish_required(self):
-        with patch.object(m, "inspect_video") as inspect:
+    def test_explicit_mutation_flag_required(self):
+        with patch.object(m, "inspect_gif") as inspect:
             with self.assertRaises(ValueError):
-                m.upload("owner/repo", "private.mp4", False)
+                m.upload("owner/repo", "v1.2.0", "private.gif", False)
             inspect.assert_not_called()
-    def test_upload_reads_exact_issue(self):
-        info = {"file":"/tmp/clip.mp4","compatible":True,"sha256":"abc"}
-        responses = ["--attach file", json.dumps({"nameWithOwner":"owner/repo","visibility":"PUBLIC","hasIssuesEnabled":True}),
-                     json.dumps({"url":ISSUE,"body":"asset\n\n"+ASSET,"number":42})]
-        with patch.object(m,"inspect_video",return_value=info), patch.object(m,"run",side_effect=responses), patch.object(m.subprocess,"run",return_value=subprocess.CompletedProcess([],0,ISSUE+"\n","")) as gh:
-            out = m.upload("owner/repo","clip.mp4",True)
-            self.assertEqual(out["asset"],ASSET)
-            self.assertEqual(out["issue_number"],42)
-            self.assertIn("--attach",gh.call_args.args[0])
-    def test_partial_failure_reports_existing_issue(self):
-        with patch.object(m,"inspect_video",return_value={"file":"/tmp/clip.mp4","compatible":True,"sha256":"abc"}), patch.object(m,"run",side_effect=["--attach file",json.dumps({"nameWithOwner":"owner/repo","visibility":"PUBLIC","hasIssuesEnabled":True})]), patch.object(m.subprocess,"run",return_value=subprocess.CompletedProcess([],1,ISSUE+"\n","upload failed")):
-            with self.assertRaisesRegex(RuntimeError,ISSUE):
-                m.upload("owner/repo","clip.mp4",True)
+
+    def test_identical_asset_reused_without_upload(self):
+        info = {"file": "/tmp/point-cloud.gif", "size": 100, "sha256": "a"*64, "infinite_loop": True}
+        asset = {"id": 3, "name": "point-cloud.gif", "size": 100, "digest": "sha256:"+"a"*64,
+                 "browser_download_url": ASSET}
+        release = {"assets": [asset], "html_url": "https://github.com/owner/repo/releases/tag/v1.2.0", "draft": False}
+        with patch.object(m, "inspect_gif", return_value=info), patch.object(m, "release_info", return_value=release), patch.object(m, "run") as run:
+            self.assertTrue(m.upload("owner/repo", "v1.2.0", "point-cloud.gif", True)["reused"])
+            run.assert_not_called()
+        asset["digest"] = "sha256:" + "b"*64
+        with self.assertRaisesRegex(ValueError, "different bytes"):
+            m.matching_asset("owner/repo", "v1.2.0", release, info)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -28,7 +28,11 @@
     "bundle:check": "node tools/sync-master-resources.mjs --check",
     "plan:check": "node skills/motion-skills/scripts/production-plan.mjs",
     "inspect:delivery": "node skills/motion-skills/scripts/inspect-delivery.mjs",
-    "check:production": "node --test tools/production-plan.test.mjs tools/delivery.test.mjs"
+    "check:production": "node --test tools/production-plan.test.mjs tools/delivery.test.mjs",
+    "render:gallery": "node tools/render-gallery.mjs",
+    "check:gallery": "node tools/check-gallery.mjs",
+    "readme:gallery": "node tools/gallery-readme.mjs",
+    "publish:gallery": "python3 tools/publish-gallery.py"
   },
   "dependencies": {
     "@napi-rs/canvas": "0.1.100"

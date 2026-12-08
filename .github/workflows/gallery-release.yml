@@ -1,0 +1,43 @@
+name: Publish animated exhibition
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: animated-exhibition-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install renderer and fonts
+        run: |
+          npm ci --no-audit --no-fund
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core fonts-noto-cjk
+      - name: Render the exhibition
+        run: node tools/render-gallery.mjs
+      - name: Decode and inspect every GIF
+        run: node tools/check-gallery.mjs --assets dist/gallery
+      - name: Publish immutable Release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/publish-gallery.py --publish
+      - name: Retain the publication receipt
+        uses: actions/upload-artifact@v4
+        with:
+          name: gallery-publication
+          path: |
+            dist/gallery/manifest.json
+            dist/gallery/published-release.json
+          retention-days: 14

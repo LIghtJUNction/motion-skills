@@ -60,6 +60,13 @@ test('existing-film delivery requires authorization and never routes visual prod
   assert.deepEqual(ids(route({ ...brief, assets: [], publication_authorized: true })), []);
 });
 
+test('existing-GIF delivery uses the Release workflow after authorization', () => {
+  const brief = { mode: 'publish-existing', assets: [asset('finished-gif')] };
+  assert.deepEqual(ids(route(brief)), []);
+  assert.deepEqual(ids(route({ ...brief, publication_authorized: true })), ['github-video-embed']);
+  assert.deepEqual(ids(route({ ...brief, assets: [asset('finished-gif', 'planned')], publication_authorized: true })), []);
+});
+
 test('missing packages and exclusions remain visible without silent fallback', () => {
   const brief = { goals: ['interaction'], assets: [asset('ui-capture')], requested_skills: ['cursor-led-ui-demo'] };
   const missing = available.map(item => item.id === 'cursor-led-ui-demo' ? { ...item, installed: false, status: 'missing', path: null } : item);

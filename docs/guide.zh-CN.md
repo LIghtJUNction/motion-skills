@@ -1,0 +1,60 @@
+# Motion Skills 使用指南
+
+[回到动态展厅](../README.zh-CN.md) · [English](guide.md)
+
+Motion Skills 让模型根据产品的实际用途、受众和证据，选择并组合适合的运动方式。展厅里的几何、示意界面和数学模型展示的是制作方法，具体影片仍需为产品重新设计。
+
+## 安装主技能
+
+先安装一个手动调用的主技能，安装器会让你选择使用的 agent：
+
+```bash
+npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
+```
+
+需要项目级安装时，去掉 `--global`。检查并更新已安装的主技能：
+
+```bash
+npx skills check
+npx skills update motion-skills
+```
+
+主技能已经内置离线技术资料库。全局只注册这一个入口，模型就可以按任务读取和组合其中的制作方法；子技能的说明、脚本和模板作为主技能内部资源保存，无需把每种风格都加入全局技能列表。更新时保留整个技能目录，详见[安装与资料发现规则](../skills/motion-skills/references/installation.md)。
+
+## 手动调用，自动编排
+
+Codex 中使用 `$motion-skills`，Claude Code 中使用 `/motion-skills`。其他模型可直接说“使用 motion-skills 主技能”。
+
+```text
+$motion-skills 为这个项目制作一支 30 秒宣传片。
+先阅读项目，弄清实际用途和受众。
+提出适合它的独立创意，自动选择并组合可用技能，
+完成渲染，并检查最终观看尺寸下的效果。使用 16:9。
+```
+
+```text
+$motion-skills list
+```
+
+可以提供界面录屏、品牌资料、实测数据、受众、时长和发布位置。无需事先指定每个子技能。主技能会识别真正缺少的输入，并给出有依据的制作决定。
+
+每个产品都需要自己的叙事、主体、构图与节奏。替换名字、换颜色或照搬演示片的镜头顺序，都会触发重做要求。明确指定某种风格时，可以沿用其节奏和连续性方法，并重新设计具体内容。
+
+## 从展厅继续探索
+
+每幅 GIF 都可以整体点击，进入对应技能；安装展区链接到可复制命令。图片提供完整的替代文本。本页是展厅的纯文字阅读入口。
+
+- [全部技能目录](../catalog.json)：以这里的当前内容为准。
+- [技能说明与场景选择](guide.md#explore-the-collection)：逐项查看每种方法的作用。
+- [主技能](../skills/motion-skills/SKILL.md)：创意判断、路由和组合。
+- [制作与渲染](guide.md#produce-a-new-scene)：自定义场景与命令。
+- [GIF 展厅的制作方法](gallery.md)：场景源码、编码、Release 和页面生成。
+- [GitHub GIF Gallery 技能](../skills/github-video-embed/SKILL.md)：把全宽 GIF 发布流程用于自己的项目；调用名仍是 `$github-video-embed`。
+- [创建新技能](../skills/create-motion-skill/SKILL.md)：从独立创意出发，准备人类审核所需的材料。
+- [贡献指南](../CONTRIBUTING.md)：添加新的运动语言。
+- [参考素材流水线](reference-pipeline.md)：持续提取通用方法。
+- [历史成片下载](https://github.com/LIghtJUNction/motion-skills/releases)：保留以前的完整影片。
+
+GIF 内的字、按钮外观和图形都属于图像。真正的导航由包裹图片的链接实现，每幅图只有一个目的地。GitHub 的 README GIF 没有页面级暂停控制；需要静态阅读时，可直接使用本指南。
+
+代码、技能文字和原创矢量模板使用 [MIT 许可证](../LICENSE)。外部字体和媒体遵循各自的许可证。

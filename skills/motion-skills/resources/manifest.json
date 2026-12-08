@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "a2512d3f6c9b3299a28960722ca077a22b3fef2d28a5ffd1a9612e6e9053f11b",
+  "catalogDigest": "d0a7cf8940e803c3c20e2699493fb10f1d0898a43b74d5877487cfbbd0a7bf01",
   "techniques": [
     {
       "id": "fable-promo",
@@ -534,38 +534,38 @@
     },
     {
       "id": "github-video-embed",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "entry": "techniques/github-video-embed/REFERENCE.md",
       "files": [
         {
           "path": "assets/templates/reference.svg",
-          "sha256": "367bcbb83c3f4f7d1fc299cad2d51c633e44c8c7478768ff46408440fb6b5e50",
+          "sha256": "d7deaf2f82d902c97298c0095dec9de95a49075cfedd7e25bdcc8f2cd0975101",
           "source": "assets/templates/reference.svg",
-          "sourceSha256": "367bcbb83c3f4f7d1fc299cad2d51c633e44c8c7478768ff46408440fb6b5e50"
+          "sourceSha256": "d7deaf2f82d902c97298c0095dec9de95a49075cfedd7e25bdcc8f2cd0975101"
         },
         {
           "path": "references/procedure.md",
-          "sha256": "b13480d26c1ce28bdf76a84c557740a65a937cc663224aeb81c5e25cf5c324b4",
+          "sha256": "9d6b66e29d444787c63c7d6434fb77ca502d4f024f72900707a7013522d817fe",
           "source": "references/procedure.md",
-          "sourceSha256": "b13480d26c1ce28bdf76a84c557740a65a937cc663224aeb81c5e25cf5c324b4"
+          "sourceSha256": "9d6b66e29d444787c63c7d6434fb77ca502d4f024f72900707a7013522d817fe"
         },
         {
           "path": "scripts/test_video_embed.py",
-          "sha256": "cfc053e0d0b427083108787148c6287c454dc60cecb9330b252bc0d26c013487",
+          "sha256": "6d58e05a3c5f7df610de9084af48c9f2f10a3bc176f80fe55561daa34534b4c3",
           "source": "scripts/test_video_embed.py",
-          "sourceSha256": "cfc053e0d0b427083108787148c6287c454dc60cecb9330b252bc0d26c013487"
+          "sourceSha256": "6d58e05a3c5f7df610de9084af48c9f2f10a3bc176f80fe55561daa34534b4c3"
         },
         {
           "path": "scripts/video-embed.py",
-          "sha256": "731b0c1b3a8e51920dfc382da9f36eb4f37154a44b6a41461dd9ae28a0ee0068",
+          "sha256": "17e281c5a13e9f583bdc63849bc99a8aacd7f54ee30327fce624ebb96e1c2580",
           "source": "scripts/video-embed.py",
-          "sourceSha256": "731b0c1b3a8e51920dfc382da9f36eb4f37154a44b6a41461dd9ae28a0ee0068"
+          "sourceSha256": "17e281c5a13e9f583bdc63849bc99a8aacd7f54ee30327fce624ebb96e1c2580"
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "022804a1f780d40e06f2fdc143f541943b96687950fbe14f5cc676b466382ba7",
+          "sha256": "282864c658418344279e84f51a0f0e1fabbd4e82e1676a3f061a95e5fc957b06",
           "source": "SKILL.md",
-          "sourceSha256": "a1239ee47d34a6808064b57e96fadda9846321fddff78f90cdf4dba217f6a606"
+          "sourceSha256": "58591d90f574b3c7ddb99cb3b30a3111b0b749348bc70d4971f39db25c769c23"
         }
       ]
     },

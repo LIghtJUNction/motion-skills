@@ -15,7 +15,7 @@ Accept natural language after the skill name. The user can provide a product or 
 - `$motion-skills list`: list capabilities and their available resource paths.
 - `$motion-skills` followed by a brief: research the product, choose an original concept, compose skills, render and inspect the video.
 - `$motion-skills` followed by a request to create or extract a reusable skill: select `create-motion-skill` and follow its authoring workflow.
-- `$motion-skills` followed by an existing film and a publication request: route to the delivery child; retain the existing film.
+- `$motion-skills` followed by an existing GIF or film and a README publication request: route to the delivery child; publish a full-width Release-hosted GIF, converting a film excerpt when necessary.
 - A direct child invocation can pin a technique. Adapt the story and composition to the product and explain any missing input that prevents its use.
 
 Read [references/catalog.json](references/catalog.json). Run `node scripts/list-skills.mjs` from this package for availability. Installing only this entry point includes an offline technique resource library; its children are not registered as additional global skills. Load the returned `path` for each selected technique, then only its relevant linked references. Resolve helper and asset paths relative to `package_root`. Do not assume that a child is a sibling or that its instruction file is named `SKILL.md`.

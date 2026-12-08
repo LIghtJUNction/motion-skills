@@ -1,0 +1,107 @@
+# Motion Skills — the collection guide
+
+[Return to the animated exhibition](../README.md) · [中文使用说明](guide.zh-CN.md)
+
+Motion Skills helps an agent turn a product brief into a film with its own narrative, imagery and rhythm. Invoke the director, describe the audience and the idea to communicate, and let it choose suitable techniques. The exhibition demonstrates the collection through original geometric studies; its illustrated interfaces and mathematical models do not claim measured product results.
+
+## Install the director
+
+Install the manual entry point first:
+
+```bash
+npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
+```
+
+Choose the intended agent when the installer asks. Omit `--global` for a project installation. Check and update an existing installation with:
+
+```bash
+npx skills check
+npx skills update motion-skills
+```
+
+The director contains the offline technique library inside its own package. One registered global skill can discover, select and combine those references without installing every technique as a separate global entry. The bundled scripts, templates and references stay together when the package is updated. Read the [installation contract](../skills/motion-skills/references/installation.md) for discovery and integrity checks.
+
+Standalone technique packages remain available for users who deliberately want a direct child invocation. The [Skills CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) covers agent selection and installation options.
+
+## Give it a real brief
+
+In Codex, use `$motion-skills`; in Claude Code, use `/motion-skills`. Other hosts can use an explicit instruction to use the `motion-skills` director.
+
+```text
+$motion-skills Make a 30-second film for this repository.
+Read what the product actually does and who it helps.
+Develop an original visual idea, choose suitable skills,
+render the film, and inspect it at the intended viewing size.
+Use 16:9. Make the product mechanism visible.
+```
+
+```text
+$motion-skills list
+```
+
+You can supply recordings, brand assets, verified data, a target audience, duration, aspect ratio and a destination. The director states practical assumptions and asks only when a missing input blocks production. You do not need to name every technique. An explicit style request can preserve a style's rhythm while the subject, story and imagery are designed for your product.
+
+The director compares distinct concepts before producing scenes. Renaming a demonstration, recoloring it, changing a random seed or repeating its shot order does not make a new product film. Read the [originality rules](../skills/motion-skills/references/originality.md), [routing contract](../skills/motion-skills/references/routing.md) and [composition rules](../skills/motion-skills/references/composition.md).
+
+## Explore the collection
+
+The [machine-readable catalog](../catalog.json) is the complete, current index. The exhibition is a curated path through these mechanisms:
+
+| What you want to communicate | Technique |
+| --- | --- |
+| A recognizable volume assembled from stable points | [Cinematic Point Cloud](../skills/cinematic-point-cloud/SKILL.md) |
+| Depth, hierarchy and relationships between layers | [Spatial Interface Motion](../skills/spatial-interface-motion/SKILL.md) |
+| Readable wording with deliberate arrivals and local changes | [Soft Type Reveals](../skills/soft-type-reveals/SKILL.md) |
+| Direction and movement through a spatial field | [Field Flow Overlay](../skills/field-flow-overlay/SKILL.md) |
+| Context and focus in a stable map | [Semantic Atlas Camera](../skills/semantic-atlas-camera/SKILL.md) |
+| A coherent identity across different colors and compositions | [Palette-led Montage](../skills/palette-led-montage/SKILL.md) |
+| An original invariant across contrasting media and changing cadence | [Fable Promo](../skills/fable-promo/SKILL.md) |
+| Hidden content revealed through meaningful openings | [Layered Mask Reveal](../skills/layered-mask-reveal/SKILL.md) |
+| A silhouette that survives a black/white boundary | [Figure-ground Inversion](../skills/figure-ground-inversion/SKILL.md) |
+| A visible user action and its result | [Cursor-led UI Demo](../skills/cursor-led-ui-demo/SKILL.md) |
+| Bounded feedback around an action | [Reactive Icon Field](../skills/reactive-icon-field/SKILL.md) |
+| How an operation produces an output history | [Causal Scan Trace](../skills/causal-scan-trace/SKILL.md) |
+| An annotation that stays attached to a moving feature | [Subject Registered Overlays](../skills/subject-registered-overlays/SKILL.md) |
+| Outcomes compared on an honest shared scale | [Synchronized Comparison](../skills/synchronized-comparison/SKILL.md) |
+| Author a new technique and prepare it for human review | [Create Motion Skill](../skills/create-motion-skill/SKILL.md) |
+| Release-hosted, full-width README animation | [GitHub GIF Gallery](../skills/github-video-embed/SKILL.md) |
+
+The delivery package retains the invocation `$github-video-embed`; its workflow now publishes GIFs to Releases and embeds full-width images. A finished film can supply a short GIF excerpt. README publication uses GIFs.
+
+## Produce a new scene
+
+For the included Canvas renderer, use Node.js 20 or newer, FFmpeg and DejaVu Sans. The project has one pinned Node dependency, `@napi-rs/canvas`. Render sources and authored SVGs stay in Git; finished media lives in Releases.
+
+```bash
+git clone https://github.com/LIghtJUNction/motion-skills.git
+cd motion-skills
+npm ci
+npm run validate
+```
+
+Author a scene that exports `render(ctx, seconds, width, height)` and give it an explicit duration:
+
+```bash
+npm run render -- --scene /absolute/product-scene.mjs --duration 30 --output dist/product.mp4
+```
+
+The default scene reproduces the repository's first demonstration. New commissions need their own scene code. For production details, see the [renderer guide](production.md) and [creative diversity checks](creative-diversity.md). The [release archive](https://github.com/LIghtJUNction/motion-skills/releases) retains earlier films for download.
+
+## Build or publish an animated README
+
+The [exhibition production guide](gallery.md) explains the scene sources, GIF encoding, page generation and release checks. The [GitHub GIF Gallery skill](../skills/github-video-embed/SKILL.md) applies that delivery workflow to another project.
+
+Each exhibition image is one real link. The title and instruction are drawn into the animation; the HTML anchor carries the destination. Alternative text describes the information and action, and this text guide preserves copyable commands and an accessible reading route. GIFs do not provide per-element buttons or a page-level pause control on GitHub.
+
+## Extend the collection
+
+Read [CONTRIBUTING.md](../CONTRIBUTING.md) for the package contract. A new technique belongs in `skills/`, with a concise `SKILL.md`, focused references, agent metadata, and neutral SVG studies. Register it in `catalog.json`, refresh the director's catalog, and validate it:
+
+```bash
+npm run catalog:sync
+npm run validate
+```
+
+The [reference pipeline](reference-pipeline.md) supports resumable processing of a reference inbox. The [Android probe](../tools/android/README.md) extracts lightweight previews on an authorized device. Private footage and analysis stay outside Git.
+
+Code, skill instructions and original vector studies use the [MIT license](../LICENSE). External media and fonts retain their own licenses.

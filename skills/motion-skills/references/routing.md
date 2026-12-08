@@ -59,4 +59,4 @@ An unsupported goal produces a blocker rather than a fallback hero template. A r
 
 ## Delivery
 
-`list` enumerates availability without selecting a production sequence. `publish-existing` requires an available `finished-video` asset and publication authorization, then selects only `github-video-embed`. Its presence in the catalog does not authorize an upload. A new-film-plus-publication request finishes and verifies production before invoking this delivery stage.
+`list` enumerates availability without selecting a production sequence. `publish-existing` requires an available `finished-gif` asset or `finished-video` conversion source and publication authorization, then selects only `github-video-embed` for Release-hosted GIF delivery. Its presence in the catalog does not authorize an upload. A new-film-plus-publication request finishes and verifies production before invoking this delivery stage.

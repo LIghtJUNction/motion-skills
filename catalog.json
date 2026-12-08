@@ -389,15 +389,16 @@
     },
     {
       "id": "github-video-embed",
-      "name": "GitHub Video Embed",
-      "version": "0.1.0",
+      "name": "GitHub GIF Gallery",
+      "version": "0.2.0",
       "path": "skills/github-video-embed",
-      "description": "Upload authorized video attachments, embed native GitHub README players, and verify delivery without Git media blobs.",
+      "description": "Publish authorized GIFs to a fixed GitHub Release, embed full-width linked README images, and verify delivery without tracking rendered media in Git.",
       "tags": [
-        "delivery",
         "github",
+        "release",
+        "gif",
         "readme",
-        "video"
+        "gallery"
       ],
       "preview": "skills/github-video-embed/assets/templates/reference.svg",
       "kind": "delivery",
@@ -407,6 +408,7 @@
         ],
         "requires_any": [
           [
+            "finished-gif",
             "finished-video"
           ]
         ],
