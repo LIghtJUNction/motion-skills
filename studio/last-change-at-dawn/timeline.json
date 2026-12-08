@@ -1,0 +1,626 @@
+{
+  "title": "最后一处",
+  "duration": 27.6,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "direction": "Adult anime portrait assets and actual photography. Quiet urban late-night dialogue with an understated dawn reversal.",
+  "lines": [
+    {
+      "id": "01",
+      "speaker": "A",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "再改最后一处，我就睡。",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "intent": "tired but still confidently bargaining for one final edit",
+      "file": "phrases/01.wav",
+      "raw_file": "phrases/01.mp3",
+      "duration": 2.169271,
+      "raw_duration": 2.712,
+      "trim_start": 0.133667,
+      "gain_db": -3.633,
+      "word_boundaries": [
+        {
+          "text": "再",
+          "start": 0,
+          "end": 0.15383,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "改",
+          "start": 0.15383,
+          "end": 0.32883,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "最后",
+          "start": 0.35383,
+          "end": 0.71633,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "一",
+          "start": 0.72883,
+          "end": 0.87883,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "处",
+          "start": 0.87883,
+          "end": 1.17883,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "我",
+          "start": 1.40383,
+          "end": 1.52883,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "就",
+          "start": 1.54133,
+          "end": 1.70383,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "睡",
+          "start": 1.70383,
+          "end": 2.01633,
+          "source": "provider_word_boundary"
+        }
+      ],
+      "sample_rate": 48000,
+      "peak_dbfs": -6.836,
+      "listening_review": "not_performed",
+      "style_control": "Punctuation and supported rate/pitch only; intent is direction, not an engine style guarantee",
+      "start": 1.1,
+      "end": 3.269271
+    },
+    {
+      "id": "02",
+      "speaker": "B",
+      "voice": "zh-CN-XiaoyiNeural",
+      "text": "这句话，两小时前听过了。",
+      "rate": "-3%",
+      "pitch": "+0Hz",
+      "intent": "quiet dry reminder, no exaggerated teasing",
+      "file": "phrases/02.wav",
+      "raw_file": "phrases/02.mp3",
+      "duration": 2.345479,
+      "raw_duration": 3.24,
+      "trim_start": 0.148792,
+      "gain_db": -0.519,
+      "word_boundaries": [
+        {
+          "text": "这",
+          "start": 0,
+          "end": 0.18471,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "句",
+          "start": 0.18471,
+          "end": 0.30071,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "话",
+          "start": 0.30071,
+          "end": 0.61,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "两小时",
+          "start": 0.85483,
+          "end": 1.39604,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "前",
+          "start": 1.39604,
+          "end": 1.61512,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "听",
+          "start": 1.628,
+          "end": 1.83417,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "过",
+          "start": 1.83421,
+          "end": 2.00171,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "了",
+          "start": 2.00171,
+          "end": 2.18212,
+          "source": "provider_word_boundary"
+        }
+      ],
+      "sample_rate": 48000,
+      "peak_dbfs": -7.039,
+      "listening_review": "not_performed",
+      "style_control": "Punctuation and supported rate/pitch only; intent is direction, not an engine style guarantee",
+      "start": 4.0,
+      "end": 6.345479
+    },
+    {
+      "id": "03",
+      "speaker": "A",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "那时候的最后一处，已经改完了。",
+      "rate": "+2%",
+      "pitch": "+0Hz",
+      "intent": "a small defensive explanation, conversational and matter of fact",
+      "file": "phrases/03.wav",
+      "raw_file": "phrases/03.mp3",
+      "duration": 2.603292,
+      "raw_duration": 3.144,
+      "trim_start": 0.137937,
+      "gain_db": -1.958,
+      "word_boundaries": [
+        {
+          "text": "那时候",
+          "start": 0,
+          "end": 0.43902,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "的",
+          "start": 0.43902,
+          "end": 0.52481,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "最后",
+          "start": 0.54931,
+          "end": 0.89244,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "一",
+          "start": 0.90473,
+          "end": 1.06402,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "处",
+          "start": 1.06402,
+          "end": 1.35815,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "已经",
+          "start": 1.54198,
+          "end": 1.79931,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "改完",
+          "start": 1.81156,
+          "end": 2.24048,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "了",
+          "start": 2.24048,
+          "end": 2.44881,
+          "source": "provider_word_boundary"
+        }
+      ],
+      "sample_rate": 48000,
+      "peak_dbfs": -7.378,
+      "listening_review": "not_performed",
+      "style_control": "Punctuation and supported rate/pitch only; intent is direction, not an engine style guarantee",
+      "start": 7.1,
+      "end": 9.703292
+    },
+    {
+      "id": "04",
+      "speaker": "B",
+      "voice": "zh-CN-XiaoyiNeural",
+      "text": "那现在呢？",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "intent": "brief patient question, gentle skeptical turn",
+      "file": "phrases/04.wav",
+      "raw_file": "phrases/04.mp3",
+      "duration": 0.970708,
+      "raw_duration": 1.872,
+      "trim_start": 0.143937,
+      "gain_db": -2.699,
+      "word_boundaries": [
+        {
+          "text": "那",
+          "start": 0,
+          "end": 0.10556,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "现在",
+          "start": 0.11881,
+          "end": 0.57094,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "呢",
+          "start": 0.57094,
+          "end": 0.81031,
+          "source": "provider_word_boundary"
+        }
+      ],
+      "sample_rate": 48000,
+      "peak_dbfs": -9.586,
+      "listening_review": "not_performed",
+      "style_control": "Punctuation and supported rate/pitch only; intent is direction, not an engine style guarantee",
+      "start": 10.7,
+      "end": 11.670708
+    },
+    {
+      "id": "05",
+      "speaker": "A",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "现在……是新的一处。",
+      "rate": "-4%",
+      "pitch": "+0Hz",
+      "intent": "hesitation before a shameless but subdued answer",
+      "file": "phrases/05.wav",
+      "raw_file": "phrases/05.mp3",
+      "duration": 1.931146,
+      "raw_duration": 2.496,
+      "trim_start": 0.136375,
+      "gain_db": -1.635,
+      "word_boundaries": [
+        {
+          "text": "现在",
+          "start": 0,
+          "end": 0.56467,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "是",
+          "start": 0.773,
+          "end": 0.92925,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "新",
+          "start": 0.94229,
+          "end": 1.18967,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "的",
+          "start": 1.18967,
+          "end": 1.29383,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "一",
+          "start": 1.30688,
+          "end": 1.46313,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "处",
+          "start": 1.46313,
+          "end": 1.77563,
+          "source": "provider_word_boundary"
+        }
+      ],
+      "sample_rate": 48000,
+      "peak_dbfs": -7.28,
+      "listening_review": "not_performed",
+      "style_control": "Punctuation and supported rate/pitch only; intent is direction, not an engine style guarantee",
+      "start": 12.4,
+      "end": 14.331146
+    },
+    {
+      "id": "06",
+      "speaker": "B",
+      "voice": "zh-CN-XiaoyiNeural",
+      "text": "行。那我先说晚安。",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "intent": "warm resignation and a soft farewell",
+      "file": "phrases/06.wav",
+      "raw_file": "phrases/06.mp3",
+      "duration": 2.227333,
+      "raw_duration": 3.12,
+      "trim_start": 0.14625,
+      "gain_db": -1.496,
+      "word_boundaries": [
+        {
+          "text": "行",
+          "start": 0,
+          "end": 0.43004,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "那",
+          "start": 1.02479,
+          "end": 1.16954,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "我",
+          "start": 1.16954,
+          "end": 1.27479,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "先",
+          "start": 1.28796,
+          "end": 1.4985,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "说",
+          "start": 1.4985,
+          "end": 1.64325,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "晚安",
+          "start": 1.65637,
+          "end": 2.05112,
+          "source": "provider_word_boundary"
+        }
+      ],
+      "sample_rate": 48000,
+      "peak_dbfs": -9.47,
+      "listening_review": "not_performed",
+      "style_control": "Punctuation and supported rate/pitch only; intent is direction, not an engine style guarantee",
+      "start": 16.0,
+      "end": 18.227333
+    },
+    {
+      "id": "07",
+      "speaker": "A",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "晚安。",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "intent": "distracted but affectionate, looking back at the screen",
+      "file": "phrases/07.wav",
+      "raw_file": "phrases/07.mp3",
+      "duration": 0.637437,
+      "raw_duration": 1.872,
+      "trim_start": 0.153729,
+      "gain_db": -3.693,
+      "word_boundaries": [
+        {
+          "text": "晚安",
+          "start": 0,
+          "end": 0.49469,
+          "source": "provider_word_boundary"
+        }
+      ],
+      "sample_rate": 48000,
+      "peak_dbfs": -8.026,
+      "listening_review": "not_performed",
+      "style_control": "Punctuation and supported rate/pitch only; intent is direction, not an engine style guarantee",
+      "start": 19.1,
+      "end": 19.737437
+    },
+    {
+      "id": "08",
+      "speaker": "B",
+      "voice": "zh-CN-XiaoyiNeural",
+      "text": "哦。",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "intent": "small realization while noticing dawn; separate take permits a real held beat",
+      "file": "phrases/08.wav",
+      "raw_file": "phrases/08.mp3",
+      "duration": 0.488896,
+      "raw_duration": 1.872,
+      "trim_start": 0.171792,
+      "gain_db": -4.882,
+      "word_boundaries": [
+        {
+          "text": "哦",
+          "start": 0,
+          "end": 0.31296,
+          "source": "provider_word_boundary"
+        }
+      ],
+      "sample_rate": 48000,
+      "peak_dbfs": -11.641,
+      "listening_review": "not_performed",
+      "style_control": "Punctuation and supported rate/pitch only; intent is direction, not an engine style guarantee",
+      "start": 22.2,
+      "end": 22.688896
+    },
+    {
+      "id": "09",
+      "speaker": "B",
+      "voice": "zh-CN-XiaoyiNeural",
+      "text": "早安。",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "intent": "quiet dry payoff, not a big announcement",
+      "file": "phrases/09.wav",
+      "raw_file": "phrases/09.mp3",
+      "duration": 0.6215,
+      "raw_duration": 1.872,
+      "trim_start": 0.151896,
+      "gain_db": -1.193,
+      "word_boundaries": [
+        {
+          "text": "早安",
+          "start": 0,
+          "end": 0.43002,
+          "source": "provider_word_boundary"
+        }
+      ],
+      "sample_rate": 48000,
+      "peak_dbfs": -7.887,
+      "listening_review": "not_performed",
+      "style_control": "Punctuation and supported rate/pitch only; intent is direction, not an engine style guarantee",
+      "start": 23.6,
+      "end": 24.2215
+    }
+  ],
+  "captions": [
+    {
+      "line_id": "01",
+      "speaker": "A",
+      "text": "再改最后一处，我就睡。",
+      "start": 1.07,
+      "end": 3.449271
+    },
+    {
+      "line_id": "02",
+      "speaker": "B",
+      "text": "这句话，两小时前听过了。",
+      "start": 3.97,
+      "end": 6.525479
+    },
+    {
+      "line_id": "03",
+      "speaker": "A",
+      "text": "那时候的最后一处，已经改完了。",
+      "start": 7.069999999999999,
+      "end": 9.883291999999999
+    },
+    {
+      "line_id": "04",
+      "speaker": "B",
+      "text": "那现在呢？",
+      "start": 10.67,
+      "end": 11.850708
+    },
+    {
+      "line_id": "05",
+      "speaker": "A",
+      "text": "现在……是新的一处。",
+      "start": 12.370000000000001,
+      "end": 14.511146
+    },
+    {
+      "line_id": "06",
+      "speaker": "B",
+      "text": "行。那我先说晚安。",
+      "start": 15.97,
+      "end": 18.407333
+    },
+    {
+      "line_id": "07",
+      "speaker": "A",
+      "text": "晚安。",
+      "start": 19.07,
+      "end": 19.917437
+    },
+    {
+      "line_id": "08",
+      "speaker": "B",
+      "text": "哦。",
+      "start": 22.169999999999998,
+      "end": 22.868896
+    },
+    {
+      "line_id": "09",
+      "speaker": "B",
+      "text": "早安。",
+      "start": 23.57,
+      "end": 24.4015
+    }
+  ],
+  "music_silence": [
+    [
+      19.85,
+      23.55
+    ]
+  ],
+  "audio_events": [
+    {
+      "type": "keyboard",
+      "time": 0.16,
+      "gain": 0.55,
+      "pan": -0.3
+    },
+    {
+      "type": "keyboard",
+      "time": 0.51,
+      "gain": 0.48,
+      "pan": -0.24
+    },
+    {
+      "type": "cup",
+      "time": 6.58,
+      "gain": 0.32,
+      "pan": 0.26
+    },
+    {
+      "type": "keyboard",
+      "time": 9.98,
+      "gain": 0.34,
+      "pan": -0.3
+    },
+    {
+      "type": "keyboard",
+      "time": 14.7,
+      "gain": 0.34,
+      "pan": -0.3
+    },
+    {
+      "type": "cup",
+      "time": 20.02,
+      "gain": 0.34,
+      "pan": 0.18
+    },
+    {
+      "type": "clock",
+      "time": 20.94,
+      "gain": 0.2,
+      "pan": 0.1
+    },
+    {
+      "type": "clock",
+      "time": 21.94,
+      "gain": 0.17,
+      "pan": 0.1
+    }
+  ],
+  "events": [
+    {
+      "id": "opening-keystroke",
+      "time": 0.16
+    },
+    {
+      "id": "last-one",
+      "time": 1.1
+    },
+    {
+      "id": "two-hours",
+      "time": 4.0
+    },
+    {
+      "id": "new-last-one",
+      "time": 12.4
+    },
+    {
+      "id": "good-night",
+      "time": 19.1
+    },
+    {
+      "id": "realisation",
+      "time": 22.2
+    },
+    {
+      "id": "dawn-reveal",
+      "time": 22.9
+    },
+    {
+      "id": "good-morning",
+      "time": 23.6
+    }
+  ],
+  "visual_method": "Asset-based cutout compositing, three authored expressions per character, photographic cutaways, motivated camera and lighting. No phonetic lip-sync claim.",
+  "review_record": "review.json"
+}

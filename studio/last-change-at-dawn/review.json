@@ -1,0 +1,139 @@
+{
+  "title": "最后一处",
+  "status": "candidate_awaiting_user_review",
+  "user_acceptance": "pending",
+  "recommendation_eligible": false,
+  "created_date": "2026-12-09",
+  "artifact": {
+    "file": "last-change-at-dawn.mp4",
+    "sha256": "0e3f2a8c77efe5f2845388acd36e3ad3b3415eb7f3192ce9a5270422fc45028b",
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "27.600000",
+        "nb_frames": "828"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "27.600000",
+        "nb_frames": "1295"
+      }
+    ],
+    "format": {
+      "duration": "27.600000",
+      "size": "7413958"
+    },
+    "decoded_successfully": true,
+    "aac_measurement": {
+      "input_i": "-16.86",
+      "input_tp": "-2.07",
+      "input_lra": "8.10"
+    },
+    "frames": [
+      {
+        "file": "frame-01.png",
+        "frame": 60,
+        "time": 2.0
+      },
+      {
+        "file": "frame-02.png",
+        "frame": 150,
+        "time": 5.0
+      },
+      {
+        "file": "frame-03.png",
+        "frame": 201,
+        "time": 6.7
+      },
+      {
+        "file": "frame-04.png",
+        "frame": 249,
+        "time": 8.3
+      },
+      {
+        "file": "frame-05.png",
+        "frame": 402,
+        "time": 13.4
+      },
+      {
+        "file": "frame-06.png",
+        "frame": 540,
+        "time": 18.0
+      },
+      {
+        "file": "frame-07.png",
+        "frame": 686,
+        "time": 22.866666666666667
+      },
+      {
+        "file": "frame-08.png",
+        "frame": 687,
+        "time": 22.9
+      },
+      {
+        "file": "frame-09.png",
+        "frame": 720,
+        "time": 24.0
+      }
+    ],
+    "listening_review": "not_performed"
+  },
+  "previous_rejected_example": {
+    "path": "../chinese-nailed-it",
+    "status": "user_rejected",
+    "sha256": "c290a9739befa678f1205dc4fd6202b82475e254ab8e9900d6306f335c3b5ea1",
+    "scope": "User rejected the juvenile cartoon visual style; cute and anime remained allowed. Real assets and textures were encouraged."
+  },
+  "visual_review": {
+    "reviewer": "AI visual inspection; not user acceptance",
+    "scope": "Actual encoded-frame contact sheet, plus full-resolution frames immediately before and at the dawn cut.",
+    "frames_reviewed": [
+      2.0,
+      5.0,
+      6.7,
+      8.3,
+      13.4,
+      18.0,
+      22.8666667,
+      22.9,
+      24.0
+    ],
+    "findings": [
+      "Adult-proportion anime portraits and actual photographic materials are present.",
+      "Single-character reverse shots no longer contain unintended half-faces at the outer edge.",
+      "Caption text is complete and legible in the sampled speaking frames.",
+      "Frame 686 remains a night room; frame 687 first shows the morning window."
+    ],
+    "corrections_applied": [
+      "Removed cropped listener faces from close reverse shots.",
+      "Applied light background blur to the morning photograph."
+    ]
+  },
+  "audio_review": {
+    "listening_review": "not_performed",
+    "measurement_scope": "Decoded final AAC; integrated loudness -16.86 LUFS and true peak -2.07 dBTP.",
+    "voice_source": "Two neural Chinese adult-pitch preset voices, no voice cloning.",
+    "music_and_effects": "Original procedural synthesis; not live object recordings.",
+    "music_silence": [
+      19.85,
+      23.55
+    ]
+  },
+  "playback_review": {
+    "full_decode": "passed",
+    "real_time_audiovisual_playback": "not_performed"
+  },
+  "method": "Three-expression original portrait atlases, small root movement, photographic still cutaways and camera reframing; no phonetic lip-sync claim.",
+  "source_media_policy": "Text source in Git; exact binary image/audio inputs in a separately delivered production archive."
+}

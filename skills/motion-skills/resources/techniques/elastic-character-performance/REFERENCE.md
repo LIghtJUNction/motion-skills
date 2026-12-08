@@ -16,6 +16,8 @@ For cute cartoon conversations, character comedy or a spoken reversal, read [dia
 
 For cute or anime dialogue, apply the visual-age and media calibration in [dialogue comedy](references/dialogue-comedy.md#calibrate-the-characters-visual-age-and-medium). Inspect the actual cast artwork and representative composition before choosing a rig. When the user asks for supplied, generated or sourced artwork and textures, make those assets visible in the final scene; do not lower the design to a convenient procedural mascot.
 
+For adult anime portrait dialogue composed with real photographs and textures, read [asset-based anime dialogue](references/asset-based-anime-dialogue.md). It covers expression atlases, photographic cropping and depth cues, lighting integration, reverse shots, inserts and withholding a visual reveal until its story event. Describe the available portrait controls honestly and retain the candidate's actual review status.
+
 ## Build a transferable performance
 
 Read [character direction](references/character-direction.md) before blocking a character in a new setting. Separate three inputs: an identity specification, an interaction scene and an action score. Treat “any scene / any action” as replaceable inputs that require scene-specific staging and validation. Choose the renderer and available controls for the requested result; a prompt or a seed does not supply missing geometry, motion control or verified continuity.

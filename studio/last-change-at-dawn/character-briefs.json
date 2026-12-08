@@ -1,0 +1,21 @@
+{
+  "purpose": "Creative brief for the original portrait assets; not a claim of deterministic regeneration or a verbatim tool request log.",
+  "generator": "Built-in imagegen",
+  "created_date": "2026-12-09",
+  "layout": "1536x1024 transparent PNG. Three 512x1024 waist-up expression cells per original adult character.",
+  "shared_direction": "Refined contemporary anime illustration, adult facial and shoulder proportions, fine hair and fabric detail, understated everyday clothes, cool night fill with a warm rim light; expressive through small facial changes.",
+  "characters": [
+    {
+      "file": "assets/character-a.png",
+      "appearance": "Young adult woman, chestnut shoulder-length hair, amber-brown eyes, charcoal cardigan over an ivory tee.",
+      "expressions_left_to_right": ["quietly confident speaking smile", "caught making an excuse, subtle wry smile", "sleep-deprived realization, mildly surprised eyes and slightly open mouth"]
+    },
+    {
+      "file": "assets/character-b.png",
+      "appearance": "Distinct young adult woman, blue-black low ponytail, gray-blue eyes, navy jacket over a dark high-neck top.",
+      "expressions_left_to_right": ["deadpan listener", "knowing conversational smile", "soft amused realization while looking toward the morning window"],
+      "style_reference": "The generated A atlas was used to keep illustration treatment consistent; B has a distinct original identity."
+    }
+  ],
+  "reproducibility": "The asset manifest binds the exact generated PNG bytes by SHA-256. A new generation would be a new visual interpretation."
+}

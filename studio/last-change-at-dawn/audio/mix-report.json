@@ -1,0 +1,157 @@
+{
+  "title": "最后一处",
+  "duration": 27.6,
+  "sample_rate": 48000,
+  "channels": 2,
+  "voice_source": "Microsoft Edge Read Aloud neural service presets",
+  "music_source": "Original procedural electric-piano-like chords, bass and brushes; no reference music reused.",
+  "effects_source": "Procedural keyboard, ceramic cup and clock approximations; not live recordings.",
+  "shared_plan": "timeline.json",
+  "music_silence": [
+    [
+      19.85,
+      23.55
+    ]
+  ],
+  "audio_events": [
+    {
+      "type": "keyboard",
+      "time": 0.16,
+      "gain": 0.55,
+      "pan": -0.3
+    },
+    {
+      "type": "keyboard",
+      "time": 0.51,
+      "gain": 0.48,
+      "pan": -0.24
+    },
+    {
+      "type": "cup",
+      "time": 6.58,
+      "gain": 0.32,
+      "pan": 0.26
+    },
+    {
+      "type": "keyboard",
+      "time": 9.98,
+      "gain": 0.34,
+      "pan": -0.3
+    },
+    {
+      "type": "keyboard",
+      "time": 14.7,
+      "gain": 0.34,
+      "pan": -0.3
+    },
+    {
+      "type": "cup",
+      "time": 20.02,
+      "gain": 0.34,
+      "pan": 0.18
+    },
+    {
+      "type": "clock",
+      "time": 20.94,
+      "gain": 0.2,
+      "pan": 0.1
+    },
+    {
+      "type": "clock",
+      "time": 21.94,
+      "gain": 0.17,
+      "pan": 0.1
+    }
+  ],
+  "effect_gain_calibration": 0.12,
+  "master_loudness": {
+    "input_i": "-16.85",
+    "input_tp": "-2.06",
+    "input_lra": "8.10",
+    "input_thresh": "-28.05",
+    "output_i": "-16.73",
+    "output_tp": "-2.07",
+    "output_lra": "5.80",
+    "output_thresh": "-27.89",
+    "normalization_type": "dynamic",
+    "target_offset": "0.23"
+  },
+  "premaster_loudness": {
+    "input_i": "-24.04",
+    "input_tp": "-9.80",
+    "input_lra": "8.60",
+    "input_thresh": "-35.25",
+    "output_i": "-16.39",
+    "output_tp": "-1.95",
+    "output_lra": "5.80",
+    "output_thresh": "-27.59",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.11"
+  },
+  "stem_balance": [
+    {
+      "line": "01",
+      "voice_dbfs": -25.72,
+      "music_dbfs": -46.44,
+      "voice_over_music_db": 20.73,
+      "effects_dbfs": -240.0
+    },
+    {
+      "line": "02",
+      "voice_dbfs": -25.26,
+      "music_dbfs": -46.39,
+      "voice_over_music_db": 21.13,
+      "effects_dbfs": -240.0
+    },
+    {
+      "line": "03",
+      "voice_dbfs": -24.9,
+      "music_dbfs": -43.88,
+      "voice_over_music_db": 18.98,
+      "effects_dbfs": -240.0
+    },
+    {
+      "line": "04",
+      "voice_dbfs": -25.07,
+      "music_dbfs": -46.2,
+      "voice_over_music_db": 21.13,
+      "effects_dbfs": -240.0
+    },
+    {
+      "line": "05",
+      "voice_dbfs": -25.23,
+      "music_dbfs": -42.02,
+      "voice_over_music_db": 16.79,
+      "effects_dbfs": -240.0
+    },
+    {
+      "line": "06",
+      "voice_dbfs": -26.42,
+      "music_dbfs": -47.25,
+      "voice_over_music_db": 20.83,
+      "effects_dbfs": -240.0
+    },
+    {
+      "line": "07",
+      "voice_dbfs": -25.62,
+      "music_dbfs": -48.18,
+      "voice_over_music_db": 22.56,
+      "effects_dbfs": -240.0
+    },
+    {
+      "line": "08",
+      "voice_dbfs": -26.41,
+      "music_dbfs": -240.0,
+      "voice_over_music_db": null,
+      "effects_dbfs": -240.0
+    },
+    {
+      "line": "09",
+      "voice_dbfs": -26.63,
+      "music_dbfs": -52.66,
+      "voice_over_music_db": 26.04,
+      "effects_dbfs": -240.0
+    }
+  ],
+  "listening_review": "not_performed"
+}

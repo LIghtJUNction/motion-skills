@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "project": "最后一处",
+  "created_date": "2026-12-09",
+  "description": "Only the five downloaded visual assets and two original generated character sheets used by the final remake. Research-only sprite sets and alternate photographs are excluded.",
+  "hash_policy": "SHA-256 values describe the exact local bytes used by this project. Source-CDN changes must fail verification; the downloader never silently changes hashes.",
+  "assets": [
+    {
+      "id": "tokyo-rain",
+      "kind": "photograph",
+      "provenance": "downloaded_stock",
+      "path": "assets/researched/tokyo-rain.jpg",
+      "creator": "Valentin BEAUVAIS",
+      "source_url": "https://unsplash.com/photos/a-city-street-at-night-with-neon-lights-vKCQQNX8qs0",
+      "license": {
+        "name": "Unsplash License",
+        "url": "https://unsplash.com/license"
+      },
+      "width": 1920,
+      "height": 3216,
+      "media_type": "image/jpeg",
+      "byte_length": 1163306,
+      "sha256": "fef15f6baa972f7cf17311af194b3253521260d274f463e215ba05cb12fc3d49",
+      "use": "Shallow-focus night city photograph composited behind the room window.",
+      "download": {
+        "url": "https://images.unsplash.com/photo-1732704895089-ec0e78d7ce91?auto=format&fit=crop&fm=jpg&w=1920&q=90",
+        "format": "file"
+      }
+    },
+    {
+      "id": "coffee-desk",
+      "kind": "photograph",
+      "provenance": "downloaded_stock",
+      "path": "assets/researched/coffee-desk.jpg",
+      "creator": "Kelly Sikkema",
+      "source_url": "https://unsplash.com/photos/a-cup-of-coffee-and-a-pen-on-a-wooden-table-qFapey8qgtc",
+      "license": {
+        "name": "Unsplash License",
+        "url": "https://unsplash.com/license"
+      },
+      "width": 1920,
+      "height": 1280,
+      "media_type": "image/jpeg",
+      "byte_length": 348498,
+      "sha256": "33ade79db2c1ba1685d809a9c512e9d29a1d65dd4bac03e6bb23a5e44a9bb07b",
+      "use": "Full-frame coffee inserts and a small foreground desk-edge crop.",
+      "download": {
+        "url": "https://images.unsplash.com/photo-1654124803458-20772ab08c39?auto=format&fit=crop&fm=jpg&w=1920&q=90",
+        "format": "file"
+      }
+    },
+    {
+      "id": "paper001",
+      "kind": "texture",
+      "provenance": "downloaded_texture",
+      "path": "assets/researched/Paper001_1K-JPG_Color.jpg",
+      "creator": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Paper001",
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "url": "https://docs.ambientcg.com/license/"
+      },
+      "width": 1024,
+      "height": 600,
+      "media_type": "image/jpeg",
+      "byte_length": 398173,
+      "sha256": "e8db6f5b91f7882f4711ab5b2dc5c2e91f822d4f80a7d0081991532cf5cd9b9a",
+      "use": "Low-opacity paper-fiber texture on the dark room wall surface.",
+      "download": {
+        "url": "https://ambientcg.com/get?file=Paper001_1K-JPG.zip",
+        "format": "zip",
+        "archive_member": "Paper001_1K-JPG_Color.jpg",
+        "archive_sha256": "5be094ffad8a6343ed96ec728e6eda3d84ae542cd2b16c32bc2ad67bb57a0013",
+        "archive_byte_length": 5028873,
+        "archive_cache_path": "assets/researched/Paper001_1K-JPG.zip"
+      }
+    },
+    {
+      "id": "keyboard-macro-led",
+      "kind": "photograph",
+      "provenance": "downloaded_stock",
+      "path": "assets/researched/keyboard-macro-led.jpg",
+      "creator": "Chris J. Davis",
+      "source_url": "https://unsplash.com/photos/a-close-up-of-a-computer-keyboard-on-a-desk-PT_9ux0j-x4",
+      "license": {
+        "name": "Unsplash License",
+        "url": "https://unsplash.com/license"
+      },
+      "width": 1920,
+      "height": 1178,
+      "media_type": "image/jpeg",
+      "byte_length": 152445,
+      "sha256": "0175af5bbb7e19c01df42be16f7a3023c3bd6d4dba6e78185c535f0fd0202682",
+      "use": "Night typing close-up for opening and transitions.",
+      "download": {
+        "url": "https://images.unsplash.com/photo-1598662779094-110c2bad80b5?auto=format&fit=crop&fm=jpg&w=1920&q=90",
+        "format": "file"
+      }
+    },
+    {
+      "id": "morning-window-gold",
+      "kind": "photograph",
+      "provenance": "downloaded_stock",
+      "path": "assets/researched/morning-window-gold.jpg",
+      "creator": "Nikolai Kolosov",
+      "source_url": "https://unsplash.com/photos/sunrise-over-a-city-skyline-viewed-through-a-window--Ny9lS8SU64",
+      "license": {
+        "name": "Unsplash License",
+        "url": "https://unsplash.com/license"
+      },
+      "width": 1920,
+      "height": 1440,
+      "media_type": "image/jpeg",
+      "byte_length": 133771,
+      "sha256": "a75139ee7f6d151fccafffac71f99f832ea9c8d760f6384d28b73f5204585efc",
+      "use": "Golden morning window reveal at the ending.",
+      "download": {
+        "url": "https://images.unsplash.com/photo-1766791520037-a93a56ef9aff?auto=format&fit=crop&fm=jpg&w=1920&q=90",
+        "format": "file"
+      }
+    },
+    {
+      "id": "character-a",
+      "kind": "generated_original",
+      "provenance": "generated_original",
+      "path": "assets/character-a.png",
+      "creator": "OpenAI imagegen; original generation for this project",
+      "source_url": null,
+      "license": {
+        "name": null,
+        "url": null,
+        "note": "Original generated project asset. No third-party stock or Creative Commons license is asserted."
+      },
+      "width": 1536,
+      "height": 1024,
+      "media_type": "image/png",
+      "mode": "RGBA",
+      "transparent_background": true,
+      "expression_count": 3,
+      "byte_length": 2492327,
+      "sha256": "23f676c3516e039344f23afd197e2fd90f93c14bdf1823623aa22389f8b34801",
+      "download": null,
+      "use": "Original adult-proportion anime character sprite sheet with three expressions. Generated artwork, not photography.",
+      "restore_instruction": "Copy the original 1536 x 1024 transparent character-a.png to assets/character-a.png. This asset has no public download URL and cannot be recreated by fetch-assets.py."
+    },
+    {
+      "id": "character-b",
+      "kind": "generated_original",
+      "provenance": "generated_original",
+      "path": "assets/character-b.png",
+      "creator": "OpenAI imagegen; original generation for this project",
+      "source_url": null,
+      "license": {
+        "name": null,
+        "url": null,
+        "note": "Original generated project asset. No third-party stock or Creative Commons license is asserted."
+      },
+      "width": 1536,
+      "height": 1024,
+      "media_type": "image/png",
+      "mode": "RGBA",
+      "transparent_background": true,
+      "expression_count": 3,
+      "byte_length": 2387058,
+      "sha256": "72d42a25b4a1d0d4d79e386004eeebc60b1c55abee2d19b6c24a569bc1810ade",
+      "download": null,
+      "use": "Original adult-proportion anime character sprite sheet with three expressions. Generated artwork, not photography.",
+      "restore_instruction": "Copy the original 1536 x 1024 transparent character-b.png to assets/character-b.png. This asset has no public download URL and cannot be recreated by fetch-assets.py."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "last-change-at-dawn",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An asset-based anime dialogue film, pending user review",
+  "scripts": {
+    "render": "node render.mjs",
+    "assets:check": "python3 fetch-assets.py --check-only"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "title": "最后一处",
+  "provider": "Microsoft Edge Read Aloud neural service presets",
+  "voice_identity": "stock_synthetic_voices_not_cloned",
+  "direction": "Young adult understated conversation. Original pitch; no baby voice, no exaggerated cutesy processing. Final written turn is split into 哦 / 早安 for an authored silent beat.",
+  "lines": [
+    {
+      "id": "01",
+      "speaker": "A",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "再改最后一处，我就睡。",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "intent": "tired but still confidently bargaining for one final edit"
+    },
+    {
+      "id": "02",
+      "speaker": "B",
+      "voice": "zh-CN-XiaoyiNeural",
+      "text": "这句话，两小时前听过了。",
+      "rate": "-3%",
+      "pitch": "+0Hz",
+      "intent": "quiet dry reminder, no exaggerated teasing"
+    },
+    {
+      "id": "03",
+      "speaker": "A",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "那时候的最后一处，已经改完了。",
+      "rate": "+2%",
+      "pitch": "+0Hz",
+      "intent": "a small defensive explanation, conversational and matter of fact"
+    },
+    {
+      "id": "04",
+      "speaker": "B",
+      "voice": "zh-CN-XiaoyiNeural",
+      "text": "那现在呢？",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "intent": "brief patient question, gentle skeptical turn"
+    },
+    {
+      "id": "05",
+      "speaker": "A",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "现在……是新的一处。",
+      "rate": "-4%",
+      "pitch": "+0Hz",
+      "intent": "hesitation before a shameless but subdued answer"
+    },
+    {
+      "id": "06",
+      "speaker": "B",
+      "voice": "zh-CN-XiaoyiNeural",
+      "text": "行。那我先说晚安。",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "intent": "warm resignation and a soft farewell"
+    },
+    {
+      "id": "07",
+      "speaker": "A",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "晚安。",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "intent": "distracted but affectionate, looking back at the screen"
+    },
+    {
+      "id": "08",
+      "speaker": "B",
+      "voice": "zh-CN-XiaoyiNeural",
+      "text": "哦。",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "intent": "small realization while noticing dawn; separate take permits a real held beat"
+    },
+    {
+      "id": "09",
+      "speaker": "B",
+      "voice": "zh-CN-XiaoyiNeural",
+      "text": "早安。",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "intent": "quiet dry payoff, not a big announcement"
+    }
+  ]
+}

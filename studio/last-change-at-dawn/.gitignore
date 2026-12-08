@@ -1,0 +1,16 @@
+node_modules/
+__pycache__/
+*.mp4
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.zip
+storyboard/
+audio/phrases/
+audio/premaster.wav
+audio/voice.wav
+audio/music.wav
+audio/effects.wav
+assets/

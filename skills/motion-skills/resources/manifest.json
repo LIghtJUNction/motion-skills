@@ -1124,6 +1124,12 @@
           "sourceSha256": "3d4be3662353f0b0926393a34f8d049efc6dec87a209308478f9128412deb428"
         },
         {
+          "path": "references/asset-based-anime-dialogue.md",
+          "sha256": "c02309304e4e2f3c480664d105eac53d247520dd1b359ab4f0cc430ab4a2f7a1",
+          "source": "references/asset-based-anime-dialogue.md",
+          "sourceSha256": "c02309304e4e2f3c480664d105eac53d247520dd1b359ab4f0cc430ab4a2f7a1"
+        },
+        {
           "path": "references/character-direction.md",
           "sha256": "8d2e2f55699239b427f2219e53cfbba911a0b6120e8c28c109bb7aecad134969",
           "source": "references/character-direction.md",
@@ -1185,9 +1191,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "561fcfcb129ddf49feb925e0409015db6ffff2cec9e5c8154b878bab08d576c8",
+          "sha256": "296c96246b20e0ff99b23257e9b3b2d0fee8340d26c00711219e9e24bc22a2b7",
           "source": "SKILL.md",
-          "sourceSha256": "e01ff2623cb3911dc1f617c5f416c860f075f6e0975a09712e3b3c8993976f96"
+          "sourceSha256": "a2cb9bb30a7fe2d6690f2ff660986a2df2e062f0a57877f64530f4771863750d"
         }
       ]
     },
