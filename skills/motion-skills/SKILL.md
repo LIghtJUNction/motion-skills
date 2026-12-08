@@ -83,6 +83,8 @@ Read [references/originality.md](references/originality.md) before selecting the
 
 Use [references/art-direction.md](references/art-direction.md) to define the visual relationships that remain coherent, the decisions that change for this subject, and the approach's limits. Select the renderer from the actual materials and output requirements. Render the most uncertain shot with real copy and data before committing to the treatment.
 
+Read [tool selection](references/tool-selection.md) before choosing the production route. Inspect the available applications, engines and callable tools; use suitable production capabilities for demanding geometry, optics, simulation and sound. Scripts may author native scenes and orchestrate those tools. Inspect the actual difficult shot, and record which tools and devices produced it before extending the film.
+
 Use [references/taste-curation.md](references/taste-curation.md) to calibrate judgments against the brief and available user feedback, compare uncertain choices on rendered evidence, and remove weak shots. Record keep, rework or delete decisions; every included shot needs a reviewed reason for inclusion. Separate encoded-frame review, complete playback and heard sound review, and keep unperformed scopes pending.
 
 When the user explicitly rejects a delivered film or a marked gallery range, identify the exact scope, bind that feedback to every affected artifact, remove its recommended promotional placement and label any retained archive as a negative example. Keep the user's words separate from your explanation. Technical success never reverses that judgment; a new candidate needs new rendered evidence and review. Preserve reusable mechanisms only with their own applicable acceptance criteria.

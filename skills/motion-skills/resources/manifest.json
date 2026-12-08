@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "c5c10c9d024f41f784c93800a8bec7de9a0c545a20212c07f3b7f11f23de18c8",
+  "catalogDigest": "28684494a8165ed964a8e034da1cb67ea402ef127dc0c118404f382674b1f48a",
   "techniques": [
     {
       "id": "fable-promo",
@@ -1052,14 +1052,26 @@
     },
     {
       "id": "scientific-macro-cinema",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "entry": "techniques/scientific-macro-cinema/REFERENCE.md",
       "files": [
+        {
+          "path": "assets/templates/coiled-microcrystal-surfaces.svg",
+          "sha256": "a8d84ca0ec59cee7280425eedcafbe0b997efe75e7b0d81de48b336ac2d5d702",
+          "source": "assets/templates/coiled-microcrystal-surfaces.svg",
+          "sourceSha256": "a8d84ca0ec59cee7280425eedcafbe0b997efe75e7b0d81de48b336ac2d5d702"
+        },
         {
           "path": "assets/templates/reference.svg",
           "sha256": "9784087ef0823e311d9530464ea7b231b850852f5008a8330e3e398ad54749c9",
           "source": "assets/templates/reference.svg",
           "sourceSha256": "9784087ef0823e311d9530464ea7b231b850852f5008a8330e3e398ad54749c9"
+        },
+        {
+          "path": "references/coiled-microcrystal-surfaces.md",
+          "sha256": "f009009929c9c44b3f469ac5af3140a94aadc0f223eb8104f6a83f0c33b70d20",
+          "source": "references/coiled-microcrystal-surfaces.md",
+          "sourceSha256": "f009009929c9c44b3f469ac5af3140a94aadc0f223eb8104f6a83f0c33b70d20"
         },
         {
           "path": "references/observational-realism.md",
@@ -1075,9 +1087,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "797155ab78e1e08d9eb8211b2b6beac3ac594c719d7d8d8049924e15b98972ea",
+          "sha256": "671fa15e5a6134b391336176e4dea820a1d78962fcf41387c85ce0d57f14bfe3",
           "source": "SKILL.md",
-          "sourceSha256": "4984b2aff189a2799b991727ae90afd6073984c0874b5183346302302c3a30da"
+          "sourceSha256": "78fb5fb1e4e670f41c58d28dafc8b85bb0d1c7bf2393ccc8df878386d1940521"
         }
       ]
     },

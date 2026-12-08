@@ -43,6 +43,12 @@ Keep the camera quiet while the material changes. Show the input position and le
 
 Render the least forgiving view first: a transparent boundary over a textured support, the first contact, and the developed material. Inspect them at the delivery size before extending the sequence. Revise geometry, light or the material model when the image reads as a floating solid, a flat overlay or a uniformly glowing rim. Use the reference's observation method while authoring a new subject, support, event and composition.
 
+## Build sculptural surface detail
+
+For curled membranes, open cavities or attached granular coatings, read [coiled surfaces and microcrystals](references/coiled-microcrystal-surfaces.md). Build the continuous surface, its thickness and its opening before adding detail. Bind grains to persistent surface coordinates, reveal their contact with grazing light, and place focus on the feature the viewer needs to inspect. Use an appropriate 3D renderer for the required geometry, scattering and optical relationships; inspect a rendered close-up before extending the film.
+
+Treat an invented sculptural material as an authored abstraction. Combine `material-event-cinema` when growth, curling or release needs an event clock. Preserve the photography and surface-construction methods while deriving the shape and transformation from the current brief; repeated recoloring supplies no new material event. The [neutral surface diagram](assets/templates/coiled-microcrystal-surfaces.svg) illustrates geometry, attached detail and a focus region, without prescribing a film composition.
+
 ## Compose and hand off
 
 Return `exitState` with the focal/component ids, poses, camera projection, scale calibration, model/display time, evidence qualification and final interaction state. Preserve that identity when moving from the enlarged unit back to its host or handing it to a diagram. Recalculate scale when the projection changes.

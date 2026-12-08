@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Neutral diagram of a folded surface, attached grains and a focal region">
+  <title>{{TITLE}}</title>
+  <desc>A continuous curled sheet carries local detail. An enlarged grain remains attached to the surface normal. A camera faces a narrow focal region through layered geometry.</desc>
+  <defs>
+    <linearGradient id="sheet" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e6efec"/>
+      <stop offset=".56" stop-color="#a9c1b9"/>
+      <stop offset="1" stop-color="#5e8174"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1L9 5L1 9" fill="none" stroke="#31594e" stroke-width="1.6"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" fill="#f6f7f3"/>
+  <g fill="#233e35" font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="60" y="77" font-size="30">{{TITLE}}</text>
+    <text x="60" y="624" font-size="19">{{CAPTION}}</text>
+  </g>
+  <path d="M422 160V535M804 160V535" stroke="#d9e2da" stroke-width="1"/>
+  <g stroke-linejoin="round">
+    <path d="M92 450C62 311 113 200 247 198C354 196 391 281 347 347C313 397 247 391 218 350C193 316 203 278 232 265C254 255 278 268 280 286C265 274 249 278 242 292C225 325 257 351 289 337C338 314 324 245 264 236C157 216 119 331 152 432Z" fill="url(#sheet)" stroke="#31594e" stroke-width="2.5"/>
+    <path d="M92 450L152 432M218 350C243 371 269 376 300 362M232 265C255 248 281 259 287 280" fill="none" stroke="#eff6f0" stroke-width="6"/>
+    <g fill="#f3eee0" stroke="#8c7955" stroke-width="1.5">
+      <path d="M115 399l8-7 8 5-2 10-10 2Z"/>
+      <path d="M111 369l6-5 7 4-1 8-8 1Z"/>
+      <path d="M116 342l9-9 8 3 2 9-9 8Z"/>
+      <path d="M125 310l7-4 7 4-2 8-8-1Z"/>
+      <path d="M139 282l7-6 9 3-1 10-10 2Z"/>
+      <path d="M159 259l7-4 6 5-2 7-7-1Z"/>
+      <path d="M185 243l5-6 8 2 1 7-7 5Z"/>
+      <path d="M276 229l6-5 8 4-1 9-8 1Z"/>
+      <path d="M302 245l9-4 6 6-3 8-8 1Z"/>
+      <path d="M322 270l6-3 5 6-4 7-6-3Z"/>
+      <path d="M337 299l5-3 5 4-2 6-6 1Z"/>
+    </g>
+    <circle cx="126" cy="344" r="24" fill="none" stroke="#a47d3b" stroke-width="2"/>
+  </g>
+  <path d="M151 344H393" fill="none" stroke="#a47d3b" stroke-width="1.5" stroke-dasharray="5 7"/>
+  <g fill="none" stroke="#31594e" stroke-width="2.5">
+    <path d="M465 408C543 389 617 405 758 369"/>
+    <path d="M465 422C543 403 617 419 758 383" stroke="#a9c1b9"/>
+    <path d="M607 396L593 235" marker-end="url(#arrow)"/>
+    <path d="M628 398L726 383" marker-end="url(#arrow)"/>
+  </g>
+  <path d="M570 373L582 323L624 312L652 348L639 386L602 400Z" fill="#e7ddc3" stroke="#8c7955" stroke-width="2.5"/>
+  <path d="M582 323L609 350L624 312M609 350L602 400M609 350L652 348" fill="none" stroke="#b19c70" stroke-width="1.5"/>
+  <circle cx="607" cy="396" r="5" fill="#31594e"/>
+  <path d="M489 470C555 492 650 492 714 454" fill="none" stroke="#31594e" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <g fill="none" stroke="#9cb4a9" stroke-width="12" stroke-linecap="round">
+    <path d="M994 227C952 274 958 416 1003 455" opacity=".30"/>
+    <path d="M1035 212C991 279 997 426 1047 468" opacity=".55"/>
+    <path d="M1082 202C1033 282 1045 430 1095 480" stroke="#31594e" stroke-width="6"/>
+  </g>
+  <path d="M1060 169V526" fill="none" stroke="#a47d3b" stroke-width="2" stroke-dasharray="5 7"/>
+  <path d="M858 320H887L907 304V370L887 354H858Z" fill="#e6efec" stroke="#31594e" stroke-width="2.5"/>
+  <path d="M907 309L1060 253M907 365L1060 421M907 337H1060" fill="none" stroke="#8ca59a" stroke-width="1.5"/>
+  <circle cx="1060" cy="337" r="7" fill="#a47d3b"/>
+</svg>

@@ -5,16 +5,17 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.5.8",
+      "version": "0.5.9",
       "path": "skills/motion-skills",
-      "description": "Direct original visual promos or evidence-led explanations with brief-specific text and voice choices, fast coherent handoffs, shared event timing, and separate technical and taste review.",
+      "description": "Direct original visual promos or evidence-led explanations with inspected production tools, brief-specific text and voice choices, fast coherent handoffs, shared event timing, and separate technical and taste review.",
       "tags": [
         "orchestrator",
         "manual",
         "workflow",
         "production-plan",
         "delivery-inspection",
-        "educational-explainer"
+        "educational-explainer",
+        "tool-selection"
       ],
       "preview": "skills/motion-skills/assets/templates/reference.svg",
       "kind": "orchestrator",
@@ -894,9 +895,9 @@
     {
       "id": "scientific-macro-cinema",
       "name": "Scientific Macro Cinema",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "path": "skills/scientific-macro-cinema",
-      "description": "Create original small-scale material scenes with grounded contact, coherent refraction, controlled focus and stable identities. Use for scientific mechanisms, observational tabletop studies, droplets or other realistic macro subjects when the close view reveals a meaningful interaction. Ground claims in evidence, declare authored approximations, and rebuild the subject and event for each brief.",
+      "description": "Create original macro material scenes with grounded contact, coherent optics, coiled surfaces, attached microcrystals and controlled focus. Use when small structure or a material interaction carries the message; preserve stable identities and distinguish authored imagery from scientific evidence.",
       "tags": [
         "macro",
         "scale",
@@ -904,7 +905,9 @@
         "mechanism",
         "contact",
         "refraction",
-        "observational-realism"
+        "observational-realism",
+        "coiled-surfaces",
+        "microcrystals"
       ],
       "preview": "skills/scientific-macro-cinema/assets/templates/reference.svg",
       "kind": "visual",
@@ -929,7 +932,11 @@
         "写实微距",
         "液滴微距",
         "realistic macro",
-        "observational macro"
+        "observational macro",
+        "卷曲薄膜",
+        "微晶材质",
+        "coiled microcrystals",
+        "material macro"
       ]
     },
     {

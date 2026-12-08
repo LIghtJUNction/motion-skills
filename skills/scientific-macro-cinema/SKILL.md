@@ -1,6 +1,6 @@
 ---
 name: scientific-macro-cinema
-description: Create original small-scale material scenes with grounded contact, coherent refraction, controlled focus and stable identities. Use for scientific mechanisms, observational tabletop studies, droplets or other realistic macro subjects when the close view reveals a meaningful interaction. Ground claims in evidence, declare authored approximations, and rebuild the subject and event for each brief.
+description: Create original macro material scenes with grounded contact, coherent optics, coiled surfaces, attached microcrystals and controlled focus. Use when small structure or a material interaction carries the message; preserve stable identities and distinguish authored imagery from scientific evidence.
 ---
 
 # Scientific Macro Cinema
@@ -45,6 +45,12 @@ For a realistic macro request, read [observational realism](references/observati
 Keep the camera quiet while the material changes. Show the input position and let the visible response propagate from that location, preserving intermediate structures and the aftermath. When combining `material-event-cinema`, give it ownership of the event clock and phase boundaries; this skill owns optical appearance, framing, focus and scale. Both consume the same contact time and persistent subject state.
 
 Render the least forgiving view first: a transparent boundary over a textured support, the first contact, and the developed material. Inspect them at the delivery size before extending the sequence. Revise geometry, light or the material model when the image reads as a floating solid, a flat overlay or a uniformly glowing rim. Use the reference's observation method while authoring a new subject, support, event and composition.
+
+## Build sculptural surface detail
+
+For curled membranes, open cavities or attached granular coatings, read [coiled surfaces and microcrystals](references/coiled-microcrystal-surfaces.md). Build the continuous surface, its thickness and its opening before adding detail. Bind grains to persistent surface coordinates, reveal their contact with grazing light, and place focus on the feature the viewer needs to inspect. Use an appropriate 3D renderer for the required geometry, scattering and optical relationships; inspect a rendered close-up before extending the film.
+
+Treat an invented sculptural material as an authored abstraction. Combine `material-event-cinema` when growth, curling or release needs an event clock. Preserve the photography and surface-construction methods while deriving the shape and transformation from the current brief; repeated recoloring supplies no new material event. The [neutral surface diagram](assets/templates/coiled-microcrystal-surfaces.svg) illustrates geometry, attached detail and a focus region, without prescribing a film composition.
 
 ## Compose and hand off
 

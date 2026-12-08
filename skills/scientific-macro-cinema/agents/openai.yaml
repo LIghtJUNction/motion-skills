@@ -1,4 +1,4 @@
 interface:
   display_name: "Scientific Macro Cinema"
-  short_description: "Direct grounded, realistic small-scale material scenes"
-  default_prompt: "Use $scientific-macro-cinema to create an original macro scene with coherent contact, refraction, focus and event timing; distinguish authored imagery from observed scientific evidence."
+  short_description: "Direct tactile macro surfaces, grains and coherent optics"
+  default_prompt: "Use $scientific-macro-cinema to create an original macro scene with coiled surfaces, attached microcrystals, coherent contact, refraction, focus and event timing; distinguish authored imagery from observed scientific evidence."
