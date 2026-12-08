@@ -18,9 +18,11 @@ test('different products route from editorial goals and evidence, preserving goa
   const compare = route({ goals: ['interaction', 'comparison'], assets: [asset('ui-capture'), asset('paired-measurements')] });
   const explain = route({ goals: ['spatial-navigation', 'mechanism'], assets: [asset('semantic-map'), asset('equation-model')] });
   const feedback = route({ goals: ['interaction-feedback'], assets: [asset('feedback-events')] });
+  const montage = route({ goals: ['visual-coherence'], assets: [asset('curated-media-set')] });
   assert.deepEqual(ids(compare), ['cursor-led-ui-demo', 'synchronized-comparison']);
   assert.deepEqual(ids(explain), ['semantic-atlas-camera', 'causal-scan-trace']);
   assert.deepEqual(ids(feedback), ['reactive-icon-field']);
+  assert.deepEqual(ids(montage), ['palette-led-montage']);
 });
 
 test('missing and planned evidence never produces a comparison or a generic hero', () => {

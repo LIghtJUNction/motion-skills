@@ -32,6 +32,7 @@ For each `routing.requires_any` group in the catalog, at least one listed asset 
 | `interaction-feedback` | `feedback-events` | Connect a semantic action to local and surrounding responses |
 | `structure` | `interface-structure` | Expose hierarchy or layers the audience needs to understand |
 | `abstract-identity` | `custom-geometry` | Use geometry rooted in the product, with an explicit communicative role |
+| `visual-coherence` | `curated-media-set` or `illustrative-media-set` | Connect meaningful views through palette roles and editing; inspect media rights |
 | `typography` | Final copy in the brief | Support a message without becoming the film's universal main effect |
 
 The route output contains proposals in requested goal order, blocked goals, explicit requests, excluded packages, and unresolved production requirements. Select the relevant candidates per shot. Do not assemble the catalog table top to bottom. The helper may return several primary candidates for different goals; it never means that all should animate at once.

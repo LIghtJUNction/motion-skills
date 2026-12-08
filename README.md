@@ -24,9 +24,10 @@ https://github.com/user-attachments/assets/49b422c0-364d-483e-9b22-e76a08ba23ab
 | [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | Product-specific geometry with stable point identity and controlled morphs |
 | [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | Meaningful interface layers, hierarchy and perspective |
 | [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | Readable text arrivals that support a scene |
+| [Palette-led Montage](skills/palette-led-montage/SKILL.md) | Meaningful media views connected by palette, framing and deliberate cuts |
 | [GitHub Video Embed](skills/github-video-embed/SKILL.md) | Authorized native README video playback and verified delivery |
 
-The collection contains **11 packages: one director, nine visual techniques, and one delivery workflow**. Each visual technique has original neutral vector studies and a small independent JavaScript module. The six newer packages include timing, camera, evidence, simulation or interaction helpers; the original three include Canvas2D drawing helpers. Use any package independently.
+The collection contains **12 packages: one director, ten visual techniques, and one delivery workflow**. Each visual technique has original neutral vector studies. Deterministic operations include small independent JavaScript helpers where useful: six techniques provide timing, camera, evidence, simulation or interaction helpers, and the original three provide Canvas2D drawing helpers. Palette-led Montage focuses on media selection and editorial coordination. Use any package independently.
 
 | Interaction | Comparison | Process |
 | --- | --- | --- |
@@ -140,6 +141,12 @@ npm run templates
 
 The local preview is available at `http://127.0.0.1:4173`. `FONT_PATH` also selects a custom font for native rendering and motion checks. The film's own name and copy live in its presentation implementation, with shot timing in [promo/storyboard.json](promo/storyboard.json).
 
+## Process a reference inbox
+
+An asynchronous runner can turn new reference videos into new techniques or focused improvements to existing packages. The [reference pipeline](docs/reference-pipeline.md) supplies a local, resumable queue with content deduplication, run leases, extraction records and remote-save receipts. A source can be deleted only after its exact hash has a verified saved receipt, and only when the user authorized deletion.
+
+For an Android source device, the [small frame probe](tools/android/README.md) extracts metadata and low-resolution previews through the system media decoder. Keep original media and private analysis outside Git. The queue is an execution helper; a configured AI runner performs the visual analysis and editorial extraction. It does not start a hidden model service.
+
 ## Repository layout
 
 ```text
@@ -151,7 +158,7 @@ tools/              Rendering, preview, and validation commands
 docs/               Production and extension notes
 ```
 
-Each skill contains a concise `SKILL.md`, focused references, agent metadata, and neutral SVG templates; visual skills provide independent helpers. Add a new skill as a sibling directory and register it in `catalog.json`. Run `npm run catalog:sync` and `npm run validate` to refresh the manual entry point index. Existing skills remain independently usable.
+Each skill contains a concise `SKILL.md`, focused references, agent metadata, and neutral SVG templates. Add independent helpers when a reusable operation benefits from code. Add a new skill as a sibling directory and register it in `catalog.json`. Run `npm run catalog:sync` and `npm run validate` to refresh the manual entry point index. Existing skills remain independently usable.
 
 ## Design principles
 

@@ -17,5 +17,10 @@ coverage/
 *.flac
 *.zip
 *.tar.gz
+*.jar
+*.dex
+*.class
+__pycache__/
+*.pyc
 
 # Keep authored SVG reference templates tracked.

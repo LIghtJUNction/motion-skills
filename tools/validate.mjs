@@ -121,7 +121,7 @@ async function main() {
   let tracked = [];
   try { tracked = execFileSync('git', ['ls-files', '-z', '--cached', '--others', '--exclude-standard'], { cwd: root, encoding: 'utf8' }).split('\0').filter(Boolean); }
   catch { errors.push('Validation must run in the repository checkout.'); }
-  const generatedMedia = /\.(?:mp4|mov|mkv|webm|wav|mp3|flac|zip|tar\.gz|png|jpe?g|gif|webp|avif)$/i;
+  const generatedMedia = /\.(?:mp4|mov|mkv|webm|wav|mp3|flac|zip|tar\.gz|png|jpe?g|gif|webp|avif|jar|dex|class)$/i;
   for (const path of tracked) check(!generatedMedia.test(path), `Generated or raster media must stay outside Git: ${path}`);
   if (errors.length) {
     process.stderr.write(`Validation failed (${errors.length}):\n${errors.map(error => `- ${error}`).join('\n')}\n`);

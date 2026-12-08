@@ -256,6 +256,33 @@
       }
     },
     {
+      "id": "palette-led-montage",
+      "name": "Palette-led Montage",
+      "version": "0.1.0",
+      "path": "skills/palette-led-montage",
+      "description": "Unify meaningful media views through product-specific palette roles, framing relationships and deliberate editorial cuts.",
+      "tags": [
+        "footage",
+        "palette",
+        "editing",
+        "identity"
+      ],
+      "preview": "skills/palette-led-montage/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "visual-coherence"
+        ],
+        "requires_any": [
+          [
+            "curated-media-set",
+            "illustrative-media-set"
+          ]
+        ],
+        "role": "primary"
+      }
+    },
+    {
       "id": "github-video-embed",
       "name": "GitHub Video Embed",
       "version": "0.1.0",

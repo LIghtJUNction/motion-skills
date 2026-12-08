@@ -24,5 +24,6 @@ jobs:
       - run: npm run check:routing
       - run: npm run check:techniques
       - run: npm run check:render
+      - run: npm run check:queue
       - run: npm run check:skills
       - run: npm run check:motion

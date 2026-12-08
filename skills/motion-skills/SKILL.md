@@ -43,6 +43,7 @@ Translate the brief into editorial goals and available asset types using [refere
 | How does an action affect surrounding state? | `reactive-icon-field` | Semantic feedback events |
 | How are interface layers organized? | `spatial-interface-motion` | An interface structure worth exposing |
 | Which form expresses the product's identity? | `cinematic-point-cloud` | Product-specific geometry and a reason for using points |
+| How can several meaningful media views express one identity? | `palette-led-montage` | A curated or explicitly illustrative media set |
 | What wording needs a readable arrival? | `soft-type-reveals` | Final copy; use as a supporting treatment |
 
 Use one primary technique per shot and only necessary supports. The film may have different primary techniques across shots. A technique can be omitted even when available. No default point-cloud opening, three-card feature section, text reveal on every cut, or obligatory logo ending. A delivery-only request skips visual routing. Publishing still requires authorization in the user's task.

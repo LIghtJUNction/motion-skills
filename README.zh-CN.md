@@ -24,9 +24,10 @@ https://github.com/user-attachments/assets/49b422c0-364d-483e-9b22-e76a08ba23ab
 | [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | 根据产品设计几何形态，保持点身份并连续变形 |
 | [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | 展示具有实际含义的界面层级、空间与透视 |
 | [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | 为当前镜头提供清晰、可读的文字入场 |
+| [Palette-led Montage](skills/palette-led-montage/SKILL.md) | 用配色角色、取景关系和剪辑节奏组织有意义的素材 |
 | [GitHub Video Embed](skills/github-video-embed/SKILL.md) | 将获准发布的视频嵌入 GitHub README 并验证播放 |
 
-当前共 **11 个技能包：1 个主技能、9 个视觉技能、1 个发布技能**。视觉技能均包含原创中性矢量参考图和独立 JavaScript 模块。新增六项提供时间、镜头、证据、仿真或交互辅助函数；原有三项附带 Canvas2D 绘制函数。每项也能单独使用。
+当前共 **12 个技能包：1 个主技能、10 个视觉技能、1 个发布技能**。视觉技能均包含原创中性矢量参考图；适合确定性计算的操作还提供独立 JavaScript 辅助模块。其中六项提供时间、镜头、证据、仿真或交互辅助函数，原有三项附带 Canvas2D 绘制函数；配色驱动剪辑侧重素材选择和剪辑协调。每项也能单独使用。
 
 | 操作演示 | 同步对比 | 因果过程 |
 | --- | --- | --- |
@@ -145,6 +146,12 @@ npm run templates
 
 本地预览地址为 `http://127.0.0.1:4173`。原生渲染和动效检查也支持通过 `FONT_PATH` 选择字体。宣传片的项目名称与文案放在演示实现中，镜头安排见 [promo/storyboard.json](promo/storyboard.json)。
 
+## 持续处理参考视频
+
+可通过异步执行器把新参考视频转为新技能，或补充已有技能的具体方法。[参考摄取流水线](docs/reference-pipeline.md)提供可续跑队列、内容去重、运行租约、提取记录和远程保存回执。用户授权删除后，只有已经保存验证、且内容哈希仍相同的原视频才能进入删除步骤。
+
+对于 Android 设备，[轻量取帧工具](tools/android/README.md)直接调用系统媒体解码器，输出元数据和低分辨率预览，减少原片传输。原始媒体与私有分析保留在 Git 之外。队列负责可靠记账，由已配置的 AI 执行器实际分析、提取和保存技能；它不会隐式启动模型服务。
+
 ## 仓库结构
 
 ```text
@@ -156,7 +163,7 @@ tools/              渲染、预览与验证命令
 docs/               制作与扩展说明
 ```
 
-每个技能包含简明指令、专项说明、智能体元数据和中性 SVG 模板；视觉技能提供独立辅助模块。新增技能时，在 `skills/` 下增加同级目录并登记到 `catalog.json`，运行 `npm run catalog:sync` 同步总入口索引，再运行 `npm run validate`。已有技能继续独立使用。
+每个技能包含简明指令、专项说明、智能体元数据和中性 SVG 模板。适合用代码复用的操作另附独立辅助模块。新增技能时，在 `skills/` 下增加同级目录并登记到 `catalog.json`，运行 `npm run catalog:sync` 同步总入口索引，再运行 `npm run validate`。已有技能继续独立使用。
 
 ## 制作原则
 
