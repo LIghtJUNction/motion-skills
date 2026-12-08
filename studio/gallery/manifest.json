@@ -116,6 +116,12 @@
   },
   "featured": [
     {
+      "release": "material-playground-2026-12-09",
+      "asset": "material-playground-preview.gif",
+      "href": "docs/material-playground.md",
+      "alt": "Material Playground — photographic-style cutouts, textured ribbons and original graphic marks move through orbital choreography, close-ups and collage. Watch the complete 24-second film with original sound. 素材游乐场：摄影风格切片、物件、材质贴图与原创标记在群像、特写、曲面变形和拼贴之间转换。6.5 秒静音节选，点击观看完整 24 秒有声影片。"
+    },
+    {
       "release": "aperture-2026-12-09",
       "asset": "aperture-preview.gif",
       "href": "docs/aperture.md",

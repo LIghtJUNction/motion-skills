@@ -5,6 +5,10 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
+<a href="docs/material-playground.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/material-playground-2026-12-09/material-playground-preview.gif" alt="素材游乐场：摄影风格切片、物件、材质贴图与原创标记在群像、特写、曲面变形和拼贴之间转换。6.5 秒静音节选，点击观看完整 24 秒有声影片。" width="100%" />
+</a>
+
 <a href="docs/aperture.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/aperture-2026-12-09/aperture-preview.gif" alt="APERTURE — spatial lines become a structural frame, precision iris, finished materials and light. This chronological preview opens the complete 40-second film with original sound. 从线到光：点击观看完整制作过程与最终成品。" width="100%" />
 </a>
