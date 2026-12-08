@@ -105,12 +105,18 @@
     }
   ],
   "hero": {
-    "release": "showreel-2026-12-08-v3",
-    "asset": "motion-skills-film.gif",
-    "href": "docs/showreel.md",
-    "alt": "From a Line — a line gains width, folds into depth, curves into an opening and becomes the final mark. A silent 16-second preview links to the full 44-second film with original sound. 一线成形：点击观看完整影片。"
+    "release": "golden-ratio-2026-12-08",
+    "asset": "between-ratios-preview.gif",
+    "href": "docs/golden-ratio.md",
+    "alt": "Between Ratios — a golden division becomes recursive space, paper, thread, relief, refraction and geometric lettering through 57 original shots. This silent 12-second preview links to the complete 48-second film with original sound. 比例之间：点击观看完整有声影片。"
   },
   "featured": [
+    {
+      "release": "showreel-2026-12-08-v3",
+      "asset": "motion-skills-film.gif",
+      "href": "docs/showreel.md",
+      "alt": "From a Line — a line gains width, folds into depth, curves into an opening and becomes the final mark. A silent 16-second preview links to the full 44-second film with original sound. 一线成形：点击观看完整影片。"
+    },
     {
       "release": "math-film-2026-12-08",
       "asset": "one-function-many-forms-preview.gif",

@@ -1,6 +1,10 @@
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
+<a href="docs/golden-ratio.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/golden-ratio-2026-12-08/between-ratios-preview.gif" alt="Between Ratios — a golden division becomes recursive space, paper, thread, relief, refraction and geometric lettering through 57 original shots. This silent 12-second preview links to the complete 48-second film with original sound. 比例之间：点击观看完整有声影片。" width="100%" />
+</a>
+
 <a href="docs/showreel.zh-CN.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v3/motion-skills-film.gif" alt="From a Line — a line gains width, folds into depth, curves into an opening and becomes the final mark. A silent 16-second preview links to the full 44-second film with original sound. 一线成形：点击观看完整影片。" width="100%" />
 </a>
