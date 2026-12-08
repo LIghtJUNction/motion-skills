@@ -87,7 +87,7 @@ The following record covers the v2 production on 2026-12-08. Source acceptance, 
 | Encoded audio measurements | FFmpeg measured the final AAC track at −19.29 LUFS integrated, −2.19 dBTP true peak and 8.30 LU loudness range. This is an objective measurement. |
 | Text contract | Every one of the 2,580 film frames and 360 preview time samples was evaluated for text calls. Only the final address is drawn, continuously in frames 2455–2579; the GIF has no text. |
 | Full real-time playback and human listening | No completed full real-time viewing or human listening review is recorded. |
-| Public asset verification | Pending publication and verification of the v2 assets and manifest. |
+| Public asset verification | The v2 Release is public. The MP4, GIF and manifest were downloaded successfully and matched the published byte sizes and SHA-256 values; the manifest records the exact rendered source commit. |
 
 ## Publication
 

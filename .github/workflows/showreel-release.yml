@@ -5,13 +5,13 @@ on:
   push:
     branches: [main]
     paths:
-      - 'studio/showreel/**'
+      - 'studio/showreel/**/*.mjs'
+      - 'studio/showreel/**/*.json'
       - 'tools/render-showreel.mjs'
       - 'tools/showreel-score.mjs'
       - 'tools/plan-showreel.mjs'
       - 'tools/check-showreel.mjs'
       - 'tools/publish-showreel.py'
-      - '.github/workflows/showreel-release.yml'
 
 permissions:
   contents: write

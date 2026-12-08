@@ -2,7 +2,7 @@
 
 <!-- github-gif-gallery:start -->
 <a href="docs/showreel.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v1/motion-skills-film.gif" alt="Open Frame — a 72-second Fable-style Motion Skills film with 27 shots and 20 techniques. This 12-second silent preview links to the complete film with original sound. 点击观看完整的 72 秒宣传片。" width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v2/motion-skills-film.gif" alt="One Form, Every Motion — 144 visual constructions of one abstract loop, covering all 30 visual skills with accelerating cuts. This text-free 12-second preview links to the full 86-second film with original sound. 点击观看完整快闪影片。" width="100%" />
 </a>
 
 <a href="docs/guide.md">
