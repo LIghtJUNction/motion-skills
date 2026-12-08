@@ -1,0 +1,16 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>APERTURE · 从线到光</title>
+<link rel="icon" href="data:,">
+<style>html,body{margin:0;background:#071016;overflow:hidden}canvas{display:block;width:100vw;height:100vh}</style>
+<canvas id="film"></canvas>
+<script type="module">
+import {createFilm} from './scene.mjs';
+const query=new URLSearchParams(location.search);
+const width=Number(query.get('width')||1920),height=Number(query.get('height')||1080);
+const canvas=document.querySelector('#film');canvas.width=width;canvas.height=height;
+const film=await createFilm(canvas,width,height);
+window.renderFrame=time=>film.render(time);
+window.__renderInfo=film.info||null;
+window.renderFrame(0);window.__motionReady=true;
+</script>

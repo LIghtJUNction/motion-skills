@@ -1,0 +1,20 @@
+{
+  "title": "APERTURE · 从线到光",
+  "duration": 40,
+  "delivery": {"width": 1920, "height": 1080, "fps": 24, "video": "h264", "audio": "aac", "readme": "release-hosted-gif"},
+  "request": "Make a cooler complete version of the approved construction study and publish it to README.",
+  "evidence": "authored reconstructed presentation stages",
+  "principal_skill": "process-to-film",
+  "support": ["motion-sound-design", "motion-soundtrack", "github-video-embed"],
+  "invariants": ["recognizable oculus and structural axis", "stable component identities", "one event clock", "finished-state correspondence"],
+  "choices": {"subject": "architectural light instrument", "palette": "navy, ivory, brushed metal and warm amber", "text": "no explanatory overlays", "voice": "none", "camera": "changing scale, useful parallax and valid openings"},
+  "calibration": {"user_feedback": "卧槽可以可以，做一个炫酷一点的版本，更新到readme!完整展示!", "scope": "approval of the previously delivered short studies and request for a new full showcase; not approval of this new render"},
+  "passages": [
+    {"id": "lines", "start": 0, "end": 4, "purpose": "Make the emerging form and depth legible."},
+    {"id": "structure", "start": 4, "end": 11, "purpose": "Show components finding their structural relationship."},
+    {"id": "core", "start": 11, "end": 18, "purpose": "Build and refine the optical center and attachment details."},
+    {"id": "surface", "start": 18, "end": 24, "purpose": "Carry the same geometry from diagnostic inspection to completed materials and light."},
+    {"id": "exploration", "start": 24, "end": 35, "purpose": "Discover the completed object through useful changes of scale and viewpoint."},
+    {"id": "hero", "start": 35, "end": 40, "purpose": "Resolve movement into a clearly composed complete object."}
+  ]
+}

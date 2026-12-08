@@ -1,0 +1,217 @@
+{
+  "title": "APERTURE / 从线到光 — Assembly score",
+  "duration": 40,
+  "sampleRate": 48000,
+  "fps": 24,
+  "seed": 431907,
+  "brief": {
+    "foreground": "Illustrative material actions become an original musical phrase as the object gains structure, surface and light.",
+    "voice": "none",
+    "source": "Original deterministic additive synthesis and seeded filtered noise; no samples, reference melody, downloaded assets or physical-recording claims.",
+    "motifMidi": [62, 64, 69, 66, 64, 62],
+    "harmonicDirection": "The opening contains only D, A and E. The third arrives with material: D major/add9. The cinematic passage travels through B minor, G and an A dominant, resolving to D major at the hero.",
+    "rhythm": "120 BPM reference pulse; two 7-beat construction phrases, then a sparse material passage and a syncopated 4-beat cinematic pocket. Semantic anchors override meter.",
+    "spatialDirection": "Near, narrow contacts grow into moderate-width harmonic space. Bass remains centered. No phase-inversion widening or rapid stereo modulation.",
+    "alternativesConsidered": [
+      "An uninterrupted ambient bed would obscure the change from geometry to material.",
+      "A regular impact on every visual change would flatten the structure into identical transitions.",
+      "Selected: tactile rhythm emerges from construction, then supports a complete harmonic and melodic statement."
+    ],
+    "syncScope": "Read the visual plan EVENTS directly. Section contacts and four selected physical contacts align their measured short-window energy anchor to the named visual event. Interior articulations are authored musical subdivisions, not claims of frame-exact physical contacts."
+  },
+  "mix": {
+    "samplePeakCeilingDb": -3.5,
+    "projectLoudnessAimLufs": -18,
+    "deliveryTruePeakAimDbtp": -2,
+    "normalization": "Attenuation only if required by the sample-peak ceiling. Integrated loudness is measured, not forced; preserve section contrast.",
+    "musicRoom": 0.34,
+    "foleyRoom": 0.2,
+    "finalFadeStart": 39.65,
+    "finalFadeEnd": 39.95
+  },
+  "sections": [
+    {
+      "event": "first-line",
+      "endEvent": "structure-begins",
+      "foreground": "Sparse grain and open interval",
+      "design": "Fine rounded points trace empty space; no continuous bass or percussion bed."
+    },
+    {
+      "event": "structure-begins",
+      "endEvent": "optical-core",
+      "foreground": "Tactile locks and a partial motif",
+      "design": "A 3+2+2 mechanical phrase develops over two cycles, leaving deliberate gaps."
+    },
+    {
+      "event": "optical-core",
+      "endEvent": "surface-handoff",
+      "foreground": "Interlocking pitched structure",
+      "design": "The motif climbs through open D-A-E voicings; contacts gain resonant body without harsh rattling."
+    },
+    {
+      "event": "surface-handoff",
+      "endEvent": "finished-passage",
+      "foreground": "Harmonic emergence",
+      "design": "Warm third, airy upper register and restrained audible bass first form a complete material surface."
+    },
+    {
+      "event": "finished-passage",
+      "endEvent": "hero-landing",
+      "foreground": "Complete melody and syncopated drive",
+      "design": "Five related harmonic phrases support the finished-object exploration; the final phrase creates an A-to-D resolution."
+    },
+    {
+      "event": "hero-landing",
+      "endEvent": "end",
+      "foreground": "Tonic and acoustic tail",
+      "design": "Drums withdraw. A resolved D-major/add9 chord and the final E-to-D turn end inside the frame."
+    }
+  ],
+  "rests": [
+    {"start": 0, "end": 0.28, "scope": "all", "purpose": "An empty visual field before the first line."},
+    {"start": 3.6, "end": 3.91, "scope": "new attacks", "purpose": "Allow the sketch to register before structural assembly."},
+    {"start": 10.75, "end": 10.94, "scope": "new attacks", "purpose": "The last structural lock decays before the camera approaches the radial core."},
+    {
+      "start": 23.28,
+      "end": 23.92,
+      "scope": "rhythm and bass; harmonic residue remains",
+      "purpose": "A withdrawal prepares the completed object without a generic riser or impact loop."
+    },
+    {"start": 34.5, "end": 40, "scope": "drum rhythm", "purpose": "Give the hero a true resolution and a complete tail."}
+  ],
+  "contacts": [
+    {"id": "ribs-seat", "event": "structure-begins", "voice": "lock", "note": 62, "gain": 0.19, "duration": 0.36, "pan": -0.08},
+    {"id": "core-focus", "event": "optical-core", "voice": "lock", "note": 57, "gain": 0.24, "duration": 0.46, "pan": 0.06},
+    {"id": "surface-emergence", "event": "surface-handoff", "voice": "resonate", "note": 62, "gain": 0.23, "duration": 1.2, "pan": 0},
+    {"id": "finished-reveal", "event": "finished-passage", "voice": "resonate", "note": 50, "gain": 0.27, "duration": 1.3, "pan": 0},
+    {"id": "hero-resolve", "event": "hero-landing", "voice": "resonate", "note": 62, "gain": 0.2, "duration": 1.4, "pan": 0},
+    {"id": "structure-lock", "event": "structure-settles", "voice": "lock", "note": 62, "gain": 0.155, "duration": 0.32, "pan": 0},
+    {"id": "trunnion-contact", "event": "trunnions-seat", "voice": "lock", "note": 57, "gain": 0.18, "duration": 0.28, "pan": -0.15},
+    {"id": "iris-contact", "event": "iris-seats", "voice": "tap", "note": 69, "gain": 0.17, "duration": 0.22, "pan": 0.12},
+    {"id": "detail-contact", "event": "machined-detail", "voice": "grain", "note": 74, "gain": 0.075, "duration": 0.12, "pan": 0.28}
+  ],
+  "notePhrases": [
+    {
+      "id": "sketch-interval",
+      "event": "first-line",
+      "voice": "glass",
+      "gain": 0.052,
+      "decay": 0.48,
+      "duration": 1.25,
+      "panWidth": 0.3,
+      "notes": [[0.72, 74, 0.75], [2.43, 69, 0.65]]
+    },
+    {
+      "id": "rib-phrase",
+      "event": "structure-begins",
+      "voice": "pluck",
+      "gain": 0.115,
+      "decay": 0.2,
+      "duration": 0.72,
+      "panWidth": 0.32,
+      "notes": [
+        [0.25, 62, 0.75],
+        [0.75, 57, 0.55],
+        [1.5, 64, 0.8],
+        [2.0, 57, 0.48],
+        [2.75, 62, 0.66],
+        [3.5, 62, 0.92],
+        [4.0, 69, 0.62],
+        [4.75, 64, 0.9],
+        [5.5, 57, 0.5],
+        [6.25, 69, 0.72]
+      ]
+    },
+    {
+      "id": "core-phrase",
+      "event": "optical-core",
+      "voice": "pluck",
+      "gain": 0.15,
+      "decay": 0.31,
+      "duration": 0.94,
+      "panWidth": 0.38,
+      "notes": [
+        [0.25, 62, 0.95],
+        [0.75, 64, 0.76],
+        [1.5, 69, 0.92],
+        [2.25, 76, 0.65],
+        [2.75, 69, 0.52],
+        [3.5, 62, 0.85],
+        [4.0, 69, 0.65],
+        [4.75, 74, 0.92],
+        [5.25, 69, 0.6],
+        [6.0, 64, 0.72],
+        [6.5, 69, 0.48]
+      ]
+    },
+    {
+      "id": "material-melody",
+      "event": "surface-handoff",
+      "voice": "pluck",
+      "gain": 0.18,
+      "decay": 0.51,
+      "duration": 1.32,
+      "panWidth": 0.23,
+      "notes": [[0.18, 62, 0.98], [0.75, 64, 0.7], [1.5, 69, 1.0], [2.25, 66, 0.8], [3.25, 64, 0.8], [4.0, 62, 0.75], [4.75, 59, 0.6]]
+    },
+    {
+      "id": "reveal-melody",
+      "event": "finished-passage",
+      "voice": "pluck",
+      "gain": 0.245,
+      "decay": 0.38,
+      "duration": 1.1,
+      "panWidth": 0.21,
+      "notes": [
+        [0.0, 74, 0.95],
+        [0.375, 76, 0.65],
+        [1.0, 81, 0.9],
+        [1.5, 78, 0.78],
+        [2.0, 76, 0.84],
+        [2.75, 74, 0.7],
+        [3.5, 71, 0.72],
+        [4.0, 74, 0.92],
+        [4.375, 76, 0.6],
+        [5.0, 79, 0.86],
+        [5.5, 78, 0.75],
+        [6.0, 76, 0.85],
+        [6.75, 74, 0.72],
+        [7.5, 69, 0.7],
+        [8.0, 71, 0.83],
+        [8.5, 73, 0.7],
+        [9.25, 76, 0.82],
+        [10.0, 73, 0.65]
+      ]
+    },
+    {
+      "id": "hero-turn",
+      "event": "hero-landing",
+      "voice": "glass",
+      "gain": 0.2,
+      "decay": 0.76,
+      "duration": 2.0,
+      "panWidth": 0.18,
+      "notes": [[0.0, 74, 0.85], [0.75, 76, 0.52], [1.5, 74, 0.7]]
+    }
+  ],
+  "chords": [
+    {"event": "optical-core", "offset": 0.18, "duration": 3.0, "notes": [50, 57, 64], "gain": 0.045, "attack": 0.65, "release": 1.25},
+    {"event": "optical-core", "offset": 3.5, "duration": 3.15, "notes": [50, 57, 69, 76], "gain": 0.055, "attack": 0.55, "release": 1.1},
+    {"event": "surface-handoff", "offset": -0.26, "duration": 3.65, "notes": [50, 57, 62, 66, 76], "gain": 0.15, "attack": 0.6, "release": 0.95},
+    {"event": "surface-handoff", "offset": 3.0, "duration": 2.4, "notes": [55, 62, 66, 69, 74], "gain": 0.145, "attack": 0.45, "release": 1.0},
+    {"event": "finished-passage", "offset": -0.08, "duration": 2.35, "notes": [50, 57, 62, 66, 76], "gain": 0.215, "attack": 0.25, "release": 0.6},
+    {"event": "finished-passage", "offset": 2.0, "duration": 2.3, "notes": [47, 54, 62, 66, 69], "gain": 0.205, "attack": 0.28, "release": 0.65},
+    {"event": "finished-passage", "offset": 4.0, "duration": 2.3, "notes": [43, 55, 62, 66, 69], "gain": 0.205, "attack": 0.28, "release": 0.65},
+    {"event": "finished-passage", "offset": 6.0, "duration": 2.3, "notes": [54, 57, 62, 66, 76], "gain": 0.2, "attack": 0.28, "release": 0.65},
+    {"event": "finished-passage", "offset": 8.0, "duration": 1.65, "notes": [45, 57, 62, 64, 71], "gain": 0.19, "attack": 0.3, "release": 0.55},
+    {"event": "finished-passage", "offset": 9.5, "duration": 1.45, "notes": [45, 57, 61, 67, 71], "gain": 0.18, "attack": 0.22, "release": 0.65},
+    {"event": "hero-landing", "offset": -0.12, "duration": 3.6, "notes": [50, 57, 62, 66, 69, 76], "gain": 0.225, "attack": 0.32, "release": 2.15}
+  ],
+  "review": {
+    "designed": "Original cue vocabulary, motif, dynamic arc, contact anchors and complete resolution.",
+    "measured": "Render report provides quantized PCM checks, cue anchors, section levels, stereo compatibility and optional FFmpeg loudness/true peak.",
+    "heard": "not reviewed",
+    "remaining": "Audition the complete encoded film, contact alignment, melodic balance, dense 24–34 s passage, modest-volume small-speaker playback, mono playback and final decay. Measurement is not listening."
+  },
+  "visualPlan": "plan.mjs"
+}
