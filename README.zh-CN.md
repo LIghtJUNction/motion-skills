@@ -5,6 +5,10 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
+<a href="docs/loss-film.zh-CN.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/loss-film-2026-12-09/LOSS-preview.gif" alt="LOSS · 预测的代价：概率化作代价，熵聚合成字形，KL 收缩，数学符号快闪。14.8 秒无声节选，点击观看完整 90 秒有声影片。" width="100%" />
+</a>
+
 <a href="docs/specular-relay.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/specular-relay-2026-12-09/specular-relay-preview.gif" alt="折光接力 — 金属展开、通道穿越、玻璃聚合与形体重组。8 秒无声节选，点击观看完整 30 秒有声影片与制作方法。" width="100%" />
 </a>

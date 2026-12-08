@@ -107,6 +107,8 @@ Ordinary finished-only films, general dynamic-camera requests, available source 
 
 ## Review expression before effects
 
+For a visual-first mathematical, scientific or AI film requesting expressive formulas and rapid typography, read [mathematical spectacle](references/mathematical-spectacle.md). Use one semantic invariant, exact vector notation, computed graphic witnesses, registered handoffs and unequal reading/reprise intervals. Combine Fable and type/representation skills when useful; keep formula correctness and spectacle review separate.
+
 Read [meaning, picture and type](references/expression-review.md) before choosing the storyboard and again before keeping shots in the encoded candidate. Use the ten failure mechanisms to diagnose empty copy, weak composition and disconnected typography. State each shot's visible change in the production notes; keep those notes out of the picture.
 
 Default visual promos to no explanatory narration, subtitle layer or recurring corner technique labels. Retain necessary UI, factual labels, requested access information and text that is the visual subject. When the image lacks a purpose, redesign its event and composition before adding words. Abstract, minimal and sensory films remain valid.

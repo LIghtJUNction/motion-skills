@@ -4,6 +4,8 @@ Use this review when choosing a direction, reducing a rough cut, or replacing wo
 
 ## Calibrate before judging
 
+The [LOSS positive feedback record](feedback/loss-film.json) binds the owner's explicit praise of the complete film to the original MP4 hash. The derived preview and the assistant's observations have separate scopes. For analogous mathematical showcases, use [mathematical spectacle](mathematical-spectacle.md) to reproduce the underlying relationships, not the sample's specific glyphs, colors or shot sequence.
+
 Record the user's accepted and rejected examples with the scope of their feedback. Separate an explicit preference from your explanation of it. Approval of a complete film does not approve every shot, and rejection does not condemn every technique it contains. When no examples are available, use the brief and label your aesthetic assumptions.
 
 Write the change the audience should notice in one sentence. Give each proposed shot a job in that change: introduce, demonstrate, complicate, compare, resolve or deliberately pause. A purely sensory film can use tension, contrast and release as its jobs. Do not substitute an effect count for an editorial purpose.

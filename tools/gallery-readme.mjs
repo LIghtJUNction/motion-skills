@@ -38,7 +38,7 @@ async function filmAsset(h, release) {
   if(!h || typeof h!=='object' || Array.isArray(h)
     || typeof h.release!=='string' || !/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(h.release)
     || h.release.toLowerCase()==='latest' || h.release.startsWith('untagged-')
-    || typeof h.asset!=='string' || !/^[a-z0-9][a-z0-9._-]*\.gif$/.test(h.asset)
+    || typeof h.asset!=='string' || !/^[A-Za-z0-9][A-Za-z0-9._-]*\.gif$/.test(h.asset)
     || typeof h.alt!=='string' || h.alt.trim().length<=30 || /[\x00-\x1f\x7f]/.test(h.alt)) {
     throw new Error('The hero requires an explicit fixed Release, safe GIF filename and meaningful single-line alt text.');
   }

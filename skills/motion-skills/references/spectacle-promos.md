@@ -50,6 +50,8 @@ High frame rate, interpolation, motion blur and easing solve particular renderin
 
 ## Make speed and impact specific
 
+For mathematical spectacle, necessary notation may itself be the principal graphic object. [The mathematical spectacle method](mathematical-spectacle.md) separates new claims with protected reading holds from rapid reprises of known symbols. Do not treat scientific correctness, a high cut count or attractive stills as substitutes for a coherent visual argument.
+
 Build anticipation, a decisive change and a recognizable result. Vary the balance from passage to passage: a quick reveal can lead into a sustained moving detail; a crowded sequence can resolve into one forceful event. Keep enough visual clarity for the viewer to experience the change.
 
 Remove time spent waiting for unnecessary labels or speech. Do not replace it with random fast cuts. Avoid a constant maximum density: the next event loses force when every moment competes equally.

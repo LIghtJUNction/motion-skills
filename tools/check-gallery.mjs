@@ -33,7 +33,7 @@ for(const [index,h] of filmConfigs.entries()) {
   const format=h && typeof h==='object' && !Array.isArray(h)
     && typeof h.release==='string' && /^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(h.release)
     && h.release.toLowerCase()!=='latest' && !h.release.startsWith('untagged-')
-    && typeof h.asset==='string' && /^[a-z0-9][a-z0-9._-]*\.gif$/.test(h.asset)
+    && typeof h.asset==='string' && /^[A-Za-z0-9][A-Za-z0-9._-]*\.gif$/.test(h.asset)
     && typeof h.alt==='string' && h.alt.trim().length>30 && !/[\x00-\x1f\x7f]/.test(h.alt);
   check(format,'Hero requires an explicit fixed Release, safe GIF filename and meaningful single-line alt text.');
   const link=typeof h?.href==='string' && Boolean(h.href)

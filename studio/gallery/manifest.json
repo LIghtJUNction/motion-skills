@@ -109,12 +109,24 @@
     }
   ],
   "hero": {
-    "release": "type-shift-2026-12-09",
-    "asset": "type-shift-preview.gif",
-    "href": "docs/type-shift.md",
-    "alt": "TYPE / SHIFT — large letterforms resolve from pixels, bend through optical fields and leave delayed outlines. Open the complete 32-second film with original sound and editable source. 字形变奏：点击观看完整有声影片与制作方法。"
+    "release": "loss-film-2026-12-09",
+    "asset": "LOSS-preview.gif",
+    "href": "docs/loss-film.md",
+    "alt": "LOSS — The Cost of Prediction. A probability becomes a cost, decomposes into information and entropy, and returns as a gradient. This 14.8-second silent excerpt opens the complete 90-second film with original music."
   },
   "featured": [
+    {
+      "release": "specular-relay-2026-12-09",
+      "asset": "specular-relay-preview.gif",
+      "href": "docs/specular-relay.md",
+      "alt": "Specular Relay — chrome and glass unfold into a reflective corridor, gather and reassemble. Open the complete 30-second film with original sound."
+    },
+    {
+      "release": "type-shift-2026-12-09",
+      "asset": "type-shift-preview.gif",
+      "href": "docs/type-shift.md",
+      "alt": "TYPE / SHIFT — large letterforms resolve from pixels, bend through optical fields and leave delayed outlines. Open the complete 32-second film with original sound and editable source. 字形变奏：点击观看完整有声影片与制作方法。"
+    },
     {
       "release": "zijian-2026-12-09",
       "asset": "zijian-preview.gif",

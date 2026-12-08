@@ -28,6 +28,8 @@ For mathematical, proportion-led or recursive subjects, read [ratio-driven monta
 
 ## Shape the rhythm
 
+For a mathematical or scientific spectacle, follow [mathematical spectacle](../motion-skills/references/mathematical-spectacle.md): make a variable, operator, conservation relation or meaningful contour the cut anchor. Give first-use formulas readable holds; accelerate a reprise of previously established symbols, not unseen premises.
+
 Read [rhythm and continuity](references/rhythm-and-continuity.md). Author an explicit shot plan in seconds with a purpose, focal invariant, media treatment, cut condition, internal motion and readable hold for every shot.
 
 - Begin with enough time to recognize the invariant. Tighten shot lengths through a bridge into a shorter, varied middle. Release into a substantially longer final resolution.

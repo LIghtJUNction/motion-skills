@@ -5,6 +5,10 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
+<a href="docs/loss-film.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/loss-film-2026-12-09/LOSS-preview.gif" alt="LOSS — The Cost of Prediction. A probability becomes a cost, decomposes into information and entropy, and returns as a gradient. This 14.8-second silent excerpt opens the complete 90-second film with original music." width="100%" />
+</a>
+
 <a href="docs/specular-relay.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/specular-relay-2026-12-09/specular-relay-preview.gif" alt="Specular Relay — chrome and glass unfold into a reflective corridor, gather and reassemble. This eight-second silent preview opens the complete 30-second film with original sound." width="100%" />
 </a>

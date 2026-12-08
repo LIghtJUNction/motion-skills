@@ -124,9 +124,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "78d4f6d1fcd5e4318858747b001e4afe45271195e42219e2e67e12d013e848fe",
+          "sha256": "3d90ba3200bf2c265fa52cbc252761fc57c7e753538e187103e6a9d75c928cf8",
           "source": "SKILL.md",
-          "sourceSha256": "b6f141d644c6bfd2b49030c3dd2d2e8416b02141859567c1b930f0b01e37ed34"
+          "sourceSha256": "7697ff3765db34fa274e33f0de073acd0b209e01124ecdd31bb48b3fda3ee74a"
         }
       ]
     },
@@ -343,9 +343,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "75bcb967d3e69523deb5fba4181ef141ec665d765d46910d9ff949d89919c1c7",
+          "sha256": "1e92384a3bd819b773dd49ba890c4dcfd537c7a602d8a0e1e7221b476661b8d3",
           "source": "SKILL.md",
-          "sourceSha256": "bf90347288a358bc17f2dc99be59a1d254205ebf0a4057f2145171eaa32aaf80"
+          "sourceSha256": "044de0cb038ad3441eee4374849140db6e45e2fa5cbda67ad41ac78d5790533d"
         }
       ]
     },
