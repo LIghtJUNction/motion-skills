@@ -4,6 +4,8 @@ Use this method when a subject's silhouette, construction and surface response c
 
 Preserve the relationship between shape, illumination and visible reflection. Redesign the subject, composition, path, light colors, supporting objects and duration for the current brief. Black backgrounds, chrome, paired accent colors, floating shards, a complete revolution and a logo ending are optional choices. The [neutral relationship diagram](../assets/templates/reflective-staging.svg) describes independent controls, not a storyboard.
 
+When the edited source is visible through glass, or attached printing, a light or an object's shadow must change with the edit, select `spatial-interface-motion` and read its [editable material scenes](../resources/techniques/spatial-interface-motion/references/editable-material-scenes.md). Keep the current content and scene state in the optical render; this staging method supplies material, view and highlight decisions.
+
 ## Contents
 
 - [Plan the view from the shape](#plan-the-view-from-the-shape)

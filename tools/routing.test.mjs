@@ -549,3 +549,17 @@ test('process-to-film reports missing stage evidence and preserves exclusions', 
   assert.equal(explicit.explicit_requests[0].eligible, false);
   assert(explicit.explicit_requests[0].reasons.includes('Excluded by the brief'));
 });
+
+test('editable material scenes route only from ready spatial inputs and preserve the requested stage', () => {
+  const goals = ['material-editing'];
+  assert.deepEqual(ids(route({ goals, assets: [] })), []);
+  assert.deepEqual(ids(route({ goals, assets: [asset('source-video')] })), []);
+  assert.deepEqual(ids(route({ goals, assets: [asset('editable-scene', 'planned')] })), []);
+  assert.deepEqual(ids(route({ goals, assets: [asset('editable-scene')] })), ['spatial-interface-motion']);
+  for (const style of ['可编辑材质', '材质联动', '自适应光影', '曲面贴字', 'editable material scenes']) {
+    assert.deepEqual(ids(route({ style, assets: [asset('editable-scene')] })), ['spatial-interface-motion']);
+    assert.deepEqual(ids(route({ style, assets: [asset('source-video')] })), []);
+  }
+  assert.deepEqual(ids(route({ goals, assets: [asset('editable-scene')], avoid_skills: ['spatial-interface-motion'] })), []);
+  assert.deepEqual(ids(route({ mode: 'publish-existing', goals, assets: [asset('finished-video')], publication_authorized: true })), ['github-video-embed']);
+});

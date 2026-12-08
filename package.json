@@ -45,7 +45,8 @@
     "check:video-art": "python3 -B -m unittest discover -s skills/adaptive-video-art/scripts -p 'test_*.py'",
     "render:character-fixture": "node tools/render.mjs --scene studio/character-transfer/scene.mjs --duration 12 --fps 30 --width 1280 --height 720 --output dist/character-transfer/character-performance.mp4",
     "check:process": "node --test skills/process-to-film/scripts/stage-timeline.test.mjs",
-    "check:gif-preview": "python3 -B -m unittest discover -s skills/video-gif-preview/scripts -p 'test_*.py'"
+    "check:gif-preview": "python3 -B -m unittest discover -s skills/video-gif-preview/scripts -p 'test_*.py'",
+    "check:editable-materials": "blender --background --factory-startup --python-exit-code 1 --python skills/spatial-interface-motion/scripts/check_editable_scene.py"
   },
   "dependencies": {
     "@napi-rs/canvas": "0.1.100",

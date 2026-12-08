@@ -24,6 +24,12 @@ Choose roughness or blur to represent the intended material and preserve the scr
 
 If screen brightness drives room illumination, derive that change from a declared image statistic, sampled regions or the renderer's emission model. Preserve its time alignment through bright-to-dark transitions. A brightness cue is illustrative unless exposure, photometric units and calibration are established.
 
+## Extend a display into an editable material scene
+
+Read [editable material scenes](editable-material-scenes.md) when content is printed on a curved or folded object, viewed through glass, or changed together with light and shadows. Keep the existing content/surface/world/camera separation. Apply a movable design transform before the fixed surface mapping, so a letter receives new deformation as it crosses a fold.
+
+Attach an actual light to the lamp that moves, and give cast shadows their real receiving planes and occluders. A recorded display, a rendered physical scene and a fixed-view composite need different evidence; choose the representation that covers the requested edit and state its supported view range.
+
 ## Handoff and checks
 
 Pass the media time, UV mapping, surface transform, camera, reflection receiver and exposure state to the next shot. Protect the source clock while changing viewpoint. Keep evidence labels outside the display texture when they describe the whole shot.

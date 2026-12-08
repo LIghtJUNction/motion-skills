@@ -22,6 +22,8 @@ Add free-form product, audience, claim sources, duration, format and creative ra
 
 For each `routing.requires_any` group in the catalog, at least one listed asset type must be available. Every group must be satisfied. Planned assets remain blockers until created and inspected. The helper prefers installed packages in the same skills root, refuses ambiguous duplicate frontmatter names, and otherwise uses the director's bundled technique resources. Read the returned `path` and resolve resources from `package_root`; do not assume a sibling `SKILL.md`. Missing or corrupt resources remain blockers; no implicit network download occurs. See [installation.md](installation.md).
 
+For editable material scenes, `editable-scene` means inspected geometry or calibrated surface maps together with their text bindings, lights, receivers and camera. A source video supplies reference evidence; it does not supply these scene dependencies by itself. The director must inspect them before declaring the asset available. An interface structure without these bindings remains suitable for interface layout only.
+
 ## Skill authoring
 
 `create-skill` selects only `create-motion-skill`, with role `author`. Without an explicit mode, that requested ID, the `create-motion-skill` goal, or an unambiguous request such as “新增一个动效技能”, “从视频提取一个独立技能”, or “create a reusable motion skill” selects authoring. A request to make a video using existing skills remains production. The helper respects explicit exclusions and negated authoring requests; it does not treat a style request as permission to author a new package.
@@ -40,7 +42,8 @@ The authoring child decides what reference material and validations the new tech
 | `spatial-navigation` | `semantic-map` | Navigate stable relationships; preserve construction state across changes of scale and verify imagery/height registration before using relief |
 | `field-dynamics` | `scalar-field` or `vector-field` | Encode known quantities as color or calibrated geometry; paired views share values and normalization, and a scalar field supplies no flow direction |
 | `interaction-feedback` | `feedback-events` | Connect a semantic action to local and surrounding responses |
-| `structure` | `interface-structure` | Expose hierarchy or layers the audience needs to understand |
+| `structure` | `interface-structure` or `editable-scene` | Expose hierarchy or spatial dependencies the audience needs to understand |
+| `material-editing` | Inspected `editable-scene`, or an `interface-structure` that includes its actual scene bindings | Edit source text or an object once, then derive refraction, curved labels, illumination, receiver shadows and fold wrapping from the same scene state |
 | `abstract-identity` | `custom-geometry` | Use geometry rooted in the product, with an explicit communicative role; choose sample, instance or glyph units and their renderer deliberately |
 | `visual-coherence` | `curated-media-set` or `illustrative-media-set` | Connect meaningful views through palette roles and editing; inspect media rights |
 | `layer-reveal` | `layered-content` | Expose a meaningful hidden layer with shared coverage and subject coordinates |

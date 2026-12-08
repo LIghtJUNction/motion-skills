@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "b30e362e3462cc174aeaa269cd9208794081a0c10321479e81ae4c1a3216c94d",
+  "catalogDigest": "5a01544ddd54decfd57a6d1b549646845944badee09f350de4efd2c769f6a130",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -193,7 +193,7 @@
     },
     {
       "id": "spatial-interface-motion",
-      "version": "0.2.1",
+      "version": "0.3.0",
       "entry": "techniques/spatial-interface-motion/REFERENCE.md",
       "files": [
         {
@@ -209,6 +209,12 @@
           "sourceSha256": "33573be85870ff61b2b929c9d68bc7f89598056e2f4ce1972cf546cd9cccf723"
         },
         {
+          "path": "references/editable-material-scenes.md",
+          "sha256": "3e19f206f9e1bc307d7ce06fdb2b7df3aef48d765b46d5c621d07ee164579eb4",
+          "source": "references/editable-material-scenes.md",
+          "sourceSha256": "3e19f206f9e1bc307d7ce06fdb2b7df3aef48d765b46d5c621d07ee164579eb4"
+        },
+        {
           "path": "references/layout.md",
           "sha256": "afd0966e29b398042392f353d3ac9a72c83b9f336a29cead006664e4341e9f9f",
           "source": "references/layout.md",
@@ -222,9 +228,21 @@
         },
         {
           "path": "references/scene-surfaces.md",
-          "sha256": "379aa68cdfbeade20e1b6d2eecb8c50fb8310a2b683b6da54d2ddb1db87161fa",
+          "sha256": "33e3226ca7486a79d3df515be132d076780cc63cd8c514a2b72857162ca42f82",
           "source": "references/scene-surfaces.md",
-          "sourceSha256": "379aa68cdfbeade20e1b6d2eecb8c50fb8310a2b683b6da54d2ddb1db87161fa"
+          "sourceSha256": "33e3226ca7486a79d3df515be132d076780cc63cd8c514a2b72857162ca42f82"
+        },
+        {
+          "path": "scripts/check_editable_scene.py",
+          "sha256": "fcb5001fef55f3efbcc666cfac75dd207058dc4f4239d9d3e9df8a64a61ef77d",
+          "source": "scripts/check_editable_scene.py",
+          "sourceSha256": "fcb5001fef55f3efbcc666cfac75dd207058dc4f4239d9d3e9df8a64a61ef77d"
+        },
+        {
+          "path": "scripts/editable_scene.py",
+          "sha256": "3049a486c2bf5c99fbb3934bf3a26c9f4bd9736d1a6c6bbb46c4d5ce354d99ba",
+          "source": "scripts/editable_scene.py",
+          "sourceSha256": "3049a486c2bf5c99fbb3934bf3a26c9f4bd9736d1a6c6bbb46c4d5ce354d99ba"
         },
         {
           "path": "scripts/spatial-motion.mjs",
@@ -234,9 +252,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "e8157bf2e7986ae159af392fa297bead931f3bb22638f219101f08bd4eca6049",
+          "sha256": "54037bc5ba3537a96bbb70eed8a408e54833070973ecb6506c8e714311958838",
           "source": "SKILL.md",
-          "sourceSha256": "9f56743b0bac846ede0cba16fdbcaec935bd0bcb2b1d123069971add15d4e95c"
+          "sourceSha256": "bf216e471aa9ee225374532c1645b8330f1bc8689126a4c5a119908bd3e7799b"
         }
       ]
     },

@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.8.1",
+      "version": "0.8.2",
       "path": "skills/motion-skills",
       "description": "Direct original films with product-specific visual targets, inspected production tools, a seekable event timeline, regional motion measurements, and separate playback, sound and taste review.",
       "tags": [
@@ -23,7 +23,8 @@
         "adaptive-video-art",
         "production-process",
         "gif-preview",
-        "character-dialogue"
+        "character-dialogue",
+        "editable-material-scenes"
       ],
       "preview": "skills/motion-skills/assets/templates/reference.svg",
       "kind": "orchestrator",
@@ -129,28 +130,43 @@
     {
       "id": "spatial-interface-motion",
       "name": "Spatial Interface Motion",
-      "version": "0.2.1",
+      "version": "0.3.0",
       "path": "skills/spatial-interface-motion",
-      "description": "Explain real spatial relationships with coherent group/local transforms, content-bound surfaces and shared media timing; design geometry and viewpoint for the product.",
+      "description": "Explain spatial relationships and editable material scenes with shared object, text, surface, lighting and shadow state; render refraction, curved labels and fixed-surface graphic mapping from inspected geometry.",
       "tags": [
         "interface",
         "panels",
         "perspective",
-        "camera"
+        "camera",
+        "editable-materials",
+        "surface-text",
+        "refraction",
+        "adaptive-lighting",
+        "adaptive-shadows",
+        "uv-mapping"
       ],
       "preview": "skills/spatial-interface-motion/assets/templates/reference.svg",
       "kind": "visual",
       "routing": {
         "goals": [
-          "structure"
+          "structure",
+          "material-editing"
         ],
         "requires_any": [
           [
-            "interface-structure"
+            "interface-structure",
+            "editable-scene"
           ]
         ],
         "role": "primary"
-      }
+      },
+      "style_aliases": [
+        "可编辑材质",
+        "材质联动",
+        "自适应光影",
+        "曲面贴字",
+        "editable material scenes"
+      ]
     },
     {
       "id": "soft-type-reveals",
