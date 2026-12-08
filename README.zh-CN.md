@@ -1,6 +1,10 @@
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
+<a href="docs/showreel.zh-CN.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v1/motion-skills-film.gif" alt="Open Frame — a 72-second Fable-style Motion Skills film with 27 shots and 20 techniques. This 12-second silent preview links to the complete film with original sound. 点击观看完整的 72 秒宣传片。" width="100%" />
+</a>
+
 <a href="docs/guide.zh-CN.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/motion-skills.gif" alt="Motion Skills — a collection of creative possibilities. 让每个想法找到自己的运动方式。Open the collection and its accessible text guide." width="100%" />
 </a>

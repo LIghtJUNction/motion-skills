@@ -103,5 +103,11 @@
       "href": "CONTRIBUTING.md",
       "alt": "Make it yours. Create a skill and share a new motion language. 把新的运动语言带进这座展厅。Open the contribution guide. Code, skills and authored vectors: MIT."
     }
-  ]
+  ],
+  "hero": {
+    "release": "showreel-2026-12-08-v1",
+    "asset": "motion-skills-film.gif",
+    "href": "docs/showreel.md",
+    "alt": "Open Frame — a 72-second Fable-style Motion Skills film with 27 shots and 20 techniques. This 12-second silent preview links to the complete film with original sound. 点击观看完整的 72 秒宣传片。"
+  }
 }
