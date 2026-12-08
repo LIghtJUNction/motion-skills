@@ -2,6 +2,8 @@
 
 A 36-second Motion Skills film about composing shape, surface, light and sound into one material identity. The sculpture has three interleaved folded leaves, a recessed illuminated cavity and mineral grains attached to persistent surface coordinates.
 
+The material passages have no recurring technique labels. Typography appears only in the final brand composition.
+
 The geometry is an authored abstraction. Its deformation is controlled parametrically; no physical growth or fluid simulation is claimed.
 
 ## Production

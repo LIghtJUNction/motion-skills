@@ -16,4 +16,6 @@ The reusable method specifies relationships: surface continuity, stable attachme
 
 ## Sources and reproduction
 
+[Reference analysis in Chinese](coiled-light-reference.zh-CN.md) separates measured shot structure and visible material relationships from the production methods inferred for this film.
+
 [Production source, commands and review scope](../studio/coiled-light/README.md) describe the actual Blender/Cycles/Geometry Nodes and Csound workflow. Generated media stays outside Git history. Public placement and the owner's aesthetic acceptance are recorded separately from technical production.

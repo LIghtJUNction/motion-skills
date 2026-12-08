@@ -33,13 +33,8 @@
     {"id":"resolution-accent","event":"hero-resolves"}
   ],
   "text": [
-    {"id":"shape-label","text":"SHAPE","enter":5.8,"readable_from":6.2,"readable_until":8.5,"exit":8.9,"min_hold":1.5,"bounds":{"x":100,"y":900,"width":600,"height":82}},
-    {"id":"matter-label","text":"MATTER","enter":10.8,"readable_from":11.2,"readable_until":14.2,"exit":14.6,"min_hold":1.5,"bounds":{"x":100,"y":900,"width":600,"height":82}},
-    {"id":"light-label","text":"LIGHT","enter":16.8,"readable_from":17.2,"readable_until":20.2,"exit":20.6,"min_hold":1.5,"bounds":{"x":100,"y":900,"width":600,"height":82}},
-    {"id":"motion-label","text":"MOTION","enter":22.7,"readable_from":23.1,"readable_until":25.3,"exit":25.7,"min_hold":1.5,"bounds":{"x":100,"y":900,"width":600,"height":82}},
-    {"id":"compose-label","text":"COMPOSE","enter":27.4,"readable_from":27.8,"readable_until":29.8,"exit":30.2,"min_hold":1.5,"bounds":{"x":100,"y":900,"width":700,"height":82}},
     {"id":"wordmark","text":"motion skills","enter":31.5,"readable_from":32.3,"readable_until":36,"exit":36,"min_hold":3,"bounds":{"x":120,"y":330,"width":880,"height":340}},
     {"id":"tagline","text":"MAKE IDEAS MOVE.","enter":32.6,"readable_from":33,"readable_until":36,"exit":36,"min_hold":2.5,"bounds":{"x":132,"y":760,"width":730,"height":65}}
   ],
-  "review": {"human_acceptance":"not_requested_for_existing_skill_updates","visual":"pending_final_encoded_frames","playback":"pending","listening":"pending"}
+  "review": {"human_acceptance":"not_requested_for_existing_skill_updates","text_choice":"Only the final brand moment remains; material passages have no recurring technique labels.","visual":"pending_final_encoded_frames","playback":"pending","listening":"pending"}
 }
