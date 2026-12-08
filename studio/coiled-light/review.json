@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "artifact": {
+    "path": "motion-skills-coiled-light.mp4",
+    "sha256": "0acac4a12bd7615b2a2bda6fd9a5d8493f8e8964e0f2cb80b04219078191fea2",
+    "bytes": 60878425
+  },
+  "reviewer": "ChatGPT production review, with an independent encoded-frame review",
+  "intent": "Show one tactile material sculpture through close discovery, grain growth, optical change, unfolding and recomposition, then resolve it as a Motion Skills project film.",
+  "calibration": "Compared the supplied 1000044012.mp4 reference through decoded frames and media measurements. Retained material continuity, attached grains, cavity occlusion and scale changes as relationships. The reference author's software is unknown; no owner acceptance of this deliverable is inferred.",
+  "comparison": "The final coating was compared with the earlier smooth-looking proof: growing thickness inward restored the fine grains to the visible surface. Full-resolution encoded samples at 0, 13 and 33.5 seconds retain the intended granular hierarchy. A separate actual-pixel check established the required color-range and matrix conversion.",
+  "subtraction": "Removed the five recurring SHAPE, MATTER, LIGHT, MOTION and COMPOSE labels. The material passages occupy the full composition; wording is confined to the final project identity.",
+  "evidence_location": "Sample filenames refer to the generated inspection directory from the README inspect-delivery command. Their timestamps identify the corresponding frames of the hashed MP4; generated media is excluded from Git.",
+  "shots": [
+    {
+      "id": "surface",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The close view establishes the folded lip and tactile coating before the shape is revealed.",
+      "samples": [
+        {
+          "at": 0,
+          "file": "inspection/frame-000001.png",
+          "observation": "Fine grains remain legible on the curved lip while the throat and foreground have distinct focal depth. No text covers the material."
+        },
+        {
+          "at": 2.5,
+          "file": "inspection/frame-000003.png",
+          "observation": "The cavity remains recognizable as the close camera changes distance. The coating is visible on the membrane."
+        }
+      ],
+      "issues": [
+        {
+          "observation": "An earlier thickness placement buried the fine coating and made the surface appear too smooth.",
+          "status": "resolved",
+          "resolution": "Moved the solidified thickness inward from the authored attachment surface and rerendered the complete sequence.",
+          "evidence": "Final encoded frames at 0 and 2.5 seconds retain the fine surface texture."
+        }
+      ]
+    },
+    {
+      "id": "shape",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The full silhouette provides a readable whole, and growing grain clusters add a visible new material state.",
+      "samples": [
+        {
+          "at": 5,
+          "file": "inspection/frame-000005.png",
+          "observation": "The scale cut retains the central opening and reveals the folded silhouette against black."
+        },
+        {
+          "at": 7.5,
+          "file": "inspection/frame-000007.png",
+          "observation": "Larger attached grains are now visible over the fine base coating; the film has no recurring corner label."
+        },
+        {
+          "at": 9.958333333333334,
+          "file": "inspection/frame-000008.png",
+          "observation": "The resolved granular silhouette remains recognizable before the oblique material cut."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "matter",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "An oblique reflective view exposes grain facets, supporting surface contact and layer depth.",
+      "samples": [
+        {
+          "at": 10,
+          "file": "inspection/frame-000009.png",
+          "observation": "The reflective surface has distinguishable near and far folds, with the inner wall remaining dark."
+        },
+        {
+          "at": 13,
+          "file": "inspection/frame-000011.png",
+          "observation": "Encoded crystal facets, fine coating and continuous substrate remain distinct; no obvious large compression blocks obscure the focal region."
+        },
+        {
+          "at": 15.958333333333334,
+          "file": "inspection/frame-000012.png",
+          "observation": "The wider oblique result retains a clear central cavity and layered silhouette."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "light",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The blue passage opens the view along the cavity and keeps the luminous inner feature spatially related to the folds.",
+      "samples": [
+        {
+          "at": 16,
+          "file": "inspection/frame-000013.png",
+          "observation": "Bright grains and a shaded central wall coexist; the inner light has geometric occlusion."
+        },
+        {
+          "at": 19,
+          "file": "inspection/frame-000015.png",
+          "observation": "The more complete view reveals multiple layers while the center remains the focal relationship."
+        },
+        {
+          "at": 21.958333333333332,
+          "file": "inspection/frame-000016.png",
+          "observation": "The sampled wider state retains a sharp enough surface band to read the material without explanatory text."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "unfold",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The outer leaves extend while the same inner coil remains recognizable.",
+      "samples": [
+        {
+          "at": 22,
+          "file": "inspection/frame-000017.png",
+          "observation": "The green silhouette is separated from black and the inner opening remains clear."
+        },
+        {
+          "at": 24.5,
+          "file": "inspection/frame-000019.png",
+          "observation": "The extended outer margin and attached coarse grains remain readable at the sampled state."
+        },
+        {
+          "at": 26.958333333333332,
+          "file": "inspection/frame-000020.png",
+          "observation": "The larger open result prepares the subsequent layer composition."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "compose",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "Separated outer leaves are brought back into a recognizable resolved coil before the identity shot.",
+      "samples": [
+        {
+          "at": 27,
+          "file": "inspection/frame-000021.png",
+          "observation": "The purple material introduces the assembly passage with the same center and attached coating."
+        },
+        {
+          "at": 29,
+          "file": "inspection/frame-000023.png",
+          "observation": "Separated leaf tips and intervening dark space make the layer relationship legible; the sampled frame has no visible broken faces or stray fragments."
+        },
+        {
+          "at": 30.958333333333332,
+          "file": "inspection/frame-000024.png",
+          "observation": "The leaves have returned to a more compact whole before the deliberate identity cut."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "identity",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The resolved sculpture becomes the project identity, with a stable area for the brand name and a brief secondary line.",
+      "samples": [
+        {
+          "at": 31,
+          "file": "inspection/frame-000025.png",
+          "observation": "The hard cut places the complete sculpture on the right and reserves the left for the forthcoming wordmark."
+        },
+        {
+          "at": 32.333333333333336,
+          "file": "inspection/frame-000027.png",
+          "observation": "Both lines of the project name are fully visible and do not overlap the sculpture."
+        },
+        {
+          "at": 33.5,
+          "file": "inspection/frame-000031.png",
+          "observation": "Name and tagline are unobstructed; the remaining black space separates the type from the detailed surface."
+        },
+        {
+          "at": 35.958333333333336,
+          "file": "inspection/frame-000034.png",
+          "observation": "The last encoded frame retains the complete brand composition without a black frame or missing letters."
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "discarded": [],
+  "reviews": {
+    "visual": {
+      "status": "complete",
+      "method": "encoded-frames",
+      "evidence": "Reviewed all 34 production-plan samples from the final encoded MP4, including cut boundaries, shot midpoints and text holds. An independent review additionally inspected eight full-resolution frames at 0, 13, 29, 30.958, 31, 32.333, 33.5 and 35.958 seconds. No blocking sampled-frame defect was found."
+    },
+    "playback": {
+      "status": "pending",
+      "reason": "The production environment supports decoded-frame inspection; a complete normal-speed viewing has not been performed. Sampled frames do not establish whole-sequence fluidity or temporal shimmer."
+    },
+    "audio": {
+      "status": "pending",
+      "reason": "The final mix was encoded and measured, but this environment provides no auditory input. Full-mix listening has not been performed."
+    }
+  },
+  "owner_acceptance": {
+    "status": "pending",
+    "reason": "No owner response to this final encoded artifact has yet been recorded."
+  },
+  "technical": {
+    "source_commit": "8f2151f1f2d4a8110feddc34e1ddd5ed91f8df52",
+    "scene_sha256": "867905150d1da467068f6f05b1fa8e450558da17415bb5b61513e0803f39602c",
+    "native_render": {
+      "application": "Blender",
+      "version": "5.3.0",
+      "engine": "Cycles",
+      "device": "OPTIX",
+      "maximum_samples": 48,
+      "frames": 864
+    },
+    "video": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "duration_seconds": 36,
+      "frames": 864,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "range": "tv",
+      "matrix": "bt709",
+      "primaries": "bt709",
+      "transfer": "bt709"
+    },
+    "audio": {
+      "codec": "aac",
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 36,
+      "integrated_lufs": -16.06,
+      "true_peak_dbtp": -1.89,
+      "loudness_range_lu": 9.1,
+      "measurement": "FFmpeg loudnorm input measurements of the final MP4"
+    },
+    "inspection": {
+      "metadata": "passed",
+      "sample_extraction": "34 of 34",
+      "native_sequence_decode": "passed",
+      "picture_part_hashes": "verified before concatenation"
+    },
+    "color_validation": {
+      "source": "Observed JPEG decode: yuvj420p / pc / bt470bg",
+      "conversion": "Actual full-range BT.601 to limited-range BT.709 pixel conversion",
+      "preservation": "The finishing range/matrix filter leaves correctly converted intermediate pixels byte-identical before the final encoding",
+      "output": "All final video color tags verified through ffprobe"
+    }
+  }
+}

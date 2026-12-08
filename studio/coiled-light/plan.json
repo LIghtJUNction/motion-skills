@@ -36,5 +36,5 @@
     {"id":"wordmark","text":"motion skills","enter":31.5,"readable_from":32.3,"readable_until":36,"exit":36,"min_hold":3,"bounds":{"x":120,"y":330,"width":880,"height":340}},
     {"id":"tagline","text":"MAKE IDEAS MOVE.","enter":32.6,"readable_from":33,"readable_until":36,"exit":36,"min_hold":2.5,"bounds":{"x":132,"y":760,"width":730,"height":65}}
   ],
-  "review": {"human_acceptance":"not_requested_for_existing_skill_updates","text_choice":"Only the final brand moment remains; material passages have no recurring technique labels.","visual":"pending_final_encoded_frames","playback":"pending","listening":"pending"}
+  "review": {"human_acceptance":"pending_owner_review","text_choice":"Only the final brand moment remains; material passages have no recurring technique labels.","visual":"encoded_frames_reviewed; see review.json","playback":"pending","listening":"pending"}
 }

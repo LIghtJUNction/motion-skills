@@ -58,6 +58,19 @@ The film's colors, sculptural subject and shot order belong to this production. 
 
 ## Review record
 
-The four Csound stems and master were rendered successfully. The master measured −16.04 LUFS and −1.91 dBTP; a separate AAC 320 kbit/s check measured −16.06 LUFS and −1.89 dBTP. The last 0.1 seconds measured −77.75 dBFS RMS, preserving the complete tail. Final-film measurements belong in the delivery record after muxing.
+The [final encoded-frame review and delivery measurements](review.json) identify the delivered MP4 by SHA-256 and record a keep decision with sampled evidence for every included shot.
 
-Encoded-frame inspection, normal-speed playback and heard audio review are separate scopes. The production environment supports frame inspection and signal measurement; complete listening must be recorded only when actually performed. Human aesthetic acceptance is not inferred from a successful render, a tool name or an automated check.
+| Final delivery | Measured result |
+| --- | --- |
+| Picture | 1920 × 1080, 24 fps, 864 frames, 36.000 seconds |
+| Video | H.264, yuv420p, limited-range Rec.709 with matching matrix, primaries and transfer tags |
+| Audio | AAC, 48 kHz stereo, 36.000 seconds |
+| Final mix | −16.06 LUFS integrated, −1.89 dBTP, 9.10 LU loudness range |
+| File | 60,878,425 bytes |
+| Inspection | Metadata passed; 34 of 34 planned frames extracted and visually reviewed |
+
+The JPEG source was measured as full-range BT.601. The picture encoder converts the pixel range and matrix, and finishing preserves that conversion. A pixel check verified black-luma conversion from 0 to 16 and byte-identical preservation of an already converted input before final encoding.
+
+Inspection sample paths in the review refer to the generated inspection directory produced by the command above. Generated frames and media remain outside Git history.
+
+Encoded-frame inspection, normal-speed playback and heard audio review are separate scopes. The final record completes frame review and signal measurement; complete normal-speed viewing and listening remain pending because they were not performed. Human aesthetic acceptance is not inferred from a successful render, a tool name or an automated check.
