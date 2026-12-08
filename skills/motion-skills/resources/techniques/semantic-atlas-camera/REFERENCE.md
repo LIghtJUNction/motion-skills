@@ -10,7 +10,7 @@ Make the viewer understand where each detail belongs. Treat the map as a represe
 2. Choose the arrangement from that meaning: a dependency graph, physical map, stages, nested regions, or another justified structure. Do not begin with a grid or a required number of panels.
 3. Assign persistent IDs and world-space bounds to the necessary entities. Separate labels that must stay readable from optional background context.
 4. Select a focus path that follows the explanation. Skip irrelevant entities. Use an overview only where it helps orientation or synthesis; it is not a compulsory opening or ending.
-5. Fit each target to the safe viewport. Move one global camera, keep shared objects in the same world positions, and settle before detailed local animation starts. Read [camera and handoff](references/camera.md) for the coordinate convention and helper API.
+5. Fit each target to the safe viewport. Move one global camera, keep shared objects in the same world positions, and settle before detailed local animation starts. Read [camera and handoff](references/camera.md) for the coordinate convention and helper API. For parent/child views and aligned detail representations, read [nested region handoff](references/nested-region-handoff.md).
 6. For a mechanism within a focus window, read [causal construction](references/causal-construction.md). Animate a truthful state transition while the camera holds. Do not turn every item into the same cube, particle field, or rotating diagram.
 7. Hold the result long enough to identify both the change and its meaning. Choose the next camera state from the next explanatory need.
 
@@ -33,6 +33,7 @@ For reduced motion, keep the map stationary and switch emphasis locally, or use 
 ## Resources
 
 - [Camera and handoff reference](references/camera.md): framing, timing, API, and transition checks.
+- [Registered inspection windows](references/registered-inspection-window.md): correlate alternate representations while separating window position, selection and annotation.
 - [Causal construction reference](references/causal-construction.md): explain a local mechanism through one meaningful variable and its invariants.
 - [Progressive scale reference](references/progressive-scale.md): explain a local construction rule, then preserve identities while revealing the larger structure.
 - [Original neutral template](assets/templates/reference.svg): demonstrate focus hierarchy, not a storyboard or a required map shape.

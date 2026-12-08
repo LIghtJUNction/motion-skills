@@ -16,6 +16,8 @@ Make the interface's response explain the product. Give the viewer a clear targe
 
 Read [references/choreography.md](references/choreography.md) for cursor, overlay, and camera rules.
 
+Read [interface focus and editorial release](references/focus-lighting.md) when attached emphasis becomes a separate transition cue. Keep the product state and the detached decoration under distinct owners.
+
 ## Choreograph causality
 
 1. Establish a readable state and orient the viewer with the actual target's surroundings.

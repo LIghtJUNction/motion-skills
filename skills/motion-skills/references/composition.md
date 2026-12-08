@@ -44,6 +44,9 @@ These are conditional relationships, not ready-made scene orders.
 | Field surface + atlas | Preserve model time, driver delay and a world landmark through a registered camera move | Mistaking lighting for a scalar value or camera motion for a surface response |
 | Construction + overview | Evaluate one constructed set and its counts, then change camera scale independently | Rebuilding identities or continuously pumping the fit at every birth event |
 | Fixed montage region + annotation | Keep the window mask fixed; map subject callouts with the internal media crop | Dragging global captions or the region edge with a content pan |
+| Nested map + inspection window | Compose parent transforms, register alternate detail, and keep window position separate from selection | Rebasing only the geometry or moving focus when the window moves |
+| UI emphasis + editorial transition | Read the real result, then release a matching decorative copy to the edit owner | A travelling highlight presented as task completion or data transfer |
+| Local type distortion + semantic text | Preserve final shaping, bound sampling displacement, and match the crisp reading layer at handoff | Duplicate accessible text, cropped strokes or a one-frame layout reset |
 | Geometry + type | Preserve the product shape while the main message becomes readable | A generic shape loop competing with a long paragraph |
 
 ## Combining style with an explanatory action

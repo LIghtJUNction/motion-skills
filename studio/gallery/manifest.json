@@ -44,7 +44,7 @@
       "module": "graphic.mjs",
       "export": "typography",
       "href": "skills/soft-type-reveals/SKILL.md",
-      "alt": "Type has timing — large readable words change with a deliberate rhythm. 让字义、停顿与节拍一起到达。Explore Soft Type Reveals."
+      "alt": "Type has timing — large readable words change with a deliberate rhythm. 让字义、停顿与节拍一起到达。Explore Soft Type Reveals. The guide also covers bounded distortion with a crisp text handoff. 方法包括局部形变后恢复清晰排版。"
     },
     {
       "id": "flow-field",
@@ -59,7 +59,7 @@
       "module": "sculptures.mjs",
       "export": "atlas",
       "href": "skills/semantic-atlas-camera/SKILL.md",
-      "alt": "Find the relationship — a stable map connects motion capabilities as the camera changes focus. 在稳定地图中寻找关系。Explore Semantic Atlas Camera."
+      "alt": "Find the relationship — a stable map connects motion capabilities as the camera changes focus. 在稳定地图中寻找关系。Explore Semantic Atlas Camera. The guide covers nested regions and registered inspection views. 方法包括嵌套区域与配准检查窗口。"
     },
     {
       "id": "color-montage",
@@ -80,7 +80,7 @@
       "module": "graphic.mjs",
       "export": "interaction",
       "href": "skills/cursor-led-ui-demo/SKILL.md",
-      "alt": "Action becomes response — an illustrative interface connects a cursor action with local visual feedback. 概念演示：动作与结果清晰相连。Explore Cursor-led UI Demo."
+      "alt": "Action becomes response — an illustrative interface connects a cursor action with local visual feedback. 概念演示：动作与结果清晰相连。Explore Cursor-led UI Demo. The guide separates UI state from detached editorial cues. 方法区分界面状态与脱离控件的编辑性提示。"
     },
     {
       "id": "causal-trace",

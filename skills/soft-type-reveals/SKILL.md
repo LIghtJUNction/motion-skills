@@ -63,6 +63,8 @@ Use optical alignment where letter shapes make mathematical centering look uneve
 
 For a meaningful local wording change, use a measured semantic slot while keeping unchanged context stable. A sentence can also persist across several image cuts without replaying its entrance. Read [timing and sentence continuity](references/timing.md); preserve script-aware shaping, grammar and the final reading interval.
 
+Read [localized distortion and crisp handoff](references/localized-warp.md) when a brief spatial disturbance serves the message. Keep final text layout authoritative and resolve the visual effect before reading begins.
+
 ## Reference assets
 
 Inspect the neutral [text composition](assets/templates/reference.svg) and [timing template](assets/templates/timing.svg) to understand spacing, sharpness and property timing. They demonstrate techniques, not finished layouts to refill. Rebuild hierarchy, placement and rhythm around the actual message and product imagery.

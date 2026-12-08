@@ -67,7 +67,7 @@ Translate the brief into editorial goals and available asset types using [refere
 | What action produces the useful result? | `cursor-led-ui-demo` | Real UI capture or explicitly illustrative UI model |
 | Which outcome differs under shared conditions? | `synchronized-comparison` | Paired measurements, paired simulation or categorical measurements |
 | How does one operation produce dependent output histories or several derived views? | `causal-scan-trace` | Process trace or an explicit mathematical model with declared channel units |
-| How do parts relate within a larger system? | `semantic-atlas-camera` | A meaningful map with stable locations |
+| How do parts relate across regions, scales or views? | `semantic-atlas-camera` | A meaningful map with stable identities and registered representations |
 | Where does a spatial quantity or surface response change? | `field-flow-overlay` | Scalar or vector field data with an explicit encoding |
 | How does an action affect surrounding state? | `reactive-icon-field` | Semantic feedback events |
 | How are interface layers organized? | `spatial-interface-motion` | An interface structure worth exposing |

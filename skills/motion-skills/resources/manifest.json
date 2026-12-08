@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "84e955c9d2a6af3401ac2d8c6b6e1e3c2e873d7f5f9d34a8f95e0b2edb08bd26",
+  "catalogDigest": "de5cb765f0125bcfafbcd89de179f5cfbcf25f7b41d4959aa2573a3ce4383907",
   "techniques": [
     {
       "id": "fable-promo",
@@ -145,7 +145,7 @@
     },
     {
       "id": "soft-type-reveals",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "entry": "techniques/soft-type-reveals/REFERENCE.md",
       "files": [
         {
@@ -161,6 +161,12 @@
           "sourceSha256": "023fac11b0f2388a0c112a30397a37a5016ca45c1c9c8865f68ce414e66c00ee"
         },
         {
+          "path": "references/localized-warp.md",
+          "sha256": "4847151661c0d925d7da9f2cc0fe19c8a528574ddf524c4a0ec8d1fa8fd16606",
+          "source": "references/localized-warp.md",
+          "sourceSha256": "4847151661c0d925d7da9f2cc0fe19c8a528574ddf524c4a0ec8d1fa8fd16606"
+        },
+        {
           "path": "references/timing.md",
           "sha256": "807a57002ff840a8d0a334d1a76974612949e2385bada27d7da16011472838a4",
           "source": "references/timing.md",
@@ -174,15 +180,15 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "01d148c4999778ef9462d136307993a1058a79fa955f6f0a13d1d25edc3c219c",
+          "sha256": "e761db091b8f8dd7c47671f429c1e2e7b5f9ff395e583d97f968ba6966c77217",
           "source": "SKILL.md",
-          "sourceSha256": "11b0e96dcb8075f6a1e2998471509ac5a7f7a911a10d4fe43a86e89684721022"
+          "sourceSha256": "d90cee3dfbeef7a92806900d6e6aa79cd383524604f48ce74e740d71176d7345"
         }
       ]
     },
     {
       "id": "cursor-led-ui-demo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "entry": "techniques/cursor-led-ui-demo/REFERENCE.md",
       "files": [
         {
@@ -198,6 +204,12 @@
           "sourceSha256": "b578490458882ca2ab0fcf8bcdae6f49f41f4b5b820c54e0344c4ad4de3a8826"
         },
         {
+          "path": "references/focus-lighting.md",
+          "sha256": "3f0f2421323c92c23da465e5fd961c9f6c2bd358a1e8398db040cd645855073d",
+          "source": "references/focus-lighting.md",
+          "sourceSha256": "3f0f2421323c92c23da465e5fd961c9f6c2bd358a1e8398db040cd645855073d"
+        },
+        {
           "path": "references/helper-api.md",
           "sha256": "0588f5bdd455beafce43549e370f20baa50b19461ee3f727d722b7f9c249e0f1",
           "source": "references/helper-api.md",
@@ -211,9 +223,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "c5bce0ef10d8a63e2df7b2fbd6e143883f25241b1770e2beb74cc4a76ea43665",
+          "sha256": "cc8f92526f020831e5acacfdf6ce7deec42333c63cee693c7e5dc4a0eb8a02ca",
           "source": "SKILL.md",
-          "sourceSha256": "da6e32e502d605ff042ae1a0694411067757e9359cf2eebfae42dbb58aca2614"
+          "sourceSha256": "fb976fdfa9dfbe689490eb33f4d3df72cc5fabbd7397b68b06995707329aed4b"
         }
       ]
     },
@@ -330,7 +342,7 @@
     },
     {
       "id": "semantic-atlas-camera",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "entry": "techniques/semantic-atlas-camera/REFERENCE.md",
       "files": [
         {
@@ -341,9 +353,9 @@
         },
         {
           "path": "references/camera.md",
-          "sha256": "e00d235a5a72910879230c5540e768bd939d1ec83b4ddcc8523cf33e3364d68f",
+          "sha256": "dfe245aa657b215ad62a15f6d0516f7b75302795cff64fd4c823ae2e97ee596a",
           "source": "references/camera.md",
-          "sourceSha256": "e00d235a5a72910879230c5540e768bd939d1ec83b4ddcc8523cf33e3364d68f"
+          "sourceSha256": "dfe245aa657b215ad62a15f6d0516f7b75302795cff64fd4c823ae2e97ee596a"
         },
         {
           "path": "references/causal-construction.md",
@@ -352,10 +364,22 @@
           "sourceSha256": "4431c5c2086b62ce0afc7f83bdfeb57f1cafc330dd8eb1bb184663965b9ad665"
         },
         {
+          "path": "references/nested-region-handoff.md",
+          "sha256": "56cfcd66a9afc43894b4e049bfa8e7dd487c2a81a2c41297b36459d81ac23a00",
+          "source": "references/nested-region-handoff.md",
+          "sourceSha256": "56cfcd66a9afc43894b4e049bfa8e7dd487c2a81a2c41297b36459d81ac23a00"
+        },
+        {
           "path": "references/progressive-scale.md",
           "sha256": "7ae432ccbc3f2a881ab2e55ea4f234b792544df6417580ee124686d26301eef5",
           "source": "references/progressive-scale.md",
           "sourceSha256": "7ae432ccbc3f2a881ab2e55ea4f234b792544df6417580ee124686d26301eef5"
+        },
+        {
+          "path": "references/registered-inspection-window.md",
+          "sha256": "36152a71f31a186c7b13a9202d08894286cd031af76e6804672ce7b3e171b9a8",
+          "source": "references/registered-inspection-window.md",
+          "sourceSha256": "124e1d60347a453bc8f784278963d9b4be6d015df8dd3713a6b81665ca0404a0"
         },
         {
           "path": "scripts/atlas-camera.mjs",
@@ -365,9 +389,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "8acc2d288bcf9be9b5a2d64c187ff83e5870fb365c89c945d2130df3073dd810",
+          "sha256": "1ed4b7e69fefdb4066265de490a8d77620ca891c5318992add35f1019e6ed0be",
           "source": "SKILL.md",
-          "sourceSha256": "372f92a53e658bc3a799fcdda0639e92fc6f916337df4d4d0d22d67d1726d36e"
+          "sourceSha256": "8bfddaca682f763f88224b3c287fd286cfd2ae063e81c5f94c356bbc7ab8cab3"
         }
       ]
     },

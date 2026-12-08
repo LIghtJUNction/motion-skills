@@ -111,9 +111,9 @@
     {
       "id": "soft-type-reveals",
       "name": "Soft Type Reveals",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "path": "skills/soft-type-reveals",
-      "description": "Design readable text arrivals, meaningful local replacements and sentence continuity from the actual message and language; preserve stable context and reading holds.",
+      "description": "Keep shaped text authoritative through readable arrivals, semantic replacement, sentence continuity and bounded local distortion with a crisp handoff.",
       "tags": [
         "typography",
         "blur",
@@ -133,9 +133,9 @@
     {
       "id": "cursor-led-ui-demo",
       "name": "Cursor-led UI Demo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "skills/cursor-led-ui-demo",
-      "description": "Show a real action and visible UI response with readable pointer dwell, matched viewport transforms, and a context return.",
+      "description": "Show verified UI actions and readable results; preserve focus identity when attached emphasis becomes an explicitly editorial transition.",
       "tags": [
         "interface",
         "cursor",
@@ -242,9 +242,9 @@
     {
       "id": "semantic-atlas-camera",
       "name": "Semantic Atlas Camera",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "path": "skills/semantic-atlas-camera",
-      "description": "Orient within meaningful stable maps and preserve construction identity while moving between local and aggregate scales.",
+      "description": "Preserve entity identity through nested maps, perspective views and registered inspection windows; separate camera, visibility and semantic focus.",
       "tags": [
         "map",
         "camera",

@@ -66,3 +66,15 @@ const screenAnchor = projectPoint(productNode.anchor, camera, safeViewport);
 ## Check the actual export
 
 Inspect a frame before travel, the fastest intermediate section, the arrival, and the end of the reading hold. Verify that relationships survive reframing and that small labels have not become illegible. Compare the initial projection of the next scene with the final projection of this one. For reduced motion, confirm that the evidence order and selected focus remain intact.
+
+## Perspective scenes
+
+Use perspective when depth, containment or adjacency explains a relationship. Preserve the map's entity IDs and world positions; choose the scene and route from the product rather than a required tour or overview sequence.
+
+The bundled helpers implement a two-dimensional center/scale camera. A perspective renderer needs its native projection operations. Declare world units, camera position and orientation, projection type, field of view or focal length, aspect ratio, and near/far planes. Give one owner control of these values. The planar helper's scale is not a lens setting.
+
+Choose the focal identity and world anchor before moving the camera. Keep orientation continuous and state the roll policy. Check nearby geometry, section faces and occluders for unintended intersections, clipping and loss of the focal feature. Screen-fixed labels retain a safe viewport and an explicit association with that feature.
+
+At handoff, pass the full camera/projection state, shared time, viewport, focal identity, retained world anchor and settled or continuing state. Continuous travel also needs position and orientation rates, or a shared path evaluator; matching endpoint positions alone does not establish continuity.
+
+Inspect the nearest geometry, strongest perspective change, arrival and exit in the exported crop. Hold the view while local evidence needs attention. For reduced motion, switch between settled views while preserving spatial relationships and evidence order.
