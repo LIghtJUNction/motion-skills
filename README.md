@@ -26,54 +26,54 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 </a>
 
 <a href="docs/guide.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/motion-skills.gif" alt="Motion Skills — a collection of creative possibilities. 让每个想法找到自己的运动方式。Open the collection and its accessible text guide." width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-quiet/motion-skills.gif" alt="Sliding pale planes reveal a deep opening and copper layers. Explore the Motion Skills collection. 打开动效技能指南。" width="100%" />
 </a>
 
 <a href="docs/guide.md#install-the-director">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/install.gif" alt="Start with a spark. Install only the director: npx skills add LIghtJUNction/motion-skills --skill motion-skills --global. 点击获取可复制命令。" width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-quiet/install.gif" alt="A copper module seats precisely in a pale slab. Open copyable installation commands. 查看可复制的安装命令。" width="100%" />
 </a>
 
 <a href="skills/cinematic-point-cloud/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/point-cloud.gif" alt="Point-cloud sculpture — stable points form a rotating volume. 点云雕塑：保持点的身份，让形体在运动中连续。Explore Cinematic Point Cloud. Linked methods include bounded local deformation, glyph material and periodic export. 所链接的方法包含局部有界变形、文字材质与周期导出。" width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-quiet/point-cloud.gif" alt="A copper and ivory point sculpture tilts to reveal its volume. Explore the point-cloud skill. 查看点云雕塑技能。" width="100%" />
 </a>
 
 <a href="skills/spatial-interface-motion/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/spatial-layers.gif" alt="Depth with purpose — geometric layers open and return in a shared perspective. 空间层次与视差。Explore Spatial Interface Motion." width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-quiet/spatial-layers.gif" alt="Four perforated plates separate and return along one fixed perspective. Explore spatial layers. 查看空间分层技能。" width="100%" />
 </a>
 
 <a href="skills/soft-type-reveals/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/kinetic-type.gif" alt="Type has timing — large readable words change with a deliberate rhythm. 让字义、停顿与节拍一起到达。Explore Soft Type Reveals. The guide also covers bounded distortion with a crisp text handoff. 方法包括局部形变后恢复清晰排版。" width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-quiet/kinetic-type.gif" alt="A single constructed glyph appears through shifting geometric slices. Explore typographic reveals. 查看字体显影技能。" width="100%" />
 </a>
 
 <a href="skills/field-flow-overlay/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/flow-field.gif" alt="Follow the field — continuous cyan and violet flow lines form a moving fabric. 顺着流场看见方向。Explore Field Flow Overlay. Linked methods keep color and height views tied to one field state. 所链接的方法让颜色与高度视图共享同一场状态。" width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-quiet/flow-field.gif" alt="Sparse tracers follow fixed streamlines around an obstacle. Explore flow-field motion. 查看流场动效技能。" width="100%" />
 </a>
 
 <a href="skills/semantic-atlas-camera/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/semantic-atlas.gif" alt="Find the relationship — a stable map connects motion capabilities as the camera changes focus. 在稳定地图中寻找关系。Explore Semantic Atlas Camera. The guide covers nested regions and registered inspection views. 方法包括嵌套区域与配准检查窗口。 Relief methods register imagery and height with separate evidence. 浮雕方法要求配准图像与高程，并分别记录证据。" width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-quiet/semantic-atlas.gif" alt="A guided camera moves over an architectural map with stable landmarks. Explore the semantic atlas. 查看地图镜头技能。" width="100%" />
 </a>
 
 <a href="skills/palette-led-montage/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/color-montage.gif" alt="Cut on meaning — original geometric compositions change color and material while preserving a focal relationship. 在变化中保留视觉线索。Explore Palette-led Montage." width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-quiet/color-montage.gif" alt="One folded form connects whole, pattern and detail views through a shared palette. Explore montage. 查看色彩蒙太奇技能。" width="100%" />
 </a>
 
 <a href="skills/figure-ground-inversion/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/mask-reveal.gif" alt="Reveal the hidden — complementary black and white masks preserve a moving silhouette. 遮罩显影与图底反转。Explore Figure-ground Inversion." width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-quiet/mask-reveal.gif" alt="One continuous folded band reverses light and dark across a moving boundary. Explore figure-ground inversion. 查看图底反转技能。" width="100%" />
 </a>
 
 <a href="skills/cursor-led-ui-demo/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/interaction.gif" alt="Action becomes response — an illustrative interface connects a cursor action with local visual feedback. 概念演示：动作与结果清晰相连。Explore Cursor-led UI Demo. The guide separates UI state from detached editorial cues. 方法区分界面状态与脱离控件的编辑性提示。" width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-quiet/interaction.gif" alt="A cursor drags a slider to open and close a folded structure. Explore cursor-led interaction. 查看交互动效技能。" width="100%" />
 </a>
 
 <a href="skills/causal-scan-trace/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/causal-trace.gif" alt="See the cause — a shared clock couples a sine-wave input, fixed probe and output history. 数学模型 y = sin(x)，输入与结果对应。Explore Causal Scan Trace." width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-quiet/causal-trace.gif" alt="A copper sphere touches a pale strip and a deformation travels outward. Explore causal motion. 查看因果动效技能。" width="100%" />
 </a>
 
 <a href="skills/motion-skills/SKILL.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/director.gif" alt="One brief. Your film. Manually invoke $motion-skills with your product brief, then select and combine suitable available techniques. 一个入口，按内容选择与组合。Explore the director. The guide also separates material and background models. 方法区分材质模型与背景状态。 The linked director also covers stable halftone backdrops, selected-object handoffs and context-to-detail continuity. 所链接的方法也包含稳定半调背景、选中对象接力与上下文到细节的连续转换。 The linked director also covers voiceover and action-synchronized sound. 所链接的主技能也支持旁白与动作音效。" width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-quiet/director.gif" alt="Three material bands slide into an interlocking form. Explore the Motion Skills director. 查看主技能与创作流程。" width="100%" />
 </a>
 
 <a href="CONTRIBUTING.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08/open-studio.gif" alt="Make it yours. Create a skill and share a new motion language. 把新的运动语言带进这座展厅。Open the contribution guide. Code, skills and authored vectors: MIT." width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/gallery-2026-12-08-quiet/open-studio.gif" alt="Three cuts rise from a flat sheet into an architectural sculpture. Open the contribution guide. 查看贡献指南。" width="100%" />
 </a>
 <!-- github-gif-gallery:end -->
