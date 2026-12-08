@@ -1,30 +1,38 @@
 ---
 name: spatial-interface-motion
-description: Animate interface cards as curved spatial fields and layered 2.5D panels with controlled perspective, thin edges, quiet shadows, and continuous camera movement. Use when the product's interface hierarchy or spatial relationships need explanation; recompose for the product and avoid repeating a generic card showcase.
+description: Design product-specific spatial interface motion when depth clarifies real relationships, hierarchy or state changes. Derive panel content, arrangement, camera and pacing from the supplied product instead of copying card walls or layer stacks. Use for justified interface presentations and original spatial studies; omit spatial effects when a flat view communicates better.
 ---
 
 # Spatial Interface Motion
 
-Arrange simple interface planes in a coherent three-dimensional space. Use perspective, overlap, and controlled motion to show relationships while keeping the individual planes readable.
+Use spatial relationships to explain the supplied content. Choose perspective, overlap and movement only when they make those relationships clearer, and keep essential interfaces readable.
 
-## Product-specific direction
+## Product-specific design — required
 
-Choose this technique only when it helps explain the product or expresses an intentional visual identity. Derive geometry, framing, palette, pacing and transitions from the actual brief. The neutral templates and parameter tables are study aids; compose a new scene for the product. Reject a result that works unchanged after replacing the product name. Avoid repeating an earlier film's opening, scene order or motion pattern without a product-specific reason.
+Apply these rules even when this skill is invoked directly, without the collection's entry point.
+
+1. Identify the audience, the actual user task, the relevant interface objects, and the observable result. Verify behavior against supplied product material. Distinguish actual functionality from illustrative abstractions; do not invent screens, connections or metrics and present them as product evidence.
+2. Explain what depth represents in this product. Use spatial motion for meaningful grouping, hierarchy, dependency or state change. If it merely makes generic cards look cinematic, omit it; use a readable flat presentation or another representation instead. For an abstract study, define the spatial question without claiming to demonstrate a product.
+3. Consider materially different narrative and spatial arrangements before selecting one. Compare the story emphasis, relationships, framing and rhythm, not only panel colors or tilt angles. Record why the chosen direction fits the brief and why an alternative is weaker.
+4. Build panels from relevant product content and derive their number, shape, ordering and movement from that content. Do not force every interface into a curved card corridor or a three-layer assembly. Let product evidence determine the important shot rather than treating cards as decorative placeholders.
+5. Compare the plan with the bundled examples and any accessible recent work. State concrete differences in narrative, subjects, composition and pacing; disclose when historical work is unavailable. A new logo, palette, card count or random layout alone does not constitute a new design.
+
+Do not fill template slots and retain the same camera tour or assembly sequence. Do not manufacture variety with arbitrary perspective, random cuts or additional effects. Every major motion must help the viewer understand a relationship, action or result. Respect brand constraints and readability while redesigning the composition for the actual product.
 
 ## Workflow
 
-1. Establish canvas size, content density, camera path, and reading intervals. Express geometry relative to canvas height and animation in seconds.
-2. Choose a primary arrangement: a curved card field for depth, or a separated panel stack for hierarchy.
-3. Build each plane from a small number of layers: fill, restrained edge, content slots, and an optional soft contact shadow.
+1. Complete the product-specific design above, then establish canvas size, content density, camera path, and reading intervals. Express geometry relative to canvas height and animation in seconds.
+2. Choose the arrangement that expresses the verified relationships. Curved fields and separated stacks are optional techniques, not an exhaustive menu or a required sequence.
+3. Build each relevant plane from content, fill, edge treatment and any shadow needed for legibility. Avoid invented interface detail used solely to fill the frame.
 4. Assign positions and rotations with one coherent transform convention per arrangement. Use perspective for a curved field or an affine 2.5D transform for parallel tilted planes.
-5. Stage arrival, travel, assembly, and hold using [references/motion.md](references/motion.md).
+5. Design arrival, interaction, spatial movement and reading time around the selected story. Consult [references/motion.md](references/motion.md) for implementation principles; do not apply every listed motion to every film.
 6. Check occlusion and legibility with [references/layout.md](references/layout.md), then inspect the complete exported sequence.
 
-## Visual contract
+## Technical sample values
 
-Recommended values use a 1080 px canvas height; scale them proportionally.
+These values describe one technical study at a 1080 px canvas height. They are not a universal product style or a complete shot design. Select palette, materials, camera angle and timing for the current content, and scale design-pixel values proportionally.
 
-| Property | Starting value |
+| Property | Sample value |
 | --- | --- |
 | Stage | `#171717` |
 | Panel fills | `#1B1B1B`, `#1E1E1E`, and `#262626`, selected by depth and emphasis |
@@ -35,23 +43,23 @@ Recommended values use a 1080 px canvas height; scale them proportionally.
 | Readable hold | 1.20–2.50 s, or longer for dense content |
 | Accent | Optional muted blue on a small focal detail |
 
-These are configurable recipes. Adjust the projected geometry to the content instead of treating the angle values as a fixed camera requirement.
+Rebuild the projected geometry for the content. Neither these angles nor the dark palette should determine the product's visual identity. Some helper choices are hardcoded rather than configurable; see the module limitations below.
 
 ## Curved field
 
-Distribute planes around a smooth arc or a shallow cylindrical corridor. Preserve a clear opening near the visual center. Vary depth deliberately and retain a stable ordering so the viewer can track the planes through movement.
+If a curved field is appropriate, distribute the relevant planes along a path that supports the intended relationship. A smooth arc or shallow cylindrical corridor is one option. Place the focal opening according to the product composition, not automatically at the center. Vary depth deliberately and retain a stable ordering so the viewer can track the planes through movement.
 
 Use a moderate range of card sizes. Let perspective produce most of the scale change. Keep peripheral planes dimmer and simpler than the focal plane.
 
 ## Layered panels
 
-Separate a small stack along one shared normal. Keep all layers aligned to the same coordinate system. Expose their depth with oblique viewing, quiet edge contrast, and controlled separation.
+If separation explains a real hierarchy, place its planes along one shared normal. Choose their count from the information structure, not the sample. Keep layers aligned to the same coordinate system and use a readable view to reveal their relationship.
 
 For assembly, animate the separation toward its final value while maintaining layer order. For disassembly, reverse the geometric process with suitable timing; avoid a sudden random burst.
 
 ## Reference assets
 
-Use the neutral [card field](assets/templates/reference.svg) and [panel stack](assets/templates/layers.svg) for plane layouts, text slots, and spatial hierarchy. Fill those slots with the requested material and retain the composition's clear focal area.
+Inspect the neutral [card field](assets/templates/reference.svg) and [panel stack](assets/templates/layers.svg) to understand projection, overlap and hierarchy. They explain techniques; they are not production layouts to fill with new labels. Rebuild the product's content relationships, framing and sequence.
 
 ## Reusable module
 
@@ -66,14 +74,21 @@ Use the neutral [card field](assets/templates/reference.svg) and [panel stack](a
 | `drawCardField(ctx, time, options = {})` | Draws a curved field of neutral panels. Options are `opacity`, forward `travel`, `rows`, and `columns`. Time is in seconds. |
 | `roundedRect(ctx, x, y, w, h, r, fill, stroke)` | Draws a local panel outline and fill; either paint can be omitted with a falsy value. |
 
-`drawPlane` uses affine 2.5D foreshortening, suitable for parallel panel stacks. `drawCardField` uses perspective for card positions and sizes, then draws each face as a small transformed rectangle. Content callbacks remain under the caller's control.
+`drawPlane` uses affine 2.5D foreshortening, suitable for parallel panel stacks, and its content callback remains under the caller's control. `drawCardField` uses perspective for card positions and sizes, then draws each face as a small transformed rectangle.
 
-The card field and default plane positions use a 1920 × 1080 design space. Scale the context for delivery. Use uniform scaling with padding to retain the composition at a different aspect ratio.
+`drawPlane` accepts a content callback; `drawCardField` does not. The card-field helper draws hardcoded generic motifs and colors, and connector paints are also fixed. Treat those helpers as technical demonstrations rather than ready-made product scenes. Use the transform primitives with project-specific content and drawing code, or another renderer, when the brief needs a different layout or material. Do not assume undocumented content or palette options exist.
+
+The card field and default plane positions use a 1920 × 1080 design space. Scale the context for delivery. Uniform scaling with padding preserves a chosen composition's proportions; recompose when the target aspect ratio needs a different hierarchy or larger readable content.
 
 ## Acceptance
 
+- With product names and logos hidden, the important interfaces, relationships and actions still explain the intended task or result. If the film could be relabeled as an unrelated product without meaningful changes, redesign it before final export.
+- Every major use of depth or camera movement has a reason grounded in the content. Generic card walls and fixed layer counts are not substitutes for product evidence.
+- Narrative, composition and rhythm differ meaningfully from the inspected examples for stated reasons. For an abstract study, assess the declared spatial question and progression instead.
 - Each arrangement uses a consistent transform and depth convention.
 - Plane order remains stable; intersections occur only when intentionally designed.
 - Essential content is held at a readable angle and size.
 - Peripheral motion supports the focal panel.
 - The sequence arrives at a stable composition without a sudden final-frame jump.
+
+Technical checks do not establish originality. If a sequence is still a template reskin or its spatial effects obscure the product, revise the relevant concept and shots before rendering the final deliverable.

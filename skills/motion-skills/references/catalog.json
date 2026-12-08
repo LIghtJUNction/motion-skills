@@ -7,7 +7,7 @@
       "name": "Motion Skills",
       "version": "0.2.0",
       "path": "skills/motion-skills",
-      "description": "Manually invoke a product-specific director that automatically routes and composes skills from editorial goals and available evidence; reject repeated templates.",
+      "description": "Manually invoke the director for product research, distinct creative directions, automatic child selection and composition, original scene production and review. Honor explicit style requests while prohibiting template reuse and cosmetic reskins.",
       "tags": [
         "orchestrator",
         "manual",
@@ -22,11 +22,34 @@
       }
     },
     {
+      "id": "fable-promo",
+      "name": "Fable Promo",
+      "version": "0.1.0",
+      "path": "skills/fable-promo",
+      "description": "Create a Fable-style promotional film when asked for “做一个 fable 宣传片风格的视频”, “Fable 风格宣传片” or “Fable-style promo”. Preserve a product-specific invariant across original media with precise match cuts, an accelerating middle and a quiet resolution; never reuse a template or example scene sequence.",
+      "tags": [
+        "fable",
+        "match-cut",
+        "editorial-rhythm",
+        "mixed-media",
+        "product-specific"
+      ],
+      "preview": "skills/fable-promo/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "style-fable"
+        ],
+        "requires_any": [],
+        "role": "primary"
+      }
+    },
+    {
       "id": "cinematic-point-cloud",
       "name": "Cinematic Point Cloud",
       "version": "0.2.0",
       "path": "skills/cinematic-point-cloud",
-      "description": "Coherent point-cloud morphs, sparse mesh geometry, and restrained cinematic composition.",
+      "description": "Adapt stable point identities and coherent morphs to actual product forms or mechanisms. Design subjects, composition, and pacing for the brief; prohibit direct template reuse and omit point clouds when they add no meaning.",
       "tags": [
         "point-cloud",
         "morph",
@@ -52,7 +75,7 @@
       "name": "Spatial Interface Motion",
       "version": "0.2.0",
       "path": "skills/spatial-interface-motion",
-      "description": "Curved card fields and layered interface panels with coherent perspective and camera motion.",
+      "description": "Design spatial motion around real product content and relationships. Rebuild layout, camera, and timing for the brief; prohibit copied card walls or panel stacks and omit depth when it adds no meaning.",
       "tags": [
         "interface",
         "panels",
@@ -78,7 +101,7 @@
       "name": "Soft Type Reveals",
       "version": "0.2.0",
       "path": "skills/soft-type-reveals",
-      "description": "Brief blur-to-sharp typography with small movement, line staggering, and readable holds.",
+      "description": "Design selective text motion for the actual message, context, and reading load. Rework layout and rhythm for each brief; prohibit repeated template reveals and use static text when clearer.",
       "tags": [
         "typography",
         "blur",

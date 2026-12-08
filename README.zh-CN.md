@@ -1,6 +1,6 @@
 # Motion Skills
 
-依据具体产品设计视频，按需组合独立动效技能。手动调用一个主技能，模型自动选择创意方向、匹配子技能并完成制作。
+根据具体产品、使用场景与目标受众创作视频的动效技能库。复用技术原理，每次重新设计叙事、主体、构图与节奏。**必须打破定式，禁止千篇一律，禁止直接套用模板或仅做换皮。**
 
 [English](README.md) · [观看 / 下载宣传片](https://github.com/LIghtJUNction/motion-skills/releases/latest) · [添加技能](CONTRIBUTING.md)
 
@@ -8,13 +8,14 @@ https://github.com/user-attachments/assets/49b422c0-364d-483e-9b22-e76a08ba23ab
 
 [下载高清 MP4 原片](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4)
 
-**36 秒 · 1080p · 60fps。** 原有宣传片展示了最初的三个视觉模块，可以修改[分镜](promo/storyboard.json)、查看场景代码并自行渲染。
+**36 秒 · 1080p · 60fps。** 这是技能库自身的演示宣传片。可以对照[分镜说明](promo/storyboard.json)阅读[场景实现](studio/film.mjs)，或在本地复现。制作其他产品的视频时，必须重新确定创意方向并编写对应场景。
 
 ## 技能目录
 
 | 技能 | 解决的表达问题 |
 | --- | --- |
 | [Motion Skills](skills/motion-skills/SKILL.md) | 手动调用主技能，由模型根据产品自动选择、组合和验收子技能 |
+| [Fable Promo](skills/fable-promo/SKILL.md) | 说“做一个 fable 宣传片风格的视频”即可调用：跨媒介轮廓匹配、逐步加速与留白收束，内容依据主题重新创作 |
 | [Cursor-led UI Demo](skills/cursor-led-ui-demo/SKILL.md) | 用真实操作、可见响应和上下文回归展示产品怎么用 |
 | [Synchronized Comparison](skills/synchronized-comparison/SKILL.md) | 在共同时间、条件和尺度下展示实测或仿真差异 |
 | [Causal Scan Trace](skills/causal-scan-trace/SKILL.md) | 把局部处理过程与逐步累积的输出对应起来 |
@@ -94,6 +95,24 @@ node skills/motion-skills/scripts/route-skills.mjs /absolute/brief.json
 主技能会做“替换产品名检查”：如果换掉名字和标志后，所有镜头仍然适用于任何产品，就需要重新设计。叙事角度、视觉比喻、取景、节奏和转场都要有产品依据，并在有历史作品时检查重复。仅更换配色与标志，不能通过这个检查。
 
 中性 SVG 用来说明运动关系，需要围绕实际产品重新构图。仓库原有的 36 秒宣传片保留为独立示例，拥有自己的场景代码和分镜。
+
+## 制作 Fable 宣传片风格的视频
+
+安装或更新技能集后，直接说 **“做一个 fable 宣传片风格的视频”**，也可以显式调用 **`$fable-promo`**。技能保留所要求的节奏和轮廓匹配方式，再根据当前产品重新设计主体、材质、叙事、文字和声音。禁止套固定分镜、套示例或替换名称后交付。
+
+手动总入口 `$motion-skills` 也会识别这个风格，并按具体主题组合其他技能。参考[新的 20 秒项目宣传片与复现说明](docs/fable-film.md)。宿主若不支持自然语言隐式选择技能，可直接输入 `$fable-promo`。
+
+## 每个产品都要重新设计
+
+每次制作新视频，都必须打破惯用套路，让设计决定来自具体产品：
+
+- 先明确产品为谁解决什么任务，用什么真实操作或证据表达价值。禁止编造功能、界面行为与性能数据。
+- 动手制作前，比较叙事方式与主要视觉实质不同的方向，选择最能解释当前产品的一种。禁止固定创意菜单、固定镜头数量与固定开场顺序。
+- 依据所选方向重新设计主体、关系、构图、节奏、转场与声音。保留明确的品牌要求，保持清晰、克制和可读性。
+- 参考图与辅助代码只用于理解技术。禁止填入几个槽位、保留原构图，或重跑仓库演示后当作新片。只换产品名、logo、文案、颜色或随机种子，一律不通过。
+- 执行换名检查：遮住品牌，换成不相关的产品，若主要镜头仍能原样成立，就必须重做叙事与画面。再与可访问的参考和近期作品比较，通过表达清晰度检查后才完整导出。
+
+允许自行设计场景，也允许完全不用现有点云、面板和文字特效。随机变化、增加特效数量都不算完成创新要求。具体检查与返工规则见[制作流程](skills/motion-skills/references/workflow.md)。
 
 ### 渲染新场景
 

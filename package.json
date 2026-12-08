@@ -1,6 +1,6 @@
 {
   "name": "motion-skills",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "description": "Reusable motion design skills and a deterministic Canvas animation studio.",
@@ -17,8 +17,9 @@
     "catalog:sync": "node tools/sync-catalog.mjs",
     "check:skills": "python3 -B -m unittest discover -s skills/github-video-embed/scripts -p 'test_*.py'",
     "check:routing": "node --test tools/routing.test.mjs",
-    "check:techniques": "node --test tools/techniques.test.mjs",
+    "check:techniques": "node --test tools/techniques.test.mjs tools/fable.test.mjs",
     "check:render": "node --test tools/render.test.mjs",
+    "render:fable": "node tools/render.mjs --scene studio/fable-film.mjs --duration 20 --fps 50 --audio dist/fable-score.wav --output dist/motion-skills-fable.mp4",
     "check:queue": "python3 -B -m unittest discover -s tools -p 'test_reference_*.py'"
   },
   "dependencies": {

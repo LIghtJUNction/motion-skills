@@ -7,7 +7,11 @@ import { spawn } from 'node:child_process';
 import { once } from 'node:events';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const help = `Motion Skills — deterministic video and poster export
+const help = `Motion Skills — project demonstration video and poster export
+
+Exports the bundled film in studio/film.mjs.
+promo/storyboard.json is descriptive and is not loaded as render input.
+New product films require their own creative direction and authored scenes.
 
 Usage:
   npm run render -- --output dist/promo.mp4

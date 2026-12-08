@@ -1,0 +1,47 @@
+---
+name: fable-promo
+description: Create a Fable-style promotional film with a recognizable product-specific silhouette held across contrasting original media, precise hard match cuts, an accelerating middle and a quiet resolved ending. Invoke automatically when the user says “做一个 fable 宣传片风格的视频”, “Fable 风格宣传片”, “Fable-style promo”, or asks for this launch-film style. Match its rhythm and continuity grammar; invent the subjects, scenes, materials, copy and sound for the actual theme. Never fill a template, reskin an example, or copy reference content.
+---
+
+# Fable Promo
+
+Make one product idea survive a sequence of sharply different visual worlds. Keep the chosen contour, trajectory or spatial relationship recognizable at the cut while its material and meaning change. Let the viewer feel a measured opening, a tightening sequence of discoveries, and a spacious resolution.
+
+Use the requested style directly, including its editorial rhythm. The collection's originality rule still requires newly authored content; it does not prohibit a user's explicit choice of cadence, match-cut grammar or series identity. The style name is an invocation alias, not a claim of affiliation.
+
+## Establish a product-specific visual invariant
+
+1. Read the actual project or product material. Identify the audience, visible value, real objects or operations, and evidence supporting the claim. Resolve duration, aspect ratio and delivery from context. Label conceptual depictions; do not fabricate metrics or interfaces.
+2. Compare distinct ways of expressing this subject. Choose a contour, motion path, negative-space shape or spatial relationship that comes from the product. Write why it belongs to this topic. An arc, wordmark, centered object or dark background is optional.
+3. Define stable landmarks in normalized frame coordinates. For each visual world, identify where those landmarks land at the outgoing and incoming frames. Preserve scale, center of gravity and reading direction at the actual cut; allow motivated internal movement between cuts.
+4. Invent visual interpretations from the product's behavior. Change the substance and explanatory idea as well as appearance. Design geometry, photographic or synthetic materials, diagrams, typography and any interface from this brief. Do not copy a reference's subject list, object order, composition or branded assets.
+
+A substitution test is required: cover the title and ask whether the principal visual transformations still explain this product. If any unrelated repository, service or object could replace it unchanged, rebuild the concept. A reusable silhouette mechanism is legitimate; an interchangeable film is not.
+
+## Shape the rhythm
+
+Read [rhythm and continuity](references/rhythm-and-continuity.md). Author an explicit shot plan in seconds with a purpose, focal invariant, media treatment, cut condition, internal motion and readable hold for every shot.
+
+- Begin with enough time to recognize the invariant. Tighten shot lengths through a bridge into a shorter, varied middle. Release into a substantially longer final resolution.
+- Use hard match cuts for most changes of visual world. Check the paired frames on both sides of each cut. A long dissolve hides an alignment failure; solve the registration instead.
+- Prefer a mostly stable viewpoint with local motion. Use camera travel only when it communicates product structure and returns to the intended cut landmarks.
+- Keep the main frame readable. Alternate dense and spare treatments where the story benefits; preserve empty space deliberately. Avoid turning the piece into a stack of title cards or a slideshow of generic product mockups.
+- Design original sound around the new edit. Use pulse, accents, texture and release in relation to visual events; leave room for the resolved message. Do not assume a rigid beat grid or reuse reference audio.
+
+Protect legibility when the subject needs more reading time. Increase a hold or simplify the shot rather than cutting essential information on an arbitrary beat. Repeated flashes, aggressive shake and unmotivated zooms do not establish this style.
+
+## Combine useful skills
+
+Use [composition and implementation](references/composition-and-implementation.md) to assign optional mechanisms. Keep one owner for the invariant and one presentation clock across the film. A child skill supplies a particular operation or material interpretation; it does not take over the edit or impose its bundled layout.
+
+Examples of **relationships**, not a scene menu: stable point identity can preserve a product contour; a semantic map can expose how its components connect; a process trace can explain where it comes from; typography can become the final readable articulation. Select only mechanisms supported by the topic. No particular child, effect count, media sequence or renderer is compulsory.
+
+The neutral [registration study](assets/templates/reference.svg) explains correspondence across media. Its contour, palette and arrangement must not become a production template. The optional [match-cut helper](scripts/match-cut.mjs) provides timing lookup and similarity registration for caller-authored shots and landmarks; it contains no built-in film or subject.
+
+## Review, export and deliver
+
+1. Compare the full preview with the requested rhythm: recognition, acceleration, short discoveries and release must be perceptible at playback speed. Exact duration and shot count follow the current message.
+2. Inspect the last frame before and first frame after every hard cut. Check silhouette registration, focal identity, material contrast and continuity of the idea. Inspect consecutive frames through local movement as well as static poses.
+3. Compare subject, narrative, spatial design, copy and sound against references and accessible prior films. Reusing the requested rhythm is allowed; reusing their content sequence with new labels fails. Revise failed scenes before export.
+4. Inspect the final sharp text at the intended viewing size. For reduced motion, preserve material changes and longer held poses, slow the dense passage and remove fast camera or high-luminance changes. Treat this as an explicit adaptation of the energetic style.
+5. Export and inspect the actual video, audio, duration, dimensions, frame rate and codec. Keep rendered media and private analysis outside Git; preserve editable scene source with the project. Report the file, selected skills and checks actually performed. Use the delivery workflow only for an authorized publication request.

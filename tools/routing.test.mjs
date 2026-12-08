@@ -89,3 +89,38 @@ test('discovery handles renamed packages and refuses duplicate identities', () =
     assert.throws(() => resolveSkills({ skills: [{ id: '../escape' }] }, dir), /Invalid/);
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
+
+test('the exact Fable request and explicit aliases select the new style', () => {
+  for (const brief of [
+    { prompt: '做一个 fable 宣传片风格的视频' },
+    { prompt: '给这个产品做 Fable 风格宣传片' },
+    { prompt: 'Make a Fable-style promo for this project' },
+    { style: 'fable' }, { style: 'fable-promo' }, { style: 'Fable 宣传片风格' },
+  ]) assert.deepEqual(ids(route(brief)), ['fable-promo']);
+  const explicit = route({ requested_skills: ['fable-promo'] });
+  assert.equal(explicit.explicit_requests[0].eligible, true);
+});
+
+test('a requested Fable style composes with evidence-based child goals', () => {
+  const result = route({ prompt: '做一个 fable 宣传片风格的视频', goals: ['mechanism', 'typography'], assets: [asset('process-trace')] });
+  assert.deepEqual(ids(result), ['fable-promo', 'causal-scan-trace', 'soft-type-reveals']);
+});
+
+test('unrelated names, negative requests and excluded Fable packages do not select it', () => {
+  for (const prompt of ['Make a video about the Fable compiler', '做一个宣传片', '不要做 Fable 风格的视频', 'Make a promo without Fable style', 'Explain the Fable compiler']) {
+    assert.deepEqual(ids(route({ prompt })), []);
+  }
+  assert.deepEqual(ids(route({ style: 'unknown-style' })), []);
+  const excluded = route({ style: 'fable', avoid_skills: ['fable-promo'] });
+  assert.deepEqual(ids(excluded), []);
+  assert.equal(excluded.blocked_goals[0].candidates[0].eligible, false);
+  const absent = available.map(item => item.id === 'fable-promo' ? { ...item, installed: false, status: 'missing', path: null } : item);
+  assert.deepEqual(ids(routeBrief({ style: 'fable' }, catalog, absent)), []);
+});
+
+test('style requests cannot turn existing-video delivery into production', () => {
+  const result = route({ mode: 'publish-existing', prompt: '做一个 fable 宣传片风格的视频', assets: [asset('finished-video')], publication_authorized: true });
+  assert.deepEqual(ids(result), ['github-video-embed']);
+  assert.throws(() => route({ style: ['fable'] }), /style must be a string/);
+  assert.throws(() => route({ prompt: {} }), /prompt must be a string/);
+});

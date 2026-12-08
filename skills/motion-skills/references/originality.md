@@ -8,7 +8,7 @@ Before arranging effects, write one sentence for the viewer's starting belief an
 
 ## Explore directions without creating a menu for the user
 
-Develop three short directions with distinct arguments and scene logic. Compare them using relevance to the audience, strength of available proof, clarity at the target duration, and distance from previous work. Select and develop one. Three different color palettes over the same scene list count as one direction.
+Develop distinct short directions with different arguments and scene logic; use the brief to determine how many are useful. Compare them using relevance to the audience, strength of available proof, clarity at the target duration, and distance from previous work. Select and develop one. Different color palettes over the same scene list count as one direction.
 
 Vary the decisions that carry meaning:
 
@@ -23,7 +23,7 @@ Vary the decisions that carry meaning:
 | Sound | Which events deserve sound, and which silence protects attention? |
 | Ending | What useful next action or resolved idea should remain? |
 
-Do not mechanically cycle through these choices or randomize them for variety. Justify the choices through the product. Respect a user's explicit series style while varying the argument and examples.
+Do not mechanically cycle through these choices or randomize them for variety. Justify the choices through the product. Respect a user's explicit style or series identity, including its requested cadence and transition grammar, while inventing the argument, visual subjects, scene organization, copy and sound for this product. A style invocation such as `fable-promo` authorizes those structural similarities; it does not authorize filling the reference's content slots.
 
 ## Reference abstraction
 

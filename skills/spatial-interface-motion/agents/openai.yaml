@@ -1,4 +1,4 @@
 interface:
   display_name: "Spatial Interface Motion"
-  short_description: "Curved card fields and layered spatial interfaces"
-  default_prompt: "Use $spatial-interface-motion to animate the supplied interface content with coherent depth and camera motion."
+  short_description: "Spatial motion derived from real product relationships"
+  default_prompt: "Use $spatial-interface-motion to understand my product's real objects, actions and relationships, then design a distinct spatial story, layout, camera and rhythm. Reject copied card walls, layer stacks and label swaps. Use a flat or different representation when depth adds no meaning, and verify product fit and readability before export."

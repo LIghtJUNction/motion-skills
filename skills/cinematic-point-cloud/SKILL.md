@@ -1,30 +1,38 @@
 ---
 name: cinematic-point-cloud
-description: Create restrained cinematic motion graphics with coherent point-cloud morphs, sparse mesh geometry, dark negative space, and deliberate pacing. Use when product-specific geometry or a point-based identity carries the idea; do not use as a generic opening for every promotional film.
+description: Design product-specific point-cloud motion when sampled forms or continuous transformations help explain the supplied subject. Derive geometry, composition, color, camera and pacing from the product or visual brief; reject template reskins and omit point clouds when they add no meaning. Use for justified point-based identities, technical sequences or original abstract motion studies.
 ---
 
 # Cinematic Point Cloud
 
-Build a quiet charcoal stage around one sharply defined moving form. Preserve the identity of every point as geometry changes so the viewer can follow a continuous transformation.
+Start from what the viewer needs to understand. Use points only when their form, relationship or transformation communicates that meaning. Preserve each point's identity during a continuous morph so the viewer can follow the change.
 
-## Product-specific direction
+## Product-specific design — required
 
-Choose this technique only when it helps explain the product or expresses an intentional visual identity. Derive geometry, framing, palette, pacing and transitions from the actual brief. The neutral templates and parameter tables are study aids; compose a new scene for the product. Reject a result that works unchanged after replacing the product name. Avoid repeating an earlier film's opening, scene order or motion pattern without a product-specific reason.
+Apply these rules even when this skill is invoked directly, without the collection's entry point.
+
+1. Identify the audience, the product task, the actual objects or states involved, and the evidence for the promised result. Read supplied product material before designing. Separate verified behavior from assumptions; do not invent functionality or measurements to justify a visual.
+2. Decide whether a point representation makes the product easier to understand. If it would only provide a generic technology atmosphere, omit it and choose a more suitable representation. For a purely abstract study, define the visual question and intended progression instead of inventing a product story.
+3. Consider materially different ways to tell the story before choosing one. Change the narrative emphasis, object relationships and composition, not only the palette or built-in shape name. Record why the selected direction fits the brief and why a plausible alternative does not.
+4. Derive the target forms, their correspondence, framing, contrast, camera behavior and rhythm from that direction. State what each major transformation means. Do not force every sequence into a centered rotating object, a succession of standard shapes, or a final logo morph.
+5. Compare the plan with the bundled examples and any accessible recent work. Explain concrete differences in story, subject, composition and timing. Do not claim to have checked work that is unavailable. Reusing interpolation or projection code is allowed; copying the shot structure and replacing labels is not.
+
+Do not directly reuse a template's composition, shot order or timing with new copy, colors, logos, shape names or random seeds. Do not add arbitrary motion or effects merely to look different. A design choice must serve the product, the audience or the explicitly requested visual study. Preserve supplied brand constraints without letting them determine every film's structure.
 
 ## Workflow
 
-1. Define the canvas, duration, required text slots, and final delivery frame rate. Use seconds for animation timing and normalize layout to canvas height.
-2. Reserve negative space before placing geometry. Give one form visual priority; arrange supporting text outside its busiest silhouette.
+1. Complete the product-specific design above, then define the canvas, duration, required messages, and final delivery frame rate. Use seconds for animation timing and normalize layout to canvas height.
+2. Compose around the chosen subject and relationships. Reserve reading space and establish a clear focal hierarchy; do not inherit the sample's centered hero or text positions.
 3. Build deterministic point arrays with the same count and stable indices for every target form. Store position, depth, opacity, and optional connectivity separately.
-4. Design a sequence of anticipation, travel, settling, and readable hold. Use the motion recipes in [references/motion.md](references/motion.md).
-5. Set point and line contrast with [references/style.md](references/style.md). Review the silhouette at small size before adding detail.
+4. Design motion and pauses around the information being revealed. Use [references/motion.md](references/motion.md) to implement the chosen behavior, not to impose the same phase sequence on every shot.
+5. Choose point and line contrast for the product's palette and destination. Use [references/style.md](references/style.md) for projection and legibility checks. Review the silhouette at small size before adding detail.
 6. Render the beginning, the middle of each morph, each settled pose, and the ending. Then play the complete sequence at delivery speed.
 
-## Visual contract
+## Technical sample values
 
-All values below are recommended production recipes. Scale pixel values by `canvas_height / 1080`.
+The following values describe one restrained technical study. They are not a collection-wide identity, a required palette, or a ready-to-use product design. Choose the actual layout, material and timing from the brief and explain the choices. Scale design-pixel values by `canvas_height / 1080`.
 
-| Property | Starting value |
+| Property | Sample value |
 | --- | --- |
 | Stage | `#171717`, flat and neutral |
 | Primary points | Near white, `#E8E8E5` to `#F6F6F2` |
@@ -35,7 +43,7 @@ All values below are recommended production recipes. Scale pixel values by `canv
 | Safe margin | At least 0.07 of the shorter canvas dimension |
 | Settled hold | 1.2–2.5 s, adjusted for text reading time |
 
-Keep edges clean. Do not add bloom, flares, bright fog, or a glowing halo as a default. Depth should come from position, occlusion, scale, and restrained contrast.
+Keep edges legible. Do not add bloom, flares, bright fog, or a glowing halo by habit. Make material and lighting choices deliberately; use position, occlusion, scale and contrast to establish depth.
 
 ## Point identity
 
@@ -47,15 +55,15 @@ Render dense regions with alpha-aware accumulation. Reduce point count, diameter
 
 ## Composition and rhythm
 
-- Give geometry time to settle before introducing a new primary message.
-- Use a strong morph as the focal event; keep camera and typography quieter during that event.
-- Let small rotations continue through a hold at a low angular speed.
-- Reuse the current shape, direction, or center of mass as the next shot's anchor.
-- Finish with a stable, readable pose and a controlled fade.
+- Schedule reading intervals around the actual message and its visual evidence.
+- When a morph carries the meaning, keep competing camera or typography motion subordinate.
+- Use a rotation during a hold only when it reveals relevant structure; stillness is a valid choice.
+- Use shared geometry or direction for continuity when the story benefits from it. Do not turn this into a mandatory transition between every shot.
+- Resolve the final action and leave essential information readable. Choose the ending from the brief; a fade or logo morph is optional.
 
 ## Reference assets
 
-Use the neutral [composition](assets/templates/reference.svg) and [morph stages](assets/templates/morph-stages.svg) as layout and contrast guides. Replace content slots with the requested material while preserving the hierarchy and spatial balance.
+Inspect the neutral [composition](assets/templates/reference.svg) and [morph stages](assets/templates/morph-stages.svg) to understand silhouette, contrast and correspondence. They demonstrate principles, not layouts to fill in. Rebuild the product's geometry, composition and sequence; replacing their content slots is not an acceptable final design.
 
 ## Reusable module
 
@@ -71,12 +79,19 @@ Use the neutral [composition](assets/templates/reference.svg) and [morph stages]
 
 Drawing options include `time` in seconds; `from`, `to`, and normalized `progress`; center `x`, `y`; `radius`; `yaw`, `pitch`, `roll`; and `opacity`, `mesh`, `pointSize`, `turbulence`, `dispersion`, `accent`, `streaks`. `pointSize` is a radius in design pixels. `streaks` controls short motion traces during a morph. Custom geometry callbacks should return finite coordinates with a scale comparable to the built-in forms.
 
+Treat the drawing helper as a technical implementation of the bundled study. Its white/blue colors, projection constants and travelling-onset behavior include hardcoded choices; they are not all exposed as options. Use the geometry functions with a project-specific drawing layer, or another renderer, when the brief requires different material or motion. Do not pretend an undocumented option changes the helper, and do not constrain the product to its defaults.
+
 The drawing helper uses a 1920 × 1080 design space. Scale and position the Canvas2D context to fit the delivery canvas before calling it. Use a uniform scale with padding when preserving the composition across aspect ratios.
 
 ## Acceptance
 
+- With product names and logos hidden, the main forms and actions still communicate the intended product task or result. If the same sequence could be relabeled as an unrelated product without meaningful changes, redesign the story and geometry before final export.
+- Every major morph has a clear communicative purpose; changing a built-in shape, color or random seed alone does not count as a new direction.
+- The chosen composition and rhythm have product-specific reasons, and their differences from inspected examples are stated honestly. For an abstract study, evaluate the stated visual question and progression instead.
 - Point identities remain stable through every continuous transformation.
-- The hero form stays legible at quarter-size preview.
+- The focal forms stay legible at quarter-size preview.
 - Mesh edges support the surface without turning it into a wire cage.
 - The busiest animation does not overlap the shortest text reading interval.
 - The complete clip has no accidental flash, clipped edge, duplicate terminal frame, or unresolved end motion.
+
+Passing geometry or rendering checks does not establish originality. If the product fit or anti-template checks fail, revise the concept and affected shots, then inspect the new preview before exporting again.

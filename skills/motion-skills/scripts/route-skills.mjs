@@ -12,11 +12,29 @@ function strings(value, field) {
   return [...new Set(value)];
 }
 
+// This named style is an explicit request, not a guess from a product name.
+function requestsFableStyle(brief) {
+  for (const field of ['style', 'prompt']) {
+    if (brief[field] !== undefined && typeof brief[field] !== 'string') throw new Error(`${field} must be a string.`);
+  }
+  const style = (brief.style ?? '').normalize('NFKC').trim().toLowerCase();
+  const aliases = /^(?:fable|fable[- ](?:style|promo)|fable(?:[- ]style)? (?:promo|launch[- ]film)|fable\s*(?:宣传片)?风格)$/i;
+  if (aliases.test(style)) return true;
+  const prompt = (brief.prompt ?? '').normalize('NFKC');
+  if (!/(?:视频|宣传片|短片|片子|\b(?:promo|film|video)\b)/i.test(prompt)) return false;
+  const negative = /(?:不要|不用|别用|别做|避免|无需|\b(?:not|no|don't|without)\b)[^，。！？,.;!?\n]{0,24}fable/i;
+  if (negative.test(prompt)) return false;
+  return /\bfable\b\s*(?:[-–—]\s*)?(?:style|风格|宣传片\s*风格)/i.test(prompt) ||
+    /\bfable\b\s*(?:promo(?:tional)?(?:\s+(?:film|video))?|launch[- ]film)\s*(?:style|风格)/i.test(prompt);
+}
+
 export function routeBrief(brief, catalog, availability) {
   if (!brief || typeof brief !== 'object' || Array.isArray(brief)) throw new Error('Brief must be an object.');
   const mode = brief.mode ?? 'produce';
   if (!['produce', 'list', 'publish-existing'].includes(mode)) throw new Error(`Unknown mode: ${mode}`);
   const goals = strings(brief.goals, 'goals');
+  const namedStyle = requestsFableStyle(brief);
+  if (mode === 'produce' && namedStyle && !goals.includes('style-fable')) goals.unshift('style-fable');
   const requested = strings(brief.requested_skills, 'requested_skills');
   const avoided = strings(brief.avoid_skills, 'avoid_skills');
   for (const key of ['reduced_motion', 'publication_authorized']) {

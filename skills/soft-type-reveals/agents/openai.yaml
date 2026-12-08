@@ -1,4 +1,4 @@
 interface:
   display_name: "Soft Type Reveals"
-  short_description: "Quiet blur-to-sharp titles with readable timing"
-  default_prompt: "Use $soft-type-reveals to animate the supplied text with soft entrances and deliberate reading intervals."
+  short_description: "Typography paced for the product, message and audience"
+  default_prompt: "Use $soft-type-reveals to design the hierarchy, composition and reading rhythm for my actual product message and audience. Consider distinct treatments, reject template word swaps, and use blur or movement only where justified. Choose static or different typography when clearer; verify product fit and readability before export."

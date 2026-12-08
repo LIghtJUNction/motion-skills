@@ -19,10 +19,25 @@ Accept natural language after the skill name. The user can provide a product or 
 
 Read [references/catalog.json](references/catalog.json). Run `node scripts/list-skills.mjs` from this package for availability. Children are sibling directories in the installed skills root. Load only selected children and their relevant linked references. For renamed installations, resolve an exact `name` in frontmatter within that same root. Treat duplicate names as ambiguous. Never auto-install missing code.
 
+## Product-specific design is mandatory
+
+Build each new film around the product's actual purpose, audience, behavior, and evidence. Break habitual shot patterns and design a direction for this brief. This rule applies to the whole collection, including direct use of a visual child skill.
+
+- **Do not directly apply a template.** Do not copy a previous film's storyboard, dominant imagery, layout or soundtrack and substitute names, logos, copy, colors, geometry labels or random seeds. An explicit style request may preserve its cadence and transition grammar; author the content, subjects and story afresh.
+- **Reuse mechanisms with judgment.** Stable identities, interpolation, projection, readable typography, and export utilities can be reused. Reconstruct the product story, principal subjects, visual relationships, camera choices, and rhythm for the current task.
+- **Choose effects after understanding the product.** No dark stage, point cloud, card field, layered stack, soft reveal, shot count, opening, or ending is compulsory. Using none of the registered visual effects is a valid production decision.
+- **Make variation meaningful.** Connect design choices to what the viewer needs to understand. Random novelty, extra effects, or arbitrary palette changes do not satisfy originality. Preserve required brand identity, accessibility, clarity, and restraint.
+
+## Explicit style requests
+
+When the user says “做一个 fable 宣传片风格的视频”, “Fable 风格宣传片”, “Fable-style promo” or requests that launch-film style, select `fable-promo` directly. Its own metadata allows natural-language invocation without manually invoking this director. Preserve the requested cadence and match-cut grammar while inventing all concrete content for the topic. Load further children only to serve that concept. Do not reinterpret the request as a generic typography montage or the repository's old demonstration.
+
+For the optional routing helper, pass the exact request in `prompt`, a style alias in `style`, or `fable-promo` in `requested_skills`. A product merely named Fable does not request this style. Respect explicit exclusions; delivery-only requests continue to bypass production.
+
 ## Product before style
 
 1. Inspect the actual product materials. Identify the audience's question, the product's specific mechanism, the visible object that can carry the story, and the evidence supporting each claim. Separate observed, measured, simulated, and illustrative material.
-2. Form three genuinely different directions internally. Vary the argument, point of view, visual metaphor, and rhythm. Choose the direction that communicates the product most clearly; continue without asking the user to pick unless they requested that choice.
+2. Compare genuinely different directions internally; choose their number from the brief rather than a fixed concept menu. Vary the argument, point of view, visual metaphor, and rhythm. Choose the direction that communicates the product most clearly; continue without asking the user to pick unless they requested that choice.
 3. Apply the **product substitution check**: if another product's name and logo could replace this one without changing the film, redesign the argument and scenes. A palette swap or new headline does not pass.
 4. When previous work is available, compare its opening, narrative structure, geometry, camera, rhythm, transitions, and evidence presentation. Change the repeated decisions that have no product-specific justification. Preserve explicitly requested brand continuity.
 5. Define the visual system from this product: palette, typography, materials, framing, information density, audio character, and motion budget. The charcoal point-cloud film in `studio/` is a historical demonstration; do not use it as a default storyboard or recolor it into a new commission.
@@ -35,6 +50,7 @@ Translate the brief into editorial goals and available asset types using [refere
 
 | Viewer needs to understand | Candidate technique | Essential input |
 | --- | --- | --- |
+| A Fable-style promo with a matched visual invariant and tightening rhythm | `fable-promo` | Actual product brief; author its subjects and media treatments |
 | What action produces the useful result? | `cursor-led-ui-demo` | Real UI capture or explicitly illustrative UI model |
 | Which outcome differs under shared conditions? | `synchronized-comparison` | Paired measurements or paired simulation |
 | How does a local operation accumulate into an output? | `causal-scan-trace` | Process trace or an explicit mathematical model |
@@ -56,6 +72,21 @@ Use one primary technique per shot and only necessary supports. The film may hav
 4. Author a product-specific scene with the available renderer. The collection's renderer accepts `--scene /absolute/product-scene.mjs --duration SECONDS`; export `render(ctx, seconds, width, height)` from that file. Other renderers are valid. Set framing and timing from the shot plan.
 5. Render a lightweight preview. Inspect the whole timeline, dense transition frames, settled poses, actual text holds, and the intended viewing size. Check audio against events only when an audio track exists. Apply reduced-motion alternatives when requested.
 6. Export the requested media. Inspect streams, duration, frame rate, dimensions and playback using [references/workflow.md](references/workflow.md). Keep generated binary media outside Git. Publish only to the authorized destination through the delivery child.
+
+## Originality checks and rework
+
+- **Product substitution:** Hide the branding and substitute an unrelated product. If the main explanatory scenes and their claims still work unchanged, rebuild them around actual product behavior. Neutral title or closing cards may remain simple; the core demonstration must carry product meaning.
+- **Visual causality:** Explain what input, operation, relationship, or result each major movement communicates. Decoration must not stand in for product evidence.
+- **Structural difference:** Compare the proposed scene sequence, dominant subjects, composition, pacing, transitions, and sound with the supplied references and accessible recent work. Record substantive differences and their product reasons. Preserve explicitly requested style grammar while redesigning content and scene logic; cosmetic changes alone fail. If no recent work is available, say so; assess available references without claiming an exhaustive originality check.
+- **Clarity:** Keep the product action observable and text readable. Novelty that obscures the message fails.
+
+Treat a failed check as a rework requirement, not a disclaimer attached to the same render. Technical validation alone does not assess creative quality.
+
+Use [references/workflow.md](references/workflow.md) for the working checklist. The [neutral pipeline study](assets/templates/reference.svg) illustrates relationships only; it prescribes no shot sequence or composition. The parent orchestrates decisions and child instructions remain independently usable. No parallel agent or new branch is required.
+
+## Bundled demonstration boundary
+
+The repository's `studio/film.mjs`, `promo/storyboard.json`, and default `npm run render` reproduce its own promotional film. The renderer imports the scene implementation directly; the storyboard JSON is descriptive and is not loaded as render input. Re-running that command or editing only the JSON, titles, colors, or logo does not create a new product film. Author the current project's scenes and rendering setup from its chosen direction. Reuse technical primitives only where they fit.
 
 ## Completion
 

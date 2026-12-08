@@ -1,5 +1,9 @@
 # Spatial movement
 
+## Meaning before movement
+
+Explain which product relationship or action each spatial move reveals before assigning a camera path. The techniques below are optional, not a sequence to repeat. Derive timing, framing and transitions from the chosen story. Keep a view still or flat when movement would hide the evidence, and reject random camera changes used only to make a familiar template look different.
+
 ## Continuous camera path
 
 Evaluate the camera from absolute time. Interpolate position and target together so the shot preserves its intended focal point. Use quaternion interpolation or a consistent rotation order for larger orientation changes.
@@ -8,15 +12,15 @@ For a controlled travel-and-settle motion, start with cubic ease-out `1-(1-u)^3`
 
 ## Curved-field travel
 
-Move the camera along a smooth path through the field while preserving the central opening. Keep nearby planes outside the text reading zone. Let depth drive their apparent speed and scale.
+When a field traversal helps explain the content, move along a smooth path that preserves the chosen focal region. It need not be a central opening or a corridor tour. Keep nearby planes outside the required reading zone and use depth to determine apparent speed and scale.
 
-Use 0.70–1.20 s for a short spatial move, followed by a 1.20–2.50 s hold. A longer route needs a longer move. Avoid large perspective acceleration within the last few frames.
+A 0.70–1.20 s move and a 1.20–2.50 s hold are sample values for a short technical study. Determine actual durations from the route, information load and intended emphasis rather than repeating those values in every shot. Avoid unintended perspective acceleration near the destination.
 
 If planes emerge from off-screen, prepare them beyond the frame boundary and move them into view. Fade only at the periphery when it helps hide a depth transition.
 
 ## Panel assembly
 
-Animate the stack's shared transform first, then resolve individual separation. A suggested assembly lasts 0.55–0.90 s, with 0.04–0.07 s of layer staggering. Keep each layer's direction and destination predictable.
+When assembly expresses a meaningful relationship, choose whether the shared transform or individual separation carries the information. A sample recipe resolves them in that order over 0.55–0.90 s, with 0.04–0.07 s of layer staggering. Reconsider order, overlap and timing for the actual action; keep the direction and destination understandable.
 
 For layer `k`, compute `u_k = clamp((t-t0-k*delay)/duration,0,1)`. Interpolate its local normal offset using the chosen easing. Keep the final offset explicit and preserve depth order.
 
@@ -26,8 +30,10 @@ Add only a small amount of rotational settling. A large spring overshoot makes p
 
 Use a plane's edge, a passing card, or a shared focal center to connect shots. The final visible direction of one shot should agree with the first visible direction of the next when continuity is desired.
 
-Do not rotate text through an unreadable angle at the exact moment a new sentence appears. Complete the main spatial movement, then reveal or sharpen the essential text.
+Do not rotate text through an unreadable angle when a new sentence must be read. Schedule the message in a stable, readable interval; it can precede, accompany or follow movement when the composition supports it. Do not impose the same assembly-then-title formula on every shot.
 
 ## Validation
 
 Inspect the nearest approach to the camera, the most oblique angle, the largest overlap, and the settled pose. Then watch the clip at normal speed. Correct clipping, depth popping, sudden scale changes, and unreadable holds before adding decoration.
+
+Compare the narrative and camera progression with inspected examples, not only the final colors or card count. If a new product name is the main difference, return to the product relationship and redesign the affected shots. Record unavailable historical comparisons honestly; technical continuity checks do not certify originality.

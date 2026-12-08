@@ -1,4 +1,4 @@
 interface:
   display_name: "Cinematic Point Cloud"
-  short_description: "Coherent point morphs on a restrained cinematic stage"
-  default_prompt: "Use $cinematic-point-cloud to compose a cinematic point-cloud sequence for the supplied content."
+  short_description: "Product-specific point motion without template reskins"
+  default_prompt: "Use $cinematic-point-cloud to assess whether point geometry explains my product or visual brief. Derive an original story, forms, composition and pacing from its actual content, explain the design choices, and reject template reskins. Omit point clouds if they add no meaning; verify product fit and readability before export."

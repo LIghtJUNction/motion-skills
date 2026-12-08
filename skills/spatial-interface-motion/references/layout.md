@@ -1,5 +1,9 @@
 # Spatial layout
 
+## Relationships before layout
+
+Derive the number and arrangement of planes from the current product's real objects and relationships. Verify what the scene claims to show. The card field and layer stack are optional technical studies, not mandatory formats for interface videos. If depth does not clarify the content, use a flat view or another representation instead. Do not preserve the sample composition and merely replace its labels.
+
 ## Camera convention
 
 Pick an axis convention and rotation order before composing the shot. For a perspective scene, apply local rotation, world translation, and camera projection in a consistent order. Keep projected geometry in front of the near plane.
@@ -16,19 +20,19 @@ For a curved layout, parameterize a card center by angle `a`, radius `r`, and ve
 
 Orient each plane toward the center of curvature or toward the camera, depending on the desired surface. Choose one convention for a shot. Preserve a stable angular order.
 
-Use roughly 12–28 planes for a sparse field, with content reduced to neutral slots at the periphery. Leave an opening around the focal region. Increase spacing before shrinking every card.
+A sparse study might use 12–28 planes, but determine the actual count from relevant content and readable projected size. That range is not a requirement or the helper's default. Remove irrelevant planes instead of filling them with generic interface slots. Place the focal opening according to the chosen composition; increase spacing before shrinking essential content.
 
 ## Layer stack
 
-Represent each plane with the same local outline and a different depth offset. Use 3–5 visible layers when the viewer needs to understand separation at a glance. Establish one dominant face and progressively quieter supporting layers.
+When the product contains a meaningful stack, represent its planes in a shared coordinate system with deliberate depth offsets. Choose their count and outlines from that hierarchy, not a fixed three-panel demonstration. Simplify or sequence complex relationships when simultaneous layers would obscure them. Establish a clear focal hierarchy.
 
 At a design height of 1080 px, a world-space separation of about 130–215 px is a useful starting range before perspective projection. Inspect the projected gap: the final screen-space difference depends on tilt and camera distance.
 
-Keep the face's fill dark enough to belong to the stage, but distinct enough to show its silhouette. Thin edges should clarify the plane, especially where it overlaps another plane.
+Choose fills from the brief's palette and keep each necessary silhouette distinct from its background. Edges should clarify overlap without becoming decorative borders. A dark stage is one possibility, not a requirement.
 
-## Content slots
+## Product content and reading space
 
-Use consistent margins within every panel. Arrange a short title slot, a few line slots, and optional simple geometric controls. Do not fill all available space. In distant cards, replace small text with quiet rules or blocks to avoid unreadable shimmer.
+Use consistent internal margins and only the content the message needs. The reference assets' title, line and control slots explain spacing; they are not instructions to fabricate a generic dashboard. Use verified interface content for a product demonstration and clearly identify any simplified schematic. In distant planes, simplify incidental detail to avoid shimmer, while keeping essential evidence close enough to read.
 
 During a strong tilt, use a separate screen-aligned title if text must remain readable. Attach labels to moving planes only when their relation to the plane matters.
 
@@ -36,4 +40,6 @@ During a strong tilt, use a separate screen-aligned title if text must remain re
 
 Use a broad, quiet light response for solid panels. Keep highlights neutral, broad, and low contrast. A soft contact shadow can explain separation; avoid heavy drop shadows or neon outlines.
 
-Keep the stage flat enough that the plane geometry supplies the depth. Optional blue accents should appear as a few small indicators or a brief local pulse.
+Keep the background from obscuring the intended depth relationship. Choose any accent from the product's design and information hierarchy; the helper's blue indicators are technical sample colors, not a universal branding rule.
+
+Before final rendering, hide names and logos and check whether the content relationships still communicate the intended product task. If only the labels distinguish it from an unrelated product, rebuild the arrangement and content.

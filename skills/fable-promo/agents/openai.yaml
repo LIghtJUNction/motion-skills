@@ -1,0 +1,6 @@
+interface:
+  display_name: "Fable Promo"
+  short_description: "Match-cut a product silhouette across original visual worlds"
+  default_prompt: "Use $fable-promo to make a Fable-style promotional film with reference-like rhythm and completely original, product-specific subjects and scenes."
+policy:
+  allow_implicit_invocation: true

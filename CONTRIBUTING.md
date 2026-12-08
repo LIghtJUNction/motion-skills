@@ -1,6 +1,6 @@
 # Add a motion skill
 
-A skill is a self-contained production or delivery recipe. Visual skills define a reusable visual language independent of the promotional film. Delivery skills describe an authorized, verifiable publication workflow. The manual entry point is the only collection-wide orchestrator.
+A skill is a self-contained production or delivery method. Visual skills explain reusable mechanisms and require new creative decisions for each product. Delivery skills describe an authorized, verifiable publication workflow. The manual entry point is the only collection-wide orchestrator.
 
 ## Package contract
 
@@ -8,11 +8,11 @@ Create `skills/<lowercase-hyphenated-id>/` with:
 
 | File or directory | Required content |
 | --- | --- |
-| `SKILL.md` | YAML `name` and `description`, a clear workflow, visual and timing rules, and acceptance checks |
+| `SKILL.md` | YAML `name` and `description`, applicability limits, product-adaptation workflow, technical rules, and creative and technical acceptance checks |
 | `references/` | Focused notes for details that would make the main instructions too long |
 | `agents/openai.yaml` | Display name, short description, and a default prompt invoking the skill |
 | `scripts/` | Optional self-contained helpers with documented signatures, units, and coordinate assumptions |
-| `assets/templates/` | Authored neutral SVG references showing layout, geometry, and hierarchy |
+| `assets/templates/` | Authored neutral SVG studies explaining geometry, layout, or timing; never a compulsory production composition |
 
 Use the same identifier for the directory, the `name` field, and the catalog entry. Keep the main instructions short enough to read as a working procedure. Link every supporting reference from `SKILL.md`.
 
@@ -20,9 +20,21 @@ Each new technique must have a distinct communication job and clear reasons to o
 
 ## Content rules
 
-Write general rules for composition, color, typography, materials, camera behavior, and timing. State units and distinguish recommended ranges from fixed constraints. Specify final poses and reading intervals as carefully as entrances.
+Write general rules for composition, color, typography, materials, camera behavior, and timing. State units and distinguish sample values from technical constraints. Specify final poses and reading intervals as carefully as entrances. Do not make one palette, subject, shot order, or timing pattern mandatory for unrelated products.
 
-Template references should contain abstract geometry and neutral content slots. Keep project names, product claims, and promotional scripts in separate demonstrations. Public skill packages should remain usable with unrelated subjects.
+Reference studies should contain abstract geometry and neutral content slots. Explain the mechanism they illustrate and require the actual project's composition to be designed from its content. Prohibit filling the slots while retaining the same film. Keep project names, product claims, source-identifying material, and promotional scripts in separate demonstrations.
+
+## Originality contract for visual skills
+
+Put the product-specific requirement in the skill's description and workflow, and keep agent metadata and catalog wording consistent. Every visual child must include enough guidance to work independently:
+
+- Define when the mechanism helps and when to omit it. Explicitly allow a better technique if the current product has no matching relationship or action.
+- Require a brief grounded in real product behavior and evidence, then compare distinct narrative and visual directions before implementation.
+- Require substantive decisions about subjects, composition, motion causes, rhythm, and transitions. Reject direct template reuse, cosmetic reskins, and random novelty.
+- Include product-substitution, visual-causality, and reference-comparison checks, with rework before export when they fail. Keep brand consistency, accessibility, and readable output.
+- Mark helper defaults and neutral assets as technical studies. Document hardcoded presentation assumptions so they do not silently determine every new film.
+
+Do not add a fixed replacement formula such as an obligatory number of shots, prescribed concept menu, or quota of effects. Keep instructions concise. Delivery-only skills must continue to publish already approved media without forcing creative redesign.
 
 Inspect the complete reference timeline and consecutive frames around important events before extracting a mechanism. Keep source footage, filenames, logos, identifying content, copied scenes and private analysis outside the repository. Author new vector diagrams. Label suggested parameter ranges as tunable, and distinguish observations from inferred implementation. Avoid claims about sound that were not actually heard.
 
@@ -42,7 +54,8 @@ Run `npm run validate` for package structure and local references. For visual sk
 
 Run `npm run check:routing` for evidence readiness, delivery boundaries and renamed package discovery. Run `npm run check:techniques` for deterministic helper behavior, shared clocks, coordinate transforms and the numerical relationships that a scene depends on. Test a new technique against a concrete possible failure; avoid tests that simply restate its implementation. A static diagram inspection and a video playback check should be reported separately.
 
-Check that the instructions explain the visible result, parameter units are clear, final poses are stable, and templates remain editable. A successful structure check complements visual review; both serve a different practical purpose.
+Check that instructions explain the visible result, parameter units are clear, final poses are stable, and reference assets remain editable. When changing creative guidance, try materially different product briefs and inspect whether their main subjects, scene logic, and pacing follow each product. Generic plans with substituted names fail. Structure validation checks package integrity; creative review checks product relevance and substantive design differences. Report the actual scope of each.
+
 
 ## Media and repository hygiene
 

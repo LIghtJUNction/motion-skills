@@ -1,0 +1,47 @@
+# Rhythm and continuity
+
+## The transferable grammar
+
+The defining mechanism is a matched visual invariant across mixed media. The eye recognizes one contour or relationship while the scene supplies a new material or interpretation. Predominantly hard cuts make the change legible. This differs in construction from continuously morphing every scene: an intentional change of medium can happen in one frame while identity remains stable.
+
+Maintain negative space and a stable focal region when they help the chosen subject. The original reference's particular contour, objects and composition are not requirements. Choose the visual invariant from the product and author its media treatments afresh.
+
+## Cadence envelope
+
+The following ranges are practical starting estimates for a short film around 15–25 seconds. They describe relative pace, not a fixed edit, cut list, mandatory shot count or automatic timeline generator.
+
+| Passage | Working range per shot | Editorial purpose |
+| --- | --- | --- |
+| Recognition | Roughly 1.8–3.0 s | Establish the product-specific invariant through observable local change |
+| Tightening bridge | Roughly 1.2–2.0 s | Confirm the same identity can survive a material change |
+| Dense passage | Roughly 0.7–1.3 s, with meaningful variation | Reveal distinct facets quickly while maintaining registration |
+| Resolution | Roughly 3.0–5.5 s, including any final readable hold | Return attention to the central claim and leave a clear next action |
+
+Create rhythm through contrast. Giving every shot one equal beat loses the progression. Extending every cut with a dissolve also removes the abrupt material discoveries. Use a long opening and a final breathing interval to make the shorter middle feel faster without raising its motion speed unnecessarily.
+
+Scale timing with the communication need. A dense technical diagram needs fewer simultaneous facts or a longer shot. A readable ending begins when text is fully sharp and stable, not at the beginning of its entrance. Do not multiply the whole edit by one duration factor without checking these holds.
+
+Record an actual edit list with integer frame boundaries for the chosen frame rate. Use seconds for composition and derived frame indices for export. Preserve half-open shot intervals so only the incoming shot owns a cut frame. Check the final frame separately.
+
+## Register the match cut
+
+Identify a small set of meaningful landmarks: endpoints, a junction, a crest, an opening, or a trajectory crossing. Match their normalized frame positions between representations. Do not stretch a photograph or distort a product merely to fit a diagram; crop, stage or reauthor it when registration conflicts with the subject's integrity.
+
+At each cut, compare:
+
+- contour position, apparent scale and center of gravity;
+- direction of the internal action and where the eye is looking;
+- the transition from one material or idea to the next;
+- whether typography or contrast creates a competing focal object.
+
+A simple similarity transform can align translation, uniform scale and rotation. It cannot reconcile genuinely different contours. The helper's residual error is a geometric diagnostic, not an aesthetic score; inspect the actual images.
+
+## Local motion and sound
+
+Small movements can animate a held composition: a trace develops, a light reveals a surface, components assemble, a field responds, or a meaningful marker travels. Select the action from the product. Continuous movement should arrive at a useful state before the cut unless the cut intentionally carries its direction forward.
+
+Design an original pulse pattern against the new timeline. Accents may coincide with cuts or be intentionally offset; rhythmic tension is not equivalent to placing a hit on every transition. Thin the sound and movement as the message resolves. Inspect audio by listening; energy measurements alone do not establish instrument, mood or synchronization quality.
+
+## Reduced motion
+
+Keep the continuity idea while extending brief shots, reducing camera movement and limiting luminance changes. Let material contrast and composition carry interest. Deliver this adaptation explicitly when requested rather than silently removing the requested energetic cadence from the standard version.

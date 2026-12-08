@@ -1,16 +1,44 @@
 # Production checklist
 
-## Brief and routing
+## Product brief and routing
 
-Define the deliverable first. Use the catalog's descriptions and tags to identify a primary style, optional supporting motion, and any delivery workflow. For an existing file, skip generation and inspect the file. For a style-only request, produce a reusable recipe with neutral content slots rather than retaining a particular source's subject.
+For an existing video awaiting publication, inspect and deliver the authorized file; do not restart creative production. For a new film, establish the audience's task, real product objects and operations, observable value, supporting evidence, required brand identity, and delivery constraints. Read available product material before making the central visual claim. Label conceptual depictions and assumptions; omit unsupported capabilities or metrics.
+
+For a style-extraction request, describe transferable motion and composition principles with neutral studies. Exclude source-specific subjects and scripts, and state how the principles must be adapted to future products. A reference study is never a ready-made storyboard.
+
+## Creative direction
+
+Compare distinct ways to explain this product before selecting skills. Write a short direction note for each candidate: its narrative entry, main subject or action, scene organization, and product reason. Recoloring or relabeling the same sequence fails this comparison. Do not turn the comparison into a fixed menu, fixed number of shots, or an obligatory sequence of effects.
+
+Select the clearest direction and make routine choices autonomously. Use catalog entries only to find mechanisms needed by that design. Choose custom product footage, interface behavior, diagrams, typography, or other suitable scenes when the catalog effects add no explanatory value. Using no visual child is valid.
+
+Keep brief and direction notes with the project's editable source. A short note is sufficient; this process requires no new framework or approval ceremony.
 
 ## Shared timeline
 
-Record each shot's start, end, focal object, transition, settled hold and text. Normalize geometry and define a single time unit (seconds). Ensure overlapping skills share layout and timing rather than competing for attention. Test at the target aspect ratio and size.
+Record each shot's start, end, communication purpose, actual product action or evidence, focal subject, composition, transition cause, settled hold, and text. Choose rhythm from the information and intended feeling. Reusing a previous shot order, geometric progression, camera path, or audio arc with new labels is prohibited. For an explicit style request, preserve its requested cadence and transition grammar while deriving the subject, media interpretations and narrative from the current product.
 
-## Verification
+Normalize geometry and use seconds. Choose a coherent visual system for this project while allowing scenes to differ according to purpose. Derive framing and reading time from the content at the target size; do not impose default black backgrounds, centered heroes, fixed card stacks, or repeated blur entrances.
 
-Inspect the actual preview and final output. Confirm readable text, stable identity, coherent depth, no accidental clipping or flash, and consistent frame timing. Check container, streams, resolution, duration and frame rate with an available media inspector. If no visual playback tool is available, explicitly distinguish still-frame and metadata checks from playback.
+The repository's `npm run render` is a renderer for `studio/film.mjs`, the bundled promotional film. `promo/storyboard.json` documents that film and is not consumed by the renderer. New product work needs its own authored scenes and rendering setup; modifying only that JSON cannot change the rendered scenes.
+
+## Originality review before export
+
+Review the storyboard, then the lightweight preview, against these questions:
+
+| Check | Passing evidence | Rework trigger |
+| --- | --- | --- |
+| Product substitution | Main scenes express the actual task, objects, or mechanism | An unrelated product fits after replacing branding and captions |
+| Visual causality | Major motion explains a real action, relationship, or result | Generic spectacle replaces the central demonstration |
+| Structural difference | Narrative, subjects, composition, pacing, or transitions change for product reasons | Changes are limited to copy, color, logo, seed, or effect quantity |
+| Reference comparison | Supplied examples and accessible recent work were compared concretely | An existing sequence is reused without substantive redesign |
+| Clarity | The viewer can follow the product action and read the message | Novelty makes the result harder to understand |
+
+Revise failed scenes before a full export. Compare available references even when no production history is accessible; report the comparison's actual scope. Preserve legitimate brand consistency and low-level motion primitives. Do not claim global uniqueness or treat arbitrary variation as evidence of good design.
+
+## Technical verification
+
+Inspect the actual preview and final output. Confirm readable text, stable identity, coherent depth, no accidental clipping or flash, motion comfort, and consistent frame timing. Check container, streams, resolution, duration, and frame rate with an available media inspector. If no visual playback tool is available, distinguish still-frame and metadata checks from playback. Record creative review separately from these technical results; neither substitutes for the other.
 
 ## Delivery boundary
 
@@ -18,4 +46,4 @@ Keep rendered media outside Git. Publication, uploading public media, closing is
 
 ## Maintain the collection
 
-In the repository, register a new child in the root catalog and run `npm run catalog:sync` followed by `npm run validate`. This updates the bundled index that travels with the manual entry point. Install the entry point and the desired child directories together under the same skills root; installing just the entry point is enough to inspect the catalog, but not to execute missing child instructions.
+In the repository, register a new child in the root catalog and run `npm run catalog:sync` followed by `npm run validate`. This updates the bundled index that travels with the manual entry point. Each visual child must carry its own applicability limits, product-adaptation instructions, and originality checks so direct invocation preserves this contract. Install the entry point and desired children together under the same skills root; installing just the entry point is enough to inspect the catalog, but not to execute missing child instructions.

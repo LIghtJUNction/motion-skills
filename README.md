@@ -1,6 +1,6 @@
 # Motion Skills
 
-Product-specific video direction and composable motion techniques for AI-assisted filmmaking. Manually invoke one director to discover, select and combine the skills that fit the product.
+Motion design skills for films shaped by each product's purpose, behavior, and audience. Reuse technical principles while designing the narrative, imagery, composition, and pacing for every new brief. Direct template reuse and cosmetic reskins are prohibited.
 
 [中文](README.zh-CN.md) · [Watch / download the film](https://github.com/LIghtJUNction/motion-skills/releases/latest) · [Add a skill](CONTRIBUTING.md)
 
@@ -8,13 +8,14 @@ https://github.com/user-attachments/assets/49b422c0-364d-483e-9b22-e76a08ba23ab
 
 [Download the full-resolution MP4](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4)
 
-**36 seconds · 1080p · 60 fps.** The original film demonstrates the point-cloud, spatial-panel and typography modules. Edit its [storyboard](promo/storyboard.json), inspect the scene code, or render it locally.
+**36 seconds · 1080p · 60 fps.** This is the collection's own demonstration film. Read its [storyboard](promo/storyboard.json) alongside the [scene implementation](studio/film.mjs), or reproduce it locally. New product films require their own creative direction and authored scenes.
 
 ## Skills
 
 | Skill | Choose it to communicate |
 | --- | --- |
 | [Motion Skills](skills/motion-skills/SKILL.md) | Manually invoke the director; let it choose and combine techniques for the product |
+| [Fable Promo](skills/fable-promo/SKILL.md) | Named-style invocation: original product imagery, cross-media match cuts, accelerating cadence and a quiet resolution |
 | [Cursor-led UI Demo](skills/cursor-led-ui-demo/SKILL.md) | A real action, its visible result, and its place in the application |
 | [Synchronized Comparison](skills/synchronized-comparison/SKILL.md) | Measured or simulated outcomes under shared time, conditions and scales |
 | [Causal Scan Trace](skills/causal-scan-trace/SKILL.md) | How a local operation accumulates into a dependent output |
@@ -89,6 +90,26 @@ See the [brief and routing contract](skills/motion-skills/references/routing.md)
 The director rejects a concept that still works unchanged after swapping the product name. It changes the argument, visual metaphor, framing, pacing and transitions according to the product and available evidence. Existing work informs a repetition check. Palette changes and a different logo alone do not count as a new concept.
 
 The reference SVGs explain motion relationships. Recompose them around the product. The original 36-second project film remains a standalone example, with its own scene code and storyboard.
+
+## Make a Fable-style film
+
+After installing or updating the collection, say **“做一个 fable 宣传片风格的视频”** or invoke **`$fable-promo`**. The skill preserves the requested cadence and continuity grammar, then designs the subjects, materials, narrative, copy and sound for the actual product. It never fills a fixed storyboard or substitutes names in an example.
+
+The manual `$motion-skills` director also recognizes this named style and composes supporting techniques as needed. See [the original 20-second project film and reproduction guide](docs/fable-film.md). Hosts without implicit skill invocation can use `$fable-promo` explicitly.
+
+## Create for the product
+
+
+Every new film must break habitual patterns and make its design choices specific to the product:
+
+- Establish what the product does for its audience and what visible action or evidence supports the central claim. Do not invent features, interface behavior, or performance figures.
+- Compare genuinely different narrative and visual directions before writing scenes. Select the clearest one for this brief; avoid a standing menu or fixed shot sequence.
+- Redesign the main subjects, relationships, composition, rhythm, transitions, and sound for that direction. Retain required brand identity and readable, restrained presentation.
+- Use reference SVGs and helper defaults to understand mechanisms. Do not fill their slots, copy their composition, or rerun the demonstration and call it a new product film. Changing only names, logos, text, colors, or random seeds fails this requirement.
+- Run the product-substitution check: hide branding and substitute an unrelated product. If the main scenes still work unchanged, rework their narrative and imagery. Compare available references and recent work, then review clarity before full export.
+
+The collection allows custom scenes and using none of its visual effects. Random variation and extra effects do not establish originality. The [production workflow](skills/motion-skills/references/workflow.md) defines the review and rework requirements.
+
 
 ### Render a new scene
 
