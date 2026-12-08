@@ -59,9 +59,3 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 Keep one character recognizable across new scenes and tasks. The [character performance method](skills/elastic-character-performance/SKILL.md) covers identity, performance transfer, moving supports, grasping and release, with a dependency-free contact helper. Visual direction and performance quality require their own rendered review.
 
 Invoke the director with `Use motion skills to make this character perform this action in this scene.`
-
-## Making-of inside the film
-
-When requested, [Process to Film](skills/process-to-film/SKILL.md) carries unfinished structure, component refinement, assembly, materials and light into the finished picture. It designs connected camera travel and a deliberate final reveal from the work, while keeping real checkpoints distinct from reconstructed presentation.
-
-Invoke the director with `Use motion skills to include the making process in this film, with dynamic viewpoints and a final render reveal.` Explore the [two runnable spatial and glyph studies](studio/process-study/README.md) or the [Chinese guide](docs/process-to-film.zh-CN.md).
