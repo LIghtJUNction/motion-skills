@@ -9,6 +9,11 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 </a>
 
 <!-- github-gif-gallery:start -->
+<a href="https://github.com/LIghtJUNction/motion-skills/releases/tag/coiled-light-2026-12-08">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/coiled-light-2026-12-08/coiled-light-preview.gif" alt="Coiled Light — folded surfaces, attached microcrystals and recessed light become one sculptural identity. A silent 12-second selection links to the complete 36-second film with original sound. 卷光：点击观看完整有声影片。" width="100%" />
+</a>
+
+
 <a href="docs/try-otherwise.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/try-otherwise-2026-12-09/try-otherwise-preview.gif" alt="Try Otherwise — one square leaves its grid, becomes a folded surface, changes representation and opens into an organic form. This silent 6.37-second excerpt links to the full 26-second film with original sound. 越界：大胆尝试，点击观看完整有声影片与 p5.js 预览。" width="100%" />
 </a>
