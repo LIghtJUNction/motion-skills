@@ -70,6 +70,10 @@
     "physicalLightSimulationClaimed": false,
     "cameraOwner": "scene.mjs",
     "timeConvention": "absolute seconds",
-    "publication": "Versioned GitHub Release MP4 and full-width README GIF"
+    "publication": "Versioned GitHub Release MP4 and full-width README GIF",
+    "status": "rejected",
+    "classification": "negative-example",
+    "publicationEligible": false,
+    "record": "critique.json"
   }
 }

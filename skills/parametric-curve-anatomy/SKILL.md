@@ -41,6 +41,8 @@ Receive sampled points in declared units, open or closed topology, ribbon width,
 - Check that control motion changes the displayed surface and every measurement follows the same state.
 - Inspect silhouettes and intersections at delivery size; reduce ribbon width or redesign the path when folds obscure the intended relationship.
 - Preserve a readable anchor through camera and representation changes. Provide a held assembled or separated state for reduced motion.
+- Inspect critical representation changes without explanatory captions. Shared sample indices are insufficient when the viewer cannot follow a retained feature or visible construction mechanism.
+- Require a detail view to reveal a new structural relationship; increasing screen size alone does not establish a useful inspection shot.
 - Report geometric checks and aesthetic review separately. Rework a generic technical display even if its buffers are valid.
 
 Use the [neutral construction diagram](assets/templates/reference.svg) to inspect relationships. Invent the production curve, layout and pacing for the actual brief.

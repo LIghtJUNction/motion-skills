@@ -1,6 +1,8 @@
-# A Curve Becomes a World
+# Rejected study: A Curve Becomes a World
 
-**Watch the [48-second film with original sound](https://github.com/LIghtJUNction/motion-skills/releases/download/three-film-2026-12-08/motion-skills-three.mp4).**
+> **Negative example.** The project owner rejected this complete film. It has been removed from the promotional gallery; the fixed files and source remain for analysis. See the [recorded critique (中文)](three-film-critique.zh-CN.md) and [artifact-bound record](../studio/three-film/critique.json).
+
+**Inspect the archived [48-second film with original sound](https://github.com/LIghtJUNction/motion-skills/releases/download/three-film-2026-12-08/motion-skills-three.mp4).**
 
 <a href="https://github.com/LIghtJUNction/motion-skills/releases/download/three-film-2026-12-08/motion-skills-three.mp4"><img src="https://github.com/LIghtJUNction/motion-skills/releases/download/three-film-2026-12-08/motion-skills-three-preview.gif" alt="A Curve Becomes a World: one curve becomes a reflective ribbon, separated layers, a luminous fiber shell and a coordinated array. Click for the full Three.js film with sound." width="100%" /></a>
 
@@ -17,7 +19,7 @@ The technical opening uses control points and registered layers to make construc
 | Editable production | [Scene, timing and score](../studio/three-film/README.md) |
 | Publication | [Versioned Release and manifest](https://github.com/LIghtJUNction/motion-skills/releases/tag/three-film-2026-12-08) |
 
-## New reusable techniques
+## Technical mechanisms retained for study
 
 - [Parametric Curve Anatomy](../skills/parametric-curve-anatomy/SKILL.md): stable curve frames, ribbon construction and registered separation. Its helper returns deterministic geometry buffers without a rendering dependency.
 - [Luminous Fiber Volumes](../skills/luminous-fiber-volumes/SKILL.md): stable surface fibers, layered illumination, readable edge detail and finite light handoffs. Its helper keeps strand identity through spatial transformations.

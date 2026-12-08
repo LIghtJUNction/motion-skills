@@ -5,10 +5,6 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
-<a href="docs/three-film.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/three-film-2026-12-08/motion-skills-three-preview.gif" alt="A Curve Becomes a World — a curve gains width, opens into layers and becomes a luminous fiber volume. A silent 10-second preview links to the complete 48-second Three.js film with original sound. 曲线成境：点击观看完整 3D 影片，含原创配乐。" width="100%" />
-</a>
-
 <a href="docs/golden-ratio.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/golden-ratio-2026-12-08/between-ratios-preview.gif" alt="Between Ratios — a golden division becomes recursive space, paper, thread, relief, refraction and geometric lettering through 57 original shots. This silent 12-second preview links to the complete 48-second film with original sound. 比例之间：点击观看完整有声影片。" width="100%" />
 </a>

@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "path": "skills/motion-skills",
       "description": "Direct original product films with offline visual, voiceover and music methods, shared event timing, representation continuity, material response and editable soundtrack production.",
       "tags": [
@@ -1207,7 +1207,7 @@
     {
       "id": "parametric-curve-anatomy",
       "name": "Parametric Curve Anatomy",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "skills/parametric-curve-anatomy",
       "description": "Explain how a continuous shape becomes a spatial surface through control points, stable curve frames, registered construction layers and planar-to-volume motion. Use for original 3D form studies, shape tools, typographic geometry and procedural motion when exposing the construction clarifies the subject. Derive the curve and its transformations from the brief instead of reusing a fixed glyph or technical display.",
       "tags": [
@@ -1248,7 +1248,7 @@
     {
       "id": "luminous-fiber-volumes",
       "name": "Luminous Fiber Volumes",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "skills/luminous-fiber-volumes",
       "description": "Construct luminous three-dimensional shells from surface-attached fibers, an inner light and controlled edge detail. Use for material transformations, translucent objects and close-up spatial films where inner structure matters. Author the silhouette, fiber paths and light event for the brief; avoid random glowing clouds, texture-only shells and bloom that erases the material.",
       "tags": [

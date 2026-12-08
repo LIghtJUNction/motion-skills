@@ -1,6 +1,8 @@
-# 曲线成境
+# 反面教材：曲线成境
 
-**观看[完整 48 秒影片，含原创配乐](https://github.com/LIghtJUNction/motion-skills/releases/download/three-film-2026-12-08/motion-skills-three.mp4)。**
+> **整片已被项目负责人否定。** 本片已退出宣传展示，固定版本与源码保留用于复盘。[查看具体分析](three-film-critique.zh-CN.md)与[绑定原文件的记录](../studio/three-film/critique.json)。
+
+**查看归档[完整 48 秒影片，含原创配乐](https://github.com/LIghtJUNction/motion-skills/releases/download/three-film-2026-12-08/motion-skills-three.mp4)。**
 
 <a href="https://github.com/LIghtJUNction/motion-skills/releases/download/three-film-2026-12-08/motion-skills-three.mp4"><img src="https://github.com/LIghtJUNction/motion-skills/releases/download/three-film-2026-12-08/motion-skills-three-preview.gif" alt="曲线成境：一条曲线成为金属带、分层构造、发光纤维体与协同阵列。点击观看带声的完整 Three.js 3D 宣传片。" width="100%" /></a>
 
@@ -17,7 +19,7 @@
 | 可编辑制作源 | [场景、时间线和配乐](../studio/three-film/README.md) |
 | 发布 | [固定版本 Release 与清单](https://github.com/LIghtJUNction/motion-skills/releases/tag/three-film-2026-12-08) |
 
-## 新增可复用技能
+## 保留用于研究的技术机制
 
 - [参数曲线解剖](../skills/parametric-curve-anatomy/SKILL.md)：稳定的曲线局部方向、带状表面与相互对应的分层构造。工具函数直接输出几何数据，不依赖渲染器。
 - [发光纤维体](../skills/luminous-fiber-volumes/SKILL.md)：表面纤维、内外光层次、清晰边缘及有限时长的亮度接力。工具函数在变换中保持每根纤维的身份。

@@ -1,6 +1,8 @@
-# A Curve Becomes a World
+# Rejected study: A Curve Becomes a World
 
-One sampled stroke becomes a reflective ribbon, separated construction layers, a luminous fiber shell and a coordinated array. The film demonstrates how Motion Skills can share geometry, time, material and camera decisions across an original production.
+The project owner rejected the complete film. It is archived as a **negative example**, excluded from the promotional gallery and ineligible for republication by this film's publishing command. Read the [critique](../../docs/three-film-critique.zh-CN.md) and [artifact-bound feedback record](critique.json) before studying or reusing it.
+
+One sampled stroke becomes a reflective ribbon, separated construction layers, a luminous fiber shell and a coordinated array. The implementation shares geometry, time, material and camera state; that technical integration did not establish a successful visual result.
 
 The scene uses Three.js 0.187.0. Its objects, lights and cameras are evaluated from absolute seconds, so the exporter can seek to a frame or render separate intervals. Geometry and sound are authored procedurally; the film contains no copied reference footage or audio.
 
@@ -33,7 +35,7 @@ Serve the repository root with a local HTTP server and open `/studio/three-film/
 | 6–12 s | A reflective surface carried by stable local frames |
 | 12–18 s | Registered strips separate to reveal depth |
 | 18–26 s | The same sample coordinates gather into an illuminated shell |
-| 26–30 s | A close view reveals real tubes, fine fibers and interior occlusion |
+| 26–30 s | The camera approaches the fiber shell |
 | 30–34 s | The camera returns to the shell's larger spatial context |
 | 34–42 s | Individually timed modules assemble the initial stroke |
 | 42–48 s | Project identity and a single repository address |

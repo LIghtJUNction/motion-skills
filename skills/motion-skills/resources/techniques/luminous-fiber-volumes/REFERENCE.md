@@ -55,4 +55,7 @@ Pass object IDs, shape mapping, world units, shell buffers, fiber density, light
 - Render repeated and out-of-order timestamps: retain the same fibers and events.
 - Check exported playback for subpixel shimmer, transparency sorting, clipped highlights and focus pumping; reduce density or increase sampling where necessary.
 - Compare the two proposed directions and recent work. Revise repeated silhouettes, camera routes or light rhythms without a brief-specific reason.
+- Reject a material-led hero shot that still reads primarily as a smooth primitive covered by a separate line cage. Thickness, spacing, occlusion and light must work together at delivery size.
+- Give a macro view a visible discovery: a layer, attachment, crossing or light/material interaction. Do not keep it solely because the camera moves closer.
+- Check repeated groups at their final display size. If the defining material collapses into undifferentiated dots, revise scale, arrangement or the group's editorial purpose.
 - Report geometry checks, still inspection and playback review separately.

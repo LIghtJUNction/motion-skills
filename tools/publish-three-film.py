@@ -22,11 +22,23 @@ def run(*args, **kwargs):
 def api(*args):
     return json.loads(run('gh', 'api', *args))
 
+def check_disposition():
+    record = ROOT / 'studio/three-film/critique.json'
+    if record.is_file():
+        review = json.loads(record.read_text())
+        if review.get('status') == 'rejected' or review.get('publication_eligible') is False:
+            raise RuntimeError('This film is archived as a rejected negative example and is not eligible for promotional republication. See studio/three-film/critique.json.')
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--publish', action='store_true')
+    p.add_argument('--check-disposition', action='store_true', help='Check editorial eligibility without rendering or publishing.')
     p.add_argument('--assets', default='dist/three-film')
     args = p.parse_args()
+    check_disposition()
+    if args.check_disposition:
+        print('Film disposition permits the separately authorized publication workflow.')
+        return
     if not args.publish:
         p.error('Pass --publish to execute the authorized publication.')
     if os.environ.get('GITHUB_REPOSITORY', REPO) != REPO:

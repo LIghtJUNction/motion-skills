@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "64ef5e5cbe3e71972154ef3e4f86594e686ad4a4120948f9b40bf143d7780333",
+  "catalogDigest": "85f36dc5b660a5426ce1bf44708c28e2f6b2444d846e45475e45475d62ebb0e7",
   "techniques": [
     {
       "id": "fable-promo",
@@ -1411,7 +1411,7 @@
     },
     {
       "id": "parametric-curve-anatomy",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "entry": "techniques/parametric-curve-anatomy/REFERENCE.md",
       "files": [
         {
@@ -1434,15 +1434,15 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "115227127e6b1012131ca5ecf6c107258a0606c18b2bab978e368cb60b17f148",
+          "sha256": "14012562b37dc97e1d948b771572c9992395d268f37d0fcb5352431970ddcc11",
           "source": "SKILL.md",
-          "sourceSha256": "c70bd56c0440c0e1374ed706e641200172febe5aedd63f3974926cf9c8b02744"
+          "sourceSha256": "e034c70215873f7649de0563125d2587a9b9c09f76d461b46b9ba05eeb1cf504"
         }
       ]
     },
     {
       "id": "luminous-fiber-volumes",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "entry": "techniques/luminous-fiber-volumes/REFERENCE.md",
       "files": [
         {
@@ -1465,9 +1465,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "b4ad0de6f1deda77251aee63999245dbe06295e68beba48f83eae26c24f35253",
+          "sha256": "6561f555218e81e875aebd339613265cda92716d2ccb647b1b062ab7c70a2c03",
           "source": "SKILL.md",
-          "sourceSha256": "c49de16c620d1d4526d9c1f39fc3dd216cc4cc07b48aec8b718438dac32cc82e"
+          "sourceSha256": "09acb55c8c235df34a8df924d9061ac3c3b98c5d9e27ce5cfa45d6f4339898d8"
         }
       ]
     }

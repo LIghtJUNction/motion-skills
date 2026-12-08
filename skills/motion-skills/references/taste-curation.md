@@ -8,6 +8,10 @@ Record the user's accepted and rejected examples with the scope of their feedbac
 
 Write the change the audience should notice in one sentence. Give each proposed shot a job in that change: introduce, demonstrate, complicate, compare, resolve or deliberately pause. A purely sensory film can use tension, contrast and release as its jobs. Do not substitute an effect count for an editorial purpose.
 
+## Act on explicit rejection
+
+Bind explicit owner feedback to the exact encoded artifact and preserve the original wording separately from reviewer explanations. Remove a rejected complete film from recommended and promotional placements; keep an authorized archive clearly labeled as a negative example when useful. Do not relabel the unchanged artifact as accepted because its rendering, geometry, encoding or delivery checks pass. A replacement needs new rendered evidence and a new review. Publication authorization and aesthetic judgment remain separate. Rejection of one film does not invalidate every tool, medium, palette or composition it uses.
+
 ## Make decisions on pictures
 
 Render the uncertain action, its settled pose and the handoff to the next shot. Review the encoded result at its intended display size. Use these questions to locate a problem and choose a concrete response.
@@ -21,6 +25,15 @@ Render the uncertain action, its settled pose and the handoff to the next shot. 
 | Rhythm | Watch the sequence at normal speed, including its quiet intervals. | A cut prevents recognition, a hold adds no tension or information, or repeated equal beats flatten the intended progression. |
 
 Keep a fixed viewpoint, rich texture or rapid montage when it earns its place. Remove a choice because of its observed effect in this film, not because its category appears on a blacklist.
+
+## Inspect what the 3D image actually contributes
+
+- **Material coherence:** inspect whether thickness, density, occlusion and illumination form one readable material at delivery size. Separate meshes and extra shaders are implementation details, not evidence of a coherent surface. Rework a material-led shot whose dominant reading remains a primitive with an unrelated line layer.
+- **Discovery with scale:** name the new structure, relationship or deliberate sensory contribution that a close-up reveals. Enlarging the same under-resolved surface does not justify a material-inspection shot.
+- **Visible continuity:** inspect the transition without explanatory copy. Stable vertex IDs or shared parameters do not establish a perceptible relationship when recognizable features disappear.
+- **Meaningful assembly:** inspect the final grouping at its smallest intended viewing size. State the new relation or overall image created by the combination. Repetition that loses the material identity and leaves only an undifferentiated dot pattern needs rework when the film promises richer composition.
+
+These are observation questions, not a ban on primitives, centered staging, quiet shots or simple endings. Judge their contribution to the actual brief.
 
 ## Compare, then subtract
 

@@ -17,6 +17,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - name: Check editorial eligibility before rendering
+        run: python3 tools/publish-three-film.py --check-disposition
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

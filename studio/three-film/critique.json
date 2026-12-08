@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "status": "rejected",
+  "classification": "negative-example",
+  "publication_eligible": false,
+  "artifact": {
+    "release_tag": "three-film-2026-12-08",
+    "source_commit": "28eb363b7d557c0cde3c7dcc8fc1b479d1c5b8d5",
+    "asset": "motion-skills-three.mp4",
+    "sha256": "c5a1bba962eda071851cf207240c7e8ab3ded1539d1ea07c623cf08d93075169"
+  },
+  "owner_feedback": {
+    "quote": "这个并不好看，算一个反面教材",
+    "scope": "whole-film",
+    "source": "Direct project-owner feedback in the conversation",
+    "specific_reasons_supplied": false
+  },
+  "analysis_attribution": "Assistant and independent visual reviewer analysis; these reasons are not attributed to the owner.",
+  "review_scope": {
+    "visual": "Published encoded preview frames and actual scene source inspected.",
+    "playback": "No new complete normal-speed playback review is claimed.",
+    "audio": "No listening judgment is made; the owner did not isolate the soundtrack in this feedback."
+  },
+  "findings": [
+    {
+      "id": "material-does-not-cohere",
+      "range_seconds": [
+        18,
+        30
+      ],
+      "observation": "The published medium and close views read as a smooth luminous core covered by a separate crossing-line layer.",
+      "effect": "The construction layers remain more apparent than a unified fiber material.",
+      "rejection_rule": "Reject a material hero shot when thickness, spacing, occlusion and illumination do not produce a coherent appearance at delivery size."
+    },
+    {
+      "id": "closeup-without-discovery",
+      "range_seconds": [
+        26,
+        30
+      ],
+      "observation": "The close view enlarges the already visible core and crossing fibers, without revealing a clear new connection or material event.",
+      "effect": "The increased scale does not provide enough additional visual information to justify the shot.",
+      "rejection_rule": "A major close-up needs an identifiable discovery or deliberate sensory contribution; camera distance alone is insufficient."
+    },
+    {
+      "id": "mathematical-not-visible-continuity",
+      "range_seconds": [
+        12,
+        26
+      ],
+      "observation": "The ribbon wave and the spherical shell share sample identities in code, but the shell does not retain a readily identifiable feature of the curve.",
+      "effect": "The intended transformation can read as consecutive geometry demonstrations instead of an evolving visual idea.",
+      "rejection_rule": "Shared indices and interpolation do not establish visual continuity; inspect whether a feature or visible mechanism survives without explanatory captions."
+    },
+    {
+      "id": "assembly-loses-its-material",
+      "range_seconds": [
+        34,
+        48
+      ],
+      "observation": "The repeated small shells reduce to pale dots in the final wave-shaped array; their fiber detail and depth relationships are weak at preview size.",
+      "effect": "The resolution supplies repetition and placement without a correspondingly richer relation or distinctive final image.",
+      "rejection_rule": "For a composition claim, identify the new visible relationship created by the combination; replication count alone is insufficient."
+    }
+  ],
+  "disposition": {
+    "gallery": "Removed from hero and featured promotional entries.",
+    "archive": "Keep the fixed Release, hashes and source for an auditable negative example.",
+    "techniques": "Retain the reusable helpers with stronger visual rejection criteria; rejection of this film is not a blanket rejection of Three.js or either mechanism.",
+    "reentry": "An unchanged rejected artifact cannot be relabeled as accepted. Any replacement needs new rendered evidence and a new review."
+  }
+}
