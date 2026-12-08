@@ -1,0 +1,151 @@
+{
+  "title": "APERTURE · 从线到光",
+  "artifact": {
+    "file": "aperture.mp4",
+    "sha256": "64a8782bed1e505bf985b334853156fd3390c5ce91a65e4ae5818ad405b4bec0",
+    "bytes": 29537733,
+    "duration": 40,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "evidenceClass": "authored reconstructed construction",
+  "calibration": {
+    "feedback": "卧槽可以可以，做一个炫酷一点的版本，更新到readme!完整展示!",
+    "scope": "The prior short studies were accepted; this request authorizes a new full film and README publication, not a claim of owner approval of the new render.",
+    "previousPavilionSha256": "8a16cb08c105d6f3f745b80a37966af73aa89a7976dc4e07c797537066c8840f"
+  },
+  "sampledVisualReview": {
+    "status": "no-open-sampled-defects",
+    "reviewers": [
+      "root assistant",
+      "independent showcase_review agent"
+    ],
+    "sourceProofTimes": [
+      0,
+      5.7,
+      9.5,
+      13.4,
+      17.2,
+      20.8,
+      26.3,
+      29.8,
+      38.5
+    ],
+    "encodedSampleTimes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "observations": [
+      "The structure gains footings, ribs, an optical mechanism and actual attachment details before material completion.",
+      "The diagnostic color state retains the same component relationships as the finished image.",
+      "The close view reveals iris leaves, retaining rings and fasteners; the final view preserves the entire foundation perimeter.",
+      "The opening contour remains legible at a small display size, and the final title no longer includes unreadable small copy."
+    ],
+    "correctedIssues": [
+      "Strengthened the initial front-arch trace.",
+      "Widened and straightened the hero camera to include every foot and the base edges.",
+      "Removed the tiny Chinese subline and enlarged the single ending title.",
+      "Adjusted the real first-bay traversal and kept iris hardware attached."
+    ]
+  },
+  "realTimePlayerExecution": {
+    "ended": true,
+    "rate": 1,
+    "wallSeconds": 40.185,
+    "duration": 40,
+    "quality": {
+      "totalVideoFrames": 960,
+      "droppedVideoFrames": 7,
+      "corruptedVideoFrames": 0
+    }
+  },
+  "perceptualPlayback": {
+    "status": "not-performed",
+    "reason": "Real-time player execution and timestamped images were available; no continuous perceptual video input was available through the tools. These scopes are not equated."
+  },
+  "listening": {
+    "status": "not-performed",
+    "reason": "A real audio emission returned: audio content omitted because you do not support audio input."
+  },
+  "audioMeasurement": {
+    "scope": "final encoded AAC decoded by FFmpeg ebur128=peak=true",
+    "integratedLufs": -19.3,
+    "truePeakDbtp": -6.1,
+    "loudnessRangeLu": 18.4,
+    "noListeningClaim": true
+  },
+  "technical": {
+    "fullDecodeExit": 0,
+    "encodedVideoFrames": 960,
+    "seekedTimestampIdentical": true,
+    "sourceEngine": "Three.js 187 in Chromium with SwiftShader",
+    "generatedMediaTrackedInGit": false
+  },
+  "publication": "Requested directly by the owner. The above technical and sampled visual findings do not claim a completed perceptual playback or listening review.",
+  "gifPreview": {
+    "bytes": 6848008,
+    "sha256": "04253ba01391be24c64b1bcda3cd209aaad18212bbae58ad3bd9de39923ec3cf",
+    "width": 640,
+    "height": 360,
+    "frames": 102,
+    "duration": 8.5,
+    "loop": "intentional editorial cut from finished form to initial construction",
+    "kind": "chronological accelerated process overview",
+    "source": "aperture-teaser.mp4",
+    "palette": "global128 colors",
+    "dither": "Bayer scale5",
+    "frameSamplesReviewed": [
+      0,
+      1.5,
+      3,
+      4.5,
+      6,
+      7.8
+    ],
+    "candidateDecisions": [
+      "960px/16fps/160 colors exceeded the initial byte target.",
+      "Removing dithering reduced bytes but exposed gradient banding.",
+      "640px/12fps/128 colors with subtle ordered dithering retained the process relationships at mobile scale."
+    ],
+    "perceptualPlayback": "not-performed"
+  }
+}

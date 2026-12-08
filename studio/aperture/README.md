@@ -42,5 +42,6 @@ Use `--width 960 --height 540 --stills key` to render the planned stills. Use `-
 - [sound-plan.json](sound-plan.json) documents the sound arrangement.
 - [index.html](index.html) supplies the browser entry point.
 - [review-player.mjs](review-player.mjs) records real-time browser playback and timestamped samples without claiming perceptual review.
+- [preview-plan.json](preview-plan.json) and [render-preview.py](render-preview.py) build an explicitly accelerated, chronological 8.5-second process overview for the README, then invoke Video GIF Preview for palette conversion and byte inspection.
 
-Generated frames, WAV files, MP4 and GIF outputs stay under ignored `dist/aperture/`. Released media lives in GitHub Release assets. Review records distinguish inspected pictures, real-time player execution, perceptual playback and sound listening.
+Generated frames, WAV files, MP4 and GIF outputs stay under ignored `dist/aperture/`. Released media lives in GitHub Release assets. The [review record](review.json) distinguishes inspected pictures, real-time player execution, perceptual playback and sound listening.

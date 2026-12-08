@@ -1,0 +1,57 @@
+{
+  "kind": "authored chronological process montage",
+  "source": "aperture.mp4",
+  "duration": 8.5,
+  "fps": 24,
+  "width": 960,
+  "loop": "deliberate editorial cut from finished object to initial construction",
+  "audio": "none",
+  "clips": [
+    {
+      "start": 0,
+      "end": 3,
+      "speed": 3,
+      "purpose": "spatial lines"
+    },
+    {
+      "start": 5,
+      "end": 8,
+      "speed": 2,
+      "purpose": "structural assembly"
+    },
+    {
+      "start": 12,
+      "end": 15,
+      "speed": 2,
+      "purpose": "core assembly"
+    },
+    {
+      "start": 18,
+      "end": 24,
+      "speed": 3,
+      "purpose": "material and light completion"
+    },
+    {
+      "start": 25,
+      "end": 27,
+      "speed": 2,
+      "purpose": "finished detail"
+    },
+    {
+      "start": 36,
+      "end": 39,
+      "speed": 2,
+      "purpose": "finished whole"
+    }
+  ],
+  "gif": {
+    "width": 640,
+    "fps": 12,
+    "palette": "global",
+    "colors": 128,
+    "dither": "bayer",
+    "background": "071016",
+    "maxBytes": 10000000,
+    "bayerScale": 5
+  }
+}
