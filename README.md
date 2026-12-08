@@ -2,7 +2,7 @@
 
 <!-- github-gif-gallery:start -->
 <a href="docs/showreel.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v2/motion-skills-film.gif" alt="One Form, Every Motion — 144 visual constructions of one abstract loop, covering the 30 visual skills available when the film was produced, with accelerating cuts. This text-free 12-second preview links to the full 86-second film with original sound. 点击观看完整快闪影片。" width="100%" />
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v3/motion-skills-film.gif" alt="From a Line — a line gains width, folds into depth, curves into an opening and becomes the final mark. A silent 16-second preview links to the full 44-second film with original sound. 一线成形：点击观看完整影片。" width="100%" />
 </a>
 
 <a href="docs/math-film.md">
