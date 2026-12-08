@@ -1,20 +1,20 @@
 # Creative diversity regression
 
-This regression detects structural reuse across three product films and supplies a separate visual review gate. It complements [deterministic rendering and geometry checks](../tools/check-motion.mjs). A stable frame, valid coordinate or changed palette does not establish that a film communicates its own product.
+This regression detects structural reuse across three neutral motion studies and supplies a separate visual review gate. It complements [deterministic rendering and geometry checks](../tools/check-motion.mjs). The fixed studies exercise the detector; a new film still needs its own brief, complete playback and a recorded judgment of what it communicates.
 
 ## What is evaluated
 
-The same three product briefs are used for every comparison. They state the audience's question, product mechanism and evidence constraints without prescribing a storyboard.
+The fixed positive controls use three original geometric briefs. They describe relationships between forms, their movement and their readable resting states.
 
-| Product | Communication problem | Evidence constraint |
+| Study | Relationship to examine | Evidence constraint |
 | --- | --- | --- |
-| SSMCP | Make a private boundary, an authorized operation and its visible consequence understandable. | Treat diagrammed operations as illustrations; do not imply that a graphic is a recorded security test. |
-| ztty | Show the relationship between input, character cells, scrolling and reading. | Do not invent throughput, memory or latency measurements. |
-| LMM API | Explain how a request reaches a selected route and how a result relates to usage. | Label the mechanism as illustrative; do not present a route diagram as a live service measurement. |
+| Shape assembly | Follow stable elements as a dispersed form becomes an organized composition. | Authored geometry; no product behavior or measurement is implied. |
+| Contour flow | Follow continuity and changes of density through a flowing line field. | Designed line motion; no physical field measurement is implied. |
+| Layered focus | Use depth, separation and framing to establish a readable focal layer. | A geometric depth study; no application interface is represented. |
 
-The [briefs](../tests/creativity/briefs), [candidate sources](../tests/creativity/candidates) and [renderer](../tests/creativity/renderer.mjs) are separate files. The candidates are fixed detector fixtures. They are examples of independent decisions for this test, not production templates to copy into future commissions.
+The [briefs](../tests/creativity/briefs), [candidate sources](../tests/creativity/candidates) and [renderer](../tests/creativity/renderer.mjs) are separate files. The candidates are fixed detector fixtures. Recompose imagery, timing and relationships for a new commission. The README's [style gallery](../README.md#style-previews) provides separate editable SVG composition studies.
 
-Evaluate all three pairs: SSMCP–ztty, SSMCP–LMM API and ztty–LMM API. Every pair must satisfy the applicable gate. An average across the three pairs could hide two films that share the same construction.
+Evaluate all three pairs: assembly–flow, assembly–layers and flow–layers. Every pair must satisfy the applicable gate. An average across the three pairs could hide two studies that share the same construction.
 
 ## Run the checks
 
@@ -42,7 +42,7 @@ node tools/check-creativity.mjs \
   --review /absolute/path/to/review.json
 ```
 
-Use [review-template.json](../tests/creativity/review-template.json) to record the visual review. Copy the reported `candidateDigest` and `rendererDigest` into the review only after opening the corresponding evidence. The candidate digest binds the complete evaluation package: candidate JSON, product briefs, renderer, detection policy and current skill files. A change to any of those inputs invalidates the old review. The separate renderer digest identifies that component. Empty scores and missing reviewer information remain incomplete; they are never converted to a pass.
+Use [review-template.json](../tests/creativity/review-template.json) to record the visual review. Copy the reported `candidateDigest` and `rendererDigest` into the review only after opening the corresponding evidence. The candidate digest binds the candidate JSON, repository's neutral briefs, renderer, detection policy and current skill files. A change to any of those covered inputs invalidates the old review. External private briefs are outside this digest: retain their exact versions and hashes with the review evidence, and require a fresh review when they change. The separate renderer digest identifies that component. Empty scores and missing reviewer information remain incomplete; they are never converted to a pass.
 
 The automatic result and human review status are separate. A run without `--review` can pass its structural checks while retaining a pending human review. Use both gates before describing a new set of films as accepted for creative diversity.
 
@@ -56,11 +56,11 @@ The automatic scope is the supplied declarative scene candidates rendered by thi
 
 ### Candidate contract
 
-Put exactly three JSON files in the candidate directory, with distinct `product` values `ssmcp`, `ztty` and `lmm-api`. The renderer validates the entire set before comparison. Candidate sources remain editable; no screenshot or free-text score is accepted as a substitute for geometry.
+Put exactly three JSON files in the candidate directory, with distinct `product` values `shape-assembly`, `contour-flow` and `layered-focus`. The existing `product` field is retained as the stable study identifier for schema compatibility. The renderer validates the entire set before comparison. Candidate sources remain editable; no screenshot or free-text score is accepted as a substitute for geometry.
 
 | Field | Meaning |
 | --- | --- |
-| `schemaVersion`, `product`, `title`, `duration` | Version 1, product identity, display title and positive duration in seconds. |
+| `schemaVersion`, `product`, `title`, `duration` | Version 1, study identifier, display title and positive duration in seconds. |
 | `palette`, `fontFamily` | Normal-view appearance; excluded from structural distance. Palette has opaque hex `background`, `foreground` and `accent`. |
 | `shots` | Ordered nonempty list with unique `id`, exact adjacent `start`/`end` seconds, `purpose`, camera and elements. |
 | `shot.beat` | One of `question`, `obstacle`, `action`, `mechanism`, `proof`, `resolution`, `invitation`; annotation for review. |
@@ -100,19 +100,19 @@ Every pair must clear **three of the four measured dimensions**, including compo
 
 Input validity is checked separately from diversity. Shot boundaries must be exactly contiguous from zero to the declared duration. Both neutral geometry and the normal-color non-text rendering must remain visible in at least 70% of sampled frames, with at least 0.4% foreground coverage. In the normal rendering, a pixel needs a maximum channel difference of 24/255 from the background to count toward this coarse visibility check. This rejects black-on-black and near-invisible candidates without rewarding a palette change. It is not a typography contrast certification.
 
-The default positive studies keep a largely fixed camera, so their camera distances remain below threshold. They pass through composition, shape structure and rhythm; the reported narrative annotations add context. Shared camera behavior is retained and explicitly visible in the report.
+Read the generated per-pair report for the current candidates' distances and outcomes. A shared camera treatment can be intentional; it contributes no artificial difference. The declared narrative annotations supply context and never replace measured evidence.
 
 ## Visual review procedure
 
 Watch each complete candidate at normal speed and intended display size. Inspect the diagnostic view alongside the designed view, then compare the three pairs. A contact sheet can support a judgment about composition; camera and rhythm require watching motion or scrubbing the actual timeline.
 
-Before scoring differences, apply these product gates independently to every film:
+Before scoring differences, apply these brief gates independently to every film. The existing `products` and `productSpecific` JSON keys remain for compatibility; the neutral fixtures use them for study identity and fit to the geometric brief. Real commissions must still establish fit to the actual product.
 
 | Gate | Pass condition | Fail examples |
 | --- | --- | --- |
 | `accurate` | The visible mechanism agrees with the brief, and illustrative or simulated material is identified. | Invented performance numbers, fabricated telemetry, or a picture presented as proof of an unverified feature. |
 | `readable` | The viewer can follow the focal object, read essential information and understand action outcomes. | A blank or nearly empty film; flash frames; unresolved overlaps; excessive jitter; a result shown too briefly to understand. |
-| `productSpecific` | The key actions and relationships need this product's mechanism to make sense. | A logo swap preserves the argument; random particles supply the main difference; generic cards replace the mechanism. |
+| `productSpecific` | Key actions and relationships serve the supplied brief; for a commission, they depend on its actual product mechanism. | A name swap preserves the argument; random particles supply the main difference; unrelated cards replace the requested relationship. |
 
 Each gate must be `true`, with a written explanation in `notes`. A failed gate rejects the set even when structural distances are large. Variety produced by random noise is not a useful communication result.
 
@@ -142,7 +142,7 @@ A reviewed pair passes when:
 
 This rule permits deliberate continuity in one dimension. For example, two films can both keep the camera static and earn `camera: 0`, while strong differences in narrative, composition, visual language and rhythm reach the total. Explain that shared decision in the camera evidence; do not inflate its score to make the set pass.
 
-All three pairs and all three product gates must pass. Keep the individual scores visible. Do not replace them with an aggregate collection score.
+All three pairs and each study's brief gates must pass. Keep the individual scores visible. Do not replace them with an aggregate collection score.
 
 ## Required regression cases
 
@@ -166,13 +166,13 @@ An implemented check should have a corresponding regression when its behavior is
 
 ## Use this for a skill change
 
-Fixed fixtures protect the comparison code against regressions. Testing the director's current behavior requires new outputs. When a change could affect creative choices, give the same three briefs to the revised skill without supplying the baseline storyboards as answers. Create a fresh set of candidate sources, retain its generation context and identify the skill revision used.
+Fixed neutral fixtures protect the comparison code against regressions. Testing the director's current behavior requires new outputs. When a change could affect creative choices, supply relevant briefs without supplying baseline storyboards as answers. Create a fresh set of candidate sources, retain its generation context and identify the skill revision used. Keep commissioned product material outside the public fixture set; the compatibility identifiers can label comparison slots while the private briefs record the real subjects.
 
 Run the structural comparison on that new set, inspect the generated evidence and complete a new visual review. Keep the report, candidate sources, reviewer record and skill revision together in the change's acceptance evidence. Rendered media belongs in build artifacts or an authorized release destination; keep binary videos and screenshots out of Git history.
 
 The evaluation digest records the skill files present during the check. A generation trace records how the candidate was created. Preserve both when evaluating a skill change; a fresh digest alone does not document fresh authorship.
 
-Passing this protocol establishes acceptance for the three reviewed candidates under the documented criteria. Broader generalization needs additional products, briefs and independent reviewers. The detector does not replace a final viewing of exported media, audio review, factual verification or the existing deterministic rendering checks.
+Passing this protocol establishes acceptance for the three reviewed candidates under the documented criteria. The neutral fixture suite alone establishes no claim about a newly directed product film. Broader generalization needs additional briefs and independent reviewers. The detector does not replace a final viewing of exported media, audio review, factual verification or the existing deterministic rendering checks.
 
 ## Reviewer self-check
 
@@ -181,9 +181,9 @@ Passing this protocol establishes acceptance for the three reviewed candidates u
 | Does the change address a meaningful reuse failure? | The product question, the repeated construction being prevented and a relevant failing control. |
 | Can another reviewer reproduce the judgment? | Exact candidate and renderer identity, commands, full evidence, timestamps and reasons. |
 | Do measured results support the stated effect? | Per-pair distances and outcomes for the positive control and the claimed negative controls. |
-| Is evaluation complete for the stated scope? | All three products, all three pairs, five dimensions and completed product gates. |
+| Is evaluation complete for the stated scope? | All three candidates, all three pairs, five dimensions and completed brief gates. |
 | Could a superficial transformation satisfy the method? | Cosmetic, timing, label and reuse controls; an explicit account of remaining limitations. |
 
 ## 中文使用要点
 
-先运行 `npm run test:creativity` 验证检测器，再用 `npm run check:creativity` 检查三份候选。自动检查通过后，仍需完整观看视频，按五个维度给三个产品对分别评分，并用 `--review` 提交与当前源码绑定的评审。只改颜色、字体、产品名、文案或整体速度均不计作创意差异。固定样例用于检测器回归；评估技能更新时，需要从同一份产品输入重新创作候选，保留当次技能版本与评审证据。
+先运行 `npm run test:creativity` 验证检测器，再用 `npm run check:creativity` 检查三份中性几何候选。自动检查通过后，仍需完整观看运动，按五个维度给三对候选分别评分，并用 `--review` 提交与当前源码绑定的评审。只改颜色、字体、名称、文案或整体速度均不计作创意差异。固定研究用于检测器回归；验收实际视频时，需要它自己的需求、重新创作的候选和对应评审。`product`、`products`、`productSpecific` 字段为兼容既有格式保留，在中性研究中分别表示研究标识、研究集合与是否符合研究需求。

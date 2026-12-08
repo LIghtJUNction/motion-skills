@@ -5,19 +5,19 @@
   "reviewer": null,
   "reviewedAt": null,
   "products": {
-    "ssmcp": {
+    "shape-assembly": {
       "accurate": null,
       "readable": null,
       "productSpecific": null,
       "notes": null
     },
-    "ztty": {
+    "contour-flow": {
       "accurate": null,
       "readable": null,
       "productSpecific": null,
       "notes": null
     },
-    "lmm-api": {
+    "layered-focus": {
       "accurate": null,
       "readable": null,
       "productSpecific": null,
@@ -26,7 +26,7 @@
   },
   "pairs": [
     {
-      "products": ["ssmcp", "ztty"],
+      "products": ["shape-assembly", "contour-flow"],
       "scores": {
         "narrative": null,
         "composition": null,
@@ -43,7 +43,7 @@
       }
     },
     {
-      "products": ["ssmcp", "lmm-api"],
+      "products": ["shape-assembly", "layered-focus"],
       "scores": {
         "narrative": null,
         "composition": null,
@@ -60,7 +60,7 @@
       }
     },
     {
-      "products": ["ztty", "lmm-api"],
+      "products": ["contour-flow", "layered-focus"],
       "scores": {
         "narrative": null,
         "composition": null,

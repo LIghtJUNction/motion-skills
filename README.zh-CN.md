@@ -12,15 +12,17 @@ https://github.com/user-attachments/assets/adb30190-b0c1-4f99-9421-ee3ded08f22a
 
 [首版 36 秒演示片](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4)继续提供下载。
 
-## 三款产品预览
+## 风格预览
 
-SSMCP、ztty、LMM API 的独立创意回归场景。相同配色与字体，分别表达授权边界、终端交互、模型路由与用量回执。
+六张原创矢量研究图，分别展示形态、空间、节奏与焦点的不同组织方法。点击图片可查看完整、可编辑的 SVG。这些是静态构图，制作视频时需要根据主题重新安排画面关系与时间。
 
-[![SSMCP、ztty、LMM API 分镜预览](docs/creativity/contact-sheet.svg)](docs/creativity/contact-sheet.svg)
+| [点云形态](skills/cinematic-point-cloud/SKILL.md) | [空间层级](skills/spatial-interface-motion/SKILL.md) | [文字节奏](skills/soft-type-reveals/SKILL.md) |
+| --- | --- | --- |
+| [![点云形态研究](docs/styles/point-cloud.svg)](docs/styles/point-cloud.svg) | [![空间层级研究](docs/styles/spatial-layers.svg)](docs/styles/spatial-layers.svg) | [![文字节奏研究](docs/styles/type-rhythm.svg)](docs/styles/type-rhythm.svg) |
 
-[查看完整分镜](docs/creativity/contact-sheet.svg) · [下载同步播放报告](https://github.com/LIghtJUNction/motion-skills/actions/runs/47965051269/artifacts/16125208609)（解压并打开 `report.html`） · [检测与评分结果](#创意多样性回归)
-
-以上为可渲染测试场景的分镜与播放报告，并非产品实录或三支独立 MP4。手机 App 若不显示上方原宣传片播放器，可[在浏览器打开视频](https://github.com/user-attachments/assets/adb30190-b0c1-4f99-9421-ee3ded08f22a)。
+| [流场线条](skills/field-flow-overlay/SKILL.md) | [地图聚焦](skills/semantic-atlas-camera/SKILL.md) | [配色构成](skills/palette-led-montage/SKILL.md) |
+| --- | --- | --- |
+| [![流场线条研究](docs/styles/flow-field.svg)](docs/styles/flow-field.svg) | [![地图聚焦研究](docs/styles/orbital-map.svg)](docs/styles/orbital-map.svg) | [![配色构成研究](docs/styles/palette-composition.svg)](docs/styles/palette-composition.svg) |
 
 ## 技能目录
 
@@ -43,14 +45,6 @@ SSMCP、ztty、LMM API 的独立创意回归场景。相同配色与字体，分
 | [GitHub Video Embed](skills/github-video-embed/SKILL.md) | 将获准发布的视频嵌入 GitHub README 并验证播放 |
 
 当前共 **15 个技能包：1 个主技能、13 个视觉技能、1 个发布技能**。视觉技能均包含原创中性矢量参考图；适合确定性计算的操作提供独立 JavaScript 辅助模块，剪辑与跟踪方法保留明确的操作和检查规则。分层遮罩揭示新增覆盖率与坐标计算辅助函数。每项也能单独使用。
-
-| 操作演示 | 同步对比 | 因果过程 |
-| --- | --- | --- |
-| ![中性交互参考](skills/cursor-led-ui-demo/assets/templates/reference.svg) | ![中性同钟对比参考](skills/synchronized-comparison/assets/templates/reference.svg) | ![中性过程参考](skills/causal-scan-trace/assets/templates/reference.svg) |
-
-| 空间场 | 语义地图 | 交互反馈 |
-| --- | --- | --- |
-| ![中性空间场参考](skills/field-flow-overlay/assets/templates/reference.svg) | ![中性地图参考](skills/semantic-atlas-camera/assets/templates/reference.svg) | ![中性反馈参考](skills/reactive-icon-field/assets/templates/reference.svg) |
 
 ## 安装与手动调用
 
@@ -142,42 +136,16 @@ npm run render -- --scene /absolute/product-scene.mjs --duration 30 --output dis
 
 ## 创意多样性回归
 
-SSMCP、ztty、LMM API 各有独立、可渲染的回归场景，三者统一使用**相同黑白灰配色与同一种字体**。新增检测对比叙事标注、实际构图、图形结构、镜头变换和相对节奏，与原有 `check:motion` 的几何及确定性测试并行。
-
-[查看三款产品分镜预览](#三款产品预览)
-
-| 产品 | 决定场景设计的机制 |
-| --- | --- |
-| SSMCP | 私有资源边界 → 显式授权 → 允许的路径 → 可检查的结果 |
-| ztty | 输入 → 字符单元 → 输出行 → 滚动阅读 → 下一次输入 |
-| LMM API | 请求 → 路由选择 → 不可用分支 → 选定路径 → 结果与用量回执 |
-
-这些场景用于检测器回归，均为示意，不是实机录像或性能测试，也不能当作后续宣传片的固定分镜。[三份产品输入](tests/creativity/briefs)只规定产品事实与沟通目标，不预设上述镜头方案。
+回归测试使用三套原创几何运动研究：形态组装、等高线流动、分层聚焦。检测可见结构、构图、镜头运动和相对节奏；颜色、字体、文案与整体变速不会被计为结构差异。
 
 ```bash
 npm run test:creativity
 npm run check:creativity
-
-# 检查重新创作的三份候选，再提交对应的完整视觉评审。
-node tools/check-creativity.mjs --candidates /absolute/candidates --output dist/creativity
-node tools/check-creativity.mjs --candidates /absolute/candidates --review /absolute/review.json
 ```
 
-打开 `dist/creativity/report.html`，可以同步播放、拖动时间轴并切换去色去字形的中性视图。`report.json` 保存三组两两比较，SVG 接触表用于检查构图。[独立 CI](.github/workflows/creativity.yml)会保存这些评审材料。
+打开 `dist/creativity/report.html` 可同步播放并切换中性几何视图，`report.json` 保存每对候选的实际测量结果；[创意回归工作流](.github/workflows/creativity.yml)保留生成的检查材料。固定输入用于检查比较代码。验收新创作的视频时，还需要它自己的需求说明、完整播放和有记录的视觉评审。
 
-**基准场景的结构距离**，0 表示相同，数值越大表示差异越大：
-
-| 产品对 | 叙事¹ | 构图 | 视觉语言 | 镜头 | 节奏 | 结构检查 |
-| --- | ---: | ---: | ---: | ---: | ---: | --- |
-| SSMCP / ztty | 0.600 | 0.445 | 0.386 | 0.013 | 0.574 | 通过 |
-| SSMCP / LMM API | 0.667 | 0.458 | 0.347 | 0.020 | 0.505 | 通过 |
-| ztty / LMM API | 0.500 | 0.518 | 0.367 | 0.014 | 0.482 | 通过 |
-
-¹ 叙事距离比较声明的镜头功能，不计入自动通过票数。每个产品对必须在**四个实测维度中至少三项**达到实质差异门槛，并包含构图或图形结构。三份场景有意保留较稳定的镜头，所以镜头距离很低。即使重排顺序，只要相似镜头覆盖双方至少 65% 的时长，也会失败。反例覆盖换色、换字体、改文案或名称、整体变速、轻微抖动、只换片头，以及装饰噪声叠加叙事标签改名。
-
-[视觉评分标准与测量规则](docs/creative-diversity.md)另设五维 0–4 分：每对总分至少 15/20，叙事至少 3 分，另外至少两维达到 3 分，每项必须写双方时间戳及理由。产品准确性、可读性和产品针对性各自验收。[评审表](tests/creativity/review-template.json)初始未评分；缺少评审会明确保留 **pending**，不会自动算作创意验收通过。已完成的评分绑定候选源码、渲染器、检测规则和技能内容，修改后需要重新评审。
-
-固定场景负责检测器回归。修改主技能的创意行为时，需要从相同产品输入重新创作三份候选，重新运行检测并完成视觉评审。机器距离用于发现结构复用，完整评审负责判断差异是否让产品表达更清楚。
+[测量方法与视觉评分标准](docs/creative-diversity.md)说明自动检查、人类评审及各自边界。[评审表](tests/creativity/review-template.json)初始为空；完成后的评审绑定实际检查的源码。原有 `check:motion` 几何与确定性检查继续参与验证。
 
 ## 渲染首版演示片
 

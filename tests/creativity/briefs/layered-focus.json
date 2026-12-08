@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "product": "layered-focus",
+  "productName": "Layered focus",
+  "audience": "Motion designers checking the structural regression detector.",
+  "communicationGoal": "Show relative depth by separating broad planes, isolating one layer and resolving the stack.",
+  "facts": [
+    "Three authored diagonal sheets retain their order during separation.",
+    "The aperture is a graphic focus cue, not a real interface or material measurement."
+  ],
+  "sources": [],
+  "evidenceStatus": "authored-abstract-study",
+  "evidenceBoundary": "Original geometric test input. It depicts no application, commercial product, captured session or measured performance.",
+  "deliverable": {
+    "durationSeconds": 18,
+    "aspectRatio": "16:9",
+    "format": "deterministic renderable study"
+  },
+  "creativeConstraints": [
+    "Use depth and occlusion to guide attention.",
+    "Give the isolated plane a longer hold than the opening gesture.",
+    "Use the shared monochrome palette and typeface so surface styling cannot contribute difference.",
+    "Treat this fixture as a detector input; design future production scenes from their own briefs."
+  ],
+  "evaluation": "Compare narrative annotations, rendered composition, geometric vocabulary, camera and rhythm. Visual review checks legibility and fidelity to this study brief; structural distance is not a creativity score."
+}

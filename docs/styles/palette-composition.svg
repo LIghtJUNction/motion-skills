@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Color / relationship — neutral static style study</title>
+  <desc id="desc">A circle, a continuous ribbon and a smaller accent form one asymmetric composition. Three swatches name art-directed palette roles; they are not sampled source colors or measurements. This is an original static composition study, not a product demonstration or an animated playback.</desc>
+  <rect width="1200" height="750" fill="#faf9f4"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="64" y="60" font-size="13" font-weight="500" fill="#7e8478" letter-spacing="2.8">MOTION / STUDIES</text>
+    <text x="64" y="112" font-size="38" font-weight="500" fill="#273426" letter-spacing="-1.4">Color / relationship</text>
+    <text x="1136" y="63" font-size="14" font-weight="400" fill="#7e8478" text-anchor="end">06</text>
+    <defs><clipPath id="color-composition"><rect x="80" y="200" width="742" height="414" rx="3"/></clipPath></defs>
+<g clip-path="url(#color-composition)">
+<rect x="80" y="200" width="742" height="414" fill="#e7e7db"/>
+<circle cx="351" cy="404" r="191" fill="#8e9e85"/>
+<path d="M80 526 C241 488 266 301 410 300 C549 300 557 556 822 448 L822 614 H80 Z" fill="#bd7757"/>
+<path d="M351 213 A191 191 0 0 1 542 404 C477 416 447 360 410 300 C390 270 370 240 351 213 Z" fill="#4e634e"/>
+<path d="M80 526 C241 488 266 301 410 300 C549 300 557 556 822 448" fill="none" stroke="#f1e7d4" stroke-width="2"/>
+<circle cx="687" cy="280" r="33" fill="#4e634e"/>
+</g>
+<rect x="899" y="230" width="98" height="71" fill="#e7e7db"/>
+<rect x="899" y="350" width="98" height="71" fill="#8e9e85"/>
+<rect x="899" y="470" width="98" height="71" fill="#bd7757"/>
+<text x="1018" y="272" font-size="16" font-weight="400" fill="#61685b" >base</text>
+<text x="1018" y="392" font-size="16" font-weight="400" fill="#61685b" >surface</text>
+<text x="1018" y="512" font-size="16" font-weight="400" fill="#61685b" >accent</text>
+<text x="80" y="645" font-size="14" font-weight="400" fill="#787d6f" >art-directed color roles</text>
+    <path d="M64 680 H1136" fill="none" stroke="#7e8478" stroke-opacity="0.24"/>
+    <text x="64" y="713" font-size="13" font-weight="400" fill="#7e8478" letter-spacing="1.1">PALETTE ROLES  /  COMPOSITIONAL CONTINUITY</text>
+    <text x="1136" y="713" font-size="12" font-weight="400" fill="#7e8478" text-anchor="end" letter-spacing="1.4">STATIC STUDY</text>
+  </g>
+</svg>

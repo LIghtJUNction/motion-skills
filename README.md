@@ -12,15 +12,17 @@ https://github.com/user-attachments/assets/adb30190-b0c1-4f99-9421-ee3ded08f22a
 
 [First demonstration film (36 seconds)](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4) remains available.
 
-## Three product previews
+## Style previews
 
-Independent creative regression studies for SSMCP, ztty and LMM API. The same palette and typeface reveal distinct permission boundaries, terminal interactions, and model routing with usage records.
+Six original vector studies show different approaches to form, depth, rhythm and focus. Open a preview at full size to inspect the editable SVG. These are static compositions; adapt their relationships to the subject and timing of a new film.
 
-[![SSMCP, ztty and LMM API contact sheet](docs/creativity/contact-sheet.svg)](docs/creativity/contact-sheet.svg)
+| [Point cloud](skills/cinematic-point-cloud/SKILL.md) | [Spatial layers](skills/spatial-interface-motion/SKILL.md) | [Type rhythm](skills/soft-type-reveals/SKILL.md) |
+| --- | --- | --- |
+| [![Point-cloud form study](docs/styles/point-cloud.svg)](docs/styles/point-cloud.svg) | [![Spatial-layer study](docs/styles/spatial-layers.svg)](docs/styles/spatial-layers.svg) | [![Typographic rhythm study](docs/styles/type-rhythm.svg)](docs/styles/type-rhythm.svg) |
 
-[Full contact sheet](docs/creativity/contact-sheet.svg) · [Download synchronized playback report](https://github.com/LIghtJUNction/motion-skills/actions/runs/47965051269/artifacts/16125208609) (extract and open `report.html`) · [Detection and scoring results](#creative-diversity-regression)
-
-These are renderable regression studies, not product recordings or three standalone MP4s. If the mobile app shows the promotional film attachment as a link instead of a player, [open the video in your browser](https://github.com/user-attachments/assets/adb30190-b0c1-4f99-9421-ee3ded08f22a).
+| [Flow field](skills/field-flow-overlay/SKILL.md) | [Map focus](skills/semantic-atlas-camera/SKILL.md) | [Palette composition](skills/palette-led-montage/SKILL.md) |
+| --- | --- | --- |
+| [![Flow-field study](docs/styles/flow-field.svg)](docs/styles/flow-field.svg) | [![Map-focus study](docs/styles/orbital-map.svg)](docs/styles/orbital-map.svg) | [![Palette-composition study](docs/styles/palette-composition.svg)](docs/styles/palette-composition.svg) |
 
 ## Skills
 
@@ -43,14 +45,6 @@ These are renderable regression studies, not product recordings or three standal
 | [GitHub Video Embed](skills/github-video-embed/SKILL.md) | Authorized native README video playback and verified delivery |
 
 The collection contains **15 packages: one director, thirteen visual techniques, and one delivery workflow**. Each visual technique has original neutral vector studies. Deterministic operations include independent JavaScript helpers where useful; editorial and tracking methods retain explicit operating and review rules. Layered Mask Reveal adds reusable coverage and coordinate calculations. Use any package independently.
-
-| Interaction | Comparison | Process |
-| --- | --- | --- |
-| ![Neutral interaction study](skills/cursor-led-ui-demo/assets/templates/reference.svg) | ![Neutral shared-clock study](skills/synchronized-comparison/assets/templates/reference.svg) | ![Neutral process study](skills/causal-scan-trace/assets/templates/reference.svg) |
-
-| Field | Map | Feedback |
-| --- | --- | --- |
-| ![Neutral field study](skills/field-flow-overlay/assets/templates/reference.svg) | ![Neutral map study](skills/semantic-atlas-camera/assets/templates/reference.svg) | ![Neutral feedback study](skills/reactive-icon-field/assets/templates/reference.svg) |
 
 ## Install and manually invoke
 
@@ -139,42 +133,16 @@ The scene can use selected child modules or another renderer entirely. A custom 
 
 ## Creative diversity regression
 
-SSMCP, ztty and LMM API have independent, renderable regression studies. All three use the **same monochrome palette and font**. The detector compares their story annotations, rendered composition, shape structure, camera transforms and relative rhythm, alongside the existing `check:motion` geometry and determinism checks.
-
-[View the three product contact sheet](#three-product-previews)
-
-| Product | Mechanism that determines the scenes |
-| --- | --- |
-| SSMCP | Private resource boundary → explicit authorization → permitted route → inspectable result |
-| ztty | Input → character cell → output rows → scrolling and reading → next input |
-| LMM API | Request → route choice → unavailable branch → selected route → result and usage trail |
-
-These are illustrative detector fixtures, not recordings, performance measurements or storyboards to reuse in commissions. The [three briefs](tests/creativity/briefs) specify product facts and communication goals without prescribing those scenes.
+The regression suite uses three original geometric motion studies: shape assembly, contour flow and layered focus. It checks visible structure, composition, camera movement and relative rhythm. Color, typeface, wording and uniform speed changes do not count as structural differences.
 
 ```bash
 npm run test:creativity
 npm run check:creativity
-
-# Evaluate a fresh set and apply its completed visual review.
-node tools/check-creativity.mjs --candidates /absolute/candidates --output dist/creativity
-node tools/check-creativity.mjs --candidates /absolute/candidates --review /absolute/review.json
 ```
 
-Open `dist/creativity/report.html` for synchronized playback, timeline scrubbing and a neutral-geometry view. `report.json` records all three pair comparisons; vector contact sheets support composition review. The [dedicated CI job](.github/workflows/creativity.yml) retains this evidence as an artifact.
+Open `dist/creativity/report.html` for synchronized playback and a neutral-geometry view. `report.json` records each pair's actual measurements; the [creativity workflow](.github/workflows/creativity.yml) retains generated evidence as an artifact. These fixtures test the comparison code. Reviewing a newly directed film requires its own brief, complete playback and recorded visual judgment.
 
-**Baseline structural distances** (0 = same; larger = more different):
-
-| Pair | Narrative¹ | Composition | Visual language | Camera | Rhythm | Structure |
-| --- | ---: | ---: | ---: | ---: | ---: | --- |
-| SSMCP / ztty | 0.600 | 0.445 | 0.386 | 0.013 | 0.574 | Pass |
-| SSMCP / LMM API | 0.667 | 0.458 | 0.347 | 0.020 | 0.505 | Pass |
-| ztty / LMM API | 0.500 | 0.518 | 0.367 | 0.014 | 0.482 | Pass |
-
-¹ Narrative distance compares declared editorial beats and supplies no automatic passing vote. Every pair must differ materially in **three of the four measured dimensions**, including composition or shape structure. The studies deliberately share a mostly fixed camera. Shot reuse covering at least 65% of both timelines fails even after reordering. Palette, font, copy, product names, uniform speed changes, slight jitter and a new opening do not rescue a reused film; regression controls exercise those cases and combined decorative-noise/relabeling attempts.
-
-The [visual rubric and measurement policy](docs/creative-diversity.md) define a separate 0–4 score for each dimension. Each pair needs at least 15/20, narrative at least 3, and two other dimensions at least 3, with timestamps and reasons. Accuracy, readability and product fit are independent gates. The [review form](tests/creativity/review-template.json) starts unscored; missing review stays **pending**. A completed review is bound to the evaluated sources, renderer, policy and skills so a later edit invalidates it.
-
-The fixed suite tests the detector. For a change to the director's creative behavior, generate new candidates from the three briefs, run the same comparison and complete a fresh visual review. Structural distances are engineering indicators; the full review evaluates whether the differences communicate the products.
+The [measurement policy and visual rubric](docs/creative-diversity.md) explain the checks, the separate human review and its limits. The [review form](tests/creativity/review-template.json) starts unscored, and any completed review is bound to the evaluated source. The existing `check:motion` geometry and determinism checks remain part of validation.
 
 ## Render the first demonstration
 

@@ -11,7 +11,7 @@ const defaultCandidates = join(root, 'tests/creativity/candidates');
 const hash = text => createHash('sha256').update(text).digest('hex');
 const escape = value => String(value).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const json = value => JSON.stringify(value).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
-const help = `Creative diversity regression — SSMCP, ztty and LMM API
+const help = `Creative diversity regression — abstract motion studies
 
 Usage:
   npm run check:creativity
@@ -83,19 +83,19 @@ export function contactSheet(candidates, { canonical = false } = {}) {
   const rows = candidates.map((candidate, row) => {
     const y = header + row * rowHeight;
     const frames = [0, 1 / 3, 2 / 3, 1].map((progress, col) => {
-      const shot = candidate.shots[Math.round(progress * (candidate.shots.length - 1))];
-      const seconds = shot.start + (shot.end - shot.start) * 0.65;
+      // Sample presentation time, including single-shot studies whose motion spans the whole film.
+      const seconds = candidate.duration * (0.1 + progress * 0.8);
       const frame = svgFrame(candidate, seconds, cardWidth, cardHeight, { canonical }).replace('<svg ', `<svg x="${20 + col * 296}" y="${y + 28}" `);
       return `${frame}<text x="${20 + col * 296}" y="${y + 208}" fill="#a6a6a6" font-size="12">${seconds.toFixed(2)} s</text>`;
     }).join('');
     return `<text x="20" y="${y + 10}" fill="#f3f3f3" font-size="18">${escape(candidate.title)} · illustrative study</text>${frames}`;
   }).join('');
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${header + 3 * rowHeight}" viewBox="0 0 ${width} ${header + 3 * rowHeight}" role="img" aria-labelledby="title desc"><title id="title">Three product studies for creative diversity regression</title><desc id="desc">SSMCP: resource boundaries and authorization. ztty: terminal input and character cells. LMM API: request routing and usage. Same palette and font. ${canonical ? 'Neutral view removes text and color.' : 'Illustrations, not product recordings or measurements.'}</desc><rect width="100%" height="100%" fill="#090a0b"/><g font-family="DejaVu Sans, sans-serif"><text x="20" y="35" fill="#fafafa" font-size="24">One palette. Three product mechanisms.</text><text x="20" y="62" fill="#aaa" font-size="14">${canonical ? 'Neutral geometry · no text or color contributes to the structural comparison' : 'Detector fixtures · fixed examples for regression, never production templates'}</text>${rows}</g></svg>\n`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${header + 3 * rowHeight}" viewBox="0 0 ${width} ${header + 3 * rowHeight}" role="img" aria-labelledby="title desc"><title id="title">Three abstract motion studies for structural regression</title><desc id="desc">Particle assembly, continuous contours and layered depth. Same palette and font. ${canonical ? 'Neutral view removes text and color.' : 'Authored geometric studies without application examples or measurements.'}</desc><rect width="100%" height="100%" fill="#090a0b"/><g font-family="DejaVu Sans, sans-serif"><text x="20" y="35" fill="#fafafa" font-size="24">One palette. Three motion structures.</text><text x="20" y="62" fill="#aaa" font-size="14">${canonical ? 'Neutral geometry · no text or color contributes to the structural comparison' : 'Detector fixtures · fixed examples for regression, never production templates'}</text>${rows}</g></svg>\n`;
 }
 
 export function htmlReport(report, candidates, rendererSource) {
   const rows = report.automatic.pairs.map(pair => `<tr><th>${pair.products.map(escape).join(' / ')}</th>${AXES.map(axis => `<td class="${pair.differentAxes.includes(axis) ? 'clear' : ''}">${pair.distances[axis].toFixed(3)}</td>`).join('')}<td>${Math.round(pair.reuse.sharedCoverage * 100)}%</td><td>${pair.pass ? 'Pass' : 'Fail'}</td></tr>`).join('');
-  const panels = candidates.map((candidate, i) => `<article><h2>${escape(candidate.title)}</h2><canvas id="canvas-${i}" width="960" height="540" aria-label="${escape(candidate.title)} illustration"></canvas><p id="shot-${i}"></p><p class="muted">Illustrative mechanism; no measured performance or live telemetry.</p></article>`).join('');
+  const panels = candidates.map((candidate, i) => `<article><h2>${escape(candidate.title)}</h2><canvas id="canvas-${i}" width="960" height="540" aria-label="${escape(candidate.title)} illustration"></canvas><p id="shot-${i}"></p><p class="muted">Abstract motion study; no application, measured performance or live telemetry.</p></article>`).join('');
   const failures = [...report.automatic.pairs.flatMap(pair => pair.failures.map(error => `${pair.products.join(' / ')}: ${error}`)), ...report.human.errors];
   // The renderer is local, dependency-free source; data is serialized separately and HTML-escaped.
   const browserRenderer = rendererSource.replace(/^export\s+/gm, '').replace(/<\/script/gi, '<\\/script');
@@ -106,7 +106,7 @@ export function htmlReport(report, candidates, rendererSource) {
 <div class="table"><table><caption>Pairwise distance, 0 = same, 1 = most different. Bold cells clear their threshold.</caption><thead><tr><th>Pair</th>${AXES.map(axis => `<th>${escape(axis)}<br><span class="muted">≥ ${POLICY.thresholds[axis].toFixed(2)}</span></th>`).join('')}<th>Shot reuse</th><th>Structure</th></tr></thead><tbody>${rows}</tbody></table></div>
 <p>Every pair needs at least ${POLICY.minimumMeasuredAxes} of the four measured axes above threshold, including rendered composition or shape structure. Narrative annotations are reported for review and never supply a passing vote. Shared shot coverage ≥ ${POLICY.maximumReusedDuration * 100}% fails even when shots are reordered. Text, color, font and prose labels do not add visual difference.</p>
 ${failures.length ? `<h2>Findings</h2><ul>${failures.map(item => `<li>${escape(item)}</li>`).join('')}</ul>` : ''}
-<h2>Visual review</h2><p>Score narrative, composition, visual language, camera and rhythm from 0–4 for all three pairs. Each pair needs ≥15/20, narrative ≥3 and two other axes ≥3. Attach timestamps from both films and a reason to every score. Independently approve each product's accuracy, readability and mechanism-specific design. A shared static camera may score zero; stronger differences must carry the pair.</p><p class="muted">Full anchors and the editable review form are in docs/creative-diversity.md and tests/creativity/review-template.json. No review is pre-approved.</p>
+<h2>Visual review</h2><p>Score narrative, composition, visual language, camera and rhythm from 0–4 for all three pairs. Each pair needs ≥15/20, narrative ≥3 and two other axes ≥3. Attach timestamps from both films and a reason to every score. Independently approve each study's fidelity to its brief, readability and specific geometric construction. The legacy productSpecific field records that brief-specific check. A shared static camera may score zero; stronger differences must carry the pair.</p><p class="muted">Full anchors and the editable review form are in docs/creative-diversity.md and tests/creativity/review-template.json. No review is pre-approved.</p>
 <details><summary>Evidence identity and machine report</summary><p>candidateDigest <code>${report.candidateDigest}</code></p><p>rendererDigest <code>${report.rendererDigest}</code></p><pre style="white-space:pre-wrap">${escape(JSON.stringify(report, null, 2))}</pre></details></main>
 <script>${browserRenderer}
 const candidates = ${json(candidates)};

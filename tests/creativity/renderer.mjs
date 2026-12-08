@@ -1,6 +1,7 @@
 // Small declarative renderer for regression studies, not a production storyboard.
 // Normalized geometry is shared by the normal, canonical and SVG render paths.
-export const PRODUCTS = ['ssmcp', 'ztty', 'lmm-api'];
+// Retain the public field/export name for schema compatibility; the values identify abstract studies.
+export const PRODUCTS = ['shape-assembly', 'contour-flow', 'layered-focus'];
 export const BEATS = ['question', 'obstacle', 'action', 'mechanism', 'proof', 'resolution', 'invitation'];
 const SHAPES = ['rect', 'ellipse', 'line', 'polyline', 'text'];
 const fail = message => { throw new Error(`Invalid creativity candidate: ${message}`); };
@@ -162,6 +163,7 @@ const escapeXML = value => String(value).replace(/[&<>"']/g, c => ({ '&': '&amp;
 const n = value => Number(value.toFixed(6));
 export function svgFrame(candidate, seconds, width, height, { canonical = false } = {}) {
   const sample = sampleScene(candidate, seconds), camera = sample.camera;
+  const clipId = `frame-${candidate.product}-${String(n(seconds)).replace(/\W/g, '-')}-${width}-${height}-${canonical ? 'neutral' : 'normal'}`;
   const elements = sample.elements.filter(element => !canonical || element.shape !== 'text').map(element => {
     const ink = escapeXML(canonical ? '#ffffff' : candidate.palette[element.ink ?? 'foreground']);
     const fill = element.fill || element.shape === 'text' ? ink : 'none';
@@ -175,5 +177,5 @@ export function svgFrame(candidate, seconds, width, height, { canonical = false 
     if (element.shape === 'text') shape = `<text transform="scale(${n(1 / width)} ${n(1 / height)})" font-family="${escapeXML(candidate.fontFamily)}" font-size="${n((element.fontSize ?? 0.04) * height)}" ${common}>${escapeXML(element.text)}</text>`;
     return `<g transform="translate(${n(element.x)} ${n(element.y)}) scale(${n(element.scale)})" opacity="${n(element.opacity)}">${shape}</g>`;
   }).join('');
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><rect width="${width}" height="${height}" fill="${escapeXML(canonical ? '#000000' : candidate.palette.background)}"/><g transform="scale(${width} ${height}) translate(.5 .5) rotate(${n(-camera.rotation * 180 / Math.PI)}) scale(${n(camera.zoom)}) translate(${n(-camera.x)} ${n(-camera.y)})">${elements}</g></svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" overflow="hidden"><defs><clipPath id="${clipId}" clipPathUnits="userSpaceOnUse"><rect width="${width}" height="${height}"/></clipPath></defs><g clip-path="url(#${clipId})"><rect width="${width}" height="${height}" fill="${escapeXML(canonical ? '#000000' : candidate.palette.background)}"/><g transform="scale(${width} ${height}) translate(.5 .5) rotate(${n(-camera.rotation * 180 / Math.PI)}) scale(${n(camera.zoom)}) translate(${n(-camera.x)} ${n(-camera.y)})">${elements}</g></g></svg>`;
 }

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Map / focus — neutral static style study</title>
+  <desc id="desc">A fixed anonymous network retains its object positions. A rectangular focus window connects to an enlarged crop of exactly the same map, demonstrating orientation and continuity across scale. This is an original static composition study, not a product demonstration or an animated playback.</desc>
+  <rect width="1200" height="750" fill="#f7f8f6"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="64" y="60" font-size="13" font-weight="500" fill="#6d7976" letter-spacing="2.8">MOTION / STUDIES</text>
+    <text x="64" y="112" font-size="38" font-weight="500" fill="#182a2b" letter-spacing="-1.4">Map / focus</text>
+    <text x="1136" y="63" font-size="14" font-weight="400" fill="#6d7976" text-anchor="end">05</text>
+    <path d="M91 381 C140 193 396 176 517 294 S549 580 377 612 S133 625 91 381 Z" fill="none" stroke="#e1e6e1" stroke-width="1.5"/>
+<path d="M115 335 L208 268" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<path d="M208 268 L298 320" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<path d="M298 320 L372 235" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<path d="M372 235 L441 304" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<path d="M441 304 L515 382" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<path d="M515 382 L408 438" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<path d="M408 438 L319 501" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<path d="M319 501 L223 450" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<path d="M223 450 L115 335" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<path d="M223 450 L298 320" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<path d="M298 320 L441 304" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<path d="M408 438 L298 320" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<path d="M319 501 L133 529" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<path d="M408 438 L441 556" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<path d="M441 556 L531 489" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<path d="M531 489 L515 382" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<path d="M208 268 L284 212" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<path d="M284 212 L372 235" fill="none" stroke="#c0cbc3" stroke-width="1.5"/>
+<circle cx="115" cy="335" r="6" fill="#95a49b"/>
+<circle cx="208" cy="268" r="8" fill="#95a49b"/>
+<circle cx="298" cy="320" r="10" fill="#365c72"/>
+<circle cx="372" cy="235" r="7" fill="#95a49b"/>
+<circle cx="441" cy="304" r="9" fill="#365c72"/>
+<circle cx="515" cy="382" r="7" fill="#95a49b"/>
+<circle cx="408" cy="438" r="10" fill="#365c72"/>
+<circle cx="319" cy="501" r="7" fill="#95a49b"/>
+<circle cx="223" cy="450" r="8" fill="#95a49b"/>
+<circle cx="133" cy="529" r="5" fill="#95a49b"/>
+<circle cx="441" cy="556" r="6" fill="#95a49b"/>
+<circle cx="531" cy="489" r="5" fill="#95a49b"/>
+<circle cx="284" cy="212" r="5" fill="#95a49b"/>
+<rect x="265" y="275" width="204" height="192" rx="4" fill="none" stroke="#365c72" stroke-width="1.5"/>
+<path d="M469 275 L718 214 M469 467 L718 598" stroke="#a9bcc6" stroke-width="1" stroke-dasharray="3 6"/>
+<rect x="718" y="214" width="408" height="384" rx="4" fill="#eef3f5" stroke="#c3d0d6"/>
+<defs><clipPath id="map-detail"><rect x="719" y="215" width="406" height="382" rx="4"/></clipPath></defs>
+<g clip-path="url(#map-detail)">
+<path d="M418 334 L604 200" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<path d="M604 200 L784 304" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<path d="M784 304 L932 134" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<path d="M932 134 L1070 272" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<path d="M1070 272 L1218 428" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<path d="M1218 428 L1004 540" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<path d="M1004 540 L826 666" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<path d="M826 666 L634 564" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<path d="M634 564 L418 334" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<path d="M634 564 L784 304" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<path d="M784 304 L1070 272" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<path d="M1004 540 L784 304" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<path d="M826 666 L454 722" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<path d="M1004 540 L1070 776" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<path d="M1070 776 L1250 642" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<path d="M1250 642 L1218 428" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<path d="M604 200 L756 88" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<path d="M756 88 L932 134" fill="none" stroke="#b6c6cd" stroke-width="2"/>
+<circle cx="418" cy="334" r="12" fill="#95a49b"/>
+<circle cx="604" cy="200" r="16" fill="#95a49b"/>
+<circle cx="784" cy="304" r="20" fill="#365c72"/>
+<circle cx="932" cy="134" r="14" fill="#95a49b"/>
+<circle cx="1070" cy="272" r="18" fill="#365c72"/>
+<circle cx="1218" cy="428" r="14" fill="#95a49b"/>
+<circle cx="1004" cy="540" r="20" fill="#365c72"/>
+<circle cx="826" cy="666" r="14" fill="#95a49b"/>
+<circle cx="634" cy="564" r="16" fill="#95a49b"/>
+<circle cx="454" cy="722" r="10" fill="#95a49b"/>
+<circle cx="1070" cy="776" r="12" fill="#95a49b"/>
+<circle cx="1250" cy="642" r="10" fill="#95a49b"/>
+<circle cx="756" cy="88" r="10" fill="#95a49b"/>
+</g>
+<text x="98" y="636" font-size="15" font-weight="400" fill="#6d7976" >context</text>
+<text x="1130" y="636" font-size="15" font-weight="400" fill="#6d7976" text-anchor="end">same positions, closer view</text>
+    <path d="M64 680 H1136" fill="none" stroke="#6d7976" stroke-opacity="0.24"/>
+    <text x="64" y="713" font-size="13" font-weight="400" fill="#6d7976" letter-spacing="1.1">WORLD SPACE  /  CONTEXT-PRESERVING FOCUS</text>
+    <text x="1136" y="713" font-size="12" font-weight="400" fill="#6d7976" text-anchor="end" letter-spacing="1.4">STATIC STUDY</text>
+  </g>
+</svg>

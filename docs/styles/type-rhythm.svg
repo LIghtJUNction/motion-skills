@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Type / rhythm — neutral static style study</title>
+  <desc id="desc">A geometric word passes through one shared reveal boundary. Pale upper strokes make the mask visible and separated duration bars indicate a protected reading hold. The image is a static timing composition. This is an original static composition study, not a product demonstration or an animated playback.</desc>
+  <rect width="1200" height="750" fill="#faf9f2"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="64" y="60" font-size="13" font-weight="500" fill="#6d7976" letter-spacing="2.8">MOTION / STUDIES</text>
+    <text x="64" y="112" font-size="38" font-weight="500" fill="#182a2b" letter-spacing="-1.4">Type / rhythm</text>
+    <text x="1136" y="63" font-size="14" font-weight="400" fill="#6d7976" text-anchor="end">03</text>
+    <defs><clipPath id="type-window"><rect x="64" y="274" width="1072" height="320"/></clipPath></defs>
+<path d="M145 475 V245 L225 351 L305 245 V475" fill="none" stroke="#e1e2d9" stroke-width="25" stroke-linejoin="round"/>
+<path d="M385 360 C385 200 555 200 555 360 C555 520 385 520 385 360 Z" fill="none" stroke="#e1e2d9" stroke-width="25" stroke-linejoin="round"/>
+<path d="M625 245 L710 475 L795 245" fill="none" stroke="#e1e2d9" stroke-width="25" stroke-linejoin="round"/>
+<path d="M1030 245 H875 V475 H1030 M875 360 H1000" fill="none" stroke="#e1e2d9" stroke-width="25" stroke-linejoin="round"/>
+<g clip-path="url(#type-window)">
+<path d="M145 475 V245 L225 351 L305 245 V475" fill="none" stroke="#212823" stroke-width="25" stroke-linejoin="round"/>
+<path d="M385 360 C385 200 555 200 555 360 C555 520 385 520 385 360 Z" fill="none" stroke="#212823" stroke-width="25" stroke-linejoin="round"/>
+<path d="M625 245 L710 475 L795 245" fill="none" stroke="#212823" stroke-width="25" stroke-linejoin="round"/>
+<path d="M1030 245 H875 V475 H1030 M875 360 H1000" fill="none" stroke="#212823" stroke-width="25" stroke-linejoin="round"/>
+</g>
+<path d="M104 274 H1070" stroke="#92a36d" stroke-width="1.5"/>
+<path d="M104 507 H1070" stroke="#aeb4a3" stroke-width="1" stroke-dasharray="3 8"/>
+<path d="M145 555 H305 M385 555 H555 M625 555 H795 M875 555 H1030" stroke="#89967b" stroke-width="5"/>
+<circle cx="145" cy="555" r="5" fill="#89967b"/><circle cx="385" cy="555" r="5" fill="#89967b"/><circle cx="625" cy="555" r="5" fill="#89967b"/><circle cx="875" cy="555" r="5" fill="#89967b"/>
+<text x="104" y="621" font-size="15" font-weight="400" fill="#657057" >reveal boundary</text>
+<text x="1070" y="621" font-size="15" font-weight="400" fill="#657057" text-anchor="end">then hold for reading</text>
+    <path d="M64 680 H1136" fill="none" stroke="#6d7976" stroke-opacity="0.24"/>
+    <text x="64" y="713" font-size="13" font-weight="400" fill="#6d7976" letter-spacing="1.1">MASKED ARRIVAL  /  LEGIBLE HOLD</text>
+    <text x="1136" y="713" font-size="12" font-weight="400" fill="#6d7976" text-anchor="end" letter-spacing="1.4">STATIC STUDY</text>
+  </g>
+</svg>

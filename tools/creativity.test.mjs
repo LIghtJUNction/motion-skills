@@ -15,14 +15,14 @@ const fixtureDir = join(root, 'tests/creativity/candidates');
 const candidates = await Promise.all(PRODUCTS.map(async product => JSON.parse(await readFile(join(fixtureDir, `${product}.json`), 'utf8'))));
 const canvas = loadCanvas();
 const original = extractFeatures(candidates[0], canvas);
-const copy = () => { const candidate = structuredClone(candidates[0]); candidate.product = 'ztty'; candidate.title = 'Different product'; return candidate; };
+const copy = () => { const candidate = structuredClone(candidates[0]); candidate.product = PRODUCTS[1]; candidate.title = 'Different study'; return candidate; };
 const compare = candidate => compareFeatures(original, extractFeatures(candidate, canvas));
 const allElements = candidate => candidate.shots.flatMap(shot => shot.elements);
 const zeroVisualDistance = pair => {
   for (const axis of AXES.filter(axis => axis !== 'narrative')) assert.equal(pair.distances[axis], 0, axis);
 };
 
-test('three product mechanisms pass every pair despite an identical palette and font', () => {
+test('three abstract motion studies pass every pair despite an identical palette and font', () => {
   assert.equal(new Set(candidates.map(c => JSON.stringify(c.palette))).size, 1);
   assert.equal(new Set(candidates.map(c => c.fontFamily)).size, 1);
   const report = analyzeCandidates(candidates, canvas);
@@ -31,7 +31,7 @@ test('three product mechanisms pass every pair despite an identical palette and 
   for (const pair of report.automatic.pairs) assert(pair.measuredDifferentAxes.length >= 3);
 });
 
-test('product-name and logo-copy substitution is rejected', () => {
+test('study-title substitution is rejected', () => {
   const pair = compare(copy());
   assert.equal(pair.pass, false);
   assert(Math.abs(pair.reuse.sharedCoverage - 1) < 1e-12);
@@ -140,7 +140,7 @@ test('decorative noise plus narrative relabeling cannot manufacture a third pass
 test('one distinct film cannot hide the other two being copies', () => {
   const report = analyzeCandidates([candidates[0], copy(), candidates[2]], canvas);
   assert.equal(report.automatic.pass, false);
-  assert.equal(report.automatic.pairs.find(pair => pair.products.includes('ssmcp') && pair.products.includes('ztty')).pass, false);
+  assert.equal(report.automatic.pairs.find(pair => pair.products.includes(PRODUCTS[0]) && pair.products.includes(PRODUCTS[1])).pass, false);
 });
 
 test('numeric camera movement is measured from the transform that draws the pixels', () => {
@@ -203,6 +203,19 @@ test('normal and neutral render paths share deterministic shot states, including
   }
 });
 
+test('nested SVG frames crop transformed geometry to the same viewport as Canvas', async () => {
+  const frame = svgFrame(candidates[1], 7, 280, 158).replace('<svg ', '<svg x="60" y="50" ');
+  const document = `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="280"><rect width="400" height="280" fill="#000"/>${frame}</svg>`;
+  const image = await canvas.loadImage(Buffer.from(document));
+  const surface = canvas.createCanvas(400, 280), ctx = surface.getContext('2d');
+  ctx.drawImage(image, 0, 0);
+  const pixels = ctx.getImageData(0, 0, 400, 280).data;
+  for (let y = 0; y < 280; y++) for (let x = 0; x < 400; x++) {
+    if (x >= 60 && x < 340 && y >= 50 && y < 208) continue;
+    assert.equal(pixels[(y * 400 + x) * 4], 0, `Geometry leaked outside the frame at ${x},${y}`);
+  }
+});
+
 test('report keeps a missing visual review pending and escapes candidate text in HTML', async () => {
   const { report, candidates: sorted, rendererSource } = await evaluate({ candidates: fixtureDir });
   assert.equal(report.human.status, 'pending'); assert.equal(report.accepted, false);
@@ -228,7 +241,7 @@ test('report keeps a missing visual review pending and escapes candidate text in
   assert(contactSheet(sorted, { canonical: true }).includes('Neutral geometry'));
 });
 
-test('visual review requires current digests, all pairs, product gates and timestamped reasons', async () => {
+test('visual review requires current digests, all pairs, study gates and timestamped reasons', async () => {
   const { report } = await evaluate({ candidates: fixtureDir });
   const review = JSON.parse(await readFile(join(root, 'tests/creativity/review-template.json'), 'utf8'));
   assert.equal(validateReview(review, report, candidates).pass, false);
@@ -239,7 +252,7 @@ test('visual review requires current digests, all pairs, product gates and times
     pair.evidence[axis] = { left: [1], right: [2], reason: 'Synthetic schema-validation evidence.' };
   }
   assert.equal(validateReview(review, report, candidates).pass, true);
-  for (const mutate of [r => { r.candidateDigest = 'stale'; }, r => { r.rendererDigest = 'stale'; }, r => { r.products.ztty.readable = false; },
+  for (const mutate of [r => { r.candidateDigest = 'stale'; }, r => { r.rendererDigest = 'stale'; }, r => { r.products[PRODUCTS[1]].readable = false; },
     r => { r.pairs[0].scores.narrative = 2; }, r => { r.pairs[0].evidence.rhythm.left = [Infinity]; },
     r => { r.pairs[0].evidence.rhythm.right = [18]; }, r => { r.pairs[0].evidence.camera.reason = ''; },
     r => { r.pairs[1] = r.pairs[0]; }, r => { r.pairs.pop(); }]) {
@@ -257,7 +270,7 @@ test('CLI emits actionable nonzero status for invalid input and duplicate struct
     assert.equal(output.status, 1, output.stderr);
     const report = JSON.parse(await readFile(join(dir, 'report/report.json'), 'utf8'));
     assert.equal(report.automatic.pass, false); assert.equal(report.human.status, 'pending');
-    await writeFile(join(dir, 'ssmcp.json'), '{ invalid json');
+    await writeFile(join(dir, `${PRODUCTS[0]}.json`), '{ invalid json');
     assert.equal(command(['--candidates', dir, '--output', join(dir, 'report')]).status, 2);
   } finally { await rm(dir, { recursive: true, force: true }); }
 });
@@ -267,8 +280,8 @@ test('editing candidate source invalidates the review identity even for unchange
   try {
     for (const product of PRODUCTS) await writeFile(join(dir, `${product}.json`), await readFile(join(fixtureDir, `${product}.json`)));
     const before = await evaluate({ candidates: dir });
-    const changed = structuredClone(candidates[0]); changed.title = 'Revised product title';
-    await writeFile(join(dir, 'ssmcp.json'), JSON.stringify(changed));
+    const changed = structuredClone(candidates[0]); changed.title = 'Revised study title';
+    await writeFile(join(dir, `${PRODUCTS[0]}.json`), JSON.stringify(changed));
     const after = await evaluate({ candidates: dir });
     assert.notEqual(before.report.candidateDigest, after.report.candidateDigest);
     assert.equal(before.report.rendererDigest, after.report.rendererDigest);

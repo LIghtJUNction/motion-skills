@@ -198,9 +198,9 @@ export function compareFeatures(a, b) {
 }
 
 export function analyzeCandidates(candidates, canvasApi = loadCanvas()) {
-  if (!Array.isArray(candidates) || candidates.length !== PRODUCTS.length) throw new Error('Supply exactly one candidate for each of SSMCP, ztty and LMM API.');
+  if (!Array.isArray(candidates) || candidates.length !== PRODUCTS.length) throw new Error(`Supply exactly one candidate for each study: ${PRODUCTS.join(', ')}.`);
   const ids = candidates.map(candidate => candidate?.product);
-  if (new Set(ids).size !== PRODUCTS.length || PRODUCTS.some(product => !ids.includes(product))) throw new Error('Missing, duplicate or unknown product in candidate suite.');
+  if (new Set(ids).size !== PRODUCTS.length || PRODUCTS.some(product => !ids.includes(product))) throw new Error('Missing, duplicate or unknown study in candidate suite.');
   const features = PRODUCTS.map(product => extractFeatures(candidates.find(candidate => candidate.product === product), canvasApi));
   const pairs = [];
   for (let i = 0; i < features.length; i++) for (let j = i + 1; j < features.length; j++) pairs.push(compareFeatures(features[i], features[j]));
@@ -208,7 +208,7 @@ export function analyzeCandidates(candidates, canvasApi = loadCanvas()) {
     schemaVersion: 1, policy: POLICY,
     automatic: { pass: pairs.every(pair => pair.pass), pairs },
     products: features.map(feature => ({ product: feature.product, duration: feature.duration, beats: feature.beats, shots: feature.shots.length, activity: feature.activity })),
-    scope: 'Structural diversity of these rendered candidates. Narrative is a declared beat-sequence proxy; product meaning and creative quality require visual review.',
+    scope: 'Structural diversity of these rendered candidates. Narrative is a declared beat-sequence proxy; fidelity to the study brief and creative quality require visual review. The product/products field names are retained for schema compatibility.',
   };
 }
 
@@ -223,9 +223,9 @@ export function validateReview(review, report, candidates) {
   for (const product of PRODUCTS) {
     const item = review?.products?.[product];
     for (const key of ['accurate', 'readable', 'productSpecific']) require(item?.[key] === true, `${product}: ${key} must be explicitly approved.`);
-    require(typeof item?.notes === 'string' && item.notes.trim().length > 0, `${product}: add product-review evidence.`);
+    require(typeof item?.notes === 'string' && item.notes.trim().length > 0, `${product}: add evidence for fidelity to the study brief.`);
   }
-  require(Array.isArray(review?.pairs) && review.pairs.length === report.automatic.pairs.length, 'Review every product pair exactly once.');
+  require(Array.isArray(review?.pairs) && review.pairs.length === report.automatic.pairs.length, 'Review every study pair exactly once.');
   const seen = new Set();
   for (const pair of Array.isArray(review?.pairs) ? review.pairs : []) {
     if (!Array.isArray(pair.products) || pair.products.length !== 2 || pair.products[0] === pair.products[1] || pair.products.some(product => !PRODUCTS.includes(product))) {

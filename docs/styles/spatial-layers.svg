@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Space / alignment — neutral static style study</title>
+  <desc id="desc">Four separated planes share a fixed registration. A small raised intersection explains depth, occlusion and layer alignment without using product screens. This is an original static composition study, not a product demonstration or an animated playback.</desc>
+  <rect width="1200" height="750" fill="#f7f8f6"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="64" y="60" font-size="13" font-weight="500" fill="#6d7976" letter-spacing="2.8">MOTION / STUDIES</text>
+    <text x="64" y="112" font-size="38" font-weight="500" fill="#182a2b" letter-spacing="-1.4">Space / alignment</text>
+    <text x="1136" y="63" font-size="14" font-weight="400" fill="#6d7976" text-anchor="end">02</text>
+    <path d="M254 441 L652 254 L1000 414 L601 612 Z" fill="#e6ece7" stroke="#587263" stroke-width="1.5"/>
+<path d="M231 403 L629 216 L977 376 L578 574 Z" fill="#cfded4" stroke="#587263" stroke-width="1.5"/>
+<path d="M208 365 L606 178 L954 338 L555 536 Z" fill="#adc7b5" stroke="#587263" stroke-width="1.5"/>
+<path d="M185 327 L583 140 L931 300 L532 498 Z" fill="#f7faf6" stroke="#587263" stroke-width="1.5"/>
+<path d="M264.6 289.6 L611.8 458.4" stroke="#cad7ce" stroke-width="1"/>
+<path d="M344.2 252.2 L691.6 418.8" stroke="#cad7ce" stroke-width="1"/>
+<path d="M423.8 214.8 L771.4 379.2" stroke="#cad7ce" stroke-width="1"/>
+<path d="M503.4 177.4 L851.2 339.6" stroke="#cad7ce" stroke-width="1"/>
+<path d="M489 311 L603 260 L741 323 L628 380 Z" fill="#336348"/>
+<path d="M489 311 L628 380 L628 419 L489 350 Z" fill="#284b39"/><path d="M628 380 L741 323 L741 362 L628 419 Z" fill="#71947c"/>
+<path d="M254 441 l-69 -114" fill="none" stroke="#7b9383" stroke-width="1.25" stroke-dasharray="4 6"/>
+<path d="M1000 414 l-69 -114" fill="none" stroke="#7b9383" stroke-width="1.25" stroke-dasharray="4 6"/>
+<text x="82" y="569" font-size="15" font-weight="400" fill="#5a7463" >same anchor</text>
+<path d="M83 582 H184 L233 468" stroke="#8b9e92" stroke-width="1" fill="none"/>
+    <path d="M64 680 H1136" fill="none" stroke="#6d7976" stroke-opacity="0.24"/>
+    <text x="64" y="713" font-size="13" font-weight="400" fill="#6d7976" letter-spacing="1.1">DEPTH ORDER  /  SHARED REGISTRATION</text>
+    <text x="1136" y="713" font-size="12" font-weight="400" fill="#6d7976" text-anchor="end" letter-spacing="1.4">STATIC STUDY</text>
+  </g>
+</svg>

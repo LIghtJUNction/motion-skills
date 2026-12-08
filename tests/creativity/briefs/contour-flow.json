@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "product": "contour-flow",
+  "productName": "Contour flow",
+  "audience": "Motion designers checking the structural regression detector.",
+  "communicationGoal": "Build a continuous viewing path from neighboring curves without editorial cuts.",
+  "facts": [
+    "Fifteen authored open curves form an abstract continuous field.",
+    "Translation and camera rotation create travel without asserting a physical simulation."
+  ],
+  "sources": [],
+  "evidenceStatus": "authored-abstract-study",
+  "evidenceBoundary": "Original geometric test input. It depicts no application, commercial product, captured session or measured performance.",
+  "deliverable": {
+    "durationSeconds": 18,
+    "aspectRatio": "16:9",
+    "format": "deterministic renderable study"
+  },
+  "creativeConstraints": [
+    "Keep neighboring contours distinguishable.",
+    "Develop cadence through continuous travel rather than repeated scene cards.",
+    "Use the shared monochrome palette and typeface so surface styling cannot contribute difference.",
+    "Treat this fixture as a detector input; design future production scenes from their own briefs."
+  ],
+  "evaluation": "Compare narrative annotations, rendered composition, geometric vocabulary, camera and rhythm. Visual review checks legibility and fidelity to this study brief; structural distance is not a creativity score."
+}
