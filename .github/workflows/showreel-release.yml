@@ -1,4 +1,4 @@
-name: Publish the Motion Skills film
+name: Build the Motion Skills film
 
 on:
   workflow_dispatch:
@@ -11,17 +11,18 @@ on:
       - 'tools/showreel-score.mjs'
       - 'tools/plan-showreel.mjs'
       - 'tools/check-showreel.mjs'
+      - 'tools/check-curation.mjs'
       - 'tools/publish-showreel.py'
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: motion-skills-showreel-release
+  group: motion-skills-showreel-build
   cancel-in-progress: false
 
 jobs:
-  publish:
+  render:
     if: github.repository == 'LIghtJUNction/motion-skills' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 60
@@ -31,29 +32,27 @@ jobs:
         with:
           node-version: '22'
           cache: npm
-      - name: Install the renderer and fonts
+      - name: Install the renderer
         run: |
           npm ci --no-audit --no-fund
           sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-dejavu-core fonts-noto-cjk
-      - name: Check construction coverage and render the film
+          sudo apt-get install -y ffmpeg
+      - name: Check the shared plan and render
         run: |
+          node tools/plan-showreel.mjs
+          git diff --exit-code -- studio/showreel/plan.json
           node tools/check-showreel.mjs
           node tools/render-showreel.mjs
-      - name: Inspect and publish immutable Release assets
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: python3 tools/publish-showreel.py --publish
-      - name: Retain the publication receipt
+      - name: Retain the encoded film for review
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: showreel-publication
+          name: showreel-render
           path: |
+            dist/showreel/motion-skills-film.mp4
+            dist/showreel/motion-skills-film.gif
             dist/showreel/acceptance.json
             dist/showreel/review-*/inspection/report.json
             dist/showreel/manifest.json
-            dist/showreel/published-release.json
-            dist/showreel/publication-receipt.json
           if-no-files-found: warn
           retention-days: 14

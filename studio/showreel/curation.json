@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "artifact": {
+    "path": "dist/showreel/motion-skills-film.mp4",
+    "sha256": "b7b68a61f15e7dde363831337450f4c0c81554f9ebca6859399874b31d33bbeb"
+  },
+  "reviewer": "Root visual review and an independent visual reviewer who did not author the picture; the latter authored the synthesized score.",
+  "intent": "Show one strip gaining width, depth, an opening and relationships before becoming the wordmark baseline.",
+  "calibration": "The user explicitly rejected the first 86-second showreel and accepted Beyond the Period. Those are whole-film judgments; the observations here are the reviewers' explanations, not attributed reasons from the user.",
+  "comparison": "Compared the old preview's 48 construction samples and source with this film's render. Also compared closure, typography and split compositions before retaining the current versions. The retained geometry exposes actions, not only surface changes.",
+  "subtraction": "Removed the eight repeated-return shots from the 48-second candidate. The resulting 44-second sequence moves directly from a shared three-region curve into reunion; the ordered image comparison retains the narrative and removes duplicate settled poses.",
+  "reviews": {
+    "visual": {
+      "status": "complete",
+      "method": "encoded-frames",
+      "evidence": "Reviewed all 111 planned native-resolution encoded samples across five correctly timestamped sheets; inspected full-size crossing, seam, reunion and typography frames. No blocking visual defect remained."
+    },
+    "playback": {
+      "status": "pending",
+      "reason": "Complete real-time normal-speed viewing was not performed in this session."
+    },
+    "audio": {
+      "status": "pending",
+      "reason": "The full mix was not heard. Waveform, duration, clipping and encoded loudness measurements were checked separately."
+    }
+  },
+  "technical": {
+    "duration_seconds": 44,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 1320,
+    "sampled_frames": 111,
+    "master_inspector": "passed",
+    "preview": {
+      "duration_seconds": 16,
+      "width": 960,
+      "height": 540,
+      "fps": 15,
+      "frames": 240
+    }
+  },
+  "shots": [
+    {
+      "id": "trace",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "A leading edge draws a line, then gives it width.",
+      "samples": [
+        {
+          "at": 2,
+          "file": "dist/showreel/inspection/frame-000006.png",
+          "observation": "The thin blue line is complete, with the vermilion tip at its right end."
+        },
+        {
+          "at": 3.966666666666667,
+          "file": "dist/showreel/inspection/frame-000010.png",
+          "observation": "The same trace has become a wide blue strip; the vermilion end remains at the right."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "fold",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "Width enables four connected hinges to create depth.",
+      "samples": [
+        {
+          "at": 6,
+          "file": "dist/showreel/inspection/frame-000019.png",
+          "observation": "The five faces remain attached while hinge rotation creates an articulated silhouette."
+        },
+        {
+          "at": 7.966666666666667,
+          "file": "dist/showreel/inspection/frame-000026.png",
+          "observation": "The five faces remain attached while hinge rotation creates an articulated silhouette."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "ribbon",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The rigid surface yields to a travelling twist.",
+      "samples": [
+        {
+          "at": 10,
+          "file": "dist/showreel/inspection/frame-000032.png",
+          "observation": "The folded silhouette relaxes into a broad connected S surface; the red tip retains its material position."
+        },
+        {
+          "at": 11.966666666666667,
+          "file": "dist/showreel/inspection/frame-000033.png",
+          "observation": "The folded silhouette relaxes into a broad connected S surface; the red tip retains its material position."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "close",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The open strip bends until its ends create an aperture.",
+      "samples": [
+        {
+          "at": 14,
+          "file": "dist/showreel/inspection/frame-000036.png",
+          "observation": "The strip progressively bends into an opening with a readable counter; no pinched knot remains."
+        },
+        {
+          "at": 15.966666666666667,
+          "file": "dist/showreel/inspection/frame-000040.png",
+          "observation": "The strip progressively bends into an opening with a readable counter; no pinched knot remains."
+        }
+      ],
+      "issues": [
+        {
+          "observation": "Pointwise interpolation had compressed the opening into a knot.",
+          "status": "resolved",
+          "resolution": "Use an integrated turning tangent and preserve the surface boundaries during the handoff.",
+          "evidence": "Encoded closure samples retain an open, uncrossed counter."
+        }
+      ]
+    },
+    {
+      "id": "polarity",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The new aperture reveals the boundary between inside and outside.",
+      "samples": [
+        {
+          "at": 17.5,
+          "file": "dist/showreel/inspection/frame-000046.png",
+          "observation": "The same aperture is readable on both sides of the travelling black and ivory boundary."
+        },
+        {
+          "at": 18.966666666666665,
+          "file": "dist/showreel/inspection/frame-000047.png",
+          "observation": "The same aperture is readable on both sides of the travelling black and ivory boundary."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "slice",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The band separates into ordered parallel layers.",
+      "samples": [
+        {
+          "at": 20.5,
+          "file": "dist/showreel/inspection/frame-000053.png",
+          "observation": "Parallel layers separate while maintaining their common curved direction and clear spacing."
+        },
+        {
+          "at": 21.966666666666665,
+          "file": "dist/showreel/inspection/frame-000054.png",
+          "observation": "Parallel layers separate while maintaining their common curved direction and clear spacing."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "weave",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "Separated layers cross alternately to make a connected woven surface.",
+      "samples": [
+        {
+          "at": 23.5,
+          "file": "dist/showreel/inspection/frame-000058.png",
+          "observation": "Alternating crossing regions expose actual over/under order; the red outer strand remains distinct."
+        },
+        {
+          "at": 24.966666666666665,
+          "file": "dist/showreel/inspection/frame-000060.png",
+          "observation": "Alternating crossing regions expose actual over/under order; the red outer strand remains distinct."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "threads",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The crossings release into individually traceable lines.",
+      "samples": [
+        {
+          "at": 26.5,
+          "file": "dist/showreel/inspection/frame-000064.png",
+          "observation": "Separated light strokes develop a shared travelling curve against the dark field."
+        },
+        {
+          "at": 27.966666666666665,
+          "file": "dist/showreel/inspection/frame-000066.png",
+          "observation": "Separated light strokes develop a shared travelling curve against the dark field."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "triptych-1",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "One movement is translated across three adjacent constructions.",
+      "samples": [
+        {
+          "at": 28.4,
+          "file": "dist/showreel/inspection/frame-000069.png",
+          "observation": "The same curve crosses the material-region boundary without resetting its shape; region widths change with the edit."
+        }
+      ],
+      "issues": [
+        {
+          "observation": "Clipped background edges retained fractional alpha.",
+          "status": "resolved",
+          "resolution": "Paint a complete opaque background before the aligned material regions.",
+          "evidence": "Native encoded panel boundaries remain covered; all raster probes are opaque."
+        }
+      ]
+    },
+    {
+      "id": "triptych-2",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "One movement is translated across three adjacent constructions.",
+      "samples": [
+        {
+          "at": 29.1,
+          "file": "dist/showreel/inspection/frame-000073.png",
+          "observation": "The same curve crosses the material-region boundary without resetting its shape; region widths change with the edit."
+        }
+      ],
+      "issues": [
+        {
+          "observation": "Clipped background edges retained fractional alpha.",
+          "status": "resolved",
+          "resolution": "Paint a complete opaque background before the aligned material regions.",
+          "evidence": "Native encoded panel boundaries remain covered; all raster probes are opaque."
+        }
+      ]
+    },
+    {
+      "id": "triptych-3",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "One movement is translated across three adjacent constructions.",
+      "samples": [
+        {
+          "at": 29.666666666666668,
+          "file": "dist/showreel/inspection/frame-000077.png",
+          "observation": "The same curve crosses the material-region boundary without resetting its shape; region widths change with the edit."
+        }
+      ],
+      "issues": [
+        {
+          "observation": "Clipped background edges retained fractional alpha.",
+          "status": "resolved",
+          "resolution": "Paint a complete opaque background before the aligned material regions.",
+          "evidence": "Native encoded panel boundaries remain covered; all raster probes are opaque."
+        }
+      ]
+    },
+    {
+      "id": "triptych-4",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "One movement is translated across three adjacent constructions.",
+      "samples": [
+        {
+          "at": 30.1,
+          "file": "dist/showreel/inspection/frame-000081.png",
+          "observation": "The same curve crosses the material-region boundary without resetting its shape; region widths change with the edit."
+        }
+      ],
+      "issues": [
+        {
+          "observation": "Clipped background edges retained fractional alpha.",
+          "status": "resolved",
+          "resolution": "Paint a complete opaque background before the aligned material regions.",
+          "evidence": "Native encoded panel boundaries remain covered; all raster probes are opaque."
+        }
+      ]
+    },
+    {
+      "id": "triptych-5",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "One movement is translated across three adjacent constructions.",
+      "samples": [
+        {
+          "at": 30.466666666666665,
+          "file": "dist/showreel/inspection/frame-000085.png",
+          "observation": "The same curve crosses the material-region boundary without resetting its shape; region widths change with the edit."
+        }
+      ],
+      "issues": [
+        {
+          "observation": "Clipped background edges retained fractional alpha.",
+          "status": "resolved",
+          "resolution": "Paint a complete opaque background before the aligned material regions.",
+          "evidence": "Native encoded panel boundaries remain covered; all raster probes are opaque."
+        }
+      ]
+    },
+    {
+      "id": "triptych-6",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "One movement is translated across three adjacent constructions.",
+      "samples": [
+        {
+          "at": 30.833333333333332,
+          "file": "dist/showreel/inspection/frame-000089.png",
+          "observation": "The same curve crosses the material-region boundary without resetting its shape; region widths change with the edit."
+        }
+      ],
+      "issues": [
+        {
+          "observation": "Clipped background edges retained fractional alpha.",
+          "status": "resolved",
+          "resolution": "Paint a complete opaque background before the aligned material regions.",
+          "evidence": "Native encoded panel boundaries remain covered; all raster probes are opaque."
+        }
+      ]
+    },
+    {
+      "id": "triptych-7",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "One movement is translated across three adjacent constructions.",
+      "samples": [
+        {
+          "at": 31.5,
+          "file": "dist/showreel/inspection/frame-000093.png",
+          "observation": "The same curve crosses the material-region boundary without resetting its shape; region widths change with the edit."
+        }
+      ],
+      "issues": [
+        {
+          "observation": "Clipped background edges retained fractional alpha.",
+          "status": "resolved",
+          "resolution": "Paint a complete opaque background before the aligned material regions.",
+          "evidence": "Native encoded panel boundaries remain covered; all raster probes are opaque."
+        }
+      ]
+    },
+    {
+      "id": "reunion",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The separated strokes reunite around one traversable opening.",
+      "samples": [
+        {
+          "at": 34,
+          "file": "dist/showreel/inspection/frame-000097.png",
+          "observation": "Nested curves converge into one band while preserving the opening and avoiding contour crossings."
+        },
+        {
+          "at": 35.96666666666667,
+          "file": "dist/showreel/inspection/frame-000098.png",
+          "observation": "Nested curves converge into one band while preserving the opening and avoiding contour crossings."
+        }
+      ],
+      "issues": [
+        {
+          "observation": "Offsets based on an unrelated angular frame crossed the rotated centerline.",
+          "status": "resolved",
+          "resolution": "Compute offsets from the actual centerline tangent.",
+          "evidence": "Native samples at 32, 34, 35.9667 and 36 seconds show nested curves and a coherent final band."
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The opening unrolls into a writing baseline.",
+      "samples": [
+        {
+          "at": 37.5,
+          "file": "dist/showreel/inspection/frame-000101.png",
+          "observation": "The band unrolls through an open arc into a straight writing baseline without a cusp."
+        },
+        {
+          "at": 38.96666666666667,
+          "file": "dist/showreel/inspection/frame-000102.png",
+          "observation": "The band unrolls through an open arc into a straight writing baseline without a cusp."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "signature",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The baseline gives the final Motion Skills wordmark a place to arrive.",
+      "samples": [
+        {
+          "at": 41.5,
+          "file": "dist/showreel/inspection/frame-000109.png",
+          "observation": "The unified vector wordmark completes before the protected readable hold and remains inside the frame."
+        },
+        {
+          "at": 43.96666666666667,
+          "file": "dist/showreel/inspection/frame-000111.png",
+          "observation": "The unified vector wordmark completes before the protected readable hold and remains inside the frame."
+        }
+      ],
+      "issues": [
+        {
+          "observation": "The earlier hand-built lettering mixed inconsistent widths and curve construction.",
+          "status": "resolved",
+          "resolution": "Use one coherent licensed vector-outline wordmark with a stable reveal.",
+          "evidence": "The encoded mark is fully readable at 40.5 seconds and remains clear through the final frame."
+        }
+      ]
+    }
+  ],
+  "discarded": [
+    {
+      "id": "repeated-return-montage",
+      "reason": "The aperture, layers, weave and wave repeated previously settled poses without a further visible relationship.",
+      "evidence": "The paired ordered storyboard comparison supported removing the entire four-second return passage."
+    }
+  ]
+}

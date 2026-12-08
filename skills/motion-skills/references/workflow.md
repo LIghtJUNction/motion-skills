@@ -42,6 +42,8 @@ Review the storyboard, then the lightweight preview, against these questions:
 
 Revise failed scenes before a full export. Compare available references even when no production history is accessible; report the comparison's actual scope. Preserve legitimate brand consistency and low-level motion primitives. Do not claim global uniqueness or treat arbitrary variation as evidence of good design.
 
+Apply [taste curation](taste-curation.md) to the actual rough cut. Compare alternatives for disputed choices and compare a passage with its weakest element removed. Remove deleted shots from the final plan and review corrections before keeping them. In a full repository checkout, run `node tools/check-curation.mjs --plan <plan.json> --review <curation.json> --video <film.mp4>` before delivery. This checks review coverage and the reviewed file's identity; aesthetic judgment comes from the recorded observations. Preserve the user's existing publication authorization.
+
 ## Technical verification
 
 Inspect the actual preview and final output. Confirm readable text, stable identity, coherent depth, no accidental clipping or flash, motion comfort, and consistent frame timing. Check container, streams, resolution, duration, and frame rate with an available media inspector. If no visual playback tool is available, distinguish still-frame and metadata checks from playback. Record creative review separately from these technical results; neither substitutes for the other.

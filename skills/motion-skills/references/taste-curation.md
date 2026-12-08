@@ -1,0 +1,54 @@
+# Curate the film from rendered evidence
+
+Use this review when choosing a direction, reducing a rough cut, or replacing work the viewer rejected. Judge the film against its brief, viewing conditions and observed preferences. Keep the decisions local to that context; a preferred palette, camera or material does not become a universal rule.
+
+## Calibrate before judging
+
+Record the user's accepted and rejected examples with the scope of their feedback. Separate an explicit preference from your explanation of it. Approval of a complete film does not approve every shot, and rejection does not condemn every technique it contains. When no examples are available, use the brief and label your aesthetic assumptions.
+
+Write the change the audience should notice in one sentence. Give each proposed shot a job in that change: introduce, demonstrate, complicate, compare, resolve or deliberately pause. A purely sensory film can use tension, contrast and release as its jobs. Do not substitute an effect count for an editorial purpose.
+
+## Make decisions on pictures
+
+Render the uncertain action, its settled pose and the handoff to the next shot. Review the encoded result at its intended display size. Use these questions to locate a problem and choose a concrete response.
+
+| Criterion | Evidence to inspect | Rework or removal trigger |
+| --- | --- | --- |
+| Purpose | Describe what changes for the viewer before and after this shot. | The shot repeats an existing contribution without adding useful emphasis or rhythm. |
+| Hierarchy | Find the intended subject immediately in a thumbnail, then inspect its critical details at delivery size. | Texture, background or simultaneous motion hides the intended action. |
+| Construction | Follow attachments, edges, marks, occlusion and lighting through the largest movement. | An unexplained discontinuity breaks the material or geometry the film asks the viewer to believe. Clearly authored impossibility can be intentional. |
+| Identity | Compare outgoing and incoming frames and the motion between meaningful states. | The focal object disappears, resets or changes position without an understandable handoff. A deliberate rupture needs a clear editorial job. |
+| Rhythm | Watch the sequence at normal speed, including its quiet intervals. | A cut prevents recognition, a hold adds no tension or information, or repeated equal beats flatten the intended progression. |
+
+Keep a fixed viewpoint, rich texture or rapid montage when it earns its place. Remove a choice because of its observed effect in this film, not because its category appears on a blacklist.
+
+## Compare, then subtract
+
+For an uncertain decision, render alternatives that differ in one important choice, at comparable size and duration. Compare them before reading their implementation labels. Inspect the pictures muted, then judge their relationship with sound; keep sound level comparable across alternatives. Prefer the version whose intended subject, change and emotional direction can be described more clearly. Record the visible reason; “more advanced,” “more effects” and “more professional” are not observations. Use an independent reviewer when available and give them the brief and artifacts without the author's preferred answer.
+
+Make a second cut with the suspect shot or effect removed. Compare the neighboring handoff and the entire passage. Keep the element if removing it loses a necessary idea, contrast, anticipation or release. Delete it if the shorter passage is stronger. Rework it if its job matters but its execution fails. A beautiful isolated frame may still be the wrong frame for the film.
+
+Use exactly these decisions in the shot record:
+
+- **Keep:** name the contribution and cite reviewed rendered evidence.
+- **Rework:** name the failure, the intended correction and the new evidence needed. Keep it out of a release candidate until reviewed again.
+- **Delete:** remove it from the final plan; record why when that decision teaches a reusable lesson.
+
+Resolve disagreements by identifying the disputed observation and rendering a comparison. Do not average opinions into a beauty score. Keep uncertainty visible when the available evidence does not resolve it.
+
+## Bind the decision to the deliverable
+
+Record the encoded artifact, reviewer, brief, calibration, comparison and subtraction findings. Cover every shot ID in the final production plan with a decision, a reason and timestamped image evidence. Mark problems open until their corrections have been reviewed. A deleted shot must leave the final plan; changing its label alone does not remove it.
+
+Keep three review scopes separate: selected encoded frames, complete normal-speed playback, and listening to the full sound mix. Frame inspection can finish while playback or listening remains pending. Report that scope accurately. A contact sheet does not complete a playback review; audio metadata and waveform inspection do not complete a listening review.
+
+The checker ships with the single-entry director package. From that package's root, run:
+
+```bash
+node scripts/check-curation.mjs --plan /absolute/project/plan.json \
+  --review /absolute/project/curation.json --video /absolute/project/film.mp4
+```
+
+In the full repository, `node tools/check-curation.mjs` calls the same implementation; pass the same `--plan`, `--review` and `--video` arguments.
+
+Use [the record example](curation-record.example.json) for the data shape. Replace its illustrative observations with actual findings. The checker verifies coverage, explicit decisions, resolved issues and truthful review-method declarations. When `--video` is supplied it also binds the record to the file's SHA-256. It does not inspect visual quality, establish that a reviewer acted honestly, or authorize publication. Continue an already authorized delivery after the applicable checks; no additional approval ceremony is introduced.

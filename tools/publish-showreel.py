@@ -14,18 +14,20 @@ import time
 
 ROOT = Path(__file__).resolve().parent.parent
 REPOSITORY = "LIghtJUNction/motion-skills"
-RELEASE = "showreel-2026-12-08-v2"
+RELEASE = "showreel-2026-12-08-v3"
 MEDIA = {"motion-skills-film.mp4": "video/mp4", "motion-skills-film.gif": "image/gif"}
 GIF_BUDGET = 20 * 1024 * 1024
 VIDEO_BUDGET = 512 * 1024 * 1024
 SOURCE_PATHS = ["studio/showreel", "tools/render-showreel.mjs", "tools/showreel-score.mjs",
-                "tools/publish-showreel.py", "tools/plan-showreel.mjs", "tools/check-showreel.mjs", ".github/workflows/showreel-release.yml"]
+                "tools/publish-showreel.py", "tools/plan-showreel.mjs", "tools/check-showreel.mjs",
+                "tools/check-curation.mjs", "skills/motion-skills/scripts/check-curation.mjs", ".github/workflows/showreel-release.yml"]
 
 
 def run(*args, **kwargs):
     result = subprocess.run(args, text=True, capture_output=True, check=False, **kwargs)
     if result.returncode:
-        raise RuntimeError(f"{args[0]} exited {result.returncode}: {result.stderr.strip()}")
+        detail = result.stderr.strip() or result.stdout.strip()
+        raise RuntimeError(f"{args[0]} exited {result.returncode}: {detail}")
     return result.stdout
 
 
@@ -84,10 +86,10 @@ def inspect_video(file):
         raise ValueError("Encoded streams lack valid rate, duration or audio coverage metadata.") from error
     if (video.get("width"), video.get("height"), video.get("codec_name"), video.get("pix_fmt")) != (1920, 1080, "h264", "yuv420p"):
         raise ValueError("The published film must be 1920×1080 H.264 with yuv420p pixels.")
-    if abs(fps - 30) > 0.001 or abs(duration - 86) > 1 / 30 + 0.002:
-        raise ValueError("The published film must be 86 seconds at 30 fps.")
-    if video.get("nb_frames") and int(video["nb_frames"]) != 2580:
-        raise ValueError("The film does not contain its planned 2580 frames.")
+    if abs(fps - 30) > 0.001 or abs(duration - 44) > 1 / 30 + 0.002:
+        raise ValueError("The published film must be 44 seconds at 30 fps.")
+    if video.get("nb_frames") and int(video["nb_frames"]) != 1320:
+        raise ValueError("The film does not contain its planned 1320 frames.")
     if not audio_coverage:
         raise ValueError("An AAC soundtrack must cover the full video interval.")
     return {"width": 1920, "height": 1080, "fps": fps, "duration": duration,
@@ -162,12 +164,27 @@ def main():
         if any(item.get(key) != info[key] for key in ["size", "sha256"]):
             raise ValueError("An asset changed after rendering: " + item["name"])
         infos.append(info)
+    plan_path = ROOT / "studio/showreel/plan.json"
+    review_path = ROOT / "studio/showreel/curation.json"
+    plan = json.loads(plan_path.read_text())
+    if report.get("video") != plan.get("video") or report.get("title") != plan.get("title"):
+        raise ValueError("The manifest must match the committed production plan.")
+    curation = json.loads(run("node", str(ROOT / "tools/check-curation.mjs"),
+                              "--plan", str(plan_path), "--review", str(review_path),
+                              "--video", str(folder / "motion-skills-film.mp4"), cwd=ROOT))
+    reviewed = json.loads(review_path.read_text())
+    expected_preview = {"width": 960, "height": 540, "duration": 16, "fps": 15, "frames": 240}
+    if any(report.get("preview", {}).get(key) != value for key, value in expected_preview.items()):
+        raise ValueError("The manifest must describe the 16-second 960×540 preview at 15 fps.")
     spec = importlib.util.spec_from_file_location("gif_delivery", ROOT / "skills/github-video-embed/scripts/video-embed.py")
     delivery = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(delivery)
     gif = delivery.inspect_gif(folder / "motion-skills-film.gif", GIF_BUDGET)
     if not gif["infinite_loop"]:
         raise ValueError("The README preview must loop indefinitely.")
+    if ((gif["width"], gif["height"], gif["frames"]) != (960, 540, 240)
+            or abs(gif["duration_seconds"] - 16) > 0.04):
+        raise ValueError("The README preview must be 16 seconds, 960×540 and 240 frames.")
     video = inspect_video(folder / "motion-skills-film.mp4")
     for name in MEDIA:
         run(os.environ.get("FFMPEG_PATH", "ffmpeg"), "-v", "error", "-xerror", "-i", str(folder / name), "-f", "null", "-")
@@ -182,17 +199,17 @@ def main():
             raise
         notes = folder / "release-notes.md"
         notes.write_text(
-            "# One Form, Every Motion — 86-second film\n\n"
-            "One abstract loop, 144 distinct visual constructions, all 30 visual skills, and six progressively faster edit stages. The sole on-screen text is one final repository address.\n\n"
-            "- Full film: 86 seconds, 1920×1080, 30 fps, H.264 with AAC audio.\n"
-            "- README preview: a looping GIF excerpt.\n"
+            "# From a Line · 一线成形\n\n"
+            "One line gains width, folds into depth, opens an aperture, separates and reconnects before becoming a wordmark. Original vector animation and synthesized sound share one production clock.\n\n"
+            "- Full film: 44 seconds, 1920×1080, 30 fps, H.264 with AAC audio.\n"
+            "- README preview: 16 seconds, 960×540, 15 fps, 240 frames, silent and looping.\n"
             "- `manifest.json` records the source commit, asset sizes and SHA-256 values.\n\n"
             f"[Editable source](https://github.com/{REPOSITORY}/tree/{source}/studio/showreel) · "
             f"[Film guide](https://github.com/{REPOSITORY}/blob/{source}/docs/showreel.md)\n"
         )
         request = folder / "release-request.json"
         request.write_text(json.dumps({"tag_name": RELEASE, "target_commitish": source,
-                                      "name": "One Form, Every Motion — 144 looks",
+                                      "name": "From a Line · 一线成形",
                                       "body": notes.read_text(), "draft": True, "make_latest": "false"}))
         # Keep the creation receipt's exact ID; new draft tags can lag in by-tag lookup.
         release = json.loads(gh("api", "--method", "POST", f"repos/{REPOSITORY}/releases",
@@ -231,7 +248,10 @@ def main():
         "schema_version": 1, "repository": REPOSITORY, "release": RELEASE, "source": source,
         "url": published["html_url"], "assets": receipts, "video": video,
         "gif": {key: gif[key] for key in ["width", "height", "frames", "duration_seconds", "infinite_loop"]},
-        "pixels_decoded": True, "browser_animation_tested": False, "audio_listened": False,
+        "pixels_decoded": True, "browser_animation_tested": False,
+        "curation_record": {"valid": curation["valid"], "pending": curation["pending"],
+                            "reviews": reviewed["reviews"]},
+        "audio_listened": reviewed["reviews"]["audio"]["status"] == "complete",
     }, indent=2) + "\n")
     print(published["html_url"])
 

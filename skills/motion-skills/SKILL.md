@@ -57,6 +57,8 @@ Read [references/originality.md](references/originality.md) before selecting the
 
 Use [references/art-direction.md](references/art-direction.md) to define the visual relationships that remain coherent, the decisions that change for this subject, and the approach's limits. Select the renderer from the actual materials and output requirements. Render the most uncertain shot with real copy and data before committing to the treatment.
 
+Use [references/taste-curation.md](references/taste-curation.md) to calibrate judgments against the brief and available user feedback, compare uncertain choices on rendered evidence, and remove weak shots. Record keep, rework or delete decisions; every included shot needs a reviewed reason for inclusion. Separate encoded-frame review, complete playback and heard sound review, and keep unperformed scopes pending.
+
 ## Route by the viewer's question
 
 Translate the brief into editorial goals and available asset types using [references/routing.md](references/routing.md). Optionally run `node scripts/route-skills.mjs /absolute/brief.json`; the script checks declared prerequisites and installed availability, and proposes techniques in the brief's goal order. It does not invent a narrative, verify evidence, or schedule a film. Inspect the assets and make the final editorial choice.

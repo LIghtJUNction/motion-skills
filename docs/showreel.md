@@ -1,19 +1,17 @@
-# One Form, Every Motion
+# From a Line
 
 [中文](showreel.zh-CN.md) · [Return to the exhibition](../README.md)
 
-**[Watch or download the full 86-second film](https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v2/motion-skills-film.mp4)**
+**[Watch the complete 44-second film](https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v3/motion-skills-film.mp4)**
 
-<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v2/motion-skills-film.mp4">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v2/motion-skills-film.gif" alt="One Form, Every Motion: one abstract loop passes through paper, clay, fiber, ink, pixels, metal, fields and miniature worlds. This silent 12-second montage contains 48 looks and links to the complete 86-second film with sound." width="100%" />
+<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v3/motion-skills-film.mp4">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v3/motion-skills-film.gif" alt="From a Line: a line gains width, folds into depth, becomes an aperture, separates and reconnects. A silent 16-second preview links to the complete film with original sound." width="100%" />
 </a>
 
-**One abstract loop, 144 visual constructions.** The same shape becomes folded paper, sculpted clay, woven yarn, transmitted light, moving ink, painted marks, miniature worlds, mechanical parts, sampled points and spatial fields. Its center, opening and contour remain the common reference as the construction changes.
+One line learns to make space. Its vermilion leading edge survives each change: a surface folds, a ribbon curves, an opening reverses figure and ground, and separated strands weave together. A shared curve crosses three visual fields before the film settles into its final wordmark.
 
-The film covers **the 30 visual skills available when it was produced**: 27 construction families supply five looks each, nine further looks combine techniques, and Fable editing, palette direction and the final type reveal govern the film as a whole. These are 144 authored interpretations of the collection, rather than 144 new skill packages. The [coverage record](../studio/showreel/coverage.json) maps every construction to its techniques.
+The full film is **44 seconds, 1920 × 1080, 30 fps**, with original synthesized stereo sound. The preview is **16 seconds, 960 × 540, 15 fps**, silent and looping. All pictures are authored motion studies; the final lettering uses baked vector outlines.
 
-The edit gets faster in six stages: **1.2 → 0.9 → 0.6 → 0.4 → 0.2 → 0.1 seconds per look**, with 24 looks in each stage. Hard match cuts carry the same abstract form through the changes. The picture contains no titles or explanatory labels; the repository address appears once, during the final hold.
+[Editable source and rebuild instructions](../studio/showreel/README.md) · [Taste-curation method](../skills/motion-skills/references/taste-curation.md) · [Shot review and its scope](../studio/showreel/curation.json) · [Release manifest](https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v3/manifest.json)
 
-The full film is **86 seconds, 1920 × 1080, 30 fps**, with an original score whose pulses follow the accelerating edit. The GIF above is a separate **12-second, 48-look, silent preview**. See the [production notes](../studio/showreel/README.md) for editable sources, render commands and review scope, or the [Release manifest](https://github.com/LIghtJUNction/motion-skills/releases/download/showreel-2026-12-08-v2/manifest.json) for the rendered commit and media checksums.
-
-[Open the Release](https://github.com/LIghtJUNction/motion-skills/releases/tag/showreel-2026-12-08-v2) · [Use the director for your own project](guide.md#install-the-director)
+The review record distinguishes encoded-frame observations, complete normal-speed viewing and listening. Unperformed review scopes remain marked pending. Publication checks bind that record to the delivered video's bytes.

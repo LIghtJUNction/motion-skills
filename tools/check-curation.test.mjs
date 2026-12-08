@@ -1,0 +1,88 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtempSync, writeFileSync, rmSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {spawnSync} from 'node:child_process';
+import {dirname, join} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {validateCuration} from './check-curation.mjs';
+
+const plan = {video: {audio: 'required'}, shots: [{id: 'fold', start: 0, end: 3}]};
+const fresh = () => ({
+  schema_version: 1,
+  artifact: {path: 'dist/film.mp4', sha256: 'a'.repeat(64)},
+  reviewer: 'reviewer', intent: 'A face rises around its common edge.',
+  calibration: 'No user examples were supplied; follow the brief.',
+  comparison: 'The oblique view preserves the shared edge.',
+  subtraction: 'Removing the repeat preserves the action.',
+  reviews: {
+    visual: {status: 'complete', method: 'encoded-frames', evidence: 'Frames at 1.5 s show separate faces and an attached hinge.'},
+    playback: {status: 'pending', reason: 'No complete playback review recorded.'},
+    audio: {status: 'pending', reason: 'No listening review recorded.'},
+  },
+  shots: [{id: 'fold', decision: 'keep', reviewed: true, reason: 'Shows how the surface gains depth.',
+    samples: [{at: 1.5, file: 'frame-45.png', observation: 'The shared edge is continuous.'}], issues: []}],
+});
+const checkFailure = (record, pattern) => {
+  const result = validateCuration(plan, record);
+  assert.equal(result.valid, false);
+  assert.match(result.errors.join('\n'), pattern);
+};
+
+test('honest pending playback and listening remain explicit', () => {
+  const result = validateCuration(plan, fresh());
+  assert.equal(result.valid, true);
+  assert.deepEqual(result.pending, ['playback', 'audio']);
+});
+test('every included shot needs review coverage', () => {
+  const record = fresh(); record.shots = [];
+  checkFailure(record, /Missing review/);
+});
+test('a keep label does not replace a reviewed sample', () => {
+  const record = fresh(); record.shots[0].reviewed = false;
+  checkFailure(record, /has not been reviewed/);
+});
+test('an unresolved issue blocks an included shot', () => {
+  const record = fresh(); record.shots[0].issues = [{status: 'open', observation: 'Hinge detaches.'}];
+  checkFailure(record, /unresolved issue/);
+});
+test('an included rework or delete decision blocks the record', () => {
+  for (const decision of ['rework', 'delete']) {
+    const record = fresh(); record.shots[0].decision = decision;
+    checkFailure(record, /unresolved decision/);
+  }
+});
+test('a resolved issue requires reviewed correction evidence', () => {
+  const record = fresh(); record.shots[0].issues = [{status: 'resolved', observation: 'Hinge detaches.', resolution: 'Corrected the pivot.'}];
+  checkFailure(record, /correction and its reviewed evidence/);
+});
+test('contact sheets cannot be declared a complete playback review', () => {
+  const record = fresh(); record.reviews.playback = {status: 'complete', method: 'contact-sheet', evidence: 'All thumbnails viewed.'};
+  checkFailure(record, /playback cannot be completed/);
+});
+test('required sound cannot silently skip listening scope', () => {
+  const record = fresh(); record.reviews.audio = {status: 'not-applicable', reason: 'Waveform inspected.'};
+  checkFailure(record, /forbidden audio/);
+});
+test('evidence must belong to the named shot', () => {
+  const record = fresh(); record.shots[0].samples[0].at = 3;
+  checkFailure(record, /evidence time/);
+});
+test('CLI binds the review to the supplied file and rejects changed bytes', () => {
+  const directory = mkdtempSync(join(dirname(fileURLToPath(import.meta.url)), '.curation-test-'));
+  try {
+    const media = join(directory, 'encoded-fixture.txt');
+    const planPath = join(directory, 'plan.json'), reviewPath = join(directory, 'review.json');
+    const record = fresh(), bytes = Buffer.from('fixture for file identity, not media decoding');
+    record.artifact.sha256 = createHash('sha256').update(bytes).digest('hex');
+    writeFileSync(media, bytes);
+    writeFileSync(planPath, JSON.stringify(plan)); writeFileSync(reviewPath, JSON.stringify(record));
+    const run = () => spawnSync(process.execPath, [fileURLToPath(new URL('./check-curation.mjs', import.meta.url)),
+      '--plan', planPath, '--review', reviewPath, '--video', media], {encoding: 'utf8'});
+    assert.equal(run().status, 0);
+    writeFileSync(media, 'changed render bytes');
+    const changed = run();
+    assert.equal(changed.status, 1);
+    assert.match(changed.stdout, /differs from the reviewed artifact/);
+  } finally { rmSync(directory, {recursive: true, force: true}); }
+});

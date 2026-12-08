@@ -32,7 +32,9 @@
     "render:gallery": "node tools/render-gallery.mjs",
     "check:gallery": "node tools/check-gallery.mjs",
     "readme:gallery": "node tools/gallery-readme.mjs",
-    "publish:gallery": "python3 tools/publish-gallery.py"
+    "publish:gallery": "python3 tools/publish-gallery.py",
+    "test:curation": "node --test tools/check-curation.test.mjs",
+    "check:curation": "node tools/check-curation.mjs --plan studio/showreel/plan.json --review studio/showreel/curation.json --video dist/showreel/motion-skills-film.mp4"
   },
   "dependencies": {
     "@napi-rs/canvas": "0.1.100"
