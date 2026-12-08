@@ -1,6 +1,6 @@
 ---
 name: synchronized-comparison
-description: Build evidence-led comparison sequences with a shared clock, matched visual scales, live traces, intervention intervals, and readable completion states. Use for measured product benchmarks, before/after demonstrations, controlled simulations, and performance claims. Choose the comparison structure from the actual product question; never invent results or reuse a fixed race layout for every product.
+description: Build evidence-led comparison sequences with a shared clock, matched visual scales, live traces, intervention intervals, and readable completion states. Use for measured product benchmarks, categorical comparisons, before/after demonstrations, controlled simulations, and performance claims. Choose the comparison structure from the actual product question; never invent results or reuse a fixed race layout for every product.
 ---
 
 # Synchronized Comparison
@@ -12,18 +12,21 @@ Make the evidence produce the motion. Let the viewer inspect what differs, when 
 1. Write one question that the supplied data can answer. Record the workload or scenario, environment, unit, common start, stopping rule, and data origin.
 2. Label each sequence **measured**, **simulated**, or **illustrative**. A simulation shows the model's behavior; an invented trace demonstrates a mechanism. Neither establishes measured product performance.
 3. Choose a comparison that fits the question: equal time for evolving states, equal completed work for speed, matched input for resource use, or before/during/after for an intervention. State any unmatched conditions.
-4. Choose the visual form from the evidence. Paired traces, aligned recordings, a shared field, and a difference plot answer different questions. Do not default to two terminal panes or a winner card.
+4. For fixed categorical data, record category identity, population, metric, sort/tie rules and missing values. The presentation reveal is not an evidence clock.
+5. Choose the visual form from the evidence. Paired traces, aligned recordings, a shared field, and a difference plot answer different questions. Do not default to two terminal panes or a winner card.
 
 Read [references/evidence-and-timing.md](references/evidence-and-timing.md) before binding data or editing time.
 
 ## Build the sequence
 
 1. Establish equal legibility, stable lane identity, shared units, and one visual normalization. Keep each participant's color or position consistent.
-2. Map every lane from one presentation clock to one evidence clock. Preserve the original sample times. Apply any speed change equally and label it. Keep discontinuities in counts and discrete states.
+2. For evolving evidence, map every lane from one presentation clock to one evidence clock. Preserve the original sample times. Apply any speed change equally and label it. Keep discontinuities in counts and discrete states.
 3. Bind diagrams, traces, readouts, and outcomes to the same evidence state. Animate decoration separately; never ease a measurement toward a more attractive value.
 4. For a finish-time comparison, hold a completed lane's verified final state while unfinished lanes continue on the same clock. Dim secondary content and reveal its result without hiding the evidence or implying all lanes stopped.
 5. For an intervention, mark its active interval and retain the later observation. Show a representative endpoint as well as any peak difference; do not present a transient peak as a lasting benefit.
 6. Hold the comparison long enough to read its units and qualification. Cut or reframe only after the relevant result becomes legible. Let product content decide whether the next shot is an explanation, workflow, or action.
+
+For a fixed categorical chart, compute the complete final layout before revealing it. Keep the zero baseline, category positions, signs and scales fixed; mask or emphasize verified values instead of treating temporary animated heights as observations. Read the categorical reveal rules in [evidence-and-timing.md](references/evidence-and-timing.md).
 
 ## Motion and composition
 

@@ -6,8 +6,38 @@ import { scanState, probeX, traceUntil, integrateWindow } from '../skills/causal
 import { normalizeFieldValue, seedParticles, advectParticles, buildFlowCache } from '../skills/field-flow-overlay/scripts/field-flow.mjs';
 import { fitBounds, cameraAt, projectPoint as atlasPoint } from '../skills/semantic-atlas-camera/scripts/atlas-camera.mjs';
 import { selectionAt, waveAt, fieldAt } from '../skills/reactive-icon-field/scripts/reactive-field.mjs';
+import { revealAlpha, halfPlaneCoverage, projectPoint as maskPoint, unprojectPoint } from '../skills/layered-mask-reveal/scripts/coverage.mjs';
 
 const near = (a, b, tolerance = 1e-10) => assert(Math.abs(a - b) <= tolerance, `${a} differs from ${b}`);
+
+test('reveal coverage stays on the same subject points under camera changes', () => {
+  const boundary = { normal: [3, 4], offset: 0.4, feather: 0.2 };
+  const poses = [[1, 0, 0, 1, 0, 0], [0, 2, -2, 0, 340, 85], [1.2, 0.1, 0.3, -0.8, 20, 40], [0.00001, 0, 0, 0.00001, 0, 0]];
+  for (const local of [[-1, 0], [0.2, 0.35], [0.9, 0.8]]) {
+    const expected = halfPlaneCoverage(local, boundary);
+    for (const pose of poses) {
+      const recovered = unprojectPoint(maskPoint(local, pose), pose);
+      near(halfPlaneCoverage(recovered, boundary), expected);
+    }
+    near(halfPlaneCoverage(local, { ...boundary, normal: [30, 40] }), expected);
+  }
+});
+
+test('closed coverage cannot leak content and softened boundaries preserve alpha', () => {
+  for (const opacity of [0, 0.25, 1]) {
+    assert.equal(revealAlpha(opacity, 0, 1), 0);
+    assert.equal(revealAlpha(opacity, 1, 0), 0);
+    assert.equal(revealAlpha(opacity, 1, 1), opacity);
+  }
+  assert.equal(halfPlaneCoverage([-2, 0]), 1);
+  assert.equal(halfPlaneCoverage([2, 0]), 0);
+  const edge = halfPlaneCoverage([0, 2], { feather: 0.1 });
+  assert.equal(edge, 0.5);
+  assert.equal(revealAlpha(0.5, edge, 1), 0.25);
+  assert.throws(() => revealAlpha(1, -0.1, 1), /coverage/);
+  assert.throws(() => halfPlaneCoverage([0, 0], { normal: [0, 0] }), /normal/);
+  assert.throws(() => unprojectPoint([0, 0], [1, 2, 2, 4, 0, 0]), /degenerate/);
+});
 
 test('a shared clock preserves asynchronous completion without invented measurements', () => {
   const fast = [{ time: 0, value: 0 }, { time: 1, value: 4 }];

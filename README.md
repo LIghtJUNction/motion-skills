@@ -29,7 +29,7 @@ These are renderable regression studies, not product recordings or three standal
 | [Motion Skills](skills/motion-skills/SKILL.md) | Manually invoke the director; let it choose and combine techniques for the product |
 | [Fable Promo](skills/fable-promo/SKILL.md) | Named-style invocation: original product imagery, cross-media match cuts, accelerating cadence and a quiet resolution |
 | [Cursor-led UI Demo](skills/cursor-led-ui-demo/SKILL.md) | A real action, its visible result, and its place in the application |
-| [Synchronized Comparison](skills/synchronized-comparison/SKILL.md) | Measured or simulated outcomes under shared time, conditions and scales |
+| [Synchronized Comparison](skills/synchronized-comparison/SKILL.md) | Measured or simulated outcomes with shared scales and honest time or category reveals |
 | [Causal Scan Trace](skills/causal-scan-trace/SKILL.md) | How one operation drives output histories or several derived views with explicit units and transforms |
 | [Field Flow Overlay](skills/field-flow-overlay/SKILL.md) | Spatial quantities and data-derived direction |
 | [Semantic Atlas Camera](skills/semantic-atlas-camera/SKILL.md) | Relationships in a stable map through purposeful camera movement |
@@ -38,9 +38,11 @@ These are renderable regression studies, not product recordings or three standal
 | [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | Meaningful interface layers, hierarchy and perspective |
 | [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | Readable text arrivals that support a scene |
 | [Palette-led Montage](skills/palette-led-montage/SKILL.md) | Meaningful media views connected by palette, framing and deliberate cuts |
+| [Layered Mask Reveal](skills/layered-mask-reveal/SKILL.md) | Meaningful hidden content exposed through stable openings or a coherent moving cover |
+| [Subject Registered Overlays](skills/subject-registered-overlays/SKILL.md) | Feature callouts and masks that remain attached to a moving subject |
 | [GitHub Video Embed](skills/github-video-embed/SKILL.md) | Authorized native README video playback and verified delivery |
 
-The collection contains **12 packages: one director, ten visual techniques, and one delivery workflow**. Each visual technique has original neutral vector studies. Deterministic operations include small independent JavaScript helpers where useful: six techniques provide timing, camera, evidence, simulation or interaction helpers, and the original three provide Canvas2D drawing helpers. Palette-led Montage focuses on media selection and editorial coordination. Use any package independently.
+The collection contains **15 packages: one director, thirteen visual techniques, and one delivery workflow**. Each visual technique has original neutral vector studies. Deterministic operations include independent JavaScript helpers where useful; editorial and tracking methods retain explicit operating and review rules. Layered Mask Reveal adds reusable coverage and coordinate calculations. Use any package independently.
 
 | Interaction | Comparison | Process |
 | --- | --- | --- |

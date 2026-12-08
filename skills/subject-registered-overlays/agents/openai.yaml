@@ -1,0 +1,4 @@
+interface:
+  display_name: "Subject Registered Overlays"
+  short_description: "Keep feature overlays attached to moving subjects"
+  default_prompt: "Use $subject-registered-overlays to attach readable annotations to verified moving features with shared transforms and an occlusion policy."

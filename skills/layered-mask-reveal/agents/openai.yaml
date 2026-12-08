@@ -1,0 +1,4 @@
+interface:
+  display_name: "Layered Mask Reveal"
+  short_description: "Reveal useful content with coherent layer coverage"
+  default_prompt: "Use $layered-mask-reveal to explain hidden product content with explicit aperture, coverage and camera ownership."

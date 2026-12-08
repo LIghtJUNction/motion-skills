@@ -148,9 +148,9 @@
     {
       "id": "synchronized-comparison",
       "name": "Synchronized Comparison",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "skills/synchronized-comparison",
-      "description": "Compare observed or simulated outcomes under a shared clock, conditions, units and visual scales.",
+      "description": "Compare observed or simulated outcomes with matched conditions, units and scales; separate categorical reveals from evidence time.",
       "tags": [
         "comparison",
         "benchmark",
@@ -166,7 +166,8 @@
         "requires_any": [
           [
             "paired-measurements",
-            "paired-simulation"
+            "paired-simulation",
+            "category-measurements"
           ]
         ],
         "role": "primary"
@@ -300,6 +301,59 @@
           [
             "curated-media-set",
             "illustrative-media-set"
+          ]
+        ],
+        "role": "primary"
+      }
+    },
+    {
+      "id": "layered-mask-reveal",
+      "name": "Layered Mask Reveal",
+      "version": "0.1.0",
+      "path": "skills/layered-mask-reveal",
+      "description": "Expose meaningful content through stable apertures or a moving cover with explicit coverage, deformation and camera ownership.",
+      "tags": [
+        "mask",
+        "reveal",
+        "layers",
+        "coverage"
+      ],
+      "preview": "skills/layered-mask-reveal/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "layer-reveal"
+        ],
+        "requires_any": [
+          [
+            "layered-content"
+          ]
+        ],
+        "role": "primary"
+      }
+    },
+    {
+      "id": "subject-registered-overlays",
+      "name": "Subject Registered Overlays",
+      "version": "0.1.0",
+      "path": "skills/subject-registered-overlays",
+      "description": "Attach readable annotations and masks to verified moving features while preserving identity, crop transforms and occlusion.",
+      "tags": [
+        "tracking",
+        "annotation",
+        "mask",
+        "feature"
+      ],
+      "preview": "skills/subject-registered-overlays/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "feature-annotation"
+        ],
+        "requires_any": [
+          [
+            "tracked-footage",
+            "subject-model"
           ]
         ],
         "role": "primary"

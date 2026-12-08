@@ -28,7 +28,7 @@ For each `routing.requires_any` group in the catalog, at least one listed asset 
 | --- | --- | --- |
 | `style-fable` | Actual product brief, then newly authored subjects and media | Preserve a recognizable invariant across match cuts with a tightening middle and a long resolution |
 | `interaction` | `ui-capture` or `ui-model` | Show an action and visible response; label a model as illustrative |
-| `comparison` | `paired-measurements` or `paired-simulation` | Synchronize clocks, conditions and scales; retain evidence status |
+| `comparison` | `paired-measurements`, `paired-simulation` or `category-measurements` | Match conditions and scales; synchronize evolving evidence and keep categorical reveals separate from observation time |
 | `mechanism` | `process-trace` or `equation-model` | Show an operation and dependent output histories; derive several channels from one state with explicit units and transforms |
 | `spatial-navigation` | `semantic-map` | Navigate meaningful stable relationships |
 | `field-dynamics` | `scalar-field` or `vector-field` | Encode known quantities; a scalar field supplies no flow direction |
@@ -36,6 +36,8 @@ For each `routing.requires_any` group in the catalog, at least one listed asset 
 | `structure` | `interface-structure` | Expose hierarchy or layers the audience needs to understand |
 | `abstract-identity` | `custom-geometry` | Use geometry rooted in the product, with an explicit communicative role |
 | `visual-coherence` | `curated-media-set` or `illustrative-media-set` | Connect meaningful views through palette roles and editing; inspect media rights |
+| `layer-reveal` | `layered-content` | Expose a meaningful hidden layer with shared coverage and subject coordinates |
+| `feature-annotation` | `tracked-footage` or `subject-model` | Attach callouts to verified features with explicit identity and occlusion handling |
 | `typography` | Final copy in the brief | Support a message without becoming the film's universal main effect |
 
 Fable style is selected before supporting goals when explicitly requested. Natural-language negation suppresses this trigger; `avoid_skills` blocks an otherwise requested candidate. A structured `style` field records the operator's resolved intent; preserve the user's exclusions when constructing it. Style selection does not prove product facts or supply assets: inspect the project and author original scenes before rendering. Unknown styles do not produce a fallback.

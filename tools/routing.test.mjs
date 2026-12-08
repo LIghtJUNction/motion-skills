@@ -12,6 +12,15 @@ const catalog = JSON.parse(readFileSync(join(root, 'catalog.json'), 'utf8'));
 const available = catalog.skills.map(item => ({ id: item.id, installed: true, status: 'installed', path: join(root, item.path, 'SKILL.md') }));
 const asset = (type, status = 'available') => ({ id: type, type, status });
 const route = brief => routeBrief(brief, catalog, available);
+
+test('reveals and feature annotations require inspected geometry or tracks', () => {
+  const goals = ['layer-reveal', 'feature-annotation'];
+  assert.deepEqual(route({ goals, assets: [] }).proposals, []);
+  assert.deepEqual(route({ goals, assets: [asset('layered-content', 'planned'), asset('tracked-footage', 'planned')] }).proposals, []);
+  const result = route({ goals, assets: [asset('layered-content'), asset('subject-model')] });
+  assert.deepEqual(ids(result), ['layered-mask-reveal', 'subject-registered-overlays']);
+  assert.deepEqual(ids(route({ goals: ['comparison'], assets: [asset('category-measurements')] })), ['synchronized-comparison']);
+});
 const ids = result => result.proposals.flatMap(item => item.candidates.map(candidate => candidate.id));
 
 test('different products route from editorial goals and evidence, preserving goal order', () => {

@@ -54,3 +54,13 @@ Fade only decorative overlays; measurements change at sample boundaries. If a fi
 For narrow outputs, stack synchronized lanes or show one shared difference chart with context. Do not shrink labels into illegibility to preserve a desktop split. Keep both lanes at the same legibility and expose their shared clock in either arrangement.
 
 Frame-check immediately before and after common start, input changes, sample gaps, intervention stop, completion, and final cut. Verify units and conditions at the smallest delivery size. Listen separately only if audio is part of the deliverable; a mute version must still communicate all outcomes.
+
+## Reveal a fixed categorical comparison
+
+Separate the reveal clock from the evidence clock. A sorted list of measurements is not automatically a time series; the order in which bars appear describes the presentation, not when observations occurred. State the metric, units, population, sort key, tie rule and treatment of missing categories before animating.
+
+Calculate the complete final chart before its reveal. Keep category identity, zero baseline, sign and axis range fixed throughout the shot. Reveal subsets with a mask or emphasis while retaining their actual heights. If bars grow as a decorative transition, make the transition status apparent and hold the verified final values before making a numerical claim. Do not treat a bar's temporary animated height as a measurement or imply that omitted categories have zero values.
+
+Use a reading cue only when it clarifies the active category. Keep it outside labels and endpoints; an icon or moving marker carries no measurement unless its mapping is explicitly defined. Reset or re-register it when the metric, order or chart changes.
+
+Check the first category, a tie, a missing value, the zero crossing for signed data, and the final fully revealed state. Give the viewer time to inspect all relevant categories, labels and qualifications. Choose the reveal direction and pacing from the comparison question; do not reuse the same sweep, ornament or chart framing for unrelated datasets.

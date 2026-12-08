@@ -29,7 +29,7 @@ SSMCP、ztty、LMM API 的独立创意回归场景。相同配色与字体，分
 | [Motion Skills](skills/motion-skills/SKILL.md) | 手动调用主技能，由模型根据产品自动选择、组合和验收子技能 |
 | [Fable Promo](skills/fable-promo/SKILL.md) | 说“做一个 fable 宣传片风格的视频”即可调用：跨媒介轮廓匹配、逐步加速与留白收束，内容依据主题重新创作 |
 | [Cursor-led UI Demo](skills/cursor-led-ui-demo/SKILL.md) | 用真实操作、可见响应和上下文回归展示产品怎么用 |
-| [Synchronized Comparison](skills/synchronized-comparison/SKILL.md) | 在共同时间、条件和尺度下展示实测或仿真差异 |
+| [Synchronized Comparison](skills/synchronized-comparison/SKILL.md) | 以共同尺度展示实测或仿真差异，区分证据时间与分类图表的揭示顺序 |
 | [Causal Scan Trace](skills/causal-scan-trace/SKILL.md) | 由同一处理状态驱动累积输出或多个派生视图，明确各自单位与坐标映射 |
 | [Field Flow Overlay](skills/field-flow-overlay/SKILL.md) | 用明确的颜色标尺和方向表达空间数据 |
 | [Semantic Atlas Camera](skills/semantic-atlas-camera/SKILL.md) | 在稳定的系统地图中聚焦、巡视并交代各部分关系 |
@@ -38,9 +38,11 @@ SSMCP、ztty、LMM API 的独立创意回归场景。相同配色与字体，分
 | [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | 展示具有实际含义的界面层级、空间与透视 |
 | [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | 为当前镜头提供清晰、可读的文字入场 |
 | [Palette-led Montage](skills/palette-led-montage/SKILL.md) | 用配色角色、取景关系和剪辑节奏组织有意义的素材 |
+| [分层遮罩揭示](skills/layered-mask-reveal/SKILL.md) | 用稳定开孔或一致的覆盖层运动，逐步呈现有意义的隐藏内容 |
+| [主体跟随标注](skills/subject-registered-overlays/SKILL.md) | 让特征标注与遮罩随主体运动，并正确处理遮挡和切镜 |
 | [GitHub Video Embed](skills/github-video-embed/SKILL.md) | 将获准发布的视频嵌入 GitHub README 并验证播放 |
 
-当前共 **12 个技能包：1 个主技能、10 个视觉技能、1 个发布技能**。视觉技能均包含原创中性矢量参考图；适合确定性计算的操作还提供独立 JavaScript 辅助模块。其中六项提供时间、镜头、证据、仿真或交互辅助函数，原有三项附带 Canvas2D 绘制函数；配色驱动剪辑侧重素材选择和剪辑协调。每项也能单独使用。
+当前共 **15 个技能包：1 个主技能、13 个视觉技能、1 个发布技能**。视觉技能均包含原创中性矢量参考图；适合确定性计算的操作提供独立 JavaScript 辅助模块，剪辑与跟踪方法保留明确的操作和检查规则。分层遮罩揭示新增覆盖率与坐标计算辅助函数。每项也能单独使用。
 
 | 操作演示 | 同步对比 | 因果过程 |
 | --- | --- | --- |

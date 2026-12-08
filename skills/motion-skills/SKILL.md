@@ -52,7 +52,7 @@ Translate the brief into editorial goals and available asset types using [refere
 | --- | --- | --- |
 | A Fable-style promo with a matched visual invariant and tightening rhythm | `fable-promo` | Actual product brief; author its subjects and media treatments |
 | What action produces the useful result? | `cursor-led-ui-demo` | Real UI capture or explicitly illustrative UI model |
-| Which outcome differs under shared conditions? | `synchronized-comparison` | Paired measurements or paired simulation |
+| Which outcome differs under shared conditions? | `synchronized-comparison` | Paired measurements, paired simulation or categorical measurements |
 | How does one operation produce dependent output histories or several derived views? | `causal-scan-trace` | Process trace or an explicit mathematical model with declared channel units |
 | How do parts relate within a larger system? | `semantic-atlas-camera` | A meaningful map with stable locations |
 | Where does a quantity or direction change? | `field-flow-overlay` | Scalar or vector field data |
@@ -60,6 +60,8 @@ Translate the brief into editorial goals and available asset types using [refere
 | How are interface layers organized? | `spatial-interface-motion` | An interface structure worth exposing |
 | Which form expresses the product's identity? | `cinematic-point-cloud` | Product-specific geometry and a reason for using points |
 | How can several meaningful media views express one identity? | `palette-led-montage` | A curated or explicitly illustrative media set |
+| Which hidden layer needs to become visible? | `layered-mask-reveal` | Product content, opening/cover geometry and a meaningful reveal order |
+| Which moving feature needs an attached explanation? | `subject-registered-overlays` | Tracked footage or a subject model with verified feature anchors |
 | What wording needs a readable arrival? | `soft-type-reveals` | Final copy; use as a supporting treatment |
 
 Use one primary technique per shot and only necessary supports. The film may have different primary techniques across shots. A technique can be omitted even when available. No default point-cloud opening, three-card feature section, text reveal on every cut, or obligatory logo ending. A delivery-only request skips visual routing. Publishing still requires authorization in the user's task.
