@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "090969cba3aa4162a68089505ac715b54f21bcc57879c70fc7344069268279a3",
+  "catalogDigest": "a2512d3f6c9b3299a28960722ca077a22b3fef2d28a5ffd1a9612e6e9053f11b",
   "techniques": [
     {
       "id": "fable-promo",
@@ -41,7 +41,7 @@
     },
     {
       "id": "cinematic-point-cloud",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "entry": "techniques/cinematic-point-cloud/REFERENCE.md",
       "files": [
         {
@@ -58,9 +58,9 @@
         },
         {
           "path": "references/motion.md",
-          "sha256": "17ee8c18f3ab2b46bdef7ff6188ca593c6e8f73afe60a146cc4d891bb29359fe",
+          "sha256": "6181bb578d614814ac805c0dfd0e38e7baa82c83317a8596279dc06320a473f1",
           "source": "references/motion.md",
-          "sourceSha256": "17ee8c18f3ab2b46bdef7ff6188ca593c6e8f73afe60a146cc4d891bb29359fe"
+          "sourceSha256": "6181bb578d614814ac805c0dfd0e38e7baa82c83317a8596279dc06320a473f1"
         },
         {
           "path": "references/style.md",
@@ -75,10 +75,16 @@
           "sourceSha256": "0d32fff3ac1ec1e9626a20b1786c0ca2bbe91dc0add73d730dd6fb9a45e773b3"
         },
         {
+          "path": "scripts/rest-deformation.mjs",
+          "sha256": "69ebf6d2cd52c72d7435d0b30f80e587d974927480c5a1bb9ddd02798754fe0b",
+          "source": "scripts/rest-deformation.mjs",
+          "sourceSha256": "69ebf6d2cd52c72d7435d0b30f80e587d974927480c5a1bb9ddd02798754fe0b"
+        },
+        {
           "path": "REFERENCE.md",
-          "sha256": "1327d810e14b3899187521c8d16be9e7852e88fa19b7af764faabd81d302d56a",
+          "sha256": "050c739164b27ff52bc53bbe0653e88ad40822958266bcdd7622284e1a28b001",
           "source": "SKILL.md",
-          "sourceSha256": "219732af23f41c7c8edccfebade80c1c8f0c61fc25518c2a92c89645bc3b60d4"
+          "sourceSha256": "5e5729db9a746c8ddc4ee38717e96e64e6495653aee20744e70f6799873dd296"
         }
       ]
     },
@@ -275,7 +281,7 @@
     },
     {
       "id": "field-flow-overlay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "entry": "techniques/field-flow-overlay/REFERENCE.md",
       "files": [
         {
@@ -285,10 +291,22 @@
           "sourceSha256": "f7337f9ccb70b986e44b756c554fba16a03ad6d8a3fef07a3eb2619050307481"
         },
         {
+          "path": "assets/templates/surface-response.svg",
+          "sha256": "7e2ff1d5f9d976ed551d04a7a5b523b1a8c2eeca1ff2cf18f9607b49e71e6311",
+          "source": "assets/templates/surface-response.svg",
+          "sourceSha256": "7e2ff1d5f9d976ed551d04a7a5b523b1a8c2eeca1ff2cf18f9607b49e71e6311"
+        },
+        {
           "path": "references/implementation.md",
           "sha256": "4f3848042d1b59d4dc66da3c64334370422e6fb072ccc5c26029ea46b78bfccd",
           "source": "references/implementation.md",
           "sourceSha256": "4f3848042d1b59d4dc66da3c64334370422e6fb072ccc5c26029ea46b78bfccd"
+        },
+        {
+          "path": "references/surface-response.md",
+          "sha256": "ccb91caa51b0801e71402f5ec4992ff893c95f3c59794159979a64685f5ab53f",
+          "source": "references/surface-response.md",
+          "sourceSha256": "ccb91caa51b0801e71402f5ec4992ff893c95f3c59794159979a64685f5ab53f"
         },
         {
           "path": "scripts/field-flow.mjs",
@@ -298,15 +316,15 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "7014ac416f15f14ed597d96d35cb8c33d67a4a3e00a643a02fcf3d93588768df",
+          "sha256": "5ecd448b13da6521c3c1a4e62c217f29115feded4c3c7d81932ac09a9b5e908f",
           "source": "SKILL.md",
-          "sourceSha256": "2ecaa2445dbb4089dee4b54d3663f340117de7ad0990973c60e9044838619dee"
+          "sourceSha256": "b2ced2711af3bbcc661b74a4f5dfa09a5bf0d1526a7ccbf16faeb0c43b8b9c78"
         }
       ]
     },
     {
       "id": "semantic-atlas-camera",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "entry": "techniques/semantic-atlas-camera/REFERENCE.md",
       "files": [
         {
@@ -328,6 +346,12 @@
           "sourceSha256": "4431c5c2086b62ce0afc7f83bdfeb57f1cafc330dd8eb1bb184663965b9ad665"
         },
         {
+          "path": "references/progressive-scale.md",
+          "sha256": "7ae432ccbc3f2a881ab2e55ea4f234b792544df6417580ee124686d26301eef5",
+          "source": "references/progressive-scale.md",
+          "sourceSha256": "7ae432ccbc3f2a881ab2e55ea4f234b792544df6417580ee124686d26301eef5"
+        },
+        {
           "path": "scripts/atlas-camera.mjs",
           "sha256": "2c9a5a2755f04eade644ff1e8acefc4de0a63bcab1a41905bbaf0c392193d87c",
           "source": "scripts/atlas-camera.mjs",
@@ -335,9 +359,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "c1e216ee085d8db55c4c5bf0ab90bb1968e7ef5e8b3d7cc1609c6e6e244647da",
+          "sha256": "8acc2d288bcf9be9b5a2d64c187ff83e5870fb365c89c945d2130df3073dd810",
           "source": "SKILL.md",
-          "sourceSha256": "a35b0de371be9510a0b1367976eac9802b6d4fecceebdbaf9b6fcd761b3a00e5"
+          "sourceSha256": "372f92a53e658bc3a799fcdda0639e92fc6f916337df4d4d0d22d67d1726d36e"
         }
       ]
     },
@@ -386,7 +410,7 @@
     },
     {
       "id": "palette-led-montage",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "entry": "techniques/palette-led-montage/REFERENCE.md",
       "files": [
         {
@@ -397,15 +421,15 @@
         },
         {
           "path": "references/shot-score.md",
-          "sha256": "d8e9399e458e6c17169eeb3f4ee9719405aae4422da104dbfc73311de48e41f4",
+          "sha256": "356a64fd77fa6c8c6c726087fc66e303a034eba924d59de28f069ccdea5b7638",
           "source": "references/shot-score.md",
-          "sourceSha256": "d8e9399e458e6c17169eeb3f4ee9719405aae4422da104dbfc73311de48e41f4"
+          "sourceSha256": "356a64fd77fa6c8c6c726087fc66e303a034eba924d59de28f069ccdea5b7638"
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "98eda6814a459612fde801dc78d9c7f04c097bc1bdbb08c739a873a3eced8b2d",
+          "sha256": "1996a24fa4e2c68888d8912148a47187dff9bd101fa271ceea5bd8b132644bc6",
           "source": "SKILL.md",
-          "sourceSha256": "7f732dab38cfc8119fc8d21a1ca3e7c9e2742f878880a69c5110df6c9912ede9"
+          "sourceSha256": "82043c1a403d14aa80f9b02ca752c99f8d4eb087f986f84894d2308f80cb7aff"
         }
       ]
     },

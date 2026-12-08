@@ -40,13 +40,13 @@ Six original vector studies show different approaches to form, depth, rhythm and
 | [Cursor-led UI Demo](skills/cursor-led-ui-demo/SKILL.md) | A real action, its visible result, and its place in the application |
 | [Synchronized Comparison](skills/synchronized-comparison/SKILL.md) | Measured or simulated outcomes with shared scales and honest time or category reveals |
 | [Causal Scan Trace](skills/causal-scan-trace/SKILL.md) | How one operation drives output histories or several derived views with explicit units and transforms |
-| [Field Flow Overlay](skills/field-flow-overlay/SKILL.md) | Spatial quantities and data-derived direction |
-| [Semantic Atlas Camera](skills/semantic-atlas-camera/SKILL.md) | Relationships in a stable map through purposeful camera movement |
+| [Field Flow Overlay](skills/field-flow-overlay/SKILL.md) | Spatial values encoded as calibrated color, surface geometry and supported direction |
+| [Semantic Atlas Camera](skills/semantic-atlas-camera/SKILL.md) | Stable relationships and construction identity across local and aggregate views |
 | [Reactive Icon Field](skills/reactive-icon-field/SKILL.md) | Verified local, boundary and material feedback that distinguishes activity from measured progress |
-| [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | Coherent product geometry with optional raster materials and independent visibility passes |
+| [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | Coherent geometry with rest-pose deformation, raster materials and independent visibility |
 | [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | Meaningful groups, layers and spatial media surfaces with coherent transforms and shared content time |
 | [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | Readable text arrivals, local semantic replacements and sentence continuity across cuts |
-| [Palette-led Montage](skills/palette-led-montage/SKILL.md) | Meaningful media views connected by palette, framing and deliberate cuts |
+| [Palette-led Montage](skills/palette-led-montage/SKILL.md) | Meaningful media views with separate window masks, internal crops and deliberate cuts |
 | [Layered Mask Reveal](skills/layered-mask-reveal/SKILL.md) | Meaningful hidden content exposed through stable openings or a coherent moving cover |
 | [Subject Registered Overlays](skills/subject-registered-overlays/SKILL.md) | Feature callouts and masks that remain attached to a moving subject |
 | [Figure-ground Inversion](skills/figure-ground-inversion/SKILL.md) | A meaningful silhouette that stays readable across complementary two-tone regions |

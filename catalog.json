@@ -49,9 +49,9 @@
     {
       "id": "cinematic-point-cloud",
       "name": "Cinematic Point Cloud",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "path": "skills/cinematic-point-cloud",
-      "description": "Adapt coherent point geometry to the product, with optional stable raster materials and independent visibility fields; keep image texture separate from geometric identity.",
+      "description": "Adapt coherent point geometry with optional rest-pose deformation, raster materials and visibility fields; preserve identity independently of image texture.",
       "tags": [
         "point-cloud",
         "morph",
@@ -205,9 +205,9 @@
     {
       "id": "field-flow-overlay",
       "name": "Field Flow Overlay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "skills/field-flow-overlay",
-      "description": "Explain spatial quantities through calibrated scalar color and data-derived vector direction.",
+      "description": "Explain spatial quantities through calibrated scalar color, optional field-driven surface geometry and data-derived direction.",
       "tags": [
         "field",
         "flow",
@@ -232,9 +232,9 @@
     {
       "id": "semantic-atlas-camera",
       "name": "Semantic Atlas Camera",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "skills/semantic-atlas-camera",
-      "description": "Orient, focus and return within a meaningful stable map with one coherent camera.",
+      "description": "Orient within meaningful stable maps and preserve construction identity while moving between local and aggregate scales.",
       "tags": [
         "map",
         "camera",
@@ -284,9 +284,9 @@
     {
       "id": "palette-led-montage",
       "name": "Palette-led Montage",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "skills/palette-led-montage",
-      "description": "Unify meaningful media views through product-specific palette roles, framing relationships and deliberate editorial cuts.",
+      "description": "Unify meaningful media views through palette roles, independent region masks and internal crops, and deliberate editorial cuts.",
       "tags": [
         "footage",
         "palette",

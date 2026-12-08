@@ -40,13 +40,13 @@ https://github.com/user-attachments/assets/e4fe2b5b-26d7-4407-b4eb-aa8d132c8a95
 | [Cursor-led UI Demo](skills/cursor-led-ui-demo/SKILL.md) | 用真实操作、可见响应和上下文回归展示产品怎么用 |
 | [Synchronized Comparison](skills/synchronized-comparison/SKILL.md) | 以共同尺度展示实测或仿真差异，区分证据时间与分类图表的揭示顺序 |
 | [Causal Scan Trace](skills/causal-scan-trace/SKILL.md) | 由同一处理状态驱动累积输出或多个派生视图，明确各自单位与坐标映射 |
-| [Field Flow Overlay](skills/field-flow-overlay/SKILL.md) | 用明确的颜色标尺和方向表达空间数据 |
-| [Semantic Atlas Camera](skills/semantic-atlas-camera/SKILL.md) | 在稳定的系统地图中聚焦、巡视并交代各部分关系 |
+| [Field Flow Overlay](skills/field-flow-overlay/SKILL.md) | 用校准的颜色、表面几何和有依据的方向表达空间量 |
+| [Semantic Atlas Camera](skills/semantic-atlas-camera/SKILL.md) | 在局部与整体视野间保留空间关系、构建状态和对象身份 |
 | [Reactive Icon Field](skills/reactive-icon-field/SKILL.md) | 真实事件的局部、边界与材质反馈，区分活动提示和实测进度 |
-| [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | 以稳定点身份组织产品几何，按需加入栅格材质与独立的可见性扫过 |
+| [Cinematic Point Cloud](skills/cinematic-point-cloud/SKILL.md) | 稳定几何与静止坐标变形，按需组合栅格材质和独立可见性 |
 | [Spatial Interface Motion](skills/spatial-interface-motion/SKILL.md) | 用共享坐标组织单元、层级和空间显示面，让内容、反射与环境响应共用时间 |
 | [Soft Type Reveals](skills/soft-type-reveals/SKILL.md) | 清晰的文字入场、局部语义替换，以及跨镜头保持稳定的句子 |
-| [Palette-led Montage](skills/palette-led-montage/SKILL.md) | 用配色角色、取景关系和剪辑节奏组织有意义的素材 |
+| [Palette-led Montage](skills/palette-led-montage/SKILL.md) | 把窗口遮罩、内部取景和剪辑分开组织，保持素材关系清晰 |
 | [分层遮罩揭示](skills/layered-mask-reveal/SKILL.md) | 用稳定开孔或一致的覆盖层运动，逐步呈现有意义的隐藏内容 |
 | [主体跟随标注](skills/subject-registered-overlays/SKILL.md) | 让特征标注与遮罩随主体运动，并正确处理遮挡和切镜 |
 | [图底反相](skills/figure-ground-inversion/SKILL.md) | 通过互补遮罩，让有意义的轮廓在双明暗区域中保持可辨识 |

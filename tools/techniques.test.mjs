@@ -9,6 +9,8 @@ import { selectionAt, waveAt, fieldAt } from '../skills/reactive-icon-field/scri
 import { revealAlpha, halfPlaneCoverage, projectPoint as maskPoint, unprojectPoint } from '../skills/layered-mask-reveal/scripts/coverage.mjs';
 import { polarityCoverage } from '../skills/figure-ground-inversion/scripts/polarity.mjs';
 
+import { axialDeform } from '../skills/cinematic-point-cloud/scripts/rest-deformation.mjs';
+
 const near = (a, b, tolerance = 1e-10) => assert(Math.abs(a - b) <= tolerance, `${a} differs from ${b}`);
 
 test('complementary masks preserve both field polarities and expose sampling limits', () => {
@@ -140,4 +142,26 @@ test('feedback travels after the event, decays, and never erases the selected st
   const future = { ...event, eventTime: 10 };
   near(fieldAt([point], 2.1, [event, future], { maxEvents: 1 })[0], 0.3);
   near(fieldAt([point], 2.1, [event, event, event], { limit: 0.4 })[0], 0.4);
+});
+
+
+test('rest-space deformation preserves axis and radius independently of evaluation history', () => {
+  const origin = [3, -2, 1], axis = [2, -1, 3], n = axis.map(x => x / Math.hypot(...axis));
+  const rest = Object.freeze([5, 4, -3]);
+  const dot = v => v.reduce((sum, x, i) => sum + x * n[i], 0);
+  const delta = rest.map((x, i) => x - origin[i]);
+  const options = { origin, axis, profile: s => s * 0.13 };
+  const expected = axialDeform(rest, { ...options, angle: 0.7 });
+  for (const angle of [0.7, -2, 1, 0.2, 0.7]) {
+    const changed = axialDeform(rest, { ...options, angle }).map((x, i) => x - origin[i]);
+    near(dot(changed), dot(delta));
+    near(Math.hypot(...changed), Math.hypot(...delta));
+  }
+  assert.deepEqual(axialDeform(rest, { ...options, angle: 0.7 }), expected);
+  assert.deepEqual(axialDeform(rest, { ...options, angle: 0 }), rest);
+  const onAxis = origin.map((x, i) => x + 4 * n[i]);
+  axialDeform(onAxis, { ...options, angle: 1.9 }).forEach((x, i) => near(x, onAxis[i]));
+  axialDeform(rest, { ...options, axis: axis.map(x => x * 10), angle: 0.7 }).forEach((x, i) => near(x, expected[i]));
+  assert.throws(() => axialDeform(rest, { axis: [0, 0, 0] }), /axis/);
+  assert.throws(() => axialDeform(rest, { profile: () => NaN }), /finite/);
 });

@@ -68,3 +68,15 @@ Use a visibility pass when the object should stay in place while attention trave
 Drive the field and any visible guide from the same position and presentation clock. Keep the guide registered through camera movement. Define the width, falloff, maximum intensity and visibility left behind the pass. Do not erase a feature before its reading interval is complete or brighten overlapping passes without a bound. Keep text in a separate stable reading layer.
 
 Distinguish revelation from transformation: a feature becoming visible has not changed shape, completed work or passed a test. Label an illustrative diagnostic-like sweep when it could be read as measured evidence. Verify leading edge, maximum overlap, trailing edge and settled endpoint; track several identities to confirm that the material pass did not recreate the geometry. Do not prescribe a central emblem, radial ring, pseudo-code backdrop or repeated scan cadence for every product.
+
+## Optional deformation from a rest pose
+
+A spatially varying rotation can make subregions move differently while preserving one recognizable form. Use it only when the axis and affected region serve the current explanation or visual brief. It does not require a particular subject, voxel material, band count, or fixed choreography.
+
+Store each sample's immutable rest position `p0` and stable ID. Choose an origin `c` and a unit axis `n`. Derive its axial coordinate `s = dot(p0-c, n)` and radial component `r = p0-c-s*n` once. Evaluate `p(t) = c + s*n + rotateAroundAxis(r, n, envelope(t)*profile(s))` from absolute time. The profile may be smooth or piecewise; its boundaries follow the intended structure. A temporary effect uses a bounded envelope that reaches zero at the declared rest endpoints.
+
+Use [axialDeform](../scripts/rest-deformation.mjs) with the immutable `[x, y, z]`, `origin`, `axis`, an `angle` in radians, and a pure `profile(s)`. The helper normalizes a nonzero axis and returns a new coordinate. Supply `angle = amplitude * envelope(time)` from absolute time; retain IDs alongside the coordinates. It does not transform normals or solve elasticity.
+
+Derive band membership from rest coordinates. Do not assign a sample to a new band from its deformed position or apply each frame's rotation on top of the previous frame. Those choices can create drift, seam changes and frame-rate dependence. If two regions need different pivots or translations, declare them explicitly and retain ownership through the transition.
+
+Keep geometry identity separate from cell size, raster grain and lighting. Update normals consistently with the deformation when the renderer uses them. Inspect the axis, seams, silhouette, depth ordering and return pose; a striking midpoint is insufficient if the shape fails to recover. Use restrained deformation or settled states when continuous twisting would obscure the meaning or violate the delivery's motion preferences.

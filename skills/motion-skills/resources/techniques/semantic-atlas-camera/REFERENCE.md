@@ -34,6 +34,7 @@ For reduced motion, keep the map stationary and switch emphasis locally, or use 
 
 - [Camera and handoff reference](references/camera.md): framing, timing, API, and transition checks.
 - [Causal construction reference](references/causal-construction.md): explain a local mechanism through one meaningful variable and its invariants.
+- [Progressive scale reference](references/progressive-scale.md): explain a local construction rule, then preserve identities while revealing the larger structure.
 - [Original neutral template](assets/templates/reference.svg): demonstrate focus hierarchy, not a storyboard or a required map shape.
 - [Deterministic camera helpers](scripts/atlas-camera.mjs): fit bounds, sample a camera, and project points without renderer dependencies.
 

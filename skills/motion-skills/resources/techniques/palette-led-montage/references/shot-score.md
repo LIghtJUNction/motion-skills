@@ -63,3 +63,13 @@ Treat chapter state as one transaction: source selection, crop, palette values a
 | The ending repeats, flashes or truncates a caption | Inspect the last source frames and the last fully readable state |
 
 Play the finished montage at its delivery size. Inspect audio only if an audio track exists and has been heard. A contact sheet supports layout and boundary analysis; it does not establish playback smoothness or sound synchronization.
+
+## Separate a region boundary from the media inside it
+
+For a collage or multiple fixed editorial windows, give each region an ID and record three independent choices: its layout transform, its clipping mask in region-local coordinates, and the crop-to-region transform of its media. A content pan changes the third choice. It should not drag the intended window boundary or global captions along with it. Move or resize the mask only when a reveal or layout change is part of the explanation.
+
+Choose the number, shape and area of regions from their editorial roles. Preserve a readable hierarchy and omit decorative windows that add no relationship. This method does not require a dense collage, a distressed surface, moving text fragments or a repeating layout.
+
+Check media coverage over the full internal motion range. A bounded pan needs sufficient source pixels; a wrap or repeat is an explicit editorial treatment whose seam must be inspected. Keep subject-attached annotations in the same source-to-region transform and global captions in screen space. Record a separate source-time map for independently moving media so that a shared arrangement does not imply simultaneous evidence.
+
+Inspect the region edge, overlapping regions, largest internal displacement and final delivery crop. Check mask edges independently from interior texture motion. If the intended effect changes coverage, assign that reveal its own state and timing rather than hiding it inside a crop animation.

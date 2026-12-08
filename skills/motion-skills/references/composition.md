@@ -41,6 +41,9 @@ These are conditional relationships, not ready-made scene orders.
 | Local feedback + state views | Derive auxiliary readouts from the same event state; use causal traces when an operation must explain dependent history | Unrelated numbers, an unverified waveform or decorative material motion presented as measurement |
 | Contrast field + reveal | Keep polarity and visibility as separate operations with shared subject coordinates | Treating color inversion as alpha uncovering or changing evidence colors |
 | Spatial media + boundary feedback | Share media and target transforms; retain a crisp reading layer | Independent reflection timing or a decorative halo presented as progress |
+| Field surface + atlas | Preserve model time, driver delay and a world landmark through a registered camera move | Mistaking lighting for a scalar value or camera motion for a surface response |
+| Construction + overview | Evaluate one constructed set and its counts, then change camera scale independently | Rebuilding identities or continuously pumping the fit at every birth event |
+| Fixed montage region + annotation | Keep the window mask fixed; map subject callouts with the internal media crop | Dragging global captions or the region edge with a content pan |
 | Geometry + type | Preserve the product shape while the main message becomes readable | A generic shape loop competing with a long paragraph |
 
 ## Attention, rhythm and sound

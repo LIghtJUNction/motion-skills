@@ -85,6 +85,8 @@ Treat the drawing helper as a technical implementation of the bundled study. Its
 
 The drawing helper uses a 1920 × 1080 design space. Scale and position the Canvas2D context to fit the delivery canvas before calling it. Use a uniform scale with padding when preserving the composition across aspect ratios.
 
+For optional spatially varying rotation, [rest-deformation.mjs](scripts/rest-deformation.mjs) evaluates `axialDeform(rest, options)` directly from rest coordinates. Read the [rest-pose rules](references/motion.md) before choosing an axis, profile and finite time envelope.
+
 ## Acceptance
 
 - With product names and logos hidden, the main forms and actions still communicate the intended product task or result. If the same sequence could be relabeled as an unrelated product without meaningful changes, redesign the story and geometry before final export.

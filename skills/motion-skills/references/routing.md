@@ -36,8 +36,8 @@ The authoring child decides what reference material and validations the new tech
 | `interaction` | `ui-capture` or `ui-model` | Show an action and visible response; label a model as illustrative |
 | `comparison` | `paired-measurements`, `paired-simulation` or `category-measurements` | Match conditions and scales; synchronize evolving evidence and keep categorical reveals separate from observation time |
 | `mechanism` | `process-trace` or `equation-model` | Show an operation and dependent output histories; derive several channels from one state with explicit units and transforms |
-| `spatial-navigation` | `semantic-map` | Navigate meaningful stable relationships |
-| `field-dynamics` | `scalar-field` or `vector-field` | Encode known quantities; a scalar field supplies no flow direction |
+| `spatial-navigation` | `semantic-map` | Navigate stable relationships; preserve construction state across changes of scale |
+| `field-dynamics` | `scalar-field` or `vector-field` | Encode known quantities as color or calibrated geometry; a scalar field supplies no flow direction |
 | `interaction-feedback` | `feedback-events` | Connect a semantic action to local and surrounding responses |
 | `structure` | `interface-structure` | Expose hierarchy or layers the audience needs to understand |
 | `abstract-identity` | `custom-geometry` | Use geometry rooted in the product, with an explicit communicative role |

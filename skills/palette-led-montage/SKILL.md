@@ -28,7 +28,7 @@ Read [the shot score](references/shot-score.md) before binding source ranges, pa
 ## Build the edit
 
 1. Establish safe margins, focal scale and quiet areas for any labels. Derive aspect ratio and viewport proportions from the delivery and source content. Keep source motion legible within each crop.
-2. Hold editorial anchors still while the media moves. Give layout and crop ownership to one compositor; keep screen-space captions and palette annotations outside source-camera transforms. Avoid adding camera drift merely to animate footage that already moves.
+2. Separate each fixed region mask from the crop transform of the media inside it, following the [shot score](references/shot-score.md). Hold editorial anchors still while the media moves. Give layout and crop ownership to one compositor; keep screen-space captions and palette annotations outside source-camera transforms. Avoid adding camera drift merely to animate footage that already moves.
 3. Choose cuts by meaning and visual rhythm. A shared hue, value range, texture or focal position can connect a cut without suggesting that two different objects are the same object. Preserve actual identity only when the sources support it.
 4. For a coordinated chapter change, switch the selected views and their palette state on the same presentation frame. For a staggered change, specify what the retained view helps the audience understand. Do not accidentally leave old palette values over new footage.
 5. Let shot duration follow the source action, visual detail and reading load. Longer holds may suit a detail; short shots may establish context. No equal-beat schedule or fixed ending is required. Do not freeze, loop or retime a source silently when doing so would alter the claimed behavior.
