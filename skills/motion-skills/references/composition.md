@@ -29,6 +29,7 @@ These are conditional relationships, not ready-made scene orders.
 | UI demo + type | Hold the UI result while a short outcome label settles | A typing animation covering the clicked control |
 | Comparison + field overlay | Sample both fields with one experiment clock and one color scale | Independent normalization that exaggerates a difference |
 | Scan trace + atlas | Finish the trace, retain its identity, then reveal its role within the map | Moving the probe and camera simultaneously during explanation |
+| One operation + several output views | Evaluate one domain state, derive each channel, then project it with declared units and transforms | Independently tweened outputs or derived values presented as independent measurements |
 | Atlas + interface layers | Let the atlas own the camera, reveal layers after it settles | Two concurrent camera paths |
 | Reactive field + UI demo | Trigger the response from the actual UI event and keep the hit target stable | Particle celebration on every hover |
 | Geometry + type | Preserve the product shape while the main message becomes readable | A generic shape loop competing with a long paragraph |

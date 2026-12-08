@@ -30,7 +30,7 @@ These are renderable regression studies, not product recordings or three standal
 | [Fable Promo](skills/fable-promo/SKILL.md) | Named-style invocation: original product imagery, cross-media match cuts, accelerating cadence and a quiet resolution |
 | [Cursor-led UI Demo](skills/cursor-led-ui-demo/SKILL.md) | A real action, its visible result, and its place in the application |
 | [Synchronized Comparison](skills/synchronized-comparison/SKILL.md) | Measured or simulated outcomes under shared time, conditions and scales |
-| [Causal Scan Trace](skills/causal-scan-trace/SKILL.md) | How a local operation accumulates into a dependent output |
+| [Causal Scan Trace](skills/causal-scan-trace/SKILL.md) | How one operation drives output histories or several derived views with explicit units and transforms |
 | [Field Flow Overlay](skills/field-flow-overlay/SKILL.md) | Spatial quantities and data-derived direction |
 | [Semantic Atlas Camera](skills/semantic-atlas-camera/SKILL.md) | Relationships in a stable map through purposeful camera movement |
 | [Reactive Icon Field](skills/reactive-icon-field/SKILL.md) | An action's local response and its propagation through surrounding state |

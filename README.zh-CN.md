@@ -30,7 +30,7 @@ SSMCP、ztty、LMM API 的独立创意回归场景。相同配色与字体，分
 | [Fable Promo](skills/fable-promo/SKILL.md) | 说“做一个 fable 宣传片风格的视频”即可调用：跨媒介轮廓匹配、逐步加速与留白收束，内容依据主题重新创作 |
 | [Cursor-led UI Demo](skills/cursor-led-ui-demo/SKILL.md) | 用真实操作、可见响应和上下文回归展示产品怎么用 |
 | [Synchronized Comparison](skills/synchronized-comparison/SKILL.md) | 在共同时间、条件和尺度下展示实测或仿真差异 |
-| [Causal Scan Trace](skills/causal-scan-trace/SKILL.md) | 把局部处理过程与逐步累积的输出对应起来 |
+| [Causal Scan Trace](skills/causal-scan-trace/SKILL.md) | 由同一处理状态驱动累积输出或多个派生视图，明确各自单位与坐标映射 |
 | [Field Flow Overlay](skills/field-flow-overlay/SKILL.md) | 用明确的颜色标尺和方向表达空间数据 |
 | [Semantic Atlas Camera](skills/semantic-atlas-camera/SKILL.md) | 在稳定的系统地图中聚焦、巡视并交代各部分关系 |
 | [Reactive Icon Field](skills/reactive-icon-field/SKILL.md) | 将一次操作与局部反馈、周围状态传播联系起来 |

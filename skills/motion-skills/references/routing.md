@@ -29,7 +29,7 @@ For each `routing.requires_any` group in the catalog, at least one listed asset 
 | `style-fable` | Actual product brief, then newly authored subjects and media | Preserve a recognizable invariant across match cuts with a tightening middle and a long resolution |
 | `interaction` | `ui-capture` or `ui-model` | Show an action and visible response; label a model as illustrative |
 | `comparison` | `paired-measurements` or `paired-simulation` | Synchronize clocks, conditions and scales; retain evidence status |
-| `mechanism` | `process-trace` or `equation-model` | Show input, local operator and dependent accumulated output |
+| `mechanism` | `process-trace` or `equation-model` | Show an operation and dependent output histories; derive several channels from one state with explicit units and transforms |
 | `spatial-navigation` | `semantic-map` | Navigate meaningful stable relationships |
 | `field-dynamics` | `scalar-field` or `vector-field` | Encode known quantities; a scalar field supplies no flow direction |
 | `interaction-feedback` | `feedback-events` | Connect a semantic action to local and surrounding responses |

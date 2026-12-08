@@ -20,7 +20,9 @@ Drive the input position, active overlap, output head, accumulated trace, chapte
 
 Compute the result from the actual operation or supplied data. Do not separately keyframe a convincing-looking output. Preserve steps, pauses, missing observations, and failures. Easing may shape a title arrival; it must not silently change a measured result or time axis.
 
-Read [references/implementation.md](references/implementation.md) for coordinate mapping, continuous and discrete traces, timing, and the helper API.
+When several outputs explain the same operation, derive them from one evaluated state. Give each channel an explicit unit, scale and display transform while retaining the shared domain position and output identity.
+
+Read [references/implementation.md](references/implementation.md) for coordinate mapping, continuous and discrete traces, multiple derived outputs, timing, and the helper API.
 
 ## Make the cause readable
 
@@ -51,7 +53,7 @@ Return the final domain position, last output value, visible history, focal iden
 ## Acceptance
 
 - At any inspected frame, explain why the current output has that value.
-- Confirm that input, probe, and output use the same domain position and scale.
+- Confirm that input, probe and every output use the same domain position. Check each output's declared scale and transform independently when its units differ.
 - Check a boundary, a discontinuity, a mode change, and the final frame.
 - Keep unsupported or illustrative claims visibly distinguishable from measurements.
 - Inspect at the delivery size; preserve a readable causal anchor and sufficient contrast.

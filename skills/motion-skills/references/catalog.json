@@ -175,9 +175,9 @@
     {
       "id": "causal-scan-trace",
       "name": "Causal Scan Trace",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "skills/causal-scan-trace",
-      "description": "Connect a local operation to a dependent accumulated output with a stable probe and shared time.",
+      "description": "Connect one local operation to dependent output histories or several derived views, using shared state and explicit channel units and transforms.",
       "tags": [
         "mechanism",
         "trace",

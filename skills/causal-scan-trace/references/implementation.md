@@ -25,6 +25,14 @@ Carry the probe identity and alignment into the next mode. Bring the next input 
 
 A phase boundary can be quick while the result remains readable. Treat an orientation interval, a sweep, and a result hold as adjustable allocations, not mandatory scenes. If a product is understood better by one event than a sweep, end after that event.
 
+## Derive several outputs from one state
+
+When one operation has several meaningful outputs, evaluate the shared domain state once and derive each output from it. For state `z(q)`, define each value as `y_j(q) = f_j(z(q))` and map it into its display space with an explicit transform `T_j`. Bind every output head, connector and revealed history to the same `q`; do not animate the channels with independent tweens.
+
+Declare each channel's identity, units, evaluator, bounds and evidence status. A shared color or line pattern may connect an input component to its output; reserve that encoding for the relationship. Use separate scales when the quantities differ. Different projections or derived quantities must not appear to be independent measurements.
+
+Reveal each channel only through the current domain position, preserving discontinuities and missing values. At a pause, boundary or mode change, check all channels against the same source state. Keep the camera settled while the viewer learns the coupling. Choose output count, geometry and explanation order from the product; no particular driver shape, projection plane, color pair or simultaneous entrance is required.
+
 ## Pure module
 
 Import [scan-trace.mjs](../scripts/scan-trace.mjs) into any JavaScript renderer. All coordinates and units belong to the caller. The module has no palette, canvas size, clock source, random source, or hidden mutable state.
