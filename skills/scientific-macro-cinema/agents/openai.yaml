@@ -1,4 +1,4 @@
 interface:
   display_name: "Scientific Macro Cinema"
-  short_description: "Reveal scale and structure through macro scenes"
-  default_prompt: "Use $scientific-macro-cinema to make the supplied small-scale mechanism visible with honest scale, stable identities, and a product-specific scene."
+  short_description: "Direct grounded, realistic small-scale material scenes"
+  default_prompt: "Use $scientific-macro-cinema to create an original macro scene with coherent contact, refraction, focus and event timing; distinguish authored imagery from observed scientific evidence."

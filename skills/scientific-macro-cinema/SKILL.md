@@ -1,6 +1,6 @@
 ---
 name: scientific-macro-cinema
-description: Reveal small-scale structures and interactions through original macro scenes with stable identities, controlled focus, and explicit scale. Use for microscopic, material, modular or scientific mechanisms when inspection of small parts explains the product. Ground geometry and claims in supplied evidence, distinguish illustration from measurement, and adapt the scene instead of reusing generic cells or particles.
+description: Create original small-scale material scenes with grounded contact, coherent refraction, controlled focus and stable identities. Use for scientific mechanisms, observational tabletop studies, droplets or other realistic macro subjects when the close view reveals a meaningful interaction. Ground claims in evidence, declare authored approximations, and rebuild the subject and event for each brief.
 ---
 
 # Scientific Macro Cinema
@@ -38,6 +38,14 @@ Drive motion from the stated mechanism. Preserve component count and identity wh
 
 A cutaway, magnified inset or split view can explain a hidden part without an extreme camera move. Declare a cutaway as a view operation; do not suggest the object physically opened if it did not. Keep inset and main-view timestamps aligned.
 
+## Direct observational realism
+
+For a realistic macro request, read [observational realism](references/observational-realism.md) before selecting the renderer. Establish the support surface, material boundary, light sources and focal depth together. A transparent subject must refract or reflect its actual surroundings; its contact region must agree with its geometry and shadow.
+
+Keep the camera quiet while the material changes. Show the input position and let the visible response propagate from that location, preserving intermediate structures and the aftermath. When combining `material-event-cinema`, give it ownership of the event clock and phase boundaries; this skill owns optical appearance, framing, focus and scale. Both consume the same contact time and persistent subject state.
+
+Render the least forgiving view first: a transparent boundary over a textured support, the first contact, and the developed material. Inspect them at the delivery size before extending the sequence. Revise geometry, light or the material model when the image reads as a floating solid, a flat overlay or a uniformly glowing rim. Use the reference's observation method while authoring a new subject, support, event and composition.
+
 ## Compose and hand off
 
 Return `exitState` with the focal/component ids, poses, camera projection, scale calibration, model/display time, evidence qualification and final interaction state. Preserve that identity when moving from the enlarged unit back to its host or handing it to a diagram. Recalculate scale when the projection changes.
@@ -53,3 +61,4 @@ For reduced motion, use a stable overview plus an enlarged inset, step between a
 - Verify the scale cue at the specified depth and final projection. Remove it if calibration is unavailable or misleading.
 - Inspect before/contact/after frames at delivery size. Keep the event readable without relying on blur, glow, tiny labels or an uninterrupted camera flight.
 - Verify stable identities across the detail and overview. Inspect the final pose, held reading interval and reduced-motion view separately.
+- For observational realism, inspect substrate distortion, contact, reflection shape and focus together; track the response from its visible origin through the held aftermath. Keep frame review, full playback and heard sound review distinct.

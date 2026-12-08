@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "d6b6030e7e10120678dac6b52fbc6d7e129ca0a894728a3021c7be89258b4109",
+  "catalogDigest": "f437db429b50d74e945d84538ce55cae6751cee4e233195996a3100736716476",
   "techniques": [
     {
       "id": "fable-promo",
@@ -944,7 +944,7 @@
     },
     {
       "id": "scientific-macro-cinema",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "entry": "techniques/scientific-macro-cinema/REFERENCE.md",
       "files": [
         {
@@ -954,6 +954,12 @@
           "sourceSha256": "9784087ef0823e311d9530464ea7b231b850852f5008a8330e3e398ad54749c9"
         },
         {
+          "path": "references/observational-realism.md",
+          "sha256": "ff2d76df2b175f028fdeca46ef85a91dadc7b4f66f59a93b99c87a3e5cf19c27",
+          "source": "references/observational-realism.md",
+          "sourceSha256": "ff2d76df2b175f028fdeca46ef85a91dadc7b4f66f59a93b99c87a3e5cf19c27"
+        },
+        {
           "path": "references/scale-and-focus.md",
           "sha256": "f68e369f4d406d215e716525a4342165a333c39103b4bb4a1dda6b2deee13b6d",
           "source": "references/scale-and-focus.md",
@@ -961,9 +967,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "dbf2fb1a237bbb826e42a84296f1c1601c02d31bc8a621d51ba33d3c9c630863",
+          "sha256": "797155ab78e1e08d9eb8211b2b6beac3ac594c719d7d8d8049924e15b98972ea",
           "source": "SKILL.md",
-          "sourceSha256": "fbe73fc6315234ce95ab2dac801dfeebe3919e93faaae1ca0f99f58f0b9a38b7"
+          "sourceSha256": "4984b2aff189a2799b991727ae90afd6073984c0874b5183346302302c3a30da"
         }
       ]
     },

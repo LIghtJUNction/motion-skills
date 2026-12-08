@@ -868,14 +868,17 @@
     {
       "id": "scientific-macro-cinema",
       "name": "Scientific Macro Cinema",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "skills/scientific-macro-cinema",
-      "description": "Reveal small-scale structures and interactions through original macro scenes with stable identities, controlled focus, and explicit scale. Use for microscopic, material, modular or scientific mechanisms when inspection of small parts explains the product. Ground geometry and claims in supplied evidence, distinguish illustration from measurement, and adapt the scene instead of reusing generic cells or particles.",
+      "description": "Create original small-scale material scenes with grounded contact, coherent refraction, controlled focus and stable identities. Use for scientific mechanisms, observational tabletop studies, droplets or other realistic macro subjects when the close view reveals a meaningful interaction. Ground claims in evidence, declare authored approximations, and rebuild the subject and event for each brief.",
       "tags": [
         "macro",
         "scale",
         "focus",
-        "mechanism"
+        "mechanism",
+        "contact",
+        "refraction",
+        "observational-realism"
       ],
       "preview": "skills/scientific-macro-cinema/assets/templates/reference.svg",
       "kind": "visual",
@@ -896,7 +899,11 @@
         "科学微距",
         "微观结构",
         "scientific macro",
-        "microscopic cinema"
+        "microscopic cinema",
+        "写实微距",
+        "液滴微距",
+        "realistic macro",
+        "observational macro"
       ]
     },
     {
