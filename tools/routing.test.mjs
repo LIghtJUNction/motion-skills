@@ -1,11 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, mkdtempSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
+import { readFileSync, mkdtempSync, mkdirSync, writeFileSync, rmSync, cpSync, readdirSync, statSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join, dirname } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { join, dirname, resolve, sep } from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { execFileSync } from 'node:child_process';
 import { routeBrief } from '../skills/motion-skills/scripts/route-skills.mjs';
 import { resolveSkills } from '../skills/motion-skills/scripts/resolve-skills.mjs';
+import { syncMasterResources } from './sync-master-resources.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const catalog = JSON.parse(readFileSync(join(root, 'catalog.json'), 'utf8'));
@@ -134,4 +136,145 @@ test('style requests cannot turn existing-video delivery into production', () =>
   assert.deepEqual(ids(result), ['github-video-embed']);
   assert.throws(() => route({ style: ['fable'] }), /style must be a string/);
   assert.throws(() => route({ prompt: {} }), /prompt must be a string/);
+});
+
+test('reusable-skill requests select authoring without routing product production', () => {
+  for (const brief of [
+    { mode: 'create-skill' },
+    { prompt: '从这个视频提取一个独立技能' },
+    { prompt: '新增一个动效技能' },
+    { prompt: 'Create a reusable motion skill from this clip' },
+    { prompt: 'Turn this reference into a new animation skill' },
+    { requested_skills: ['create-motion-skill'] },
+    { goals: ['create-motion-skill'] },
+  ]) {
+    const result = route(brief);
+    assert.equal(result.mode, 'create-skill');
+    assert.deepEqual(ids(result), ['create-motion-skill']);
+    assert.equal(result.proposals[0].candidates[0].role, 'author');
+    assert.deepEqual(result.requirements, []);
+  }
+});
+
+test('authoring inference respects exclusions, negation and explicit task stages', () => {
+  for (const prompt of [
+    '用这个技能制作一个视频', '使用视频制作技能做一个宣传片',
+    'Create a video using this skill', '不要创建新技能，给产品做一个视频',
+    'Do not create a new motion skill; make a video',
+  ]) assert.equal(route({ prompt }).mode, 'produce');
+  const excluded = route({ mode: 'create-skill', avoid_skills: ['create-motion-skill'] });
+  assert.deepEqual(ids(excluded), []);
+  assert(excluded.requirements.includes('Excluded by the brief'));
+  const absent = available.map(item => item.id === 'create-motion-skill' ? { ...item, installed: false, status: 'missing' } : item);
+  assert.deepEqual(ids(routeBrief({ mode: 'create-skill' }, catalog, absent)), []);
+  const production = route({ mode: 'produce', requested_skills: ['create-motion-skill'] });
+  assert.equal(production.explicit_requests[0].eligible, false);
+  const delivery = route({ mode: 'publish-existing', prompt: 'create a new motion skill', publication_authorized: true, assets: [asset('finished-video')] });
+  assert.deepEqual(ids(delivery), ['github-video-embed']);
+  assert.equal(route({ mode: 'list', prompt: '新增一个技能' }).mode, 'list');
+});
+
+function walkFiles(dir) {
+  return readdirSync(dir, { withFileTypes: true }).flatMap(entry =>
+    entry.isDirectory() ? walkFiles(join(dir, entry.name)) : [join(dir, entry.name)]);
+}
+
+function isolatedDirector(name = 'motion-skills') {
+  const dir = mkdtempSync(join(tmpdir(), 'motion-single-entry-'));
+  const installed = join(dir, name);
+  cpSync(join(root, 'skills/motion-skills'), installed, { recursive: true });
+  return { dir, installed, resourcesRoot: join(installed, 'resources') };
+}
+
+test('the committed offline library matches its authoring packages and catalog', async () => {
+  await syncMasterResources({ check: true });
+});
+
+test('copying only the director supports listing, routing, helpers and all local references offline', async () => {
+  // Rename the package too: hosts may not preserve the original directory name.
+  const { dir, installed, resourcesRoot } = isolatedDirector('skill-host-renamed');
+  try {
+    const listed = JSON.parse(execFileSync(process.execPath, [join(installed, 'scripts/list-skills.mjs')], { cwd: dir, encoding: 'utf8' }));
+    assert.deepEqual(listed.map(item => item.id), catalog.skills.filter(item => item.kind !== 'orchestrator').map(item => item.id));
+    assert(listed.every(item => item.installed && item.status === 'bundled' && item.source === 'bundled'));
+    assert.deepEqual(walkFiles(installed).filter(path => path.endsWith(`${sep}SKILL.md`)), [join(installed, 'SKILL.md')]);
+    assert.equal(walkFiles(resourcesRoot).filter(path => path.includes(`${sep}agents${sep}`)).length, 0);
+    const briefPath = join(dir, 'brief.json');
+    writeFileSync(briefPath, JSON.stringify({ goals: ['interaction'], assets: [asset('ui-model')] }));
+    const routed = JSON.parse(execFileSync(process.execPath, [join(installed, 'scripts/route-skills.mjs'), briefPath], { cwd: dir, encoding: 'utf8' }));
+    assert.deepEqual(ids(routed), ['cursor-led-ui-demo']);
+    const selected = routed.proposals[0].candidates[0];
+    assert.equal(selected.path, join(resourcesRoot, 'techniques/cursor-led-ui-demo/REFERENCE.md'));
+    assert.equal(selected.package_root, dirname(selected.path));
+    const helper = await import(pathToFileURL(join(selected.package_root, 'scripts/ui-demo.mjs')));
+    assert.deepEqual(helper.cursorPoint(0.5, { start: 0, duration: 1, from: [0, 0], to: [1, 1] }), [0.5, 0.5]);
+    assert(readFileSync(join(selected.package_root, 'assets/templates/reference.svg'), 'utf8').includes('<svg'));
+    const delivery = listed.find(item => item.id === 'github-video-embed');
+    const help = execFileSync('python3', [join(delivery.package_root, 'scripts/video-embed.py'), '--help'], { cwd: dir, encoding: 'utf8' });
+    assert.match(help, /usage:/i);
+    writeFileSync(briefPath, JSON.stringify({ mode: 'create-skill' }));
+    const authoring = JSON.parse(execFileSync(process.execPath, [join(installed, 'scripts/route-skills.mjs'), briefPath], { cwd: dir, encoding: 'utf8' }));
+    assert.deepEqual(ids(authoring), ['create-motion-skill']);
+    assert(authoring.proposals[0].candidates[0].path.startsWith(resourcesRoot + sep));
+
+    // Every ordinary relative Markdown link and static module dependency must
+    // stay inside this copied package; sibling checkouts cannot mask omissions.
+    for (const file of walkFiles(installed)) {
+      if (!/\.(?:md|mjs|js)$/.test(file)) continue;
+      const source = readFileSync(file, 'utf8');
+      const targets = file.endsWith('.md')
+        ? [...source.matchAll(/!?\[[^\]]*\]\(([^)]+)\)/g)].map(match => match[1].trim().replace(/^<|>$/g, '').split(/\s+["']/)[0])
+        : [...source.matchAll(/(?:\bfrom\s*|\bimport\s*(?:\(\s*)?)["'](\.[^"']+)["']/g)].map(match => match[1]);
+      for (const raw of targets) {
+        if (/^(?:[a-z]+:|#|\/\/)/i.test(raw)) continue;
+        const target = raw.split(/[?#]/)[0];
+        if (!target) continue;
+        const path = resolve(dirname(file), decodeURIComponent(target));
+        assert(path === installed || path.startsWith(installed + sep), `${file}: dependency escapes the installed package: ${raw}`);
+        assert(statSync(path), `${file}: missing packaged dependency: ${raw}`);
+      }
+    }
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('optional siblings override the offline library but duplicate names stay ambiguous', () => {
+  const { dir, resourcesRoot } = isolatedDirector();
+  const write = folder => {
+    mkdirSync(join(dir, folder), { recursive: true });
+    writeFileSync(join(dir, folder, 'SKILL.md'), '---\nname: cursor-led-ui-demo\ndescription: Local test\n---\n');
+  };
+  const find = () => resolveSkills(catalog, dir, { resourcesRoot }).find(item => item.id === 'cursor-led-ui-demo');
+  try {
+    assert.equal(find().status, 'bundled');
+    write('skill-existing-copy');
+    assert.equal(find().status, 'installed');
+    assert.equal(find().source, 'sibling');
+    assert.equal(find().path, join(dir, 'skill-existing-copy/SKILL.md'));
+    write('cursor-led-ui-demo');
+    assert.equal(find().status, 'ambiguous');
+    assert.equal(find().installed, false);
+    assert.equal(find().path, null);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('missing, modified, mismatched and unsafe bundled resources never become ready candidates', () => {
+  const { dir, resourcesRoot } = isolatedDirector();
+  try {
+    const script = join(resourcesRoot, 'techniques/cursor-led-ui-demo/scripts/ui-demo.mjs');
+    writeFileSync(script, readFileSync(script, 'utf8') + '\n// modified after packaging\n');
+    let found = resolveSkills(catalog, dir, { resourcesRoot });
+    assert.equal(found.find(item => item.id === 'cursor-led-ui-demo').status, 'invalid-bundle');
+    assert.deepEqual(ids(routeBrief({ goals: ['interaction'], assets: [asset('ui-model')] }, catalog, found)), []);
+    rmSync(script);
+    found = resolveSkills(catalog, dir, { resourcesRoot });
+    assert.equal(found.find(item => item.id === 'cursor-led-ui-demo').installed, false);
+    const manifestPath = join(resourcesRoot, 'manifest.json');
+    const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
+    const mismatched = structuredClone(catalog);
+    mismatched.skills[0].version = '999.0.0';
+    assert.throws(() => resolveSkills(mismatched, dir, { resourcesRoot }), /disagree/);
+    manifest.techniques[0].files[0].path = '../outside';
+    writeFileSync(manifestPath, JSON.stringify(manifest));
+    assert.throws(() => resolveSkills(catalog, dir, { resourcesRoot }), /Invalid bundled file/);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
 });

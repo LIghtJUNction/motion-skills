@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Motion Skills — film preview</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#08090b;color:#f5f5f7;font:16px/1.6 system-ui,sans-serif}main{max-width:1360px;margin:0 auto;padding:56px 24px}header{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-bottom:28px}h1{font-size:clamp(22px,3vw,36px);font-weight:550;letter-spacing:-.04em;margin:0}p{color:#9da1a9;margin:12px 0}video{width:100%;display:block;aspect-ratio:16/9;background:#000}a{color:inherit;text-underline-offset:4px}nav{display:flex;gap:24px;flex-wrap:wrap;margin-top:24px}code{color:#e4e5e8}#status[hidden]{display:none}footer{margin-top:44px;color:#787d86;font-size:13px}@media(max-width:600px){main{padding:24px 16px}header{display:block}}
+</style>
+</head>
+<body><main>
+<header><h1>Motion Skills</h1><p>One intent. Open possibilities.</p></header>
+<video controls playsinline preload="metadata" aria-label="Motion Skills, 24-second promotional film"><source src="../dist/motion-skills.mp4" type="video/mp4"></video>
+<p id="status" hidden>Render the film with <code>npm run render:promo</code>, then reload this page.</p>
+<nav><a href="../dist/motion-skills.mp4" download>Download MP4</a><a href="/studio/index.html">First film: interactive study</a><a href="https://github.com/LIghtJUNction/motion-skills">Source and installation</a></nav>
+<footer>24 seconds · 1920 × 1080 · 50 fps · Original stereo score</footer>
+</main><script>
+const video=document.querySelector('video'),status=document.querySelector('#status');
+video.querySelector('source').addEventListener('error',()=>{status.hidden=false});
+video.addEventListener('error',()=>{status.hidden=false});
+video.addEventListener('loadedmetadata',()=>{status.hidden=true});
+</script></body></html>

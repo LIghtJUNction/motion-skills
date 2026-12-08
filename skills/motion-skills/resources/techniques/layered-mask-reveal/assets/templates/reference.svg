@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+<title id="title">Layer ownership study</title><desc id="desc">Three views of one neutral aperture with closed, partial and full underlayer coverage. Geometry and reveal direction are optional.</desc>
+<rect width="900" height="420" fill="#f8fafb"/>
+<text x="38" y="48" font-family="sans-serif" font-size="23" fill="#25313a">{{TITLE}}</text>
+<defs><mask id="opening"><rect width="240" height="230" fill="white"/><circle cx="85" cy="85" r="38" fill="black"/><path d="M125 60h70v125h-70zM48 150h57v35H48z" fill="black"/></mask></defs>
+<g transform="translate(38 100)"><rect width="240" height="230" fill="#25313a"/><rect width="240" height="230" fill="#d6dfe3" mask="url(#opening)"/></g>
+<g transform="translate(330 100)"><rect width="240" height="230" fill="#25313a"/><rect width="240" height="120" fill="#4d968b"/><rect width="240" height="230" fill="#d6dfe3" mask="url(#opening)"/></g>
+<g transform="translate(622 100)"><rect width="240" height="230" fill="#4d968b"/><rect width="240" height="230" fill="#d6dfe3" mask="url(#opening)"/></g>
+<text x="38" y="377" font-family="sans-serif" font-size="16" fill="#25313a">{{CAPTION}}</text>
+</svg>

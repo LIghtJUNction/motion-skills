@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#f7f7f4"/>
+  <text x="72" y="67" font-family="sans-serif" font-size="24" fill="#202320">{{TITLE}}</text>
+  <g stroke="#303630" stroke-width="2" fill="none">
+    <circle cx="176" cy="204" r="43"/>
+    <circle cx="176" cy="204" r="16"/>
+    <path d="M112 204h21m86 0h21M176 140v21m0 86v21"/>
+    <path d="M412 176h54v56h-54zm54 0h54v56h-54zm54 0h54v56h-54"/>
+    <path d="M745 149v107M745 175h56m-56 54h56"/>
+    <circle cx="815" cy="175" r="14"/>
+    <circle cx="815" cy="229" r="14"/>
+    <path d="M176 291v47h304m13-47v47h-13m299-47v47H480m0 0v42" stroke="#9caa9c"/>
+    <rect x="438" y="380" width="84" height="62" rx="8"/>
+    <path d="m466 410 11 10 19-23"/>
+  </g>
+  <text x="72" y="492" font-family="sans-serif" font-size="17" fill="#5f685f">{{CAPTION}}</text>
+</svg>

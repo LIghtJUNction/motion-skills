@@ -5,9 +5,9 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "path": "skills/motion-skills",
-      "description": "Manually direct product-specific films with original visual arguments, automatic technique composition, a shared event and reading-time plan, and inspection of actual encoded output.",
+      "description": "Install one manual director with offline technique resources; develop original visual arguments, compose shared production timing, inspect encoded output, and prepare new methods for human review without registering global children.",
       "tags": [
         "orchestrator",
         "manual",
@@ -411,6 +411,27 @@
           ]
         ],
         "role": "delivery"
+      }
+    },
+    {
+      "id": "create-motion-skill",
+      "name": "Create Motion Skill",
+      "version": "0.1.0",
+      "path": "skills/create-motion-skill",
+      "description": "Explore distinct motion mechanisms, build reusable prototypes and evidence, and prepare a content-bound human review before an authorized repository addition. Reject cosmetic variations and automatic self-approval.",
+      "tags": [
+        "authoring",
+        "ideation",
+        "human-review"
+      ],
+      "preview": "skills/create-motion-skill/assets/templates/reference.svg",
+      "kind": "authoring",
+      "routing": {
+        "goals": [
+          "create-motion-skill"
+        ],
+        "requires_any": [],
+        "role": "author"
       }
     }
   ]

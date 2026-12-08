@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Manually invoke this director to create a product-specific promotional video, explain a technical mechanism, demonstrate real interactions, list motion skills, or deliver an existing film. Automatically route and combine children from the brief and evidence, share a production timeline, and inspect the encoded result. Require a fresh narrative and visual concept; prohibit template substitution and decorative effects without a purpose.
+description: Manually invoke this director to create a product-specific promotional video, explain a technical mechanism, demonstrate real interactions, create a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; prohibit template substitution and decorative effects without a purpose.
 disable-model-invocation: true
 ---
 
@@ -12,12 +12,19 @@ Act as the director for this collection when the user invokes `$motion-skills`, 
 
 Accept natural language after the skill name. The user can provide a product or repository, audience, communication goal, available materials, duration, aspect ratio, and destination. Use known context and practical stated assumptions for missing preferences. Ask only for an actual production blocker.
 
-- `$motion-skills list`: list capabilities and installed availability.
+- `$motion-skills list`: list capabilities and their available resource paths.
 - `$motion-skills` followed by a brief: research the product, choose an original concept, compose skills, render and inspect the video.
+- `$motion-skills` followed by a request to create or extract a reusable skill: select `create-motion-skill` and follow its authoring workflow.
 - `$motion-skills` followed by an existing film and a publication request: route to the delivery child; retain the existing film.
 - A direct child invocation can pin a technique. Adapt the story and composition to the product and explain any missing input that prevents its use.
 
-Read [references/catalog.json](references/catalog.json). Run `node scripts/list-skills.mjs` from this package for availability. Children are sibling directories in the installed skills root. Load only selected children and their relevant linked references. For renamed installations, resolve an exact `name` in frontmatter within that same root. Treat duplicate names as ambiguous. Never auto-install missing code.
+Read [references/catalog.json](references/catalog.json). Run `node scripts/list-skills.mjs` from this package for availability. Installing only this entry point includes an offline technique resource library; its children are not registered as additional global skills. Load the returned `path` for each selected technique, then only its relevant linked references. Resolve helper and asset paths relative to `package_root`. Do not assume that a child is a sibling or that its instruction file is named `SKILL.md`.
+
+The resolver prefers a separately installed sibling with the exact frontmatter `name`, including host-renamed `skill-*` directories. It rejects duplicate identities before considering bundled resources. When no sibling exists, it uses the integrity-checked `resources/techniques/<id>/REFERENCE.md` copy. It never downloads code or installs children. See [references/installation.md](references/installation.md) for the single-entry package and failure behavior.
+
+## Create a reusable skill
+
+When the task is to add, extract or author a technique, route to `create-motion-skill`. Use `mode: "create-skill"` in a structured brief; clear requests such as “从这个视频提取一个独立技能” and “create a reusable motion skill” also select this stage. Read the resolved authoring instruction file and inspect the reference material before implementing its transferable rules, helpers and neutral assets. Keep source-specific scenes out of the new package. This stage produces a reusable skill; a requested demonstration film is a separate production task. Keep a new candidate as an unregistered draft until a human accepts the exact reviewed package and authorizes commit/push to the named repository and branch; neither automated checks nor model approval satisfies that gate. An explicit `produce`, `list` or `publish-existing` mode takes precedence over inferred prompt intent.
 
 ## Product-specific design is mandatory
 
@@ -30,7 +37,7 @@ Build each new film around the product's actual purpose, audience, behavior, and
 
 ## Explicit style requests
 
-When the user says “做一个 fable 宣传片风格的视频”, “Fable 风格宣传片”, “Fable-style promo” or requests that launch-film style, select `fable-promo` directly. Its own metadata allows natural-language invocation without manually invoking this director. Preserve the requested cadence and match-cut grammar while inventing all concrete content for the topic. Load further children only to serve that concept. Do not reinterpret the request as a generic typography montage or the repository's old demonstration.
+Within this director, when the user says “做一个 fable 宣传片风格的视频”, “Fable 风格宣传片”, “Fable-style promo” or requests that launch-film style, select `fable-promo` directly. Load its returned instruction path; the single-entry installation does not register a separate Fable trigger. A separately installed Fable package retains its own invocation metadata. Preserve the requested cadence and match-cut grammar while inventing all concrete content for the topic. Load further children only to serve that concept. Do not reinterpret the request as a generic typography montage or the repository's old demonstration.
 
 For the optional routing helper, pass the exact request in `prompt`, a style alias in `style`, or `fable-promo` in `requested_skills`. A product merely named Fable does not request this style. Respect explicit exclusions; delivery-only requests continue to bypass production.
 
@@ -74,7 +81,7 @@ Use one primary technique per shot and only necessary supports. The film may hav
 1. Write a brief and a concise route rationale: chosen concept, selected and rejected techniques, available proof, declared assumptions, and meaningful differences from recent work.
 2. Build a fresh shot plan with absolute start/end times, purpose, evidence, focal object, primary/supporting skills, readable hold, and entry/exit states. Share a clock in seconds, coordinate transforms, palette, type scale, and focal identity. Use [references/composition.md](references/composition.md) to prevent competing cameras or mismatched data clocks. Compile the project data with [references/production-plan.md](references/production-plan.md); resolve sound cues from the same semantic events and count text holds from the fully readable state.
 3. Read each selected child. Use its helper only where it serves the scene. Keep product content, claim sources, footage and outputs in the product project; retain neutral technique packages unchanged.
-4. Author a product-specific scene with the available renderer. The collection's renderer accepts `--scene /absolute/product-scene.mjs --plan /absolute/plan.json` and passes the compiled plan as the fifth argument of `render(ctx, seconds, width, height, plan)`. The existing `--duration SECONDS` path remains available. Scene and audio code must actually consume the shared events; the JSON supplies scheduling data, while the author implements the picture and sound. Other renderers are valid.
+4. Author a product-specific scene with the available project renderer. In a full repository checkout, the collection's renderer accepts `--scene /absolute/product-scene.mjs --plan /absolute/plan.json` and passes the compiled plan as the fifth argument of `render(ctx, seconds, width, height, plan)`. The existing `--duration SECONDS` path remains available. Scene and audio code must actually consume the shared events; the JSON supplies scheduling data, while the author implements the picture and sound. The single-entry skill includes the plan compiler, inspection helpers and technique resources, not the repository's render engine or media dependencies. Use the project's available renderer or set up the renderer required for the authorized production task.
 5. Render a lightweight preview. Inspect the whole timeline, dense transition frames, settled poses, actual text holds, and the intended viewing size. Check audio against events only when an audio track exists. Apply reduced-motion alternatives when requested.
 6. Export the requested media. Run `node scripts/inspect-delivery.mjs --video /absolute/final.mp4 --plan /absolute/plan.json --out /absolute/inspection` from this package to check encoded streams and extract the plan's critical frames. Inspect the contact sheet and complete playback using [references/workflow.md](references/workflow.md). Keep visual, playback and heard sound-alignment review pending until each is performed. Keep generated binary media outside Git. Publish only to the authorized destination through the delivery child.
 

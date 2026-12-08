@@ -8,10 +8,10 @@ Pass a JSON object to `node scripts/route-skills.mjs /absolute/brief.json`.
 
 | Field | Values and meaning |
 | --- | --- |
-| `mode` | `produce` (default), `list`, or `publish-existing` |
+| `mode` | `produce` (default), `list`, `publish-existing`, or `create-skill`; explicit modes override prompt inference |
 | `goals` | Ordered editorial goals from the table below; derive them from the brief |
 | `style` | Optional explicit style, such as `fable`, `fable-style`, or `fable-promo` |
-| `prompt` | Optional original user request; recognizes explicit Fable video-style language, including “做一个 fable 宣传片风格的视频” |
+| `prompt` | Optional original user request; recognizes explicit Fable video-style language and requests to create or extract a reusable motion skill |
 | `assets` | Array of `{id, type, status}`; `status` is `available` or `planned` |
 | `requested_skills` | Optional skill IDs explicitly requested by the user |
 | `avoid_skills` | Optional skill IDs excluded by the user or creative direction |
@@ -20,7 +20,13 @@ Pass a JSON object to `node scripts/route-skills.mjs /absolute/brief.json`.
 
 Add free-form product, audience, claim sources, duration, format and creative rationale to the same brief for the director. The helper deliberately does not turn those values into a fixed storyboard. Asset `available` means the operator has inspected it; a declaration is not independent evidence verification.
 
-For each `routing.requires_any` group in the catalog, at least one listed asset type must be available. Every group must be satisfied. Planned assets remain blockers until created and inspected. The helper reads installed packages in the same skills root and refuses ambiguous duplicate frontmatter names. Missing children stay missing; no implicit network download occurs.
+For each `routing.requires_any` group in the catalog, at least one listed asset type must be available. Every group must be satisfied. Planned assets remain blockers until created and inspected. The helper prefers installed packages in the same skills root, refuses ambiguous duplicate frontmatter names, and otherwise uses the director's bundled technique resources. Read the returned `path` and resolve resources from `package_root`; do not assume a sibling `SKILL.md`. Missing or corrupt resources remain blockers; no implicit network download occurs. See [installation.md](installation.md).
+
+## Skill authoring
+
+`create-skill` selects only `create-motion-skill`, with role `author`. Without an explicit mode, that requested ID, the `create-motion-skill` goal, or an unambiguous request such as “新增一个动效技能”, “从视频提取一个独立技能”, or “create a reusable motion skill” selects authoring. A request to make a video using existing skills remains production. The helper respects explicit exclusions and negated authoring requests; it does not treat a style request as permission to author a new package.
+
+The authoring child decides what reference material and validations the new technique needs. Producing a demonstration video, delivery and publication remain separate tasks. An explicit `produce` mode does not route authoring or delivery children as visual techniques; `publish-existing` still selects only the delivery stage.
 
 ## Editorial goals and assets
 

@@ -1,6 +1,8 @@
 # Add a motion skill
 
-A skill is a self-contained production or delivery method. Visual skills explain reusable mechanisms and require new creative decisions for each product. Delivery skills describe an authorized, verifiable publication workflow. The manual entry point is the only collection-wide orchestrator.
+A skill is a self-contained production or delivery method. Visual skills explain reusable mechanisms and require new creative decisions for each product. Delivery skills describe an authorized, verifiable publication workflow. Authoring skills prepare new mechanisms and evidence for human approval. The manual entry point is the only collection-wide orchestrator.
+
+Start with `$motion-skills create a new motion skill for <communication need>`. The bundled [Create Motion Skill workflow](skills/create-motion-skill/SKILL.md) produces distinct concepts, working prototypes, preview media, and a review packet. New visual packages remain outside the registered catalog until a human reviews the exact packet and authorizes its addition. See [the authoring guide](docs/creating-motion-skills.md).
 
 ## Package contract
 
@@ -42,13 +44,17 @@ Inspect the complete reference timeline and consecutive frames around important 
 
 Keep the package self-contained. If a script or template is required for execution, include it or clearly state the external dependency. Avoid coupling one skill to another unless the relationship is optional and explicit.
 
+## Human approval before registration
+
+A passing structural or rendering test is evidence for the reviewer, not creative approval. Prepare a review packet with the new skill, two different application prototypes, playable previews, comparison with existing skills, test results, and the proposed repository patch. Keep the decision `pending` until a person reviews it. Record the real approval source and explicit commit/push authorization; never write an approval on behalf of a reviewer. Any change to the reviewed material requires a new packet and renewed approval. The review checker binds files to a digest but does not authenticate a human identity. Verify the original approval before publishing.
+
 ## Register the skill
 
 Add an entry to `catalog.json` with `id`, `name`, `version`, `path`, `description`, `tags`, and `preview`. The preview must point to an SVG template inside that skill's `assets/templates/` directory.
 
-Set `kind` to `visual`, `delivery`, or `orchestrator`. Add `routing` with `goals`, `requires_any` and `role`. Each nonempty array in `requires_any` is a group of alternative asset types; every group must have an available member. Visual roles are `primary` or `support`. Add a new goal only for a distinct editorial need and document it in the master routing reference. The router reads this metadata, so registration does not require another hardcoded product rule.
+Set `kind` to `visual`, `delivery`, `authoring`, or `orchestrator`. An authoring package uses role `author` and never participates as a shot effect. Add `routing` with `goals`, `requires_any` and `role`. Each nonempty array in `requires_any` is a group of alternative asset types; every group must have an available member. Visual roles are `primary` or `support`. Add a new goal only for a distinct editorial need and document it in the master routing reference. The router reads this metadata, so registration does not require another hardcoded product rule.
 
-Run `npm run catalog:sync` to refresh the index bundled with the manual entry point. Add the skill to both README tables. Use a new version when its public instructions or assets change in a way that affects the result.
+Run `npm run catalog:sync` and `npm run bundle:sync` to refresh the index and offline resources bundled with the manual entry point. Every resource is derived from its authoring package; do not edit the bundled copy directly. Run `npm run bundle:check` before publishing. Add the skill to both README tables. Use a new version when its public instructions or assets change in a way that affects the result.
 
 ## Verify the result
 

@@ -35,10 +35,10 @@ async function main() {
     for (const key of ['name', 'description', 'path', 'preview']) check(typeof entry[key] === 'string' && entry[key].trim(), `${id}: ${key} is required.`);
     check(/^\d+\.\d+\.\d+(?:-[a-z0-9.-]+)?$/.test(entry.version || ''), `${id}: version must be a semantic version.`);
     check(Array.isArray(entry.tags) && entry.tags.every(tag => typeof tag === 'string'), `${id}: tags must be a string array.`);
-    check(['orchestrator', 'visual', 'delivery'].includes(entry.kind), `${id}: kind must describe its production role.`);
+    check(['orchestrator', 'visual', 'delivery', 'authoring'].includes(entry.kind), `${id}: kind must describe its production role.`);
     check(Array.isArray(entry.routing?.goals) && entry.routing.goals.every(goal => typeof goal === 'string' && goal), `${id}: routing.goals must be a string array.`);
     check(Array.isArray(entry.routing?.requires_any) && entry.routing.requires_any.every(group => Array.isArray(group) && group.length > 0 && group.every(type => typeof type === 'string' && type)), `${id}: routing.requires_any must contain nonempty alternative asset groups.`);
-    const roles = entry.kind === 'visual' ? ['primary', 'support'] : entry.kind === 'delivery' ? ['delivery'] : ['director'];
+    const roles = entry.kind === 'visual' ? ['primary', 'support'] : entry.kind === 'delivery' ? ['delivery'] : entry.kind === 'authoring' ? ['author'] : ['director'];
     check(roles.includes(entry.routing?.role), `${id}: routing.role disagrees with kind.`);
     check(entry.path === `skills/${id}`, `${id}: path must equal skills/${id}.`);
     const dir = resolve(root, entry.path || '');
@@ -74,7 +74,7 @@ async function main() {
   try {
     const bundled = JSON.parse(await readFile(join(master, 'references', 'catalog.json'), 'utf8'));
     check(JSON.stringify(bundled) === JSON.stringify(catalog), 'Manual entry catalog is stale; run npm run catalog:sync.');
-    for (const id of ['motion-skills', 'github-video-embed']) {
+    for (const id of ['motion-skills', 'github-video-embed', 'create-motion-skill']) {
       const pkg = join(root, 'skills', id);
       const meta = await readFile(join(pkg, 'agents', 'openai.yaml'), 'utf8');
       const doc = await readFile(join(pkg, 'SKILL.md'), 'utf8');

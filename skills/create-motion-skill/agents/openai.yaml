@@ -1,0 +1,6 @@
+interface:
+  display_name: "Create Motion Skill"
+  short_description: "Develop original motion skills for explicit human review"
+  default_prompt: "Use $create-motion-skill to explore distinct new motion mechanisms, build and demonstrate a reusable skill, and prepare it for human review before an authorized repository submission."
+policy:
+  allow_implicit_invocation: false

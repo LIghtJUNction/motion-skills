@@ -12,7 +12,7 @@ const server = createServer(async (req, res) => {
   if (!['GET', 'HEAD'].includes(req.method)) { res.writeHead(405).end(); return; }
   try {
     const url = new URL(req.url, `http://127.0.0.1:${port}`);
-    const pathname = decodeURIComponent(url.pathname === '/' ? '/studio/index.html' : url.pathname);
+    const pathname = decodeURIComponent(url.pathname === '/' ? '/studio/promo.html' : url.pathname);
     if (pathname.split('/').some(part => part.startsWith('.'))) { res.writeHead(403).end(); return; }
     const path = resolve(root, `.${pathname}`);
     if (!path.startsWith(root + sep) || !(await stat(path)).isFile()) { res.writeHead(404).end(); return; }

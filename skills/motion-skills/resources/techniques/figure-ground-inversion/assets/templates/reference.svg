@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" role="img" aria-labelledby="title desc">
+<title id="title">Complementary subject and field</title><desc id="desc">A neutral geometric subject changes polarity where a single background boundary crosses it. The same contour remains attached to its original position.</desc>
+<rect width="900" height="390" fill="#eceff2"/><g font-family="sans-serif" fill="#20262c"><text x="32" y="38" font-size="22">{{TITLE}}</text><text x="32" y="66" font-size="14">{{CAPTION}}</text></g>
+<defs><path id="subject" d="M65 70L125 35L185 70L185 150L125 185L65 150Z"/><clipPath id="left"><rect width="120" height="220"/></clipPath><clipPath id="right"><rect x="120" width="130" height="220"/></clipPath></defs>
+<g transform="translate(32 96)"><rect width="250" height="220" fill="#15212b"/><path d="M65 70L125 35L185 70L185 150L125 185L65 150Z" fill="#f5f7f8"/></g>
+<g transform="translate(325 96)"><rect width="250" height="220" fill="#f5f7f8"/><rect width="120" height="220" fill="#15212b"/><path d="M65 70L125 35L185 70L185 150L125 185L65 150Z" fill="#f5f7f8" clip-path="url(#left)"/><path d="M65 70L125 35L185 70L185 150L125 185L65 150Z" fill="#15212b" clip-path="url(#right)"/></g>
+<g transform="translate(618 96)"><rect width="250" height="220" fill="#f5f7f8"/><path d="M65 70L125 35L185 70L185 150L125 185L65 150Z" fill="#15212b"/></g>
+<g font-family="sans-serif" fill="#20262c" font-size="15"><text x="32" y="346">{{ITEM}}</text><text x="325" y="346">{{ITEM}}</text><text x="618" y="346">{{ITEM}}</text><text x="32" y="376" font-size="12">{{CAPTION}}</text></g></svg>

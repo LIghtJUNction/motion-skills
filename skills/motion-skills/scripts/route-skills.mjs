@@ -28,14 +28,23 @@ function requestsFableStyle(brief) {
     /\bfable\b\s*(?:promo(?:tional)?(?:\s+(?:film|video))?|launch[- ]film)\s*(?:style|风格)/i.test(prompt);
 }
 
+function requestsSkillAuthoring(prompt = '') {
+  prompt = prompt.normalize('NFKC');
+  const negative = /(?:不要|不需要|无需|别|\b(?:don't|do not|no need to)\b)[^，。！？,.;!?\n]{0,24}(?:创建|新增|添加|编写|制作|开发|提取|封装|create|add|author|build|write|develop|extract)[^，。！？,.;!?\n]{0,30}(?:技能|\bskill\b)/i;
+  if (negative.test(prompt)) return false;
+  return /(?:创建|新增|添加|编写|开发|提取|抽取|抽离|封装|制作(?=一个|新的|新|可复用))[^，。！？,.;!?\n]{0,24}技能/.test(prompt) ||
+    /\b(?:create|add|author|build|write|develop|extract)\s+(?:(?:a|an|the|new|reusable|custom|independent|motion|animation|video)\s+){0,6}skill\b/i.test(prompt) ||
+    /\b(?:turn|convert|extract)\b[^.!?,;\n]{0,60}\b(?:into|as)\s+(?:(?:a|an|new|reusable|motion|animation|video)\s+){0,5}skill\b/i.test(prompt);
+}
+
 export function routeBrief(brief, catalog, availability) {
   if (!brief || typeof brief !== 'object' || Array.isArray(brief)) throw new Error('Brief must be an object.');
-  const mode = brief.mode ?? 'produce';
-  if (!['produce', 'list', 'publish-existing'].includes(mode)) throw new Error(`Unknown mode: ${mode}`);
-  const goals = strings(brief.goals, 'goals');
   const namedStyle = requestsFableStyle(brief);
-  if (mode === 'produce' && namedStyle && !goals.includes('style-fable')) goals.unshift('style-fable');
   const requested = strings(brief.requested_skills, 'requested_skills');
+  const goals = strings(brief.goals, 'goals');
+  const mode = brief.mode ?? (requested.includes('create-motion-skill') || goals.includes('create-motion-skill') || requestsSkillAuthoring(brief.prompt) ? 'create-skill' : 'produce');
+  if (!['produce', 'list', 'publish-existing', 'create-skill'].includes(mode)) throw new Error(`Unknown mode: ${mode}`);
+  if (mode === 'produce' && namedStyle && !goals.includes('style-fable')) goals.unshift('style-fable');
   const avoided = strings(brief.avoid_skills, 'avoid_skills');
   for (const key of ['reduced_motion', 'publication_authorized']) {
     if (brief[key] !== undefined && typeof brief[key] !== 'boolean') throw new Error(`${key} must be boolean.`);
@@ -61,10 +70,12 @@ export function routeBrief(brief, catalog, availability) {
     const missing = (item.routing?.requires_any ?? []).filter(group => !group.some(type => types.has(type)));
     const reasons = [];
     if (!found?.installed) reasons.push(`Package ${found?.status ?? 'missing'}`);
+    if (found?.reason) reasons.push(found.reason);
     if (avoided.includes(item.id)) reasons.push('Excluded by the brief');
     if (missing.length) reasons.push(...missing.map(group => `Needs one of: ${group.join(', ')}`));
     return {
       id: item.id, role: item.routing?.role ?? item.kind, path: found?.path ?? null,
+      source: found?.source ?? null, package_root: found?.package_root ?? null,
       eligible: reasons.length === 0, reasons,
       evidence_assets: ready.filter(asset => (item.routing?.requires_any ?? []).flat().includes(asset.type)).map(asset => asset.id),
     };
@@ -76,6 +87,13 @@ export function routeBrief(brief, catalog, availability) {
     note: 'Declared readiness only. Inspect evidence and design a product-specific narrative before production.',
   };
   if (mode === 'list') return { ...result, capabilities: candidates };
+  if (mode === 'create-skill') {
+    result.note = 'Create or extend a reusable motion skill from the request and available references. This stage does not produce or publish a product film.';
+    const author = candidates.find(item => item.id === 'create-motion-skill' && item.role === 'author');
+    if (author?.eligible) result.proposals.push({ goal: 'create-motion-skill', candidates: [author] });
+    else result.requirements.push(...(author?.reasons ?? ['Authoring package is missing.']));
+    return result;
+  }
   if (mode === 'publish-existing') {
     if (brief.publication_authorized !== true) result.requirements.push('Explicit publication authorization is required.');
     if (!types.has('finished-video')) result.requirements.push('An inspected finished-video asset is required.');
@@ -87,8 +105,9 @@ export function routeBrief(brief, catalog, availability) {
   for (const id of requested) {
     const item = candidates.find(candidate => candidate.id === id);
     if (!item) result.explicit_requests.push({ id, eligible: false, reasons: ['Unknown child skill'] });
-    else if (entries.find(entry => entry.id === id)?.kind === 'delivery') {
-      result.explicit_requests.push({ ...item, eligible: false, reasons: ['Run the delivery stage after production and authorization.'] });
+    else if (['delivery', 'authoring'].includes(entries.find(entry => entry.id === id)?.kind)) {
+      result.explicit_requests.push({ ...item, eligible: false, reasons: [item.role === 'author'
+        ? 'Use create-skill mode to author a reusable skill.' : 'Run the delivery stage after production and authorization.'] });
     } else result.explicit_requests.push(item);
   }
   for (const goal of goals) {
@@ -110,7 +129,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     const here = resolve(dirname(fileURLToPath(import.meta.url)), '..');
     const catalog = JSON.parse(readFileSync(join(here, 'references/catalog.json'), 'utf8'));
     const brief = JSON.parse(readFileSync(resolve(process.argv[2]), 'utf8'));
-    console.log(JSON.stringify(routeBrief(brief, catalog, resolveSkills(catalog, dirname(here))), null, 2));
+    console.log(JSON.stringify(routeBrief(brief, catalog, resolveSkills(catalog, dirname(here), { resourcesRoot: join(here, 'resources') })), null, 2));
   } catch (error) {
     console.error(`Routing failed: ${error.message}`);
     process.exitCode = 1;

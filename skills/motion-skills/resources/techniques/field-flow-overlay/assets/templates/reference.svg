@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-label="Neutral scalar state and directional flow composition">
+  <defs>
+    <linearGradient id="state" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e6eefb"/>
+      <stop offset="0.48" stop-color="#bdd4f5"/>
+      <stop offset="1" stop-color="#5689c9"/>
+    </linearGradient>
+    <clipPath id="domain"><rect x="150" y="225" width="900" height="345" rx="12"/></clipPath>
+  </defs>
+  <rect width="1200" height="760" fill="#fbfbfa"/>
+  <text x="80" y="105" font-family="sans-serif" font-size="40" fill="#1f2933">{{TITLE}}</text>
+  <text x="80" y="151" font-family="sans-serif" font-size="19" fill="#637381">{{CAPTION}}</text>
+  <g clip-path="url(#domain)">
+    <rect x="150" y="225" width="900" height="345" fill="url(#state)"/>
+    <path d="M150 318C340 318 395 248 550 253S850 321 1050 290V345C840 384 670 310 550 315S330 386 150 378Z" fill="#fff" fill-opacity="0.12"/>
+    <path d="M150 453C330 453 390 526 550 518S850 451 1050 480V539C840 570 670 553 550 560S330 509 150 509Z" fill="#365f95" fill-opacity="0.08"/>
+    <g fill="none" stroke="#3f5268" stroke-opacity="0.7" stroke-width="2.5" stroke-linecap="round">
+      <path d="M176 274C340 274 410 248 530 252S792 279 1005 264"/>
+      <path d="M174 330C348 330 405 270 545 280S801 341 1008 326"/>
+      <path d="M177 394C355 394 392 295 550 304S798 402 1008 389"/>
+      <path d="M177 399C360 399 392 500 550 492S800 397 1008 407"/>
+      <path d="M176 462C348 462 406 525 545 515S802 460 1007 468"/>
+      <path d="M174 523C340 523 412 549 530 543S793 519 1007 532"/>
+    </g>
+    <g fill="#3f5268">
+      <path d="M879 270l-10 -5 1 11ZM822 330l-10 -6 -1 10ZM761 370l-9 -7 -3 10ZM778 433l-11 -3 3 10ZM833 484l-11 -3 2 10ZM882 524l-10 -4 1 10Z"/>
+    </g>
+    <ellipse cx="545" cy="397" rx="77" ry="62" fill="#fbfbfa" stroke="#8996a4" stroke-width="2"/>
+    <circle cx="358" cy="348" r="4" fill="#fff"/>
+    <circle cx="721" cy="337" r="4" fill="#fff"/>
+    <circle cx="455" cy="509" r="4" fill="#fff"/>
+  </g>
+  <rect x="150" y="225" width="900" height="345" rx="12" fill="none" stroke="#c3cbd4" stroke-width="1.5"/>
+  <text x="150" y="202" font-family="sans-serif" font-size="16" fill="#637381">{{ITEM}}</text>
+  <rect x="830" y="606" width="220" height="8" rx="4" fill="url(#state)"/>
+  <text x="830" y="646" font-family="sans-serif" font-size="16" fill="#637381">{{ITEM}}</text>
+  <text x="80" y="685" font-family="sans-serif" font-size="20" fill="#637381">{{CAPTION}}</text>
+</svg>

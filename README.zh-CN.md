@@ -1,14 +1,20 @@
+```bash
+npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
+```
+
+安装或重新运行此命令更新**唯一的全局主技能**。按提示选择你的智能体；主技能在内部按需路由、组合技法，无需全量安装子技能。
+
 # Motion Skills
 
 根据具体产品、使用场景与目标受众创作视频的动效技能库。复用技术原理，每次重新设计叙事、主体、构图与节奏。**必须打破定式，禁止千篇一律，禁止直接套用模板或仅做换皮。**
 
 [English](README.md) · [观看 / 下载宣传片](https://github.com/LIghtJUNction/motion-skills/releases/latest) · [添加技能](CONTRIBUTING.md)
 
-https://github.com/user-attachments/assets/adb30190-b0c1-4f99-9421-ee3ded08f22a
+https://github.com/user-attachments/assets/e4fe2b5b-26d7-4407-b4eb-aa8d132c8a95
 
-[下载高清 MP4 原片](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.3.0/motion-skills-fable.mp4)
+[下载高清 MP4 原片](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.4.0/motion-skills.mp4)
 
-**20 秒 · 1080p · 50fps · 原创立体声配乐。** 新片 *The Creative Thread* 将 Fable Promo 与六个已有动效技能组合：一条原创运动曲线贯穿纸层、金属、玻璃、构造线、文字、点云与空间反馈。查看[分镜说明](promo/fable-storyboard.json)、[场景源码](studio/fable-film.mjs)和[复现指南](docs/fable-film.md)。
+**24 秒 · 1080p · 50fps · 原创立体声配乐。** *One intent. Open possibilities.* 从一个入口出发，跟随带有身份的光点穿过三条立体技法路径，再编织汇合为新的对象。摄影机跟随、拉远与环绕，人的选择完成最后一次转变。查看[分镜说明](promo/promo-storyboard.json)、[场景源码](studio/promo-film.mjs)和[复现指南](docs/promo-film.md)。
 
 [首版 36 秒演示片](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4)继续提供下载。
 
@@ -28,8 +34,9 @@ https://github.com/user-attachments/assets/adb30190-b0c1-4f99-9421-ee3ded08f22a
 
 | 技能 | 解决的表达问题 |
 | --- | --- |
-| [Motion Skills](skills/motion-skills/SKILL.md) | 手动调用主技能，由模型根据产品自动选择、组合和验收子技能 |
-| [Fable Promo](skills/fable-promo/SKILL.md) | 说“做一个 fable 宣传片风格的视频”即可调用：跨媒介轮廓匹配、逐步加速与留白收束，内容依据主题重新创作 |
+| [Motion Skills](skills/motion-skills/SKILL.md) | 唯一全局入口；根据产品自动选择、组合和验收内置技法 |
+| [Create Motion Skill](skills/create-motion-skill/SKILL.md) | 探索新机制、制作原型和预览，交给人类审核，批准后再入库 |
+| [Fable Promo](skills/fable-promo/SKILL.md) | 通过主路由请求此风格：跨媒介轮廓匹配、逐步加速与留白收束，内容依据主题重新创作 |
 | [Cursor-led UI Demo](skills/cursor-led-ui-demo/SKILL.md) | 用真实操作、可见响应和上下文回归展示产品怎么用 |
 | [Synchronized Comparison](skills/synchronized-comparison/SKILL.md) | 以共同尺度展示实测或仿真差异，区分证据时间与分类图表的揭示顺序 |
 | [Causal Scan Trace](skills/causal-scan-trace/SKILL.md) | 由同一处理状态驱动累积输出或多个派生视图，明确各自单位与坐标映射 |
@@ -45,21 +52,25 @@ https://github.com/user-attachments/assets/adb30190-b0c1-4f99-9421-ee3ded08f22a
 | [图底反相](skills/figure-ground-inversion/SKILL.md) | 通过互补遮罩，让有意义的轮廓在双明暗区域中保持可辨识 |
 | [GitHub Video Embed](skills/github-video-embed/SKILL.md) | 将获准发布的视频嵌入 GitHub README 并验证播放 |
 
-当前共 **16 个技能包：1 个主技能、14 个视觉技能、1 个发布技能**。视觉技能均包含原创中性矢量参考图；适合确定性计算的操作提供独立 JavaScript 辅助模块，剪辑与跟踪方法保留明确的操作和检查规则。分层遮罩揭示新增覆盖率与坐标计算辅助函数。每项也能单独使用。
+仓库包含 **17 个源技能包：1 个主路由、14 个视觉技法、1 个发布流程、1 个技能创作流程**。默认只安装 `motion-skills`；其余 **16 个方法**随主技能作为内部资源提供，不会注册为一组全局入口。源码包仍可按明确需求单独安装。每个方法保留自己的指令、参考资料和必要脚本。
 
-## 安装与手动调用
+## 安装、更新与调用
 
-克隆仓库，将技能复制到智能体的技能目录。完整保留每个技能的指令、参考资料、脚本、元数据和资源。
+使用页面最上方的命令即可下载安装主路由。需要 Node.js 22.20 或更新版本。`--skill motion-skills` 指定唯一安装项，`--global` 让它跨项目可用；交互提示用于选择智能体。[Skills CLI 安装选项](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)说明了这些参数。
+
+已经安装后，只更新这个主技能：
 
 ```bash
-git clone https://github.com/LIghtJUNction/motion-skills.git
-# Codex
-mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-cp -R motion-skills/skills/. "${CODEX_HOME:-$HOME/.codex}/skills/"
-# Claude Code：目标目录改为 $HOME/.claude/skills。
+npx skills update motion-skills --global
 ```
 
-**在 Codex 输入 `$motion-skills`，在 Claude Code 输入 `/motion-skills`，后面直接描述需求。** 主技能保持手动触发；调用之后，模型自行发现可用子技能、选择创意方向并完成组合。其他宿主可以明确要求“使用 motion-skills 技能”。将主技能和子技能放在同一技能根目录；缺少的子技能会明确提示。
+也可以重新运行顶部的 `add` 命令。若只使用 Codex，可指定目标，仍只安装主技能：
+
+```bash
+npx skills add LIghtJUNction/motion-skills --skill motion-skills --global --agent codex
+```
+
+**在 Codex 输入 `$motion-skills`，在 Claude Code 输入 `/motion-skills`，后面直接描述需求。** 主入口保持手动触发，随后自动选取概念、读取所需的内置技法并组合。内部资源可离线读取，不要求给每个子技能另建全局目录。若此前手动装过多个子技能，先确认其来源，再用 `npx skills remove <明确的技能名> --global` 卸载重复入口。
 
 最短的完整调用：
 
@@ -84,13 +95,13 @@ $motion-skills 根据提供的界面录屏和成对性能记录制作宣传视�
 $motion-skills list
 ```
 
-用户无需逐一指定子技能。已经明确表达方法时，也能直接调用 `$cursor-led-ui-demo`、`$semantic-atlas-camera` 等子技能。提供已有材料和证据即可；模型会为未指定的偏好采用说明过的合理默认值，遇到真正阻塞制作的材料缺口再询问。
+用户无需逐一指定子技能。已有明确的表达方法时，直接告诉主路由“使用操作演示”或“使用语义地图镜头”。单独安装过子技能的用户仍可显式调用它们。提供已有材料和证据即可；模型会为未指定的偏好采用说明过的合理默认值，遇到真正阻塞制作的材料缺口再询问。
 
 ### 自动选择与组合如何工作
 
 主技能先确定观众需要理解的问题、产品的具体机制和可用证据，再比较不同创意方向并自主选定。每个镜头选择一个主要表达技能，按需要加入辅助技能。共享时间、坐标、镜头控制权、焦点身份和进出场状态，让技能衔接成完整作品。
 
-仓库还提供零依赖的路由辅助脚本，用来检查声明的材料和实际安装的技能：
+主技能提供零依赖的路由辅助脚本，用来检查声明的材料以及可用的内部资源或单独安装包。在仓库根目录运行：
 
 ```bash
 node skills/motion-skills/scripts/list-skills.mjs
@@ -128,9 +139,20 @@ npm run inspect:delivery -- --video dist/project.mp4 \
 
 ## 制作 Fable 宣传片风格的视频
 
-安装或更新技能集后，直接说 **“做一个 fable 宣传片风格的视频”**，也可以显式调用 **`$fable-promo`**。技能保留所要求的节奏和轮廓匹配方式，再根据当前产品重新设计主体、材质、叙事、文字和声音。禁止套固定分镜、套示例或替换名称后交付。
+调用 **`$motion-skills 做一个 fable 宣传片风格的视频`**。主路由读取内置的 `fable-promo` 方法，保留所要求的节奏和轮廓匹配方式，再根据当前产品重新设计主体、材质、叙事、文字和声音。禁止套固定分镜、套示例或替换名称后交付。作品文件统一使用产品名称，例如 `motion-skills.mp4`，不附加风格后缀。
 
-手动总入口 `$motion-skills` 也会识别这个风格，并按具体主题组合其他技能。参考[新的 20 秒项目宣传片与复现说明](docs/fable-film.md)。宿主若不支持自然语言隐式选择技能，可直接输入 `$fable-promo`。
+参考[24 秒项目宣传片与复现说明](docs/promo-film.md)。仅在明确需要独立入口时，再单独安装并调用 `$fable-promo`。
+
+## 创作新的 Motion Skill
+
+```text
+$motion-skills 为这个尚未被现有技能覆盖的表达需求创建一个新 motion skill：……
+先探索不同机制，做出可运行原型和可播放预览，整理给人类审核。
+```
+
+主路由会调用内置的 [Create Motion Skill](skills/create-motion-skill/SKILL.md)。流程先比较至少三个实质不同的概念，再制作两个不同用途的原型和审核材料。仅换颜色、字体、名称或镜头顺序不算新技能。
+
+审核材料包含新能力与现有方法的区别、源码、预览、验证结果和拟提交补丁。人类审核通过并明确授权提交推送后，才注册进目录和仓库；自动测试或模型自评不会代替人的决定。任何修改都会使旧审核失效。详见[创作与审核指南](docs/creating-motion-skills.md)。
 
 ## 每个产品都要重新设计
 
@@ -169,6 +191,18 @@ npm run check:creativity
 
 [测量方法与视觉评分标准](docs/creative-diversity.md)说明自动检查、人类评审及各自边界。[评审表](tests/creativity/review-template.json)初始为空；完成后的评审绑定实际检查的源码。原有 `check:motion` 几何与确定性检查继续参与验证。
 
+## 渲染当前宣传片
+
+在仓库根目录运行以下命令。需要 Python 3、Node.js、FFmpeg 和 DejaVu Sans；素材由本地源码生成，不依赖预渲染图片。
+
+```bash
+npm ci
+npm run render:promo
+npm run preview
+```
+
+输出为 `dist/motion-skills.mp4`。打开 `http://127.0.0.1:4173` 播放当前 24 秒成片，包含原生进度、音量和下载控件；首次渲染前会提示生成文件。完整制作说明见[复现指南](docs/promo-film.md)。
+
 ## 渲染首版演示片
 
 需要 Node.js 20 或更新版本、可以从 `PATH` 调用的 FFmpeg，以及 DejaVu Sans 或自行提供的 TTF/OTF 字体。渲染器只使用一个固定版本的 Node 依赖：`@napi-rs/canvas`。
@@ -199,14 +233,14 @@ npm run render -- --audio path/to/audio.wav --output dist/film-with-audio.mp4
 # 提供 TTF 或 OTF 字体，注册到渲染器使用的字体别名。
 npm run render -- --font path/to/font.ttf --output dist/custom-font.mp4
 
-# 打开本地预览。
+# 启动预览服务；本首版演示位于 /studio/index.html。
 npm run preview
 
 # 重新生成可编辑的 SVG 参考模板。
 npm run templates
 ```
 
-本地预览地址为 `http://127.0.0.1:4173`。原生渲染和动效检查也支持通过 `FONT_PATH` 选择字体。宣传片的项目名称与文案放在演示实现中，镜头安排见 [promo/storyboard.json](promo/storyboard.json)。
+首版交互预览地址为 `http://127.0.0.1:4173/studio/index.html`；根地址播放当前 MP4。原生渲染和动效检查也支持通过 `FONT_PATH` 选择字体。宣传片的项目名称与文案放在演示实现中，镜头安排见 [promo/storyboard.json](promo/storyboard.json)。
 
 ## 持续处理参考视频
 
@@ -225,7 +259,7 @@ tools/              渲染、预览与验证命令
 docs/               制作与扩展说明
 ```
 
-每个技能包含简明指令、专项说明、智能体元数据和中性 SVG 模板。适合用代码复用的操作另附独立辅助模块。新增技能时，在 `skills/` 下增加同级目录并登记到 `catalog.json`，运行 `npm run catalog:sync` 同步总入口索引，再运行 `npm run validate`。已有技能继续独立使用。
+每个技能包含简明指令、专项说明、智能体元数据和中性 SVG 模板。适合用代码复用的操作另附独立辅助模块。新技能通过人类审核后，在 `skills/` 下增加同级目录并登记到 `catalog.json`，运行 `npm run catalog:sync` 同步索引和内置资源，再运行 `npm run bundle:check` 与 `npm run validate`。已有技能继续独立使用。
 
 ## 制作原则
 

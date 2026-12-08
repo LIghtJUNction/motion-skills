@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillName": null,
+  "goal": null,
+  "target": {"repository": "LIghtJUNction/motion-skills", "branch": "main"},
+  "skillDirectory": null,
+  "existingCapabilities": [
+    {"skillId": null, "overlap": null, "gap": null}
+  ],
+  "concepts": [
+    {"id": "direction-a", "mechanism": null, "narrative": null, "spatialLogic": null, "cameraLogic": null, "rhythm": null, "existingDifference": null},
+    {"id": "direction-b", "mechanism": null, "narrative": null, "spatialLogic": null, "cameraLogic": null, "rhythm": null, "existingDifference": null},
+    {"id": "direction-c", "mechanism": null, "narrative": null, "spatialLogic": null, "cameraLogic": null, "rhythm": null, "existingDifference": null}
+  ],
+  "chosenConcept": null,
+  "selectionReason": null,
+  "contract": {"triggers": [], "inputs": [], "outputs": [], "goodFits": [], "counterexamples": []},
+  "demonstrations": [
+    {"subject": null, "sourceDirectory": null, "source": null, "preview": null, "explanation": null},
+    {"subject": null, "sourceDirectory": null, "source": null, "preview": null, "explanation": null}
+  ],
+  "evidence": {"catalog": null, "validation": null, "integration": null}
+}

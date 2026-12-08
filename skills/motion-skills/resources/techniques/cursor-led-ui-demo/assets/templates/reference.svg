@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#f6f7f9"/>
+  <text x="64" y="78" fill="#17212b" font-family="sans-serif" font-size="32">{{TITLE}}</text>
+  <rect x="64" y="118" width="1072" height="456" rx="14" fill="#fff" stroke="#d9dee5"/>
+  <path d="M64 163H1136M304 163V574" stroke="#e5e8ee"/>
+  <circle cx="87" cy="141" r="4" fill="#a6afbb"/>
+  <circle cx="104" cy="141" r="4" fill="#bdc5cf"/>
+  <circle cx="121" cy="141" r="4" fill="#d6dbe2"/>
+  <rect x="88" y="193" width="192" height="42" rx="7" fill="#eff3f8"/>
+  <rect x="88" y="251" width="192" height="42" rx="7" fill="#eef0f4"/>
+  <rect x="88" y="309" width="192" height="42" rx="7" fill="#edf1f7"/>
+  <path d="M111 214H254M111 272H254M111 330H254" stroke="#c1cad6" stroke-width="4"/>
+  <path d="M112 392H241M112 425H220M112 458H246" stroke="#e0e5eb" stroke-width="4"/>
+  <text x="362" y="217" fill="#5a6677" font-family="sans-serif" font-size="24">{{ITEM}}</text>
+  <path d="M362 248H734M362 276H652M362 304H708" stroke="#e5e8ee" stroke-width="7"/>
+  <rect x="336" y="346" width="516" height="164" rx="12" fill="#e9edf3" opacity="0.55"/>
+  <rect x="328" y="338" width="516" height="164" rx="12" fill="#fff" stroke="#bdc9d8"/>
+  <path d="M328 378H844" stroke="#e3e8ef"/>
+  <text x="350" y="365" fill="#3c4e66" font-family="sans-serif" font-size="18">{{ITEM}}</text>
+  <path d="M350 409H805M350 434H768M350 459H788" stroke="#d9e0e9" stroke-width="6"/>
+  <path d="M166 510Q235 470 232 343" fill="none" stroke="#96a7be" stroke-width="2" stroke-dasharray="4 7"/>
+  <circle cx="166" cy="510" r="6" fill="#d9e2ed" stroke="#8fa3bd"/>
+  <circle cx="232" cy="343" r="23" fill="none" stroke="#b5c5da"/>
+  <path d="M232 333L232 374L243 362L251 380L260 376L251 358L268 357Z" fill="#24354b" stroke="#fff" stroke-width="2"/>
+  <path d="M280 330H305Q318 330 328 350" fill="none" stroke="#9aadc6" stroke-width="2"/>
+  <text x="64" y="626" fill="#67778c" font-family="sans-serif" font-size="18">{{CAPTION}}</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+<title id="title">Source-space feature and screen-space label</title><desc id="desc">A neutral shape changes pose while one feature retains an attached leader. A label remains readable outside the subject.</desc>
+<rect width="900" height="420" fill="#f8fafb"/>
+<text x="38" y="48" font-family="sans-serif" font-size="23" fill="#25313a">{{TITLE}}</text>
+<g stroke="#aebdc4" fill="none"><rect x="38" y="88" width="388" height="246" rx="8"/><rect x="474" y="88" width="388" height="246" rx="8"/></g>
+<g fill="#d6dfe3" stroke="#6b818b" stroke-width="2"><path d="M95 152h100l26 100-54 41-88-28z"/><path d="M561 132l108 36-12 92-66 36-70-65z"/></g>
+<g fill="none" stroke="#337d72" stroke-width="3"><circle cx="165" cy="209" r="23"/><ellipse cx="609" cy="211" rx="23" ry="19" transform="rotate(22 609 211)"/><path d="M165 209l66-69h40M609 211l77-71h30"/></g>
+<g fill="#337d72"><circle cx="165" cy="209" r="4"/><circle cx="609" cy="211" r="4"/></g>
+<g font-family="sans-serif" font-size="16" fill="#25313a"><text x="279" y="145">{{ITEM}}</text><text x="724" y="145">{{ITEM}}</text><text x="38" y="377">{{CAPTION}}</text></g>
+</svg>
