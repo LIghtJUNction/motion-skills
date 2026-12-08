@@ -12,6 +12,16 @@ https://github.com/user-attachments/assets/adb30190-b0c1-4f99-9421-ee3ded08f22a
 
 [首版 36 秒演示片](https://github.com/LIghtJUNction/motion-skills/releases/download/v0.1.0/motion-skills-promo.mp4)继续提供下载。
 
+## 三款产品预览
+
+SSMCP、ztty、LMM API 的独立创意回归场景。相同配色与字体，分别表达授权边界、终端交互、模型路由与用量回执。
+
+[![SSMCP、ztty、LMM API 分镜预览](docs/creativity/contact-sheet.svg)](docs/creativity/contact-sheet.svg)
+
+[查看完整分镜](docs/creativity/contact-sheet.svg) · [下载同步播放报告](https://github.com/LIghtJUNction/motion-skills/actions/runs/47965051269/artifacts/16125208609)（解压并打开 `report.html`） · [检测与评分结果](#创意多样性回归)
+
+以上为可渲染测试场景的分镜与播放报告，并非产品实录或三支独立 MP4。手机 App 若不显示上方原宣传片播放器，可[在浏览器打开视频](https://github.com/user-attachments/assets/adb30190-b0c1-4f99-9421-ee3ded08f22a)。
+
 ## 技能目录
 
 | 技能 | 解决的表达问题 |
@@ -132,7 +142,7 @@ npm run render -- --scene /absolute/product-scene.mjs --duration 30 --output dis
 
 SSMCP、ztty、LMM API 各有独立、可渲染的回归场景，三者统一使用**相同黑白灰配色与同一种字体**。新增检测对比叙事标注、实际构图、图形结构、镜头变换和相对节奏，与原有 `check:motion` 的几何及确定性测试并行。
 
-![同一配色下的三种产品机制](docs/creativity/contact-sheet.svg)
+[查看三款产品分镜预览](#三款产品预览)
 
 | 产品 | 决定场景设计的机制 |
 | --- | --- |
