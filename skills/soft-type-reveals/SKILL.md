@@ -1,6 +1,6 @@
 ---
 name: soft-type-reveals
-description: Design product-specific typographic motion from the message, audience, language and viewing context. Use restrained blur-to-sharp reveals only when they support the content; rebuild hierarchy, composition and rhythm instead of applying one title template throughout. Use for titles, captions, interface labels and presentation text with deliberate, readable timing, expressive clear/diffuse type, or procedural text material with local refraction, temporal outline echoes and coherent strip displacement. Protect required reading layers. Use bounded pixel resolves, stable semantic slots and moving text lenses with exact readable endpoints.
+description: Design product-specific typographic motion from the message, audience, language and viewing context. Use restrained blur-to-sharp reveals only when they support the content; rebuild hierarchy, composition and rhythm instead of applying one title template throughout. Use for titles, captions, interface labels, verified polyglot code and formula montages, and presentation text with deliberate, readable timing, expressive clear/diffuse type, or procedural text material with local refraction, temporal outline echoes and coherent strip displacement. Protect required reading layers. Use bounded pixel resolves, stable semantic slots and moving text lenses with exact readable endpoints.
 ---
 
 # Soft Type Reveals
@@ -28,6 +28,8 @@ Do not directly fill the sample text slots or copy its title sequence. If soft r
 ## Workflow
 
 For artistic mathematical notation, use [mathematical spectacle](../motion-skills/references/mathematical-spectacle.md). Shape exact formulas to vector paths, preserve semantic groups, fraction baselines, scripts and accents, and rasterize only at sufficient projected scale. When a glyph becomes a meaningful graphic witness, preserve the anchor and restore a sharp reading pose; avoid repeating centered formula cards.
+
+For a shared operation moving through programming languages, assembly and WebAssembly text, read [polyglot output as kinetic type](references/polyglot-output.md). Establish authoritative source examples and one exact output, classify excerpts, retain platform and host conventions, then direct uneven reading and recognition intervals. Give syntax, graphic glyph material and computed formula witnesses distinct roles.
 
 1. Complete the product-specific design above, then set the final copy, font, maximum line width, alignment, and safe margins.
 2. Break text into meaningful units for its language and role. Keep words and glyphs intact where separation would impair reading; line-level animation is one useful technique, not a required visual identity.

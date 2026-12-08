@@ -1,0 +1,51 @@
+{
+  "review_date": "2026-12-09",
+  "artifact": {
+    "name": "print-bloom.mp4",
+    "sha256": "a214a5e639b123618f45473b8ebf85069b8d0008373520bbc564850792f5c4f5",
+    "width": 1080,
+    "height": 1440,
+    "fps": 60,
+    "duration": 42,
+    "bytes": 14901433
+  },
+  "technical": {
+    "decoded_entire_video": true,
+    "decode_exit_code": 0,
+    "video": "H.264 yuv420p",
+    "audio": "AAC stereo 48 kHz",
+    "frames": 2520,
+    "code_output_executions": 8
+  },
+  "encoded_frame_review": {
+    "status": "reviewed",
+    "preview_method": "2 fps full-timeline contact sheet, 13 larger critical frames",
+    "delivery_method": "12 selected final-encode frames including math, low-level code, WAT and final state",
+    "findings": [
+      "The dominant print subject is retained through output representations.",
+      "Transparent exact math paths preserve fractions and indices.",
+      "Architecture/platform labels and WAT host import are visible.",
+      "Closed tethers open into curved fans and the final swarm resolves to print."
+    ],
+    "blocking_findings": []
+  },
+  "complete_normal_speed_playback": {
+    "status": "not_performed",
+    "reason": "No supported continuous visual video input was available in this execution environment."
+  },
+  "listening": {
+    "status": "not_performed",
+    "reason": "Audio input is unsupported in this execution environment; signal measurements remain separate."
+  },
+  "publication": {
+    "media": "private review delivery",
+    "public_media_release": false,
+    "owner_taste_approval": "not_claimed"
+  },
+  "source_reproduction": {
+    "score_from_shared_brief": "passed; PCM master identical to rendered-film input",
+    "formula_assets": "path-based SVG, transparent",
+    "folded_swarm_tests": "3 passed",
+    "method_forward_use": "JSON.stringify/json.dumps alternate subject, exact 7 bytes verified"
+  }
+}

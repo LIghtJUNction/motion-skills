@@ -1,0 +1,157 @@
+{
+  "review_date": "2026-12-09",
+  "byte_contract": "70 72 69 6e 74 0a",
+  "executed": [
+    {
+      "id": "python",
+      "exit_code": 0,
+      "stdout_hex": "70 72 69 6e 74 0a",
+      "matches_exact": true,
+      "builds": [],
+      "run": [
+        "python3",
+        "python.py"
+      ]
+    },
+    {
+      "id": "javascript",
+      "exit_code": 0,
+      "stdout_hex": "70 72 69 6e 74 0a",
+      "matches_exact": true,
+      "builds": [],
+      "run": [
+        "node",
+        "javascript.js"
+      ]
+    },
+    {
+      "id": "c",
+      "exit_code": 0,
+      "stdout_hex": "70 72 69 6e 74 0a",
+      "matches_exact": true,
+      "builds": [
+        [
+          "gcc",
+          "-std=c99",
+          "-Wall",
+          "-Wextra",
+          "c.c",
+          "-o",
+          "print-c"
+        ]
+      ],
+      "run": [
+        "./print-c"
+      ]
+    },
+    {
+      "id": "cpp",
+      "exit_code": 0,
+      "stdout_hex": "70 72 69 6e 74 0a",
+      "matches_exact": true,
+      "builds": [
+        [
+          "g++",
+          "-std=c++17",
+          "-Wall",
+          "-Wextra",
+          "cpp.cpp",
+          "-o",
+          "print-cpp"
+        ]
+      ],
+      "run": [
+        "./print-cpp"
+      ]
+    },
+    {
+      "id": "perl",
+      "exit_code": 0,
+      "stdout_hex": "70 72 69 6e 74 0a",
+      "matches_exact": true,
+      "builds": [],
+      "run": [
+        "perl",
+        "perl.pl"
+      ]
+    },
+    {
+      "id": "bash",
+      "exit_code": 0,
+      "stdout_hex": "70 72 69 6e 74 0a",
+      "matches_exact": true,
+      "builds": [],
+      "run": [
+        "bash",
+        "bash.sh"
+      ]
+    },
+    {
+      "id": "asm-x86-64",
+      "exit_code": 0,
+      "stdout_hex": "70 72 69 6e 74 0a",
+      "matches_exact": true,
+      "builds": [
+        [
+          "as",
+          "--64",
+          "-o",
+          "asm-x86-64.o",
+          "asm-x86-64.s"
+        ],
+        [
+          "ld",
+          "-m",
+          "elf_x86_64",
+          "-o",
+          "asm-x86-64",
+          "asm-x86-64.o"
+        ]
+      ],
+      "run": [
+        "./asm-x86-64"
+      ]
+    },
+    {
+      "id": "wasm-wat",
+      "exit_code": 0,
+      "stdout_hex": "70 72 69 6e 74 0a",
+      "matches_exact": true,
+      "compiler": "wasmtime.wat2wasm",
+      "runtime": "Node WebAssembly.instantiate, explicit env.print host"
+    }
+  ],
+  "executed_count": 8,
+  "build_only": [
+    "asm-x86-32"
+  ],
+  "source_review_only": [
+    "typescript",
+    "rust",
+    "go",
+    "java",
+    "kotlin",
+    "swift",
+    "ruby",
+    "php",
+    "lua",
+    "r",
+    "julia",
+    "haskell",
+    "ocaml",
+    "clojure",
+    "elixir",
+    "erlang",
+    "dart",
+    "scala",
+    "powershell",
+    "fortran",
+    "fsharp",
+    "common-lisp",
+    "asm-aarch64",
+    "asm-armv7",
+    "asm-riscv",
+    "asm-mips-spim"
+  ],
+  "scope": "Executed examples are verified byte-for-byte. i386 was assembled/linked, with execution unavailable. Other catalog entries received source/documentation review."
+}

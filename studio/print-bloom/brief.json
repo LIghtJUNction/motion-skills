@@ -1,0 +1,27 @@
+{
+  "title": "print / a small instruction, many forms",
+  "duration": 42,
+  "width": 1080,
+  "height": 1440,
+  "fps": 60,
+  "subject": "print",
+  "output_bytes_hex": "70 72 69 6e 74 0a",
+  "reference": {"file":"1000044056.mp4","observed":"Blue vertical gradient, white folded/open umbrella swarm, diagonal tethers, shared sway and phase-shifted openings, clear blue finish.","transfer":"Fold state, tether anchoring, coordinated drift, white surface/blue negative space.","authored":"Code and mathematical typography, program-to-output progression, camera, geometry, arrangement and original score."},
+  "techniques": ["parametric-curve-anatomy","soft-type-reveals","representation-flow","palette-led-montage","motion-sound-design","motion-soundtrack"],
+  "palette": {"blue":"#173be8","light_blue":"#4b70ff","paper":"#f7fbff"},
+  "shots": [
+    {"id":"tether","start":0,"end":4,"purpose":"Folded white strokes and tethers open into the persistent print subject."},
+    {"id":"polyglot","start":4,"end":13,"purpose":"Keep the output string invariant while 28 high-level output expressions change around it."},
+    {"id":"mathematics","start":13,"end":19,"purpose":"Circular motion, exponential-series fan and cubic Bezier path turn exact equations into moving geometric witnesses."},
+    {"id":"architecture","start":19,"end":29,"purpose":"Move from source-language expressions to output instruction paths across six explicitly identified architecture/platform pairs."},
+    {"id":"wat","start":29,"end":35,"purpose":"Unfold a WAT module whose memory bytes flow through an explicit imported host print function."},
+    {"id":"convergence","start":35,"end":39,"purpose":"Fan multiple language forms back into the same six output bytes and print word."},
+    {"id":"resolve","start":39,"end":42,"purpose":"Release the typographic swarm, retain print, and return to the reference's blue breathing room."}
+  ],
+  "reading_policy": "Code is the artistic subject. Fast high-level fragments are recognition flashes, not a tutorial. Architecture labels and the full WAT module receive longer holds. No explanatory narration, chapter titles or persistent corner labels.",
+  "alternatives": [
+    {"concept":"Literal umbrellas carrying code labels","decision":"rejected","reason":"The print word would become an attached caption instead of the evolving subject."},
+    {"concept":"Full-screen terminal montage","decision":"rejected","reason":"It loses the source reference's fold state, suspension and blue negative space."},
+    {"concept":"Print as a folding typographic swarm","decision":"selected","reason":"The delimiters, output expressions and mathematical fans share an opening action while print remains identifiable."}
+  ]
+}

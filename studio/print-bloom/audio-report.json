@@ -1,0 +1,99 @@
+{
+  "duration_seconds": 42.0,
+  "sample_rate": 48000,
+  "channels": 2,
+  "samples": 2016000,
+  "bpm": 120,
+  "original_synthesis": true,
+  "reference_audio_used": false,
+  "final_wav": {
+    "input_i": "-15.99",
+    "input_tp": "-2.11",
+    "input_lra": "3.30",
+    "input_thresh": "-26.07",
+    "output_i": "-15.71",
+    "output_tp": "-2.10",
+    "output_lra": "2.20",
+    "output_thresh": "-25.75",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.29"
+  },
+  "encoded_aac": {
+    "input_i": "-16.03",
+    "input_tp": "-2.14",
+    "input_lra": "3.20",
+    "input_thresh": "-26.11",
+    "output_i": "-15.70",
+    "output_tp": "-2.12",
+    "output_lra": "2.20",
+    "output_thresh": "-25.75",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.30"
+  },
+  "common_stem_gain_db": 9.530000000000001,
+  "sample_peak_dbfs": -2.1471490547297227,
+  "stereo_correlation": 0.5512832359897671,
+  "signal_checks": {
+    "wav_duration": 42.0,
+    "channels": 2,
+    "pcm_clipped_samples": 0,
+    "end_sample": [
+      0,
+      0
+    ],
+    "last_100ms_rms_dbfs": -86.78858099223083,
+    "master_processing": "common constant gain; no dynamic loudness processing applied",
+    "measured_wav_lufs": -15.99,
+    "measured_wav_true_peak_dbtp": -2.11,
+    "measured_aac_lufs": -16.03,
+    "measured_aac_true_peak_dbtp": -2.14,
+    "section_rms_dbfs": {
+      "0-4": -21.404602692376816,
+      "4-13": -17.082740496020502,
+      "13-19": -18.296601509937695,
+      "19-29": -17.22015386295161,
+      "29-35": -18.447608240549705,
+      "35-39": -16.418674190932823,
+      "39-42": -19.935181780284406
+    }
+  },
+  "listening_review": "not reviewed: no listening facility available",
+  "design": "D-minor / modal glass motif, warm pads, dry rhythmic lift, print resolution",
+  "timeline": [
+    {
+      "id": "tether",
+      "time": 0,
+      "end": 4
+    },
+    {
+      "id": "polyglot",
+      "time": 4,
+      "end": 13
+    },
+    {
+      "id": "mathematics",
+      "time": 13,
+      "end": 19
+    },
+    {
+      "id": "architecture",
+      "time": 19,
+      "end": 29
+    },
+    {
+      "id": "wat",
+      "time": 29,
+      "end": 35
+    },
+    {
+      "id": "convergence",
+      "time": 35,
+      "end": 39
+    },
+    {
+      "id": "resolve",
+      "time": 39,
+      "end": 42
+    }
+  ]
+}

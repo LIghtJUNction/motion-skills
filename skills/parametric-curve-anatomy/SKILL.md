@@ -1,6 +1,6 @@
 ---
 name: parametric-curve-anatomy
-description: Explain how a continuous shape becomes a spatial surface through control points, stable curve frames, registered construction layers and planar-to-volume motion. Use for original 3D form studies, shape tools, typographic geometry and procedural motion when exposing the construction clarifies the subject. Derive the curve and its transformations from the brief instead of reusing a fixed glyph or technical display.
+description: Explain how a continuous shape becomes a spatial surface through control points, stable curve frames, registered construction layers and planar-to-volume motion. Use for original 3D form studies, shape tools, typographic geometry, staggered folding swarms and procedural motion when exposing the construction clarifies the subject. Derive the curve and its transformations from the brief instead of reusing a fixed glyph or technical display.
 ---
 
 # Parametric Curve Anatomy
@@ -21,6 +21,8 @@ Sample the curve once per state and derive the contour, ribbon, control cage and
 Read [production guidance](references/production.md) for frame conventions, topology, depth and a Three.js integration example. Import [curve-frames.mjs](scripts/curve-frames.mjs) for deterministic frames and indexed ribbons. The module accepts numeric geometry and has no renderer dependency.
 
 Treat the geometry as a thin surface unless thickness is explicitly modeled. Use double-sided shading for an uncapped ribbon. Do not describe a translucent ribbon as glass or a volumetric solid unless its geometry and material support that appearance.
+
+For coordinated groups of opening and closing forms, read [staggered folding swarms](references/folding-swarms.md). Use one fold state per stable instance, attach tethers to the current hub, and separate local folding from group sway and camera travel. Its [pure geometry helper](scripts/folded-swarm.mjs) supplies seekable phase state and a curved fan with stable ribs; design the production subject and composition from the brief.
 
 ## Stage the explanation
 

@@ -294,6 +294,12 @@
           "sourceSha256": "5f19c7f1dd20cf87e254f45127ebc3121832a4d86e3a83216a0b39ca809538c8"
         },
         {
+          "path": "references/polyglot-output.md",
+          "sha256": "255086276dbb0099e83a81dc3b5d047e2258e8870ffa1a2217a9df32a49ca844",
+          "source": "references/polyglot-output.md",
+          "sourceSha256": "43622021233d84ed5f2443eb30ed6eb84ab1a7d3c975e53deb500194a0000533"
+        },
+        {
           "path": "references/procedural-type-materials.md",
           "sha256": "d43df06bc57eca8f41740caa6ae227b6e8ff39e8d51a3c79bdbb6ec12fac796c",
           "source": "references/procedural-type-materials.md",
@@ -343,9 +349,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "1e92384a3bd819b773dd49ba890c4dcfd537c7a602d8a0e1e7221b476661b8d3",
+          "sha256": "0e5fb231b95fae3337a83e5eda07563c80f198e27e2423f8206a96fb089e33af",
           "source": "SKILL.md",
-          "sourceSha256": "044de0cb038ad3441eee4374849140db6e45e2fa5cbda67ad41ac78d5790533d"
+          "sourceSha256": "379e87e312589b6bff6c2fd4360e2752728d599ef0f486a5fd7a2f2ba445d9e5"
         }
       ]
     },
@@ -1927,6 +1933,12 @@
           "sourceSha256": "bd946171cfdc90850165d0a797fb7413a011e2a1e2cdd2de1cfe0cc0b1b01e9a"
         },
         {
+          "path": "references/folding-swarms.md",
+          "sha256": "07a4b0ab32a3f93d363ec81e25657c44bc26a516e296b1d8998679ef8f8d7b2a",
+          "source": "references/folding-swarms.md",
+          "sourceSha256": "07a4b0ab32a3f93d363ec81e25657c44bc26a516e296b1d8998679ef8f8d7b2a"
+        },
+        {
           "path": "references/production.md",
           "sha256": "32c6f6e4adf33c360e9ae25a735398a6188a9fde84ccb0e51787558a3852e472",
           "source": "references/production.md",
@@ -1939,10 +1951,22 @@
           "sourceSha256": "16ef125d4cb5aff03b38eccefb6ed0407cb4f71cf961f49af22c3dd0ff7022e5"
         },
         {
+          "path": "scripts/folded-swarm.mjs",
+          "sha256": "3e05b9a3c6561515a8e5f3826497348001ad63411d7aabd48a69ece2bdb9a99b",
+          "source": "scripts/folded-swarm.mjs",
+          "sourceSha256": "3e05b9a3c6561515a8e5f3826497348001ad63411d7aabd48a69ece2bdb9a99b"
+        },
+        {
+          "path": "scripts/folded-swarm.test.mjs",
+          "sha256": "d05f7ccf88a3737c79c1ae51339c28f7e8265eba1c64df46839f0831b48ce8c0",
+          "source": "scripts/folded-swarm.test.mjs",
+          "sourceSha256": "d05f7ccf88a3737c79c1ae51339c28f7e8265eba1c64df46839f0831b48ce8c0"
+        },
+        {
           "path": "REFERENCE.md",
-          "sha256": "14012562b37dc97e1d948b771572c9992395d268f37d0fcb5352431970ddcc11",
+          "sha256": "f7194fc265951cff1b6ad0c335edec53cbed5a05904a4054f8db0383a17fc3b2",
           "source": "SKILL.md",
-          "sourceSha256": "e034c70215873f7649de0563125d2587a9b9c09f76d461b46b9ba05eeb1cf504"
+          "sourceSha256": "c0054fdc218ecaa699ae71ccb633ebfb4c0850f9f3da6b71c8655e98a7c73bf7"
         }
       ]
     },

@@ -19,6 +19,8 @@ Read [production guidance](references/production.md) for frame conventions, topo
 
 Treat the geometry as a thin surface unless thickness is explicitly modeled. Use double-sided shading for an uncapped ribbon. Do not describe a translucent ribbon as glass or a volumetric solid unless its geometry and material support that appearance.
 
+For coordinated groups of opening and closing forms, read [staggered folding swarms](references/folding-swarms.md). Use one fold state per stable instance, attach tethers to the current hub, and separate local folding from group sway and camera travel. Its [pure geometry helper](scripts/folded-swarm.mjs) supplies seekable phase state and a curved fan with stable ribs; design the production subject and composition from the brief.
+
 ## Stage the explanation
 
 Reveal enough of the whole shape before inspecting a detail. To turn a flat view into a spatial one, grow depth while changing the camera angle; maintain an anchor so the two views visibly belong to the same object.

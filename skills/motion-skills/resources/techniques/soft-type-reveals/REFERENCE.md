@@ -26,6 +26,8 @@ Do not directly fill the sample text slots or copy its title sequence. If soft r
 
 For artistic mathematical notation, use [mathematical spectacle](../../../references/mathematical-spectacle.md). Shape exact formulas to vector paths, preserve semantic groups, fraction baselines, scripts and accents, and rasterize only at sufficient projected scale. When a glyph becomes a meaningful graphic witness, preserve the anchor and restore a sharp reading pose; avoid repeating centered formula cards.
 
+For a shared operation moving through programming languages, assembly and WebAssembly text, read [polyglot output as kinetic type](references/polyglot-output.md). Establish authoritative source examples and one exact output, classify excerpts, retain platform and host conventions, then direct uneven reading and recognition intervals. Give syntax, graphic glyph material and computed formula witnesses distinct roles.
+
 1. Complete the product-specific design above, then set the final copy, font, maximum line width, alignment, and safe margins.
 2. Break text into meaningful units for its language and role. Keep words and glyphs intact where separation would impair reading; line-level animation is one useful technique, not a required visual identity.
 3. Fit the final sharp layout to the composition. Add only the opacity, translation or blur needed for the chosen entrance.
