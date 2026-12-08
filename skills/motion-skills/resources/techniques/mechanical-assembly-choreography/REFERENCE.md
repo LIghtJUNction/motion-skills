@@ -17,7 +17,7 @@ Assign every part a stable ID, rest transform, pivot, connection interface and p
 
 Use one dependency graph for opening, removal, insertion and closure. Distinguish visual sequencing from verified mechanical constraints. Show a clearance path, or use an explicit sectioned view. Avoid moving solid parts through closed housings.
 
-Specify start/end seconds, path and settled pose. Derive state from absolute time so scrubbing and export agree. Keep grouped parts' relative transforms unless separation is the subject. Read [part motion and staging](references/assembly.md).
+Specify start/end seconds, path and settled pose. Derive state from absolute time so scrubbing and export agree. Keep grouped parts' relative transforms unless separation is the subject. Read [part motion and staging](references/assembly.md). For a film explaining how materials become an assembly, read [material-process editing](references/material-process-edit.md). Choose removal, filling, closure and insertion from the actual subject; keep the before-contact and settled states readable. Use an ordinary cut when the next view answers a new question.
 
 ## Give the interface the frame
 

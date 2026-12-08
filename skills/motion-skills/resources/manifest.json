@@ -602,6 +602,12 @@
           "sourceSha256": "e6556f0e58868d01926d3bc1065e907bd2509d4d451c6f2cdbec36b926954706"
         },
         {
+          "path": "references/design-trace-overlays.md",
+          "sha256": "685b00521ddf1ef50d88a2921e3a4484c796240b6863fcdd6d07e9a041f43f78",
+          "source": "references/design-trace-overlays.md",
+          "sourceSha256": "685b00521ddf1ef50d88a2921e3a4484c796240b6863fcdd6d07e9a041f43f78"
+        },
+        {
           "path": "references/registration.md",
           "sha256": "543e981b0db14db2e620266ff428090d2185045834874eafce377633e1c40198",
           "source": "references/registration.md",
@@ -609,9 +615,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "39f30fff4daef893b6e6e9a9149ce14b0bc038d1fd94f7a31e2c2523707f6efa",
+          "sha256": "b159ed0bbf1c770753c03a3e575d067ee76aedff00aa63cd0a34c7c3e0d0645d",
           "source": "SKILL.md",
-          "sourceSha256": "b2f7f55216029e16d38d234f087583d9e9853060a35532889f30814275f7ca50"
+          "sourceSha256": "27d9180f671a2540daa3fca58c7fe748b3c88c9e1b2670407281bc2e208a2d08"
         }
       ]
     },
@@ -938,10 +944,16 @@
           "sourceSha256": "7cb828e973c0f446fb18d81da5a1eb84fbd5236db7bcbccab4f3a682b279923d"
         },
         {
+          "path": "references/material-process-edit.md",
+          "sha256": "ef75d0b750086de8e04cd9ca2d31a17df132def31242c91a128f5ed3bf97780d",
+          "source": "references/material-process-edit.md",
+          "sourceSha256": "ef75d0b750086de8e04cd9ca2d31a17df132def31242c91a128f5ed3bf97780d"
+        },
+        {
           "path": "REFERENCE.md",
-          "sha256": "a93902b3975399d405ceecaa0f55aaabd5f2d1d403162ac81c4783b633de6364",
+          "sha256": "60cf79b084297bf4511a37780d836d66b50bf5b92a9a7c412bd3cf1c0962316a",
           "source": "SKILL.md",
-          "sourceSha256": "8f7119b24fc016fef1119d71144c5aafbb460babf5113158aad80f0320abaa26"
+          "sourceSha256": "0facc30e11c59ea9bbbf860837deaec9200786186ce80d9efcac4b1669b3a1a6"
         }
       ]
     },
@@ -1260,6 +1272,12 @@
           "sourceSha256": "4bbaabdfff8783e04707725a1b744992bade425c6d8d788a8962a87cbae1fcfb"
         },
         {
+          "path": "references/material-removal.md",
+          "sha256": "926deeb477a80240149985e759d5bbf779f289e8f8222beab8b4bbadaa1ac4a2",
+          "source": "references/material-removal.md",
+          "sourceSha256": "926deeb477a80240149985e759d5bbf779f289e8f8222beab8b4bbadaa1ac4a2"
+        },
+        {
           "path": "references/phase-continuity.md",
           "sha256": "6b5102dfe84d5dc71dae808027799eff9cd2b32400425c2fa947919139bc540b",
           "source": "references/phase-continuity.md",
@@ -1278,10 +1296,22 @@
           "sourceSha256": "69b3d0423d954a631dbdcaead48c493f8c98846c059bd0c6142d70ebe6968a29"
         },
         {
+          "path": "scripts/material-removal.mjs",
+          "sha256": "18087258c4a44239a73fd3b7da5059aa500e54826e98da484b657aa37b93d809",
+          "source": "scripts/material-removal.mjs",
+          "sourceSha256": "18087258c4a44239a73fd3b7da5059aa500e54826e98da484b657aa37b93d809"
+        },
+        {
+          "path": "scripts/material-removal.test.mjs",
+          "sha256": "1a283b0ffecf45a395e8e5106fb1e7354652bd01d2752e92ecbeeadbb72157e9",
+          "source": "scripts/material-removal.test.mjs",
+          "sourceSha256": "1a283b0ffecf45a395e8e5106fb1e7354652bd01d2752e92ecbeeadbb72157e9"
+        },
+        {
           "path": "REFERENCE.md",
-          "sha256": "e26ff099cbab56faf0e74d82388e5ab19fe52a8a9e1d9f3eb926f36e7519843c",
+          "sha256": "b7a0202924eeb7aadc8c08c59deb52d3c8f04dc0a1e849a0134cf0dce57f08e5",
           "source": "SKILL.md",
-          "sourceSha256": "9c418fab9cd2da5ec28314e9b7f99a490902d72911dda4619905b6abe748dac1"
+          "sourceSha256": "587b745116f76725b84ea688010ff1a08f1a65765ea5f8d0901c1712f0235a8a"
         }
       ]
     },
@@ -1438,6 +1468,12 @@
           "sourceSha256": "a05c85b105f7a387bd40be960299bc9dd8931930d86c316f06286cdede6070a5"
         },
         {
+          "path": "references/material-action-voice.md",
+          "sha256": "8114c363dd1a4e9c5879c14c00cede9350d63b43a87ce384acc0eeb33901ce9e",
+          "source": "references/material-action-voice.md",
+          "sourceSha256": "8114c363dd1a4e9c5879c14c00cede9350d63b43a87ce384acc0eeb33901ce9e"
+        },
+        {
           "path": "references/reference-analysis.md",
           "sha256": "0f179b883a213f3b92e007942744cb973d38748fb89d8b73939a3ed9ebb32e17",
           "source": "references/reference-analysis.md",
@@ -1493,9 +1529,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "c6ee3012aaeec1ff951fc9c4ed5535721e3f2b25134185c50c16fa4448128e59",
+          "sha256": "29f5c23404a41ba804bd57556fdc20a9d6a7c1e0b4169beaebea9499d30e9e1c",
           "source": "SKILL.md",
-          "sourceSha256": "064b4cea67da91303d0c42398b56700cd8fcc90bf314207db9ca366d26bda9e7"
+          "sourceSha256": "8b6f22a256dd1f253a3f203f3bf859fe8682c8df2a2e0def6ea7a51d571c7236"
         }
       ]
     },

@@ -45,7 +45,7 @@ Treat decorative distortions as brief, bounded editorial events. Retain a readab
 
 Compose with palette-led-montage when several meaningful views form a story, with spatial-interface-motion when depth explains a real relationship, or with a comparison only when its evidence conditions are established. Give the overlay responsibility for feature attachment; another skill may own the broader edit or camera, but both must use the same transform.
 
-Read [registration.md](references/registration.md) for coordinate handling and frame review. The [neutral registration study](assets/templates/reference.svg) illustrates attachment only.
+Read [registration.md](references/registration.md) for coordinate handling and frame review. For construction strokes, contour traces and dimension lines on a physical subject, read [design traces](references/design-trace-overlays.md). Derive them from stable geometry, depth-test the intended surface attachment, and omit numerical dimensions without supporting units and evidence. The [neutral registration study](assets/templates/reference.svg) illustrates attachment only.
 
 ## Acceptance
 

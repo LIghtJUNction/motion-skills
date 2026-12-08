@@ -11,7 +11,7 @@ Give one changing form enough time to become the film. Keep its cause, silhouett
 3. Compare two distinct silhouettes and temporal structures. Change the cause, geometry, composition, light or sound argument when adapting to another product. A recolored burst fails this requirement.
 4. Name a stable anchor and define preparation, critical change and aftermath. Choose phase lengths from the event; no particular material, palette, duration or ending is required.
 
-Read [phase continuity](references/phase-continuity.md) when building the time map, detachment or soundtrack cues.
+Read [phase continuity](references/phase-continuity.md) when building the time map, detachment or soundtrack cues. For a removable layer or stock-to-part illustration, read [material removal](references/material-removal.md). Keep the finished part protected, derive the solid mask and fragment birth from the same removal field, and aggregate removal events into an editable material-sound passage.
 
 ## Keep the event connected
 
@@ -57,6 +57,12 @@ node tools/render.mjs --scene studio/material-event-study.mjs --duration 16 --fp
 ```
 
 Add `--audio path/to/original-score.wav` for the scored export. The visual scene supplies no soundtrack by itself. Use the [neutral vector study](assets/templates/reference.svg) to discuss silhouette and fragmentation before rendering.
+
+## Material removal study
+
+Use [material-removal.mjs](scripts/material-removal.mjs) when the event removes temporary stock while preserving a final part. It owns sample identity, removal time and 3D fragment trajectories; the renderer owns the corresponding surface or volume operation. Follow the reference's ownership rules at the exact release boundary.
+
+The repository's `studio/material-process-study/` contains an original surface-removal and insertion study. Its picture and synthesized sound read the same event plan. This is an illustrative surface treatment, with an explicit final shape under a temporary shell; it does not simulate machining or establish a product's manufacturing process. Run `node studio/material-process-study/score.mjs dist/material-process-study`, then `node studio/material-process-study/render.mjs`. Keep rendered media outside Git and record listening separately from stream and cue checks.
 
 ## Compose and hand off
 
