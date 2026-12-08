@@ -1,0 +1,7 @@
+assets/*.ttf
+assets/*.otf
+audio/*.wav
+audio/*-report.json
+node_modules/
+delivery/
+inspection/

@@ -1,0 +1,615 @@
+{
+  "schema_version": 1,
+  "title": "MEMORY / IN MOTION",
+  "brief": "用 motion skills 做一个炫技短视频，主题是内存、显存和 swap。",
+  "evidence": "Illustrative graphic film; page motion and scale are artistic metaphors, with no measured hardware claims. The GPU is depicted as a discrete-memory system. Swap is modeled as disk-backed paging for this passage; zram is a separate in-memory implementation.",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration": 40,
+    "audio": "required",
+    "codec": "h264",
+    "pixel_format": "yuv420p"
+  },
+  "music": {
+    "bpm": 144,
+    "beats_per_bar": 4,
+    "bars": 24
+  },
+  "shots": [
+    {
+      "id": "origin",
+      "start": 0,
+      "end": 1.6666666666666667,
+      "purpose": "One cut-corner page opens from its thin edge into a substantial object.",
+      "scene": "hero",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "paper-cut",
+      "start": 1.6666666666666667,
+      "end": 2.0833333333333335,
+      "purpose": "The same silhouette becomes a flat printed area with one clean incision.",
+      "scene": "paper",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "metal-cut",
+      "start": 2.0833333333333335,
+      "end": 2.5,
+      "purpose": "A matched metallic page turns in a large studio reflection.",
+      "scene": "metal",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "pixel-cut",
+      "start": 2.5,
+      "end": 2.916666666666667,
+      "purpose": "The page breaks into individually registered square samples.",
+      "scene": "pixel",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "type-cut",
+      "start": 2.916666666666667,
+      "end": 3.3333333333333335,
+      "purpose": "The page shape yields to the first RAM letterform.",
+      "scene": "ram-flash",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "representation-flow",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "ram-type",
+      "start": 3.3333333333333335,
+      "end": 5,
+      "purpose": "RAM is assembled from coherent horizontal bands and settles to one word.",
+      "scene": "ram-type",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "representation-flow",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "working-set",
+      "start": 5,
+      "end": 6.666666666666667,
+      "purpose": "A focal page changes slots while adjacent pages reflow around it.",
+      "scene": "ram-grid",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "representation-flow",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "page-weave",
+      "start": 6.666666666666667,
+      "end": 8.333333333333334,
+      "purpose": "Two occupied regions open a gap, pass one page, and close behind it.",
+      "scene": "ram-weave",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "representation-flow",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "address-detail",
+      "start": 8.333333333333334,
+      "end": 9.166666666666668,
+      "purpose": "A close view makes a local page exchange occupy the full picture.",
+      "scene": "ram-detail",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Reveal the local action at a larger scale",
+      "primary_skill": "representation-flow",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "page-release",
+      "start": 9.166666666666668,
+      "end": 10,
+      "purpose": "One active page leaves its neighbors and becomes the next match-cut anchor.",
+      "scene": "ram-release",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "representation-flow",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "vram-type",
+      "start": 10,
+      "end": 11.666666666666668,
+      "purpose": "Parallel RGB bands reconstruct the single VRAM word.",
+      "scene": "vram-type",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "image-surface",
+      "start": 11.666666666666668,
+      "end": 13.333333333333334,
+      "purpose": "Persistent rows lift from an array into an iridescent image surface.",
+      "scene": "gpu-surface",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "representation-flow",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "image-raster",
+      "start": 13.333333333333334,
+      "end": 14.166666666666668,
+      "purpose": "The same surface is seen through its regular raster samples.",
+      "scene": "gpu-raster",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "representation-flow",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "image-macro",
+      "start": 14.166666666666668,
+      "end": 15,
+      "purpose": "The page becomes a close reflective surface with an RGB edge.",
+      "scene": "gpu-macro",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Reveal the local action at a larger scale",
+      "primary_skill": "representation-flow",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "parallel-fold",
+      "start": 15,
+      "end": 16.666666666666668,
+      "purpose": "Parallel rows develop a complete continuous image.",
+      "scene": "gpu-fold",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "representation-flow",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "scan-color",
+      "start": 16.666666666666668,
+      "end": 17.083333333333336,
+      "purpose": "A tightly framed color raster carries the previous contour.",
+      "scene": "gpu-color",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "representation-flow",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "scan-line",
+      "start": 17.083333333333336,
+      "end": 17.5,
+      "purpose": "A wire representation retains the same image topology.",
+      "scene": "gpu-wire",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "representation-flow",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "scan-partition",
+      "start": 17.5,
+      "end": 18.333333333333336,
+      "purpose": "Two render representations share one image and one time.",
+      "scene": "gpu-partition",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "representation-flow",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "image-return",
+      "start": 18.333333333333336,
+      "end": 20,
+      "purpose": "Raster samples resolve into one complete page again.",
+      "scene": "gpu-return",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "representation-flow",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "swap-type",
+      "start": 20,
+      "end": 21.666666666666668,
+      "purpose": "Delayed bands of swap catch up into an undistorted word.",
+      "scene": "swap-type",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "backing-pages",
+      "start": 21.666666666666668,
+      "end": 23.333333333333336,
+      "purpose": "The page moves into a deep layered archive.",
+      "scene": "swap-stack",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "page-retrieval",
+      "start": 23.333333333333336,
+      "end": 25,
+      "purpose": "A single selected page separates from the stored layers.",
+      "scene": "swap-retrieve",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "latency",
+      "start": 25,
+      "end": 26.666666666666668,
+      "purpose": "A visible delayed page catches its current target at a decisive instant.",
+      "scene": "swap-delay",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "archive-fold",
+      "start": 26.666666666666668,
+      "end": 28.333333333333336,
+      "purpose": "Stored pages fan together and return one ready page.",
+      "scene": "swap-fan",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "pressure",
+      "start": 28.333333333333336,
+      "end": 30,
+      "purpose": "Working pages reflow rapidly around a growing occupied region.",
+      "scene": "pressure",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "three-spaces",
+      "start": 30,
+      "end": 31.666666666666668,
+      "purpose": "Three distinct spaces remain independently active in an editorial triptych.",
+      "scene": "triptych",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "ram-reprise",
+      "start": 31.666666666666668,
+      "end": 32.083333333333336,
+      "purpose": "A familiar RAM exchange returns at close scale.",
+      "scene": "ram-detail",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Reveal the local action at a larger scale",
+      "primary_skill": "representation-flow",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "vram-reprise",
+      "start": 32.083333333333336,
+      "end": 32.5,
+      "purpose": "The raster image returns at close scale.",
+      "scene": "gpu-raster",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "representation-flow",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "swap-reprise",
+      "start": 32.5,
+      "end": 32.91666666666667,
+      "purpose": "The selected archive page returns at close scale.",
+      "scene": "swap-retrieve",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "metal-reprise",
+      "start": 32.91666666666667,
+      "end": 33.333333333333336,
+      "purpose": "The shared page silhouette punctuates the three spaces.",
+      "scene": "metal",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "shared-page",
+      "start": 33.333333333333336,
+      "end": 35,
+      "purpose": "Three broad material bands converge into the one cut-corner contour.",
+      "scene": "interleave",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "accelerando",
+      "start": 35,
+      "end": 36.66666666666667,
+      "purpose": "Short material discoveries preserve the focal silhouette.",
+      "scene": "accelerando",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "resolution",
+      "start": 36.66666666666667,
+      "end": 38.333333333333336,
+      "purpose": "Three material regions settle together as one complete page.",
+      "scene": "resolution",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    },
+    {
+      "id": "names",
+      "start": 38.333333333333336,
+      "end": 40,
+      "purpose": "The resolved page holds, with the three names in one quiet line below it.",
+      "scene": "final",
+      "focal_subject": "A data page with a clipped upper-right corner",
+      "camera_reason": "Retain the page focal region while material and space change",
+      "primary_skill": "fable-promo",
+      "evidence": "Illustrative; not a benchmark or literal bus/data-flow diagram"
+    }
+  ],
+  "events": [
+    {
+      "id": "origin",
+      "at": 0,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "ram",
+      "at": 3.3333333333333335,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "working-set",
+      "at": 5,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "vram",
+      "at": 10,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "image-surface",
+      "at": 11.666666666666668,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "swap",
+      "at": 20,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "retrieval",
+      "at": 23.333333333333336,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "catchup",
+      "at": 26.25,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "pressure",
+      "at": 28.333333333333336,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "triptych",
+      "at": 30,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "accelerando",
+      "at": 35,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "resolution",
+      "at": 36.66666666666667,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "last-chord",
+      "at": 38.333333333333336,
+      "kind": "semantic-action"
+    }
+  ],
+  "sound_cues": [
+    {
+      "id": "cue-origin",
+      "event": "origin",
+      "duration": 0
+    },
+    {
+      "id": "cue-ram",
+      "event": "ram",
+      "duration": 0
+    },
+    {
+      "id": "cue-working-set",
+      "event": "working-set",
+      "duration": 0
+    },
+    {
+      "id": "cue-vram",
+      "event": "vram",
+      "duration": 0
+    },
+    {
+      "id": "cue-image-surface",
+      "event": "image-surface",
+      "duration": 0
+    },
+    {
+      "id": "cue-swap",
+      "event": "swap",
+      "duration": 0
+    },
+    {
+      "id": "cue-retrieval",
+      "event": "retrieval",
+      "duration": 0
+    },
+    {
+      "id": "cue-catchup",
+      "event": "catchup",
+      "duration": 0
+    },
+    {
+      "id": "cue-pressure",
+      "event": "pressure",
+      "duration": 0
+    },
+    {
+      "id": "cue-triptych",
+      "event": "triptych",
+      "duration": 0
+    },
+    {
+      "id": "cue-accelerando",
+      "event": "accelerando",
+      "duration": 0
+    },
+    {
+      "id": "cue-resolution",
+      "event": "resolution",
+      "duration": 0
+    },
+    {
+      "id": "cue-last-chord",
+      "event": "last-chord",
+      "duration": 0
+    }
+  ],
+  "text": [
+    {
+      "id": "ram",
+      "text": "RAM",
+      "enter": 3.3333333333333335,
+      "readable_from": 3.7333333333333334,
+      "readable_until": 4.88,
+      "exit": 5,
+      "min_hold": 1,
+      "bounds": {
+        "x": 300,
+        "y": 260,
+        "width": 1320,
+        "height": 560
+      }
+    },
+    {
+      "id": "vram",
+      "text": "VRAM",
+      "enter": 10,
+      "readable_from": 10.35,
+      "readable_until": 11.566666666666668,
+      "exit": 11.666666666666668,
+      "min_hold": 1,
+      "bounds": {
+        "x": 230,
+        "y": 295,
+        "width": 1460,
+        "height": 500
+      }
+    },
+    {
+      "id": "swap",
+      "text": "swap",
+      "enter": 20,
+      "readable_from": 20.4,
+      "readable_until": 21.546666666666667,
+      "exit": 21.666666666666668,
+      "min_hold": 1,
+      "bounds": {
+        "x": 250,
+        "y": 310,
+        "width": 1420,
+        "height": 500
+      }
+    },
+    {
+      "id": "final",
+      "text": "RAM / VRAM / swap",
+      "enter": 38.333333333333336,
+      "readable_from": 38.583333333333336,
+      "readable_until": 40,
+      "exit": 40,
+      "min_hold": 1.2,
+      "bounds": {
+        "x": 350,
+        "y": 890,
+        "width": 1220,
+        "height": 110
+      }
+    }
+  ],
+  "selected_skills": [
+    "motion-skills",
+    "fable-promo",
+    "representation-flow",
+    "palette-led-montage",
+    "soft-type-reveals",
+    "motion-sound-design",
+    "motion-soundtrack"
+  ],
+  "sources": [
+    {
+      "title": "Linux kernel: Swap Management",
+      "url": "https://www.kernel.org/doc/gorman/html/understand/understand014.html"
+    },
+    {
+      "title": "NVIDIA CUDA programming model: host and device memory",
+      "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html"
+    },
+    {
+      "title": "Linux kernel: zram",
+      "url": "https://www.kernel.org/doc/html/latest/admin-guide/blockdev/zram.html"
+    }
+  ]
+}

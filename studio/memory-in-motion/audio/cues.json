@@ -1,0 +1,378 @@
+{
+  "title": "WORKING SET — original memory-film score",
+  "duration": 40.0,
+  "sample_rate": 48000,
+  "channels": 2,
+  "bpm": 144.0,
+  "beat_seconds": 0.4166666666666667,
+  "bar_seconds": 1.6666666666666667,
+  "bars": 24,
+  "plan": "../plan.json",
+  "event_source": "plan.events",
+  "license": "Original synthesized score and effects created for this film; no external samples.",
+  "palette": [
+    "warm ninth-chord ensemble",
+    "rounded sub bass",
+    "soft glass pluck",
+    "tight synthetic kick/snare",
+    "restrained metallic ticks",
+    "delayed storage texture"
+  ],
+  "events": [
+    {
+      "id": "origin",
+      "at": 0,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "ram",
+      "at": 3.3333333333333335,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "working-set",
+      "at": 5,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "vram",
+      "at": 10,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "image-surface",
+      "at": 11.666666666666668,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "swap",
+      "at": 20,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "retrieval",
+      "at": 23.333333333333336,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "catchup",
+      "at": 26.25,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "pressure",
+      "at": 28.333333333333336,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "triptych",
+      "at": 30,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "accelerando",
+      "at": 35,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "resolution",
+      "at": 36.66666666666667,
+      "kind": "semantic-action"
+    },
+    {
+      "id": "last-chord",
+      "at": 38.333333333333336,
+      "kind": "semantic-action"
+    }
+  ],
+  "cues": [
+    {
+      "id": "section-origin",
+      "event": "origin",
+      "time": 0.0,
+      "role": "section",
+      "description": "A single data tile reveals several material states.",
+      "intentional_offset": 0.0
+    },
+    {
+      "id": "tile-first-contact",
+      "event": "origin",
+      "time": 0.0,
+      "role": "contact",
+      "description": "One short, low tactile onset.",
+      "intentional_offset": 0.0
+    },
+    {
+      "id": "tile-material-0",
+      "event": "origin",
+      "time": 0.416667,
+      "role": "contact",
+      "description": "A light material-switch tick.",
+      "intentional_offset": 0.416667
+    },
+    {
+      "id": "tile-material-1",
+      "event": "origin",
+      "time": 0.833333,
+      "role": "contact",
+      "description": "A light material-switch tick.",
+      "intentional_offset": 0.833333
+    },
+    {
+      "id": "tile-material-2",
+      "event": "origin",
+      "time": 1.25,
+      "role": "contact",
+      "description": "A light material-switch tick.",
+      "intentional_offset": 1.25
+    },
+    {
+      "id": "tile-material-3",
+      "event": "origin",
+      "time": 2.083333,
+      "role": "contact",
+      "description": "A light material-switch tick.",
+      "intentional_offset": 2.083333
+    },
+    {
+      "id": "tile-material-4",
+      "event": "origin",
+      "time": 2.916667,
+      "role": "contact",
+      "description": "A light material-switch tick.",
+      "intentional_offset": 2.916667
+    },
+    {
+      "id": "contact-ram",
+      "event": "ram",
+      "time": 3.333333,
+      "role": "contact",
+      "description": "Compact clipped landing, rapid working-set response.",
+      "intentional_offset": 0.0
+    },
+    {
+      "id": "section-ram",
+      "event": "ram",
+      "time": 3.333333,
+      "role": "section",
+      "description": "Ordered short attacks and a responsive working-set groove.",
+      "intentional_offset": 0.0
+    },
+    {
+      "id": "vram-anticipation",
+      "event": "vram",
+      "time": 9.5,
+      "role": "anticipation",
+      "description": "Filtered air anticipates the image opening.",
+      "intentional_offset": -0.5
+    },
+    {
+      "id": "contact-vram",
+      "event": "vram",
+      "time": 10.0,
+      "role": "contact",
+      "description": "A wide harmonic bloom as parallel strands become an image.",
+      "intentional_offset": 0.0
+    },
+    {
+      "id": "section-vram",
+      "event": "vram",
+      "time": 10.0,
+      "role": "section",
+      "description": "Wide harmonies and simultaneous bright detail open the image.",
+      "intentional_offset": 0.0
+    },
+    {
+      "id": "vram-detail-0",
+      "event": "vram",
+      "time": 12.5,
+      "role": "response",
+      "description": "Small harmonic detail in the widened image.",
+      "intentional_offset": 2.5
+    },
+    {
+      "id": "vram-detail-1",
+      "event": "vram",
+      "time": 15.0,
+      "role": "response",
+      "description": "Small harmonic detail in the widened image.",
+      "intentional_offset": 5.0
+    },
+    {
+      "id": "vram-detail-2",
+      "event": "vram",
+      "time": 17.5,
+      "role": "response",
+      "description": "Small harmonic detail in the widened image.",
+      "intentional_offset": 7.5
+    },
+    {
+      "id": "section-swap",
+      "event": "swap",
+      "time": 20.0,
+      "role": "section",
+      "description": "Kick withdraws; delayed, filtered note responses carry waiting.",
+      "intentional_offset": 0.0
+    },
+    {
+      "id": "swap-page-0",
+      "event": "swap",
+      "time": 20.0,
+      "role": "response",
+      "description": "A delayed glass/paper texture exposes storage latency.",
+      "intentional_offset": 0.0
+    },
+    {
+      "id": "swap-page-1",
+      "event": "swap",
+      "time": 21.666667,
+      "role": "response",
+      "description": "A delayed glass/paper texture exposes storage latency.",
+      "intentional_offset": 1.666667
+    },
+    {
+      "id": "retrieval",
+      "event": "retrieval",
+      "time": 23.333333,
+      "role": "contact",
+      "description": "Selected page separates from the archive at the shared event.",
+      "intentional_offset": 0.0
+    },
+    {
+      "id": "swap-page-2",
+      "event": "retrieval",
+      "time": 23.333333,
+      "role": "response",
+      "description": "A delayed glass/paper texture exposes storage latency.",
+      "intentional_offset": 0.0
+    },
+    {
+      "id": "swap-page-3",
+      "event": "swap",
+      "time": 25.0,
+      "role": "response",
+      "description": "A delayed glass/paper texture exposes storage latency.",
+      "intentional_offset": 5.0
+    },
+    {
+      "id": "catchup",
+      "event": "catchup",
+      "time": 26.25,
+      "role": "contact",
+      "description": "The delayed page catches its target at the shared event.",
+      "intentional_offset": 0.0
+    },
+    {
+      "id": "pressure-anticipation",
+      "event": "pressure",
+      "time": 27.65,
+      "role": "anticipation",
+      "description": "A brief rise reaches the pressure cut.",
+      "intentional_offset": -0.683333
+    },
+    {
+      "id": "contact-pressure",
+      "event": "pressure",
+      "time": 28.333333,
+      "role": "contact",
+      "description": "Low impact marks the groove and busy working-set return.",
+      "intentional_offset": 0.0
+    },
+    {
+      "id": "section-pressure",
+      "event": "pressure",
+      "time": 28.333333,
+      "role": "section",
+      "description": "The main groove returns with denser, controlled subdivisions.",
+      "intentional_offset": 0.0
+    },
+    {
+      "id": "pressure-detail-0",
+      "event": "pressure",
+      "time": 29.166667,
+      "role": "contact",
+      "description": "A restrained short accent in the high-density montage.",
+      "intentional_offset": 0.833333
+    },
+    {
+      "id": "pressure-detail-1",
+      "event": "pressure",
+      "time": 30.416667,
+      "role": "contact",
+      "description": "A restrained short accent in the high-density montage.",
+      "intentional_offset": 2.083333
+    },
+    {
+      "id": "pressure-detail-2",
+      "event": "pressure",
+      "time": 31.666667,
+      "role": "contact",
+      "description": "A restrained short accent in the high-density montage.",
+      "intentional_offset": 3.333333
+    },
+    {
+      "id": "pressure-detail-3",
+      "event": "pressure",
+      "time": 32.916667,
+      "role": "contact",
+      "description": "A restrained short accent in the high-density montage.",
+      "intentional_offset": 4.583333
+    },
+    {
+      "id": "pressure-detail-4",
+      "event": "pressure",
+      "time": 34.166667,
+      "role": "contact",
+      "description": "A restrained short accent in the high-density montage.",
+      "intentional_offset": 5.833333
+    },
+    {
+      "id": "pressure-detail-5",
+      "event": "pressure",
+      "time": 35.416667,
+      "role": "contact",
+      "description": "A restrained short accent in the high-density montage.",
+      "intentional_offset": 7.083333
+    },
+    {
+      "id": "contact-resolution",
+      "event": "resolution",
+      "time": 36.666667,
+      "role": "contact",
+      "description": "The score thins after one final contact.",
+      "intentional_offset": 0.0
+    },
+    {
+      "id": "section-resolution",
+      "event": "resolution",
+      "time": 36.666667,
+      "role": "section",
+      "description": "Layers withdraw and a final open chord completes its tail.",
+      "intentional_offset": 0.0
+    },
+    {
+      "id": "last-chord",
+      "event": "last-chord",
+      "time": 38.333333,
+      "role": "tail",
+      "description": "The final open ninth decays to the film ending.",
+      "intentional_offset": 0.0
+    }
+  ],
+  "stems": {
+    "music": "music.wav",
+    "sfx": "sfx.wav",
+    "mix": "score.wav"
+  },
+  "mix": {
+    "target_integrated_lufs": -15,
+    "true_peak_ceiling_db": -1.4,
+    "common_gain_db": 2.44,
+    "limiter": "none; common static gain preserves stem sum"
+  },
+  "review": {
+    "signal_measurements": "performed",
+    "listening": "pending; audio perception unavailable in this worker",
+    "picture_alignment": "events supplied to visual author; encoded-film review required"
+  }
+}
