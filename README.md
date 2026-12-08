@@ -5,6 +5,10 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
+<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/bootstrap-2026-12-09/bootstrap-1080p.mp4">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/bootstrap-2026-12-09/bootstrap-preview.gif" alt="bootstrap — one tool creates its successor, which takes over and recreates the seed. An 8.81-second silent excerpt links to the full 32-second film with original sound." width="100%" />
+</a>
+
 <a href="docs/material-playground.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/material-playground-2026-12-09/material-playground-preview.gif" alt="Material Playground — photographic-style cutouts, textured ribbons and original graphic marks move through orbital choreography, close-ups and collage. Watch the complete 24-second film with original sound." width="100%" />
 </a>

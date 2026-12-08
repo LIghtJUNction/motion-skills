@@ -5,6 +5,10 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
+<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/bootstrap-2026-12-09/bootstrap-1080p.mp4">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/bootstrap-2026-12-09/bootstrap-preview.gif" alt="bootstrap · 自举：工具造出下一代，下一代接手并重新生成种子。8.81 秒无声节选，点击观看完整 32 秒有声影片。" width="100%" />
+</a>
+
 <a href="docs/material-playground.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/material-playground-2026-12-09/material-playground-preview.gif" alt="素材游乐场：摄影风格切片、物件、材质贴图与原创标记在群像、特写、曲面变形和拼贴之间转换。6.5 秒静音节选，点击观看完整 24 秒有声影片。" width="100%" />
 </a>
