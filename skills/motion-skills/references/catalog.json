@@ -467,14 +467,16 @@
     {
       "id": "fiber-macro-worlds",
       "name": "Fiber Macro Worlds",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "skills/fiber-macro-worlds",
-      "description": "Build product-specific textile scenes from coherent stitches, loops, woven strands and close-up material scale. Use when interconnection, softness, repeated construction or craft is central to the message. Design new structures and motion from the product; avoid generic knitted scenery, texture-only reskins and unmeasured material claims.",
+      "description": "Build product-specific close views from coherent stitches, woven strands or fine tethers joining separated material layers. Use when interconnection, craft or restrained material deconstruction carries the message. Preserve anchors and silhouette, author the structure for the product, and distinguish illustrative connections from measured construction.",
       "tags": [
         "textile",
         "fiber",
         "macro",
-        "material"
+        "material",
+        "tethers",
+        "layers"
       ],
       "preview": "skills/fiber-macro-worlds/assets/templates/reference.svg",
       "kind": "visual",
@@ -495,7 +497,11 @@
         "编织",
         "纤维微观",
         "crochet",
-        "knitted world"
+        "knitted world",
+        "纤维解构",
+        "材质牵连",
+        "tethered material",
+        "tethered layers"
       ]
     },
     {

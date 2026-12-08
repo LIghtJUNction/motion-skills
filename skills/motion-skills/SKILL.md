@@ -44,6 +44,8 @@ Combine styles through explicit ownership: one skill can control geometry, anoth
 
 For observational or realistic macro requests, select `scientific-macro-cinema` for the support, optical appearance, focus and framing. Add `material-event-cinema` when contact, spreading or another continuous material change needs phase control. Read the macro package's observational-realism reference, then give both techniques one event state and clock. A general realism request does not require a microscopic subject; choose this route only when the supplied reference or brief calls for that scale.
 
+For fine strands connecting separated product surfaces, select `fiber-macro-worlds` and read its tethered-material-layer reference. Keep its two endpoint anchors attached to the current surfaces, with the product's distinguishing silhouette intact. Add `parametric-curve-anatomy` when shared contours need construction control and `scientific-macro-cinema` when optical realism needs dedicated focus and material work. Treat unsupported internal connections as illustrative. Reuse an explicitly requested material and editing grammar while designing the particular details and shot plan for the current subject.
+
 Within this director, when the user says “做一个 fable 宣传片风格的视频”, “Fable 风格宣传片”, “Fable-style promo” or requests that launch-film style, select `fable-promo` directly. Load its returned instruction path; the single-entry installation does not register a separate Fable trigger. A separately installed Fable package retains its own invocation metadata. Preserve the requested cadence and match-cut grammar while inventing all concrete content for the topic. Load further children only to serve that concept. Do not reinterpret the request as a generic typography montage or the repository's old demonstration.
 
 For the optional routing helper, pass the exact request in `prompt`, a style alias in `style`, or `fable-promo` in `requested_skills`. A product merely named Fable does not request this style. Respect explicit exclusions; delivery-only requests continue to bypass production.
@@ -88,6 +90,7 @@ Translate the brief into editorial goals and available asset types using [refere
 | Where did this detail come from, and what does it reveal when enlarged? | `context-detail-handoff` | A registered fragment with stable identity, content and source bounds |
 | Which object changes encoding while keeping its identity? | `representation-flow` | Explicit source/target correspondence and declared aggregation |
 | What small contact or material change becomes visible through realistic observation? | `scientific-macro-cinema` | Inspected subject model or custom geometry, support material and declared event |
+| How do fine connections hold a material structure together? | `fiber-macro-worlds` | Inspected surface design or model with stable strand anchors |
 | How does a material prepare, release and settle? | `material-event-cinema` | Inspected footage, cached simulation or authored material event |
 | How does continuous input change a persistent material field? | `abstract-field-sculpture` | Mapped gesture field or a declared continuous field model |
 | What music and sound cues support the visual event? | `motion-soundtrack` | Shared production plan or inspected edit; author the score for this subject |

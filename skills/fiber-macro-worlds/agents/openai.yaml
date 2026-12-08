@@ -1,4 +1,4 @@
 interface:
   display_name: "Fiber Macro Worlds"
-  short_description: "Build close-up worlds from coherent stitches"
-  default_prompt: "Use $fiber-macro-worlds to build a product-specific textile world with readable stitch scale, coherent fibers and purposeful motion."
+  short_description: "Direct coherent fibers and tethered material layers"
+  default_prompt: "Use $fiber-macro-worlds to create a product-specific fiber study. Choose coherent textile construction or anchored material layers from the brief, then direct its silhouette, material contrast, macro focus and motion."

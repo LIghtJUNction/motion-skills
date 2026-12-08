@@ -1,11 +1,11 @@
 ---
 name: fiber-macro-worlds
-description: Build product-specific textile scenes from coherent stitches, loops, woven strands and close-up material scale. Use when interconnection, softness, repeated construction or craft is central to the message. Design new structures and motion from the product; avoid generic knitted scenery, texture-only reskins and unmeasured material claims.
+description: Build product-specific close views from coherent stitches, woven strands or fine tethers joining separated material layers. Use when interconnection, craft or restrained material deconstruction carries the message. Preserve anchors and silhouette, author the structure for the product, and distinguish illustrative connections from measured construction.
 ---
 
 # Fiber Macro Worlds
 
-Make the construction unit visible. Let stitches form the subject's structure, with lighting and camera scale that reveal loops, strand direction and the spaces between them.
+Make the connection visible. Let stitches build the structure or let fine tethers join selected material layers. Use lighting and camera scale to reveal strand direction, attachment and the spaces between solid parts.
 
 ## Design the textile logic
 
@@ -15,6 +15,14 @@ Make the construction unit visible. Let stitches form the subject's structure, w
 4. Choose yarn size, material contrast, stitch density and negative space together. A macro scene should reveal construction, not merely magnify noise.
 
 Read [surface and strand construction](references/production.md) before building or deforming the mesh.
+
+## Open a material layer
+
+For a material deconstruction brief, choose a local seam, contour or paired surface that can separate while the product stays recognizable. Keep some solid surfaces intact, bind each fine curve to two stable surface anchors, and let the gap reveal their connection. Use this as an explicitly illustrative material treatment unless actual construction evidence supports it.
+
+Read [tethered material layers](references/tethered-shells.md) for the endpoint model, practical density and separation ranges, pale studio lighting, macro focus and aesthetic checks. Its [tether sampler](scripts/tether_curves.py) takes current anchor positions and an explicit time in seconds; the renderer retains ownership of transforms and strand IDs. Use the [neutral layer study](assets/templates/tethered-shells.svg) to discuss the relationship, then author the subject from the brief.
+
+Compare this route with the textile route before choosing. Fine tethers expose attachment between separated surfaces; loops and weave expose repeated construction within one surface. Keep the chosen mechanism coherent. Derive the number of shots, cut timing and ending from the current film; a previous sequence is never the default.
 
 ## Preserve stitch identity
 
@@ -42,6 +50,8 @@ Pass surface and strand IDs, coordinate scale, stitch directions, seam locations
 - Verify the main subject remains readable with fuzz and depth of field disabled.
 - Apply product-substitution and visual-causality checks; change the actual textile structure when the product relationship changes.
 - Compare subjects, assembly order and camera rhythm with available references and recent work; recompose repeated choices without a reason.
+- For separated surfaces, inspect both endpoints at first opening, maximum gap and closure; check cutouts for false bridges and encoded fine strands for shimmer.
+- Judge silhouette, material contrast, useful negative space and edit rhythm on rendered evidence. Keep a human's aesthetic acceptance separate from model review or numeric checks.
 - Report static-detail review and exported playback separately.
 
 The [neutral stitch study](assets/templates/reference.svg) demonstrates nested construction scales. Rebuild its form and weave for the brief.

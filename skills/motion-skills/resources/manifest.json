@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "efc5f87f08eae4d25d9361e8f2e8b22284f6d7b764504bcdbb3f726aa9e2f81a",
+  "catalogDigest": "fb3218b392cd6d5897c51421c513c826d1b469b8cb0e0e4f2f0e51c5cd005398",
   "techniques": [
     {
       "id": "fable-promo",
@@ -644,7 +644,7 @@
     },
     {
       "id": "fiber-macro-worlds",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "entry": "techniques/fiber-macro-worlds/REFERENCE.md",
       "files": [
         {
@@ -654,16 +654,40 @@
           "sourceSha256": "7444415f51fe7cbd2d436d0cde1688c203cfce6efae8fc8de70ad19ec2586dcc"
         },
         {
+          "path": "assets/templates/tethered-shells.svg",
+          "sha256": "282203cf00aabaa45b346c44b605ce05089424684485b35320683aa3e78555fb",
+          "source": "assets/templates/tethered-shells.svg",
+          "sourceSha256": "282203cf00aabaa45b346c44b605ce05089424684485b35320683aa3e78555fb"
+        },
+        {
           "path": "references/production.md",
           "sha256": "92b7fd1761534b0f99324c9c063af8ead429cb143692645a9037f176d765ce06",
           "source": "references/production.md",
           "sourceSha256": "92b7fd1761534b0f99324c9c063af8ead429cb143692645a9037f176d765ce06"
         },
         {
+          "path": "references/tethered-shells.md",
+          "sha256": "312d42a5e49f5962c55384c5c0c4f5da8cf052a7c42bb705f752e6e7dc480c03",
+          "source": "references/tethered-shells.md",
+          "sourceSha256": "312d42a5e49f5962c55384c5c0c4f5da8cf052a7c42bb705f752e6e7dc480c03"
+        },
+        {
+          "path": "scripts/test_tether_curves.py",
+          "sha256": "ae62ccb0a4a831b970f9cd9f44f8e488e1614f9617dacde7e25cda31415594fc",
+          "source": "scripts/test_tether_curves.py",
+          "sourceSha256": "ae62ccb0a4a831b970f9cd9f44f8e488e1614f9617dacde7e25cda31415594fc"
+        },
+        {
+          "path": "scripts/tether_curves.py",
+          "sha256": "53b04f974d209ce20edca9280158611e8e3cf034a72a7cfbda25be537b14cf42",
+          "source": "scripts/tether_curves.py",
+          "sourceSha256": "53b04f974d209ce20edca9280158611e8e3cf034a72a7cfbda25be537b14cf42"
+        },
+        {
           "path": "REFERENCE.md",
-          "sha256": "96f76c143d0de11bc2976a972620e4f998c17bd3b95d241977335ef94fb4b112",
+          "sha256": "ed406509f8cee5d57e1b573bc709dfff3da21d2f3ab5456bcfeefda12e74a697",
           "source": "SKILL.md",
-          "sourceSha256": "2e69daf735c3619ad801a2857af2d37b0e2611eb50d75c471155103fb2e8069a"
+          "sourceSha256": "9a93fd3cd7655af5798cb5508e63d04ceb847eb4de9b4cb46ceed7fe309280ad"
         }
       ]
     },

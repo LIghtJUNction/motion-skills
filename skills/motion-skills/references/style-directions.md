@@ -8,7 +8,7 @@ Choose a mechanism that helps the viewer understand this product. A style contro
 | --- | --- | --- | --- |
 | Paper Fold Engineering / 折纸结构 (`paper-fold-engineering`) | `style-paper-fold` | `fold-plan` or `hinged-mesh` | Let faces and creases explain construction or a change from flat to volume. |
 | Clay Stop Motion / 黏土定格 (`clay-stop-motion`) | `style-clay` | `pose-design` or `clay-model` | Use held poses, replacement forms and coherent contact for tactile change. |
-| Fiber Macro Worlds / 纤维微观世界 (`fiber-macro-worlds`) | `style-fiber` | `surface-design` or `surface-model` | Build readable forms from stitches, loops and coherent fiber scale. |
+| Fiber Macro Worlds / 纤维微观世界 (`fiber-macro-worlds`) | `style-fiber` | `surface-design` or `surface-model` | Build readable textile forms or fine tethers between separated material layers, with stable surface anchors. |
 | Fabric Light Sculpture / 透光布料 (`fabric-light-sculpture`) | `style-fabric-light` | `cloth-layout` or `cloth-model` | Read attachment, tension and folds through controlled transmitted light. |
 | Ink Fluid Type / 水墨字形 (`ink-fluid-type`) | `style-ink-flow` | `glyph-outlines` or `vector-motif` | Guide ink toward authored contours, then protect a readable settled form. |
 | Chalk Drawn Motion / 粉笔手绘 (`chalk-drawn-motion`) | `drawn-explanation` | `drawing-plan` or `vector-artwork` | Animate attached marks and articulated drawings on a tactile ground. |
@@ -60,7 +60,8 @@ This example routes paper folding and an actual interaction. The asset names are
 
 | Nearby methods | Choose by this difference |
 | --- | --- |
-| Fiber and fabric | Fiber exposes stitch or strand construction; fabric explains attached-sheet drape and transmitted light. |
+| Fiber and fabric | Fiber exposes stitch or strand construction, including fine connections between separated surfaces; fabric explains attached-sheet drape and transmitted light. |
+| Tethered fibers and curve anatomy | Fibers own attachment, density and material scale; curve anatomy owns shared contour construction. Combine them through the same surface transforms when needed. |
 | Paper fold and layer reveal | Folding changes connected surface geometry; a reveal changes coverage. Use a shared boundary only when both describe the same event. |
 | Archival drawing and assembly | Drawing owns linework and annotations; assembly owns part transforms and clearance. |
 | Pixel world and point cloud | A pixel world has a discrete display grid and scene layers; point-based geometry preserves sample identities in space. |
