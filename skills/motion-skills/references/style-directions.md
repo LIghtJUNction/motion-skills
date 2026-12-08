@@ -84,3 +84,11 @@ Use [composition](composition.md) for clocks, ownership and state handoff. Load 
 Use the character method for a recognizable actor completing a task, including transfer from an inspected performance. Separate immutable design, adaptable anatomy mapping, scene geometry and action contact states. A generic scene swap does not adapt the supports, reach, occlusion or lighting. Read the selected package's character-direction and performance-review references; choose a production route with the controls the interaction actually needs.
 
 The same method handles rigid robots, articulated actors and drawn characters. A nonhuman design needs its own support and manipulation surfaces. The catalog retains the original `elastic-character-performance` ID; aliases include `虚拟角色`, `角色替换`, `virtual character` and `character performance`. Existing elastic styles and springs remain available.
+
+## Making-of passages
+
+| Direction | Goal | Essential input | Production choice |
+| --- | --- | --- | --- |
+| Process to Film / 制作过程入片 (`process-to-film`) | `production-process` | `production-stage-set` or `reconstructed-stage-set` | When explicitly requested, show construction, refinement, assembly, materials and lighting through connected viewpoints, then land in the finished result |
+
+Use the exact aliases 制作过程入片, 制作过程, 制作花絮, 从灰模到成品, making-of or production breakdown when requested. Choose the stages and camera from the work; a general spectacle request does not add a process passage. Distinguish captured checkpoints from authored presentation stages and fixed-view references from navigable scenes.

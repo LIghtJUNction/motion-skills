@@ -19,6 +19,7 @@ Accept natural language after the skill name. The user can provide a product or 
 - `$motion-skills` followed by an existing GIF or film and a README publication request: route to the delivery child; publish a full-width Release-hosted GIF, converting a film excerpt when necessary.
 - For video 配音, 旁白, sound design or soundtrack work, select `motion-sound-design`. Use `score-existing` with inspected picture when the task changes only sound; during new-film production, compose audio and visual methods through their shared event clock. GIF delivery remains silent; retain an audio-capable film for listening.
 - For 科普、解说 or educational video work, read [the narrated-explanation method](references/explainer-production.md). Map claims to inspected evidence and visible mechanisms, choose a topic-specific visual treatment, then align the chosen voice, display copy and full caption track.
+- For an explicitly requested making-of passage, 制作过程入片, 制作花絮 or 从灰模到成品, select `process-to-film` and follow its stage-capture, camera and final-reveal method. Available source files alone do not request this passage.
 - A direct child invocation can pin a technique. Adapt the story and composition to the product and explain any missing input that prevents its use.
 
 Read [references/catalog.json](references/catalog.json). Run `node scripts/list-skills.mjs` from this package for availability. Installing only this entry point includes an offline technique resource library; its children are not registered as additional global skills. Load the returned `path` for each selected technique, then only its relevant linked references. Resolve helper and asset paths relative to `package_root`. Do not assume that a child is a sibling or that its instruction file is named `SKILL.md`.
@@ -94,6 +95,16 @@ Technical tests, successful encoding and corrected contact crops support only th
 
 When the user rejects a film, withdraw positive showcase placements and mark its creative decision rejected. Do not rescue the unchanged result by calling it a study or technical demonstration. Existing source may serve a clearly bounded regression test; a replacement needs changed rendered evidence and a new review.
 
+## Include the making process
+
+When the user explicitly asks to include construction, unfinished views, component refinement or the transition into a final render, select `process-to-film`. Use the `production-process` goal with an inspected `production-stage-set` or `reconstructed-stage-set`. Resolve the user's natural-language intent before calling the routing helper; the helper checks structured goals and declared readiness.
+
+Inspect the final work and intermediate material. Preserve actual checkpoint provenance, and identify authored reconstructions in the production notes. Create and inspect necessary presentation stages from available editable components or layers before declaring them available. Keep construction state, diagnostic view modes and camera state independent. A screenshot set supplies observed views; new camera travel requires an authored or existing navigable scene.
+
+Give the requested process passage its own visual argument, connected dynamic viewpoints and a deliberate finished-state landing. Design its duration from the brief; it can occupy one passage or a full making-of film. Choose component paths, material development and camera travel from the work. Keep a single shared clock and camera owner for matched diagnostic and finished passes.
+
+Ordinary finished-only films, general dynamic-camera requests, available source files and delivery-only tasks do not select this method. Honor an explicit exclusion through `avoid_skills: ["process-to-film"]`. Preserve the rest of the film's subject and direction when inserting the passage.
+
 ## Review expression before effects
 
 Read [meaning, picture and type](references/expression-review.md) before choosing the storyboard and again before keeping shots in the encoded candidate. Use the ten failure mechanisms to diagnose empty copy, weak composition and disconnected typography. State each shot's visible change in the production notes; keep those notes out of the picture.
@@ -138,6 +149,7 @@ Translate the brief into editorial goals and available asset types using [refere
 | How does an action affect surrounding state? | `reactive-icon-field` | Semantic feedback events |
 | Which intention or response can a character make visible? | `elastic-character-performance` | Product-specific action and a character plan or rig |
 | How are interface layers organized? | `spatial-interface-motion` | An interface structure worth exposing |
+| How does this work develop from unfinished construction into the final image, when requested? | `process-to-film` | Inspected real or reconstructed stages with component, viewpoint and final-state correspondence |
 | Which sampled form or material expresses the product's identity? | `cinematic-point-cloud` | Product-specific sample geometry and a reason for its chosen units |
 | How can several meaningful media views express one identity? | `palette-led-montage` | A curated or explicitly illustrative media set |
 | Which hidden layer needs to become visible? | `layered-mask-reveal` | Product content, opening/cover geometry and a meaningful reveal order |

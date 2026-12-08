@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "7f7a3c7fb588caecb574632ab0d477614eb5860f5f9787b683d8fc8c6d214692",
+  "catalogDigest": "91c5eef07f2cb7948c2383bfa5ffb9ae9de8f837e0fe4b3ba058f022339c900c",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -1901,6 +1901,61 @@
           "sha256": "6561f555218e81e875aebd339613265cda92716d2ccb647b1b062ab7c70a2c03",
           "source": "SKILL.md",
           "sourceSha256": "09acb55c8c235df34a8df924d9061ac3c3b98c5d9e27ce5cfa45d6f4339898d8"
+        }
+      ]
+    },
+    {
+      "id": "process-to-film",
+      "version": "0.1.0",
+      "entry": "techniques/process-to-film/REFERENCE.md",
+      "files": [
+        {
+          "path": "assets/templates/layer-handoff.svg",
+          "sha256": "4348cf1dd6c11e4a08bf25586cb77471e9dd8fad1c377e5112779e0ebf52f016",
+          "source": "assets/templates/layer-handoff.svg",
+          "sourceSha256": "4348cf1dd6c11e4a08bf25586cb77471e9dd8fad1c377e5112779e0ebf52f016"
+        },
+        {
+          "path": "assets/templates/reference.svg",
+          "sha256": "82e3a24415f5189cd1ab6cdc4c7820d6bc30b51383835b8bf600a490706ec34f",
+          "source": "assets/templates/reference.svg",
+          "sourceSha256": "82e3a24415f5189cd1ab6cdc4c7820d6bc30b51383835b8bf600a490706ec34f"
+        },
+        {
+          "path": "references/camera-and-reveal.md",
+          "sha256": "f0648dc09ef57e710b08069065be985954f97ca7545af2fa603b7b2e00d0a259",
+          "source": "references/camera-and-reveal.md",
+          "sourceSha256": "f0648dc09ef57e710b08069065be985954f97ca7545af2fa603b7b2e00d0a259"
+        },
+        {
+          "path": "references/helper-api.md",
+          "sha256": "7663db6b9feb8c9910caa02616fa06c59b8027577e09704af76e8cf02f3040f4",
+          "source": "references/helper-api.md",
+          "sourceSha256": "7663db6b9feb8c9910caa02616fa06c59b8027577e09704af76e8cf02f3040f4"
+        },
+        {
+          "path": "references/stages-and-rendering.md",
+          "sha256": "5193c9d4f16b8175cdcb6aac9d8189b57b35273d3f477f9f0ee4d39bafd56063",
+          "source": "references/stages-and-rendering.md",
+          "sourceSha256": "5193c9d4f16b8175cdcb6aac9d8189b57b35273d3f477f9f0ee4d39bafd56063"
+        },
+        {
+          "path": "scripts/stage-timeline.mjs",
+          "sha256": "583432d770221409f414366bcec9ee830195bc7945bb54b72b791dd85e17da1b",
+          "source": "scripts/stage-timeline.mjs",
+          "sourceSha256": "583432d770221409f414366bcec9ee830195bc7945bb54b72b791dd85e17da1b"
+        },
+        {
+          "path": "scripts/stage-timeline.test.mjs",
+          "sha256": "bc9f6aa2230f3d5ef3912641edcd5aa50e03bff0c9db8d6fc211a1ef4f11de4a",
+          "source": "scripts/stage-timeline.test.mjs",
+          "sourceSha256": "bc9f6aa2230f3d5ef3912641edcd5aa50e03bff0c9db8d6fc211a1ef4f11de4a"
+        },
+        {
+          "path": "REFERENCE.md",
+          "sha256": "6ad70e96dddf910a0b991e14e422426de2cc76b03955652c3a761523c440f03e",
+          "source": "SKILL.md",
+          "sourceSha256": "4e70edc369877f655249cdc2eab4a1c96a4f4353d90b46a5e978832773289d9c"
         }
       ]
     }

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Process to Film"
+  short_description: "Bring making-of stages into the finished film"
+  default_prompt: "Use $process-to-film to include this work's construction, refinement and final render in the video, with connected dynamic viewpoints and a purposeful finished reveal."

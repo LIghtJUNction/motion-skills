@@ -390,7 +390,7 @@ test('an unknown or ambiguous style remains unresolved even with supporting goal
 });
 
 test('all registered style directions remain production-only during delivery', () => {
-  for (const style of ['折纸', '黏土', 'unregistered-style']) {
+  for (const style of ['折纸', '黏土', 'process-to-film', 'unregistered-style']) {
     const result = route({ mode: 'publish-existing', style, assets: [asset('finished-video')], publication_authorized: true });
     assert.deepEqual(ids(result), ['github-video-embed']);
     assert.deepEqual(result.requirements, []);
@@ -447,4 +447,76 @@ test('virtual character directions preserve identity assets and production bound
     assert.deepEqual(ids(route({ goals: [goal], assets: [] })), []);
   }
   assert.deepEqual(ids(route({ mode: 'publish-existing', style: '虚拟角色', assets: [asset('finished-video')], publication_authorized: true })), ['github-video-embed']);
+});
+
+test('production-process passages require explicit direction and inspected stages', () => {
+  for (const type of ['production-stage-set', 'reconstructed-stage-set']) {
+    const assets = [asset(type)];
+    for (const direction of [{ goals: ['production-process'] }, { style: 'process-to-film' }]) {
+      const result = route({ ...direction, assets });
+      assert.deepEqual(ids(result), ['process-to-film']);
+      const candidate = result.proposals[0].candidates[0];
+      assert.equal(candidate.role, 'primary');
+      assert.deepEqual(candidate.evidence_assets, [type]);
+      assert.deepEqual(result.requirements, []);
+    }
+    const explicit = route({ requested_skills: ['process-to-film'], assets });
+    assert.equal(explicit.explicit_requests[0].id, 'process-to-film');
+    assert.equal(explicit.explicit_requests[0].eligible, true);
+    assert.deepEqual(explicit.explicit_requests[0].evidence_assets, [type]);
+    assert.deepEqual(explicit.requirements, []);
+  }
+});
+
+test('stage assets do not add process-to-film to an ordinary product demo', () => {
+  const stages = [asset('production-stage-set'), asset('reconstructed-stage-set')];
+  for (const prompt of ['Make a product demo.', '只展示最终成品，不要加入制作过程。']) {
+    const unrequested = route({ prompt, assets: stages });
+    assert.deepEqual(ids(unrequested), []);
+    assert.deepEqual(unrequested.explicit_requests, []);
+  }
+  const demo = route({
+    prompt: 'Make a product demo using the inspected UI.',
+    goals: ['interaction'],
+    assets: [asset('ui-model'), ...stages],
+  });
+  assert.deepEqual(ids(demo), ['cursor-led-ui-demo']);
+  const requestedPassage = route({
+    goals: ['interaction', 'production-process'],
+    assets: [asset('ui-model'), ...stages],
+  });
+  assert.deepEqual(ids(requestedPassage), ['cursor-led-ui-demo', 'process-to-film']);
+});
+
+test('process-to-film reports missing stage evidence and preserves exclusions', () => {
+  const insufficient = [
+    [],
+    [asset('production-stage-set', 'planned'), asset('reconstructed-stage-set', 'planned')],
+    [asset('subject-model'), asset('process-trace'), asset('finished-video')],
+  ];
+  for (const assets of insufficient) {
+    for (const direction of [{ goals: ['production-process'] }, { style: 'process-to-film' }]) {
+      const blocked = route({ ...direction, assets });
+      assert.deepEqual(ids(blocked), []);
+      const candidate = blocked.blocked_goals.find(item => item.goal === 'production-process')?.candidates[0];
+      assert.equal(candidate?.id, 'process-to-film');
+      assert.equal(candidate.eligible, false);
+      assert(candidate.reasons.some(reason => reason.includes('production-stage-set') && reason.includes('reconstructed-stage-set')));
+    }
+    const explicit = route({ requested_skills: ['process-to-film'], assets });
+    assert.equal(explicit.explicit_requests[0].eligible, false);
+    assert(explicit.explicit_requests[0].reasons.some(reason => reason.includes('production-stage-set')));
+  }
+  const excluded = {
+    assets: [asset('production-stage-set')],
+    avoid_skills: ['process-to-film'],
+  };
+  for (const direction of [{ goals: ['production-process'] }, { style: 'process-to-film' }]) {
+    const result = route({ ...direction, ...excluded });
+    assert.deepEqual(ids(result), []);
+    assert(result.blocked_goals[0].candidates[0].reasons.includes('Excluded by the brief'));
+  }
+  const explicit = route({ requested_skills: ['process-to-film'], ...excluded });
+  assert.equal(explicit.explicit_requests[0].eligible, false);
+  assert(explicit.explicit_requests[0].reasons.includes('Excluded by the brief'));
 });

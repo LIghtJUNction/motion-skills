@@ -43,7 +43,8 @@
     "render:try-otherwise": "python3 studio/try-otherwise/produce.py",
     "check:character": "node --test skills/elastic-character-performance/scripts/character-contact.test.mjs studio/character-transfer/scene.test.mjs",
     "check:video-art": "python3 -B -m unittest discover -s skills/adaptive-video-art/scripts -p 'test_*.py'",
-    "render:character-fixture": "node tools/render.mjs --scene studio/character-transfer/scene.mjs --duration 12 --fps 30 --width 1280 --height 720 --output dist/character-transfer/character-performance.mp4"
+    "render:character-fixture": "node tools/render.mjs --scene studio/character-transfer/scene.mjs --duration 12 --fps 30 --width 1280 --height 720 --output dist/character-transfer/character-performance.mp4",
+    "check:process": "node --test skills/process-to-film/scripts/stage-timeline.test.mjs"
   },
   "dependencies": {
     "@napi-rs/canvas": "0.1.100",

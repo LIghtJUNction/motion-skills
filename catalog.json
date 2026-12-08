@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "path": "skills/motion-skills",
       "description": "Direct original films with product-specific visual targets, inspected production tools, a seekable event timeline, regional motion measurements, and separate playback, sound and taste review.",
       "tags": [
@@ -20,7 +20,8 @@
         "seekable-motion",
         "reflective-object-staging",
         "virtual-character-direction",
-        "adaptive-video-art"
+        "adaptive-video-art",
+        "production-process"
       ],
       "preview": "skills/motion-skills/assets/templates/reference.svg",
       "kind": "orchestrator",
@@ -1407,6 +1408,43 @@
         "纤维光壳",
         "luminous fiber shell",
         "luminous fiber volume"
+      ]
+    },
+    {
+      "id": "process-to-film",
+      "name": "Process to Film",
+      "version": "0.1.0",
+      "path": "skills/process-to-film",
+      "description": "Include an explicitly requested making-of passage through inspected or reconstructed stages, component refinement, assembly, purposeful camera travel and a final render reveal. Adapt the stages and choreography to the work; keep construction, view modes and camera state independent.",
+      "tags": [
+        "making-of",
+        "production-stages",
+        "assembly",
+        "camera",
+        "render-reveal"
+      ],
+      "preview": "skills/process-to-film/assets/templates/reference.svg",
+      "kind": "visual",
+      "routing": {
+        "goals": [
+          "production-process"
+        ],
+        "requires_any": [
+          [
+            "production-stage-set",
+            "reconstructed-stage-set"
+          ]
+        ],
+        "role": "primary"
+      },
+      "style_aliases": [
+        "制作过程入片",
+        "制作过程",
+        "制作花絮",
+        "从灰模到成品",
+        "making of",
+        "making-of",
+        "production breakdown"
       ]
     }
   ]

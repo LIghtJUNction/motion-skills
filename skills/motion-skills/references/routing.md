@@ -98,3 +98,15 @@ For a programmatic type study, character field, optical code treatment or typogr
 Keep the existing routing roles. For a complete montage, select `visual-coherence` with an actually authored and inspected `illustrative-media-set`, then add the `typography` support goal. Palette-led-montage directs the passage relationships; soft-type-reveals does not become the whole product narrative. A direct type effect on an existing scene may use that support alone. Add other techniques only for the passages that need them.
 
 A sequence of effects does not require a continuous morph between every shot. Preserve continuous motion within a passage and choose clean cuts or designed handoffs between passages. Rebuild the source content, controlling behavior, framing, rhythm and ending for the current subject. Do not infer an identity-mapping story from decorative text, a focus handoff from every dot grid, or sound cues from a silent reference.
+
+## Include the making process
+
+Add `production-process` only when the user asks to include making-of footage, component construction, pre-render stages or a transition from work in progress to the finished result. Available models, screenshots and stage assets alone do not select this goal. Resolve the user's free-form request before calling the helper; use `avoid_skills: ["process-to-film"]` for an explicit exclusion.
+
+| Goal | Available asset alternatives | Editorial purpose |
+| --- | --- | --- |
+| `production-process` | `production-stage-set` or `reconstructed-stage-set` | Include the requested process passage, preserve stage correspondence and reveal the final state through purposeful camera motion |
+
+A `production-stage-set` contains inspected production checkpoints and their subject, stage and viewpoint correspondence. A `reconstructed-stage-set` contains newly authored and inspected presentation stages, with their reconstruction status, dependencies and final-state correspondence declared. Neither a generic subject model nor a finished video supplies these stages by itself. Keep proposed stages `planned` until generated and inspected.
+
+Keep fixed-view records distinct from navigable 3D scenes; inspect available geometry before designing camera travel. The director can author missing presentation stages within an authorized video task. `process-to-film` may carry one passage or a complete making-of film. The helper checks declared readiness; the director inspects the stages and chooses the screen time.
