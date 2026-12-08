@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "artifact": {
+    "path": "dist/macro-droplet/final/macro-droplet-study.mp4",
+    "sha256": "324c03ad79eacc26d815f17b37c5033eb7cff8688de8de93c4b97c794d89f60d"
+  },
+  "reviewer": "ChatGPT: encoded-frame review; user aesthetic acceptance pending",
+  "intent": "Show a visible local input followed by a persistent material structure inside a grounded droplet.",
+  "calibration": "The supplied vertical macro reference uses a textured support, a small applicator, coherent liquid optics and long observation of a local material change.",
+  "comparison": "The rendered cap, contact shadow and displaced support lines supply depth cues. The internal structure remains more continuously sheet-like and orderly than the reference's finer granular growth; this is a first authored material sample.",
+  "subtraction": "The delivered scene uses one fixed shot and a restrained substrate. No paired subtraction edit was rendered.",
+  "reviews": {
+    "visual": {
+      "status": "complete",
+      "method": "encoded-frames",
+      "evidence": "Reviewed full-timeline one-second samples, consecutive 0.2-second contact samples, and exact encoded frames 0, 80, 112, 168, 240 and 335. The input precedes growth and the resulting structure persists."
+    },
+    "playback": {
+      "status": "pending",
+      "reason": "A complete normal-speed viewing was not performed through a video playback interface."
+    },
+    "audio": {
+      "status": "not-applicable",
+      "reason": "This visual sample deliberately has no audio stream."
+    }
+  },
+  "shots": [
+    {
+      "id": "observed-contact",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "One fixed viewpoint makes the tool, entered material and retained result readable as a single event for user review.",
+      "samples": [
+        {
+          "at": 0,
+          "file": "dist/macro-droplet/final/review-frames/frame-01.png",
+          "observation": "The resting liquid has a coherent highlight, a grounded shadow and refracted substrate marks."
+        },
+        {
+          "at": 3.3333333333333335,
+          "file": "dist/macro-droplet/final/review-frames/frame-02.png",
+          "observation": "The capillary is at the input region before the developed cyan structure appears."
+        },
+        {
+          "at": 4.666666666666667,
+          "file": "dist/macro-droplet/final/review-frames/frame-03.png",
+          "observation": "A small cyan region remains after the tool starts withdrawing."
+        },
+        {
+          "at": 7,
+          "file": "dist/macro-droplet/final/review-frames/frame-04.png",
+          "observation": "The local structure has spread into the interior without resetting the droplet or camera."
+        },
+        {
+          "at": 10,
+          "file": "dist/macro-droplet/final/review-frames/frame-05.png",
+          "observation": "The developed folded structure is retained within the same liquid boundary."
+        },
+        {
+          "at": 13.958333333333334,
+          "file": "dist/macro-droplet/final/review-frames/frame-06.png",
+          "observation": "The final state remains visible through the end of the encoded film."
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "discarded": [],
+  "disposition": "sample-awaiting-user-evaluation"
+}

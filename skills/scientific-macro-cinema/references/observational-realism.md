@@ -21,6 +21,12 @@ Choose the original subject, supporting material, event and framing from the bri
 
 Keep surface texture below the scale of the dominant event. Use large structure, intermediate folds or branches, and fine residual detail for different jobs. Select only the levels that survive at delivery size. Keep authored irregularity persistent across time; reseeding noise each frame creates flicker instead of material motion.
 
+## Choose the internal material structure
+
+Name the visual structure before choosing its implementation: a diffuse concentration field, suspended grains, a branching front, a connected film or a combination justified by the brief. Give each structure appropriate boundary softness, density variation, persistence and scale hierarchy. Inspect its recognisable material character at the final viewing size.
+
+A connected folded mesh supplies film-like topology. Use that topology when the intended subject has a continuous surface. For a dispersed or growing material, build the required local variation, fragment or concentration field instead of relying on the surrounding transparent object to supply its identity. Compare the visible structure with the requested material after lighting and denoising; revise the dominant representation if it still reads as a different substance.
+
 ## Drive change from a visible cause
 
 Define the input location, contact time, response latency, propagation state and aftermath on one seconds-based clock. Let `material-event-cinema` own these phase boundaries when used together. Give the optical scene the same state, rather than a second independently eased progress value.
