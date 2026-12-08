@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "repo": "LIghtJUNction/motion-skills",
+  "tag": "memory-in-motion-2026-12-09",
+  "release_url": "https://github.com/LIghtJUNction/motion-skills/releases/tag/memory-in-motion-2026-12-09",
+  "source_commit": "928b88136515b2bb25b0fd63c2167ec2dde90ee9",
+  "published_at": "2026-12-08T23:22:27Z",
+  "assets": [
+    {
+      "name": "memory-film-source.zip",
+      "size": 91477,
+      "sha256": "sha256:2d6be035ecccc7c1f6e2e928e4617a944d95df20cb2d2d680714d081ec0d4cc3",
+      "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/memory-in-motion-2026-12-09/memory-film-source.zip"
+    },
+    {
+      "name": "memory-vram-swap-preview-v1.gif",
+      "size": 3478693,
+      "sha256": "sha256:3913ec5cec30bb6ff6846b257ceb72c88ed611cd2d622edbcdf17ca2a8f50521",
+      "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/memory-in-motion-2026-12-09/memory-vram-swap-preview-v1.gif"
+    },
+    {
+      "name": "memory-vram-swap.mp4",
+      "size": 12249624,
+      "sha256": "sha256:0d0380783db6566a1a7c2419c5dd7e7b47b4ff0926bfa0479c8da39c75bd48d9",
+      "url": "https://github.com/LIghtJUNction/motion-skills/releases/download/memory-in-motion-2026-12-09/memory-vram-swap.mp4"
+    }
+  ],
+  "readme_preview": {
+    "width": "100%",
+    "duration_seconds": 5.81,
+    "pixels": [
+      720,
+      405
+    ],
+    "frames": 93,
+    "source_start_frame": 851,
+    "source_fps": 60,
+    "loop": "infinite editorial cut"
+  }
+}

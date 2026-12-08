@@ -2,6 +2,12 @@
 
 A 40-second Motion Skills film about RAM, VRAM and swap. A cut-corner data page changes slots, becomes an image, moves into layered storage and returns through a delayed trail.
 
+## Watch and download
+
+- [Full 40-second film with sound](https://github.com/LIghtJUNction/motion-skills/releases/download/memory-in-motion-2026-12-09/memory-vram-swap.mp4)
+- [Complete editable source, including licensed font inputs](https://github.com/LIghtJUNction/motion-skills/releases/download/memory-in-motion-2026-12-09/memory-film-source.zip)
+- [Versioned media release](https://github.com/LIghtJUNction/motion-skills/releases/tag/memory-in-motion-2026-12-09)
+
 ## Rebuild
 
 The complete source archive supplied with the media release contains the two OFL font inputs expected in `assets/`. Place those font files beside the included license notices. The repository root provides the Canvas dependency. Python needs NumPy and SciPy; video encoding uses FFmpeg.
