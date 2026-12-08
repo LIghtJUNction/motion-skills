@@ -5,11 +5,11 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
-<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/memory-in-motion-2026-12-09/memory-vram-swap.mp4">
+<a href="studio/memory-in-motion/README.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/memory-in-motion-2026-12-09/memory-vram-swap-preview-v1.gif" alt="内存、显存与 swap：数据页换位、像素成像与页层存取。5.81 秒无声节选，点击观看完整 40 秒有声短片。" width="100%" />
 </a>
 
-<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/bootstrap-2026-12-09/bootstrap-1080p.mp4">
+<a href="https://github.com/LIghtJUNction/motion-skills/releases/tag/bootstrap-2026-12-09">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/bootstrap-2026-12-09/bootstrap-preview.gif" alt="bootstrap · 自举：工具造出下一代，下一代接手并重新生成种子。8.81 秒无声节选，点击观看完整 32 秒有声影片。" width="100%" />
 </a>
 

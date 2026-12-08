@@ -5,11 +5,11 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
-<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/memory-in-motion-2026-12-09/memory-vram-swap.mp4">
+<a href="studio/memory-in-motion/README.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/memory-in-motion-2026-12-09/memory-vram-swap-preview-v1.gif" alt="MEMORY / IN MOTION — RAM page exchanges, VRAM image reconstruction and swap retrieval. A 5.81-second silent excerpt opens the complete 40-second film with original sound." width="100%" />
 </a>
 
-<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/bootstrap-2026-12-09/bootstrap-1080p.mp4">
+<a href="https://github.com/LIghtJUNction/motion-skills/releases/tag/bootstrap-2026-12-09">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/bootstrap-2026-12-09/bootstrap-preview.gif" alt="bootstrap — one tool creates its successor, which takes over and recreates the seed. An 8.81-second silent excerpt links to the full 32-second film with original sound." width="100%" />
 </a>
 
