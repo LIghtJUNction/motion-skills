@@ -21,6 +21,8 @@ For a cinematic sequence that connects different scales through attention, motio
 
 Use [slice-relay.mjs](scripts/slice-relay.mjs) when an existing image needs directional strip stretching. It supplies image sampling, not a required sequence or sound grid. Compose typography, finite instances and continuous surfaces only for the passages that need them.
 
+For 素材驱动、图片拼贴、Logo 动画、贴图变形 or asset-rich mixed-media work, read [asset-first choreography](references/assets-first-choreography.md). Curate and inspect the actual media before planning movement; preserve source and instance identities through group/detail handoffs, attach texture coordinates to deforming surfaces, and give local poses, group poses, depth and compositing explicit owners. Generate or acquire appropriate assets when the brief calls for them. Use the image-plane helper for cropped UV geometry and pose composition, then review the rendered material behavior and the complete edit.
+
 ## Define color roles
 
 1. Choose a small useful set of palette roles, such as background, principal surface and accent. Record whether colors are sampled from representative source regions, provided brand values or art-directed choices.

@@ -367,14 +367,17 @@
     {
       "id": "palette-led-montage",
       "name": "Palette-led Montage",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "path": "skills/palette-led-montage",
-      "description": "Compose meaningful media and authored graphic passages through focal handoffs, palette roles, scale cuts and short image relays; adapt each passage and its sound relationship to the subject.",
+      "description": "Compose meaningful media and asset-rich graphic passages through stable source identities, group/detail handoffs, deforming image surfaces, palette roles and deliberate cuts; curate the cast and its material behavior for the subject.",
       "tags": [
         "footage",
         "palette",
         "editing",
-        "identity"
+        "identity",
+        "assets",
+        "collage",
+        "texture"
       ],
       "preview": "skills/palette-led-montage/assets/templates/reference.svg",
       "kind": "visual",
@@ -394,7 +397,13 @@
         "graphic-relay",
         "experimental graphic montage",
         "实验动态图形",
-        "风格接力"
+        "风格接力",
+        "asset-first choreography",
+        "asset-rich mixed media",
+        "素材驱动",
+        "图片拼贴",
+        "Logo 动画",
+        "贴图变形"
       ]
     },
     {

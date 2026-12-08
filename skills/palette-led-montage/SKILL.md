@@ -1,6 +1,6 @@
 ---
 name: palette-led-montage
-description: Compose related footage or stills into a coherent visual identity through meaningful shot relationships, stable editorial anchors, palette roles and deliberate cuts. Use for material, craft, place, collection or product-character stories with a curated or explicitly illustrative media set, or experimental graphic passages with authored imagery and declared editorial relationships. Keep source meaning intact; do not turn palette matching into a benchmark, a data legend or a fixed split-screen template.
+description: Compose related footage or stills into a coherent visual identity through meaningful shot relationships, stable editorial anchors, palette roles and deliberate cuts. Use for material, craft, place, collection or product-character stories with a curated or explicitly illustrative media set, experimental graphic passages, or asset-rich mixed-media films using logos, photographic cutouts, stickers and deforming texture maps. Keep source meaning intact; do not turn palette matching into a benchmark, a data legend or a fixed split-screen template.
 ---
 
 # Palette-led Montage
@@ -23,6 +23,8 @@ For experimental graphic films, read [graphic passages and short transitions](re
 For a cinematic sequence that connects different scales through attention, motion and bounded color changes, read [scale relay and bounded color compositing](references/scale-relay-compositing.md). Derive clean and color-treated regions from the same source frame and transform. Keep editorial scale cuts separate from literal object continuity; give the resolved product view its own useful hold.
 
 Use [slice-relay.mjs](scripts/slice-relay.mjs) when an existing image needs directional strip stretching. It supplies image sampling, not a required sequence or sound grid. Compose typography, finite instances and continuous surfaces only for the passages that need them.
+
+For 素材驱动、图片拼贴、Logo 动画、贴图变形 or asset-rich mixed-media work, read [asset-first choreography](references/assets-first-choreography.md). Curate and inspect the actual media before planning movement; preserve source and instance identities through group/detail handoffs, attach texture coordinates to deforming surfaces, and give local poses, group poses, depth and compositing explicit owners. Generate or acquire appropriate assets when the brief calls for them. Use the image-plane helper for cropped UV geometry and pose composition, then review the rendered material behavior and the complete edit.
 
 ## Define color roles
 

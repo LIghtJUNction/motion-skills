@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "830fd98dc58e749d782c3cb9daa2da137152c4b71721e2d35f1f0d76aa967548",
+  "catalogDigest": "b30e362e3462cc174aeaa269cd9208794081a0c10321479e81ae4c1a3216c94d",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -639,7 +639,7 @@
     },
     {
       "id": "palette-led-montage",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "entry": "techniques/palette-led-montage/REFERENCE.md",
       "files": [
         {
@@ -661,6 +661,12 @@
           "sourceSha256": "5fa9da46049fa54b088eba300619e6246ea292f6b4b130bf3267905c347f37c4"
         },
         {
+          "path": "references/assets-first-choreography.md",
+          "sha256": "432b928ca853bd66306754089190cbaec4bd542962a5b5ed33baf905c0d4c2bf",
+          "source": "references/assets-first-choreography.md",
+          "sourceSha256": "432b928ca853bd66306754089190cbaec4bd542962a5b5ed33baf905c0d4c2bf"
+        },
+        {
           "path": "references/graphic-relay.md",
           "sha256": "1dca56b1b0c1f318c4fc190bf1e7d9a2acad9b4275861528a5b3c73317f3a2bd",
           "source": "references/graphic-relay.md",
@@ -679,6 +685,18 @@
           "sourceSha256": "356a64fd77fa6c8c6c726087fc66e303a034eba924d59de28f069ccdea5b7638"
         },
         {
+          "path": "scripts/asset-plane.mjs",
+          "sha256": "2952b3c25a842b6a4ab55c8927bd27b19d38e1e59ac40d0be180fbc512660d1b",
+          "source": "scripts/asset-plane.mjs",
+          "sourceSha256": "2952b3c25a842b6a4ab55c8927bd27b19d38e1e59ac40d0be180fbc512660d1b"
+        },
+        {
+          "path": "scripts/asset-plane.test.mjs",
+          "sha256": "051801b4a822cfb159c66bcc99785dae21dee3c1e1c576b6e21f44e1e40aed8f",
+          "source": "scripts/asset-plane.test.mjs",
+          "sourceSha256": "051801b4a822cfb159c66bcc99785dae21dee3c1e1c576b6e21f44e1e40aed8f"
+        },
+        {
           "path": "scripts/slice-relay.mjs",
           "sha256": "fd25b0c062a3ff8629b6a8f33621a32e345f16b71f0359de7b20634691c66df6",
           "source": "scripts/slice-relay.mjs",
@@ -692,9 +710,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "d168defe00fd21994f3f1b946a50191298624345371bd91780e1ed5a61ac0e42",
+          "sha256": "dd10f0492e59f5e74117e058926dbe0f668377103ed73e82e25bfac64879b914",
           "source": "SKILL.md",
-          "sourceSha256": "0bbf1dc3bafc8816b04437193b848731bea117f4fa182c0c208d13b53d5e2f5f"
+          "sourceSha256": "c1025345a0a9a9bc64c2227782a93171ab0e1892f47e14c96ed6f7ceb2eb7624"
         }
       ]
     },
