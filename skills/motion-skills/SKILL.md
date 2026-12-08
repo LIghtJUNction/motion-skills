@@ -93,7 +93,7 @@ Identify the observable visual and performance qualities required by the brief b
 
 Technical tests, successful encoding and corrected contact crops support only their stated scopes. Positive delivery or recommendation requires the visual target, expression/performance, complete playback of the actual encoded candidate and requested sound to pass, with no open rework items. Pending playback blocks a finished-film claim. Use an available independent reviewer for the creative decision, without leading with test counts. Continue the authorized work without adding a user-approval ceremony.
 
-When the user rejects a film, withdraw positive showcase placements and mark its creative decision rejected. Do not rescue the unchanged result by calling it a study or technical demonstration. Existing source may serve a clearly bounded regression test; a replacement needs changed rendered evidence and a new review.
+When the user rejects a film, withdraw positive showcase placements and mark its creative decision rejected. If the user also withdraws publication authorization, remove the public media release and its promotional embeds when authorized; retain only the existing clearly marked local reference when requested. Do not republish a rejected artifact as a public negative example against that instruction. Public delivery is prohibited while required full playback, listening or creative review remains pending. Do not rescue the unchanged result by calling it a study or technical demonstration. Existing source may serve a clearly bounded regression test; a replacement needs changed rendered evidence and a new review.
 
 ## Include the making process
 

@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "p2mcp-explainer-2026-12-09",
+  "classification": "negative-example",
+  "status": "rejected",
+  "recommendation_eligible": false,
+  "feedback_date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "owner_feedback": {
+    "quote": "配音垃圾，效果一般，比PPT稍微好点缺少表达张力，记录到反向例子去，这个不发布了。",
+    "scope": "Complete 113-second p2mcp principles explainer; withdraw its public placement and derived media.",
+    "numeric_rating": null,
+    "requested_action": "Record as a negative example and do not publish."
+  },
+  "artifacts": [
+    {
+      "name": "p2mcp-explained-poster.png",
+      "bytes": 110851,
+      "sha256": "131fc17e4ec7a7502c1ff0bff509764c66f41496c0357fd40a5d5c379fc1ee32",
+      "role": "withdrawn-derivative",
+      "delivery": "withdrawn; existing local ignored out/ only"
+    },
+    {
+      "name": "p2mcp-explained-zh-CN-1080p.mp4",
+      "bytes": 5467841,
+      "sha256": "d735b9b017af435418c1b2774bb599209b87849bde55fce05ca22412c1c51e16",
+      "role": "rejected-film",
+      "delivery": "withdrawn; existing local ignored out/ only",
+      "duration_seconds": 113,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30
+    },
+    {
+      "name": "p2mcp-explained.zh-CN.srt",
+      "bytes": 2316,
+      "sha256": "0179360fb089bd268c63639b94b831b99ab980dfc6b7fc63825f579c7ebd3aac",
+      "role": "withdrawn-derivative",
+      "delivery": "withdrawn; existing local ignored out/ only"
+    },
+    {
+      "name": "p2mcp-explained.zh-CN.vtt",
+      "bytes": 2240,
+      "sha256": "3dd95635e45d62fdf22de5371413b5a90d8fecb9f605f92d6dc4a936e514d5c1",
+      "role": "withdrawn-derivative",
+      "delivery": "withdrawn; existing local ignored out/ only"
+    },
+    {
+      "name": "p2mcp-roundtrip-preview.gif",
+      "bytes": 403047,
+      "sha256": "4ff5a7560d7634820cbfd6261a7d28b4cb2934937f40876e816a92b687032b77",
+      "role": "withdrawn-derivative",
+      "delivery": "withdrawn; existing local ignored out/ only"
+    }
+  ],
+  "source": {
+    "repository": "LIghtJUNction/p2mcp",
+    "production_path": "docs/media/p2mcp-explained",
+    "source_commit": "56c8abfc7d51e6495c465db8a93485b70de3ee35",
+    "withdrawal_commit": "dbb3fb9",
+    "former_media_tag": "media-explainer-v1.0.0",
+    "local_reference": "Existing ignored out/ directory on light; no new media copies or public links."
+  },
+  "analysis_attribution": "The owner feedback above is the judgment. The findings below are assistant analysis of the scene, timeline and prior review records, not additional owner quotations or an audition.",
+  "review_scope": {
+    "completed": [
+      "Prior sampled encoded-frame and local temporal-sequence inspection",
+      "Source and timeline inspection",
+      "Exact artifact hash verification before withdrawal"
+    ],
+    "not_performed": [
+      "Complete normal-speed playback by assistant",
+      "Audition of the actual narration and final mix by assistant"
+    ]
+  },
+  "findings": [
+    {
+      "id": "slide-deck-grammar",
+      "evidence": "Nine explanatory sections (durations in seconds: [10.93, 11.63, 12.47, 13.07, 12.77, 12.8, 15.57, 13.23, 10.53]). The scene repeatedly uses a heading/subheading, a mostly fixed schematic or terminal panel, labels and localized packet motion. This construction can illustrate protocol facts but does not itself establish a compelling cinematic progression.",
+      "correction": "Before full production, compare two short treatments: one persistent visual object undergoing causally linked transformations and one subject-specific alternative. Reject a treatment whose primary mechanism is interchangeable slide layouts and text reveals. Use slides only for necessary factual holds."
+    },
+    {
+      "id": "expressive-tension",
+      "evidence": "Owner explicitly says the result is only slightly better than PPT and lacks expressive tension. Much of the written plan schedules separate explanations rather than developing one evolving visual event.",
+      "correction": "Give the subject an evolving question, anticipation, decisive visible change and payoff. Vary cadence, scale, framing or visual language only when they expose a new relation. In muted review, identify what each transition makes the viewer discover and remove redundant holds."
+    },
+    {
+      "id": "voice-quality",
+      "evidence": "Owner explicitly rejects the voiceover. Production used zh-CN-YunxiNeural at +4% and aligned captions from synthesis word boundaries. The actual spoken performance was not auditioned by the assistant; the feedback does not establish which acoustic or pronunciation defect was responsible.",
+      "correction": "Audition comparable short takes of real terminology and a consequential sentence before choosing voice, phrasing, emphasis and pace. Check natural conversational delivery, comprehension, contrast and audio-picture accents. Revise failed takes; do not infer quality from the provider, waveform or loudness."
+    },
+    {
+      "id": "publication-gate-bypassed",
+      "evidence": "The prior review records full playback and listening as not reviewed, yet the film was publicly released and embedded in both READMEs. Encoding, file hashes and sampled-frame correctness were treated as sufficient for public delivery.",
+      "correction": "Make full actual playback, expressive review and required listening a hard prerequisite to public delivery. If a required scope cannot be reviewed, leave the candidate unpublished and explicitly mark the blocker. Owner rejection overrides all previous technical or aesthetic keep decisions."
+    }
+  ],
+  "disposition": [
+    "Public media Release and its media-only tag removed; both p2mcp READMEs restored to text diagrams.",
+    "Retain exact existing local media only as rejected reference. No positive placement, no public negative-example media release, no republishing or relabeling the unchanged film.",
+    "A replacement requires new visual direction, an auditioned performance when speech is used, and fresh complete review.",
+    "The user rejected this film, not all explanation, diagrams, captions or synthesized voices."
+  ]
+}

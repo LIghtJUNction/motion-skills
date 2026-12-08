@@ -38,6 +38,16 @@ Check causal language against the evidence. A timeline establishes order; a caus
 
 Resolve these resources through the director. A scientific explanation can use a clean contemporary diagram without a map or paper texture. A reference's visual grammar may guide pacing and hierarchy; reconstruct its geometry, argument and evidence for the new subject.
 
+## Reject the animated-slide-deck failure
+
+The [rejected p2mcp explainer](feedback/p2mcp-explainer.json) was criticized for poor narration, ordinary visuals, and little expressive tension beyond a PPT. The rejection applies to that film, not to all diagrams or narration.
+
+Before a full render, compare at least two genuinely different short directions on the hardest explanatory passage. One may carry a persistent object through a meaningful causal transformation; another should expose the relationship differently. Prefer the treatment whose motion communicates a discovery, state change, contrast or consequence rather than changing slides, revealing headings or moving a decorative packet. As a diagnostic, replace successive moving passages with static slides and inspect what meaning and expressive progression would be lost. If almost nothing is lost, redesign the passage. A necessary static reading hold can still earn its place.
+
+Plan the viewer's question, anticipation, decisive event and result at the scale of a passage; choose cadence, focus, scale, contrast and transitions from that progression. Do not impose a fixed cinematic formula or replace a readable explanation with arbitrary fast cuts. Review muted before adding speech. Retain accessible captions and essential factual labels, but make the meaningful event independently visible wherever possible.
+
+Audition short comparable takes of the real terminology and the decisive sentence before locking narration. Assess natural phrasing, emphasis, pauses, intelligibility and whether the voice adds expressive direction rather than reading the slides. Synthetic generation, provider word boundaries and loudness are not evidence of listening quality. If actual listening or complete playback cannot be performed, retain an unpublished candidate and report the blocker. An unsuccessful voice or visual direction must be reworked with new evidence before positive publication.
+
 ## Coordinate attention in each explanation unit
 
 1. Establish the current object and the viewer's question. Retain a stable landmark when the view changes.
