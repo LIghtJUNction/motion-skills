@@ -1,0 +1,41 @@
+{
+  "status": "technical_checks_passed",
+  "movie_sha256": "aec0fe6c949d6f1f72f1c7134921852b1fa4e4207acb27b7d119cd472bc621aa",
+  "bytes": 3155110,
+  "checks": {
+    "960x1280": true,
+    "24fps": true,
+    "360_decoded_frames": true,
+    "15_second_video": true,
+    "15_second_audio": true,
+    "all_frames_distinct": true,
+    "decoded_audio_offset_under_1ms": true,
+    "audio_correlation_over_0_98": true,
+    "true_peak_below_minus_1_dbtp": true
+  },
+  "video": {
+    "codec_name": "h264",
+    "width": 960,
+    "height": 1280,
+    "r_frame_rate": "24/1",
+    "duration": "15.000000",
+    "nb_read_frames": "360",
+    "pix_fmt": "yuv420p",
+    "start_time": "0.000000"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "15.000000",
+    "start_time": "0.000000"
+  },
+  "decoded_audio_lag_samples_at_16k": 0,
+  "decoded_audio_correlation": 0.9999957617415759,
+  "integrated_lufs": -16.5,
+  "true_peak_dbtp": -2.35,
+  "listening_review": "not_performed",
+  "real_time_audiovisual_playback": "not_performed",
+  "user_acceptance": "pending",
+  "scope": "Container, complete decode, frame uniqueness, audio alignment and signal measurements. Perceptual quality is a separate judgment."
+}

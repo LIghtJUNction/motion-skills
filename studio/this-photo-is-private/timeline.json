@@ -1,0 +1,277 @@
+{
+  "title": "这张不许发",
+  "duration": 15.0,
+  "fps": 24,
+  "width": 960,
+  "height": 1280,
+  "lines": [
+    {
+      "id": "01",
+      "speaker": "A",
+      "text": "这次，我绝对不眨眼。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "intent": "bright confident promise to the photographer",
+      "file": "phrases/01.wav",
+      "raw_file": "phrases/01.mp3",
+      "duration": 2.084354,
+      "raw_duration": 2.688,
+      "trim_start": 0.152812,
+      "gain_db": -3.278,
+      "word_boundaries": [
+        {
+          "text": "这次",
+          "start": 0,
+          "end": 0.5156,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "我",
+          "start": 0.75244,
+          "end": 0.85769,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "绝对",
+          "start": 0.87085,
+          "end": 1.2656,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "不",
+          "start": 1.27877,
+          "end": 1.38402,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "眨眼",
+          "start": 1.38402,
+          "end": 1.93665,
+          "source": "provider_word_boundary"
+        }
+      ],
+      "sample_rate": 48000,
+      "peak_dbfs": -9.357,
+      "listening_review": "not_performed",
+      "style_control": "Punctuation and supported rate/pitch only; intent is direction, not an engine style guarantee",
+      "start": 0.75,
+      "end": 2.834354,
+      "on_screen": true
+    },
+    {
+      "id": "02",
+      "speaker": "B",
+      "text": "三，二，一。",
+      "voice": "zh-CN-XiaoyiNeural",
+      "rate": "-18%",
+      "pitch": "+0Hz",
+      "intent": "off-camera unhurried countdown",
+      "file": "phrases/02.wav",
+      "raw_file": "phrases/02.mp3",
+      "duration": 2.10725,
+      "raw_duration": 3.168,
+      "trim_start": 0.166333,
+      "gain_db": -1.76,
+      "word_boundaries": [
+        {
+          "text": "三",
+          "start": 0,
+          "end": 0.50867,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "二",
+          "start": 0.82879,
+          "end": 1.16417,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "一",
+          "start": 1.65196,
+          "end": 1.94158,
+          "source": "provider_word_boundary"
+        }
+      ],
+      "sample_rate": 48000,
+      "peak_dbfs": -9.45,
+      "listening_review": "not_performed",
+      "style_control": "Punctuation and supported rate/pitch only; intent is direction, not an engine style guarantee",
+      "start": 4.0,
+      "end": 6.10725,
+      "on_screen": false
+    },
+    {
+      "id": "03",
+      "speaker": "A",
+      "text": "阿嚏！",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+8%",
+      "pitch": "+0Hz",
+      "intent": "stylized spoken sneeze, short comic interruption",
+      "file": "phrases/03.wav",
+      "raw_file": "phrases/03.mp3",
+      "duration": 0.656646,
+      "raw_duration": 1.872,
+      "trim_start": 0.147187,
+      "gain_db": -0.206,
+      "word_boundaries": [
+        {
+          "text": "阿嚏",
+          "start": 0,
+          "end": 0.53939,
+          "source": "provider_word_boundary"
+        }
+      ],
+      "sample_rate": 48000,
+      "peak_dbfs": -8.41,
+      "listening_review": "not_performed",
+      "style_control": "Punctuation and supported rate/pitch only; intent is direction, not an engine style guarantee",
+      "start": 6.9,
+      "end": 7.556646,
+      "on_screen": true
+    },
+    {
+      "id": "04",
+      "speaker": "A",
+      "text": "这张……不许发。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-7%",
+      "pitch": "+0Hz",
+      "intent": "embarrassed but playful objection after the failed photograph",
+      "file": "phrases/04.wav",
+      "raw_file": "phrases/04.mp3",
+      "duration": 1.6185,
+      "raw_duration": 2.232,
+      "trim_start": 0.158208,
+      "gain_db": -3.634,
+      "word_boundaries": [
+        {
+          "text": "这",
+          "start": 0,
+          "end": 0.18746,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "张",
+          "start": 0.1875,
+          "end": 0.51008,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "不许",
+          "start": 0.76546,
+          "end": 1.15525,
+          "source": "provider_word_boundary"
+        },
+        {
+          "text": "发",
+          "start": 1.16867,
+          "end": 1.4375,
+          "source": "provider_word_boundary"
+        }
+      ],
+      "sample_rate": 48000,
+      "peak_dbfs": -8.606,
+      "listening_review": "not_performed",
+      "style_control": "Punctuation and supported rate/pitch only; intent is direction, not an engine style guarantee",
+      "start": 9.4,
+      "end": 11.0185,
+      "on_screen": true
+    }
+  ],
+  "captions": [
+    {
+      "line_id": "01",
+      "speaker": "A",
+      "text": "这次，我绝对不眨眼。",
+      "start": 0.72,
+      "end": 3.014354
+    },
+    {
+      "line_id": "02",
+      "speaker": "B",
+      "text": "三，二，一。",
+      "start": 3.97,
+      "end": 6.287249999999999
+    },
+    {
+      "line_id": "03",
+      "speaker": "A",
+      "text": "阿嚏！",
+      "start": 6.87,
+      "end": 7.7366459999999995
+    },
+    {
+      "line_id": "04",
+      "speaker": "A",
+      "text": "这张……不许发。",
+      "start": 9.370000000000001,
+      "end": 11.1985
+    }
+  ],
+  "music_silence": [
+    [
+      6.3,
+      8.1
+    ]
+  ],
+  "audio_events": [
+    {
+      "type": "shutter",
+      "time": 7.35,
+      "gain": 0.35,
+      "pan": 0
+    },
+    {
+      "type": "cloth",
+      "time": 11.95,
+      "gain": 0.22,
+      "pan": -0.25
+    }
+  ],
+  "events": [
+    {
+      "id": "opening-promise",
+      "time": 0.75
+    },
+    {
+      "id": "pose",
+      "time": 3.2
+    },
+    {
+      "id": "countdown",
+      "time": 4.0
+    },
+    {
+      "id": "sneeze-anticipation",
+      "time": 6.3
+    },
+    {
+      "id": "sneeze",
+      "time": 6.9
+    },
+    {
+      "id": "shutter",
+      "time": 7.35
+    },
+    {
+      "id": "embarrassed",
+      "time": 8.2
+    },
+    {
+      "id": "dont-post",
+      "time": 9.4
+    },
+    {
+      "id": "cover-lens",
+      "time": 11.1
+    },
+    {
+      "id": "peek",
+      "time": 12.6
+    }
+  ],
+  "visual_method": "Fully skinned 3D character with body and face bone animation; audio alignment recorded separately.",
+  "review_status": "in_production"
+}

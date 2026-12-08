@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "id": "this-photo-is-private",
+  "title": "这张不许发",
+  "date": "2026-12-09",
+  "status": "render_verified",
+  "user_acceptance": "pending",
+  "recommendation_eligible": false,
+  "prior_user_rejected_examples": [
+    "chinese-nailed-it",
+    "last-change-at-dawn"
+  ],
+  "brief": "Cute but not infantile; actual articulated 2D or 3D performance, continuous acting and matched Chinese speech. This iteration uses a skinned 3D character.",
+  "artifact": {
+    "file": "this-photo-is-private.mp4",
+    "sha256": "aec0fe6c949d6f1f72f1c7134921852b1fa4e4207acb27b7d119cd472bc621aa",
+    "bytes": 3155110,
+    "duration_seconds": 15,
+    "fps": 24,
+    "frames": 360,
+    "width": 960,
+    "height": 1280
+  },
+  "editable_scene": {
+    "file": "this-photo-is-private.blend",
+    "sha256": "56bc8c45563ec368c503b0caf2aeccc3f6a5090e403153344ec327e5b1012d2b",
+    "bytes": 35382463,
+    "packed_textures": true,
+    "packed_mix_sha256": "08bb988664326e7364df06731148734e02f0af581e8de03f39b6b0682cfed9b3"
+  },
+  "production": {
+    "character": "Rain v3.3 archive containing rain_v3.2.blend",
+    "source": "https://studio.blender.org/characters/rain/v3/",
+    "license": "CC BY 4.0",
+    "attribution": "Rain Rig (CC) Blender Foundation | studio.blender.org",
+    "authored_work": [
+      "story",
+      "continuous body, finger and hair acting",
+      "Mandarin speech-to-face mapping",
+      "expression and gaze",
+      "camera and photographic stage",
+      "surface shader adaptation",
+      "original procedural music and effects",
+      "caption and edit"
+    ],
+    "authoring_blender": "4.3.2",
+    "rendering_blender": "5.3.0",
+    "rendering_gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "render_samples": 32,
+    "texture_render_copy_max_dimension": 1024
+  },
+  "technical_evidence": {
+    "encoded_movie": "verification.json",
+    "render": "render-audit.json",
+    "saved_bake": "blender/final-bake-audit.json",
+    "audio_alignment": "lipsync/qa.json",
+    "mix": "audio/mix-report.json",
+    "body_calibration": "blender/body-preview/body-validation.json",
+    "cover_pose": "blender/body-preview/cover-calibration.json",
+    "eye_space": "blender/eye-diagnostics/summary.json"
+  },
+  "verified_results": {
+    "complete_decode": true,
+    "distinct_rendered_frames": 360,
+    "movie_checks": {
+      "960x1280": true,
+      "24fps": true,
+      "360_decoded_frames": true,
+      "15_second_video": true,
+      "15_second_audio": true,
+      "all_frames_distinct": true,
+      "decoded_audio_offset_under_1ms": true,
+      "audio_correlation_over_0_98": true,
+      "true_peak_below_minus_1_dbtp": true
+    },
+    "visible_dialogue_frames_checked": 106,
+    "maximum_jaw_error_radians": 6.540795655096687e-09,
+    "decoded_audio_lag_samples_at_16k": 0,
+    "decoded_audio_correlation": 0.9999957617415759,
+    "integrated_lufs": -16.5,
+    "true_peak_dbtp": -2.35,
+    "local_rig_drivers_valid": "515 / 515 on 115 sampled frames",
+    "render_host_rig_drivers_valid": "519 / 519 on initial load"
+  },
+  "visual_review": {
+    "method": "Actual view_image inspection of final render samples and decoded MP4 still sequences; no real-time player or auditory review.",
+    "checked": [
+      "opening gesture, pose, sneeze, speech, palm occlusion and withdrawal",
+      "12 chronological decoded frames spanning sneeze preparation and recovery",
+      "rendered lip closure, u, ü, f and a at Blender frames 247,249,254,257,261",
+      "final encoded dialogue caption, end title and attribution readability"
+    ],
+    "changes_after_review": [
+      "closer dialogue framing",
+      "softer hair highlights and cleaner shadows",
+      "smile and eyelid refinement",
+      "ROOT eye target with stable rest matrix",
+      "palm moved across part of face, then withdrawn",
+      "larger final captions"
+    ]
+  },
+  "listening_review": "not_performed",
+  "real_time_audiovisual_playback": "not_performed",
+  "limitations": [
+    "Technical synchronization checks do not prove every phonetic pose is perceptually perfect.",
+    "Facial shapes are an authored mapping from MFA phone timings, not facial motion capture.",
+    "The sneeze uses a stylized spoken synthetic take plus a quiet generated air effect.",
+    "Cuteness, acting appeal, voice appeal and overall acceptance remain for user review."
+  ],
+  "curation_note": "Keep both prior user rejections intact. Do not promote this candidate into a user-approved example without explicit user feedback."
+}

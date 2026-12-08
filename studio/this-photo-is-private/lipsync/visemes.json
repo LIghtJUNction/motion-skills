@@ -1,0 +1,7775 @@
+{
+  "schema_version": 1,
+  "method": "MFA Mandarin acoustic phone forced alignment",
+  "acoustic_model": "mandarin_mfa v3.0.0",
+  "dictionary": "mandarin_china_mfa v3.0.0",
+  "fps": 60,
+  "timeline": "Clip-local seconds; add each clip start exactly once.",
+  "mapping_note": "Authored stylized-face mapping, including within-diphthong shape transitions. Not facial capture; not a claim of zero alignment error.",
+  "controls_note": "Normalized controls: mouthOpen, lipRound, lipSpread, lipClose, lowerLipUp. Reset the mouth between samples; lipClose must override jaw opening. Calibrate the actual rig with a mouth-pose contact sheet.",
+  "clips": [
+    {
+      "id": "01",
+      "text": "这次，我绝对不眨眼。",
+      "duration": 2.084354,
+      "alignment_sha256": "8cdd9becc69f0f851ea032dbd17af1843eccec51d3b278e31b59e15f46f1388d",
+      "phone_intervals": [
+        {
+          "start": 0.0,
+          "end": 0.09,
+          "phone": "ʈʂ",
+          "word": "这次",
+          "category": "sibilant",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.09,
+          "end": 0.21,
+          "phone": "o˥˩",
+          "word": "这次",
+          "category": "unrounded_mid_back_vowel",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.58,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.21,
+          "end": 0.41,
+          "phone": "tsʰ",
+          "word": "这次",
+          "category": "sibilant",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.41,
+          "end": 0.58,
+          "phone": "z̩˥˩",
+          "word": "这次",
+          "category": "apical_vowel",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.36,
+            "U": 0.0,
+            "E": 0.1,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.14,
+            "lipRound": 0.0,
+            "lipSpread": 0.28,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.58,
+          "end": 0.8,
+          "phone": "",
+          "word": "",
+          "category": "rest",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.8,
+          "end": 0.88,
+          "phone": "w",
+          "word": "我",
+          "category": "rounded_vowel",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.78,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.18,
+            "lipRound": 0.85,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.88,
+          "end": 0.92,
+          "phone": "o˨˩˦",
+          "word": "我",
+          "category": "rounded_open_vowel",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.75
+          },
+          "controls": {
+            "mouthOpen": 0.46,
+            "lipRound": 0.75,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.92,
+          "end": 1.03,
+          "phone": "tɕʷ",
+          "word": "绝对",
+          "category": "sibilant",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.03,
+          "end": 1.14,
+          "phone": "e˧˥",
+          "word": "绝对",
+          "category": "mid_vowel",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.65,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.38,
+            "lipRound": 0.0,
+            "lipSpread": 0.25,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.14,
+          "end": 1.2,
+          "phone": "t",
+          "word": "绝对",
+          "category": "open_consonant",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.13,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.2,
+          "end": 1.24,
+          "phone": "w",
+          "word": "绝对",
+          "category": "rounded_vowel",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.78,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.18,
+            "lipRound": 0.85,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.24,
+          "end": 1.3,
+          "phone": "ej˥˩",
+          "word": "绝对",
+          "category": "mid_vowel",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.65,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.38,
+            "lipRound": 0.0,
+            "lipSpread": 0.25,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.3,
+          "end": 1.38,
+          "phone": "pʷ",
+          "word": "不",
+          "category": "bilabial_closure",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.38,
+          "end": 1.43,
+          "phone": "u˥˩",
+          "word": "不",
+          "category": "rounded_vowel",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.78,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.18,
+            "lipRound": 0.85,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.43,
+          "end": 1.51,
+          "phone": "ʈʂ",
+          "word": "眨眼",
+          "category": "sibilant",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.51,
+          "end": 1.64,
+          "phone": "a˨˩˦",
+          "word": "眨眼",
+          "category": "open_vowel",
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.64,
+          "end": 1.78,
+          "phone": "j",
+          "word": "眨眼",
+          "category": "spread_vowel",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.78,
+          "end": 1.89,
+          "phone": "e˨˩˦",
+          "word": "眨眼",
+          "category": "mid_vowel",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.65,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.38,
+            "lipRound": 0.0,
+            "lipSpread": 0.25,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.89,
+          "end": 1.98,
+          "phone": "n",
+          "word": "眨眼",
+          "category": "tongue_consonant",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.98,
+          "end": 2.084354,
+          "phone": "",
+          "word": "",
+          "category": "rest",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        }
+      ],
+      "samples": [
+        {
+          "t": 0.0,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.016667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.16835,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.08418,
+            "lipRound": 0.0,
+            "lipSpread": 0.18519,
+            "lipClose": 0.15825,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.033333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.05,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.066667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.083333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.06734,
+            "U": 0.0,
+            "E": 0.38471,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.25919,
+            "lipRound": 0.0,
+            "lipSpread": 0.15367,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.1,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.12,
+            "U": 0.0,
+            "E": 0.232,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.196,
+            "lipRound": 0.0,
+            "lipSpread": 0.18,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.116667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.58,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.133333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.58,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.15,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.58,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.166667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.58,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.183333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.58,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.2,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.12,
+            "U": 0.0,
+            "E": 0.232,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.196,
+            "lipRound": 0.0,
+            "lipSpread": 0.18,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.216667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.05333,
+            "U": 0.0,
+            "E": 0.42533,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.276,
+            "lipRound": 0.0,
+            "lipSpread": 0.14667,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.233333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.18667,
+            "U": 0.0,
+            "E": 0.03867,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.116,
+            "lipRound": 0.0,
+            "lipSpread": 0.21333,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.25,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.266667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.283333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.3,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.316667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.333333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.35,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.366667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.383333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.4,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.296,
+            "U": 0.0,
+            "E": 0.06,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.124,
+            "lipRound": 0.0,
+            "lipSpread": 0.256,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.416667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.24267,
+            "U": 0.0,
+            "E": 0.02667,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.11067,
+            "lipRound": 0.0,
+            "lipSpread": 0.236,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.433333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.34933,
+            "U": 0.0,
+            "E": 0.09333,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13733,
+            "lipRound": 0.0,
+            "lipSpread": 0.276,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.45,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.36,
+            "U": 0.0,
+            "E": 0.1,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.14,
+            "lipRound": 0.0,
+            "lipSpread": 0.28,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.466667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.36,
+            "U": 0.0,
+            "E": 0.1,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.14,
+            "lipRound": 0.0,
+            "lipSpread": 0.28,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.483333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.36,
+            "U": 0.0,
+            "E": 0.1,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.14,
+            "lipRound": 0.0,
+            "lipSpread": 0.28,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.5,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.36,
+            "U": 0.0,
+            "E": 0.1,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.14,
+            "lipRound": 0.0,
+            "lipSpread": 0.28,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.516667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.36,
+            "U": 0.0,
+            "E": 0.1,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.14,
+            "lipRound": 0.0,
+            "lipSpread": 0.28,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.533333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.36,
+            "U": 0.0,
+            "E": 0.1,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.14,
+            "lipRound": 0.0,
+            "lipSpread": 0.28,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.55,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.36,
+            "U": 0.0,
+            "E": 0.1,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.14,
+            "lipRound": 0.0,
+            "lipSpread": 0.28,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.566667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.192,
+            "U": 0.0,
+            "E": 0.05333,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.07467,
+            "lipRound": 0.0,
+            "lipSpread": 0.14933,
+            "lipClose": 0.46667,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.583333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.312,
+            "U": 0.0,
+            "E": 0.08667,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.12133,
+            "lipRound": 0.0,
+            "lipSpread": 0.24267,
+            "lipClose": 0.13333,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.6,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.072,
+            "U": 0.0,
+            "E": 0.02,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.028,
+            "lipRound": 0.0,
+            "lipSpread": 0.056,
+            "lipClose": 0.8,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.616667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.633333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.65,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.666667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.683333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.7,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.716667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.733333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.75,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.766667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.783333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.26,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.06,
+            "lipRound": 0.28333,
+            "lipSpread": 0.0,
+            "lipClose": 0.66667,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.8,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.816667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.73864,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.17045,
+            "lipRound": 0.80492,
+            "lipSpread": 0.0,
+            "lipClose": 0.05303,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.833333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.78,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.18,
+            "lipRound": 0.85,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.85,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.78,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.18,
+            "lipRound": 0.85,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.866667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.59091,
+            "E": 0.0,
+            "O": 0.18182
+          },
+          "controls": {
+            "mouthOpen": 0.24788,
+            "lipRound": 0.82576,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.883333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.48455,
+            "E": 0.0,
+            "O": 0.28409
+          },
+          "controls": {
+            "mouthOpen": 0.28606,
+            "lipRound": 0.81212,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.9,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.75
+          },
+          "controls": {
+            "mouthOpen": 0.46,
+            "lipRound": 0.75,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.916667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.12424,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.28409
+          },
+          "controls": {
+            "mouthOpen": 0.23636,
+            "lipRound": 0.28409,
+            "lipSpread": 0.13667,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.933333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.11019,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.33678
+          },
+          "controls": {
+            "mouthOpen": 0.26165,
+            "lipRound": 0.33678,
+            "lipSpread": 0.12121,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.95,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.966667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.983333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.0,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.016667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.11019,
+            "U": 0.0,
+            "E": 0.29187,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.22573,
+            "lipRound": 0.0,
+            "lipSpread": 0.23347,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.033333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.17245,
+            "U": 0.0,
+            "E": 0.08953,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13857,
+            "lipRound": 0.0,
+            "lipSpread": 0.22413,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.05,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.03471,
+            "U": 0.0,
+            "E": 0.53719,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.3314,
+            "lipRound": 0.0,
+            "lipSpread": 0.24479,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.066667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.65,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.38,
+            "lipRound": 0.0,
+            "lipSpread": 0.25,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.083333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.65,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.38,
+            "lipRound": 0.0,
+            "lipSpread": 0.25,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.1,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.65,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.38,
+            "lipRound": 0.0,
+            "lipSpread": 0.25,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.116667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.63138,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.37176,
+            "lipRound": 0.0,
+            "lipSpread": 0.24105,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.133333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.27325,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.21336,
+            "lipRound": 0.0,
+            "lipSpread": 0.06887,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.15,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.25606,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.20576,
+            "lipRound": 0.0,
+            "lipSpread": 0.06061,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.166667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.13,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.183333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.13,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.2,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.13,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.216667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.78,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.18,
+            "lipRound": 0.85,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.233333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.59091,
+            "E": 0.15758,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.22848,
+            "lipRound": 0.64394,
+            "lipSpread": 0.06061,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.25,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.18909,
+            "E": 0.49242,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.33152,
+            "lipRound": 0.20606,
+            "lipSpread": 0.18939,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.266667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.03911,
+            "U": 0.0,
+            "E": 0.61469,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.37022,
+            "lipRound": 0.0,
+            "lipSpread": 0.27336,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.283333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.48356,
+            "U": 0.0,
+            "E": 0.21346,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.25911,
+            "lipRound": 0.0,
+            "lipSpread": 0.53879,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.3,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.316667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.03818,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.01061,
+            "lipRound": 0.0,
+            "lipSpread": 0.03606,
+            "lipClose": 0.94697,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.333333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.35,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.366667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.18909,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.04364,
+            "lipRound": 0.20606,
+            "lipSpread": 0.0,
+            "lipClose": 0.75758,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.383333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.23636,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.05455,
+            "lipRound": 0.25758,
+            "lipSpread": 0.0,
+            "lipClose": 0.69697,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.4,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.78,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.18,
+            "lipRound": 0.85,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.416667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.78,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.18,
+            "lipRound": 0.85,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.433333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.03788,
+            "U": 0.63227,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.16485,
+            "lipRound": 0.68902,
+            "lipSpread": 0.04167,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.45,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.466667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.483333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.5,
+          "vowels": {
+            "A": 0.34545,
+            "I": 0.11364,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.35909,
+            "lipRound": 0.0,
+            "lipSpread": 0.17682,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.516667,
+          "vowels": {
+            "A": 0.21333,
+            "I": 0.14667,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.26,
+            "lipRound": 0.0,
+            "lipSpread": 0.19333,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.533333,
+          "vowels": {
+            "A": 0.74667,
+            "I": 0.01333,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.66,
+            "lipRound": 0.0,
+            "lipSpread": 0.12667,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.55,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.566667,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.583333,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.6,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.616667,
+          "vowels": {
+            "A": 0.74667,
+            "I": 0.048,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.66667,
+            "lipRound": 0.0,
+            "lipSpread": 0.15733,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.633333,
+          "vowels": {
+            "A": 0.21333,
+            "I": 0.528,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.33333,
+            "lipRound": 0.0,
+            "lipSpread": 0.53067,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.65,
+          "vowels": {
+            "A": 0.48,
+            "I": 0.288,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.5,
+            "lipRound": 0.0,
+            "lipSpread": 0.344,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.666667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.683333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.7,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.716667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.733333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.75,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.766667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.384,
+            "U": 0.0,
+            "E": 0.30333,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.284,
+            "lipRound": 0.0,
+            "lipSpread": 0.47933,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.783333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.62083,
+            "U": 0.0,
+            "E": 0.08953,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.22479,
+            "lipRound": 0.0,
+            "lipSpread": 0.62077,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.8,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.12496,
+            "U": 0.0,
+            "E": 0.53719,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34876,
+            "lipRound": 0.0,
+            "lipSpread": 0.32463,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.816667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.65,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.38,
+            "lipRound": 0.0,
+            "lipSpread": 0.25,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.833333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.65,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.38,
+            "lipRound": 0.0,
+            "lipSpread": 0.25,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.85,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.65,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.38,
+            "lipRound": 0.0,
+            "lipSpread": 0.25,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.866667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.63102,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.37105,
+            "lipRound": 0.0,
+            "lipSpread": 0.24105,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.883333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.26601,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.19887,
+            "lipRound": 0.0,
+            "lipSpread": 0.06887,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.9,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.38232,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.25374,
+            "lipRound": 0.0,
+            "lipSpread": 0.12374,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.916667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.933333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.95,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.966667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.08081,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.08754,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.3266,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.983333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.10258,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.11112,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.14519,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 2.0,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.01546,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.01675,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.87116,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 2.016667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 2.033333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 2.05,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 2.066667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 2.083333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 2.084354,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "text": "三，二，一。",
+      "duration": 2.10725,
+      "alignment_sha256": "2b2ce8568da0280827e17394bebc4aa55370d5c17488e556f8b6bff96fb704cb",
+      "phone_intervals": [
+        {
+          "start": 0.0,
+          "end": 0.03,
+          "phone": "",
+          "word": "",
+          "category": "rest",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.03,
+          "end": 0.26,
+          "phone": "s",
+          "word": "三",
+          "category": "sibilant",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.26,
+          "end": 0.48,
+          "phone": "a˥",
+          "word": "三",
+          "category": "open_vowel",
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.48,
+          "end": 0.58,
+          "phone": "n",
+          "word": "三",
+          "category": "tongue_consonant",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.58,
+          "end": 0.91,
+          "phone": "",
+          "word": "",
+          "category": "rest",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.91,
+          "end": 1.01,
+          "phone": "o˥˩",
+          "word": "二",
+          "category": "unrounded_mid_back_vowel",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.58,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.01,
+          "end": 1.25,
+          "phone": "ɻ",
+          "word": "二",
+          "category": "tongue_consonant",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.25,
+          "end": 1.71,
+          "phone": "",
+          "word": "",
+          "category": "rest",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.71,
+          "end": 2.0,
+          "phone": "i˥",
+          "word": "一",
+          "category": "spread_vowel",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 2.0,
+          "end": 2.10725,
+          "phone": "",
+          "word": "",
+          "category": "rest",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        }
+      ],
+      "samples": [
+        {
+          "t": 0.0,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.016667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.033333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.02667,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.01333,
+            "lipRound": 0.0,
+            "lipSpread": 0.02933,
+            "lipClose": 0.86667,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.05,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.16,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.08,
+            "lipRound": 0.0,
+            "lipSpread": 0.176,
+            "lipClose": 0.2,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.066667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.083333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.1,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.116667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.133333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.15,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.166667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.183333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.2,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.216667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.233333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.25,
+          "vowels": {
+            "A": 0.48,
+            "I": 0.08,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.46,
+            "lipRound": 0.0,
+            "lipSpread": 0.16,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.266667,
+          "vowels": {
+            "A": 0.21333,
+            "I": 0.14667,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.26,
+            "lipRound": 0.0,
+            "lipSpread": 0.19333,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.283333,
+          "vowels": {
+            "A": 0.74667,
+            "I": 0.01333,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.66,
+            "lipRound": 0.0,
+            "lipSpread": 0.12667,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.3,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.316667,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.333333,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.35,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.366667,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.383333,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.4,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.416667,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.433333,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.45,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.466667,
+          "vowels": {
+            "A": 0.42667,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.056,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.434,
+            "lipRound": 0.0,
+            "lipSpread": 0.064,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.483333,
+          "vowels": {
+            "A": 0.67879,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.01818,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.61364,
+            "lipRound": 0.0,
+            "lipSpread": 0.10182,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.5,
+          "vowels": {
+            "A": 0.07273,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.10909,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.18182,
+            "lipRound": 0.0,
+            "lipSpread": 0.01091,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.516667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.533333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.55,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.566667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.07273,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.07879,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.39394,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.583333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.104,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.11267,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.13333,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.6,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.024,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.026,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.8,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.616667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.633333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.65,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.666667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.683333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.7,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.716667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.733333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.75,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.766667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.783333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.8,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.816667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.833333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.85,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.866667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.883333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.9,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.348,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.204,
+            "lipRound": 0.0,
+            "lipSpread": 0.072,
+            "lipClose": 0.4,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.916667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.17576,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.10303,
+            "lipRound": 0.0,
+            "lipSpread": 0.03636,
+            "lipClose": 0.69697,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.933333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.58,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.95,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.58,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.966667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.58,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.983333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.58,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.0,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.32909,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.22545,
+            "lipRound": 0.0,
+            "lipSpread": 0.05455,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.016667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.45733,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.284,
+            "lipRound": 0.0,
+            "lipSpread": 0.088,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.033333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.15067,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.144,
+            "lipRound": 0.0,
+            "lipSpread": 0.008,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.05,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.066667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.083333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.1,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.116667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.133333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.15,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.166667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.183333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.2,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.216667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.233333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.08,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.08667,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.33333,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.25,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.266667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.04,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.04333,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.66667,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.283333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.3,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.316667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.333333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.35,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.366667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.383333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.4,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.416667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.433333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.45,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.466667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.483333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.5,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.516667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.533333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.55,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.566667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.583333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.6,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.616667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.633333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.65,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.666667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.683333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.7,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.432,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.12,
+            "lipRound": 0.0,
+            "lipSpread": 0.408,
+            "lipClose": 0.4,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.716667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.192,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.05333,
+            "lipRound": 0.0,
+            "lipSpread": 0.18133,
+            "lipClose": 0.73333,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.733333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.672,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.18667,
+            "lipRound": 0.0,
+            "lipSpread": 0.63467,
+            "lipClose": 0.06667,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.75,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.766667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.783333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.8,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.816667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.833333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.85,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.866667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.883333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.9,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.916667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.933333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.95,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.966667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.983333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.48,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13333,
+            "lipRound": 0.0,
+            "lipSpread": 0.45333,
+            "lipClose": 0.33333,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 2.0,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 2.016667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.21142,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.05873,
+            "lipRound": 0.0,
+            "lipSpread": 0.19967,
+            "lipClose": 0.70636,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 2.033333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 2.05,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 2.066667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 2.083333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 2.1,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 2.10725,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "text": "阿嚏！",
+      "duration": 0.656646,
+      "alignment_sha256": "c16faf63588934ba1dda250e570d2ffb011f86830cecfbaf85479d9b027248ce",
+      "phone_intervals": [
+        {
+          "start": 0.0,
+          "end": 0.07,
+          "phone": "ʔ",
+          "word": "阿嚏",
+          "category": "open_consonant",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.13,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.07,
+          "end": 0.17,
+          "phone": "a˥",
+          "word": "阿嚏",
+          "category": "open_vowel",
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.17,
+          "end": 0.33,
+          "phone": "tʰ",
+          "word": "阿嚏",
+          "category": "open_consonant",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.13,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.33,
+          "end": 0.55,
+          "phone": "i˥˩",
+          "word": "阿嚏",
+          "category": "spread_vowel",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.55,
+          "end": 0.656646,
+          "phone": "",
+          "word": "",
+          "category": "rest",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        }
+      ],
+      "samples": [
+        {
+          "t": 0.0,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.016667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.13,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.033333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.13,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.05,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.13,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.066667,
+          "vowels": {
+            "A": 0.62684,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.02814,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.58095,
+            "lipRound": 0.0,
+            "lipSpread": 0.09403,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.083333,
+          "vowels": {
+            "A": 0.48485,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.05121,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.48333,
+            "lipRound": 0.0,
+            "lipSpread": 0.07273,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.1,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.116667,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.133333,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.15,
+          "vowels": {
+            "A": 0.72727,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.01182,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.65,
+            "lipRound": 0.0,
+            "lipSpread": 0.10909,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.166667,
+          "vowels": {
+            "A": 0.12121,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.1103,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.23333,
+            "lipRound": 0.0,
+            "lipSpread": 0.01818,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.183333,
+          "vowels": {
+            "A": 0.37333,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.06933,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.40667,
+            "lipRound": 0.0,
+            "lipSpread": 0.056,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.2,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.13,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.216667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.13,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.233333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.13,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.25,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.13,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.266667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.13,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.283333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.13,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.3,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.13,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.316667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.336,
+            "U": 0.0,
+            "E": 0.06933,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.17333,
+            "lipRound": 0.0,
+            "lipSpread": 0.31733,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.333333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.096,
+            "U": 0.0,
+            "E": 0.11267,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15667,
+            "lipRound": 0.0,
+            "lipSpread": 0.09067,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.35,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.576,
+            "U": 0.0,
+            "E": 0.026,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.19,
+            "lipRound": 0.0,
+            "lipSpread": 0.544,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.366667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.383333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.4,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.416667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.433333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.45,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.466667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.483333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.5,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.516667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.533333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.48,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13333,
+            "lipRound": 0.0,
+            "lipSpread": 0.45333,
+            "lipClose": 0.33333,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.55,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.72,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.2,
+            "lipRound": 0.0,
+            "lipSpread": 0.68,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.566667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.20854,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.05793,
+            "lipRound": 0.0,
+            "lipSpread": 0.19695,
+            "lipClose": 0.71036,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.583333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.6,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.616667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.633333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.65,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.656646,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "text": "这张……不许发。",
+      "duration": 1.6185,
+      "alignment_sha256": "cf6a1110169fb69aa06b3f97d72fd4053a1bc3afcc36d320f13eda3ea4164de1",
+      "phone_intervals": [
+        {
+          "start": 0.0,
+          "end": 0.1,
+          "phone": "ʈʂ",
+          "word": "这",
+          "category": "sibilant",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.1,
+          "end": 0.22,
+          "phone": "o˥˩",
+          "word": "这",
+          "category": "unrounded_mid_back_vowel",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.58,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.22,
+          "end": 0.34,
+          "phone": "ʈʂ",
+          "word": "张",
+          "category": "sibilant",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.34,
+          "end": 0.49,
+          "phone": "a˥",
+          "word": "张",
+          "category": "open_vowel",
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.49,
+          "end": 0.58,
+          "phone": "ŋ",
+          "word": "张",
+          "category": "tongue_consonant",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.58,
+          "end": 0.83,
+          "phone": "",
+          "word": "",
+          "category": "rest",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.83,
+          "end": 0.89,
+          "phone": "pʷ",
+          "word": "不许",
+          "category": "bilabial_closure",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.89,
+          "end": 0.96,
+          "phone": "u˥˩",
+          "word": "不许",
+          "category": "rounded_vowel",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.78,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.18,
+            "lipRound": 0.85,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 0.96,
+          "end": 1.12,
+          "phone": "ɕ",
+          "word": "不许",
+          "category": "sibilant",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.12,
+          "end": 1.18,
+          "phone": "y˨˩˦",
+          "word": "不许",
+          "category": "rounded_front_vowel",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.18,
+            "U": 0.62,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.18,
+            "lipRound": 0.78,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.18,
+          "end": 1.32,
+          "phone": "f",
+          "word": "发",
+          "category": "labiodental",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.9
+          }
+        },
+        {
+          "start": 1.32,
+          "end": 1.51,
+          "phone": "a˥",
+          "word": "发",
+          "category": "open_vowel",
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "start": 1.51,
+          "end": 1.6185,
+          "phone": "",
+          "word": "",
+          "category": "rest",
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        }
+      ],
+      "samples": [
+        {
+          "t": 0.0,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.016667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.15152,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.07576,
+            "lipRound": 0.0,
+            "lipSpread": 0.16667,
+            "lipClose": 0.24242,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.033333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.05,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.066667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.083333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.15152,
+            "U": 0.0,
+            "E": 0.14061,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15818,
+            "lipRound": 0.0,
+            "lipSpread": 0.19576,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.1,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.116667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.06667,
+            "U": 0.0,
+            "E": 0.38667,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.26,
+            "lipRound": 0.0,
+            "lipSpread": 0.15333,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.133333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.58,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.15,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.58,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.166667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.58,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.183333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.58,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.2,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.04,
+            "U": 0.0,
+            "E": 0.464,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.292,
+            "lipRound": 0.0,
+            "lipSpread": 0.14,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.216667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.17333,
+            "U": 0.0,
+            "E": 0.07733,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.132,
+            "lipRound": 0.0,
+            "lipSpread": 0.20667,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.233333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.10667,
+            "U": 0.0,
+            "E": 0.27067,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.212,
+            "lipRound": 0.0,
+            "lipSpread": 0.17333,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.25,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.266667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.283333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.3,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.316667,
+          "vowels": {
+            "A": 0.05333,
+            "I": 0.18667,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.14,
+            "lipRound": 0.0,
+            "lipSpread": 0.21333,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.333333,
+          "vowels": {
+            "A": 0.58667,
+            "I": 0.05333,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.54,
+            "lipRound": 0.0,
+            "lipSpread": 0.14667,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.35,
+          "vowels": {
+            "A": 0.32,
+            "I": 0.12,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.34,
+            "lipRound": 0.0,
+            "lipSpread": 0.18,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.366667,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.383333,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.4,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.416667,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.433333,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.45,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.466667,
+          "vowels": {
+            "A": 0.74667,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.008,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.662,
+            "lipRound": 0.0,
+            "lipSpread": 0.112,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.483333,
+          "vowels": {
+            "A": 0.21333,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.088,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.282,
+            "lipRound": 0.0,
+            "lipSpread": 0.032,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.5,
+          "vowels": {
+            "A": 0.39596,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.06061,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.41212,
+            "lipRound": 0.0,
+            "lipSpread": 0.05939,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.516667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.533333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.55,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.12,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.13,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.566667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.08081,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.08754,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.3266,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.583333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.104,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.11267,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.13333,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.6,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.024,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.026,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.8,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.616667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.633333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.65,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.666667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.683333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.7,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.716667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.733333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.75,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.766667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.783333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.8,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.816667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.833333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.85,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.866667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.883333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.38606,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.08909,
+            "lipRound": 0.42071,
+            "lipSpread": 0.0,
+            "lipClose": 0.50505,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.9,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.50649,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.11688,
+            "lipRound": 0.55195,
+            "lipSpread": 0.0,
+            "lipClose": 0.35065,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.916667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.78,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.18,
+            "lipRound": 0.85,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.933333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.78,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.18,
+            "lipRound": 0.85,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.95,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.07013,
+            "U": 0.50649,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15195,
+            "lipRound": 0.55195,
+            "lipSpread": 0.07714,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.966667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.05333,
+            "U": 0.572,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.15867,
+            "lipRound": 0.62333,
+            "lipSpread": 0.05867,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 0.983333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.18667,
+            "U": 0.052,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.10533,
+            "lipRound": 0.05667,
+            "lipSpread": 0.20533,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.0,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.016667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.033333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.05,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.066667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.083333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.22,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.1,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.196,
+            "U": 0.124,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.116,
+            "lipRound": 0.156,
+            "lipSpread": 0.2,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.116667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.18267,
+            "U": 0.53733,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.16933,
+            "lipRound": 0.676,
+            "lipSpread": 0.13333,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.133333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.18,
+            "U": 0.62,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.18,
+            "lipRound": 0.78,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.15,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.18,
+            "U": 0.62,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.18,
+            "lipRound": 0.78,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.166667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.18,
+            "U": 0.62,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.18,
+            "lipRound": 0.78,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.183333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.18267,
+            "U": 0.53733,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.16933,
+            "lipRound": 0.676,
+            "lipSpread": 0.104,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.12
+          }
+        },
+        {
+          "t": 1.2,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.196,
+            "U": 0.124,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.116,
+            "lipRound": 0.156,
+            "lipSpread": 0.024,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.72
+          }
+        },
+        {
+          "t": 1.216667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.9
+          }
+        },
+        {
+          "t": 1.233333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.9
+          }
+        },
+        {
+          "t": 1.25,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.9
+          }
+        },
+        {
+          "t": 1.266667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.9
+          }
+        },
+        {
+          "t": 1.283333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.2,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.1,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.9
+          }
+        },
+        {
+          "t": 1.3,
+          "vowels": {
+            "A": 0.16,
+            "I": 0.16,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.22,
+            "lipRound": 0.0,
+            "lipSpread": 0.024,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.72
+          }
+        },
+        {
+          "t": 1.316667,
+          "vowels": {
+            "A": 0.69333,
+            "I": 0.02667,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.62,
+            "lipRound": 0.0,
+            "lipSpread": 0.104,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.12
+          }
+        },
+        {
+          "t": 1.333333,
+          "vowels": {
+            "A": 0.42667,
+            "I": 0.09333,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.42,
+            "lipRound": 0.0,
+            "lipSpread": 0.064,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.42
+          }
+        },
+        {
+          "t": 1.35,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.366667,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.383333,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.4,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.416667,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.433333,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.45,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.466667,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.483333,
+          "vowels": {
+            "A": 0.8,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.7,
+            "lipRound": 0.0,
+            "lipSpread": 0.12,
+            "lipClose": 0.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.5,
+          "vowels": {
+            "A": 0.32,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.28,
+            "lipRound": 0.0,
+            "lipSpread": 0.048,
+            "lipClose": 0.6,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.516667,
+          "vowels": {
+            "A": 0.57657,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.5045,
+            "lipRound": 0.0,
+            "lipSpread": 0.08649,
+            "lipClose": 0.27929,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.533333,
+          "vowels": {
+            "A": 0.01799,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.01574,
+            "lipRound": 0.0,
+            "lipSpread": 0.0027,
+            "lipClose": 0.97752,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.55,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.566667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.583333,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.6,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.616667,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        },
+        {
+          "t": 1.6185,
+          "vowels": {
+            "A": 0.0,
+            "I": 0.0,
+            "U": 0.0,
+            "E": 0.0,
+            "O": 0.0
+          },
+          "controls": {
+            "mouthOpen": 0.0,
+            "lipRound": 0.0,
+            "lipSpread": 0.0,
+            "lipClose": 1.0,
+            "lowerLipUp": 0.0
+          }
+        }
+      ]
+    }
+  ]
+}

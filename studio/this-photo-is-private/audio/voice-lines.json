@@ -1,0 +1,42 @@
+{
+  "title": "这张不许发",
+  "language": "zh-CN",
+  "lines": [
+    {
+      "id": "01",
+      "speaker": "A",
+      "text": "这次，我绝对不眨眼。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "intent": "bright confident promise to the photographer"
+    },
+    {
+      "id": "02",
+      "speaker": "B",
+      "text": "三，二，一。",
+      "voice": "zh-CN-XiaoyiNeural",
+      "rate": "-18%",
+      "pitch": "+0Hz",
+      "intent": "off-camera unhurried countdown"
+    },
+    {
+      "id": "03",
+      "speaker": "A",
+      "text": "阿嚏！",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+8%",
+      "pitch": "+0Hz",
+      "intent": "stylized spoken sneeze, short comic interruption"
+    },
+    {
+      "id": "04",
+      "speaker": "A",
+      "text": "这张……不许发。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-7%",
+      "pitch": "+0Hz",
+      "intent": "embarrassed but playful objection after the failed photograph"
+    }
+  ]
+}

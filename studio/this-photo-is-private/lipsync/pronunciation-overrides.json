@@ -1,0 +1,14 @@
+{
+  "发": {
+    "phones": "f a˥",
+    "source": "Context selects fa1, send/post, from the official Mandarin dictionary variants; not fa4 (hair) or another character reading."
+  },
+  "我": {
+    "phones": "w o˨˩˦",
+    "source": "Selects the official dictionary's wo3 variant with the audible rounded onset."
+  },
+  "阿嚏": {
+    "phones": "ʔ a˥ tʰ i˥˩",
+    "source": "Manually supplied lexical pronunciation a1 ti4 for the sneeze interjection, using phones already supported by the Mandarin MFA acoustic model. No time boundaries are manually supplied."
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "title": "这张不许发",
+  "duration": 15.0,
+  "sample_rate": 48000,
+  "channels": 2,
+  "shared_plan": "timeline.json",
+  "chosen_voice_takes": [
+    {
+      "id": "01",
+      "start": 0.75,
+      "end": 2.8343541666666665,
+      "decoded_duration": 2.0843541666666665
+    },
+    {
+      "id": "02",
+      "start": 4.0,
+      "end": 6.1072500000000005,
+      "decoded_duration": 2.10725
+    },
+    {
+      "id": "03",
+      "start": 6.9,
+      "end": 7.5566458333333335,
+      "decoded_duration": 0.6566458333333334
+    },
+    {
+      "id": "04",
+      "start": 9.4,
+      "end": 11.0185,
+      "decoded_duration": 1.6185
+    }
+  ],
+  "voice_source": "Existing stock synthetic voice takes; no rerecording, retiming or identity cloning in this mix.",
+  "music_source": "Original procedural warm plucked strings, bass and soft brushes.",
+  "effects_source": "Original procedural shutter, cloth and low-level sneeze-air approximations. The sneeze phonetic content is the unchanged selected voice take.",
+  "music_silence": [
+    [
+      6.3,
+      8.1
+    ]
+  ],
+  "effect_cues": [
+    {
+      "type": "shutter",
+      "time": 7.35,
+      "gain": 0.35,
+      "pan": 0,
+      "applied_gain": 0.0385,
+      "duration": 0.095,
+      "synthesis": "shutter"
+    },
+    {
+      "type": "cloth",
+      "time": 11.95,
+      "gain": 0.22,
+      "pan": -0.25,
+      "applied_gain": 0.0484,
+      "duration": 0.36,
+      "synthesis": "cloth"
+    },
+    {
+      "type": "sneeze_air",
+      "time": 7.220000000000001,
+      "applied_gain": 0.015,
+      "duration": 0.11,
+      "anchor": "line 03 + min(0.32, duration / 2)",
+      "source": "procedural non-vocal noise"
+    }
+  ],
+  "stem_balance": [
+    {
+      "line": "01",
+      "voice_rms_dbfs": -25.74,
+      "music_rms_dbfs": -48.03,
+      "effect_rms_dbfs": -240.0,
+      "voice_over_music_db": 22.29,
+      "voice_over_effects_db": null,
+      "voice_peak_dbfs": -12.41,
+      "effect_peak_dbfs": -240.0
+    },
+    {
+      "line": "02",
+      "voice_rms_dbfs": -27.7,
+      "music_rms_dbfs": -48.78,
+      "effect_rms_dbfs": -240.0,
+      "voice_over_music_db": 21.08,
+      "voice_over_effects_db": null,
+      "voice_peak_dbfs": -12.39,
+      "effect_peak_dbfs": -240.0
+    },
+    {
+      "line": "03",
+      "voice_rms_dbfs": -25.96,
+      "music_rms_dbfs": -240.0,
+      "effect_rms_dbfs": -63.66,
+      "voice_over_music_db": null,
+      "voice_over_effects_db": 37.7,
+      "voice_peak_dbfs": -11.4,
+      "effect_peak_dbfs": -35.69
+    },
+    {
+      "line": "04",
+      "voice_rms_dbfs": -26.28,
+      "music_rms_dbfs": -50.1,
+      "effect_rms_dbfs": -240.0,
+      "voice_over_music_db": 23.82,
+      "voice_over_effects_db": null,
+      "voice_peak_dbfs": -11.67,
+      "effect_peak_dbfs": -240.0
+    }
+  ],
+  "premaster_loudness": {
+    "input_i": "-24.85",
+    "input_tp": "-10.93",
+    "input_lra": "11.80",
+    "input_thresh": "-35.77",
+    "output_i": "-17.41",
+    "output_tp": "-3.82",
+    "output_lra": "4.10",
+    "output_thresh": "-28.12",
+    "normalization_type": "dynamic",
+    "target_offset": "0.91"
+  },
+  "master_loudness": {
+    "input_i": "-16.50",
+    "input_tp": "-2.36",
+    "input_lra": "10.90",
+    "input_thresh": "-27.37",
+    "output_i": "-17.30",
+    "output_tp": "-3.39",
+    "output_lra": "4.00",
+    "output_thresh": "-27.94",
+    "normalization_type": "dynamic",
+    "target_offset": "0.80"
+  },
+  "listening_review": "not_performed",
+  "real_time_audiovisual_playback": "not_performed"
+}

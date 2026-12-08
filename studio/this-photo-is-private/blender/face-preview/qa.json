@@ -1,0 +1,31 @@
+{
+  "rig": "Rain v3.2",
+  "renderer": "Blender 4.3.2 Workbench, 400x440",
+  "inspection": "Re-rendered and visually inspected all eight poses with the complete armature driver set retained; no auditory review performed.",
+  "poses": {
+    "REST": "Neutral lips meet naturally.",
+    "A": "12.6-degree jaw opening; visible oral cavity and teeth without observed tearing.",
+    "U": "3.24-degree jaw opening with narrowed width and forward rounded lips.",
+    "B": "Jaw fully closed; lips meet, teeth hidden.",
+    "F": "1.8-degree jaw opening; upper lip lift about 6 mm, lower lip lift about 4 mm and retraction about 3 mm expose upper incisors against the raised lower lip.",
+    "I": "3.6-degree jaw opening and horizontally spread mouth, visibly wider than U.",
+    "CLOSED_SMILE": "0.45 smile with lipClose=1 kept the lips together.",
+    "BLINK": "blink=(1,1) fully closed both eyes."
+  },
+  "limitations": [
+    "Articulatory face mapping is authored; it is not facial motion capture.",
+    "Workbench previews judge shape, not final materials or color.",
+    "No manual listening review has been performed."
+  ],
+  "driver_preservation": {
+    "rig_drivers_before": 515,
+    "rig_drivers_after": 515,
+    "valid_after_evaluation": 514,
+    "invalid_paths": [
+      "pose.bones[\"DEF-Spine3\"].bbone_easeout"
+    ],
+    "autoexec_fail": true
+  },
+  "calibration_status": "Valid for the original Rain rig with armature drivers preserved. Earlier driver-cleared previews are archived as invalid-without-rig-drivers and do not serve as validation.",
+  "comparison_to_driver_cleared_previews": "REST and B pixel-identical; other mean absolute RGB differences <=0.0183 on a 0..255 scale. Eight full-rig previews remain visibly correct; no face.py amplitude change needed."
+}

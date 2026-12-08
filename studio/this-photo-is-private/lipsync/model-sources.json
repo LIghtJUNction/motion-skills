@@ -1,0 +1,21 @@
+{
+  "models": [
+    {
+      "file": "mandarin_mfa.zip",
+      "url": "https://github.com/MontrealCorpusTools/mfa-models/releases/download/acoustic-mandarin_mfa-v3.0.0/mandarin_mfa.zip",
+      "bytes": 92103335,
+      "sha256": "c4c91c499ada0de35346481d4af69c7328075ddb0ce16a8cfb19fc74d0401199"
+    },
+    {
+      "file": "mandarin_china_mfa.dict",
+      "url": "https://github.com/MontrealCorpusTools/mfa-models/releases/download/dictionary-mandarin_china_mfa-v3.0.0/mandarin_china_mfa.dict",
+      "bytes": 4076905,
+      "sha256": "0881d4e338e26509d022992cb5b897ead24a176448f534481238cb3a7fe949f0"
+    }
+  ],
+  "creator": "Michael McAuliffe and Morgan Sonderegger / Montreal Forced Aligner",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "acoustic_documentation": "https://mfa-models.readthedocs.io/en/latest/acoustic/Mandarin/Mandarin%20MFA%20acoustic%20model%20v3_0_0.html",
+  "dictionary_documentation": "https://mfa-models.readthedocs.io/en/latest/dictionary/Mandarin/Mandarin%20(China)%20MFA%20dictionary%20v3_0_0.html"
+}

@@ -1,0 +1,9 @@
+{
+  "rig_drivers_before": 515,
+  "rig_drivers_after": 515,
+  "valid_after_evaluation": 514,
+  "invalid_paths": [
+    "pose.bones[\"DEF-Spine3\"].bbone_easeout"
+  ],
+  "autoexec_fail": true
+}

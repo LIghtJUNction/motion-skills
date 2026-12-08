@@ -16,6 +16,8 @@ For cute cartoon conversations, character comedy or a spoken reversal, read [dia
 
 For cute or anime dialogue, apply the visual-age and media calibration in [dialogue comedy](references/dialogue-comedy.md#calibrate-the-characters-visual-age-and-medium). Inspect the actual cast artwork and representative composition before choosing a rig. When the user asks for supplied, generated or sourced artwork and textures, make those assets visible in the final scene; do not lower the design to a convenient procedural mascot.
 
+For a skinned 3D performance with speech-aligned mouth animation, read [rigged acting with aligned Mandarin speech](references/rigged-acting-workflow.md). Preserve the complete versioned rig, direct body and facial controls on one clock, and derive mouth timing from the selected audio. The case separates saved-bake checks, rendered-film review, actual listening and owner acceptance.
+
 For briefs that explicitly permit limited-motion portrait comics, read [asset-based anime dialogue](references/asset-based-anime-dialogue.md) for expression atlases, photographic compositing and editorial timing. The executed film is a [user-rejected negative example](../../../references/feedback/last-change-at-dawn.json). Requests for polished character acting and speech-aligned mouth animation require an actual articulated or deforming rig and supported mouth controls.
 
 ## Build a transferable performance

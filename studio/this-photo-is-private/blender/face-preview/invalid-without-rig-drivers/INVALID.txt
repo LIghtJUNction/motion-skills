@@ -1,0 +1,1 @@
+These older calibration previews removed armature drivers through animation_data_clear(). They are retained only for comparison and are not validation of the complete rig.

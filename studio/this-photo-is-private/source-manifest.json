@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "scope": "Selected UTF-8 production source and technical evidence, including final delivery review; binary media, models and runtimes excluded.",
+  "normalization": "Machine-local production prefixes in copied JSON are replaced with production-relative paths. TextGrid/CSV line formatting is normalized after verifying parsed data equality. Numerical measurements and phone intervals are unchanged. source_evidence_sha256 records original evidence bytes; visemes alignment_sha256 continues to identify original alignment input bytes.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "2f9b6f1ed79572d51d89b9f5e66b0867fb7bac5d708225b1734fe17d8f897bf3",
+      "bytes": 7367
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "5b439e8bbb6d575e2b7fa1dd2cfc6d719e8ab652dec4c7d0128658eebb19f448",
+      "bytes": 253
+    },
+    {
+      "path": "timeline.json",
+      "sha256": "848a7f307f5db6ce65722f9f9c896ea4f76b72a40b793fd2b1440ce2cd56ab42",
+      "bytes": 6565
+    },
+    {
+      "path": "captions.srt",
+      "sha256": "b6a6951f066e529a667de913c1307abbfe9553e813aa34ecfdfae96bb3972657",
+      "bytes": 216
+    },
+    {
+      "path": "finish.py",
+      "sha256": "ba7c6a02dd3789b949d5c3fefeb29b2cf285d246df720cbd81557c723d0e8059",
+      "bytes": 3039
+    },
+    {
+      "path": "verify_movie.py",
+      "sha256": "d83e3eda3be0cee925f94238c2a41d06af19f9cd482e06ff1d5bf3c9ed98279a",
+      "bytes": 3708
+    },
+    {
+      "path": "assets/download_rain.py",
+      "sha256": "b3128b909d861d798e23b3c61837cc82e2a1d35c32e6f3d9cf76b4677777296c",
+      "bytes": 5115
+    },
+    {
+      "path": "assets/rain-provenance.json",
+      "sha256": "26884011aa20667f67b7bd45ebbad8e684aac924eff59863c826b9f293a517c3",
+      "bytes": 7497
+    },
+    {
+      "path": "assets/rain/LICENSE-ATTRIBUTION.txt",
+      "sha256": "43b7c5906b348bcb7a927da9e7ee94369ff0f5c246535985a975888c87928fe8",
+      "bytes": 679
+    },
+    {
+      "path": "blender/body.py",
+      "sha256": "070068aa52bef919d7a8b16183d32f70dfe80e1386edde70347a9bb0a266a067",
+      "bytes": 12190
+    },
+    {
+      "path": "blender/face.py",
+      "sha256": "fc5d36dff8992a4d7224d80df6b4108ef4f3d6f594508ef54b95233c1107bc43",
+      "bytes": 2754
+    },
+    {
+      "path": "blender/film.py",
+      "sha256": "3f60a1bcb607119183cc4f19800958232f5024b1c35b55e24650873edb9a9fe7",
+      "bytes": 8112
+    },
+    {
+      "path": "blender/rig_fixes.py",
+      "sha256": "1549c223c57eacddd8299d4526c106b5c5223fc2a8bda2706c1533e6c444a683",
+      "bytes": 3733
+    },
+    {
+      "path": "blender/stage.py",
+      "sha256": "8736472bb4540d66fac2c98b15cd78367b687dac64dcb9820b07d87a25628829",
+      "bytes": 9035
+    },
+    {
+      "path": "blender/render_baked.py",
+      "sha256": "d564f4d1f48874ba8b8e786f855c335bf84230f04fa29cda52c622c87978ac78",
+      "bytes": 3258
+    },
+    {
+      "path": "blender/audit_final_bake.py",
+      "sha256": "47acbd2f2408c837511fd5e8fd97495cd9f99618eb3f3a2943587b23dbb19916",
+      "bytes": 12313
+    },
+    {
+      "path": "blender/final-bake-audit.json",
+      "sha256": "bba6e8c08dd874ab6ff661804c0feff1ceeae5cf4533b61ae96015317e709576",
+      "bytes": 280178,
+      "source_evidence_sha256": "1f4e9fbc9dd2c69304d624b52ba818923bcad5109be0fba9d09eb423e656a123"
+    },
+    {
+      "path": "blender/body-preview/body-validation.json",
+      "sha256": "48321fa720840ffb05c9c70effc279c31ddf41e6c7575942498c1f4958786935",
+      "bytes": 23297
+    },
+    {
+      "path": "blender/face-preview/qa.json",
+      "sha256": "8e0bc2755f5860b9de83feaec3406b6fbceadefecb36d064a8d55c81820afd1a",
+      "bytes": 1775
+    },
+    {
+      "path": "blender/face-preview/driver-preservation.json",
+      "sha256": "251ae912ecfcb6bac4603ec65d2d1b3c027f399405db7b8aa5c87680036a350b",
+      "bytes": 191
+    },
+    {
+      "path": "blender/face-preview/rig-fix-verification.json",
+      "sha256": "381907a5ef5952e428220e1835ad54bb8136650b2adf6ab050dc6e3238487cb0",
+      "bytes": 1161
+    },
+    {
+      "path": "blender/face-preview/invalid-without-rig-drivers/INVALID.txt",
+      "sha256": "0a8cfbb575cfa85e87c33457a49dd622829ccdba5803edcf10b3e37219874fd8",
+      "bytes": 172
+    },
+    {
+      "path": "blender/eye-diagnostics/summary.json",
+      "sha256": "c79663f1ad4b90db52f1d5da08277b7f206e91ea059b4dfd0c146ab54865b46b",
+      "bytes": 1407
+    },
+    {
+      "path": "audio/render_dialogue.py",
+      "sha256": "c66516bf10603d814af33fc2fae32e5d3636d26e5b013ee3dab8aedd88acbdaf",
+      "bytes": 4800
+    },
+    {
+      "path": "audio/compose_mix.py",
+      "sha256": "9520a3ff5b6ce9aa0677e823b40f0bacfb69c99a5fb2786218a5d4f4cedff3ba",
+      "bytes": 8708
+    },
+    {
+      "path": "audio/voice-lines.json",
+      "sha256": "ff0d17d1d381de315aa6c963aef987a96271768857eb2b244e09e53b6483ff9b",
+      "bytes": 1028
+    },
+    {
+      "path": "audio/dialogue-manifest.json",
+      "sha256": "6940e6242fbb3eea89eedd9dfc122d82243fb181f1a61d087d2289efd4573b0b",
+      "bytes": 11937
+    },
+    {
+      "path": "audio/mix-report.json",
+      "sha256": "5fcc6d9d2a6979f403f7d411fdaba113e6acd4b37de51246d5cc0d35840f073c",
+      "bytes": 3480
+    },
+    {
+      "path": "lipsync/prepare_corpus.py",
+      "sha256": "b42d1fe688605a5cd5a6dcc425b650bec415caae6939f8be1c607a7dcc5bcb8a",
+      "bytes": 3627
+    },
+    {
+      "path": "lipsync/make_visemes.py",
+      "sha256": "d8f1c238a5bb6fed2b2f27b4d9ec239d2870707f722baa18a4e02c0c85df21e3",
+      "bytes": 9031
+    },
+    {
+      "path": "lipsync/align.py",
+      "sha256": "920e139ef61e3b0ab8dfd88b3f099804076c3442872530b93f8321ee765e812e",
+      "bytes": 2192
+    },
+    {
+      "path": "lipsync/download_models.py",
+      "sha256": "d3b9f6c1d49908a220f45924ada40a7f6420f010ac3402c7bae5c6aa169b4a49",
+      "bytes": 1070
+    },
+    {
+      "path": "lipsync/visemes.json",
+      "sha256": "b5f0d19d5fa7b1b471ab254f4faf4746cde566bbc10e1e2a023c7fd931a98bec",
+      "bytes": 173939
+    },
+    {
+      "path": "lipsync/model-sources.json",
+      "sha256": "00c7693f93baf3d09e15850f54a482d0780197b633f9376e54b4f9289a25eea5",
+      "bytes": 1076
+    },
+    {
+      "path": "lipsync/pronunciation-overrides.json",
+      "sha256": "9ed5dd35f760e519c95faf6b8edb84a84b7a04f0a591f97bf8c187b0367194b2",
+      "bytes": 574
+    },
+    {
+      "path": "lipsync/qa.json",
+      "sha256": "2b00124964dd5ab00fffaa94552bddf6171f4b09e444f0a7cfb99d526917ae44",
+      "bytes": 2268
+    },
+    {
+      "path": "lipsync/work/corpus-record.json",
+      "sha256": "898d6817a040512ded382faae46c40481701c99f5af9d5df468afab4779cefe0",
+      "bytes": 3735,
+      "source_evidence_sha256": "3edbdd44041b757472615ae67c5750fcadf3d4f04b035423f840a00f4a3255ac"
+    },
+    {
+      "path": "lipsync/work/pronunciation.dict",
+      "sha256": "1fdaebe067094f8f5caaa22d49516bd189d897e671814c58f28b5c09ea591b5e",
+      "bytes": 258
+    },
+    {
+      "path": "lipsync/aligned/alignment_analysis.csv",
+      "sha256": "e49106a81389382aface0144c9e448bf756eaae80b7dbe7f4b4bf6d588abd84e",
+      "bytes": 489,
+      "source_evidence_sha256": "86f5c55fb5b33f2f9c5e1f968e5ef6346ce1d5fc71e8b733987fd50fc5d33818",
+      "normalization": "Line endings converted to LF and trailing line whitespace removed; parsed intervals, labels or CSV records are identical."
+    },
+    {
+      "path": "lipsync/aligned/A/01.TextGrid",
+      "sha256": "46ceea0cf77daed7756eae4f96fe17e9ea6c0f26d1a21806e93d122093a6dc33",
+      "bytes": 3004,
+      "source_evidence_sha256": "8cdd9becc69f0f851ea032dbd17af1843eccec51d3b278e31b59e15f46f1388d",
+      "normalization": "Line endings converted to LF and trailing line whitespace removed; parsed intervals, labels or CSV records are identical."
+    },
+    {
+      "path": "lipsync/aligned/A/03.TextGrid",
+      "sha256": "d3342c6ab332df344cf81441f941b8d4bafe042e148a484840e9ceac3ee407ad",
+      "bytes": 1061,
+      "source_evidence_sha256": "c16faf63588934ba1dda250e570d2ffb011f86830cecfbaf85479d9b027248ce",
+      "normalization": "Line endings converted to LF and trailing line whitespace removed; parsed intervals, labels or CSV records are identical."
+    },
+    {
+      "path": "lipsync/aligned/A/04.TextGrid",
+      "sha256": "5912601e7c2b168b3cd0496b8d4488d2a06669642f9919f12e409781150d0d44",
+      "bytes": 2211,
+      "source_evidence_sha256": "cf6a1110169fb69aa06b3f97d72fd4053a1bc3afcc36d320f13eda3ea4164de1",
+      "normalization": "Line endings converted to LF and trailing line whitespace removed; parsed intervals, labels or CSV records are identical."
+    },
+    {
+      "path": "lipsync/aligned/B/02.TextGrid",
+      "sha256": "3d85b728b64439db6aca8380a2054ac4a05e2154c023e5257abdb74c600f2aae",
+      "bytes": 1996,
+      "source_evidence_sha256": "2b2ce8568da0280827e17394bebc4aa55370d5c17488e556f8b6bff96fb704cb",
+      "normalization": "Line endings converted to LF and trailing line whitespace removed; parsed intervals, labels or CSV records are identical."
+    },
+    {
+      "path": "lipsync/work/corpus/A/01.lab",
+      "sha256": "6df42e50b63d12c59a086de15f38346bf1c65c0a74c803be289ad26c85dbb80d",
+      "bytes": 30
+    },
+    {
+      "path": "lipsync/work/corpus/A/03.lab",
+      "sha256": "beacb8584f7dd179bc54bf17a96accb8faed3babb8feae7a01f74ff3b4c23e12",
+      "bytes": 6
+    },
+    {
+      "path": "lipsync/work/corpus/A/04.lab",
+      "sha256": "074d9ac03e1bcd34810df5544b528b63f9fe13a8f64c1c75c6f934be14910a24",
+      "bytes": 24
+    },
+    {
+      "path": "lipsync/work/corpus/B/02.lab",
+      "sha256": "5da26b254eaf381bc0de3cf932f5a41587bb6558883c689466c040ab7519e39d",
+      "bytes": 18
+    },
+    {
+      "path": "render-audit.json",
+      "sha256": "ed4a2610391e5ecde6bda296a619a0844a9a01ca4e31e8ff7586130146bac63e",
+      "bytes": 23942
+    },
+    {
+      "path": "review.json",
+      "sha256": "f6d7d2cc03f0ca51578d4d4f5575f3393732bd183192af02693a27a4e9505846",
+      "bytes": 4497
+    },
+    {
+      "path": "verification.json",
+      "sha256": "c4b96d2352eb5daeb8d6aa96383d78a39dd6eb824bfbbd3d53ee708adaa9641a",
+      "bytes": 1243
+    },
+    {
+      "path": "blender/body-preview/cover-calibration.json",
+      "sha256": "a8470e576def76054d41898fcf688ca046c59f0615b94f4c0a323befeec1e37b",
+      "bytes": 3945
+    }
+  ]
+}

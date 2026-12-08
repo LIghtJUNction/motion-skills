@@ -1,0 +1,64 @@
+{
+  "method": "Actual WAV + transcript + Mandarin IPA pronunciation dictionary -> MFA acoustic forced alignment -> authored facial control mapping",
+  "mfa_version": "3.3.8",
+  "jobs": 2,
+  "acoustic_version": "3.0.0",
+  "dictionary_version": "3.0.0",
+  "all_utterances_aligned": true,
+  "phone_intervals": 48,
+  "speech_timing_source": "MFA TextGrid; no TTS timestamps supplied as acoustic boundaries",
+  "listening_review": "not_performed",
+  "facial_motion_capture": false,
+  "mouth_pose_mapping": "Authored approximation; clip-local time; needs visible face calibration on final character",
+  "unknown_phones": [],
+  "diagnostics": [
+    {
+      "file": "04",
+      "begin": "0.0",
+      "end": "1.6185",
+      "speaker": "A",
+      "overall_log_likelihood": "-48.92989547164352",
+      "speech_log_likelihood": "-52.81276321411133",
+      "phone_duration_deviation": "1.3174656095293857",
+      "snr": "23.698964246317576"
+    },
+    {
+      "file": "03",
+      "begin": "0.0",
+      "end": "0.6566458333333334",
+      "speaker": "A",
+      "overall_log_likelihood": "-51.85164757930871",
+      "speech_log_likelihood": "-41.550865173339844",
+      "phone_duration_deviation": "1.2509255646568385",
+      "snr": "35.887476639980875"
+    },
+    {
+      "file": "02",
+      "begin": "0.0",
+      "end": "2.10725",
+      "speaker": "B",
+      "overall_log_likelihood": "-44.60274733412322",
+      "speech_log_likelihood": "-48.64924621582031",
+      "phone_duration_deviation": "1.1547005383791917",
+      "snr": "25.70877848090022"
+    },
+    {
+      "file": "01",
+      "begin": "0.0",
+      "end": "2.0843541666666665",
+      "speaker": "A",
+      "overall_log_likelihood": "-50.39331524188702",
+      "speech_log_likelihood": "-56.72977256774902",
+      "phone_duration_deviation": "1.024694116819909",
+      "snr": "22.394725495849706"
+    }
+  ],
+  "audio_sha256": {
+    "01": "9f77e8ad8cf58f2cdc4fe9008a3b4df2d02c18c316b11807feb220a73a324342",
+    "02": "5ca775e70d8b4b4a0254718e0ae8cbd021bf261c1b4a610fb43873d9418840e4",
+    "03": "44f71825f0d526a198af5aa3c309c95023909cc17e6dd5e68c99b56024625c7e",
+    "04": "2ec1a950355f01ab59c2c6884929c3429a0bb706f16cd842e297911b3aff8eea"
+  },
+  "controls_in_unit_range": true,
+  "all_clips_return_to_closed_rest": true
+}

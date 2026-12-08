@@ -1166,6 +1166,12 @@
           "sourceSha256": "d479f125315c5b74dd2f4e17c5db9e70abc685e316c34cfba8d07033051e6213"
         },
         {
+          "path": "references/rigged-acting-workflow.md",
+          "sha256": "7a12f58aff95bd5625a2b9ab2809bea529cf562c70a6c3a266d9e2e71650cc4d",
+          "source": "references/rigged-acting-workflow.md",
+          "sourceSha256": "7a12f58aff95bd5625a2b9ab2809bea529cf562c70a6c3a266d9e2e71650cc4d"
+        },
+        {
           "path": "scripts/character-contact.mjs",
           "sha256": "c314ecea1703497e878116117cffaffb3eedac9c752ab59445c29f7cdd2757b0",
           "source": "scripts/character-contact.mjs",
@@ -1191,9 +1197,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "ee9feef62e9a8ad93726eb3239fd3b841f7d4a95dde6085629c17930b38754d2",
+          "sha256": "1b0467f6945f5ecf0825d13d4248a69c4f0b1a828407213a911e01f27a3b9ac3",
           "source": "SKILL.md",
-          "sourceSha256": "41e5e2d0aaaba4bdb5e70803cd5bd5b1984b28cc5558225f94fb46ac6288ca74"
+          "sourceSha256": "f06dfaba321e532733b9fbe7d24593aaf25a94441ca9443fc967bbfc02eb1aff"
         }
       ]
     },

@@ -1,0 +1,137 @@
+{
+  "lines": [
+    {
+      "id": "01",
+      "text": "这次，我绝对不眨眼。",
+      "words": [
+        "这次",
+        "我",
+        "绝对",
+        "不",
+        "眨眼"
+      ],
+      "tokens": [
+        "worda",
+        "wordb",
+        "wordc",
+        "wordd",
+        "worde"
+      ],
+      "audio_source": "audio/phrases/01.wav",
+      "timing_source": "not supplied to aligner; actual WAV and transcript only"
+    },
+    {
+      "id": "02",
+      "text": "三，二，一。",
+      "words": [
+        "三",
+        "二",
+        "一"
+      ],
+      "tokens": [
+        "wordf",
+        "wordg",
+        "wordh"
+      ],
+      "audio_source": "audio/phrases/02.wav",
+      "timing_source": "not supplied to aligner; actual WAV and transcript only"
+    },
+    {
+      "id": "03",
+      "text": "阿嚏！",
+      "words": [
+        "阿嚏"
+      ],
+      "tokens": [
+        "wordi"
+      ],
+      "audio_source": "audio/phrases/03.wav",
+      "timing_source": "not supplied to aligner; actual WAV and transcript only"
+    },
+    {
+      "id": "04",
+      "text": "这张……不许发。",
+      "words": [
+        "这",
+        "张",
+        "不许",
+        "发"
+      ],
+      "tokens": [
+        "wordj",
+        "wordk",
+        "wordl",
+        "wordm"
+      ],
+      "audio_source": "audio/phrases/04.wav",
+      "timing_source": "not supplied to aligner; actual WAV and transcript only"
+    }
+  ],
+  "lexicon": {
+    "这次": {
+      "token": "worda",
+      "phones": "ʈʂ o˥˩ tsʰ z̩˥˩",
+      "source": "official Mandarin dictionary, highest probability pronunciation"
+    },
+    "我": {
+      "token": "wordb",
+      "phones": "w o˨˩˦",
+      "source": "Selects the official dictionary's wo3 variant with the audible rounded onset."
+    },
+    "绝对": {
+      "token": "wordc",
+      "phones": "tɕʷ e˧˥ t w ej˥˩",
+      "source": "official Mandarin dictionary, highest probability pronunciation"
+    },
+    "不": {
+      "token": "wordd",
+      "phones": "pʷ u˥˩",
+      "source": "official Mandarin dictionary, highest probability pronunciation"
+    },
+    "眨眼": {
+      "token": "worde",
+      "phones": "ʈʂ a˨˩˦ j e˨˩˦ n",
+      "source": "official Mandarin dictionary, highest probability pronunciation"
+    },
+    "三": {
+      "token": "wordf",
+      "phones": "s a˥ n",
+      "source": "official Mandarin dictionary, highest probability pronunciation"
+    },
+    "二": {
+      "token": "wordg",
+      "phones": "o˥˩ ɻ",
+      "source": "official Mandarin dictionary, highest probability pronunciation"
+    },
+    "一": {
+      "token": "wordh",
+      "phones": "i˥",
+      "source": "official Mandarin dictionary, highest probability pronunciation"
+    },
+    "阿嚏": {
+      "token": "wordi",
+      "phones": "ʔ a˥ tʰ i˥˩",
+      "source": "Manually supplied lexical pronunciation a1 ti4 for the sneeze interjection, using phones already supported by the Mandarin MFA acoustic model. No time boundaries are manually supplied."
+    },
+    "这": {
+      "token": "wordj",
+      "phones": "ʈʂ o˥˩",
+      "source": "official Mandarin dictionary, highest probability pronunciation"
+    },
+    "张": {
+      "token": "wordk",
+      "phones": "ʈʂ a˥ ŋ",
+      "source": "official Mandarin dictionary, highest probability pronunciation"
+    },
+    "不许": {
+      "token": "wordl",
+      "phones": "pʷ u˥˩ ɕ y˨˩˦",
+      "source": "official Mandarin dictionary, highest probability pronunciation"
+    },
+    "发": {
+      "token": "wordm",
+      "phones": "f a˥",
+      "source": "Context selects fa1, send/post, from the official Mandarin dictionary variants; not fa4 (hair) or another character reading."
+    }
+  }
+}

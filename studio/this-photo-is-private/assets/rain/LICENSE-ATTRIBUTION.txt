@@ -1,0 +1,11 @@
+Rain Rig (CC) Blender Foundation | studio.blender.org
+
+Official source: https://studio.blender.org/characters/rain/v3/
+Official download: https://studio.blender.org/download-source/files/ee/a7/eea73e55dba1cea31c09848df6a794b2-4.zip
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+License URL: https://creativecommons.org/licenses/by/4.0/
+
+The source character model, rig and textures are third-party Blender Studio assets.
+The release archive is named Rain v3.3; its Blender file is rain_v3.2.blend.
+The archive's character assets are kept separate from the new animation and scene.
+Retain attribution when distributing the character or renders made with it.

@@ -1,0 +1,28 @@
+{
+  "time_seconds": 12.1,
+  "main_cause_of_upward_iris": "The head forward axis pitches down 10.83 degrees while the eyes continue looking near the camera, requiring roughly 10 degrees of upward eye rotation relative to the face.",
+  "confirmed_target_implementation_issues": [
+    "TGT-Eyes defaults to pelvis parent space through its Armature constraint, offsetting the assigned camera target.",
+    "Copying the evaluated TGT-Eyes matrix includes its Armature rotation, which accumulates when reassigned each call."
+  ],
+  "current_target_world": [
+    -0.014233305118978024,
+    -3.0116987228393555,
+    1.3849326372146606
+  ],
+  "desired_target_world": [
+    6.518518785014749e-05,
+    -2.987722873687744,
+    1.4199999570846558
+  ],
+  "candidate_target_error_m": 2.6656007508430363e-07,
+  "orientation_drift_after_10_repeated_calls_degrees": 9.992951297507394,
+  "narrow_fix": [
+    "Set Properties_Face[eye_target_parents] to 0 (ROOT_Child) before posing.",
+    "Construct TGT-Eyes matrix from eye.bone.matrix_local.copy(), not the already constrained eye.matrix.",
+    "Convert the desired world camera point to armature space before assigning matrix.translation."
+  ],
+  "independent_eye_targets": "TGT-Eye.L/R retain their original lateral separation, accounting for approximately one degree of horizontal offset at this camera distance.",
+  "main_files_modified": false,
+  "renders_created": 2
+}

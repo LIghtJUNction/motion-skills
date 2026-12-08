@@ -1,0 +1,49 @@
+{
+  "first": {
+    "fix": "rain_v3_2_spine3_easeout_missing_target",
+    "status": "applied",
+    "driver_path": "pose.bones[\"DEF-Spine3\"].bbone_easeout",
+    "source_file_saved": false,
+    "before": {
+      "total": 515,
+      "valid": 514,
+      "invalid_paths": [
+        "pose.bones[\"DEF-Spine3\"].bbone_easeout"
+      ]
+    },
+    "stretch_to_endpoints": [
+      "STR-Spine5"
+    ],
+    "expression": "scale-1",
+    "target_before": "STR-Spine4",
+    "target_after": "STR-Spine5",
+    "evaluated_value": -5.960464477539063e-08,
+    "after": {
+      "total": 515,
+      "valid": 515,
+      "invalid_paths": []
+    }
+  },
+  "second": {
+    "fix": "rain_v3_2_spine3_easeout_missing_target",
+    "status": "already_applied",
+    "driver_path": "pose.bones[\"DEF-Spine3\"].bbone_easeout",
+    "source_file_saved": false,
+    "before": {
+      "total": 515,
+      "valid": 515,
+      "invalid_paths": []
+    },
+    "stretch_to_endpoints": [
+      "STR-Spine5"
+    ],
+    "expression": "scale-1",
+    "target_before": "STR-Spine5",
+    "target_after": "STR-Spine5",
+    "after": {
+      "total": 515,
+      "valid": 515,
+      "invalid_paths": []
+    }
+  }
+}
