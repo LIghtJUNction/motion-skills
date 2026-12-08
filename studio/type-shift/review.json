@@ -267,6 +267,48 @@
     "url": "https://github.com/LIghtJUNction/motion-skills/releases/tag/type-shift-2026-12-09",
     "source": "dd599d23a3399f041ba61fa85cbff413225b2b73",
     "asset_integrity": "All five Release assets matched expected bytes and SHA-256 digests; fixed tag resolves to source commit.",
-    "readme_verification": "pending"
+    "readme_verification": {
+      "status": "passed",
+      "commit": "980d47e2e1447307e324c6280a4a2653e92a55f9",
+      "locales": [
+        "README.md",
+        "README.zh-CN.md"
+      ],
+      "http_asset_status": 200,
+      "downloaded_gif_bytes": 4532063,
+      "downloaded_gif_sha256": "f50c40782d9799cadb7e4a840ee6cf08db90ef9d3ab45ead16bcd0ff85706288",
+      "full_width_markup": true,
+      "href": "docs/type-shift.md"
+    },
+    "browser_verification": {
+      "status": "performed",
+      "signed_in": false,
+      "native_gif_size": [
+        800,
+        450
+      ],
+      "english_image_and_container_width": [
+        838,
+        838
+      ],
+      "chinese_image_and_container_width": [
+        929,
+        929
+      ],
+      "animation_observed": [
+        "metallic letter close-up",
+        "local optical text field",
+        "resolved TYPE / shift poster"
+      ],
+      "clicked_destination": "https://github.com/LIghtJUNction/motion-skills/blob/main/docs/type-shift.md",
+      "film_and_live_links_present": true,
+      "complete_film_playback": "not-performed",
+      "heard_audio_review": "not-performed"
+    }
+  },
+  "reproduction": {
+    "source_commit": "dd599d23a3399f041ba61fa85cbff413225b2b73",
+    "source_and_helper_hashes_matched": 9,
+    "plan_compilation": "passed"
   }
 }
