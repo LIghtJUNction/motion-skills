@@ -1,6 +1,6 @@
 ---
 name: motion-sound-design
-description: Design product-specific video voiceover, music, foley, transitions and deliberate silence when asked to add sound, 配音, 旁白, 音效, 配乐, study reference soundtracks, or improve audiovisual timing. Build sound around semantic events and the actual performance, align a clip's audible attack or spoken stress rather than its file boundary, develop continuous passages, mix separate stems, and distinguish measured output checks from listening review. Adapt every sound palette and rhythm to the subject; omit unnecessary narration and repeated transition effects.
+description: Design product-specific video voiceover, short vocal phrases, rhythmic voice material, music, foley, transitions and deliberate silence when asked to add sound, 配音, 旁白, 音效, 配乐, study reference soundtracks, or improve audiovisual timing. Build sound around semantic events and the actual performance, align a clip's audible attack or spoken stress rather than its file boundary, develop continuous passages, mix separate stems, and distinguish measured output checks from listening review. Adapt every sound palette and rhythm to the subject; omit unnecessary narration and repeated transition effects.
 ---
 
 # Motion Sound Design
@@ -28,7 +28,7 @@ Foreground can change over time. A film need not use every layer. Omit this skil
 4. Define focal priority, recurring motifs, moments of restraint and the ending. Reuse a motif only when the same idea returns. Evolve its timing or texture when the idea changes.
 5. Analyze references with [the reference-analysis method](references/reference-analysis.md): preserve a common presentation clock, inspect both continuous development and discrete events, and record matched and unmatched sound/picture changes. Separate viewed, measured, heard and inferred observations. Transfer the relationship that serves the new subject.
 
-Read [voiceover](references/voiceover.md) for spoken delivery, [sound design](references/sound-design.md) for action cues and continuous passages, [the reference-audio report](references/reference-audio.md) for local level, spectral and stereo measurements, [the audio-plan contract](references/audio-plan.md) for cue rendering, and [listening review](references/listening-review.md) for acceptance. The [neutral timing study](assets/templates/reference.svg) illustrates event and audio-anchor relationships; it prescribes no film structure.
+Read [voiceover](references/voiceover.md) for spoken delivery, [short phrases and rhythmic voice](references/rhythmic-voice.md) for selecting a vocal role and editing original recordings, [sound design](references/sound-design.md) for action cues and continuous passages, [the reference-audio report](references/reference-audio.md) for local level, spectral and stereo measurements, [the audio-plan contract](references/audio-plan.md) for cue rendering, and [listening review](references/listening-review.md) for acceptance. The [neutral timing study](assets/templates/reference.svg) illustrates event and audio-anchor relationships; it prescribes no film structure.
 
 ## Share semantic events with the picture
 

@@ -73,6 +73,14 @@ A series of onset intervals can suggest a recurring pulse. Compare several passa
 
 Use labels such as candidate pulse or repeated onset spacing until musical meter has been reviewed by listening or another suitable source. A transient, echo or spectral change is not automatically a drumbeat. An apparent pulse should not force visual events onto a grid when the reference or the new film uses independent motion.
 
+## Check detection choices before transferring a rhythm
+
+A detector can remove nearby events through its minimum peak separation or merge them through a long window. When a regular grid informs the new edit, vary the minimum separation while retaining the same source, window, hop and threshold policy. Report the candidate count and residuals for each setting; preserve additional events between grid points. A regular subset does not describe every audible event.
+
+Match selected visual boundaries against actual detected candidates, not synthetic times generated from a fitted grid. Report timing differences and the detector window as well as its hop. Include stable unmatched cuts and parameter-sensitive matches. A window centered near a video frame can contain an attack anywhere inside that window; a small printed timing difference is not a completed synchronization review.
+
+Keep the grid's period separate from its interpretation as beat or subdivision. Half-time and double-time interpretations can share the same signal evidence. Confirm meter and musical emphasis by listening before calling the estimate a measured BPM or using it to prescribe the whole edit.
+
 ## Transfer the useful relationship
 
 Summarize the mechanism as a decision with an applicability limit: an action accent after a withdrawal, a continuous bed carrying microactions, a change of texture during a held shot, or a deliberate independence between image and pulse. These are options to test, not a mandatory sequence.

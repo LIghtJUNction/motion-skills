@@ -1,6 +1,6 @@
 ---
 name: palette-led-montage
-description: Compose related footage or stills into a coherent visual identity through meaningful shot relationships, stable editorial anchors, palette roles and deliberate cuts. Use for material, craft, place, collection or product-character stories with a curated or explicitly illustrative media set. Keep source meaning intact; do not turn palette matching into a benchmark, a data legend or a fixed split-screen template.
+description: Compose related footage or stills into a coherent visual identity through meaningful shot relationships, stable editorial anchors, palette roles and deliberate cuts. Use for material, craft, place, collection or product-character stories with a curated or explicitly illustrative media set, or experimental graphic passages with authored imagery and declared editorial relationships. Keep source meaning intact; do not turn palette matching into a benchmark, a data legend or a fixed split-screen template.
 ---
 
 # Palette-led Montage
@@ -15,6 +15,12 @@ Help the viewer recognize what a set of views has in common. Make color support 
 4. Compare at least two plausible shot relationships before settling the sequence. Change the story, crop and rhythm for the product. A new palette over a familiar shot order is insufficient.
 
 Omit this technique when one action, a measured outcome, a system mechanism or a meaningful map is the actual question. Those need their own evidence and explanatory structure. If meaningful media is missing, identify that input instead of substituting unrelated attractive footage.
+
+## Direct graphic passages
+
+For experimental graphic films, read [graphic passages and short transitions](references/graphic-relay.md). Give each passage a recognizable local rule, and place brief image sampling or scale changes between resolved views. Assign the boundary to one compositor; retain a focal area, direction or contour only when it helps the edit. A clear cut may connect unrelated subjects. For a purely abstract study, declare its visual question and expressive purpose.
+
+Use [slice-relay.mjs](scripts/slice-relay.mjs) when an existing image needs directional strip stretching. It supplies image sampling, not a required sequence or sound grid. Compose typography, finite instances and continuous surfaces only for the passages that need them.
 
 ## Define color roles
 

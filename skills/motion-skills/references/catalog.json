@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.5.3",
+      "version": "0.5.5",
       "path": "skills/motion-skills",
       "description": "Direct original product films with offline visual, voiceover and music methods, shared event timing, representation continuity, material response and editable soundtrack production.",
       "tags": [
@@ -59,7 +59,7 @@
     {
       "id": "cinematic-point-cloud",
       "name": "Cinematic Point Cloud",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "path": "skills/cinematic-point-cloud",
       "description": "Adapt coherent samples, finite instances and glyph material with stable identities, bounded local deformation and explicit periodic export; preserve material ownership and evidence status.",
       "tags": [
@@ -111,9 +111,9 @@
     {
       "id": "soft-type-reveals",
       "name": "Soft Type Reveals",
-      "version": "0.2.2",
+      "version": "0.3.0",
       "path": "skills/soft-type-reveals",
-      "description": "Keep shaped text authoritative through readable arrivals, semantic replacement, sentence continuity and bounded local distortion with a crisp handoff.",
+      "description": "Direct readable text and expressive clear/diffuse type from the message, with independent sharp and graphic layers, deliberate layout changes and protected reading holds.",
       "tags": [
         "typography",
         "blur",
@@ -305,9 +305,9 @@
     {
       "id": "palette-led-montage",
       "name": "Palette-led Montage",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "path": "skills/palette-led-montage",
-      "description": "Unify meaningful media views through palette roles, independent region masks and internal crops, and deliberate editorial cuts.",
+      "description": "Compose meaningful media and authored graphic passages through focal handoffs, palette roles, scale cuts and short image relays; adapt each passage and its sound relationship to the subject.",
       "tags": [
         "footage",
         "palette",
@@ -327,7 +327,13 @@
           ]
         ],
         "role": "primary"
-      }
+      },
+      "style_aliases": [
+        "graphic-relay",
+        "experimental graphic montage",
+        "实验动态图形",
+        "风格接力"
+      ]
     },
     {
       "id": "layered-mask-reveal",
@@ -926,7 +932,7 @@
     {
       "id": "abstract-field-sculpture",
       "name": "Abstract Field Sculpture",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "path": "skills/abstract-field-sculpture",
       "description": "Build continuous fields and material surfaces with declared appearance models, mapped inputs, persistent gesture histories and continuous parameter response.",
       "tags": [
@@ -1199,9 +1205,9 @@
     {
       "id": "motion-sound-design",
       "name": "Motion Sound Design",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "path": "skills/motion-sound-design",
-      "description": "Study reference soundtracks and design product-specific voiceover, music, action sounds and quiet. Develop continuous passages, align audible landmarks to shared events, mix local stems and keep measurements separate from listening review.",
+      "description": "Design voiceover, short vocal cues, rhythmic voice material, action sound, music and quiet around shared semantic events; preserve editable stems and separate measured from heard review.",
       "tags": [
         "audio",
         "voiceover",

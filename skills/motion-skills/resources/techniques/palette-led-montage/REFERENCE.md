@@ -13,6 +13,12 @@ Help the viewer recognize what a set of views has in common. Make color support 
 
 Omit this technique when one action, a measured outcome, a system mechanism or a meaningful map is the actual question. Those need their own evidence and explanatory structure. If meaningful media is missing, identify that input instead of substituting unrelated attractive footage.
 
+## Direct graphic passages
+
+For experimental graphic films, read [graphic passages and short transitions](references/graphic-relay.md). Give each passage a recognizable local rule, and place brief image sampling or scale changes between resolved views. Assign the boundary to one compositor; retain a focal area, direction or contour only when it helps the edit. A clear cut may connect unrelated subjects. For a purely abstract study, declare its visual question and expressive purpose.
+
+Use [slice-relay.mjs](scripts/slice-relay.mjs) when an existing image needs directional strip stretching. It supplies image sampling, not a required sequence or sound grid. Compose typography, finite instances and continuous surfaces only for the passages that need them.
+
 ## Define color roles
 
 1. Choose a small useful set of palette roles, such as background, principal surface and accent. Record whether colors are sampled from representative source regions, provided brand values or art-directed choices.

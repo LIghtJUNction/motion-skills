@@ -1,6 +1,6 @@
 ---
 name: soft-type-reveals
-description: Design product-specific typographic motion from the message, audience, language and viewing context. Use restrained blur-to-sharp reveals only when they support the content; rebuild hierarchy, composition and rhythm instead of applying one title template throughout. Use for titles, captions, interface labels and presentation text with deliberate, readable timing.
+description: Design product-specific typographic motion from the message, audience, language and viewing context. Use restrained blur-to-sharp reveals only when they support the content; rebuild hierarchy, composition and rhythm instead of applying one title template throughout. Use for titles, captions, interface labels and presentation text with deliberate, readable timing, or expressive clear/diffuse type with protected reading layers.
 ---
 
 # Soft Type Reveals
@@ -64,6 +64,8 @@ Use optical alignment where letter shapes make mathematical centering look uneve
 For a meaningful local wording change, use a measured semantic slot while keeping unchanged context stable. A sentence can also persist across several image cuts without replaying its entrance. Read [timing and sentence continuity](references/timing.md); preserve script-aware shaping, grammar and the final reading interval.
 
 Read [localized distortion and crisp handoff](references/localized-warp.md) when a brief spatial disturbance serves the message. Keep final text layout authoritative and resolve the visual effect before reading begins.
+
+For expressive type, read [clear and diffuse type](references/focus-counterpoint.md). Separate the sharp language layer from the sampled graphic layer, assign reading roles before cropping or splitting, and count essential holds only after complete restoration. Whole-layout nesting may turn an outgoing composition into a new detail; keep necessary captions outside that transform.
 
 ## Reference assets
 

@@ -63,7 +63,7 @@ Render dense regions with alpha-aware accumulation. Reduce point count, diameter
 
 An optional raster material pass may use dots or stable row bands without changing geometric point identity; see [surface treatment](references/style.md). A separate spatial visibility field can reveal fixed geometry without morphing it; see [visibility passes](references/motion.md). Keep both treatments subordinate to the product and preserve a clean reading layer.
 
-For colored sample scenes, finite repeated units or glyph material, read [discrete samples and instances](references/discrete-samples.md). Its cellwise marks can use a two-dimensional lattice; shaped text needs a glyph-capable renderer. Preserve the same point identities while choosing world samples, camera-facing splats or bounded meshes deliberately. Use the pixel-world skill when the intended mechanism is a discrete screen grid and staged pixel scene rather than sampled spatial geometry.
+For colored sample scenes, finite repeated units or glyph material, read [discrete samples and instances](references/discrete-samples.md). Its cellwise marks can use a two-dimensional lattice; shaped text needs a glyph-capable renderer. Its depth-staging branch separates foreground scale cues, a readable middle focus and a sparse distant field, including declared scale cuts and near-plane checks. Preserve the same point identities while choosing world samples, camera-facing splats or bounded meshes deliberately. Use the pixel-world skill when the intended mechanism is a discrete screen grid and staged pixel scene rather than sampled spatial geometry.
 
 ## Reference assets
 

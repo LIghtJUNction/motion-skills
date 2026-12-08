@@ -1,5 +1,7 @@
 # Voiceover: meaning before timing
 
+For short cues or vocal material used rhythmically, read [short phrases and rhythmic voice](rhythmic-voice.md) before editing. Choose the voice role from the communication job; a soundtrack request does not automatically call for narration. Keep an intact readable performance when words carry necessary meaning.
+
 ## Write for one listener
 
 Decide what the voice adds to the picture. Use speech for causes, distinctions, consequences or a perspective the image leaves implicit. Let the image carry visible actions and let important on-screen words remain readable. A decorative headline does not require narration.

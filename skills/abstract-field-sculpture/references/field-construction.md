@@ -42,6 +42,8 @@ Technical references: [transmission](https://github.com/KhronosGroup/glTF/blob/m
 
 Track a focal region with a stable parameter coordinate, material landmark or explicitly selected domain location. When a form transforms into an unrelated object, define the correspondence or use a motivated cut. Do not promise conservation of count, volume, connectivity or physical energy unless the actual model enforces it and the claim needs it.
 
+For an editorial handoff to a different visual language, also record focal screen position, projected extent, dominant departure direction and approximate bright-area coverage. Preserve only useful relationships. A reflective surface may hand attention to a flat shape through a cut; it need not become that shape through a fictitious continuous physical transformation. Keep a settled silhouette before a short compositor-owned [image relay](../../palette-led-montage/references/graphic-relay.md).
+
 ## Inspect concrete failures
 
 | Failure | Repair |

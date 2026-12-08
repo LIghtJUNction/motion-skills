@@ -21,6 +21,20 @@ For finite units, check the path using their bounds rather than their centers al
 
 Sort translucent samples consistently for the chosen camera, or use a rendering method with a declared compositing rule. Keep alpha conventions consistent. Inspect the silhouette, overlapping layers and distant details at the delivered resolution before increasing density.
 
+## Depth and scale editing
+
+Give finite geometry a hierarchy before increasing instance count. Assign a near layer to scale or occlusion, a middle layer to the recognizable subject, and a far layer to spatial context. These are editorial roles rather than mandatory equal-sized depth bins. A few bounded shapes may communicate depth more clearly than a uniformly dense cloud.
+
+Make projected extent, movement and focus different for a reason. Near units can extend beyond the frame or become soft while a middle contour stays readable. Far units should not compete through excessive contrast or flicker. Derive positions and rotations from stable IDs; evaluate them from absolute time instead of reseeding at each cut.
+
+Choose a real depth-of-field pass when continuous depth relationships matter. For a graphic approximation, composite separately rendered depth groups with declared blur and occlusion order. A blurred sprite is not physical depth of field. Inspect edges where near and far groups overlap; bright blurred foregrounds can obscure the intended focal contour.
+
+Plan a scale jump as a camera move, an editorial cut or a registered crop. Declare which one it is. A whole field followed by a close view of one silhouette can share a contour family without preserving the same instance. If it is the same instance, retain its ID, orientation and source bounds across the change.
+
+At each transition, give one camera or compositor ownership of the framing. Keep subject deformation secondary when a rapid distance change carries the moment. Check extended mesh bounds against the near plane; moving a center behind the camera must not create a stretched screen-filling artifact. Retain recognizable middle-distance poses between close passes.
+
+For a montage handoff, pass focal screen position, projected extent, dominant direction and the identity relationship to the next passage. Use [graphic relay](../../palette-led-montage/references/graphic-relay.md) for a short image treatment. Do not automatically convert every edit into a particle explosion. For reduced motion, use resolved views and restrained cuts while preserving scale differences.
+
 ## Glyph units
 
 ### Cellwise marks

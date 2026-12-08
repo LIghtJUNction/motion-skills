@@ -62,6 +62,8 @@ For a meaningful local wording change, use a measured semantic slot while keepin
 
 Read [localized distortion and crisp handoff](references/localized-warp.md) when a brief spatial disturbance serves the message. Keep final text layout authoritative and resolve the visual effect before reading begins.
 
+For expressive type, read [clear and diffuse type](references/focus-counterpoint.md). Separate the sharp language layer from the sampled graphic layer, assign reading roles before cropping or splitting, and count essential holds only after complete restoration. Whole-layout nesting may turn an outgoing composition into a new detail; keep necessary captions outside that transform.
+
 ## Reference assets
 
 Inspect the neutral [text composition](assets/templates/reference.svg) and [timing template](assets/templates/timing.svg) to understand spacing, sharpness and property timing. They demonstrate techniques, not finished layouts to refill. Rebuild hierarchy, placement and rhythm around the actual message and product imagery.
