@@ -1,29 +1,35 @@
 # Performable interfaces
 
-Turn interface objects into a space an actor can operate. Use this method when a brief joins product interaction, character performance and a continuous change from a flat interface to a dimensional stage. Design the product, cast, melody and action sequence for the current brief.
+Use interface objects as surfaces an actor can operate when the brief benefits from character action and a visible state change. Transfer the relationship between intention, contact, system response and feedback. Choose the application, subject, objective and narrative independently; this method prescribes no scene order or required representation change.
+
+## Author a distinct premise
+
+Before arranging shots, state what the actor wants, which operation changes the relevant state, what makes that action worth watching, and which consequence matters to the viewer. Derive those decisions from the new brief. A shared event clock or persistent object identity can support many different premises.
+
+For reference-led work, apply [reference abstraction](../../motion-skills/references/originality.md#reference-abstraction). Compare storyboards after removing names, colors and asset identities. If action roles, turning points and the ending still map one-to-one, rebuild the scene logic; a new cast or score alone does not establish a new concept. Preserve explicitly requested style grammar while authoring the choices left open by the brief.
 
 ## Assign ownership
 
-Compose [Character Performance](../../elastic-character-performance/SKILL.md) for intention and support, this spatial method for interface geometry and camera, and [Motion Sound Design](../../motion-sound-design/SKILL.md) for audible events and deliberate quiet. Give each property one owner. Use the existing `structure`, `character-action` and `sound-design` goals with inspected `interface-structure`, `character-plan` and `production-plan` inputs.
+Compose [Character Performance](../../elastic-character-performance/SKILL.md) for intention and support, this spatial method for interface geometry and camera, and [Motion Sound Design](../../motion-sound-design/SKILL.md) when audible behavior contributes. Give each property one owner. Use the relevant `structure`, `character-action` and `sound-design` goals with inspected `interface-structure`, `character-plan` and `production-plan` inputs.
 
-Distinguish a fictional product concept from captured software behavior in the production record. A rendered export notification shows the story's outcome; an operational application needs its own implementation and evidence.
+Distinguish a fictional product concept from captured software behavior in the production record. A rendered state change illustrates an outcome; an operational application needs its own implementation and evidence.
 
 ## Build an action before a shot
 
-Choose an operation whose state change can be seen: a button depresses, a step becomes active, a note is placed, a track fills or a file finishes exporting. Define the target object and resulting state before animating the actor.
+Choose an operation whose state change can be seen and matters to the current task. Define the target object, state before contact, action and resulting state before animating the actor.
 
 - Keep object IDs, function, local position and semantic color stable.
-- Separate editing from playback. A new note may be placed by a character and later played by the transport; already programmed notes can continue without another character contact.
-- Give the actor readable preparation, contact and recovery. Use gaze, posture and secondary parts to express intention between larger moves.
-- Choose camera movement from the current operation and its result. Keep contact in view and carry a recognizable object through changes of scale.
+- Separate an immediate edit from any later scheduled execution. Previously scheduled events can continue without another character contact when the scene model calls for it.
+- Give the actor readable intention, preparation, contact and recovery. Change gaze, effort and response with the target and circumstance. A shared support constraint does not prescribe a repeated motion curve or reaction.
+- Choose framing and camera movement from the current operation and its consequence. Keep the decisive contact readable; carry a recognizable object through any changes of scale.
 - Keep necessary labels attached to interface surfaces. Avoid persistent corner commentary, chapter counters and promotional slogans.
-- Finish with the relevant output or changed state and enough time to inspect it.
+- Give the relevant changed state enough time to be inspected wherever it belongs in the authored story.
 
-## Preserve objects through the depth change
+## Preserve objects through representation changes
 
-Author the flat and dimensional appearances from the same scene objects. A panel remains the panel; its note cells retain their centers, order, color and data. Change thickness, camera projection and lighting coherently instead of replacing the interface with an unrelated stage.
+When changing representation, derive both appearances from the same scene objects and state. Preserve semantic identity, local relationships and data while changing geometry, projection or lighting coherently. Choose the transformation because it reveals something useful about the operation.
 
-For a cell extruded along the panel's local normal, a useful construction is:
+If changing thickness along a panel's local normal serves that relationship, a useful construction is:
 
 ```text
 height(t) = flat_height + depth_amount(t) * (raised_height - flat_height)
@@ -31,7 +37,7 @@ center_z(t) = panel_z + height(t) / 2
 support_z(t) = panel_z + height(t)
 ```
 
-Choose an easing function whose position and velocity meet the surrounding holds. Preserve the final flattened state when returning to the interface. Track labels, the playhead and selection marks in the same parent coordinate system; render their actual occlusion and depth where they are solid.
+Choose an easing function whose position and velocity meet the surrounding motion or holds. If a later view changes the representation again, carry the current data and edited state into it. Keep labels, indicators and selection marks in the appropriate parent coordinate system; render their actual occlusion and depth where they are solid. This construction supplies support geometry, not a required transformation or return shot.
 
 Solve support on the current surface. Store the contact point in the supporting object's local coordinates and transform it at the current time. A growing platform moves the grounded foot with it; a jump releases that support deliberately. Apply squash around the contact region so compression neither sinks the foot into the surface nor raises it above the top.
 
@@ -39,45 +45,48 @@ Keep face landmarks and accessories attached to the actor. Make shadow placement
 
 ## Share the event clock
 
-Store each decisive event once and let the actor, UI state, note, effects and camera consume its time. Record the visible contact frame and the sound's audible onset. Do not independently type the same time into separate animation and audio tracks.
+Store each decisive event once and let the actor, UI state, effects, camera and any sound consume its time. Record the visible contact frame and, when present, the sound's audible onset. Do not independently type the same time into separate animation and audio tracks.
 
 A neutral project event can contain:
 
 ```json
 {
-  "id": "activate-step-3",
+  "id": "engage-control",
   "time": 2.5,
-  "target": "step-3",
+  "target": "control-a",
   "action": "press",
   "state_after": "active",
-  "sound": "percussion-hit"
+  "sound": "contact-accent"
 }
 ```
 
-Extend project data with note, duration or contact anchor only when those fields drive real behavior. A cue file is a production input; render and inspect the resulting picture and sound.
+Extend project data with duration, execution parameters or contact anchors only when those fields drive real behavior. Omit sound when the event has no audible role. A cue file is a production input; render and inspect the resulting picture and sound.
 
-Keep film time and transport time explicit. During a comic pause, decide whether transport stops or the arrangement merely becomes quiet. Derive the playhead, timer and scheduled notes from that same decision; film time continues so a blink or glance can still play. Preserve useful sound tails, then resume from the declared musical state. A fixed silent duration or a constant jump loop is not a reusable requirement.
+Keep film time and any execution clock explicit. If an action pauses scheduled execution, changes speed or only changes audible layers, declare which state continues. Derive timers, indicators, scheduled events and sound tails from that decision while film time continues. Select such behavior only when it serves the new action; it supplies no compulsory dramatic break.
 
 ## Direct material and rhythm
 
-Choose surfaces that keep controls readable: broad lighting, useful contact shadows and restrained texture often serve this scene. Use the requested material grammar without making the reference's palette, mascot or instrument sequence compulsory.
+Choose surfaces and lighting that keep the actor, contact and controls readable. Judge edge treatment, value separation, material response, contact shadows and occlusion in the actual image. Use the requested material grammar while inventing the subject and composition.
 
-Arrange contrasting actions: a short burst, a held reaction, a spatial reveal, a resolved result. Reserve secondary effects for meaningful feedback. Give deliberate quiet a performance and an audible change; avoid freezing the entire frame or filling every gap with music.
+Derive rhythm from intention, difficulty, effort and changed state. Vary movement and stillness where they clarify those differences, and reserve secondary effects for meaningful feedback. A repeated action may share contact constraints while changing preparation and response. A sustained action or held state can remain expressive without adding an obligatory reaction or effect.
 
-Build a short proof of the hardest transition before extending the film. Native 3D suits moving supports, changing camera angles and cast shadows. A 2.5D composite can serve a bounded view when its depth, occlusion and support data are sufficient. The source film does not identify its authoring software.
+Before extending the film, render a representative whole frame and a short proof of the hardest continuous action with the intended subject and environment. Inspect both at delivery size: does framing emphasize the action, does the scene have the required depth and surface finish, and can the actor's intention be read? A close contact crop cannot establish the whole image's quality.
+
+Native 3D can support moving surfaces, changing camera angles and cast shadows. A 2.5D composite can serve a bounded view when its depth, occlusion and support data are sufficient. Verify the active renderer's actual support for the lights, material nodes, transparency, shadows and camera effects being used; configured but inactive features supply no rendered evidence. Choose or adapt the implementation to meet the target. Distinguish a proposed reconstruction route from verified evidence of a reference's authoring software.
 
 ## Inspect the encoded result
 
-Review the whole composition first, then contacts at delivery size. Inspect continuous passages for these risks:
+Review the whole composition first, then contacts at delivery size. Select checks from the actions actually authored; these review scopes are not a shot sequence:
 
-| Passage | What to verify |
+| Review scope | What to verify |
 | --- | --- |
-| First contact | Foot meets the visible target; depression and audible onset follow the shared event. |
-| Repeated performance | New state remains visible; editing and scheduled playback stay distinguishable. |
-| Deliberate pause | The actor remains alive; playhead, timer and sound obey the chosen transport behavior. |
-| Flat-to-depth handoff | Object centers and semantic identities remain continuous; support follows current geometry. |
-| Result and return | Final state matches the operation; output stays readable; music tail completes. |
+| Action and feedback | Contact meets the visible target; state changes and any audible anchor follow the intended cause. |
+| Acting and framing | Gaze, preparation, effort and response express the objective; the whole composition directs attention to the relevant action. |
+| Persistent state | Edits remain visible; later execution follows the declared state and clock. |
+| Contact and representation | Support follows current geometry; object identity and attached indicators survive any chosen transformation. |
+| Visual finish | The active rendering path produces the intended surface response, edge hierarchy, depth and contact cues. |
+| Consequence and sound | The changed state matches the operation and remains readable; any intended sound tail completes. |
 
-Check the encoded film at normal speed, muted and with sound. Frame samples establish their sampled appearance; timestamps and audio measurements establish their measured scope. Record playback and listening separately, and leave them pending until performed. Correct clipping, floating contacts, discontinuous camera changes and audio masking before a positive finished-film claim.
+Check the encoded film at normal speed, muted and with any requested sound. Frame samples establish their sampled appearance; timestamps and audio measurements establish their measured scope. Record creative review, technical checks, playback, listening and owner decision separately, leaving unperformed scopes pending. Correct clipping, floating contacts, discontinuous camera changes and audio masking before a positive finished-film claim. A defect correction does not establish originality, visual finish or expressive performance; an owner-rejected result remains rejected and not recommendable despite technical passes.
 
-Keep source-specific screenshots, music and characters outside the reusable package. Retain shared event data and scene implementation in the project so a new subject can use the method without inheriting the reference's storyboard.
+Keep source-specific media, identifying descriptions and storyboard correspondence in private analysis under the reference boundary. Retain independently authored event data and scene implementation in the project. Reusable skills contain generic relationships and their limits so a new subject can use the method without inheriting a reference's premise or storyboard.

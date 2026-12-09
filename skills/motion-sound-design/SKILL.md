@@ -35,7 +35,7 @@ Text used artistically, captions explicitly requested or otherwise required by t
 ## Build the sound concept
 
 1. State what the audience must hear or understand. Separate real captured behavior from illustrative sound. A fictional confirmation sound must not imply a real product notification.
-2. Compare plausible sound directions against the subject. Change the source materials, dramatic progression, spatial behavior and relationship to speech; changing the instrument over the same cue pattern is insufficient.
+2. Compare plausible sound directions against the subject. Change the source materials, dramatic progression, spatial behavior and relationship to speech; changing the instrument over the same cue pattern is insufficient. Transfer useful sound-action relationships separately from the new dramatic premise. Check whether accents, withdrawals and resolutions still reproduce a reference's story beat for beat after instruments and assets are renamed.
 3. Choose a small sound vocabulary with meaningful variation. Assign it to actions or semantic roles, not to arbitrary scene numbers. A new cut does not automatically need a whoosh, impact or music restart.
 4. Define focal priority, recurring motifs, moments of restraint and the ending. Reuse a motif only when the same idea returns. Evolve its timing or texture when the idea changes.
 5. Analyze references with [the reference-analysis method](references/reference-analysis.md): preserve a common presentation clock, inspect both continuous development and discrete events, and record matched and unmatched sound/picture changes. Separate viewed, measured, heard and inferred observations. Transfer the relationship that serves the new subject.
@@ -72,7 +72,7 @@ Plan the preparation, main action and release independently. A sound may lead th
 
 ## Sound an interface performance
 
-For a character operating a sequencer or another interface that becomes a physical stage, read [performable interfaces](../spatial-interface-motion/references/performable-interface.md). Consume the same contact and state-change events as picture. Distinguish note placement from scheduled playback, align audible onsets with intended contacts, and preserve musical continuity through the spatial reveal. Declare whether a pause stops transport or only quiets the arrangement; derive timer, playhead, resumed notes and sound tails from that choice. Keep a purposeful reaction gap audible instead of filling it automatically.
+For sound accompanying a character's interface operation, read [performable interfaces](../spatial-interface-motion/references/performable-interface.md). Consume the same contact and state-change events as picture and align audible anchors with the intended cause. When an interface schedules later execution, distinguish editing from that execution; derive any timer, playhead and scheduled sound from the declared clock. If an action pauses execution or changes audible layers, define its effect on continuing events and tails. Choose musical development, quiet and reactions from the new action and story, without inheriting a reference's cue sequence as a template.
 
 ## Produce the layers
 
@@ -103,5 +103,6 @@ Use the [audio-plan helper](references/audio-plan.md) to compile shared cue time
 - **Technical:** Verify actual audio presence, duration, channels, peak/loudness measurements, cue bounds and deliberate quiet intervals. Validate the encoded output rather than only intermediate stems.
 - **Listening:** Hear the complete export and difficult passages. Check pronunciation, speech comprehension, edit joins, cue timing, masking, fatigue, mono compatibility and the intended small-speaker context.
 - **Evidence:** Mark each review as performed, failed or not reviewed. Automated checks do not establish listening quality. If audition is unavailable, complete measurable work and identify the remaining listening review without inventing an approval.
+- **Owner decision:** Keep exact feedback separate from assistant diagnosis. Technical measurements and alignment passes cannot reverse a creative rejection; retain the failed scope and withdraw positive recommendation until a changed candidate has new evidence and review.
 
 Deliver the actual requested media, editable cue data and stems when requested, pronunciation notes for narration, and a concise review record. Identify plans, synthetic timing studies and final performances accurately. Report a missing audio engine, recording or playback capability only when it materially limits the requested result.

@@ -228,9 +228,9 @@
         },
         {
           "path": "references/performable-interface.md",
-          "sha256": "aea6a0c3ef59cfaee712212ae62eb000ebdb9384c91cfe3c11986d1c31cfd9cf",
+          "sha256": "fa49d13fe5e7fa1e8064b24f341324b59fd2bce3ce62ef6657da1b9c5d498732",
           "source": "references/performable-interface.md",
-          "sourceSha256": "0b09a47669657a260f751c6d484c9b165d39227d79bb9fb88c77b3a3c5021b7a"
+          "sourceSha256": "6f2b53b7952b7ca8fe0755346eeccdfb6a5e281b1ed40d43cd17edd5dbf9dc76"
         },
         {
           "path": "references/scene-surfaces.md",
@@ -258,9 +258,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "eaefb75ba8b24eeb8eae5bfa3909fa5577aee74280f498a6b30c443ed9ed5344",
+          "sha256": "3d55b7474b8965e3c0eaeb19c2f8aa897cb310e2d2a2f9b8164550ce227dd21c",
           "source": "SKILL.md",
-          "sourceSha256": "e3b1602cdb6f668cb6fb7ff963e07de6202eb235af43b1125a36cfe97aeb9f6b"
+          "sourceSha256": "d27795e467fb9eb77c64fe68b5978d63827bb50a7b04733817708b03d4a6d26e"
         }
       ]
     },
@@ -1227,9 +1227,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "73b319d42d35d6e5a88a7fd41f3124a75cfebf9d742221c2e7176e9d314236aa",
+          "sha256": "97bbd8fd8054cf2cbd19ccb8d82e739dc8f7868cb33e017d5dc503e752a10e88",
           "source": "SKILL.md",
-          "sourceSha256": "11260a9b9470fce533548831314c42463b2ee3f76db05dcf67fbf7eacf069f11"
+          "sourceSha256": "448790529d51fbea87fee40b97cd35279710a8390757d10600b66f70f622a5cf"
         }
       ]
     },
@@ -1957,9 +1957,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "52b03569592831232a90544353ec8b7b2a96e1f9029cb7fc1d5ffae1f408801a",
+          "sha256": "8d9429297f17e5ecff608449b28df77fc21fb46b8b149258cf2002a69a38d9f7",
           "source": "SKILL.md",
-          "sourceSha256": "3b81a5d9dcc1b274039c45d2e67f421654a9a16029a98115c0605d1d471e1fd4"
+          "sourceSha256": "b84d5eeed475519dc122f9eeae91b12c90189214adf455b7aa65ce34244f07e3"
         }
       ]
     },

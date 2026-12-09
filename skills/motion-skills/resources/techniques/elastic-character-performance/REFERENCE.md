@@ -8,7 +8,7 @@ Direct a recognizable actor through an observable action and changed world state
 
 Before choosing an implementation, identify the visible qualities required by the brief and inspected references: character design, spatial integration, material treatment, body performance and framing. Preserve that level of finish while inventing the content. A route is suitable only after its actual rendered images support those qualities; convenient drawing primitives or an available contact solver do not justify lowering the target.
 
-Render representative intention, difficult-contact and result poses with the intended character and environment, then a short passage of the hardest action. Review the whole image at delivery size before contact crops. Rework weak design, composition or acting before extending the film. These are internal production decisions, not an extra user-approval ceremony.
+Render representative intention, difficult-contact and result poses with the intended character and environment, then a short passage of the hardest action. Review the whole image at delivery size before contact crops. Verify that the active renderer actually supports the lighting, material and camera effects being credited. Rework weak design, composition or acting before extending the film. These are internal production decisions, not an extra user-approval ceremony.
 
 ## Direct a voiced exchange
 
@@ -37,14 +37,14 @@ Return the identity specification, scene map, timed action/contact score, editab
 
 ## Perform on interface objects
 
-When controls or data cells become the actor's stage, read [performable interfaces](../spatial-interface-motion/references/performable-interface.md). Attach a grounded contact to the current control surface, release it deliberately for a jump, and derive compression, UI feedback and sound from the same decisive event. Preserve actor and control identities through a camera tilt or depth change. Give a musical pause a readable reaction, and keep its transport behavior consistent with the scene.
+When an actor operates controls or data objects, read [performable interfaces](../spatial-interface-motion/references/performable-interface.md). Attach contact to the current surface and release it deliberately when the action requires separation. Derive body response, UI feedback and any sound from the same decisive event, preserving actor and control identity through chosen representation changes. Invent the objective and interaction for this brief instead of retaining a reference's action sequence with a different actor.
 
 ## Define the performance
 
 1. Inspect the product, audience and behavior to communicate. Name the actual state change or decision the character will express. Choose a direct demonstration or diagram when personification would obscure it.
 2. Compare different narrative viewpoints and subjects. Design a form, role and action specific to the brief. A round body, face, group, translucent material or comic tone is optional.
 3. Separate fact from metaphor. Explain which behavior is illustrated, and preserve the evidence behind any product claim. A cheerful reaction must not stand in for a verified result.
-4. Write a concise acting intention for the focal event. Choose anticipation, action, contact, recovery and holds only as needed to make that intention readable. Avoid a compulsory bounce or fixed gag sequence.
+4. Write a concise acting intention for the focal event. Choose anticipation, action, contact, recovery and holds only as needed to make that intention readable. Vary gaze, preparation, effort and response with the target, obstacle and changed state. A shared support solver or event clock constrains contact and timing; it does not prescribe the same motion curve or reaction for every action. Avoid a compulsory bounce or fixed gag sequence.
 
 ## Couple body, contact and material
 
@@ -77,5 +77,6 @@ Receive original character shapes, product-role mapping, evidence status, local 
 - Check the performance muted and at the smallest delivery size. Review audio only if an actual track exists.
 - Apply product-substitution and recent-reference checks. Replace generic mascot business with a behavior and scene logic specific to the product.
 - Report authored pose checks, playback and any physical simulation validation separately.
+- Preserve the owner's creative verdict separately from those technical results. Correct contacts or a repaired pose do not reverse rejection of the concept, visual finish or performance; a new candidate needs new rendered evidence and review.
 
 The [neutral deformation study](assets/templates/reference.svg) shows contact, compression and extension on an abstract form. Invent the cast, staging and performance for the project.

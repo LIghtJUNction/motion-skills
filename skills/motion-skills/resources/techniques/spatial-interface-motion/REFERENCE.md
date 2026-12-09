@@ -12,7 +12,7 @@ Apply these rules even when this skill is invoked directly, without the collecti
 2. Explain what depth represents in this product. Use spatial motion for meaningful grouping, hierarchy, dependency or state change. If it merely makes generic cards look cinematic, omit it; use a readable flat presentation or another representation instead. For an abstract study, define the spatial question without claiming to demonstrate a product.
 3. Consider materially different narrative and spatial arrangements before selecting one. Compare the story emphasis, relationships, framing and rhythm, not only panel colors or tilt angles. Record why the chosen direction fits the brief and why an alternative is weaker.
 4. Build panels or physical surfaces from relevant product content and derive their geometry, ordering and movement from that content. For a material scene, identify the editable source and its light, shadow or surface dependencies. Do not force every interface into a curved card corridor or a three-layer assembly.
-5. Compare the plan with the bundled examples and any accessible recent work. State concrete differences in narrative, subjects, composition and pacing; disclose when historical work is unavailable. A new logo, palette, card count or random layout alone does not constitute a new design.
+5. Compare the plan with the bundled examples and any accessible recent work. State concrete differences in narrative, subjects, composition and pacing; disclose when historical work is unavailable. For reference-led work, remove names and asset identities from the storyboards and check whether the action roles, turning points and ending still map one-to-one. Rebuild that scene logic when only a similar method or style was requested. A new logo, palette, card count or random layout alone does not constitute a new design.
 
 Do not fill template slots and retain the same camera tour or assembly sequence. Do not manufacture variety with arbitrary perspective, random cuts or additional effects. Every major motion must help the viewer understand a relationship, action or result. Respect brand constraints and readability while redesigning the composition for the actual product.
 
@@ -24,6 +24,8 @@ Do not fill template slots and retain the same camera tour or assembly sequence.
 4. Assign positions and rotations with one coherent transform convention per arrangement. Use perspective for a curved field or an affine 2.5D transform for parallel tilted planes.
 5. Design arrival, interaction, spatial movement and reading time around the selected story. Consult [references/motion.md](references/motion.md) for implementation principles; do not apply every listed motion to every film.
 6. Check occlusion and legibility with [references/layout.md](references/layout.md), then inspect the complete exported sequence.
+
+Before extending production, render a representative whole frame and the hardest continuous passage with the intended content at delivery size. Check that framing makes the current action or relationship focal and that depth, edges, shadows and surface treatment meet the visual target. Verify which lights, material features and camera effects the active engine actually renders; scene configuration alone is not evidence. Change the implementation when that proof fails instead of lowering the target to fit a convenient renderer.
 
 ## Technical sample values
 
@@ -58,7 +60,7 @@ Read [screen content in a spatial setting](references/scene-surfaces.md) when a 
 
 ## Interfaces performed by a character
 
-For a character pressing controls, playing note cells or following an interface into a dimensional stage, read [performable interfaces](references/performable-interface.md). Compose character performance and sound design around one event clock. Preserve control identity and data through the flat-to-depth change, derive support from the current surface, and keep the playhead coherent during pauses. Use necessary interface labels and a visible product result; design the cast, sound and sequence for the new brief.
+For a character operating interface objects or embodying a state change, read [performable interfaces](references/performable-interface.md). Compose character performance and any sound around one event clock. Preserve control identity and data through chosen representation changes and derive contact from the current surface. Author the actor's objective, operation and consequence for the new brief. Choose necessary labels, camera movement and sound from that action; the method supplies no default application or story sequence.
 
 ## Editable materials and light
 
@@ -103,5 +105,6 @@ The card field and default plane positions use a 1920 × 1080 design space. Scal
 - Essential content is held at a readable angle and size.
 - Peripheral motion supports the focal panel.
 - The sequence arrives at a stable composition without a sudden final-frame jump.
+- Record visual finish and owner creative decision separately from transform, dependency and encoding checks. A technically correct scene can remain creatively rejected and must not be recommended on that basis.
 
 Technical checks do not establish originality. If a sequence is still a template reskin or its spatial effects obscure the product, revise the relevant concept and shots before rendering the final deliverable.

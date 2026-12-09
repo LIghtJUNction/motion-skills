@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "reference-reconstruction-2026-12-09",
+  "classification": "negative-example",
+  "feedback_date": "2026-12-09",
+  "timezone": "Asia/Taipei",
+  "artifact_scope": "The rejected private reference-led video delivery; the private review binds the exact artifact.",
+  "recommendation_eligible": false,
+  "status": "rejected",
+  "owner_feedback": {
+    "quote": "相似度太高，而且你这个效果不如原版",
+    "creative_decision": "rejected",
+    "attribution": "Exact owner wording. The assistant diagnosis below is separate."
+  },
+  "assistant_diagnosis": [
+    "Surface substitutions left the premise and narrative relationships too close to the reference.",
+    "Technical checks and local repairs did not establish the requested visual finish or expressive performance."
+  ],
+  "correction": [
+    "Extract transferable production relationships and author a distinct premise before storyboarding.",
+    "Check for one-to-one narrative correspondence after removing names and asset identities.",
+    "Judge real rendered images and continuous action at delivery size before expanding production.",
+    "Keep creative review and owner decision separate from technical results."
+  ],
+  "review_boundary": "Technical passes do not reverse this rejection. A changed candidate requires new rendered evidence and review; internal review is not owner acceptance."
+}

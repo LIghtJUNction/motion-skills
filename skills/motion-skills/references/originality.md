@@ -40,7 +40,9 @@ Use the relevant rejection conditions:
 | Deleting slogans produces a quieter version of the same rejected structure | New structural evidence when a replacement design is requested; copy cleanup alone leaves the creative rejection in place |
 | Smooth playback or successful scripted clicks supplies the main positive judgment | Separate observations of expressive quality, interaction usefulness where applicable, and technical behavior |
 
-Render the passage most likely to expose a weak idea using real content. Compare it without its name, explanatory copy or implementation description. Give an independent reviewer the brief and rendered passage before the author's preferred conclusion or technical results. Keep the observed reason for continuing or rebuilding in the existing production notes. An internal review must not be recorded as owner acceptance.
+Render the passage most likely to expose a weak idea using real content. Include a representative whole image and the hardest continuous action at delivery size before extending production. Judge focal hierarchy, readable contact, depth, surface treatment and acting intention against the brief; cropping to a successful mechanism can hide a weak composition. Confirm that the active renderer produces the lighting, material and camera effects being credited.
+
+Compare the passage without its name, explanatory copy or implementation description. Give an independent reviewer the brief and rendered passage before the author's preferred conclusion or technical results. Keep the observed reason for continuing or rebuilding in the existing production notes. An internal review must not be recorded as owner acceptance.
 
 For desktop concepts, test a task outside the rehearsed demonstration: locate two reports, compare them, add a figure to a note, handle an interruption, return to the previous content and recover an accidentally closed item. Observe discovery, repeated attempts, lost state and recovery. Use the user's familiar method as a practical comparison when available. Preserve useful restraint and whitespace; an empty promotional home and a hidden launcher do not establish a better desktop.
 
@@ -50,7 +52,13 @@ For abstract or sensory films, judge the specific perceptual event, performance 
 
 Observe the complete reference timeline, then inspect consecutive frames around relevant events. Separate visible facts from inferred implementation. Record timing estimates as estimates. A waveform or transient detector can locate sound energy; it cannot identify instruments or musical intent without listening.
 
-Retain general mechanisms such as a fixed probe, shared time origin, delayed spatial response, object permanence, stable metrics, or a context-return camera. Exclude source names, footage, logos, copied content, distinct scene ordering and product claims from reusable skills. Draw original neutral diagrams. A neutral diagram is an explanation of a relationship, not a ready-made video composition.
+Write the transferable relationship separately from the new premise. A relationship can be an action causing persistent state, a shared event driving several responses, a delayed spatial response or an object retaining identity across representations. A premise identifies the subject, its objective, the change or resistance it encounters, and the consequence that matters to the viewer. Derive that premise from the new brief before arranging shots. Reusing a relationship does not require keeping the reference's setting, actor-object roles or dramatic progression.
+
+For a request to learn a method or make a similar style, compare storyboards with names, colors and asset identities removed. If the major action roles, turning points, escalation and ending still map one-to-one, redesign the premise and scene logic before production. A new character, melody, palette or surface material does not resolve that correspondence. Preserve explicitly requested style or series grammar, and distinguish those constraints from choices that remain open. Judge how the new decisions change the viewer's experience rather than counting changed attributes.
+
+Exclude source names, footage, logos, copied content, distinct scene ordering and product claims from reusable skills. Keep permitted source-specific comparison evidence in private analysis under the reference boundary. Publish the general relationship and its limits, without carrying a reference's subject or sequence into a default example. Draw original neutral diagrams that explain a relationship rather than supply a ready-made video composition.
+
+Record concept review, rendered visual review, technical checks, actual playback, listening and owner creative decision separately. A defect correction closes its named issue; it does not prove the whole film's finish. When the owner rejects similarity or quality, retain that rejection even if encoding or contact checks passed. Withdraw positive recommendation and rebuild the failed creative decisions; a changed candidate needs new rendered evidence and review.
 
 ## Before rendering
 
