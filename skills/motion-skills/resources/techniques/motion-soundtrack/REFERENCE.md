@@ -11,6 +11,10 @@ Make the viewer hear the same cause, change and resolution that the picture expl
 3. Compare distinct arrangements. An interactive surface can use sparse pitched responses and a restrained pulse; a representation diagram can use an ordered motif with rests during reading; a continuous material event can use a sustained texture with a long release. These are decision examples, not preset scores or required genres.
 4. Preserve source licenses in the product project. Keep reference music, extracted waveforms and recognizable melodies out of reusable packages. Synthesized demonstration stems are original sound-design studies, not recordings of physical materials.
 
+## Compose around a reflective argument
+
+For 哲理配乐 or a reflective subtitle film, read [reflective scoring](../motion-sound-design/references/reflective-scoring.md). Author the motif, development and quiet intervals for its concrete question. Let a phrase continue across ordinary subtitle changes; recompose around necessary reading time and preserve a separate thinking interval at the landing. Select instruments and emotional stance for the subject instead of treating slow piano or minor harmony as a preset.
+
 ## Share the picture's clock
 
 Use seconds for semantic events and samples for audio. Define events such as contact, parameter arrival, representation completion and rupture in the same plan used by the scene. Sound cues reference those event IDs. Put musical notes on an authored tempo grid only where the idea benefits from meter; do not quantize evidence or shorten reading holds to meet a beat.

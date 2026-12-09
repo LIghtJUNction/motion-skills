@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Manually invoke this director to create a product-specific promotional video, transform ordinary footage into an artwork with a custom algorithm, create a science or educational explainer, direct voiced character comedy, explain a technical mechanism, demonstrate real interactions, design voiceover, captions and sound, create a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; design meaningful surprise from audience expectations, an observable departure and a worthwhile payoff. Prohibit template substitution and decorative effects without a purpose.
+description: Manually invoke this director to create a product-specific promotional video, transform ordinary footage into an artwork with a custom algorithm, create a science or educational explainer, direct voiced character comedy, explain a technical mechanism, demonstrate real interactions, design voiceover, captions and sound, direct reflective subtitle collages with contemplative music, create or update a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; design meaningful surprise from audience expectations, an observable departure and a worthwhile payoff. Prohibit template substitution and decorative effects without a purpose.
 disable-model-invocation: true
 ---
 
@@ -41,6 +41,14 @@ Accept natural language after the skill name. The user can provide a product or 
 Read [references/catalog.json](references/catalog.json). Run `node scripts/list-skills.mjs` from this package for availability. Installing only this entry point includes an offline technique resource library; its children are not registered as additional global skills. Load the returned `path` for each selected technique, then only its relevant linked references. Resolve helper and asset paths relative to `package_root`. Do not assume that a child is a sibling or that its instruction file is named `SKILL.md`.
 
 The resolver prefers a separately installed sibling with the exact frontmatter `name`, including host-renamed `skill-*` directories. It rejects duplicate identities before considering bundled resources. When no sibling exists, it uses the integrity-checked `resources/techniques/<id>/REFERENCE.md` copy. It never downloads code or installs children. See [references/installation.md](references/installation.md) for the single-entry package and failure behavior.
+
+## Direct reflective subtitle films
+
+For 字幕拼图、哲理配乐、引人深思的视频 or a reflective text-led film, compose `soft-type-reveals` with `motion-sound-design`; add `motion-soundtrack` when original music is requested. Read [reflective subtitle collage](resources/techniques/soft-type-reveals/references/reflective-subtitle-collage.md) and [reflective scoring](resources/techniques/motion-sound-design/references/reflective-scoring.md). Establish a concrete question, connected statements and an earned landing, then choose the layout and sound for that subject. Requested text is the central material of this route; the no-explanation default for a visual showcase does not apply.
+
+Inspect whether a reference contains stills, moving picture or audio. Derive only observable properties from it and label new timing and music as proposed direction. Keep quotations, paraphrases, original writing and complete speech captions distinct. Pair bilingual segments by meaning, preserve conditions and attribution, and give the final thought both reading time and a subsequent pause.
+
+For the routing helper, derive `subtitle-collage` for the primary text-led composition, `sound-design` for mixing and optional `soundtrack` for composition, using inspected audio prerequisites. Generic `typography` remains a supporting role. A request to learn or update methods uses `create-skill` mode and extends these existing packages; it does not request a demonstration film or media publication.
 
 ## Direct a fast visual showcase
 

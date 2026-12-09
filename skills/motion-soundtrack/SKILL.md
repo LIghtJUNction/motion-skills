@@ -1,6 +1,6 @@
 ---
 name: motion-soundtrack
-description: Compose original music, material sound and interaction cues for motion films from a shared event timeline. Use when a film needs a soundtrack, rhythmic editing, sound accents, a continuous material atmosphere or music beneath narration. Design the motif, phrase structure and sound palette for the subject; preserve useful silence and readable visual holds.
+description: Compose original music, material sound and interaction cues for motion films from a shared event timeline. Use when a film needs a soundtrack, rhythmic editing, sound accents, a continuous material atmosphere or music beneath narration. Design the motif, phrase structure and sound palette for the subject; preserve useful silence and readable visual holds, including contemplative scores for reflective subtitle films.
 ---
 
 # Motion Soundtrack
@@ -13,6 +13,10 @@ Make the viewer hear the same cause, change and resolution that the picture expl
 2. Name the subject's action and emotional direction. Choose the musical density, tonal center or deliberate non-tonal treatment, phrase lengths, acoustic scale, texture and ending. Write an original motif or use a track whose license covers the intended release.
 3. Compare distinct arrangements. An interactive surface can use sparse pitched responses and a restrained pulse; a representation diagram can use an ordered motif with rests during reading; a continuous material event can use a sustained texture with a long release. These are decision examples, not preset scores or required genres.
 4. Preserve source licenses in the product project. Keep reference music, extracted waveforms and recognizable melodies out of reusable packages. Synthesized demonstration stems are original sound-design studies, not recordings of physical materials.
+
+## Compose around a reflective argument
+
+For 哲理配乐 or a reflective subtitle film, read [reflective scoring](../motion-sound-design/references/reflective-scoring.md). Author the motif, development and quiet intervals for its concrete question. Let a phrase continue across ordinary subtitle changes; recompose around necessary reading time and preserve a separate thinking interval at the landing. Select instruments and emotional stance for the subject instead of treating slow piano or minor harmony as a preset.
 
 ## Share the picture's clock
 

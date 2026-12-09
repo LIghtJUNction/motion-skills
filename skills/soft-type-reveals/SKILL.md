@@ -1,6 +1,6 @@
 ---
 name: soft-type-reveals
-description: Design product-specific typographic motion from the message, audience, language and viewing context. Use restrained blur-to-sharp reveals only when they support the content; rebuild hierarchy, composition and rhythm instead of applying one title template throughout. Use for titles, captions, interface labels, verified polyglot code and formula montages, and presentation text with deliberate, readable timing, expressive clear/diffuse type, or procedural text material with local refraction, temporal outline echoes and coherent strip displacement. Protect required reading layers. Use bounded pixel resolves, stable semantic slots and moving text lenses with exact readable endpoints.
+description: Design product-specific typographic motion from the message, audience, language and viewing context. Use restrained blur-to-sharp reveals only when they support the content; rebuild hierarchy, composition and rhythm instead of applying one title template throughout. Use for titles, captions, interface labels, verified polyglot code and formula montages, and presentation text with deliberate, readable timing, expressive clear/diffuse type, or procedural text material with local refraction, temporal outline echoes and coherent strip displacement. Protect required reading layers. Use bounded pixel resolves, stable semantic slots and moving text lenses with exact readable endpoints. Direct reflective subtitle collages, 字幕拼图 and text-led essays with connected semantic units, accurate bilingual pairing and deliberate reading and thinking intervals.
 ---
 
 # Soft Type Reveals
@@ -26,6 +26,8 @@ Apply these rules even when this skill is invoked directly, without the collecti
 Do not directly fill the sample text slots or copy its title sequence. If soft reveals weaken clarity, distract from product behavior, or do not fit the brief, omit them and use a suitable treatment. Do not add random staggering, decorative glyph motion or extra effects merely to claim novelty. Preserve brand requirements, legibility and appropriate reading time.
 
 ## Workflow
+
+For 字幕拼图, reflective essays or a text-led film intended to prompt reconsideration, read [reflective subtitle collage](references/reflective-subtitle-collage.md). Build a connected argument from authorized sources or original writing; give each strip a reasoning role and each translation pair the same meaning. Convert a static collage into an intentional reading timeline, preserve useful context and provide a thinking interval after the final new words. This treatment can own the primary scene when typography carries the argument. Compose with the audio methods for requested music.
 
 For artistic mathematical notation, use [mathematical spectacle](../motion-skills/references/mathematical-spectacle.md). Shape exact formulas to vector paths, preserve semantic groups, fraction baselines, scripts and accents, and rasterize only at sufficient projected scale. When a glyph becomes a meaningful graphic witness, preserve the anchor and restore a sharp reading pose; avoid repeating centered formula cards.
 

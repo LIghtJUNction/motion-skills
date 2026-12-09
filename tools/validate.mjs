@@ -55,6 +55,12 @@ async function main() {
     check(Array.isArray(entry.routing?.requires_any) && entry.routing.requires_any.every(group => Array.isArray(group) && group.length > 0 && group.every(type => typeof type === 'string' && type)), `${id}: routing.requires_any must contain nonempty alternative asset groups.`);
     const roles = entry.kind === 'visual' ? ['primary', 'support'] : entry.kind === 'audio' ? ['audio'] : entry.kind === 'delivery' ? ['delivery'] : entry.kind === 'authoring' ? ['author'] : ['director'];
     check(roles.includes(entry.routing?.role), `${id}: routing.role disagrees with kind.`);
+    if (entry.routing?.primary_goals !== undefined) {
+      check(entry.kind === 'visual' && entry.routing.role === 'support' &&
+        Array.isArray(entry.routing.primary_goals) && entry.routing.primary_goals.length > 0 &&
+        entry.routing.primary_goals.every(goal => entry.routing.goals?.includes(goal)),
+      `${id}: primary_goals must name registered goals on a supporting visual package.`);
+    }
     check(entry.path === `skills/${id}`, `${id}: path must equal skills/${id}.`);
     const dir = resolve(root, entry.path || '');
     if (!inside(dir) || entry.path !== `skills/${id}`) continue;

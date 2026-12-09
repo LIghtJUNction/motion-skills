@@ -1,6 +1,6 @@
 ---
 name: motion-sound-design
-description: Design product-specific video voiceover, character dialogue, comic exchanges, short vocal phrases, rhythmic voice material, aligned captions, music, foley, tactile material releases and deliberate silence when asked to add sound, 配音, 旁白, 卡通对话, 喜剧配声, 科普解说, 字幕, 音效, 配乐, study reference soundtracks, or improve audiovisual timing. Build sound around semantic events and the actual performance, align an audible landmark rather than the file boundary, vary material envelopes, develop continuous passages, and mix separate stems. Distinguish measured output checks from listening review and adapt every sound palette and rhythm to the subject.
+description: Design product-specific video voiceover, character dialogue, comic exchanges, short vocal phrases, rhythmic voice material, aligned captions, music, foley, tactile material releases and deliberate silence when asked to add sound, 配音, 旁白, 卡通对话, 喜剧配声, 科普解说, 字幕, 音效, 配乐, study reference soundtracks, direct contemplative music for subtitle collages, or improve audiovisual timing. Build sound around semantic events and the actual performance, align an audible landmark rather than the file boundary, vary material envelopes, develop continuous passages, and mix separate stems. Distinguish measured output checks from listening review and adapt every sound palette and rhythm to the subject.
 ---
 
 # Motion Sound Design
@@ -41,6 +41,10 @@ Text used artistically, captions explicitly requested or otherwise required by t
 5. Analyze references with [the reference-analysis method](references/reference-analysis.md): preserve a common presentation clock, inspect both continuous development and discrete events, and record matched and unmatched sound/picture changes. Separate viewed, measured, heard and inferred observations. Transfer the relationship that serves the new subject.
 
 Read [material actions and optional voice](references/material-action-voice.md) for removal, tension, closure and contact passages with distinct material envelopes and optional narration. Read [voiceover](references/voiceover.md) for spoken delivery, [short phrases and rhythmic voice](references/rhythmic-voice.md) for selecting a vocal role and editing original recordings, [sound design](references/sound-design.md) for action cues and continuous passages, [the reference-audio report](references/reference-audio.md) for local level, spectral and stereo measurements, [the audio-plan contract](references/audio-plan.md) for cue rendering, and [listening review](references/listening-review.md) for acceptance. The [neutral timing study](assets/templates/reference.svg) illustrates event and audio-anchor relationships; it prescribes no film structure.
+
+## Score a reflective text-led film
+
+For 哲理配乐, subtitle collages or a contemplative essay, read [reflective scoring](references/reflective-scoring.md). Choose the emotional stance and attention changes from the actual argument. Keep musical phrasing, readable holds and thinking pauses distinct; compare muted and audible playback. A still reference supplies no original soundtrack evidence. Use `motion-soundtrack` for original composition and preserve the complete speech caption track when speech exists.
 
 ## Voice characters in a scene
 

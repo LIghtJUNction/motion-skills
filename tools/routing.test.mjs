@@ -563,3 +563,48 @@ test('editable material scenes route only from ready spatial inputs and preserve
   assert.deepEqual(ids(route({ goals, assets: [asset('editable-scene')], avoid_skills: ['spatial-interface-motion'] })), []);
   assert.deepEqual(ids(route({ mode: 'publish-existing', goals, assets: [asset('finished-video')], publication_authorized: true })), ['github-video-embed']);
 });
+
+test('subtitle collage can own a text-led film while ordinary typography remains support', () => {
+  const result = route({
+    goals: ['subtitle-collage', 'sound-design', 'soundtrack'],
+    assets: [asset('production-plan')],
+  });
+  assert.deepEqual(ids(result), ['soft-type-reveals', 'motion-sound-design', 'motion-soundtrack']);
+  assert.equal(result.proposals[0].candidates[0].role, 'primary');
+  assert.deepEqual(result.requirements, []);
+  assert.deepEqual(result.blocked_goals, []);
+  const supporting = route({ requested_skills: ['soft-type-reveals'], goals: ['typography'] });
+  assert.equal(supporting.explicit_requests[0].role, 'support');
+  assert(supporting.requirements.some(item => item.includes('primary scene')));
+});
+
+test('subtitle collage respects missing audio inputs, exclusions and stage boundaries', () => {
+  const brief = { goals: ['subtitle-collage', 'soundtrack'] };
+  const waiting = route(brief);
+  assert.deepEqual(ids(waiting), ['soft-type-reveals']);
+  assert.deepEqual(waiting.blocked_goals.map(item => item.goal), ['soundtrack']);
+  const excluded = route({ ...brief, avoid_skills: ['soft-type-reveals'], assets: [asset('production-plan')] });
+  assert.deepEqual(ids(excluded), ['motion-soundtrack']);
+  assert(excluded.requirements.some(item => item.includes('primary scene')));
+  const scoring = route({ ...brief, mode: 'score-existing', assets: [asset('finished-video')] });
+  assert.deepEqual(ids(scoring), ['motion-soundtrack']);
+  assert.deepEqual(scoring.blocked_goals.map(item => item.goal), ['subtitle-collage']);
+  assert.deepEqual(ids(route({ ...brief, mode: 'create-skill' })), ['create-motion-skill']);
+  assert.deepEqual(ids(route({ ...brief, mode: 'publish-existing', assets: [asset('finished-video')], publication_authorized: true })), ['github-video-embed']);
+});
+
+test('updating motion methods selects authoring unless an explicit mode overrides it', () => {
+  for (const prompt of [
+    '学习字幕拼图和哲理配乐的方法，更新motion skills',
+    '改进现有视频技能',
+    'Update the existing motion skill for reflective films',
+    'Refine motion skills for subtitle collages',
+  ]) {
+    assert.equal(route({ prompt }).mode, 'create-skill');
+    assert.deepEqual(ids(route({ prompt })), ['create-motion-skill']);
+    assert.equal(route({ prompt, mode: 'produce', goals: ['subtitle-collage'] }).mode, 'produce');
+  }
+  for (const prompt of ['不要更新motion skills，制作一个短片', 'Do not update the motion skill; make a film']) {
+    assert.equal(route({ prompt, goals: ['subtitle-collage'] }).mode, 'produce');
+  }
+});

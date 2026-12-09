@@ -24,6 +24,8 @@ Do not directly fill the sample text slots or copy its title sequence. If soft r
 
 ## Workflow
 
+For 字幕拼图, reflective essays or a text-led film intended to prompt reconsideration, read [reflective subtitle collage](references/reflective-subtitle-collage.md). Build a connected argument from authorized sources or original writing; give each strip a reasoning role and each translation pair the same meaning. Convert a static collage into an intentional reading timeline, preserve useful context and provide a thinking interval after the final new words. This treatment can own the primary scene when typography carries the argument. Compose with the audio methods for requested music.
+
 For artistic mathematical notation, use [mathematical spectacle](../../../references/mathematical-spectacle.md). Shape exact formulas to vector paths, preserve semantic groups, fraction baselines, scripts and accents, and rasterize only at sufficient projected scale. When a glyph becomes a meaningful graphic witness, preserve the anchor and restore a sharp reading pose; avoid repeating centered formula cards.
 
 For a shared operation moving through programming languages, assembly and WebAssembly text, read [polyglot output as kinetic type](references/polyglot-output.md). Establish authoritative source examples and one exact output, classify excerpts, retain platform and host conventions, then direct uneven reading and recognition intervals. Give syntax, graphic glyph material and computed formula witnesses distinct roles.

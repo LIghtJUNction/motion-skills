@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "bde07298feb7f49d3871e6870f2abb13644c6c804a170a49b5f965abca3dbcc6",
+  "catalogDigest": "2793c6d2521e664ef2f9cc7615eccf3f85fbc2004dd2d6f4d3de1ce79c819b21",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -266,7 +266,7 @@
     },
     {
       "id": "soft-type-reveals",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "entry": "techniques/soft-type-reveals/REFERENCE.md",
       "files": [
         {
@@ -330,6 +330,12 @@
           "sourceSha256": "d43df06bc57eca8f41740caa6ae227b6e8ff39e8d51a3c79bdbb6ec12fac796c"
         },
         {
+          "path": "references/reflective-subtitle-collage.md",
+          "sha256": "604a4ff843403868d2a5846634bfd04421cd75c309939a5dd5d702ce642c2fd9",
+          "source": "references/reflective-subtitle-collage.md",
+          "sourceSha256": "e21b73f44b353a0172937a76a5667e613f96a817302507bd9a2dcf2d0c6e0ac6"
+        },
+        {
           "path": "references/timing.md",
           "sha256": "bed8466806079c7db278242bad7f62439fedb70d1f646ae1245aa74c02b06f38",
           "source": "references/timing.md",
@@ -373,9 +379,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "0e5fb231b95fae3337a83e5eda07563c80f198e27e2423f8206a96fb089e33af",
+          "sha256": "0c101b4552e8db17718c69b61e3f910a98ffd90834a266cf4775f9fcb6dc3d5b",
           "source": "SKILL.md",
-          "sourceSha256": "379e87e312589b6bff6c2fd4360e2752728d599ef0f486a5fd7a2f2ba445d9e5"
+          "sourceSha256": "7460420166f10de7b755f73545a78a1471dfd1cde5b9e4fbbe58b422552b929e"
         }
       ]
     },
@@ -1660,7 +1666,7 @@
     },
     {
       "id": "motion-soundtrack",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "entry": "techniques/motion-soundtrack/REFERENCE.md",
       "files": [
         {
@@ -1701,9 +1707,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "1e93597fa04f50c7bedb1f6f8e4900416697307c2e5593a1a4ae6aa31b5f60d9",
+          "sha256": "9847d74dc7e350458cc17db990233f08467561ba03da5bf0d7b0addd0adaa6ec",
           "source": "SKILL.md",
-          "sourceSha256": "d18ff9cdd8fb6cebf1f9d481eef4c60d88c6b77d2cb7b20edac88de6b4d4effa"
+          "sourceSha256": "22e8d1164253503ad2b30dd20fafcca9e3f344fc838ce9f504b90747b86e2a31"
         }
       ]
     },
@@ -1832,7 +1838,7 @@
     },
     {
       "id": "motion-sound-design",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "entry": "techniques/motion-sound-design/REFERENCE.md",
       "files": [
         {
@@ -1896,6 +1902,12 @@
           "sourceSha256": "ccc5ed45d239e09008f79a082a284fc0d28cd760ad5a46852791202c22a479fb"
         },
         {
+          "path": "references/reflective-scoring.md",
+          "sha256": "b2bc2a2b5930297ab75bf5c30ea69c90eb6f7556a92481f457aeb250ab86ea56",
+          "source": "references/reflective-scoring.md",
+          "sourceSha256": "007583b21b5091fb2f196cd6ba33e4a8fb20f14bfcc030d9315b1d382f1ceb64"
+        },
+        {
           "path": "references/repeated-material-actions.md",
           "sha256": "f1cbdb049e3fa8518c4ea4e5788c33e52e64d93a73715aa2347bc04ec57b0daf",
           "source": "references/repeated-material-actions.md",
@@ -1957,9 +1969,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "8d9429297f17e5ecff608449b28df77fc21fb46b8b149258cf2002a69a38d9f7",
+          "sha256": "7c944fbac9a722ae5e4fed0eb417c1607d997de3ca0b6dd0e0034e50afa8b9fd",
           "source": "SKILL.md",
-          "sourceSha256": "b84d5eeed475519dc122f9eeae91b12c90189214adf455b7aa65ce34244f07e3"
+          "sourceSha256": "f0fdf04ffd9c810bc47e6555c2f3e12340c0827dae58d8b55c6f7e38570635b7"
         }
       ]
     },

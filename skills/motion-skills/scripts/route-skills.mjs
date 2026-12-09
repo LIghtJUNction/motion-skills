@@ -43,10 +43,10 @@ function requestsFableStyle(brief) {
 
 function requestsSkillAuthoring(prompt = '') {
   prompt = prompt.normalize('NFKC');
-  const negative = /(?:不要|不需要|无需|别|\b(?:don't|do not|no need to)\b)[^，。！？,.;!?\n]{0,24}(?:创建|新增|添加|编写|制作|开发|提取|封装|create|add|author|build|write|develop|extract)[^，。！？,.;!?\n]{0,30}(?:技能|\bskills?\b)/i;
+  const negative = /(?:不要|不需要|无需|别|\b(?:don't|do not|no need to)\b)[^，。！？,.;!?\n]{0,24}(?:创建|新增|添加|编写|制作|开发|提取|封装|更新|改进|完善|修订|create|add|author|build|write|develop|extract|update|refine|revise|improve)[^，。！？,.;!?\n]{0,30}(?:技能|\bskills?\b)/i;
   if (negative.test(prompt)) return false;
-  return /(?:创建|新增|添加|编写|开发|提取|抽取|抽离|封装|制作(?=一个|新的|新|可复用))[^，。！？,.;!?\n]{0,24}(?:技能|\bskills?\b)/i.test(prompt) ||
-    /\b(?:create|add|author|build|write|develop|extract)\s+(?:(?:a|an|the|new|reusable|custom|independent|motion|animation|video)\s+){0,6}skills?\b/i.test(prompt) ||
+  return /(?:创建|新增|添加|编写|开发|提取|抽取|抽离|封装|更新|改进|完善|修订|制作(?=一个|新的|新|可复用))[^，。！？,.;!?\n]{0,24}(?:技能|\bskills?\b)/i.test(prompt) ||
+    /\b(?:create|add|author|build|write|develop|extract|update|refine|revise|improve)\s+(?:(?:a|an|the|new|existing|installed|reusable|custom|independent|motion|animation|video)\s+){0,6}skills?\b/i.test(prompt) ||
     /\b(?:turn|convert|extract)\b[^.!?,;\n]{0,60}\b(?:into|as)\s+(?:(?:a|an|new|reusable|motion|animation|video)\s+){0,5}skills?\b/i.test(prompt);
 }
 
@@ -104,7 +104,10 @@ export function routeBrief(brief, catalog, availability) {
     if (avoided.includes(item.id)) reasons.push('Excluded by the brief');
     if (missing.length) reasons.push(...missing.map(group => `Needs one of: ${group.join(', ')}`));
     return {
-      id: item.id, role: item.routing?.role ?? item.kind, path: found?.path ?? null,
+      id: item.id,
+      role: mode === 'produce' && item.kind === 'visual' && item.routing?.primary_goals?.some(goal => goals.includes(goal))
+        ? 'primary' : item.routing?.role ?? item.kind,
+      path: found?.path ?? null,
       source: found?.source ?? null, package_root: found?.package_root ?? null,
       eligible: reasons.length === 0, reasons,
       evidence_assets: ready.filter(asset => (item.routing?.requires_any ?? []).flat().includes(asset.type)).map(asset => asset.id),
