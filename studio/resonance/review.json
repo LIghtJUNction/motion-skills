@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "artifact": {
+    "path": "dist/resonance/resonance-music.mp4",
+    "sha256": "f9cc42d9d5730f646cc8bae791482c20bd91e3514ac44011a6673d6e358bea84"
+  },
+  "reviewer": "Primary author and independent frame reviewer; no human taste approval claimed",
+  "intent": "Music becomes its instruments, recording surfaces and notation before its individual piano keys open into a sounding helix.",
+  "calibration": "Current brief: music-centered Fable spectacle. Applied the collection feedback against generic reskins, repeated labels and material-only circles; retained music-specific objects, playing gestures and an original helix.",
+  "comparison": "The earlier sampled speaker read as an off-center vortex. The revised encoded frame adds a centered convex dust cap, preserving the cone and fixed surround. The new frame has a clear speaker structure.",
+  "subtraction": "Removed two unrelated miniature score notes. In the decoded result the oversized note and staff remain readable and continue the circular match without those competing accents.",
+  "reviews": {
+    "visual": {
+      "status": "complete",
+      "method": "encoded-frames",
+      "evidence": "Reviewed both encoded storyboards, all 13 paired cuts, the 16-frame helix development strip, plus native frame detail. This is a sampled-frame and compositional review only."
+    },
+    "playback": {
+      "status": "pending",
+      "reason": "No tool in this execution environment supplied complete normal-speed video perception. Sampled sequences and all-frame decoding do not substitute for playback."
+    },
+    "audio": {
+      "status": "pending",
+      "reason": "Encoded loudness, true peak, stereo channels, complete audio coverage and tail were measured. No actual full-mix, quiet-volume or mono listening was available."
+    }
+  },
+  "shots": [
+    {
+      "id": "pluck",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The six strings, rosewood bridge and recessed soundhole read as a guitar at phone size. The warm timber field carries the instrument rather than a separate decorative panel. No text is present.",
+      "samples": [
+        {
+          "at": 1.75,
+          "file": "dist/resonance/inspection/frame-000006.png",
+          "observation": "The six strings, rosewood bridge and recessed soundhole read as a guitar at phone size. The warm timber field carries the instrument rather than a separate decorative panel. No text is present."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "vinyl",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The cobalt deck, metal tonearm, concentric record and spindle identify a record player without wording. The soundhole-to-record cut preserves the circular focal region while changing the surrounding material.",
+      "samples": [
+        {
+          "at": 5,
+          "file": "dist/resonance/inspection/frame-000010.png",
+          "observation": "The cobalt deck, metal tonearm, concentric record and spindle identify a record player without wording. The soundhole-to-record cut preserves the circular focal region while changing the surrounding material."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "speaker",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The revised centered dust cap, cone and fixed suspension ring are legible in the decoded frame. Perforated dark housing differentiates this playback surface from the record. No text competes with the cone.",
+      "samples": [
+        {
+          "at": 7.75,
+          "file": "dist/resonance/inspection/frame-000014.png",
+          "observation": "The revised centered dust cap, cone and fixed suspension ring are legible in the decoded frame. Perforated dark housing differentiates this playback surface from the record. No text competes with the cone."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "drum",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The drumhead, chrome rim and ten fasteners remain clear; the stick tip reaches the visible strike region in the sampled 10-second frame. The broad pale environment contrasts with the preceding dark speaker. Heard synchronization is pending.",
+      "samples": [
+        {
+          "at": 10,
+          "file": "dist/resonance/inspection/frame-000018.png",
+          "observation": "The drumhead, chrome rim and ten fasteners remain clear; the stick tip reaches the visible strike region in the sampled 10-second frame. The broad pale environment contrasts with the preceding dark speaker. Heard synchronization is pending."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "cymbal",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The brass radial reflection, raised central bell and central hole distinguish the cymbal from the drumhead while retaining the circular boundary. The edge shadow gives the thin plate a readable separation from its green field.",
+      "samples": [
+        {
+          "at": 11.75,
+          "file": "dist/resonance/inspection/frame-000022.png",
+          "observation": "The brass radial reflection, raised central bell and central hole distinguish the cymbal from the drumhead while retaining the circular boundary. The edge shadow gives the thin plate a readable separation from its green field."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "notation",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The single oversized notehead matches the former instrument boundary; staff lines locate it within musical notation. The two unrelated small notes were removed in the actual encoded frame. No editorial labels remain.",
+      "samples": [
+        {
+          "at": 13,
+          "file": "dist/resonance/inspection/frame-000026.png",
+          "observation": "The single oversized notehead matches the former instrument boundary; staff lines locate it within musical notation. The two unrelated small notes were removed in the actual encoded frame. No editorial labels remain."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "piano",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The hollow ring consists of individually separated ivory and raised black keys, with a sounding key highlighted. The clean blue stage separates this geometric interpretation from the preceding engraved note.",
+      "samples": [
+        {
+          "at": 14.5,
+          "file": "dist/resonance/inspection/frame-000030.png",
+          "observation": "The hollow ring consists of individually separated ivory and raised black keys, with a sounding key highlighted. The clean blue stage separates this geometric interpretation from the preceding engraved note."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "suspension",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "Decoded frames immediately before, at and after 15.5 seconds retain the same ring center and outer boundary. The 15.75-second composition remains clear and restrained. The intended rest is checked as frame continuity and signal silence, not as a heard performance.",
+      "samples": [
+        {
+          "at": 15.75,
+          "file": "dist/resonance/inspection/frame-000034.png",
+          "observation": "Decoded frames immediately before, at and after 15.5 seconds retain the same ring center and outer boundary. The 15.75-second composition remains clear and restrained. The intended rest is checked as frame continuity and signal silence, not as a heard performance."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "speaker_drop",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The speaker returns at the same registered circle after the held key ring. Its housing, centered cap and cone survive the cut without a frame-position reset. Actual listening remains pending.",
+      "samples": [
+        {
+          "at": 16.5,
+          "file": "dist/resonance/inspection/frame-000038.png",
+          "observation": "The speaker returns at the same registered circle after the held key ring. Its housing, centered cap and cone survive the cut without a frame-position reset. Actual listening remains pending."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "vinyl_reprise",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The returning deck and rotating coral record label remain recognizable in the shorter passage. The paired cut frames preserve the music object and circle instead of adding explanatory text.",
+      "samples": [
+        {
+          "at": 17.633333333333333,
+          "file": "dist/resonance/inspection/frame-000042.png",
+          "observation": "The returning deck and rotating coral record label remain recognizable in the shorter passage. The paired cut frames preserve the music object and circle instead of adding explanatory text."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "cymbal_reprise",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The returning brass plate retains the same center and outer boundary, with its reflection in a new orientation. Its physical identity is still clear in the short revisit.",
+      "samples": [
+        {
+          "at": 18.633333333333333,
+          "file": "dist/resonance/inspection/frame-000046.png",
+          "observation": "The returning brass plate retains the same center and outer boundary, with its reflection in a new orientation. Its physical identity is still clear in the short revisit."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "piano_helix",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "Sixteen decoded samples across 19–23 seconds show the key ring opening into a vertical helix with readable front/back overlap and individual sounding keys. The surface no longer has the earlier triangle cracks. This is 2.5D artwork.",
+      "samples": [
+        {
+          "at": 21,
+          "file": "dist/resonance/inspection/frame-000050.png",
+          "observation": "Sixteen decoded samples across 19–23 seconds show the key ring opening into a vertical helix with readable front/back overlap and individual sounding keys. The surface no longer has the earlier triangle cracks. This is 2.5D artwork."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "resonator",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The decoded ensemble retains the recognizable piano rim and two string-bearing rings. The 22.983-to-23-second pair preserves the helix geometry while changing the stage; the 27.483-second sample returns to one front-facing ring.",
+      "samples": [
+        {
+          "at": 25.25,
+          "file": "dist/resonance/inspection/frame-000054.png",
+          "observation": "The decoded ensemble retains the recognizable piano rim and two string-bearing rings. The 22.983-to-23-second pair preserves the helix geometry while changing the stage; the 27.483-second sample returns to one front-facing ring."
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "resolve",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "The final cut preserves the circular boundary, then the circle shrinks and acquires a stem. By 29 seconds the Chinese title and spaced English title are sharp; the ending keeps both inside the frame with no recurrent labels.",
+      "samples": [
+        {
+          "at": 29.75,
+          "file": "dist/resonance/inspection/frame-000064.png",
+          "observation": "The final cut preserves the circular boundary, then the circle shrinks and acquires a stem. By 29 seconds the Chinese title and spaced English title are sharp; the ending keeps both inside the frame with no recurrent labels."
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "discarded": [],
+  "encoding": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "duration": 32,
+    "frames": 1920,
+    "video_codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "bytes": 10913586,
+    "decode_errors": 0,
+    "sampled_frames": 66,
+    "technical_inspection": "passed"
+  },
+  "audio_measurements": {
+    "integrated_lufs": -14.33,
+    "true_peak_dbtp": -1.65,
+    "loudness_range_lu": 3.7,
+    "source": "encoded AAC stream"
+  },
+  "owner_acceptance": "not requested or collected",
+  "public_media_publication": false,
+  "completion_state": "rendered-and-frame-reviewed; complete playback and listening pending"
+}

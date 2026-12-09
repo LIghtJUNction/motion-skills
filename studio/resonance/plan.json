@@ -1,0 +1,308 @@
+{
+  "id": "resonance",
+  "title": "RESONANCE",
+  "duration": 32,
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "sample_rate": 48000,
+  "bpm": 120,
+  "tonal_center": "D minor / Dm9",
+  "break": [
+    15.5,
+    16.0
+  ],
+  "coda": 28.0,
+  "anchor": {
+    "x": 540,
+    "y": 990,
+    "radius": 354
+  },
+  "shots": [
+    {
+      "id": "pluck",
+      "start": 0,
+      "end": 3.5,
+      "purpose": "A visible plectrum excites guitar strings above a circular soundhole; this contour persists across the music objects.",
+      "focal_subject": "pluck",
+      "camera_reason": "Maintain the same circular musical contour while material and playing action change."
+    },
+    {
+      "id": "vinyl",
+      "start": 3.5,
+      "end": 6.5,
+      "purpose": "The same circular vibration becomes a physical groove beneath a moving stylus.",
+      "focal_subject": "vinyl",
+      "camera_reason": "Maintain the same circular musical contour while material and playing action change."
+    },
+    {
+      "id": "speaker",
+      "start": 6.5,
+      "end": 9,
+      "purpose": "A recorded vibration becomes the low-frequency motion of a speaker cone.",
+      "focal_subject": "speaker",
+      "camera_reason": "Maintain the same circular musical contour while material and playing action change."
+    },
+    {
+      "id": "drum",
+      "start": 9,
+      "end": 11,
+      "purpose": "A drumhead receives distinct impacts, launching expanding ripples.",
+      "focal_subject": "drum",
+      "camera_reason": "Maintain the same circular musical contour while material and playing action change."
+    },
+    {
+      "id": "cymbal",
+      "start": 11,
+      "end": 12.5,
+      "purpose": "The same struck circle becomes high-frequency brass shimmer.",
+      "focal_subject": "cymbal",
+      "camera_reason": "Maintain the same circular musical contour while material and playing action change."
+    },
+    {
+      "id": "notation",
+      "start": 12.5,
+      "end": 13.5,
+      "purpose": "A circular notehead carries the same motif into musical notation.",
+      "focal_subject": "notation",
+      "camera_reason": "Maintain the same circular musical contour while material and playing action change."
+    },
+    {
+      "id": "piano",
+      "start": 13.5,
+      "end": 15.5,
+      "purpose": "The note opens into individually sounding keys arranged around its orbit.",
+      "focal_subject": "piano",
+      "camera_reason": "Maintain the same circular musical contour while material and playing action change."
+    },
+    {
+      "id": "suspension",
+      "start": 15.5,
+      "end": 16,
+      "purpose": "The musical rest holds the keys under visible tension with only residual movement.",
+      "focal_subject": "suspension",
+      "camera_reason": "Maintain the same circular musical contour while material and playing action change."
+    },
+    {
+      "id": "speaker_drop",
+      "start": 16,
+      "end": 17,
+      "purpose": "The returning downbeat releases the compressed speaker membrane.",
+      "focal_subject": "speaker_drop",
+      "camera_reason": "Maintain the same circular musical contour while material and playing action change."
+    },
+    {
+      "id": "vinyl_reprise",
+      "start": 17,
+      "end": 18.25,
+      "purpose": "The groove reappears, now carrying the full arrangement.",
+      "focal_subject": "vinyl_reprise",
+      "camera_reason": "Maintain the same circular musical contour while material and playing action change."
+    },
+    {
+      "id": "cymbal_reprise",
+      "start": 18.25,
+      "end": 19,
+      "purpose": "A brief brass reflection passes the circular landmark onward.",
+      "focal_subject": "cymbal_reprise",
+      "camera_reason": "Maintain the same circular musical contour while material and playing action change."
+    },
+    {
+      "id": "piano_helix",
+      "start": 19,
+      "end": 23,
+      "purpose": "The ring of keys unwraps into a playable helix; each sounding pitch lights its own key.",
+      "focal_subject": "piano_helix",
+      "camera_reason": "Maintain the same circular musical contour while material and playing action change."
+    },
+    {
+      "id": "resonator",
+      "start": 23,
+      "end": 27.5,
+      "purpose": "Bass, melody and harmony become three interlocked vibrating bodies that resolve to one circle.",
+      "focal_subject": "resonator",
+      "camera_reason": "Maintain the same circular musical contour while material and playing action change."
+    },
+    {
+      "id": "resolve",
+      "start": 27.5,
+      "end": 32,
+      "purpose": "The first note returns, settles, and leaves a clean title during the final chord tail.",
+      "focal_subject": "resolve",
+      "camera_reason": "Maintain the same circular musical contour while material and playing action change."
+    }
+  ],
+  "events": [
+    {
+      "id": "first_pluck",
+      "time": 0.5,
+      "at": 0.5,
+      "kind": "musical-action"
+    },
+    {
+      "id": "groove_entry",
+      "time": 3.5,
+      "at": 3.5,
+      "kind": "musical-action"
+    },
+    {
+      "id": "bass_entry",
+      "time": 6.5,
+      "at": 6.5,
+      "kind": "musical-action"
+    },
+    {
+      "id": "drum_entry",
+      "time": 9,
+      "at": 9,
+      "kind": "musical-action"
+    },
+    {
+      "id": "brass_entry",
+      "time": 11,
+      "at": 11,
+      "kind": "musical-action"
+    },
+    {
+      "id": "score_entry",
+      "time": 12.5,
+      "at": 12.5,
+      "kind": "musical-action"
+    },
+    {
+      "id": "keys_entry",
+      "time": 13.5,
+      "at": 13.5,
+      "kind": "musical-action"
+    },
+    {
+      "id": "rest",
+      "time": 15.5,
+      "at": 15.5,
+      "kind": "musical-action"
+    },
+    {
+      "id": "drop",
+      "time": 16,
+      "at": 16,
+      "kind": "musical-action"
+    },
+    {
+      "id": "helix_entry",
+      "time": 19,
+      "at": 19,
+      "kind": "musical-action"
+    },
+    {
+      "id": "ensemble",
+      "time": 23,
+      "at": 23,
+      "kind": "musical-action"
+    },
+    {
+      "id": "resolution",
+      "time": 28,
+      "at": 28,
+      "kind": "musical-action"
+    },
+    {
+      "id": "title_readable",
+      "time": 29,
+      "at": 29,
+      "kind": "musical-action"
+    }
+  ],
+  "direction": {
+    "style": "fable-promo",
+    "skills": [
+      "motion-skills",
+      "fable-promo",
+      "motion-sound-design",
+      "motion-soundtrack"
+    ],
+    "foreground": "original instrumental music",
+    "narration": false,
+    "expectation_hypothesis": "A music visualizer reacts decoratively to a finished song.",
+    "departure": "The same sounding note becomes recording, playback, percussion, notation, and an impossible keyboard in matched physical worlds.",
+    "resolution": "One shared note/event timeline drives sound attacks, key motion and membrane displacement.",
+    "payoff": "Music is perceived as material and movement; the single rest changes both sound and physical tension.",
+    "audience_evidence": "not collected",
+    "copy": [
+      "RESONANCE",
+      "共振"
+    ]
+  },
+  "schema_version": 1,
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "duration": 32,
+    "audio": "required",
+    "codec": "h264",
+    "pixel_format": "yuv420p"
+  },
+  "sound_cues": [
+    {
+      "id": "first_pluck",
+      "event": "first_pluck"
+    },
+    {
+      "id": "groove_entry",
+      "event": "groove_entry"
+    },
+    {
+      "id": "bass_entry",
+      "event": "bass_entry"
+    },
+    {
+      "id": "drum_entry",
+      "event": "drum_entry"
+    },
+    {
+      "id": "brass_entry",
+      "event": "brass_entry"
+    },
+    {
+      "id": "score_entry",
+      "event": "score_entry"
+    },
+    {
+      "id": "keys_entry",
+      "event": "keys_entry"
+    },
+    {
+      "id": "drop",
+      "event": "drop"
+    },
+    {
+      "id": "helix_entry",
+      "event": "helix_entry"
+    },
+    {
+      "id": "ensemble",
+      "event": "ensemble"
+    },
+    {
+      "id": "resolution",
+      "event": "resolution"
+    }
+  ],
+  "text": [
+    {
+      "id": "title",
+      "text": "RESONANCE / 共振",
+      "enter": 28.3,
+      "readable_from": 29,
+      "readable_until": 32,
+      "exit": 32,
+      "min_hold": 3,
+      "bounds": {
+        "x": 110,
+        "y": 1180,
+        "width": 860,
+        "height": 270
+      }
+    }
+  ]
+}
