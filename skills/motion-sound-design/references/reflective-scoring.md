@@ -32,6 +32,10 @@ Make room with arrangement first, then smooth music attenuation where needed. Tr
 
 Distinguish a reflective voice from an artificial solemn delivery. Direct concrete intentions, natural stress and variation. Read to one listener and audition the hard passage. A brief asking for text plus music does not automatically request narration.
 
+For an illustrated essay, distinguish a narrator from a character speaking within the scene. Bind visible mouth activity to that character's selected speech only when the performance requires it. Keep narrated words, editorial emphasis, image cuts and musical phrases on the same clock with separate boundaries; they need not all change together. Base any synchronization claim about a reference on actual listening and inspected timing, not the color of its words or an audio envelope.
+
+Let the chosen voice and music continue across ordinary image cuts. Reserve a pause, withdrawal, sound accent or musical change for a meaningful event. A held illustration can accompany a developing sound phrase, while a busy manipulation may need simpler audio. Review those choices in the combined film; no fixed tempo, instrument or emotional arc follows from the illustrated medium.
+
 ## Compose or edit the score
 
 1. Name the motif or texture and the idea it accompanies. Develop it when that idea changes. Use restraint in arrangement without requiring an invariant soundtrack.

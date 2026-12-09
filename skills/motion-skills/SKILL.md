@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Manually invoke this director to create a product-specific promotional video, transform ordinary footage into an artwork with a custom algorithm, create a science or educational explainer, direct voiced character comedy, explain a technical mechanism, demonstrate real interactions, design voiceover, captions and sound, direct reflective subtitle collages with contemplative music, create or update a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; design meaningful surprise from audience expectations, an observable departure and a worthwhile payoff. Prohibit template substitution and decorative effects without a purpose.
+description: Manually invoke this director to create a product-specific promotional video, transform ordinary footage into an artwork with a custom algorithm, create a science or educational explainer, direct voiced character comedy, explain a technical mechanism, demonstrate real interactions, design voiceover, captions and sound, direct reflective subtitle collages with contemplative music, direct illustrated essays where character action and words share the story, create or update a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; design meaningful surprise from audience expectations, an observable departure and a worthwhile payoff. Prohibit template substitution and decorative effects without a purpose.
 disable-model-invocation: true
 ---
 
@@ -49,6 +49,14 @@ For 字幕拼图、哲理配乐、引人深思的视频 or a reflective text-led
 Inspect whether a reference contains stills, moving picture or audio. Derive only observable properties from it and label new timing and music as proposed direction. Keep quotations, paraphrases, original writing and complete speech captions distinct. Pair bilingual segments by meaning, preserve conditions and attribution, and give the final thought both reading time and a subsequent pause.
 
 For the routing helper, derive `subtitle-collage` for the primary text-led composition, `sound-design` for mixing and optional `soundtrack` for composition, using inspected audio prerequisites. Generic `typography` remains a supporting role. A request to learn or update methods uses `create-skill` mode and extends these existing packages; it does not request a demonstration film or media publication.
+
+## Direct illustrated essays
+
+For 插画叙事、情绪短片、图文共同讲述 or an illustrated essay, compose `elastic-character-performance` with `soft-type-reveals` and read [illustrated essays](resources/techniques/elastic-character-performance/references/illustrated-essays.md). Establish a concrete question, an observable action or comparison, and a changed interpretation. Choose the acting medium for the brief, preserve character and object identity, and give picture and wording different jobs.
+
+Assign one attention owner per interval. Use the existing `character-action` goal when an inspected, available character plan, rig or performance contract supports the scene; use `subtitle-collage` when the text carries the primary argument and `typography` for supporting words. These are candidate methods; choose the primary owner separately for each shot. Add `sound-design` for requested audio with an inspected production plan or picture, and `soundtrack` only for original composition.
+
+Allow a thought to span several cuts and a shot to hold several thoughts. Read [phrase activation and picture ownership](resources/techniques/soft-type-reveals/references/reflective-subtitle-collage.md#activate-phrases-without-moving-the-reading-path) for pending, current and retained wording, semantic safeguards and layout clearance. Compose the existing reflective scoring method for sound. A request to learn this treatment extends the existing methods through `create-skill`; it does not request a film.
 
 ## Direct a fast visual showcase
 

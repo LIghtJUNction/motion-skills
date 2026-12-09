@@ -10,6 +10,10 @@ Before choosing an implementation, identify the visible qualities required by th
 
 Render representative intention, difficult-contact and result poses with the intended character and environment, then a short passage of the hardest action. Review the whole image at delivery size before contact crops. Verify that the active renderer actually supports the lighting, material and camera effects being credited. Rework weak design, composition or acting before extending the film. These are internal production decisions, not an extra user-approval ceremony.
 
+## Direct an illustrated essay
+
+For 插画叙事、情绪短片 or a character sharing a reflective story with editorial text, read [illustrated essays](references/illustrated-essays.md). Compose with `soft-type-reveals` and requested sound methods. Ground the thought in an observable choice or changed object state, keep identity and visual treatment coherent, and assign text and action distinct work. Choose held illustration, selective animation or a fuller acting system from the brief; direct meaningful action where its result matters. Narrator voiceover alone does not require a speaking character.
+
 ## Direct a voiced exchange
 
 For cute cartoon conversations, character comedy or a spoken reversal, read [dialogue comedy](references/dialogue-comedy.md) and compose with `motion-sound-design`. Establish opposing intentions, audition the hardest exchange, then let the chosen takes drive mouth activity, listener reactions and captions on one clock. Distinguish amplitude-driven speech activity from phoneme-aligned articulation. Preserve the listener's changed state and deliberate silence; a bouncing portrait alone does not demonstrate body performance.

@@ -6,6 +6,7 @@
 - [Build a connected argument](#build-a-connected-argument)
 - [Compose the reading surface](#compose-the-reading-surface)
 - [Turn the collage into a timeline](#turn-the-collage-into-a-timeline)
+- [Activate phrases without moving the reading path](#activate-phrases-without-moving-the-reading-path)
 - [Preserve quotations and paired languages](#preserve-quotations-and-paired-languages)
 - [Connect music and delivery](#connect-music-and-delivery)
 - [Review the result](#review-the-result)
@@ -82,6 +83,33 @@ When complete accessibility captions accompany editorial strips, preserve all sp
 End with time to finish reading and then consider the landing. Keep the thought on screen, return to the meaningful anchor or use an intentional empty image. Fit the sound tail within the film. Do not terminate the export on the frame where the final question first becomes legible.
 
 For reduced motion, use cuts or opacity-only changes, a stable anchor and the same reading and thinking time.
+
+## Activate phrases without moving the reading path
+
+Use selective activation when a phrase needs emphasis while its sentence or illustrated context remains stable. Shape the complete wording first, including language-aware grouping, line breaks, punctuation and final bounds. Reveal or recolor those shaped groups without recomputing their positions after every word. Treat compact Chinese phrases and other language-specific units semantically; a space split or fixed character count does not supply suitable groups.
+
+Keep these optional display states distinct:
+
+| State | Reading responsibility |
+| --- | --- |
+| Hidden | Withhold content that must not yet be available. |
+| Pending | Preview an upcoming group with reduced emphasis, if advance reading is acceptable. |
+| Current | Give the active semantic unit clear contrast and a stable location. |
+| Retained | Keep already-read context sufficiently legible whenever the thought still depends on it. |
+
+Pending words remain visible content. Hide them when early disclosure would reveal an answer or reversal. Keep a condition, negation, quantity or qualifying phrase with the claim it governs whenever partial emphasis could change its meaning. Reduced contrast is a hierarchy choice, not a reading hold; count essential information only when it is fully readable in the actual output.
+
+Define activation times for meaningful groups in the production project. Use measured phrase boundaries from a chosen speech take when applicable; use authored reading timing for silent text. Preserve the complete-message `readable_from`, `readable_until` and `min_hold` fields. The bundled word-stagger helper supplies a particular entrance effect, not aligned speech or general script shaping; author a project-specific mask or style change when this treatment needs one.
+
+For an illustrated passage, mark the face or other identity feature, working limb, decisive prop, action path and result region before placing words. Choose the text area from the remaining composition. Test clearance over the whole motion interval, not just the first frame. Reframe or simplify copy before shrinking it into an unreadable corner.
+
+Use line breaks, distance and alignment to show a useful semantic relationship. Keep the normal reading order clear. Choose stacked or vertical text only when the language and composition support it, and inspect punctuation and line order at delivery size. Large type, outlined type and edge placement are optional choices; a reference's cramped text is not a production target.
+
+Assign one attention owner during each interval. Let a critical action occur with stable or reduced text activity; let a necessary reading passage occur with a coherent, less demanding picture. Simultaneous changes are valid when their relationship is clear. Choose the foreground deliberately instead of adding continuous movement to every layer.
+
+Carry an unfinished thought across a cut when the next image develops it. Keep the semantic identity and already-read context without restarting the whole entrance. Maintain the text's position when useful; otherwise settle the new placement and allow reacquisition. A sentence boundary, shot boundary and musical phrase can fall at different times.
+
+For drawn-character staging, read [illustrated essays](../../elastic-character-performance/references/illustrated-essays.md). Review the selected words alone, the picture muted and their combined passage; identify what each channel contributes without requiring all channels to repeat the same information.
 
 ## Preserve quotations and paired languages
 

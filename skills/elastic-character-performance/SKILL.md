@@ -1,6 +1,6 @@
 ---
 name: elastic-character-performance
-description: Direct a consistent virtual character performing a new task in a new scene, or transfer an inspected performance to a different character. Use for character animation, voiced conversations, comic reactions, avatars, mascots, human or nonhuman actors, prop interaction and expressive elastic acting. Lock identity, solve reach and moving-support contacts, preserve object ownership, and review rendered motion. Design the cast, action and scene for the brief; elasticity is optional.
+description: Direct a consistent virtual character performing a new task in a new scene, or transfer an inspected performance to a different character. Use for character animation, voiced conversations, comic reactions, avatars, mascots, human or nonhuman actors, prop interaction, illustrated essays and expressive elastic acting. Lock identity, solve reach and moving-support contacts, preserve object ownership, and review rendered motion. Design the cast, action and scene for the brief; elasticity is optional.
 ---
 
 # Character Performance
@@ -12,6 +12,10 @@ Direct a recognizable actor through an observable action and changed world state
 Before choosing an implementation, identify the visible qualities required by the brief and inspected references: character design, spatial integration, material treatment, body performance and framing. Preserve that level of finish while inventing the content. A route is suitable only after its actual rendered images support those qualities; convenient drawing primitives or an available contact solver do not justify lowering the target.
 
 Render representative intention, difficult-contact and result poses with the intended character and environment, then a short passage of the hardest action. Review the whole image at delivery size before contact crops. Verify that the active renderer actually supports the lighting, material and camera effects being credited. Rework weak design, composition or acting before extending the film. These are internal production decisions, not an extra user-approval ceremony.
+
+## Direct an illustrated essay
+
+For 插画叙事、情绪短片 or a character sharing a reflective story with editorial text, read [illustrated essays](references/illustrated-essays.md). Compose with `soft-type-reveals` and requested sound methods. Ground the thought in an observable choice or changed object state, keep identity and visual treatment coherent, and assign text and action distinct work. Choose held illustration, selective animation or a fuller acting system from the brief; direct meaningful action where its result matters. Narrator voiceover alone does not require a speaking character.
 
 ## Direct a voiced exchange
 
