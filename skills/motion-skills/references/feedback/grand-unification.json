@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "grand-unification-2026-12-09",
+  "classification": "negative-example",
+  "status": "rejected",
+  "recommendation_eligible": false,
+  "feedback_date": "2026-12-09",
+  "owner_feedback": {
+    "quote": "反面教材，这个太垃了",
+    "scope": "The delivered 51.2-second film 大一统 / UNFINISHED UNITY as a complete work. Source archive and cover are associated artifacts, not independently rated.",
+    "numeric_rating": null,
+    "requested_action": "Record this film as a negative example.",
+    "source": "Owner reply in the delivery conversation, 2026-12-09 00:10 UTC."
+  },
+  "artifacts": [
+    {
+      "role": "rejected-film",
+      "name": "Grand_Unification.mp4",
+      "bytes": 23110799,
+      "sha256": "d60cdbd06edaf9b4cdc9e68a4e32ef399e450bf058d5b5e70dd0d7f3363fe9d9",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60,
+      "duration_seconds": 51.2,
+      "delivery": "conversation and private Library"
+    },
+    {
+      "role": "source-of-rejected-film",
+      "name": "Grand_Unification_Source.zip",
+      "bytes": 8071576,
+      "sha256": "dfa510a59cd48d1c56c916e5c9622ca35748f97f7eccfac406e3145026dc8585",
+      "delivery": "conversation and private Library"
+    },
+    {
+      "role": "cover-of-rejected-film",
+      "name": "Grand_Unification_cover.jpg",
+      "bytes": 51499,
+      "sha256": "fd31e75d65a36621fe4dc45d22de461a5c5453af0914bc1acd25b09c52a56fd3",
+      "delivery": "conversation and private Library"
+    }
+  ],
+  "analysis_attribution": "The specific visual diagnoses are assistant observations of the delivered encoded samples and source, not reasons individually supplied by the owner.",
+  "review_scope": {
+    "reviewer": "Assistant",
+    "completed": [
+      "SHA-256 and stream metadata verification of the exact delivered MP4",
+      "Contact sheet of the encoded MP4 sampled every two seconds at 360-pixel width",
+      "Inspection of the delivered source archive plan.json, README.md and review.json"
+    ],
+    "not_performed": [
+      "Complete normal-speed playback",
+      "Complete listening review"
+    ]
+  },
+  "findings": [
+    {
+      "id": "generic-primitive-material",
+      "evidence": "At 2.4–5.6 s the blue background carries glossy green/gray tubes; at 8.8–12 s a small radial motif resembles a decorative pinwheel; at 12–19.2 s the olive/blue bowl reads as a basic rendered surface. At phone scale these look like unrelated geometry demonstrations rather than one authored cinematic world.",
+      "correction": "Develop a subject-specific material, coherent lighting, deliberate depth and focal framing. Compare alternatives as actual encoded passages before producing the full film. Do not mistake a reflective shader or a mesh for authored art direction."
+    },
+    {
+      "id": "semantic-substitution",
+      "evidence": "At 19.2–23.2 s the Standard Model gauge group is printed over three rings; at 23.2–29.6 s the rings become glossy strands and a braided loop. The visible braid alone could also illustrate a cable or DNA. The source explicitly calls the braid an artistic conjecture, not a numerical unification trajectory.",
+      "correction": "Make the observable relation specific to the concept: demonstrate a shared transformation, a distinguishable symmetry or a meaningful limit using a defensible visual mapping. Preserve the separation between established electroweak unification, speculative grand unification and the separate problem of gravity. Abstract metaphor is welcome but must do more than substitute labels."
+    },
+    {
+      "id": "repetition-disguised-as-variety",
+      "evidence": "The 29.6–38.4 s reprise reuses the blue wave tubes, dark diagonal braid and blue loop already introduced. The sampled images show repeated centered or diagonal arrangements and flat background changes, with little new visual information.",
+      "correction": "Before expanding, compare two genuinely different concepts as short consecutive passages; test what changes in material, scale, spatial construction and meaning, rather than counting cuts. Cut repeated effects that do not advance the composition."
+    },
+    {
+      "id": "generic-finale",
+      "evidence": "At 38.4–51.2 s a wire grid carries a ring, then the ring becomes an open C-shaped outline and the title sits beside it on an off-white background. The opening is a readable metaphor but the last image is a static-looking title-and-icon lockup, without a distinctive synthesis of earlier structures.",
+      "correction": "Design the final image as the culmination of prior visual actions, with an intentional relationship between the unresolved structure and the typography. Inspect it at phone size and in context, not only as an isolated cover."
+    },
+    {
+      "id": "review-boundary",
+      "evidence": "The delivered review.json reports technical delivery passed and a limited independent visual keep decision; it explicitly reports normal-speed playback and heard audio not performed. The owner subsequently rejected the complete film.",
+      "correction": "Keep the technical checks and earlier review as historical evidence only. Do not present them as taste acceptance or pretend to have heard the soundtrack. Rework the direction before extending similar work."
+    }
+  ],
+  "disposition": [
+    "Do not recommend, showcase, or reuse the unchanged film or derivative imagery as a positive example.",
+    "Retain the privately delivered artifacts as rejected references; do not publish their media or add binaries to Git.",
+    "No claim of owner approval for any individual technique, no numerical rating, and no inferred audio verdict.",
+    "A replacement requires a new visual concept and new rendered evidence; no replacement commissioned in this feedback."
+  ]
+}
