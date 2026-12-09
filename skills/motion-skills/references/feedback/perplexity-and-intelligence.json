@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "perplexity-and-intelligence-2026-12-09",
+  "classification": "negative-example",
+  "status": "rejected",
+  "recommendation_eligible": false,
+  "feedback_date": "2026-12-09",
+  "timezone": "Asia/Taipei",
+  "owner_feedback": {
+    "quote": "反面教材!原因：有固定位置的文案，左上角，左下角。配音机械，不生动，不活泼，视频看着像PPT。",
+    "scope": "The complete 116.633-second Mandarin Perplexity and Intelligence film delivered in this conversation, including its picture layout and narrated performance.",
+    "numeric_rating": null,
+    "requested_action": "Classify this version as a negative example and retain the stated reasons."
+  },
+  "artifacts": [
+    {
+      "name": "perplexity-and-intelligence-zh.mp4",
+      "current_label": "反面教材-perplexity-and-intelligence-zh.mp4",
+      "bytes": 4436435,
+      "role": "rejected-film",
+      "duration_seconds": 116.63333333333334,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "delivery": "Existing private deliverable relabeled as a negative example; no public media publication."
+    },
+    {
+      "name": "perplexity-and-intelligence-zh.srt",
+      "current_label": "反面教材-perplexity-and-intelligence-zh.srt",
+      "bytes": 2743,
+      "role": "associated-caption-track",
+      "delivery": "Bound to the rejected version; the owner did not separately reject accessible captions."
+    },
+    {
+      "name": "perplexity-and-intelligence-source.zip",
+      "current_label": "反面教材-perplexity-and-intelligence-source.zip",
+      "bytes": 595282,
+      "role": "associated-source",
+      "delivery": "Existing private editable source relabeled as a negative example."
+    }
+  ],
+  "source": {
+    "article": "https://openai.com/index/perplexity-and-intelligence/",
+    "production": "Original chat deliverable; not a repository gallery film.",
+    "public_placement": "No matching positive placement found in the inspected repository READMEs, docs or studio."
+  },
+  "analysis_attribution": "The owner quotation is the creative judgment. The following analysis uses the scene source and production record from the conversation; it is not an additional owner quotation or an assistant audition.",
+  "review_scope": {
+    "completed": [
+      "Prior source and numerical inspection",
+      "Prior sampled encoded frames and local temporal sequence review",
+      "Owner feedback on this delivered film"
+    ],
+    "not_performed": [
+      "Assistant complete normal-speed viewing",
+      "Assistant audition of the narration and final mix"
+    ]
+  },
+  "findings": [
+    {
+      "id": "recurring-corner-copy",
+      "evidence": "The owner identifies fixed upper-left and lower-left copy. The scene repeatedly calls upper-left eyebrow/headline and lower-left sourceLine functions, preserving the same editorial frame across otherwise different explanations.",
+      "correction": "Remove recurring corner explanation slots and recompose the subject across the available frame. Give text a purpose, referent and finite display interval; relocating the same framework is not a repair. Keep accessible captions and essential units or evidence qualifiers distinct."
+    },
+    {
+      "id": "mechanical-performance",
+      "evidence": "The owner describes the voice as mechanical, not vivid and not lively. The production used zh-CN-XiaoxiaoNeural at its default rate and provider word boundaries; actual listening was not performed by the assistant.",
+      "correction": "Direct and audition a connected short passage for conversational wording, meaningful stress, varied pauses, sentence endings and topic-appropriate emotional change. Replacing the voice preset, increasing speed or adding music does not by itself establish a lively performance."
+    },
+    {
+      "id": "slide-led-progression",
+      "evidence": "The owner says the video looks like PPT. Ten separately timed explanation sections use repeated title, diagram and annotation regions; correct local number changes did not make the overall construction compelling to the owner.",
+      "correction": "Rebuild passage continuity around visible actions, consequences and changes in viewpoint. Compare adjacent passages muted and under the static-slide substitution diagnostic. Keep purposeful reading holds; avoid decorative drift, arbitrary cuts or extra effects as a substitute for expressive progression."
+    },
+    {
+      "id": "technical-review-scope",
+      "evidence": "The prior checks established arithmetic, subtitle text, selected frame layout and encoding while leaving complete viewing and listening pending. The owner rejects the creative result despite those limited checks.",
+      "correction": "Retain narrow technical findings with their scope, but set the creative decision to rejected. A replacement needs new visual and spoken-performance evidence before recommendation."
+    }
+  ],
+  "disposition": [
+    "Exclude this version from positive examples and recommendations.",
+    "Keep the existing private media as clearly marked rejected reference; do not republish it as a promotional or public negative-example film.",
+    "The feedback applies to this construction and performance. It does not ban all explanatory films, diagrams, static reading holds, synthesized voices or accessible captions.",
+    "A future replacement must address composition, passage movement and voice performance together; this feedback does not itself request another full render in this turn."
+  ]
+}

@@ -14,6 +14,12 @@ Select a direction for its explanatory purpose, then adjust it to the subject, l
 
 Write one short direction per passage, such as “name the two cases evenly; reserve emphasis for the changed variable.” Keep performance notes outside spoken text unless the chosen engine explicitly supports them.
 
+## Direct expressive progression
+
+Treat liveliness as a heard performance requirement when the brief or feedback asks for it. Write conversational thoughts and give a connected passage changes in curiosity, emphasis, pause and resolution appropriate to the topic. Audition the actual terminology together with the sentence that changes the viewer's understanding; judge varied stress and sentence endings as well as intelligibility. Preserve scientific qualifiers and avoid theatrical certainty unsupported by the evidence.
+
+The Perplexity film feedback in the director's `references/feedback/perplexity-and-intelligence.json` rejects a mechanical, unexpressive delivery. A different preset, faster rate or music bed is not evidence that this has been repaired. Compare actual connected takes and retain a performance decision separately from timing and loudness. Leave that decision pending if listening is unavailable; do not describe an unreviewed take as vivid or lively.
+
 ## Follow this production order
 
 1. **Audition the difficult sentence.** Include the hardest number and unit, a meaningful negation, and the unfamiliar term. Check the number's intended spoken form, whether the unit belongs to the quantity, and whether the negation changes the claim as intended. Resolve pronunciation before producing the full script.

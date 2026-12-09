@@ -1849,9 +1849,9 @@
         },
         {
           "path": "references/explainer-voice.md",
-          "sha256": "d92002e4036bffb12e8a0a9b2089feb8d458409e9e3468edaab5efba844fe3d0",
+          "sha256": "07eb3deb588f4c293dba42cc29ced56a89c419d16fa4fef841e801a2c7c9cfcd",
           "source": "references/explainer-voice.md",
-          "sourceSha256": "d92002e4036bffb12e8a0a9b2089feb8d458409e9e3468edaab5efba844fe3d0"
+          "sourceSha256": "07eb3deb588f4c293dba42cc29ced56a89c419d16fa4fef841e801a2c7c9cfcd"
         },
         {
           "path": "references/listening-review.md",

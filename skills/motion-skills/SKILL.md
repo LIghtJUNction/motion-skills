@@ -196,6 +196,8 @@ Use one primary technique per shot and only necessary supports. The film may hav
 
 ## Make a narrated explanation
 
+Apply the [Perplexity explainer rejection](references/feedback/perplexity-and-intelligence.json) to this owner's work: recurring corner commentary, mechanical narration and slide-led scene progression failed together. Recompose the picture, direct an expressive spoken passage and inspect their continuity; changing a voice preset or moving the same labels is insufficient. Preserve necessary captions, units and evidence qualifications.
+
 Use [references/explainer-production.md](references/explainer-production.md) for the argument, claim-to-picture table and review. Choose the explanation first: a causal model, controlled comparison, annotated drawing or meaningful map. Use `archival-schematic` for editorial paper layers only when appropriate, and `semantic-atlas-camera` for a persistent relationship space. Their editorial-explanation and narrated-navigation references define text and camera ownership.
 
 Load `motion-sound-design` for spoken delivery and complete captions. Follow its explainer-voice reference and compile already-aligned narration through its narration-captions helper. Keep artistic statement cards, object labels and the complete spoken caption track separate. Time important visual changes from the chosen take, then count reading holds after the complete text is readable. The same method supports a clean scientific diagram without a paper or map treatment.
