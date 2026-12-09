@@ -87,20 +87,92 @@
       "evidence": "The earlier review cited successful UI checks, encoding and playback as part of a positive delivery, without a separate evaluation of discoverability, task burden and practical multitasking.",
       "consequence": "A scripted demonstration running correctly was treated as evidence of practical design quality.",
       "correction": "Record implementation correctness, visual review, usability observations and owner acceptance as separate findings. Withdraw positive creative claims for this version."
+    },
+    {
+      "id": "instruction-only-correction",
+      "evidence": "The first response added a feedback record and renamed the three retained files, but their content remained at the original version. The standalone HTML and source still contained the rejected home title, note title, command description and demonstration input.",
+      "consequence": "The assistant reported a rule without completing the requested correction in the delivered content.",
+      "correction": "Edit the actual sources and generated outputs, audit persisted default data, re-record affected video and keep the original creative judgment rejected."
+    },
+    {
+      "id": "narrow-pattern-and-ordinary-concept",
+      "evidence": "The first rule emphasized a comma-shaped example, while the follow-up explicitly rejects the broader construction and calls the result ordinary.",
+      "consequence": "Punctuation-specific filtering and copy deletion cannot address the empty expression or the routine concept.",
+      "correction": "Audit the complete sentence family across every generated text surface and reject a concept before expansion when its distinctiveness depends on a name, slogan, palette or decorative material."
     }
   ],
   "reusable_constraints": [
-    "For this owner's copy, strictly prohibit empty 让xxx，yyy-style slogans, including 让想法舒展 and 让工作自然展开. Use concrete objects, actions, states or results; remove text with no operational or factual purpose.",
+    "For this owner's copy, prohibit the complete Chinese promotional causative sentence family identified in the exact feedback excerpts, independent of punctuation, line breaks and synonymous rewrites. Keep exact rejected wording out of active templates, defaults and generated media.",
     "Do not turn the removal of a taskbar or Dock into hidden essential operations or an arbitrary cap on active work.",
     "Before praising a desktop interaction concept, observe ordinary tasks: find and open a file, manage several active items, compare content, organise files, recover an interrupted task and use system controls.",
     "Judge motion by whether it explains a state change, preserves orientation or provides useful feedback. More animation cannot close a missing interaction.",
-    "Preserve restrained styling and whitespace when they support work; this rejection does not ban minimalism, folds, command search or unconventional desktop layouts in general."
+    "Preserve restrained styling and whitespace when they support work; this rejection does not ban minimalism, folds, command search or unconventional desktop layouts in general.",
+    "Require an observed subject-specific creative departure before expanding production. Keep expression, usefulness, technical behavior and owner acceptance separate; no script may declare an ordinary concept original."
   ],
   "disposition": [
     "Withdraw the previous positive creative and practicality recommendation for this exact FOLD version.",
     "Classify the video, HTML and source bundle as rejected negative examples; retain them only with an explicit rejected label.",
     "Earlier technical and playback findings remain historical records of their stated scopes, not evidence of usability or owner approval.",
     "Do not promote or publicly upload the rejected media. This feedback record contains text observations only.",
-    "This record does not authorize a replacement design. Any later requested replacement needs changed interaction evidence and a fresh assessment."
-  ]
+    "The follow-up does not approve a replacement. Continue work already authorized by the user's active brief; do not invent a new confirmation requirement from this record."
+  ],
+  "followup_feedback": {
+    "date": "2026-12-09",
+    "timezone": "Asia/Taipei",
+    "quotes": [
+      "依旧不合格",
+      "里面还是有，让xxx怎么样的文案",
+      "太平庸了",
+      "我的motion skills是反平庸的"
+    ],
+    "quote_scope": "Selected exact excerpts from the owner's follow-up rejection.",
+    "scope": "The unchanged content remaining inside the previously renamed FOLD deliverables, and the collection's creative standard.",
+    "requested_action": "Enforce the broader sentence-family prohibition in actual outputs and reject ordinary creative directions."
+  },
+  "copy_correction_revision": {
+    "revision": "copy-correction-1",
+    "private_versions": 1,
+    "classification": "negative-example",
+    "status": "rejected",
+    "recommendation_eligible": false,
+    "scope": "Correct the rejected wording in active content and rebuild the retained derivatives. This is not a new accepted design.",
+    "artifacts": [
+      {
+        "name": "rejected-fold-desktop.html",
+        "bytes": 87271,
+        "sha256": "6c29fbe8233500502c02379eda94b73e8065ac44776b71a351772704ccbfb8d5"
+      },
+      {
+        "name": "rejected-fold-desktop-demo.mp4",
+        "bytes": 6221721,
+        "sha256": "d55339091f80220c6bfbda1012d935a692218ce2c5bdca95b13eec056617ec05",
+        "duration_seconds": 96,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "name": "rejected-fold-desktop-source.zip",
+        "bytes": 187587,
+        "sha256": "8cc952d238c21aaa6d656946dfda0aa4825ae441b88c50e60fc81b9ea5f3a55c"
+      }
+    ],
+    "evidence": {
+      "runtime_text_inventory_entries": 967,
+      "timeline_states": 33,
+      "additional_application_states": 6,
+      "prohibited_copy_candidates": 0,
+      "browser_errors": 0,
+      "copy_checker_regression_tests": 9,
+      "encoded_text_review": "Selected encoded frames inspected at four-second intervals",
+      "complete_visual_playback": "not-performed-on-current-encoding",
+      "source_and_video_sha256": "verified"
+    },
+    "remaining_failures": [
+      "Originality",
+      "Discoverability of common operations",
+      "Arbitrary multitasking limits",
+      "Practical file organisation"
+    ],
+    "acceptance": "The owner has not accepted this correction as a new design. The original and corrected FOLD remain rejected."
+  }
 }

@@ -10,6 +10,8 @@ For a style-extraction request, describe transferable motion and composition pri
 
 Compare distinct ways to explain this product before selecting skills. Write a short direction note for each candidate: its narrative entry, main subject or action, scene organization, and product reason. Recoloring or relabeling the same sequence fails this comparison. Do not turn the comparison into a fixed menu, fixed number of shots, or an obligatory sequence of effects.
 
+Apply the [early originality checks](originality.md#reject-an-ordinary-concept-before-expansion) to the candidate and its hardest rendered passage. Record the actual departure from a routine treatment and rebuild a failed concept before expanding the timeline. A sparse layout or the absence of forbidden words does not establish expressive quality.
+
 Select the clearest direction and make routine choices autonomously. Use catalog entries only to find mechanisms needed by that design. Choose custom product footage, interface behavior, diagrams, typography, or other suitable scenes when the catalog effects add no explanatory value. Using no visual child is valid.
 
 Keep brief and direction notes with the project's editable source. A short note is sufficient; this process requires no new framework or approval ceremony.
@@ -21,6 +23,8 @@ For a visually driven showreel, apply [spectacle promo standards](spectacle-prom
 ## Meaning, picture and type
 
 Read [expression-review.md](expression-review.md) before the storyboard. Write each shot's visible change in its existing purpose notes, then decide what copy is necessary and how the composition makes that change readable. Keep technique coverage and direction notes off screen. At rough-cut review, record separate observations for meaning/copy, picture and type in the existing curation evidence; recompose after removing redundant wording. Apply the ten failure comparisons without imposing one palette, subject, shot count or compulsory subtitle layer.
+
+Audit the current runtime, generated standalone output, persisted generated defaults and recorded timeline with the [delivered-copy procedure](expression-review.md#inspect-the-actual-delivered-copy). Collect the visible and spoken inventory, run `node scripts/check-copy.mjs /absolute/copy-inventory.json`, and inspect the final encoded text. Keep the literal scan and semantic judgment separate. Refresh every affected derivative before reporting a wording correction.
 
 ## Shared timeline
 

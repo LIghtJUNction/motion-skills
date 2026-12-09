@@ -25,6 +25,27 @@ Vary the decisions that carry meaning:
 
 Do not mechanically cycle through these choices or randomize them for variety. Justify the choices through the product. Respect a user's explicit style or series identity, including its requested cadence and transition grammar, while inventing the argument, visual subjects, scene organization, copy and sound for this product. A style invocation such as `fable-promo` authorizes those structural similarities; it does not authorize filling the reference's content slots.
 
+## Reject an ordinary concept before expansion
+
+Apply the owner's anti-mediocrity requirement to the idea itself. Compare a candidate with the nearest routine treatment before spending time on a full film. Identify the actual difference in subject, interaction, composition or temporal development. Adjectives about quality, a new name and more animation supply no such evidence.
+
+Use the relevant rejection conditions:
+
+| Candidate failure | Evidence required to continue |
+| --- | --- |
+| A generic cover, centered object or card sequence could serve an unrelated subject | A visible relationship or action that depends on this subject's real content |
+| Removing the headline removes the entire idea | A clear image, event or interaction that survives without promotional wording |
+| Recoloring, renaming, changing material or adding effects accounts for the claimed originality | A different operation, narrative relation, spatial organization or expressive development |
+| An unfamiliar interface hides frequent actions or arbitrarily limits active work | An ordinary task completed with discoverable controls, preserved state and an explained benefit |
+| Deleting slogans produces a quieter version of the same rejected structure | New structural evidence when a replacement design is requested; copy cleanup alone leaves the creative rejection in place |
+| Smooth playback or successful scripted clicks supplies the main positive judgment | Separate observations of expressive quality, interaction usefulness where applicable, and technical behavior |
+
+Render the passage most likely to expose a weak idea using real content. Compare it without its name, explanatory copy or implementation description. Give an independent reviewer the brief and rendered passage before the author's preferred conclusion or technical results. Keep the observed reason for continuing or rebuilding in the existing production notes. An internal review must not be recorded as owner acceptance.
+
+For desktop concepts, test a task outside the rehearsed demonstration: locate two reports, compare them, add a figure to a note, handle an interruption, return to the previous content and recover an accidentally closed item. Observe discovery, repeated attempts, lost state and recovery. Use the user's familiar method as a practical comparison when available. Preserve useful restraint and whitespace; an empty promotional home and a hidden launcher do not establish a better desktop.
+
+For abstract or sensory films, judge the specific perceptual event, performance or development. A sales claim or utility metric is unnecessary. Inventing complexity or unfamiliar geometry solely to avoid convention also fails. Continue already authorized production autonomously; this review adds no new permission gate.
+
 ## Reference abstraction
 
 Observe the complete reference timeline, then inspect consecutive frames around relevant events. Separate visible facts from inferred implementation. Record timing estimates as estimates. A waveform or transient detector can locate sound energy; it cannot identify instruments or musical intent without listening.

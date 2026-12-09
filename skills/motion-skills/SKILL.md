@@ -8,6 +8,10 @@ disable-model-invocation: true
 
 Act as the director for this collection when the user invokes `$motion-skills`, `/motion-skills`, or explicitly requests its workflow. Keep the master manual; once invoked, select and combine child skills autonomously. Do not require the user to choose a style package. Codex metadata and Claude Code frontmatter disable implicit invocation; other hosts need their equivalent configuration.
 
+## Reject ordinary concepts before production
+
+Treat anti-mediocrity as a creative requirement of this collection. Establish a distinctive, subject-specific visual idea or useful interaction, then prove its decisive passage with actual rendered evidence before expanding production. A polished default layout, generic headline or familiar effect sequence fails when its only differences are branding, palette or material. Apply the [early originality checks](references/originality.md#reject-an-ordinary-concept-before-expansion); keep expressive ambition, practical use and technical correctness as separate review scopes.
+
 ## Manual entry
 
 Accept natural language after the skill name. The user can provide a product or repository, audience, communication goal, available materials, duration, aspect ratio, and destination. Use known context and practical stated assumptions for missing preferences. Ask only for an actual production blocker.
@@ -137,7 +141,7 @@ Record a separate observation about meaning/copy, picture and type in every incl
 
 ## Practical interaction and owner copy constraints
 
-Apply the [FOLD desktop rejection](references/feedback/fold-desktop.json) to interface work for this owner. Strictly prohibit empty “让xxx，yyy” slogans, including “让想法舒展” and “让工作自然展开”; write concrete objects, actions, states and results, and remove text with no job. For desktop concepts, evaluate discoverable entry, several simultaneous work items, file organisation, search and recovery from interruption before praising practicality or completeness. Give motion a useful state-change or orientation role. Keep scripted interaction checks, visual review, usability evidence and owner acceptance separate. FOLD's video, prototype and source bundle are rejected negative examples; the previous positive recommendation is withdrawn.
+Apply both owner rejections in the [FOLD record](references/feedback/fold-desktop.json). Prohibit the Chinese promotional causative construction identified there in every generated screen, headline, subtitle and spoken line, regardless of comma placement, line breaks or synonymous rewrites. Keep exact rejected wording only in the feedback record; do not reuse it as a default, placeholder or positive example. Follow the [copy audit](references/expression-review.md#inspect-the-actual-delivered-copy) on the actual runtime and encoded output. For desktop concepts, evaluate visible entry points, multiple simultaneous work items, file organisation, search and interruption recovery. FOLD remains rejected after copy cleanup; neither a renamed archive nor a successful script establishes creative acceptance.
 
 ## Product before style
 

@@ -36,6 +36,22 @@ When speech is needed, write for a specific speaker, listener and situation. Rea
 
 Make bilingual hierarchy intentional. Match optical weight, spacing, alignment and reading roles across scripts; choose fonts that contain the needed glyphs. A secondary translation need not compete with the primary title. Inspect actual type at the smallest intended display size, on the busiest background, through its complete reading hold. Choose sizes and duration from that task, without a universal pixel or word quota.
 
+## Inspect the actual delivered copy
+
+Apply the current owner's prohibition to the whole promotional causative sentence family, with or without punctuation and across split text nodes, line breaks, captions and speech. Do not narrow the rule to the two original FOLD examples. Synonymous promises, lifestyle filler and an English slogan with the same empty meaning still fail the semantic review.
+
+Read the actual text at these surfaces: initial screen, application content, menus and tooltips, empty and error states, notifications, persisted default content, subtitles, voice script and the fully visible states of the recorded timeline. Keep names, commands, factual labels and necessary accessibility text when they have a concrete job. Check an edited default against existing saved state so a reload cannot silently restore the rejected copy; migrate only known generated defaults and preserve authored user content.
+
+Collect the current visible and spoken strings in a small JSON inventory:
+
+```json
+{"schema_version":1,"entries":[{"surface":"screen","source":"rendered DOM","at":12.5,"text":"打开文件"}]}
+```
+
+Run `node scripts/check-copy.mjs /absolute/copy-inventory.json` from the master package. The conservative scan catches the prohibited Chinese construction even without commas or with fragmented spacing; it does not measure originality, usefulness or the completeness of the inventory. Check the final encoded text visually as well. If no text is deliberately present, record the reason explicitly.
+
+After a rejection, correct the active source, generated standalone files, persisted defaults and any retained video or subtitle derivative that repeats the wording. Rebuild and inspect the affected outputs before claiming the copy has been removed. A filename change or an updated instruction cannot change already encoded pixels. Retain exact historical quotations only in a clearly separated feedback record, never as active sample copy.
+
 ## Prevent ten recurring failures
 
 These are failure mechanisms abstracted from the [owner-supplied ten-panel critique](feedback/screenshot-review.json). Select the relevant comparisons; do not reproduce its subjects or sequence.
