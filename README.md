@@ -5,6 +5,10 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
+<a href="studio/print-metamorph/README.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/print-metamorph-2026-12-09/print-metamorph-preview.gif" alt="PRINT / metamorph — print across programming languages, assembly, WAT and mathematical forms. A 7.2-second silent preview links to the complete 36-second film with original sound. 点击观看完整有声影片。" width="100%" />
+</a>
+
 <a href="docs/finite.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/finite-2026-12-09/finite-preview.gif" alt="FINITE / 有限之形 — a perforated plate becomes a triangular mesh, displacement and computed stress fields, then a cantilever and a typographic mark. Silent 9.58-second time-compressed preview of the complete 30-second film with original sound." width="100%" />
 </a>

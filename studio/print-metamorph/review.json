@@ -1,7 +1,7 @@
 {
   "review_date": "2026-12-09",
   "timezone": "Asia/Taipei",
-  "status": "private-review-delivery",
+  "status": "public-exhibition",
   "owner_acceptance": "not_claimed",
   "artifact": {
     "artifact": "print-metamorph.mp4",
@@ -73,8 +73,9 @@
     "catalog_unchanged_from": "../print-bloom/catalog.json"
   },
   "publication": {
-    "public_media_release": false,
-    "repository": "Text source and exact SVG paths only."
+    "public_media_release": true,
+    "repository": "Text source and exact SVG paths only.",
+    "release": "print-metamorph-2026-12-09"
   },
   "prior_rejection": "../../skills/motion-skills/references/feedback/print-bloom.json",
   "independent_sampled_review": {

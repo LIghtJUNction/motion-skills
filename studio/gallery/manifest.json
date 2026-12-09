@@ -116,6 +116,12 @@
   },
   "featured": [
     {
+      "release": "print-metamorph-2026-12-09",
+      "asset": "print-metamorph-preview.gif",
+      "href": "studio/print-metamorph/README.md",
+      "alt": "PRINT / metamorph — print across programming languages, assembly, WAT and mathematical forms. A 7.2-second silent preview links to the complete 36-second film with original sound. 点击观看完整有声影片。"
+    },
+    {
       "release": "material-playground-2026-12-09",
       "asset": "material-playground-preview.gif",
       "href": "docs/material-playground.md",

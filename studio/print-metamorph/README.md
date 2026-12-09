@@ -2,6 +2,8 @@
 
 A 36-second syntax film centred on `print`, with 28 high-level forms, six assembly environments, WAT and mathematical constructions. The source alternates paper, chrome, lime and coral printed fields, a circle, orange lacquer, a folded sheet, raster, a Bézier path and memory cells. `scene.mjs` owns the actual shot boundaries; `brief.json` records them for review and does not drive rendering.
 
+[Watch the complete film (MP4, 36 seconds)](https://github.com/LIghtJUNction/motion-skills/releases/download/print-metamorph-2026-12-09/print-metamorph.mp4) · [Release and checksums](https://github.com/LIghtJUNction/motion-skills/releases/tag/print-metamorph-2026-12-09)
+
 ## Revision basis
 
 The owner rejected the preceding `print-bloom` film:
