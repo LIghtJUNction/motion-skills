@@ -63,6 +63,10 @@ A positive intentional offset places the audible anchor after the event. The anc
 
 Plan the preparation, main action and release independently. A sound may lead the picture to create expectation, meet an action exactly, or continue after a cut. State that intention so an intentional lead is distinguishable from an alignment mistake. Use frame-level targets for crisp contacts when appropriate; do not quantize natural speech or every musical event to video frames.
 
+## Sound an interface performance
+
+For a character operating a sequencer or another interface that becomes a physical stage, read [performable interfaces](../spatial-interface-motion/references/performable-interface.md). Consume the same contact and state-change events as picture. Distinguish note placement from scheduled playback, align audible onsets with intended contacts, and preserve musical continuity through the spatial reveal. Declare whether a pause stops transport or only quiets the arrangement; derive timer, playhead, resumed notes and sound tails from that choice. Keep a purposeful reaction gap audible instead of filling it automatically.
+
 ## Produce the layers
 
 1. For narration, write a spoken script and pronunciation notes, record or generate complete phrases, select a natural performance, and align the picture to its actual timing. Use the available recording or speech engine; keep its exact voice choice and supported controls explicit.

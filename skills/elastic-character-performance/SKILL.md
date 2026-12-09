@@ -38,6 +38,10 @@ Use [the contact helper](references/contact-api.md) for rigid coordinate transfo
 
 Return the identity specification, scene map, timed action/contact score, editable implementation, rendered artifact and review findings. Recommend a film or claim successful visual delivery only after its visual target, body performance, focal interactions and complete encoded playback have passed, with no open rework items; review requested sound separately. Pending playback blocks that claim. Obtain an independent creative review when a reviewer is available, supplying the brief and images before implementation details or test counts. Keep an explicitly requested unfinished preview labeled as such; changing a failed film's label to “study” does not make it an accepted result. State which scenario was actually executed. Omit character performance when it obscures factual evidence or when the task only requires typography, an interface capture or publication of existing media.
 
+## Perform on interface objects
+
+When controls or data cells become the actor's stage, read [performable interfaces](../spatial-interface-motion/references/performable-interface.md). Attach a grounded contact to the current control surface, release it deliberately for a jump, and derive compression, UI feedback and sound from the same decisive event. Preserve actor and control identities through a camera tilt or depth change. Give a musical pause a readable reaction, and keep its transport behavior consistent with the scene.
+
 ## Define the performance
 
 1. Inspect the product, audience and behavior to communicate. Name the actual state change or decision the character will express. Choose a direct demonstration or diagram when personification would obscure it.

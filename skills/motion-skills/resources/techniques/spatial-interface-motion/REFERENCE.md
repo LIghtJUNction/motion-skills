@@ -56,6 +56,10 @@ For assembly, animate the separation toward its final value while maintaining la
 
 Read [screen content in a spatial setting](references/scene-surfaces.md) when a display's placement or scale matters. Keep the media clock, display mapping, reflected content and environment response coherent, and identify rendered or composited mockups explicitly.
 
+## Interfaces performed by a character
+
+For a character pressing controls, playing note cells or following an interface into a dimensional stage, read [performable interfaces](references/performable-interface.md). Compose character performance and sound design around one event clock. Preserve control identity and data through the flat-to-depth change, derive support from the current surface, and keep the playhead coherent during pauses. Use necessary interface labels and a visible product result; design the cast, sound and sequence for the new brief.
+
 ## Editable materials and light
 
 For 可编辑材质, 材质联动, 自适应光影, 曲面贴字 or editable material scenes, read [editable-material-scenes.md](references/editable-material-scenes.md). Use the `material-editing` goal with an inspected `editable-scene`: geometry or a declared mapping, source artwork, materials, lights, receivers and a camera. A supplied video can guide that construction; inspect or author the scene data before marking it available.

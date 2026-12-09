@@ -227,6 +227,12 @@
           "sourceSha256": "cef0a5332abb957c48ab88ec4325a51c7fc4b728b7a7ac481a9fcaaa60b3a3e0"
         },
         {
+          "path": "references/performable-interface.md",
+          "sha256": "aea6a0c3ef59cfaee712212ae62eb000ebdb9384c91cfe3c11986d1c31cfd9cf",
+          "source": "references/performable-interface.md",
+          "sourceSha256": "0b09a47669657a260f751c6d484c9b165d39227d79bb9fb88c77b3a3c5021b7a"
+        },
+        {
           "path": "references/scene-surfaces.md",
           "sha256": "33e3226ca7486a79d3df515be132d076780cc63cd8c514a2b72857162ca42f82",
           "source": "references/scene-surfaces.md",
@@ -252,9 +258,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "54037bc5ba3537a96bbb70eed8a408e54833070973ecb6506c8e714311958838",
+          "sha256": "eaefb75ba8b24eeb8eae5bfa3909fa5577aee74280f498a6b30c443ed9ed5344",
           "source": "SKILL.md",
-          "sourceSha256": "bf216e471aa9ee225374532c1645b8330f1bc8689126a4c5a119908bd3e7799b"
+          "sourceSha256": "e3b1602cdb6f668cb6fb7ff963e07de6202eb235af43b1125a36cfe97aeb9f6b"
         }
       ]
     },
@@ -1215,9 +1221,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "1b0467f6945f5ecf0825d13d4248a69c4f0b1a828407213a911e01f27a3b9ac3",
+          "sha256": "73b319d42d35d6e5a88a7fd41f3124a75cfebf9d742221c2e7176e9d314236aa",
           "source": "SKILL.md",
-          "sourceSha256": "f06dfaba321e532733b9fbe7d24593aaf25a94441ca9443fc967bbfc02eb1aff"
+          "sourceSha256": "11260a9b9470fce533548831314c42463b2ee3f76db05dcf67fbf7eacf069f11"
         }
       ]
     },
@@ -1945,9 +1951,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "72499842e4c0c9df9d0ef1e5e6fe5aaa1b2efe053ba5c28d4707e5755ba584f3",
+          "sha256": "301f8b9a2990323f281a17491db6394a7720c6bc659dd84e82c4b5e3c6cd2772",
           "source": "SKILL.md",
-          "sourceSha256": "7796c75c4f789f15c1213171610aa3ba63f0393dc4637d64276d9a2260614ae6"
+          "sourceSha256": "63b5fdf34712067503b59cb940956c1780175517a4f4ec038d1f96292ca66255"
         }
       ]
     },
