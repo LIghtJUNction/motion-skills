@@ -1,6 +1,6 @@
 ---
 name: elastic-character-performance
-description: Direct a consistent virtual character performing a new task in a new scene, or transfer an inspected performance to a different character. Use for character animation, voiced conversations, comic reactions, avatars, mascots, human or nonhuman actors, prop interaction, illustrated essays and expressive elastic acting. Lock identity, solve reach and moving-support contacts, preserve object ownership, and review rendered motion. Design the cast, action and scene for the brief; elasticity is optional.
+description: Direct a consistent virtual character performing a new task in a new scene, or transfer an inspected performance to a different character. Use for character animation, voiced conversations, cute anime or cartoon dance, successive ensemble entrances, comic reactions, avatars, mascots, human or nonhuman actors, prop interaction, illustrated essays and expressive elastic acting. Lock identity, solve reach and moving-support contacts, preserve object ownership, and review rendered motion. Design the cast, action and scene for the brief; elasticity is optional.
 ---
 
 # Character Performance
@@ -12,6 +12,16 @@ Direct a recognizable actor through an observable action and changed world state
 Before choosing an implementation, identify the visible qualities required by the brief and inspected references: character design, spatial integration, material treatment, body performance and framing. Preserve that level of finish while inventing the content. A route is suitable only after its actual rendered images support those qualities; convenient drawing primitives or an available contact solver do not justify lowering the target.
 
 Render representative intention, difficult-contact and result poses with the intended character and environment, then a short passage of the hardest action. Review the whole image at delivery size before contact crops. Verify that the active renderer actually supports the lighting, material and camera effects being credited. Rework weak design, composition or acting before extending the film. These are internal production decisions, not an extra user-approval ceremony.
+
+## Direct cute anime and cartoon ensembles
+
+For 可爱动漫、可爱卡通、Q版群舞、依次入场 or an expressive dance ensemble, read [cute cartoon ensembles](references/cute-cartoon-ensemble.md). Preserve the requested character art, including polished chibi proportions when appropriate. Design a cast with distinct movement personalities and a phrase that changes as performers arrive.
+
+Separate musical beats, group phrases and the internal phases of each action. Carry preparation, articulated movement, support, recovery and expression into the next event; coordinate gaze, head, chest, pelvis and limbs according to the action's cause. Let hair, ears and clothing follow the main motion and settle. Keep shared accents readable while varying gestures, effort and responses across the cast.
+
+Choose drawn animation, a usable 2D/3D rig, or an actually available video generator from the required performance. Prove a short difficult entrance before extending the sequence. For an articulated dance brief, whole-image movement serves blocking; the finished scene needs local body and facial performance. Inspect contacts in an additional view when final framing hides them, and retain only the review scopes actually performed.
+
+Use `character-dance` in the director's brief with an inspected character plan, rig or performance contract. Add sound methods for the requested soundtrack and its shared events; dance alone does not request dialogue or explanatory captions. An authorized method update extends this package and its bundled copy without claiming a finished demonstration film.
 
 ## Direct an illustrated essay
 

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "a0579a1ad0478e11c9c6caa60508008c0640d03105b47371adf00bee33589198",
+  "catalogDigest": "b542688dff98dff7fc969981dcf5dc6eb72a9e9c051798aaa4669853aab681db",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -1168,7 +1168,7 @@
     },
     {
       "id": "elastic-character-performance",
-      "version": "0.3.2",
+      "version": "0.4.0",
       "entry": "techniques/elastic-character-performance/REFERENCE.md",
       "files": [
         {
@@ -1212,6 +1212,12 @@
           "sha256": "dcaed8783b827f785089bcdad93496b1772ae7670d2ea7e43d326da8206545da",
           "source": "references/contact-api.md",
           "sourceSha256": "dcaed8783b827f785089bcdad93496b1772ae7670d2ea7e43d326da8206545da"
+        },
+        {
+          "path": "references/cute-cartoon-ensemble.md",
+          "sha256": "982b5dc9a35e47e1f44f8c6fe0685eda36108ae3e0122aac9f70d63080a2065a",
+          "source": "references/cute-cartoon-ensemble.md",
+          "sourceSha256": "2ab2ecdae4fa35e094acbffde4e69987364abbabee56bdc20f8ae757be9213af"
         },
         {
           "path": "references/dialogue-comedy.md",
@@ -1269,9 +1275,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "3d6e137526bec73bc95291e3cc920b893e51f124eeaf965be4effc04909b8c6b",
+          "sha256": "93401e1133397c44923d74d82e87c8e5480625bb415237561385b8fbc6515dea",
           "source": "SKILL.md",
-          "sourceSha256": "e58932f1b445705ffaf309e5608793f59447c67e6cd8e32650779406e4683340"
+          "sourceSha256": "a3833023a63ed6b9273f20084284023642c4ace1795de7a3a58f8f51effae61a"
         }
       ]
     },

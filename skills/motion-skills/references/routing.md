@@ -58,6 +58,7 @@ The authoring child decides what reference material and validations the new tech
 | `gesture-response` | `gesture-field`, `scalar-field`, `vector-field` or `custom-geometry` | Map inputs into material coordinates and preserve independent decaying histories |
 | `soundtrack` | `production-plan`, `event-timeline`, `edited-video`, `finished-video` or `animatic` | Compose original music and synthesized effects from the shared event clock |
 | `character-response`, `character-action`, `character-in-scene`, `performance-transfer` | `character-plan`, `character-rig` or `performance-contract` | Preserve actor identity while solving supports, reach, manipulation and the visible task outcome; inspect scene/action inputs separately from this readiness declaration |
+| `character-dance` | `character-plan`, `character-rig` or `performance-contract` | Direct cute anime or cartoon ensembles through distinct entrances, shared accents, articulated movement, expressions and continuous recovery; inspect choreography and actual animation controls |
 | `character-dialogue` | `character-plan`, `character-rig` or `performance-contract` | Direct the speaker and listener through an original comic exchange; use with `dialogue-voice` and actual selected-take timing |
 | `dialogue-voice` | `production-plan`, `edited-video`, `finished-video` or `animatic` | Cast and direct audible character dialogue, preserve reply gaps and align reactions, mouth activity and captions; use with `character-dialogue` during new-film production |
 | `typography` | Final copy in the brief | Support a message without becoming the film's universal main effect |
@@ -70,6 +71,14 @@ A resolved style is selected before supporting goals. The helper matches explici
 The single-entry installation bundles these directions as offline resources. Follow [installation](installation.md), load each resolver result's `path` and resolve resources from `package_root`. Installed siblings and bundled references share the same prerequisite and exclusion checks; no additional global skill installation is required.
 
 The route output contains proposals in requested goal order, blocked goals, explicit requests, excluded packages, and unresolved production requirements. Select the relevant candidates per shot. Do not assemble the catalog table top to bottom. The helper may return several primary candidates for different goals; it never means that all should animate at once.
+
+## Cute anime and cartoon ensembles
+
+For 可爱动漫、可爱卡通、Q版群舞 or 依次入场群舞, derive `character-dance` and select `elastic-character-performance`. The catalog also accepts those registered style aliases, `chibi ensemble`, `cute cartoon ensemble` and `anime dance`. Read the selected package's [ensemble method](../resources/techniques/elastic-character-performance/references/cute-cartoon-ensemble.md) for cast direction, beats/phrases/actions, contacts, gaze, expressions and follow-through.
+
+Declare a character plan, rig or performance contract available only after inspecting it. A reference video or an unprepared flat illustration alone does not satisfy that prerequisite. A plan can make the method eligible while rigging or generation remains production work; route eligibility does not certify those assets or a completed performance.
+
+Add `sound-design` with an inspected production plan or picture when music or action sound belongs to the brief; use `soundtrack` for original composition. Keep voice and captions optional. A capability update remains `create-skill`, and `publish-existing` retains its separate publication requirement. Honor exclusions and missing assets without substituting an unrelated visual style.
 
 ## Voiced character comedy
 

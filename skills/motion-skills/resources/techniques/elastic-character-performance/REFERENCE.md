@@ -10,6 +10,16 @@ Before choosing an implementation, identify the visible qualities required by th
 
 Render representative intention, difficult-contact and result poses with the intended character and environment, then a short passage of the hardest action. Review the whole image at delivery size before contact crops. Verify that the active renderer actually supports the lighting, material and camera effects being credited. Rework weak design, composition or acting before extending the film. These are internal production decisions, not an extra user-approval ceremony.
 
+## Direct cute anime and cartoon ensembles
+
+For 可爱动漫、可爱卡通、Q版群舞、依次入场 or an expressive dance ensemble, read [cute cartoon ensembles](references/cute-cartoon-ensemble.md). Preserve the requested character art, including polished chibi proportions when appropriate. Design a cast with distinct movement personalities and a phrase that changes as performers arrive.
+
+Separate musical beats, group phrases and the internal phases of each action. Carry preparation, articulated movement, support, recovery and expression into the next event; coordinate gaze, head, chest, pelvis and limbs according to the action's cause. Let hair, ears and clothing follow the main motion and settle. Keep shared accents readable while varying gestures, effort and responses across the cast.
+
+Choose drawn animation, a usable 2D/3D rig, or an actually available video generator from the required performance. Prove a short difficult entrance before extending the sequence. For an articulated dance brief, whole-image movement serves blocking; the finished scene needs local body and facial performance. Inspect contacts in an additional view when final framing hides them, and retain only the review scopes actually performed.
+
+Use `character-dance` in the director's brief with an inspected character plan, rig or performance contract. Add sound methods for the requested soundtrack and its shared events; dance alone does not request dialogue or explanatory captions. An authorized method update extends this package and its bundled copy without claiming a finished demonstration film.
+
 ## Direct an illustrated essay
 
 For 插画叙事、情绪短片 or a character sharing a reflective story with editorial text, read [illustrated essays](references/illustrated-essays.md). Compose with `soft-type-reveals` and requested sound methods. Ground the thought in an observable choice or changed object state, keep identity and visual treatment coherent, and assign text and action distinct work. Choose held illustration, selective animation or a fuller acting system from the brief; direct meaningful action where its result matters. Narrator voiceover alone does not require a speaking character.

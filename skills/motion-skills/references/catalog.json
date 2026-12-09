@@ -5,9 +5,9 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.8.3",
+      "version": "0.8.4",
       "path": "skills/motion-skills",
-      "description": "Direct original films and reflective subtitle essays with subject-specific visual targets, a shared event timeline, readable thought progression, and separate playback, sound and audience review.",
+      "description": "Direct original films, reflective essays and lively cartoon ensembles with subject-specific visual targets, shared action timing, expressive performance, and separate playback, sound and audience review.",
       "tags": [
         "orchestrator",
         "manual",
@@ -26,7 +26,9 @@
         "character-dialogue",
         "editable-material-scenes",
         "subtitle-collage",
-        "reflective-film"
+        "reflective-film",
+        "character-dance",
+        "cartoon-ensemble"
       ],
       "preview": "skills/motion-skills/assets/templates/reference.svg",
       "kind": "orchestrator",
@@ -832,9 +834,9 @@
     {
       "id": "elastic-character-performance",
       "name": "Character Performance",
-      "version": "0.3.2",
+      "version": "0.4.0",
       "path": "skills/elastic-character-performance",
-      "description": "Direct persistent virtual actors across tasks, scenes and voiced comic exchanges; coordinate intentions, listener reactions, support, reach and prop handoff, and review actual motion and environment integration.",
+      "description": "Direct persistent virtual actors through tasks, dialogue and cute anime or cartoon ensemble dance; coordinate successive entrances, support, articulated acting, expressions, partner reactions and shared musical accents.",
       "tags": [
         "character",
         "elasticity",
@@ -848,7 +850,11 @@
         "moving-support",
         "prop-handoff",
         "character-dialogue",
-        "comic-timing"
+        "comic-timing",
+        "character-dance",
+        "cartoon-ensemble",
+        "choreography",
+        "expressive-acting"
       ],
       "preview": "skills/elastic-character-performance/assets/templates/reference.svg",
       "kind": "visual",
@@ -858,7 +864,8 @@
           "character-action",
           "character-in-scene",
           "performance-transfer",
-          "character-dialogue"
+          "character-dialogue",
+          "character-dance"
         ],
         "requires_any": [
           [
@@ -882,7 +889,16 @@
         "虚拟角色",
         "虚拟角色表演",
         "角色替换",
-        "角色场景交互"
+        "角色场景交互",
+        "可爱动漫",
+        "可爱卡通",
+        "动漫群舞",
+        "卡通群舞",
+        "依次入场群舞",
+        "Q版群舞",
+        "chibi ensemble",
+        "cute cartoon ensemble",
+        "anime dance"
       ]
     },
     {

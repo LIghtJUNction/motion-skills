@@ -629,3 +629,29 @@ test('learning cyclic feedback stays in method authoring without producing media
   assert.equal(result.mode, 'create-skill');
   assert.deepEqual(ids(result), ['create-motion-skill']);
 });
+
+test('cartoon ensemble directions require inspected performance inputs and respect exclusions', () => {
+  const aliases = ['可爱动漫', '可爱卡通', '动漫群舞', '卡通群舞', '依次入场群舞', 'Q版群舞', 'chibi ensemble', 'cute cartoon ensemble', 'anime dance'];
+  for (const style of aliases) {
+    assert.deepEqual(ids(route({ style, assets: [asset('source-video'), asset('character-reference')] })), []);
+    assert.deepEqual(ids(route({ style, assets: [asset('character-plan', 'planned')] })), []);
+    assert.deepEqual(ids(route({ style, assets: [asset('character-plan')] })), ['elastic-character-performance']);
+    assert.deepEqual(ids(route({ style, assets: [asset('character-plan')], avoid_skills: ['elastic-character-performance'] })), []);
+  }
+  for (const type of ['character-plan', 'character-rig', 'performance-contract']) {
+    assert.deepEqual(ids(route({ goals: ['character-dance'], assets: [asset(type)] })), ['elastic-character-performance']);
+  }
+});
+
+test('ensemble choreography keeps sound, authoring and publication in their declared stages', () => {
+  const brief = { goals: ['character-dance'], assets: [asset('character-plan')] };
+  assert.deepEqual(ids(route(brief)), ['elastic-character-performance']);
+  assert.deepEqual(ids(route({ ...brief, goals: ['character-dance', 'sound-design'] })), ['elastic-character-performance']);
+  const scored = route({ ...brief, goals: ['character-dance', 'sound-design'], assets: [...brief.assets, asset('production-plan')] });
+  assert.deepEqual(ids(scored), ['elastic-character-performance', 'motion-sound-design']);
+  assert.deepEqual(scored.proposals.flatMap(p => p.candidates.map(c => c.role)), ['primary', 'audio']);
+  assert.deepEqual(ids(route({ ...brief, mode: 'create-skill' })), ['create-motion-skill']);
+  assert.deepEqual(ids(route({ ...brief, mode: 'score-existing', assets: [asset('finished-video')] })), []);
+  assert.deepEqual(ids(route({ ...brief, mode: 'publish-existing', assets: [asset('finished-video')], publication_authorized: false })), []);
+  assert.deepEqual(ids(route({ ...brief, mode: 'publish-existing', assets: [asset('finished-video')], publication_authorized: true })), ['github-video-embed']);
+});
