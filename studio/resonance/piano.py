@@ -303,4 +303,3 @@ def render_piano(canvas, t, width, height, events, mode='ring'):
         raise ValueError('Unknown piano scene mode: '+str(mode))
     _draw_faces(canvas,faces)
     canvas.restore()
-
