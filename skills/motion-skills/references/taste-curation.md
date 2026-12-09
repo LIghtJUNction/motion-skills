@@ -10,6 +10,14 @@ Record the user's accepted and rejected examples with the scope of their feedbac
 
 Write the change the audience should notice in one sentence. Give each proposed shot a job in that change: introduce, demonstrate, complicate, compare, resolve or deliberately pause. A purely sensory film can use tension, contrast and release as its jobs. Do not substitute an effect count for an editorial purpose.
 
+## Calibrate continuous sensory work
+
+For a positively judged continuous study, separate the owner's preference from the proposed explanation of it. Compare the visible relationships: focal stability, changes in negative space, persistent object motion, depth and light response, and the development of the complete passage. Preserve the exact feedback and reference-specific evidence in private working records. Publish transferable direction without the source identity or time map.
+
+Treat one composition as one example. Simple repeated forms, a held viewpoint, generous empty space or sustained motion can make a strong picture when their relationships develop. Assess the actual result before requiring extra geometry, scene changes, labels or a faster pace. Use the abstract-field package's light-and-occlusion method when that relationship suits a new brief; redesign its subject and motion.
+
+For sensory commissions, name the perceptual contribution. For a named topic or product, separately check whether its distinguishing action remains recognizable. Positive reference feedback does not accept a newly generated film, and a technical pass does not supply its missing aesthetic or playback review.
+
 ## Apply the visual-showcase standard
 
 For a fast, fluid spectacle promo, use [the good/bad comparison and review procedure](spectacle-promos.md). Reject recurring corner labels, explanatory subtitle/voice layers and catalog-shaped scene plans that conflict with this brief. Inspect explanatory content anywhere in the frame; moving it from a subtitle into the composition does not change its role.

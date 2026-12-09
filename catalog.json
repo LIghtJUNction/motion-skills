@@ -1058,14 +1058,16 @@
     {
       "id": "abstract-field-sculpture",
       "name": "Abstract Field Sculpture",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "path": "skills/abstract-field-sculpture",
-      "description": "Build continuous fields and material surfaces with declared appearance models, mapped inputs, persistent gesture histories and continuous parameter response.",
+      "description": "Compose continuous fields, surfaces and light revealed by moving occluders, with explicit sensory or product intent, persistent identities and coherent parameter response.",
       "tags": [
         "field",
         "surface",
         "sculpture",
-        "light"
+        "light",
+        "occlusion",
+        "negative-space"
       ],
       "preview": "skills/abstract-field-sculpture/assets/templates/reference.svg",
       "kind": "visual",
@@ -1088,7 +1090,10 @@
         "抽象场雕塑",
         "连续场",
         "field sculpture",
-        "abstract field"
+        "abstract field",
+        "光影雕塑",
+        "遮挡光场",
+        "occluded light"
       ]
     },
     {

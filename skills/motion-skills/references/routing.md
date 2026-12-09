@@ -41,6 +41,7 @@ The authoring child decides what reference material and validations the new tech
 | `mechanism` | `process-trace` or `equation-model` | Show an operation and dependent output histories; derive several channels from one state with explicit units and transforms |
 | `spatial-navigation` | `semantic-map` | Navigate stable relationships; preserve construction state across changes of scale and verify imagery/height registration before using relief |
 | `field-dynamics` | `scalar-field` or `vector-field` | Encode known quantities as color or calibrated geometry; paired views share values and normalization, and a scalar field supplies no flow direction |
+| `continuous-form` | `scalar-field`, `vector-field`, `custom-geometry` or `gesture-field` | Compose a continuous form or an evolving light-and-occluder relationship; declare product meaning or an explicit sensory intent |
 | `interaction-feedback` | `feedback-events` | Connect a semantic action to local and surrounding responses |
 | `structure` | `interface-structure` or `editable-scene` | Expose hierarchy or spatial dependencies the audience needs to understand |
 | `material-editing` | Inspected `editable-scene`, or an `interface-structure` that includes its actual scene bindings | Edit source text or an object once, then derive refraction, curved labels, illumination, receiver shadows and fold wrapping from the same scene state |
@@ -81,6 +82,12 @@ Share stable line IDs, selected takes and measured speech intervals with reactio
 Use [narrated explanations](explainer-production.md) to map the audience's question to evidence and a visible mechanism. Select visual goals from that relationship; a request for science communication does not select an archival or map style automatically. Combine `mechanism` with an inspected `equation-model` or `process-trace`, `spatial-navigation` with a meaningful `semantic-map`, or `comparison` with its declared evidence. Add `voiceover` and `captions` with an inspected `production-plan` or picture asset. These audio goals resolve to the same package; load it once.
 
 The `captions` goal opens the final-take alignment and export workflow. It does not certify a transcript or produce speech. Keep display statements separate from full captions, then verify the resulting SRT/VTT against the encoded picture and voice. `score-existing` accepts this goal when its existing-picture prerequisite is met.
+
+## Continuous sensory studies
+
+For a coherent form, moving apertures or light revealed through an authored arrangement, derive `continuous-form` and select `abstract-field-sculpture`. Its occlusion-and-emission reference covers stable object identities, negative space, independent motion time scales and consistent light response. Use inspected geometry or a declared field; a reference clip is learning input, not an available scene model.
+
+An explicitly sensory brief can use perceptual progression as its subject. Product claims and named themes keep their separate communication checks. Do not add a montage, voice, score or new authoring package merely because the scene uses abstract forms. A request to learn this treatment remains `create-skill` mode and can refine the existing package.
 
 ## Incomplete briefs
 

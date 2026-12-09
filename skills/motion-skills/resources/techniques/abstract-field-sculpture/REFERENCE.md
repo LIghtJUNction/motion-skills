@@ -6,7 +6,7 @@ Give a continuous form a legible cause and a stable identity. Let the surface or
 
 ## Choose the field's job
 
-Write the product relationship the field represents and the event that changes it. Classify the field as measured, simulated, or purely illustrative. Compare narrative and visual directions before choosing it. Omit the treatment when no meaningful relationship survives beyond “looks futuristic,” or when a literal object, diagram or interface would communicate the feature more clearly.
+State the product relationship or, for an explicitly sensory artwork, the perceptual change the viewer should experience. Name the event that changes the field. Classify it as measured, simulated, or purely illustrative. Compare narrative and visual directions before choosing it. For a product claim, omit the treatment when no meaningful relationship survives beyond “looks futuristic,” or when a literal object, diagram or interface would communicate the feature more clearly. For sensory work, make the changing form, space or light the concrete subject; an invented product claim or explanatory caption is unnecessary.
 
 Design the topology, boundary, material, camera, motion law and rhythm for this brief. A smooth reflective surface, a luminous trajectory and a soft density volume are different choices; select the one that reveals the relationship. Do not prescribe one metal, dark background, mathematical attractor, palette or reveal order for every product.
 
@@ -16,10 +16,10 @@ The [neutral study](assets/templates/reference.svg) depicts a continuous boundar
 
 | Input | Required decision |
 | --- | --- |
-| `meaning` | Product-specific relationship and what the viewer should infer from a change |
+| `meaning` | Product-specific relationship or declared sensory intent, and the change the viewer should notice |
 | `domain` | Coordinate origin, axes, distance units or explicitly dimensionless bounds, and boundary behavior |
 | `field` | Scalar/vector function or sampled data, time units, parameters, seed and validity limits |
-| `representation` | Surface, contour, density or trajectory; mapping from field values to visible form |
+| `representation` | Surface, contour, density, trajectory or a light domain with explicit occluders; mapping from state to visible form |
 | `motion` | Which parameter/event causes deformation and what must remain invariant |
 | `material` | Roughness, coverage and light roles; optical model and environment/background roles when used |
 | `clock` | Display seconds, model-time map and sampling or integration step |
@@ -37,6 +37,12 @@ Drive geometry and its light response from the same state. Keep object-space det
 
 Control highlight width, exposure and roughness so ridges and gaps remain distinct. Avoid clipping a bright edge into a larger apparent surface or letting a glow fill a meaningful separation. Keep dense contour areas readable at the target size.
 
+## Choreograph light and negative space
+
+For a continuous luminous study or a form whose gaps reveal light, read [light revealed by moving occlusion](references/occlusion-and-emission.md). Stage the solid silhouette, open gaps and visible light as related parts of one composition. Give the ensemble stable identities and a shared motion cause, then separate its broad progression from local reconfiguration. Keep illumination and visibility coupled to the scene state.
+
+Choose the actual subject, placement, palette, light source and ending for the brief. The method requires no sphere, centered cluster, dark background, emissive material, camera orbit or fixed phase order. An external light behind articulated surfaces can use the same visibility relationship. Inspect depth and solid clearance independently from the projected overlap.
+
 ## Couple input to a material response
 
 For a visible gesture or continuous control, use [gesture response](references/gesture-response.md). Map the input into the material's coordinates, preserve each input identity, and keep its emitted history after release. Drive control values and the dependent geometry from the same time. A deliberate reading hold should expose the resulting state.
@@ -51,11 +57,11 @@ A supplied measurable field may be combined with a legend or causal overlay. Kee
 
 ## Acceptance
 
-- **Product substitution:** If the same field event and scene could advertise any product after replacing a word, redesign its relationship and motion cause or omit it.
+- **Brief fit:** For product work, if the same field event and scene could advertise any product after replacing a word, redesign its relationship and motion cause or omit it. For explicitly sensory work, identify the visible change in tension, space or illumination and assess its composition and progression. Keep named themes and requested demonstrations independently recognizable.
 - **Visual causality:** Identify the parameter or event responsible for the form change. Keep decorative ripples separate from claimed physical or operational behavior.
 - **Reference comparison:** Compare silhouette, topology, material, camera and pacing with references. Rework a reused attractor, copied scene or cosmetic reskin before export.
-- Inspect silhouette, normal orientation, seams, clipping and contour order at delivery size. Preserve meaningful gaps through lighting and blur.
+- Inspect silhouette, normal orientation, seams, clipping and contour order at delivery size. Preserve meaningful gaps through lighting and blur. For occluded light, inspect trajectory, depth ordering, solid clearance and light response separately; projected overlap alone is not a collision check.
 - Render repeated timestamps and confirm stable noise, trajectories and geometry. Inspect consecutive frames around extrema, boundary crossings and the final state.
 - For interactive material previews, inspect control reversals, independent inputs, release with a surviving tail, and input mapping during reframing. Continuous gesture sound and discrete action accents must follow the declared events.
 - Distinguish a visually coherent surface from a validated model. Preserve units, legends and evidence limits if a quantitative claim is made.
-- Review the held result and reduced-motion version. They must still communicate the product relationship without continuous spectacle.
+- Review the held result and reduced-motion version. Preserve the product relationship or the sensory composition when camera travel and local motion are reduced.

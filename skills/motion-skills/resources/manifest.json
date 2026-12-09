@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "2793c6d2521e664ef2f9cc7615eccf3f85fbc2004dd2d6f4d3de1ce79c819b21",
+  "catalogDigest": "b2de7072fab5497b1cc0fd524b24a0783f65d29b83e02f1ed5cbd605c86de157",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -1396,7 +1396,7 @@
     },
     {
       "id": "abstract-field-sculpture",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "entry": "techniques/abstract-field-sculpture/REFERENCE.md",
       "files": [
         {
@@ -1436,6 +1436,12 @@
           "sourceSha256": "93cc7a38ff2599f4168df714e5670f758df246aa906bb8f1b33cbf21ac0b7eb7"
         },
         {
+          "path": "references/occlusion-and-emission.md",
+          "sha256": "a28b9412910c7b5529dd93991adc4df163bd522f584f279b4ba2969640f77bcc",
+          "source": "references/occlusion-and-emission.md",
+          "sourceSha256": "a4ab27804b4e20c01cb108765258b945e416d014f3432a2ecd04802ab669f950"
+        },
+        {
           "path": "scripts/gesture-response.mjs",
           "sha256": "63798c2a96dcf6fd5dadeb619db56dbe3e6574e5a4aaf438740b5bd9d985b548",
           "source": "scripts/gesture-response.mjs",
@@ -1449,9 +1455,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "0ad0e06810beae1684e841f981e50d1206eb9d80c0442e6415e44d0976cd50c0",
+          "sha256": "4102d8a9be46e16bdb5dcfbc9a1d53ead56e04f190e4275d97a4f18e1c4af72d",
           "source": "SKILL.md",
-          "sourceSha256": "40e1fbefd9538e1da445cb099a8eb8e2fd9130958797c0379f3ddd3b3e474d47"
+          "sourceSha256": "5463a8a9c634ed57f1c98d8981b5ab5bfe1d606022038816f89420f5c00c83a5"
         }
       ]
     },

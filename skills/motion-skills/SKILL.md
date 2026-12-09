@@ -58,6 +58,12 @@ Assign one attention owner per interval. Use the existing `character-action` goa
 
 Allow a thought to span several cuts and a shot to hold several thoughts. Read [phrase activation and picture ownership](resources/techniques/soft-type-reveals/references/reflective-subtitle-collage.md#activate-phrases-without-moving-the-reading-path) for pending, current and retained wording, semantic safeguards and layout clearance. Compose the existing reflective scoring method for sound. A request to learn this treatment extends the existing methods through `create-skill`; it does not request a film.
 
+## Direct a continuous sensory study
+
+For 光影雕塑、内光显露、遮挡光场 or a continuous sensory study, select `abstract-field-sculpture` and read [light revealed by moving occlusion](resources/techniques/abstract-field-sculpture/references/occlusion-and-emission.md). Compose solid mass, changing gaps and visible light from shared scene state. Separate broad progression from local reconfiguration, and inspect trajectories, depth, solid clearance and light response independently. A sustained shot and deliberate silence can serve the brief.
+
+Use the existing `continuous-form` goal with an authored and inspected `custom-geometry`, scalar or vector field; keep missing geometry planned until it exists. Choose subject, framing, motion law and appearance afresh. For sensory work, state the perceptual intent; for product or named-theme work, retain its separate subject-recognition and evidence checks. Approval of a reference guides this context and does not certify a new film or establish a universal palette, primitive or shot structure.
+
 ## Direct a fast visual showcase
 
 For a 炫技宣传片, visual showreel or a brief asking for fast, fluid, cool imagery, read [spectacle promo standards](references/spectacle-promos.md) before planning shots. Apply the latest feedback to the current brief.
@@ -75,6 +81,8 @@ These defaults belong to visual showcases. Tutorials, evidence labels, necessary
 When the task is to add, extract or author a technique, route to `create-motion-skill`. Use `mode: "create-skill"` in a structured brief; clear requests such as “从这个视频提取一个独立技能” and “create a reusable motion skill” also select this stage. Read the resolved authoring instruction file and inspect the reference material before implementing its transferable rules, helpers and neutral assets. Keep source-specific scenes out of the new package. This stage produces a reusable skill; a requested demonstration film is a separate production task. Keep a new candidate as an unregistered draft until a human accepts the exact reviewed package and authorizes commit/push to the named repository and branch; neither automated checks nor model approval satisfies that gate. An explicit `produce`, `list`, `preview-existing` or `publish-existing` mode takes precedence over inferred prompt intent.
 
 ## Product-specific design is mandatory
+
+For an explicitly sensory artwork, read “product” as the chosen perceptual subject: the particular form, space, material or light relationship being developed. Judge its composition and progression without adding a fictional product claim. Keep any separately requested topic, story or practical demonstration recognizable.
 
 For an artwork based on existing footage, read “product” as the actual source subject and its visual opportunity. Select `adaptive-video-art` with an inspected `source-video`, `edited-video` or `finished-video`. Compare different representations, temporal relationships and editorial compositions; implement the chosen algorithm from source signals. Do not replace this work with the same filter, montage structure or arbitrary overlay for every input. The child includes an inspector and a streaming renderer that requires a locally authored recipe; neither helper chooses an artistic treatment.
 
@@ -224,6 +232,7 @@ Translate the brief into editorial goals and available asset types using [refere
 | How do fine connections hold a material structure together? | `fiber-macro-worlds` | Inspected surface design or model with stable strand anchors |
 | How does a material prepare, release and settle? | `material-event-cinema` | Inspected footage, cached simulation or authored material event |
 | How does continuous input change a persistent material field? | `abstract-field-sculpture` | Mapped gesture field or a declared continuous field model |
+| How do moving forms and gaps reveal a coherent light region? | `abstract-field-sculpture` | Authored custom geometry or a field with explicit light and occluder roles |
 | What music and sound cues support the visual event? | `motion-soundtrack` | Shared production plan or inspected edit; author the score for this subject |
 | What wording needs a readable arrival? | `soft-type-reveals` | Final copy; use as a supporting treatment |
 | Which spoken idea or action should the viewer hear and feel? | `motion-sound-design` | A production plan or inspected picture; choose voice, music, action sounds and quiet from the brief |
