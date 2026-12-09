@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "fold-desktop-2026-12-09",
+  "classification": "negative-example",
+  "status": "rejected",
+  "recommendation_eligible": false,
+  "feedback_date": "2026-12-09",
+  "timezone": "Asia/Taipei",
+  "owner_feedback": {
+    "quotes": [
+      "记住，这是反面教材",
+      "文案：让xxx,yyy",
+      "严厉禁止",
+      "你这设计的几乎没有实用性",
+      "充满AI味"
+    ],
+    "quote_scope": "Selected exact excerpts from one owner message; the analysis below is not attributed to the owner.",
+    "scope": "The delivered FOLD / 折境 desktop concept, including its interaction prototype, demonstration video and source bundle.",
+    "requested_action": "Remember this as a negative example and strictly prohibit the cited slogan pattern.",
+    "source": "Owner reply to the FOLD desktop delivery in the current conversation.",
+    "numeric_rating": null
+  },
+  "artifacts": [
+    {
+      "role": "rejected-demonstration",
+      "name": "fold-desktop-demo.mp4",
+      "negative_archive_name": "rejected-fold-desktop-demo.mp4",
+      "bytes": 6480648,
+      "duration_seconds": 96,
+      "width": 1920,
+      "height": 1080,
+      "created_at": "2026-12-09T01:30:54.800069Z",
+      "delivery": "private conversation",
+      "version": "0"
+    },
+    {
+      "role": "rejected-interaction-prototype",
+      "name": "fold-desktop.html",
+      "negative_archive_name": "rejected-fold-desktop.html",
+      "bytes": 85726,
+      "created_at": "2026-12-09T01:30:57.699667Z",
+      "delivery": "private conversation",
+      "version": "0"
+    },
+    {
+      "role": "rejected-source-and-review-bundle",
+      "name": "fold-desktop-source.zip",
+      "negative_archive_name": "rejected-fold-desktop-source.zip",
+      "bytes": 79291,
+      "created_at": "2026-12-09T01:30:58.804626Z",
+      "delivery": "private conversation",
+      "version": "0"
+    }
+  ],
+  "source_version": {
+    "committed_to_this_repository": false,
+    "identity_scope": "The original filenames, byte lengths, creation timestamps and private version numbers identify the delivered artifacts. No new hash verification or public media release is claimed."
+  },
+  "analysis_attribution": "The following findings are assistant analysis of the delivered design and its previous review scope; they are separate from the owner's exact excerpts.",
+  "findings": [
+    {
+      "id": "promotional-home-instead-of-work-surface",
+      "evidence": "The desktop home gave the main visual area to a folded-paper sculpture and large aspirational copy, including 让想法舒展 and 让工作自然展开.",
+      "consequence": "The first screen did little to expose ongoing work and frequent operations.",
+      "correction": "Start from the user's work objects, current state and frequent actions. Retain empty space when it supports recognition and use."
+    },
+    {
+      "id": "concealed-entry-and-metaphorical-labels",
+      "evidence": "Application entry relied on a summon/search popup, a keyboard shortcut, an empty-space double click and the label 起笔.",
+      "consequence": "The design required learning an invented interaction vocabulary before ordinary work could begin.",
+      "correction": "Provide discoverable, consistently named actions and evaluate first use without a rehearsed script. A shortcut must supplement an understandable route."
+    },
+    {
+      "id": "unjustified-multitasking-constraint",
+      "evidence": "The delivered work area used a two-pane composition as its main multitasking model.",
+      "consequence": "The design did not establish a practical method for managing a realistic set of simultaneous applications and documents.",
+      "correction": "Validate switching, comparison, opening additional documents and restoring prior work before claiming a complete desktop interaction system. Derive limits from an actual task."
+    },
+    {
+      "id": "scripted-data-narrowed-the-demonstration",
+      "evidence": "The demonstration exercised a small prepared set of files, applications and actions; several system controls changed simulated state.",
+      "consequence": "A smooth recorded sequence did not establish ordinary file organisation, search at realistic scale, interruption recovery or system-level completeness.",
+      "correction": "Use representative task content and distinguish implemented interaction, simulated state and unsupported capability in the review. Evaluate task completion and recovery."
+    },
+    {
+      "id": "technical-pass-promoted-to-product-judgment",
+      "evidence": "The earlier review cited successful UI checks, encoding and playback as part of a positive delivery, without a separate evaluation of discoverability, task burden and practical multitasking.",
+      "consequence": "A scripted demonstration running correctly was treated as evidence of practical design quality.",
+      "correction": "Record implementation correctness, visual review, usability observations and owner acceptance as separate findings. Withdraw positive creative claims for this version."
+    }
+  ],
+  "reusable_constraints": [
+    "For this owner's copy, strictly prohibit empty 让xxx，yyy-style slogans, including 让想法舒展 and 让工作自然展开. Use concrete objects, actions, states or results; remove text with no operational or factual purpose.",
+    "Do not turn the removal of a taskbar or Dock into hidden essential operations or an arbitrary cap on active work.",
+    "Before praising a desktop interaction concept, observe ordinary tasks: find and open a file, manage several active items, compare content, organise files, recover an interrupted task and use system controls.",
+    "Judge motion by whether it explains a state change, preserves orientation or provides useful feedback. More animation cannot close a missing interaction.",
+    "Preserve restrained styling and whitespace when they support work; this rejection does not ban minimalism, folds, command search or unconventional desktop layouts in general."
+  ],
+  "disposition": [
+    "Withdraw the previous positive creative and practicality recommendation for this exact FOLD version.",
+    "Classify the video, HTML and source bundle as rejected negative examples; retain them only with an explicit rejected label.",
+    "Earlier technical and playback findings remain historical records of their stated scopes, not evidence of usability or owner approval.",
+    "Do not promote or publicly upload the rejected media. This feedback record contains text observations only.",
+    "This record does not authorize a replacement design. Any later requested replacement needs changed interaction evidence and a fresh assessment."
+  ]
+}

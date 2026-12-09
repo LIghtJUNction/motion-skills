@@ -133,6 +133,10 @@ Default visual promos to no explanatory narration, subtitle layer or recurring c
 
 Record a separate observation about meaning/copy, picture and type in every included shot's existing curation evidence. Delete redundant lines, compare a passage with its weakest element removed, and rework failed scenes before delivery. A static collage supplies composition evidence; complete motion and sound need their own review.
 
+## Practical interaction and owner copy constraints
+
+Apply the [FOLD desktop rejection](references/feedback/fold-desktop.json) to interface work for this owner. Strictly prohibit empty “让xxx，yyy” slogans, including “让想法舒展” and “让工作自然展开”; write concrete objects, actions, states and results, and remove text with no job. For desktop concepts, evaluate discoverable entry, several simultaneous work items, file organisation, search and recovery from interruption before praising practicality or completeness. Give motion a useful state-change or orientation role. Keep scripted interaction checks, visual review, usability evidence and owner acceptance separate. FOLD's video, prototype and source bundle are rejected negative examples; the previous positive recommendation is withdrawn.
+
 ## Product before style
 
 1. Inspect the actual product materials. Identify the audience's question, the product's specific mechanism, the visible object that can carry the story, and the evidence supporting each claim. Separate observed, measured, simulated, and illustrative material.
