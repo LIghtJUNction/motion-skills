@@ -27,6 +27,14 @@ For a handoff, specify which object or relationship the viewer follows into the 
 
 For a product view carried by shape and material, use [reflective object staging](reflective-object-staging.md). Plan the feature-revealing views, reflection sources and visibility before optical polish. Check the thinnest profile and the most occluded state; a long shot must continue revealing useful information.
 
+## Judge decorative areas in context
+
+Apply the [FOLD composition feedback](feedback/fold-desktop.json) to the actual arrangement under review. Decoration may contribute beauty through balance, rhythm, material, contrast or atmosphere without performing an interface action. Aesthetic value is a valid reason to retain it; do not invent a functional justification.
+
+Remove or recompose decoration that contributes no aesthetic value while reserving a large fixed region, especially when it displaces the subject or useful work content. Compare the whole frame with the element retained and removed. When the element has promise, compare another position or scale and inspect the relevant working states. Record what the particular arrangement gains or loses.
+
+Do not blacklist a corner, side, fixed position, large element, ornamental motif or empty space. The same element can fail in one placement and work in another. A fixed composition may be strong. Decide from its relationship with the surrounding content and the overall picture; do not apply a universal area quota, beauty score or rule that every decoration must operate a control.
+
 ## Select the production route from the material
 
 | Material or requirement | Useful route | Verification focus |

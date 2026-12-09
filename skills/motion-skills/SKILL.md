@@ -141,7 +141,7 @@ Record a separate observation about meaning/copy, picture and type in every incl
 
 ## Practical interaction and owner copy constraints
 
-Apply both owner rejections in the [FOLD record](references/feedback/fold-desktop.json). Prohibit the Chinese promotional causative construction identified there in every generated screen, headline, subtitle and spoken line, regardless of comma placement, line breaks or synonymous rewrites. Keep exact rejected wording only in the feedback record; do not reuse it as a default, placeholder or positive example. Follow the [copy audit](references/expression-review.md#inspect-the-actual-delivered-copy) on the actual runtime and encoded output. For desktop concepts, evaluate visible entry points, multiple simultaneous work items, file organisation, search and interruption recovery. FOLD remains rejected after copy cleanup; neither a renamed archive nor a successful script establishes creative acceptance.
+Apply the recorded owner rejections in the [FOLD record](references/feedback/fold-desktop.json). Prohibit the Chinese promotional causative construction identified there in every generated screen, headline, subtitle and spoken line, regardless of comma placement, line breaks or synonymous rewrites. Keep exact rejected wording only in the feedback record; do not reuse it as a default, placeholder or positive example. Follow the [copy audit](references/expression-review.md#inspect-the-actual-delivered-copy) on the actual runtime and encoded output. For desktop concepts, evaluate visible entry points, multiple simultaneous work items, file organisation, search and interruption recovery. FOLD remains rejected after copy cleanup; neither a renamed archive nor a successful script establishes creative acceptance.
 
 ## Product before style
 
@@ -153,7 +153,7 @@ Apply both owner rejections in the [FOLD record](references/feedback/fold-deskto
 
 Read [references/originality.md](references/originality.md) before selecting the concept. Neutral SVG references teach relationships; recompose them for the brief. Never copy reference footage, its content, or its scene sequence into reusable packages.
 
-Use [references/art-direction.md](references/art-direction.md) to define the visual relationships that remain coherent, the decisions that change for this subject, and the approach's limits. Select the renderer from the actual materials and output requirements. Render the most uncertain shot with real copy and data before committing to the treatment.
+Use [references/art-direction.md](references/art-direction.md) to define the visual relationships that remain coherent, the decisions that change for this subject, and the approach's limits. Judge [decorative areas in context](references/art-direction.md#judge-decorative-areas-in-context): reject large fixed ornaments without aesthetic contribution, while preserving placements that add beauty. Do not convert the FOLD rejection into a blanket ban on positions, scale or decoration. Select the renderer from the actual materials and output requirements. Render the most uncertain shot with real copy and data before committing to the treatment.
 
 Read [tool selection](references/tool-selection.md) before choosing the production route. Inspect the available applications, engines and callable tools; use suitable production capabilities for demanding geometry, optics, simulation and sound. Scripts may author native scenes and orchestrate those tools. Inspect the actual difficult shot, and record which tools and devices produced it before extending the film.
 

@@ -99,6 +99,12 @@
       "evidence": "The first rule emphasized a comma-shaped example, while the follow-up explicitly rejects the broader construction and calls the result ordinary.",
       "consequence": "Punctuation-specific filtering and copy deletion cannot address the empty expression or the routine concept.",
       "correction": "Audit the complete sentence family across every generated text surface and reject a concept before expansion when its distinctiveness depends on a name, slogan, palette or decorative material."
+    },
+    {
+      "id": "decorative-area-without-aesthetic-contribution",
+      "evidence": "The reviewed home and lock frames of copy-correction-1 retain the large folded-paper motif in a recurring right-hand region. The owner explicitly rejects decoration without aesthetic meaning that occupies large fixed areas. Identifying that motif as a relevant instance is assistant analysis.",
+      "consequence": "The composition reserves substantial space for decoration whose aesthetic contribution the owner rejected; copy cleanup did not address the layout.",
+      "correction": "Compare the actual whole frame with the element retained and removed. If the element has promise, compare changes in position and scale. Judge hierarchy, balance, atmosphere and the relationship with useful content. Preserve a placement that contributes beauty; do not infer a ban on fixed positions, large elements, empty space or pure ornament."
     }
   ],
   "reusable_constraints": [
@@ -107,7 +113,8 @@
     "Before praising a desktop interaction concept, observe ordinary tasks: find and open a file, manage several active items, compare content, organise files, recover an interrupted task and use system controls.",
     "Judge motion by whether it explains a state change, preserves orientation or provides useful feedback. More animation cannot close a missing interaction.",
     "Preserve restrained styling and whitespace when they support work; this rejection does not ban minimalism, folds, command search or unconventional desktop layouts in general.",
-    "Require an observed subject-specific creative departure before expanding production. Keep expression, usefulness, technical behavior and owner acceptance separate; no script may declare an ordinary concept original."
+    "Require an observed subject-specific creative departure before expanding production. Keep expression, usefulness, technical behavior and owner acceptance separate; no script may declare an ordinary concept original.",
+    "Judge decorative occupation in its actual composition. Aesthetic contributions such as balance, rhythm, material or atmosphere are valid without an operational function. Remove or recompose decoration that adds no aesthetic value while reserving a large fixed region; do not turn this local rejection into a category or coordinate blacklist."
   ],
   "disposition": [
     "Withdraw the previous positive creative and practicality recommendation for this exact FOLD version.",
@@ -171,8 +178,17 @@
       "Originality",
       "Discoverability of common operations",
       "Arbitrary multitasking limits",
-      "Practical file organisation"
+      "Practical file organisation",
+      "Large fixed decorative areas without an accepted aesthetic contribution"
     ],
-    "acceptance": "The owner has not accepted this correction as a new design. The original and corrected FOLD remain rejected."
+    "acceptance": "The owner explicitly rejected copy-correction-1 as a negative example, including its decorative composition. Original and corrected FOLD remain rejected."
+  },
+  "decorative_composition_feedback": {
+    "date": "2026-12-09",
+    "timezone": "Asia/Taipei",
+    "quote": "这也是反面教材，你记住了，完全无用的装饰（没有美学意义的），占据了大量固定区域，这就是丑。但是不要太死板，可能有些位置会好看。",
+    "scope": "The copy-corrected FOLD version identified by copy_correction_revision, particularly its decorative occupation of fixed screen areas. The owner did not identify a universally forbidden position or element category.",
+    "requested_action": "Keep this version as a negative example and record the contextual aesthetic failure without a blanket position or decoration ban.",
+    "attribution": "The quote is the owner's wording. The specific motif identification and review method below are assistant analysis."
   }
 }
