@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Manually invoke this director to create a product-specific promotional video, transform ordinary footage into an artwork with a custom algorithm, create a science or educational explainer, direct voiced character comedy, explain a technical mechanism, demonstrate real interactions, design voiceover, captions and sound, create a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; prohibit template substitution and decorative effects without a purpose.
+description: Manually invoke this director to create a product-specific promotional video, transform ordinary footage into an artwork with a custom algorithm, create a science or educational explainer, direct voiced character comedy, explain a technical mechanism, demonstrate real interactions, design voiceover, captions and sound, create a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; design meaningful surprise from audience expectations, an observable departure and a worthwhile payoff. Prohibit template substitution and decorative effects without a purpose.
 disable-model-invocation: true
 ---
 
@@ -15,6 +15,12 @@ Read [the reference boundary](references/private-reference-boundary.md) before e
 ## Reject ordinary concepts before production
 
 Treat anti-mediocrity as a creative requirement of this collection. Establish a distinctive, subject-specific visual idea or useful interaction, then prove its decisive passage with actual rendered evidence before expanding production. A polished default layout, generic headline or familiar effect sequence fails when its only differences are branding, palette or material. Apply the [early originality checks](references/originality.md#reject-an-ordinary-concept-before-expansion); keep expressive ambition, practical use and technical correctness as separate review scopes.
+
+## Design meaningful surprise
+
+For new films, especially briefs asking for 惊奇、惊艳、非同寻常 or an unexpected discovery, read [surprise design](references/surprise-design.md). Write the target audience's starting expectation, the specific departure, how the viewer can follow it and the worthwhile payoff in the direction notes. For sensory work, identify the perceptual event and feeling. Compare a credible ordinary treatment, then render the decisive passage before expanding the film. Choose the mechanism and rhythm from this subject; no fixed twist, cut rate or effect sequence is required.
+
+Use [the audience-study protocol](references/surprise-study.md) when statistics can guide the choice. Keep reference-set rarity, independent prefix predictions and first-view human responses separate. The portable `scripts/surprise-evaluation.mjs` summarizes a fixed two-version study with explicit uncertainty and missing-data bounds; it supplies no automatic artistic acceptance. Continue authorized production when people are unavailable and leave audience evidence pending. A methods update does not request a demonstration film.
 
 ## Manual entry
 
@@ -222,7 +228,7 @@ Load `motion-sound-design` for spoken delivery and complete captions. Follow its
 
 ## Compose and produce
 
-1. Write a brief and a concise route rationale: chosen concept, selected and rejected techniques, available proof, declared assumptions, and meaningful differences from recent work.
+1. Write a brief and a concise route rationale: chosen concept, selected and rejected techniques, available proof, declared assumptions, and meaningful differences from recent work. Record the audience expectation, consequential departure, understandable resolution and payoff; distinguish an expectation hypothesis from observed audience evidence.
 2. Build a fresh shot plan with absolute start/end times, purpose, evidence, focal object, primary/supporting skills, readable hold, and entry/exit states. Share a clock in seconds, coordinate transforms, palette, type scale, and focal identity. Use [references/composition.md](references/composition.md) to prevent competing cameras or mismatched data clocks. Compile the project data with [references/production-plan.md](references/production-plan.md); resolve sound cues from the same semantic events and count text holds from the fully readable state.
 3. Read each selected child. Use its helper only where it serves the scene. Keep product content, claim sources, footage and outputs in the product project; retain neutral technique packages unchanged.
 4. Author a product-specific scene with the available project renderer. In a full repository checkout, the collection's renderer accepts `--scene /absolute/product-scene.mjs --plan /absolute/plan.json` and passes the compiled plan as the fifth argument of `render(ctx, seconds, width, height, plan)`. The existing `--duration SECONDS` path remains available. Scene and audio code must actually consume the shared events; the JSON supplies scheduling data, while the author implements the picture and sound. The single-entry skill includes the plan compiler, inspection helpers and technique resources, not the repository's render engine or media dependencies. Use the project's available renderer or set up the renderer required for the authorized production task.

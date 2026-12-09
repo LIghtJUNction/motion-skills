@@ -6,6 +6,8 @@ Extract the actual change the product makes: what enters, what happens, what bec
 
 Before arranging effects, write one sentence for the viewer's starting belief and one for the intended belief after watching. List the facts that bridge them. Remove claims with no support or identify them as a stated goal or an illustration.
 
+Use [surprise design](surprise-design.md) to turn that belief change into an observable discovery. State the audience's expectation, what departs from it, how the event becomes understandable and why it is worth seeing. Keep reference frequency, rendered evidence and human response separate; use [the study protocol](surprise-study.md) for a statistical comparison.
+
 ## Explore directions without creating a menu for the user
 
 Develop distinct short directions with different arguments and scene logic; use the brief to determine how many are useful. Compare them using relevance to the audience, strength of available proof, clarity at the target duration, and distance from previous work. Select and develop one. Different color palettes over the same scene list count as one direction.

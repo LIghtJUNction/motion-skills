@@ -16,6 +16,8 @@ Compare distinct ways to explain this product before selecting skills. Write a s
 
 Apply the [early originality checks](originality.md#reject-an-ordinary-concept-before-expansion) to the candidate and its hardest rendered passage. Record the actual departure from a routine treatment and rebuild a failed concept before expanding the timeline. A sparse layout or the absence of forbidden words does not establish expressive quality.
 
+Apply [surprise design](surprise-design.md) to the expected starting belief, specific departure, observable resolution and worthwhile payoff. Render the complete decisive passage and inspect the actual discovery at normal speed before expanding the film. Keep hypothetical audience expectations explicit. Use [the study protocol](surprise-study.md) and `scripts/surprise-evaluation.mjs` for supplied or authorized audience data; preserve a pending audience state when no real responses exist.
+
 Select the clearest direction and make routine choices autonomously. Use catalog entries only to find mechanisms needed by that design. Choose custom product footage, interface behavior, diagrams, typography, or other suitable scenes when the catalog effects add no explanatory value. Using no visual child is valid.
 
 Keep brief and direction notes with the project's editable source. A short note is sufficient; this process requires no new framework or approval ceremony.
@@ -63,6 +65,7 @@ Review the storyboard, then the lightweight preview, against these questions:
 | Structural difference | Narrative, subjects, composition, pacing, or transitions change for product reasons | Changes are limited to copy, color, logo, seed, or effect quantity |
 | Reference comparison | Supplied examples and accessible recent work were compared concretely | An existing sequence is reused without substantive redesign |
 | Clarity | The viewer can follow the product action and read the message | Novelty makes the result harder to understand |
+| Meaningful surprise | The setup establishes an expectation, a subject-specific change is visible and its resolution is worthwhile | A predictable sequence, arbitrary disruption, confusion or an empty payoff survives the rough-cut review |
 
 Revise failed scenes before a full export. Compare available references even when no production history is accessible; report the comparison's actual scope. Preserve legitimate brand consistency and low-level motion primitives. Do not claim global uniqueness or treat arbitrary variation as evidence of good design.
 

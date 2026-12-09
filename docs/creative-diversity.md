@@ -2,6 +2,8 @@
 
 This regression detects structural reuse across three neutral motion studies and supplies a separate visual review gate. It complements [deterministic rendering and geometry checks](../tools/check-motion.mjs). The fixed studies exercise the detector; a new film still needs its own brief, complete playback and a recorded judgment of what it communicates.
 
+For audience expectations and surprisingness, use the director's [surprise-design method](../skills/motion-skills/references/surprise-design.md) and [first-view study protocol](../skills/motion-skills/references/surprise-study.md). Its dependency-free evaluator reports human-response rates, uncertainty and missing outcomes separately from the structural detector below. A successful detector regression supplies software evidence; audience response remains pending until observed.
+
 ## What is evaluated
 
 The fixed positive controls use three original geometric briefs. They describe relationships between forms, their movement and their readable resting states.

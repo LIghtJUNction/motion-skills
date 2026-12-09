@@ -27,6 +27,7 @@ jobs:
       - run: npm run check:techniques
       - run: npm run check:render
       - run: npm run check:production
+      - run: npm run check:surprise
       - run: npm run check:queue
       - run: npm run check:skills
       - run: npm run check:video-art
