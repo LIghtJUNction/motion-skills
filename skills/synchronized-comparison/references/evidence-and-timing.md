@@ -37,6 +37,16 @@ For continuous quantities, interpolate only when the data model supports it and 
 
 Use identical axis bounds, transforms, units, clipping, and color normalization for comparable fields. Show clipping explicitly. Avoid a separately auto-scaled chart on each side. Treat motion of illustrative particles as a visual explanation of a declared model, not evidence of physical accuracy.
 
+## Compare two treatments of the same image
+
+Use a split, wipe or toggle when the audience needs to inspect a visible treatment difference. Decode one underlying source frame at the shared evidence time and derive both views from it. Keep crop, orientation, stabilization, resampling and displayed scale identical unless one of those is the stated treatment.
+
+Define baseline image `A(x, y, e)`, treated image `B(x, y, e)`, and reveal mask `M(x, y, p)` with values from zero to one. Composite `C = (1 - M) * A + M * B` in the chosen common output space. The mask changes the visible treatment; it does not translate, stretch or retime either image. A soft boundary is an editorial blend, so inspect fully revealed regions when judging the treatment.
+
+For color work, record the input interpretation, baseline processing and common output viewing conditions. Avoid a mismatched or intentionally degraded baseline. Separate an aesthetic preference from claims about recovered detail, color accuracy or performance. For moving material, inspect common landmarks on consecutive frames to catch one-frame offsets and independent stabilization drift.
+
+Establish enough context to identify both treatments, pause where the relevant detail is visible, then hold the complete selected result. Adapt labels and holds to the viewing size. Use a stable pair or deliberate toggle for reduced motion. Keep private comparison sources, maps and previews out of public skills and Releases; reproduce the general method with separately authorized production inputs.
+
 ## Design three different comparison rhythms
 
 **Completion:** establish the common start; let both traces evolve; hold each final state at its true completion; retain an overlapping result hold. Keep the completed lane quiet while the other continues. Use symmetric visual treatment for successful completion on all sides.

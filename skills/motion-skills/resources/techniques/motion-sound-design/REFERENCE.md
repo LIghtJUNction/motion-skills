@@ -4,6 +4,10 @@
 
 Give sound a communication job before selecting a voice, music track or effect. Work from an edited film, animatic or explicit production timeline. For an early brief, establish its semantic events with the visual author before placing clips.
 
+## Keep reference sound private
+
+Analyze a private reference locally. Keep its recordings, excerpts, stems, transcripts, subtitles, voice characteristics tied to a person, source paths and timing reports private. Do not upload them to speech, cloning, transcription or generation services, or include them in public demos and review packs. Publish general sound roles, event relationships and fresh prompts only within the task's scope; author new sound from separately authorized inputs.
+
 ## Choose the foreground
 
 Read the audience, intended viewing context, actual product behavior, delivery format and available recordings. Decide which layer carries each passage:

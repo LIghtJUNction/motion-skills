@@ -28,6 +28,8 @@ Read [references/evidence-and-timing.md](references/evidence-and-timing.md) befo
 
 For a fixed categorical chart, compute the complete final layout before revealing it. Keep the zero baseline, category positions, signs and scales fixed; mask or emphasize verified values instead of treating temporary animated heights as observations. Read the categorical reveal rules in [evidence-and-timing.md](references/evidence-and-timing.md).
 
+For image or video before/after demonstrations, use the [registered treatment comparison](references/evidence-and-timing.md#compare-two-treatments-of-the-same-image). Share source time, crop and framing while the reveal mask changes. Scope the conclusion to the treatment actually shown.
+
 ## Compare responses to one parameter
 
 Use [parameter-linked panels](references/parameter-linked-panels.md) when several mathematical or simulated responses share one input. Declare each response law, coordinate convention and invariant. Compute one input and one result per panel per frame, then derive its formula readouts, geometry and annotations from that result.

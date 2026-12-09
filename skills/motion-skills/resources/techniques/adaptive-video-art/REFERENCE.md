@@ -2,7 +2,9 @@
 
 # Adaptive Video Art
 
-Treat the source video as material for a new work. Find a specific relationship worth expressing, write an algorithm that exposes it, and revise that algorithm against rendered motion. Accept any decodable subject; choose the treatment after inspecting it. Artistic quality remains a judgment about the actual result.
+Use a source video as production material only when the user requests its transformation. A video supplied for private technique study stays a learning input: keep its frames, textures, masks, audio, recognizable transformations and analysis reports private. Do not send it to external generation or processing services, or upload a reference/result montage. A methods-only update publishes independently written prompts and general algorithms.
+
+Treat authorized production footage as material for a new work. Find a specific relationship worth expressing, write an algorithm that exposes it, and revise that algorithm against rendered motion. Accept any decodable subject; choose the treatment after inspecting it. Artistic quality remains a judgment about the actual result.
 
 ## Inspect the material
 

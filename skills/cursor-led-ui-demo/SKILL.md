@@ -18,6 +18,8 @@ Read [references/choreography.md](references/choreography.md) for cursor, overla
 
 Read [interface focus and editorial release](references/focus-lighting.md) when attached emphasis becomes a separate transition cue. Keep the product state and the detached decoration under distinct owners.
 
+For a filmed hand or device, read [filmed interaction and output evidence](references/filmed-interaction.md). Preserve action-to-response timing, physical occlusion and content identity when a screen view becomes the result. It also supplies generic production prompts and a private-reference extraction prompt.
+
 ## Choreograph causality
 
 1. Establish a readable state and orient the viewer with the actual target's surroundings.

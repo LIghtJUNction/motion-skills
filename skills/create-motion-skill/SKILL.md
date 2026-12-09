@@ -8,6 +8,12 @@ disable-model-invocation: true
 
 Use this workflow for requests to invent or extend a reusable production capability. A request to make one product film belongs to the motion director. Keep this authoring workflow manual; creating a draft is separate from accepting and publishing its result.
 
+## Protect reference inputs
+
+Treat supplied learning examples as private. Extract general relationships into independently written methods and variable-based prompts; exclude source media, derivatives, transcripts, identifying details and reconstructive shot maps from distributable packages and public text. Keep source-dependent review material local. A methods-only update does not authorize rendered demo uploads, even when another workflow requests previews.
+
+Extend or compose an existing capability when it already covers the mechanism. The new-capability review process below still applies when creating a distinct new package; an authorized textual refinement of existing skills can proceed within the user's existing scope.
+
 ## Find a useful gap
 
 1. Read the collection catalog and the nearest existing skills. Record what each relevant skill already explains, where it falls short for the requested communication problem, and whether composition of existing skills solves it.

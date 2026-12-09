@@ -7,7 +7,7 @@ coverage/
 *.part-*.mp4
 *.part-*.png
 
-# Rendered media belongs in release assets, not Git history.
+# Authorized rendered media stays outside Git; private references never go to Releases.
 *.mp4
 *.mov
 *.mkv
@@ -22,5 +22,9 @@ coverage/
 *.class
 __pycache__/
 *.pyc
+
+# Private learning-reference fallbacks; prefer analysis outside the repository.
+/.private-reference-analysis/
+/.private-reference-state/
 
 # Keep authored SVG reference templates tracked.

@@ -6,7 +6,15 @@ disable-model-invocation: true
 
 # GitHub GIF Gallery
 
-Use the existing `$github-video-embed` entry point to deliver **Release-hosted GIFs**. The historical identifier remains stable; the output format and publication workflow are GIF only. A supplied MP4 is production input for selecting and converting a short loop. Preserve any requested full-resolution film as a separate Release download.
+Use the existing `$github-video-embed` entry point to deliver **Release-hosted GIFs**. The historical identifier remains stable; the output format and publication workflow are GIF only. A finished MP4 explicitly authorized for publication can supply a short loop. Preserve an authorized full-resolution film as a separate Release download when requested.
+
+## Check source permission before delivery
+
+Distinguish private learning references from finished work authorized for publication. A supplied reference and every derivative remain private: clips, GIFs, crops, posters, contact sheets, audio, transcripts, reports, encodings and recognizable reconstructions. Do not upload them to Releases, draft Releases, README, Pages, issues, CI artifacts or external processing services.
+
+A request to update skills, publish methods or improve a README does not authorize disclosure of a private reference. A methods-only task publishes only generic text. Keep source filenames, hashes, URLs, branding, quotations and exact shot maps out of public descriptions. Conversion, renaming, ignore rules and the helper's `--publish` flag do not change the user's permitted scope.
+
+Inspect an explicit list of authorized assets before any upload. If the current task is reference extraction, return to that method workflow without creating a media Release.
 
 ## Establish the publication
 

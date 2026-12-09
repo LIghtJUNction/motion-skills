@@ -8,6 +8,10 @@ disable-model-invocation: true
 
 Act as the director for this collection when the user invokes `$motion-skills`, `/motion-skills`, or explicitly requests its workflow. Keep the master manual; once invoked, select and combine child skills autonomously. Do not require the user to choose a style package. Codex metadata and Claude Code frontmatter disable implicit invocation; other hosts need their equivalent configuration.
 
+## Protect private learning references
+
+Read [the reference boundary](references/private-reference-boundary.md) before extracting a method or routing supplied examples into production. Keep private reference media, derivatives and identifying descriptions in local analysis. Publish only independently written generic prompts, methods and skills when that is the user's scope. Carry this restriction through child skills, bundled resources, previews, sound work and delivery; a request to update skills does not authorize media upload.
+
 ## Reject ordinary concepts before production
 
 Treat anti-mediocrity as a creative requirement of this collection. Establish a distinctive, subject-specific visual idea or useful interaction, then prove its decisive passage with actual rendered evidence before expanding production. A polished default layout, generic headline or familiar effect sequence fails when its only differences are branding, palette or material. Apply the [early originality checks](references/originality.md#reject-an-ordinary-concept-before-expansion); keep expressive ambition, practical use and technical correctness as separate review scopes.
@@ -199,6 +203,12 @@ Translate the brief into editorial goals and available asset types using [refere
 | Which spoken idea or action should the viewer hear and feel? | `motion-sound-design` | A production plan or inspected picture; choose voice, music, action sounds and quiet from the brief |
 
 Use one primary technique per shot and only necessary supports. The film may have different primary techniques across shots. A technique can be omitted even when available. No default point-cloud opening, three-card feature section, text reveal on every cut, or obligatory logo ending. A delivery-only request skips visual routing. Publishing still requires authorization in the user's task.
+
+## Compose filmed product evidence
+
+For a real hand, device or interface demonstration, select `cursor-led-ui-demo` and read its `references/filmed-interaction.md` from the resolved package root. Connect the actual action, verified interface state and resulting artifact. Choose task context, control close-ups and result views from the evidence; preserve identity through screen-to-result cuts.
+
+Compose `synchronized-comparison` when a before/after reveal requires matched source time and framing. Use `selection-reel-handoff` only when a meaningful choice transfers into its next use. Avoid a fixed carousel, shot order or recurring corner commentary. Private references teach these relationships; public production uses separately authorized assets.
 
 ## Make a narrated explanation
 

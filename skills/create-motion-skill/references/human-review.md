@@ -2,6 +2,12 @@
 
 Human acceptance applies to a concrete package with visible results. The creation workflow does the implementation and builds the review pack before asking for a decision.
 
+## Reference confidentiality
+
+Keep private learning references and all their derivatives out of distributable demonstrations and package directories. A review pack may expose source paths, hashes, descriptions or preview media; treat source-dependent packs as private and inspect them before any handoff. Human review of a method does not grant permission to publish its reference.
+
+When publication is limited to prompts, methods and general skills, publish only that reviewed text. Use new subjects and independent wording to explain the technique. Do not publish source transcripts, exact shot maps, embedded media, tracing or encoded payloads. A local preview requirement does not expand the permitted public output.
+
 ## Proposal inputs
 
 Paths in `proposal.json` resolve relative to that file. The package directory contains only distributable skill files. Keep review packs, prototypes and rendered previews outside it to avoid a self-referential digest.

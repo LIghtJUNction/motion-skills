@@ -1,5 +1,9 @@
 # Production checklist
 
+## Reference privacy and publication scope
+
+Read [the reference boundary](private-reference-boundary.md) before learning from supplied media. Keep originals, derivatives and source-specific working records local. Review the exact text files and generated technique copies before publishing generic prompts or methods. A methods-only update includes no media upload, source report, source link or reconstructive shot list.
+
 ## Product brief and routing
 
 For an existing video awaiting publication, inspect and deliver the authorized file; do not restart creative production. For a new film, establish the audience's task, real product objects and operations, observable value, supporting evidence, required brand identity, and delivery constraints. Read available product material before making the central visual claim. Label conceptual depictions and assumptions; omit unsupported capabilities or metrics.

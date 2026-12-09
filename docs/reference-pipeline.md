@@ -2,7 +2,7 @@
 
 Use [reference-queue.py](../tools/reference-queue.py) to keep downloaded references until their reusable techniques have been extracted, validated, saved to a remote repository, and checked there. The controller records local work and authorizes deletion from those records. An hourly AI runner performs the analysis and repository work; the controller does not analyze video or start a watcher or scheduler.
 
-Keep the inbox, queue state, source filenames, source analysis, extracted frames, and rendered media outside the public repository. Commit only reusable skill instructions, neutral examples, helpers, and their tests. Choose the existing skill to extend or the new technique to add from each video's transferable behavior, rather than creating a separate package for every reference.
+Keep the inbox, queue state, source filenames, source analysis, extracted frames, and rendered media outside the public repository. Follow [the reference boundary](../skills/motion-skills/references/private-reference-boundary.md): source audio, transcripts, subtitles, exact shot maps, identifying descriptions, hashes, URLs, logs, sidecar reports and encoded representations also remain private. Do not upload references or derivatives to external analysis services, draft Releases, public storage or CI artifacts. Commit only independently written reusable skill instructions, generic prompts, neutral examples, helpers, and their tests within the user's scope. A methods-only update creates no public media demonstration. Choose the existing skill to extend or the new technique to add from each video's transferable behavior, rather than creating a separate package for every reference.
 
 ## Initialize a bounded inbox
 
@@ -56,8 +56,8 @@ Configure an actual hourly AI automation separately, with access to the device, 
 1. Reconnect to the configured device, acquire a unique lease, scan, and read `status --summary` plus paginated `status --pending`. If another run owns the lease, leave the queue for the next invocation.
 2. Dispatch each group with a present source by its recorded state. For `saved`, verify its existing remote receipt and delete the eligible duplicate through the controller. For `extracted`, resume the unfinished validation and remote-save steps. For `queued` or a retryable `failed` group, inspect the video and its relevant motion sequences privately. Confirm the download is complete; keep failed or ambiguous material for another attempt.
 3. Extract reusable relationships: timing, transitions, coordinate systems, evidence handling, or interaction behavior. Update the appropriate skill and master routing when needed, keeping source-specific names and footage out of the repository. If a verified existing skill already covers the complete finding, record that mapping and reuse its verified remote commit rather than making a cosmetic edit. Record successful extraction locally.
-4. Run the checks required by those changes. Save the changes on the authorized repository branch, push them, and independently inspect the full remote commit and the affected skill paths. Verify required CI checks before asserting completion.
-5. Record the saved receipt only after that remote verification. Then delete that completed content group through the controller. Continue with other groups while the lease and execution window allow; release the lease when done.
+4. Run the checks required by those changes. Before committing or uploading anything, review the complete proposed text and exact staged path list for source-derived or identifying content, including inline encodings and generated bundles. Save only the permitted changes on the authorized repository branch, push them, and independently inspect the full remote commit and affected skill paths. Follow the repository's current validation policy before asserting completion.
+5. Record the private saved receipt only after the remote text paths have been verified. Then delete that completed content group through the controller. Continue with other groups while the lease and execution window allow; release the lease when done.
 
 The lease protects cooperative runners using this state directory. Keep a unique ID per run, and do not let another process replace inbox files while a deletion command is running. An unreachable device, lost lease, failed check, or unsuccessful push leaves the source undeleted. A schedule creates periodic attempts, not uninterrupted monitoring; files arriving between invocations wait for a later run.
 
@@ -89,6 +89,8 @@ python3 tools/reference-queue.py --state-dir /absolute/private-state saved \
   --validation 'Relevant checks passed; remote commit, skill contents, and required CI checked.' \
   --remote-verified
 ```
+
+The receipt remains private. Its saved state records publication of generalized skill content; it grants no permission to publish the source, its preview or the receipt itself.
 
 A receipt requires the exact content hash, a repository, a full 40- or 64-character hexadecimal commit SHA, affected relative paths under `skills/`, a validation summary, and `remote_verified: true`. `--remote-verified` records the runner's completed external check; the controller does not contact the repository or independently validate that assertion. Do not set it for a local commit, an attempted push, or unchecked generated content.
 

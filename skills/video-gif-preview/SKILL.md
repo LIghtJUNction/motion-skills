@@ -7,6 +7,12 @@ description: Convert a deliberately chosen excerpt of a finished video into a co
 
 Make a preview whose short visible action earns the download. Select its content and export settings from the source and destination. Keep the original film intact, including its audio and longer development.
 
+## Preserve the input's privacy
+
+Classify the source before conversion. A private learning reference may have a local inspection preview when needed, but that GIF, its frames and its source/hash sidecar remain private. Keep them outside public or distributable directories and never hand them to a publication workflow. Do not use external conversion services for private references.
+
+A request to learn from a video or update skills authorizes generic method text, not a media teaser. Respect a methods-only scope throughout this workflow. Use the public-delivery steps below only for a finished work explicitly authorized for that destination; inherited confidentiality remains in force.
+
 ## Choose the excerpt
 
 1. Inspect the finished video and its duration, display orientation, aspect ratio and audio. Identify the subject, the action that best represents the film, and any essential details or text. Distinguish a source preview from a new montage; editing several disjoint moments is a separate production decision.
@@ -60,6 +66,6 @@ Keep unperformed checks pending. The helper reports pixel decoding separately fr
 
 Return the preview and measured size, dimensions, frame count, duration and loop policy, together with the actual review scope. Retain the conversion report with production evidence. Keep generated media outside Git; retain editable source and text manifests when working in a repository.
 
-When the user also requests a GitHub README update, hand the verified GIF and its size/hash to `github-video-embed` through the director. That skill owns authorized Release upload, stable asset URLs and full-width README placement. Creating a local preview does not publish it. A README image may link to the complete film, whose audio and higher quality remain available there.
+When the user also requests a GitHub README update and the underlying finished work is authorized for public delivery, hand the verified GIF and its size/hash to `github-video-embed` through the director. That skill owns authorized Release upload, stable asset URLs and full-width README placement. Creating a local preview does not publish it. A README image may link to the complete film, whose audio and higher quality remain available there.
 
 Prefer ordinary video delivery when continuous audio, exact color fidelity, high bit depth, smooth alpha, long duration or controllable playback is central. Use a static poster when motion is unnecessary or a reduced-motion destination is required.

@@ -4,6 +4,10 @@
 
 Make the work's construction part of its visual story. Carry recognizable objects from an unfinished state into the finished picture, and use the camera to reveal what changed. Give the completed work an intentional landing and enough screen time to reward the build.
 
+## Preserve reference confidentiality
+
+A making-of request does not release private learning references. Keep their footage, screenshots, traced geometry, sound and identifying analysis out of the production breakdown and public project. Use the current work's authorized checkpoints. When the task permits only prompts, methods and general skills, publish only that text and keep any source-dependent inspection local.
+
 ## Establish the material
 
 Inspect the final work and available intermediate states before choosing the process passage. Record which stages actually exist, which can be derived from the editable project, and which need to be authored. Preserve the user's requested energy, dynamic viewpoints, aspect ratio and delivery length.
