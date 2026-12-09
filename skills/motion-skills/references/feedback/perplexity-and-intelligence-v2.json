@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "perplexity-and-intelligence-v2-2026-12-09",
+  "classification": "mixed-feedback",
+  "status": "usable-with-reservations",
+  "recommendation_eligible": false,
+  "feedback_date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "owner_feedback": {
+    "quote": "负面评价是说话太慢，动画不够好看。但是勉勉强强能用，",
+    "scope": "The complete V2 Mandarin remake, not the rejected V1. Owner permits practical use and requests a copy to Downloads; this is not gallery approval.",
+    "numeric_rating": null,
+    "requested_action": "Record feedback and deliver the existing V2 file privately."
+  },
+  "artifacts": [
+    {
+      "name": "perplexity-intelligence-v2-zh.mp4",
+      "role": "conditionally-usable-film",
+      "bytes": 5046754,
+      "sha256": "f1a24607ec1075623e7424cf27503769def6b48794d98ee17a796637ab3d6f31",
+      "duration_seconds": 89.966667,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30
+    },
+    {
+      "name": "perplexity-intelligence-v2-zh.srt",
+      "role": "associated-caption-track",
+      "bytes": 2381,
+      "sha256": "2e1831a5ee1aa18ae670924d4e0ae5bf3b23988beceaf39ce2ce0bb1116a412f"
+    },
+    {
+      "name": "perplexity-intelligence-v2-source.py",
+      "role": "associated-source",
+      "bytes": 40808,
+      "sha256": "f5c6248526e8d405a2b75e592a44824b890448f954df32a0bd5bba280682aadb"
+    },
+    {
+      "name": "perplexity-intelligence-v2-narration.flac",
+      "role": "associated-voice-track",
+      "bytes": 2173044,
+      "sha256": "ee1b9ab48b65f1bec0e055e087bc05a6efb52ea6e3e3ecddd8b8d60fd469f0d5"
+    }
+  ],
+  "source": {
+    "article": "https://openai.com/index/perplexity-and-intelligence/",
+    "previous_feedback": "perplexity-and-intelligence.json",
+    "public_placement": "No public gallery placement authorized."
+  },
+  "analysis_attribution": "The quoted owner feedback is authoritative. The corrections below are proposed production practices, not extra owner observations or a completed assistant audition.",
+  "review_scope": {
+    "completed": [
+      "Owner feedback on V2",
+      "Exact artifact hashes and encoded video duration verified",
+      "Prior technical, sampled frame and subtitle checks"
+    ],
+    "not_performed": [
+      "Assistant complete normal-speed viewing",
+      "Assistant audition of the final mix"
+    ]
+  },
+  "findings": [
+    {
+      "id": "slow-delivery",
+      "evidence": "Owner explicitly reports speech is too slow. No numerical target rate or exact rejected timestamps were supplied.",
+      "correction": "Use conversational, brisk phrasing; shorten redundant words and overlong pauses. Audition two meaningfully different faster complete takes on a connected passage at actual playback speed, preserve emphasis and intelligibility, then time picture and captions to the chosen take. Do not merely speed up the entire soundtrack or prescribe a universal WPM."
+    },
+    {
+      "id": "insufficient-visual-appeal",
+      "evidence": "Owner reports the animation is not attractive enough. The exact visual defect has not been specified; eliminating fixed text and connecting objects in V2 did not establish high-quality aesthetics.",
+      "correction": "Compare substantially different rendered directions before full production. Assess composition, focal silhouettes, visual rhythm, material/graphic finish, transitions and intentional contrast at target size; prefer the more compelling treatment, revise weak passages and inspect adjacent motion. Continuous transformations alone do not prove aesthetic merit."
+    },
+    {
+      "id": "limited-acceptance",
+      "evidence": "Owner says the film is barely usable, not that it is a positive example.",
+      "correction": "Retain the private usable version without relabeling it as rejected or approved. Keep recommendation_eligible=false, do not publish or embed it as a showcase without new authorization and review. V1 remains rejected."
+    }
+  ],
+  "disposition": [
+    "Deliver this exact V2 for private practical use.",
+    "Keep V1 rejection unchanged.",
+    "Do not infer a preferred numeric speech rate or exact aesthetic style from this feedback.",
+    "Do not promote V2 as a high-quality positive example."
+  ]
+}

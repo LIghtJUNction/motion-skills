@@ -20,6 +20,8 @@ Treat liveliness as a heard performance requirement when the brief or feedback a
 
 The Perplexity film feedback in the director's `references/feedback/perplexity-and-intelligence.json` rejects a mechanical, unexpressive delivery. A different preset, faster rate or music bed is not evidence that this has been repaired. Compare actual connected takes and retain a performance decision separately from timing and loudness. Leave that decision pending if listening is unavailable; do not describe an unreviewed take as vivid or lively.
 
+The director feedback record `references/feedback/perplexity-and-intelligence-v2.json` also identifies overly slow speaking. For analogous work, audition at least two faster, natural connected takes using the actual terminology. Edit redundant wording and dead pauses before locking picture; retain contrast, qualifications and intelligibility. Do not choose an arbitrary universal speaking rate or treat time-stretching alone as a performance repair.
+
 ## Follow this production order
 
 1. **Audition the difficult sentence.** Include the hardest number and unit, a meaningful negation, and the unfamiliar term. Check the number's intended spoken form, whether the unit belongs to the quantity, and whether the negation changes the claim as intended. Resolve pronunciation before producing the full script.
