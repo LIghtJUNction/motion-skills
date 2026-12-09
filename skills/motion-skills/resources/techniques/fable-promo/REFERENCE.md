@@ -4,6 +4,8 @@
 
 Make one product idea survive a sequence of sharply different visual worlds. Keep the chosen contour, trajectory or spatial relationship recognizable at the cut while its material and meaning change. Let the viewer feel a measured opening, a tightening sequence of discoveries, and a spacious resolution.
 
+When studying a supplied example, read [the private reference boundary](../../../references/private-reference-boundary.md). Keep source observations separate from proposed production methods and publish only transferable instructions.
+
 Use the requested style directly, including its editorial rhythm. The collection's originality rule still requires newly authored content; it does not prohibit a user's explicit choice of cadence, match-cut grammar or series identity. The style name is an invocation alias, not a claim of affiliation.
 
 ## Keep spectacle frames clean
@@ -16,7 +18,7 @@ Keep requested skill coverage outside the picture. Combine techniques within an 
 
 1. Read the actual project or product material. Identify the audience, visible value, real objects or operations, and evidence supporting the claim. Resolve duration, aspect ratio and delivery from context. Label conceptual depictions; do not fabricate metrics or interfaces.
 2. Compare distinct ways of expressing this subject. Choose a contour, motion path, negative-space shape or spatial relationship that comes from the product. Write why it belongs to this topic. An arc, wordmark, centered object or dark background is optional.
-3. Define stable landmarks in normalized frame coordinates. For each visual world, identify where those landmarks land at the outgoing and incoming frames. Preserve scale, center of gravity and reading direction at the actual cut; allow motivated internal movement between cuts.
+3. Define the perceptual relationship and attention target, then locate meaningful landmarks in the final composition. A shared boundary or negative space can carry identity without an isolated hero object. Project through the actual camera and crop before comparing screen coordinates. Preserve the intended scale, region and reading direction at the cut; allow each world its own local movement.
 4. Invent visual interpretations from the product's behavior. Change the substance and explanatory idea as well as appearance. Design geometry, photographic or synthetic materials, diagrams, typography and any interface from this brief. Do not copy a reference's subject list, object order, composition or branded assets.
 
 A substitution test is required: cover the title and ask whether the principal visual transformations still explain this product. If any unrelated repository, service or object could replace it unchanged, rebuild the concept. A reusable silhouette mechanism is legitimate; an interchangeable film is not.
@@ -24,6 +26,12 @@ A substitution test is required: cover the title and ask whether the principal v
 For a music theme, identify the rhythm, phrase, performance response or change of feeling the viewer can actually follow through those transformations. Musical objects and note symbols establish a category; they do not by themselves establish that relationship. Apply the [RESONANCE rejection](../../../references/feedback/resonance.json) and the music-specific checks in [local motion and sound](references/rhythm-and-continuity.md#local-motion-and-sound).
 
 For mathematical, proportion-led or recursive subjects, read [ratio-driven montage](references/ratio-driven-montage.md). Declare the mathematical relation and its visible cut anchors separately. Let the relation survive changes of contour, topology, composition and material. Use the [ratio geometry helper](scripts/ratio-geometry.mjs) for golden division, a golden logarithmic spiral or an authored golden-angle disk arrangement when those constructions serve the subject.
+
+## Prove the visual worlds before expanding
+
+Read [world production](references/world-production.md) before implementing the full timeline. Choose the image-making route for each world, inspect actual assets or rendered material frames, and write a compact production card covering subject, environment, action, camera, cut and unresolved risk. Use simple geometry as final art only where the chosen graphic language supports it.
+
+Make a short adjacent passage with the intended final assets, including two contrasting world changes and a meaningful local action when the brief allows. Review keyframes, consecutive action frames and normal-speed playback separately. Repair weak material, flat composition, frozen action or a failed join before expanding. The passage tests the production method; its shot count and content do not prescribe the final film.
 
 ## Shape the rhythm
 

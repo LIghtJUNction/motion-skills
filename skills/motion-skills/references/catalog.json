@@ -73,9 +73,9 @@
     {
       "id": "fable-promo",
       "name": "Fable Promo",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "path": "skills/fable-promo",
-      "description": "Create a Fable-style promotional film when asked for “做一个 fable 宣传片风格的视频”, “Fable 风格宣传片” or “Fable-style promo”. Preserve a product-specific invariant across original media with precise match cuts, an accelerating middle and a quiet resolution; never reuse a template or example scene sequence.",
+      "description": "Create a Fable-style promotional film when asked for “做一个 fable 宣传片风格的视频”, “Fable 风格宣传片” or “Fable-style promo”. Build original visual worlds with usable assets, prove an adjacent passage, then carry a subject-specific relationship through precise match cuts, varied pace and a resolved ending.",
       "tags": [
         "fable",
         "match-cut",

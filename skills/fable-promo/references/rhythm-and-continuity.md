@@ -29,7 +29,7 @@ Create rhythm through contrast. Giving every shot one equal beat loses the progr
 
 Scale timing with the communication need. A dense technical diagram needs fewer simultaneous facts or a longer shot. A readable ending begins when text is fully sharp and stable, not at the beginning of its entrance. Do not multiply the whole edit by one duration factor without checking these holds.
 
-Record an actual edit list with integer frame boundaries for the chosen frame rate. Use seconds for composition and derived frame indices for export. Preserve half-open shot intervals so only the incoming shot owns a cut frame. Check the final frame separately.
+Record an actual edit list with integer frame boundaries for the chosen frame rate. Derive each shared cut time once from its frame index and reuse it for adjacent shots. Preserve half-open shot intervals so only the incoming shot owns a cut frame. The timing helper uses the incoming start as the shared boundary when decimal arithmetic differs within its tolerance. Check the final frame separately.
 
 ## Fast and fluid at playback speed
 
@@ -42,6 +42,10 @@ Judge the muted sequence at normal speed, then with its actual mix. The viewer s
 ## Register the match cut
 
 Identify a small set of meaningful landmarks: endpoints, a junction, a crest, an opening, or a trajectory crossing. Match their normalized frame positions between representations. Do not stretch a photograph or distort a product merely to fit a diagram; crop, stage or reauthor it when registration conflicts with the subject's integrity.
+
+Inspect the actual projected and cropped frames. Normalize coordinates for planning, then measure alignment in output pixels or in a space that preserves the output aspect ratio. A rotation in independently normalized x/y units can stretch a wide frame. Two matched landmarks can still leave the rest of a boundary, negative space or attention target wrong; compare the salient region as a whole. Let harmless local contour differences preserve the new material's character.
+
+Inspect masks and compositing around the boundary. Check fine edges, halos, clipped highlights, texture attachment, focus and overlap. A light shift can redirect attention even when the geometry stays registered. Use consecutive action frames and full playback to review those effects independently of the static match.
 
 At each cut, compare:
 

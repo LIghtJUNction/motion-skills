@@ -21,14 +21,17 @@ export function shotAt(time, shots) {
     ids.add(shot.id);
     finite(shot.start, 'shot.start'); finite(shot.end, 'shot.end');
     if (shot.end <= shot.start) throw new RangeError('Each shot must have positive duration.');
-    if (i && Math.abs(shot.start - shots[i - 1].end) > 1e-9) {
+    if (i && (shot.start <= shots[i - 1].start || Math.abs(shot.start - shots[i - 1].end) > 1e-9)) {
       throw new RangeError('Authored shots must be contiguous and ordered.');
     }
   }
-  const index = shots.findIndex(shot => time >= shot.start && time < shot.end);
+  // An accepted rounding difference must not leave two competing cut times.
+  // The incoming start owns each shared boundary, including progress below.
+  const endAt = index => index + 1 < shots.length ? shots[index + 1].start : shots[index].end;
+  const index = shots.findIndex((shot, index) => time >= shot.start && time < endAt(index));
   if (index < 0) return null;
   const shot = shots[index], localTime = time - shot.start;
-  return { shot, index, localTime, progress: localTime / (shot.end - shot.start) };
+  return { shot, index, localTime, progress: localTime / (endAt(index) - shot.start) };
 }
 
 export function transformPoint(value, matrix) {

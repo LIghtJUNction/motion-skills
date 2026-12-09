@@ -1,5 +1,11 @@
 # Composition and implementation
 
+## Choose how each world becomes an image
+
+Use [world production](world-production.md) to obtain usable footage, image layers, geometry or graphic material before expanding the edit. Author a representative final frame and its local action with the chosen route. Share output dimensions, frame rate, cut landmarks and presentation time across routes; preserve each medium's own material and optical behavior.
+
+Keep the source-time interval for footage separate from the edit clock. Verify decoding, crop, retiming and available frames before the shot enters the timeline. Use a still-image treatment only for motion that its layers or depth support. A camera move over one image does not supply articulated performance or changing contact.
+
 ## Give each mechanism a job
 
 The film owns the timeline, landmark positions and narrative. Optional child skills own only the operation assigned to them. Load the selected child's instructions and respect its evidence requirements.
@@ -22,11 +28,13 @@ This table is a mapping, not a suggested shot order. A film can use one, several
 
 Import `scripts/match-cut.mjs` as a plain JavaScript module. It has no dependencies and does not render a scene.
 
-`shotAt(time, shots)` accepts a finite time in seconds and a nonempty, contiguous, caller-authored array of `{id, start, end, ...}` objects. IDs are unique and intervals are positive. It returns `{shot, index, localTime, progress}` for `start <= time < end`, or `null` outside the sequence. Cuts belong to the incoming shot. Clamp intentionally in the calling renderer if a final held frame is needed beyond the edit.
+`shotAt(time, shots)` accepts a finite time in seconds and a nonempty, contiguous, caller-authored array of `{id, start, end, ...}` objects. IDs are unique and intervals are positive. It returns `{shot, index, localTime, progress}` or `null` outside the sequence. Starts must increase. Adjacent authored endpoints may differ by at most `1e-9` seconds; the incoming start is the single shared boundary for selection and progress, so the accepted rounding difference creates neither an overlap nor a gap. The last authored end remains exclusive. The returned `progress` uses that effective interval; `shot` remains the unchanged caller object. Clamp intentionally in the calling renderer if a final held frame is needed beyond the edit.
 
 `registerLandmarks(source, target)` accepts equal arrays of at least two corresponding `[x, y]` points in consistent units. It returns `{matrix, scale, rotation, rms}` for a least-squares translation, uniform scale and rotation. `matrix` follows Canvas2D's `[a, b, c, d, e, f]` order. `rotation` is in radians and `rms` uses the input coordinate units. Degenerate or nonfinite inputs are rejected.
 
-`transformPoint(point, matrix)` applies the returned affine transform to a point. Keep landmark order stable. A low residual measures geometric correspondence only; it does not certify that the two shots communicate the same idea.
+`transformPoint(point, matrix)` applies the returned affine transform to a point. Keep landmark order stable. Supply projected, cropped screen points in output pixels or another aspect-preserving coordinate space. Two distinct point pairs can fit exactly while the rest of the picture remains unrelated; inspect additional landmarks and the actual boundary. A low residual measures geometric correspondence only; it does not certify that the two shots communicate the same idea.
+
+The helper supplies timing and a 2D transform. The production renderer still owns asset loading, optical detail, articulation, deformation, masks, depth and clearance. Review the keyframe, local action and cut as separate observations. Run `node --test scripts/match-cut.test.mjs` from this package for the timing regressions; these tests make no visual-quality claim.
 
 Author actual schedules and landmarks in the product's source, not in the reusable package. The module contains no default shot lengths, colors, geometry, copy or soundtrack. It remains usable with Canvas, browser compositing, 3D renders or an offline editor.
 

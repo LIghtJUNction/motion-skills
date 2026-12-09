@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "9d7bd20a13579f322f0acb36b8c4f4774da1bcc2af0d6ef8a08e512a4b555e5e",
+  "catalogDigest": "a0579a1ad0478e11c9c6caa60508008c0640d03105b47371adf00bee33589198",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -77,7 +77,7 @@
     },
     {
       "id": "fable-promo",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "entry": "techniques/fable-promo/REFERENCE.md",
       "files": [
         {
@@ -88,9 +88,9 @@
         },
         {
           "path": "references/composition-and-implementation.md",
-          "sha256": "1c6013fa5e5c689070e872797d92b364d4c38364320a5e1a8702ed308ab9186b",
+          "sha256": "cf82f1ad463a3a173d45d2ea756690e82f58996dcf7ecc802e9ee8788fd6e226",
           "source": "references/composition-and-implementation.md",
-          "sourceSha256": "1c6013fa5e5c689070e872797d92b364d4c38364320a5e1a8702ed308ab9186b"
+          "sourceSha256": "cf82f1ad463a3a173d45d2ea756690e82f58996dcf7ecc802e9ee8788fd6e226"
         },
         {
           "path": "references/ratio-driven-montage.md",
@@ -100,15 +100,27 @@
         },
         {
           "path": "references/rhythm-and-continuity.md",
-          "sha256": "81d575e071974546d5ead80a40539ad122258d9cb66f226f737f5943a4676d76",
+          "sha256": "ac216a4de59a69b42ef7bf2d8666e1fdd9649e9716d2d832e984e2bf7ab9deb1",
           "source": "references/rhythm-and-continuity.md",
-          "sourceSha256": "5dd2c1d3d196321fdc1511b80b4354f82e42226ee015091c5a2f30fbd4cb483b"
+          "sourceSha256": "483a6b90cde6e7c831795f756b5410ae62d4bb5c6c02318386ff09f211140c08"
+        },
+        {
+          "path": "references/world-production.md",
+          "sha256": "dafea69219de223a9ddb7989b42bbd3863c1e8d5ccf9b778ab4e378de00c5854",
+          "source": "references/world-production.md",
+          "sourceSha256": "dafea69219de223a9ddb7989b42bbd3863c1e8d5ccf9b778ab4e378de00c5854"
         },
         {
           "path": "scripts/match-cut.mjs",
-          "sha256": "70550a4371529e7a5645dbeaba07704802cfa2791ac28bf7d08e0bd68f47f4c0",
+          "sha256": "433260555ef641eb1b1f924e8c1d46778e5d80771292b3b0bc29800b4c22c98f",
           "source": "scripts/match-cut.mjs",
-          "sourceSha256": "70550a4371529e7a5645dbeaba07704802cfa2791ac28bf7d08e0bd68f47f4c0"
+          "sourceSha256": "433260555ef641eb1b1f924e8c1d46778e5d80771292b3b0bc29800b4c22c98f"
+        },
+        {
+          "path": "scripts/match-cut.test.mjs",
+          "sha256": "b2220c167208d9a4a68eb07ee90fabdfe2d37bdf820bc9c8b92cbc3a1384a41b",
+          "source": "scripts/match-cut.test.mjs",
+          "sourceSha256": "b2220c167208d9a4a68eb07ee90fabdfe2d37bdf820bc9c8b92cbc3a1384a41b"
         },
         {
           "path": "scripts/ratio-geometry.mjs",
@@ -124,9 +136,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "f656c57728e2fd632916759330ddbb6e7dbf5af727fbd15c2d112e5d575c19ef",
+          "sha256": "fb372934e405661d5601614c6eb8c1ed9a1795b42c9c54ce9871bbc38a2abf60",
           "source": "SKILL.md",
-          "sourceSha256": "413d9317c798734932bb720f3f383e98204982b2e6e8300f37f587487260ad65"
+          "sourceSha256": "714852b65d956bc37d028cf523054bce1d72883f6296255b6420fb4f810bcd53"
         }
       ]
     },
