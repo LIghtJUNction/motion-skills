@@ -5,6 +5,10 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
+<a href="docs/finite.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/finite-2026-12-09/finite-preview.gif" alt="FINITE / 有限之形 — a perforated plate becomes a triangular mesh, displacement and computed stress fields, then a cantilever and a typographic mark. Silent 9.58-second time-compressed preview of the complete 30-second film with original sound." width="100%" />
+</a>
+
 <a href="studio/memory-in-motion/README.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/memory-in-motion-2026-12-09/memory-vram-swap-preview-v1.gif" alt="MEMORY / IN MOTION — RAM page exchanges, VRAM image reconstruction and swap retrieval. A 5.81-second silent excerpt opens the complete 40-second film with original sound." width="100%" />
 </a>
