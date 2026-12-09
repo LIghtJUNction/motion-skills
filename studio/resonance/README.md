@@ -1,26 +1,39 @@
-# RESONANCE / 共振
+# RESONANCE / 共振 — rejected example
 
-A 32-second music film with an original score. A guitar soundhole, record groove,
-speaker cone, drumhead, cymbal and written note share one circular landmark. The
-keyboard then opens into a playable helix; its sounding notes drive individual
-keys. The final ensemble contracts to the first note and its remaining sound.
+**Status: rejected. This film is not eligible for recommendation or promotional use.**
 
-## Direction
+The owner rejected the delivered 32-second film with this feedback:
 
-The edit uses the collection's `fable-promo` grammar: a recognizable subject,
-hard matched cuts between materially different worlds, shorter revisits in the
-middle, and a spacious ending. The shared circle belongs to actual musical
-objects. Their playing actions and surrounding surfaces change with the object.
-The film has no explanatory narration or recurring editorial labels.
+> 反面教材，很僵硬，不灵动，没有看到主题，有穿模
 
-The departure from an ordinary music visualizer is the exchange between playing,
-recording, amplification and notation. The visual climax unfolds individual
-piano keys into a spiral while the arpeggio plays them. At 15.5 seconds the score
-and the keys withdraw together; the downbeat at 16 seconds releases the tension.
-This is an artistic premise. Audience surprise and taste acceptance have not
-been measured.
+The [feedback record](../../skills/motion-skills/references/feedback/resonance.json)
+binds that verdict to the delivered MP4 and separates the owner's words from
+the assistant's diagnosis. Earlier positive frame-review conclusions and Keep
+decisions are withdrawn. The rendering source remains here to identify and
+reproduce the failed version; it has not been corrected into an accepted film.
 
-## Reproduce
+## What failed
+
+The edit substituted circular musical objects without establishing a clear
+musical development. Many playing gestures were small or mechanically timed.
+The planned suspension and release had no sufficiently clear visible handoff.
+These are assistant explanations of the owner's feedback, not additional
+statements attributed to the owner.
+
+Geometry checks also confirmed actual intersections. The first and last white
+keys overlap during early helix expansion and its return. The colored rings
+cross key surfaces in the ensemble passage. Depth buffering resolves front/back
+drawing order; it cannot prevent these solids from occupying the same space.
+
+## Historical direction
+
+The original plan used `fable-promo` match cuts between a guitar soundhole,
+record, speaker, drum, cymbal and notation, followed by a keyboard helix.
+A shared circular landmark and musical event times were implemented.
+Their presence did not establish a successful music-centered film.
+The plan's purpose and payoff fields describe intentions, not accepted results.
+
+## Reproduce the rejected version
 
 Use Python 3, FFmpeg, and the packages in `requirements.txt`. The title uses
 installed Noto Serif CJK and DejaVu Sans fonts on Linux; no font binaries or
@@ -31,45 +44,33 @@ python -m pip install -r studio/resonance/requirements.txt
 python studio/resonance/produce.py --output dist/resonance --workers 4
 ```
 
-The default export is 1080 × 1920 at 60 fps with H.264 video and 48 kHz stereo
-AAC. `produce.py` renders independent frame ranges concurrently, then joins the
-picture and encodes the continuous original mix once. It creates
-`dist/resonance/resonance-music.mp4` when invoked as above.
-
-For an individual composition or transition:
-
-```sh
-python studio/resonance/render.py --still 21.5 --out dist/resonance/helix.png
-python studio/resonance/render.py --start 13.3 --end 16.3 --width 540 --fps 30 \
-  --audio dist/resonance/mix.wav --out dist/resonance/transition.mp4
-```
+The export is 1080 × 1920 at 60 fps with H.264 video and 48 kHz stereo AAC.
+The command writes `dist/resonance/resonance-music.mp4`. It reproduces the
+rejected construction and does not certify a corrected result.
 
 ## Editable sources
 
 | File | Responsibility |
 | --- | --- |
-| `plan.json` | Shot timing, matching landmark, semantic events and final title hold |
+| `plan.json` | Historical shot timing, intentions and current rejection status |
 | `score.py` | Original synthesis, melody, harmony, percussion and mix |
-| `score-events.json` | Rendered note and percussion events consumed by picture |
+| `score-events.json` | Note and percussion events consumed by picture |
 | `scene.py` | Guitar, record player, speaker, drum, cymbal, notation and ending |
-| `piano.py` | Depth-buffered projected keyboard, helix and string ensemble |
+| `piano.py` | Projected keyboard and rings, including the diagnosed intersections |
 | `render.py` | Deterministic still and frame-range export |
-| `produce.py` | Complete audio and picture production |
+| `produce.py` | Audio and picture production |
+| `review.json` | Current rejection, open rework and withdrawn earlier assessments |
 
-The picture is original 2.5D artwork: analytic relief textures, projected meshes,
-Skia paths and a software depth buffer. The score is procedural synthesis with
-no external samples or borrowed melody. It uses a D-minor / Dm9 motif and a
-120 BPM arrangement, with distinct music and effect stems. Shared event times
-drive the visible attacks. The ring identities and material contrasts are
-compositional devices rather than a claim of a physically simulated instrument.
+## Review limits
 
-## Review scope
+The actual encoded file passed stream and decoding checks. Those results
+remain technical facts. Sampled frames, cut pairs and source geometry were
+inspected; complete normal-speed audiovisual perception and actual listening
+were not performed. No soundtrack verdict is inferred from the owner's reply.
 
-`review.json` records observations of the actual rendered frames and the
-encoded delivery. Signal measurements are recorded separately from listening.
-The production environment supplied frame inspection and audio measurement;
-full normal-speed audiovisual playback and actual listening remain unreviewed.
-No public media publication or owner approval is implied by the source commit.
+A replacement needs a changed musical premise and new rendered evidence for
+its action, handoffs and geometry. Extra polish or a renamed export does not
+reverse this verdict. No public media publication is authorized by this record.
 
-Generated MP4, PNG, WAV files and intermediate frame ranges belong in `dist/`
-or the ignored local `output/`, outside Git history.
+Generated MP4, PNG and WAV files belong in `dist/` or the ignored local
+`output/`, outside Git history. Keep the existing delivered media private.

@@ -119,6 +119,8 @@ Within this director, when the user says “做一个 fable 宣传片风格的�
 
 Treat follow-up feedback that the result missed the requested Fable style as a direction correction: load `fable-promo` and rebuild the visual worlds around its match-cut grammar. When the user also asks for changing backgrounds, plan environment, subject material, scale and viewpoint together. A reference can contribute a local gesture without fixing the entire film to one backdrop or repeated ornamental layer. The [print-bloom feedback record](references/feedback/print-bloom.json) binds this correction to the rejected version.
 
+For music-led spectacles, apply the [RESONANCE negative example](references/feedback/resonance.json): recognizable instruments and matched circles did not establish the theme, movement or spatial credibility. Build a perceptible musical relationship through the action and its handoffs; inspect it at phone size. Check solid clearance through the complete transformation separately from front/back drawing order. Previous static-frame approval cannot close these failures.
+
 For the optional routing helper, pass the exact request in `prompt`, a style alias in `style`, or `fable-promo` in `requested_skills`. A product merely named Fable does not request this style. Respect explicit exclusions; delivery-only requests continue to bypass production.
 
 ## Calibrate cute character requests

@@ -21,6 +21,8 @@ Keep requested skill coverage outside the picture. Combine techniques within an 
 
 A substitution test is required: cover the title and ask whether the principal visual transformations still explain this product. If any unrelated repository, service or object could replace it unchanged, rebuild the concept. A reusable silhouette mechanism is legitimate; an interchangeable film is not.
 
+For a music theme, identify the rhythm, phrase, performance response or change of feeling the viewer can actually follow through those transformations. Musical objects and note symbols establish a category; they do not by themselves establish that relationship. Apply the [RESONANCE rejection](../../../references/feedback/resonance.json) and the music-specific checks in [local motion and sound](references/rhythm-and-continuity.md#local-motion-and-sound).
+
 For mathematical, proportion-led or recursive subjects, read [ratio-driven montage](references/ratio-driven-montage.md). Declare the mathematical relation and its visible cut anchors separately. Let the relation survive changes of contour, topology, composition and material. Use the [ratio geometry helper](scripts/ratio-geometry.mjs) for golden division, a golden logarithmic spiral or an authored golden-angle disk arrangement when those constructions serve the subject.
 
 ## Shape the rhythm

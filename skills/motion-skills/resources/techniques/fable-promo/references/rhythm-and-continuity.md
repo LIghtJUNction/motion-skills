@@ -58,6 +58,12 @@ Small movements can animate a held composition: a trace develops, a light reveal
 
 Design an original pulse pattern against the new timeline. Accents may coincide with cuts or be intentionally offset; rhythmic tension is not equivalent to placing a hit on every transition. Thin the sound and movement as the message resolves. Inspect audio by listening; energy measurements alone do not establish instrument, mood or synchronization quality.
 
+For music-led work, carry an audible and visible relationship through the edit: a phrase can change voice, an action can trigger a response, or an established pattern can be interrupted and resolved. State which relationship the actual passage expresses. Driving every object with one activity envelope or replacing instruments at a shared contour is insufficient evidence. Test the key action at the intended phone width; nonzero parameter changes can still be imperceptible.
+
+When claiming anticipation, rest, release or a handoff, identify the unfinished action before the boundary and the visible consequence after it. Author preparation, contact and recovery separately where the gesture needs them; avoid mechanical reversal or a full displacement appearing instantly at an event onset. A quiet pose, stable camera or hard cut remains useful when its contribution is visible.
+
+For solid objects that fold, cross or interlock, inspect thickness and clearance throughout entry and return, including the risky intermediate frames. Correct occlusion from depth sorting or a Z-buffer does not prove that the solids avoid each other. Use openings, offsets, articulation or an avoidance path appropriate to the object. If a passage deliberately passes through matter, establish its non-solid or deforming behavior. The [RESONANCE feedback](../../../../references/feedback/resonance.json) records both actual intersections and the mistaken review that missed them.
+
 ## Reduced motion
 
 Keep the continuity idea while extending brief shots, reducing camera movement and limiting luminance changes. Let material contrast and composition carry interest. Deliver this adaptation explicitly when requested rather than silently removing the requested energetic cadence from the standard version.

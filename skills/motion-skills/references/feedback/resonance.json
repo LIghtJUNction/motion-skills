@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "resonance-2026-12-09",
+  "title": "RESONANCE / 共振",
+  "classification": "negative-example",
+  "status": "rejected",
+  "recommendation_eligible": false,
+  "promotional_publication_eligible": false,
+  "feedback_date": "2026-12-09",
+  "timezone": "Asia/Taipei",
+  "owner_feedback": {
+    "quote": "反面教材，很僵硬，不灵动，没有看到主题，有穿模",
+    "scope": "The delivered 32-second RESONANCE / 共振 film as a complete work.",
+    "specific_reasons_supplied": [
+      "Stiff movement",
+      "Lack of liveliness",
+      "Music theme not perceived",
+      "Intersecting geometry"
+    ],
+    "numeric_rating": null,
+    "source": "Owner reply to this film in the delivery conversation."
+  },
+  "artifact": {
+    "name": "resonance-music.mp4",
+    "sha256": "f9cc42d9d5730f646cc8bae791482c20bd91e3514ac44011a6673d6e358bea84",
+    "bytes": 10913586,
+    "duration_seconds": 32,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "source_directory": "studio/resonance",
+    "source_commit": "a437c8bef5d810b2f7c8682d2e5fd71f10603b55"
+  },
+  "analysis_attribution": "The owner supplied the four criticisms above. Timestamps, mechanisms and proposed corrections below are assistant findings from the delivered encoded frames, source and read-only geometry checks; they are not additional quotations or an inferred audio verdict.",
+  "review_scope": {
+    "completed": [
+      "Inspection of the actual encoded storyboards, cut pairs and local motion strips",
+      "Inspection of scene.py, piano.py, plan.json and the actual score-events.json",
+      "Read-only source-geometry checks at output frame times, including non-coplanar surface intersections"
+    ],
+    "not_performed": [
+      "Complete normal-speed audiovisual perception",
+      "Complete listening review"
+    ],
+    "limit": "Static samples and source analysis can establish specific visible or geometric defects. They do not establish full-speed expressive success, synchronization by ear or soundtrack quality."
+  },
+  "findings": [
+    {
+      "id": "music-objects-without-musical-development",
+      "evidence": "The first passages substitute a guitar soundhole, record, speaker, drumhead, cymbal and note at one circular landmark. Most motion reads a merged activity envelope or elapsed time. Individual MIDI notes drive the later piano keys, but a visible phrase or performance relationship does not carry through the earlier substitutions.",
+      "inference": "Object recognition and contour registration were mistaken for expression of the music theme.",
+      "correction": "Choose a musical relationship the viewer can follow, such as a phrase answered by another voice, a performance gesture and its result, or an authored build and release. Make that relationship survive the changes of medium. Instrument inventory, note icons and a final title cannot establish it by themselves."
+    },
+    {
+      "id": "weak-and-mechanical-performance",
+      "evidence": "The opening pick leaves before 1.1 s while the guitar shot lasts until 3.5 s. Small string, cone and cymbal changes carry most of the remaining playing action. The drumstick uses the absolute distance from an event time. Piano keys translate bodily along the axis, with their full event displacement at the note onset.",
+      "inference": "The important actions become hard to read at phone size; symmetric reversals and abrupt translations offer little distinct preparation, contact or recovery.",
+      "correction": "Make the action's cause, key pose and result perceptible at the intended display size. Where contact is the subject, author its preparation, impact and recovery separately and give articulated parts credible pivots and clearances. Choose amplitudes and timing for the current action; do not mandate large motion or spring overshoot everywhere."
+    },
+    {
+      "id": "planned-release-without-visible-handoff",
+      "evidence": "At 15.483, 15.500 and 15.983 s the encoded keyboard remains close to a flat circle; at 16 s the renderer switches to the speaker. The helix's main growth later follows an elapsed-time easing function, while note events affect local keys.",
+      "inference": "The plan's tension/release wording and shared clock were treated as proof of a visible musical consequence.",
+      "correction": "Identify the unresolved action immediately before a rest or cut and the visible result after it. A shared silhouette or event timestamp is insufficient. Keep editorial hard cuts and expressive abstraction when their actual relationship is readable."
+    },
+    {
+      "id": "solid-geometry-intersections",
+      "evidence": {
+        "source": "studio/resonance/piano.py, render_piano(), _keyboard(), _annulus(), _draw_faces()",
+        "white_key_overlap_samples_seconds": [
+          [
+            19.0666667,
+            19.2833333
+          ],
+          [
+            23.6333333,
+            23.6833333
+          ]
+        ],
+        "white_key_example": "At 19.0833 s the first and last white keys overlap by about 25.64 model units along their thickness axis; a white key is 28 units thick. These are sampled intervals, not exact continuous collision boundaries.",
+        "ring_example": "At 24.5 s a non-coplanar intersection of the orange ring and MIDI 93 key top surfaces projects near (209,879) in the 1080×1920 frame. Other ring/key surface intersections were found at 23.25, 23.55, 24, 25.5 and 26.7 s.",
+        "hidden_joint_limit": "Black-key bases also overlap white-key solids. Those mostly hidden joints are a separate modeling issue; their numerical overlap alone does not identify the viewer's visible complaint."
+      },
+      "cause": "Turn count increases before axial separation clears key thickness, and the reverse motion repeats that collision. Independently rotating solid rings share the keyboard's occupied radial region without openings or avoidance paths.",
+      "correction": "Check clearance along the entire deformation, including entry and return. Inspect real thickness and non-coplanar surface intersections in the risky interval, then verify the encoded region. Depth sorting and a Z-buffer only determine visible front surfaces; they do not remove collisions. Deliberate interpenetration must read as an authored non-solid or deforming event."
+    },
+    {
+      "id": "frame-review-overclaim",
+      "evidence": "The original review gave all 14 included shots Keep decisions while complete playback and listening remained pending. Instrument recognition, local speaker cleanup and repaired triangle visibility were promoted into a positive overall recommendation.",
+      "correction": "Withdraw those recommendations. Preserve narrow technical and frame observations as historical evidence only. Evaluate theme, expressive motion and spatial interaction separately, and leave unperformed playback/listening pending."
+    }
+  ],
+  "disposition": [
+    "The exact film is rejected and is ineligible for recommendation or promotional placement.",
+    "Earlier Keep decisions and positive reviewer conclusions are withdrawn as current creative judgments. Technical metadata remains factual.",
+    "Retain the existing private media; commit only text feedback and source disposition. Do not upload frames, clips or a negative-example media release.",
+    "This verdict does not ban circles, stable cameras, hard cuts, 2.5D, original synthesis or Fable grammar, and does not claim that every component was individually rated.",
+    "A replacement needs a changed musical premise and newly reviewed motion and geometry. Additional gloss, amplitude, cuts or labels alone do not resolve this rejection."
+  ]
+}

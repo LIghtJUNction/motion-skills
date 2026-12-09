@@ -100,9 +100,9 @@
         },
         {
           "path": "references/rhythm-and-continuity.md",
-          "sha256": "1bf715e7994144b66ed64f100bd97d0fa3cde2ff36eb349f0d4791cacd6faa9d",
+          "sha256": "81d575e071974546d5ead80a40539ad122258d9cb66f226f737f5943a4676d76",
           "source": "references/rhythm-and-continuity.md",
-          "sourceSha256": "8d92f28dbc13fa1af193ad06a623466e705bf14e5e93177c4704c6023ebf2f41"
+          "sourceSha256": "5dd2c1d3d196321fdc1511b80b4354f82e42226ee015091c5a2f30fbd4cb483b"
         },
         {
           "path": "scripts/match-cut.mjs",
@@ -124,9 +124,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "64953fe3ac22ae0a046648931fd4cd86ea3a5e2f85b23cf8212a28097b106261",
+          "sha256": "f656c57728e2fd632916759330ddbb6e7dbf5af727fbd15c2d112e5d575c19ef",
           "source": "SKILL.md",
-          "sourceSha256": "6f95ddf79fd387320d24711011898ed91bc5c654b5353202b5d512c76eba87b2"
+          "sourceSha256": "413d9317c798734932bb720f3f383e98204982b2e6e8300f37f587487260ad65"
         }
       ]
     },

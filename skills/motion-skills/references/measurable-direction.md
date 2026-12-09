@@ -23,7 +23,11 @@ Use a target tied to an inspected renderer. Focal length needs the camera's sens
 
 Give the subject a clear action and response. Choose the view that exposes their cause: the contact surface, changing boundary or relationship between parts. Keep details that identify the role readable at the intended size. A camera may remain still while the subject acts.
 
+For the action carrying the theme, inspect its cause, key pose and result at the smallest intended display size. Nonzero displacement, a smooth curve or an audio-driven parameter does not establish a perceptible performance. Adjust the action's timing, amplitude and view where needed; quiet gestures do not require exaggerated motion by default.
+
 Separate incompatible motion paths when the story permits. Put decorative falling elements behind a contact plane, reserve travel lanes, or define attachment and clearance envelopes. Check the full moving geometry, including deformation and motion-blur samples. Use actual contact constraints when an interaction needs collision; arbitrary separation must not hide the mechanism being explained.
+
+Check occupied volume and surface intersections separately from projected overlap and draw order. A Z-buffer can display mutually penetrating solids correctly. Before thick parts cross, establish clearance; maintain it through reversal and closure. Distinguish hidden assembly joints from unintended visible intersections, and inspect the encoded contact region. See the [RESONANCE geometry failure](feedback/resonance.json).
 
 Render the hardest relationship with real geometry, copy and materials before a full export. Inspect a settled state, the fastest movement and the handoff. Correct framing, subject size, focus and clipping in this pilot. Then inspect its short sequence at normal speed; still images cannot establish the pacing or performance.
 

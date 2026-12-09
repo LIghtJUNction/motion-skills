@@ -4,16 +4,17 @@
     "path": "dist/resonance/resonance-music.mp4",
     "sha256": "f9cc42d9d5730f646cc8bae791482c20bd91e3514ac44011a6673d6e358bea84"
   },
-  "reviewer": "Primary author and independent frame reviewer; no human taste approval claimed",
-  "intent": "Music becomes its instruments, recording surfaces and notation before its individual piano keys open into a sounding helix.",
-  "calibration": "Current brief: music-centered Fable spectacle. Applied the collection feedback against generic reskins, repeated labels and material-only circles; retained music-specific objects, playing gestures and an original helix.",
-  "comparison": "The earlier sampled speaker read as an off-center vortex. The revised encoded frame adds a centered convex dust cap, preserving the cone and fixed surround. The new frame has a clear speaker structure.",
-  "subtraction": "Removed two unrelated miniature score notes. In the decoded result the oversized note and staff remain readable and continue the circular match without those competing accents.",
+  "reviewer": "Primary author and two source/frame reviewers revisiting the owner's rejection; complete playback and listening remain unperformed.",
+  "intent": "Historical intent: music-led Fable spectacle. The delivered film did not meet the owner's theme, motion or spatial-quality expectations.",
+  "calibration": "Owner verdict: 反面教材，很僵硬，不灵动，没有看到主题，有穿模 This rejection supersedes prior internal Keep decisions.",
+  "comparison": "Re-examined actual encoded cut pairs and movement strips against the source and geometry. Musical-object recognition did not establish musical development; source-geometry checks confirmed white-key and ring/key intersections.",
+  "subtraction": "Earlier removal of small notes and repair of the speaker cap addressed local readability only. No newly accepted replacement or evidence that subtraction resolved the whole-film rejection is claimed.",
   "reviews": {
     "visual": {
       "status": "complete",
       "method": "encoded-frames",
-      "evidence": "Reviewed both encoded storyboards, all 13 paired cuts, the 16-frame helix development strip, plus native frame detail. This is a sampled-frame and compositional review only."
+      "evidence": "The sampled encoded-frame review is complete only in its stated scope. Reinspection found actual spatial failures, while source and sequence analysis identify weak thematic development and mechanical action. The owner's rejection is the current whole-film verdict. Prior positive frame interpretations do not establish motion or listening success.",
+      "verdict": "rejected"
     },
     "playback": {
       "status": "pending",
@@ -27,9 +28,9 @@
   "shots": [
     {
       "id": "pluck",
-      "decision": "keep",
+      "decision": "rework",
       "reviewed": true,
-      "reason": "The six strings, rosewood bridge and recessed soundhole read as a guitar at phone size. The warm timber field carries the instrument rather than a separate decorative panel. No text is present.",
+      "reason": "The music-theme action is weak: the pick leaves before 1.1 s and the remainder of the 3.5 s shot relies on small string movement. Instrument recognition did not establish a developing performance.",
       "samples": [
         {
           "at": 1.75,
@@ -37,13 +38,25 @@
           "observation": "The six strings, rosewood bridge and recessed soundhole read as a guitar at phone size. The warm timber field carries the instrument rather than a separate decorative panel. No text is present."
         }
       ],
-      "issues": []
+      "issues": [
+        {
+          "status": "open",
+          "observation": "The music-theme action is weak: the pick leaves before 1.1 s and the remainder of the 3.5 s shot relies on small string movement. Instrument recognition did not establish a developing performance.",
+          "required_evidence": "Changed rendered passage in the film's musical context, with the relevant theme, motion and geometry review. Whole-film rejection is not an individual verdict against every reusable mechanism."
+        }
+      ],
+      "previous_assessment": {
+        "decision": "keep",
+        "reviewed": true,
+        "reason": "The six strings, rosewood bridge and recessed soundhole read as a guitar at phone size. The warm timber field carries the instrument rather than a separate decorative panel. No text is present.",
+        "status": "withdrawn as a current creative recommendation; samples below are historical encoded-frame observations"
+      }
     },
     {
       "id": "vinyl",
-      "decision": "keep",
+      "decision": "rework",
       "reviewed": true,
-      "reason": "The cobalt deck, metal tonearm, concentric record and spindle identify a record player without wording. The soundhole-to-record cut preserves the circular focal region while changing the surrounding material.",
+      "reason": "A recognizable rotating record and matched circle do not make the previous musical phrase visibly continue into this scene.",
       "samples": [
         {
           "at": 5,
@@ -51,13 +64,25 @@
           "observation": "The cobalt deck, metal tonearm, concentric record and spindle identify a record player without wording. The soundhole-to-record cut preserves the circular focal region while changing the surrounding material."
         }
       ],
-      "issues": []
+      "issues": [
+        {
+          "status": "open",
+          "observation": "A recognizable rotating record and matched circle do not make the previous musical phrase visibly continue into this scene.",
+          "required_evidence": "Changed rendered passage in the film's musical context, with the relevant theme, motion and geometry review. Whole-film rejection is not an individual verdict against every reusable mechanism."
+        }
+      ],
+      "previous_assessment": {
+        "decision": "keep",
+        "reviewed": true,
+        "reason": "The cobalt deck, metal tonearm, concentric record and spindle identify a record player without wording. The soundhole-to-record cut preserves the circular focal region while changing the surrounding material.",
+        "status": "withdrawn as a current creative recommendation; samples below are historical encoded-frame observations"
+      }
     },
     {
       "id": "speaker",
-      "decision": "keep",
+      "decision": "rework",
       "reviewed": true,
-      "reason": "The revised centered dust cap, cone and fixed suspension ring are legible in the decoded frame. Perforated dark housing differentiates this playback surface from the record. No text competes with the cone.",
+      "reason": "Local speaker-cap cleanup and cone recognition do not establish expressive musical response or development through the edit.",
       "samples": [
         {
           "at": 7.75,
@@ -65,13 +90,25 @@
           "observation": "The revised centered dust cap, cone and fixed suspension ring are legible in the decoded frame. Perforated dark housing differentiates this playback surface from the record. No text competes with the cone."
         }
       ],
-      "issues": []
+      "issues": [
+        {
+          "status": "open",
+          "observation": "Local speaker-cap cleanup and cone recognition do not establish expressive musical response or development through the edit.",
+          "required_evidence": "Changed rendered passage in the film's musical context, with the relevant theme, motion and geometry review. Whole-film rejection is not an individual verdict against every reusable mechanism."
+        }
+      ],
+      "previous_assessment": {
+        "decision": "keep",
+        "reviewed": true,
+        "reason": "The revised centered dust cap, cone and fixed suspension ring are legible in the decoded frame. Perforated dark housing differentiates this playback surface from the record. No text competes with the cone.",
+        "status": "withdrawn as a current creative recommendation; samples below are historical encoded-frame observations"
+      }
     },
     {
       "id": "drum",
-      "decision": "keep",
+      "decision": "rework",
       "reviewed": true,
-      "reason": "The drumhead, chrome rim and ten fasteners remain clear; the stick tip reaches the visible strike region in the sampled 10-second frame. The broad pale environment contrasts with the preceding dark speaker. Heard synchronization is pending.",
+      "reason": "The stick follows a symmetric time-distance trajectory around the hit; distinct preparation, contact and recovery require rework and actual playback review.",
       "samples": [
         {
           "at": 10,
@@ -79,13 +116,25 @@
           "observation": "The drumhead, chrome rim and ten fasteners remain clear; the stick tip reaches the visible strike region in the sampled 10-second frame. The broad pale environment contrasts with the preceding dark speaker. Heard synchronization is pending."
         }
       ],
-      "issues": []
+      "issues": [
+        {
+          "status": "open",
+          "observation": "The stick follows a symmetric time-distance trajectory around the hit; distinct preparation, contact and recovery require rework and actual playback review.",
+          "required_evidence": "Changed rendered passage in the film's musical context, with the relevant theme, motion and geometry review. Whole-film rejection is not an individual verdict against every reusable mechanism."
+        }
+      ],
+      "previous_assessment": {
+        "decision": "keep",
+        "reviewed": true,
+        "reason": "The drumhead, chrome rim and ten fasteners remain clear; the stick tip reaches the visible strike region in the sampled 10-second frame. The broad pale environment contrasts with the preceding dark speaker. Heard synchronization is pending.",
+        "status": "withdrawn as a current creative recommendation; samples below are historical encoded-frame observations"
+      }
     },
     {
       "id": "cymbal",
-      "decision": "keep",
+      "decision": "rework",
       "reviewed": true,
-      "reason": "The brass radial reflection, raised central bell and central hole distinguish the cymbal from the drumhead while retaining the circular boundary. The edge shadow gives the thin plate a readable separation from its green field.",
+      "reason": "Material recognition and small cymbal movement do not establish a readable continuation of a musical gesture at phone scale.",
       "samples": [
         {
           "at": 11.75,
@@ -93,13 +142,25 @@
           "observation": "The brass radial reflection, raised central bell and central hole distinguish the cymbal from the drumhead while retaining the circular boundary. The edge shadow gives the thin plate a readable separation from its green field."
         }
       ],
-      "issues": []
+      "issues": [
+        {
+          "status": "open",
+          "observation": "Material recognition and small cymbal movement do not establish a readable continuation of a musical gesture at phone scale.",
+          "required_evidence": "Changed rendered passage in the film's musical context, with the relevant theme, motion and geometry review. Whole-film rejection is not an individual verdict against every reusable mechanism."
+        }
+      ],
+      "previous_assessment": {
+        "decision": "keep",
+        "reviewed": true,
+        "reason": "The brass radial reflection, raised central bell and central hole distinguish the cymbal from the drumhead while retaining the circular boundary. The edge shadow gives the thin plate a readable separation from its green field.",
+        "status": "withdrawn as a current creative recommendation; samples below are historical encoded-frame observations"
+      }
     },
     {
       "id": "notation",
-      "decision": "keep",
+      "decision": "rework",
       "reviewed": true,
-      "reason": "The single oversized notehead matches the former instrument boundary; staff lines locate it within musical notation. The two unrelated small notes were removed in the actual encoded frame. No editorial labels remain.",
+      "reason": "The oversized note carries the circular contour, but its identity and slight pulse do not express the actual phrase or a new musical consequence.",
       "samples": [
         {
           "at": 13,
@@ -107,13 +168,25 @@
           "observation": "The single oversized notehead matches the former instrument boundary; staff lines locate it within musical notation. The two unrelated small notes were removed in the actual encoded frame. No editorial labels remain."
         }
       ],
-      "issues": []
+      "issues": [
+        {
+          "status": "open",
+          "observation": "The oversized note carries the circular contour, but its identity and slight pulse do not express the actual phrase or a new musical consequence.",
+          "required_evidence": "Changed rendered passage in the film's musical context, with the relevant theme, motion and geometry review. Whole-film rejection is not an individual verdict against every reusable mechanism."
+        }
+      ],
+      "previous_assessment": {
+        "decision": "keep",
+        "reviewed": true,
+        "reason": "The single oversized notehead matches the former instrument boundary; staff lines locate it within musical notation. The two unrelated small notes were removed in the actual encoded frame. No editorial labels remain.",
+        "status": "withdrawn as a current creative recommendation; samples below are historical encoded-frame observations"
+      }
     },
     {
       "id": "piano",
-      "decision": "keep",
+      "decision": "rework",
       "reviewed": true,
-      "reason": "The hollow ring consists of individually separated ivory and raised black keys, with a sounding key highlighted. The clean blue stage separates this geometric interpretation from the preceding engraved note.",
+      "reason": "Individual sounding-key correspondence is a limited implemented mechanism. It does not overcome the rejected whole-film theme, and the keys translate without articulated pivots.",
       "samples": [
         {
           "at": 14.5,
@@ -121,13 +194,25 @@
           "observation": "The hollow ring consists of individually separated ivory and raised black keys, with a sounding key highlighted. The clean blue stage separates this geometric interpretation from the preceding engraved note."
         }
       ],
-      "issues": []
+      "issues": [
+        {
+          "status": "open",
+          "observation": "Individual sounding-key correspondence is a limited implemented mechanism. It does not overcome the rejected whole-film theme, and the keys translate without articulated pivots.",
+          "required_evidence": "Changed rendered passage in the film's musical context, with the relevant theme, motion and geometry review. Whole-film rejection is not an individual verdict against every reusable mechanism."
+        }
+      ],
+      "previous_assessment": {
+        "decision": "keep",
+        "reviewed": true,
+        "reason": "The hollow ring consists of individually separated ivory and raised black keys, with a sounding key highlighted. The clean blue stage separates this geometric interpretation from the preceding engraved note.",
+        "status": "withdrawn as a current creative recommendation; samples below are historical encoded-frame observations"
+      }
     },
     {
       "id": "suspension",
-      "decision": "keep",
+      "decision": "rework",
       "reviewed": true,
-      "reason": "Decoded frames immediately before, at and after 15.5 seconds retain the same ring center and outer boundary. The 15.75-second composition remains clear and restrained. The intended rest is checked as frame continuity and signal silence, not as a heard performance.",
+      "reason": "The cut samples remain close to a flat ring. The plan's visible-tension claim is not supported by a clear unfinished action.",
       "samples": [
         {
           "at": 15.75,
@@ -135,13 +220,25 @@
           "observation": "Decoded frames immediately before, at and after 15.5 seconds retain the same ring center and outer boundary. The 15.75-second composition remains clear and restrained. The intended rest is checked as frame continuity and signal silence, not as a heard performance."
         }
       ],
-      "issues": []
+      "issues": [
+        {
+          "status": "open",
+          "observation": "The cut samples remain close to a flat ring. The plan's visible-tension claim is not supported by a clear unfinished action.",
+          "required_evidence": "Changed rendered passage in the film's musical context, with the relevant theme, motion and geometry review. Whole-film rejection is not an individual verdict against every reusable mechanism."
+        }
+      ],
+      "previous_assessment": {
+        "decision": "keep",
+        "reviewed": true,
+        "reason": "Decoded frames immediately before, at and after 15.5 seconds retain the same ring center and outer boundary. The 15.75-second composition remains clear and restrained. The intended rest is checked as frame continuity and signal silence, not as a heard performance.",
+        "status": "withdrawn as a current creative recommendation; samples below are historical encoded-frame observations"
+      }
     },
     {
       "id": "speaker_drop",
-      "decision": "keep",
+      "decision": "rework",
       "reviewed": true,
-      "reason": "The speaker returns at the same registered circle after the held key ring. Its housing, centered cap and cone survive the cut without a frame-position reset. Actual listening remains pending.",
+      "reason": "Circle registration is visible, but it does not establish the promised release of tension from the preceding static ring.",
       "samples": [
         {
           "at": 16.5,
@@ -149,13 +246,25 @@
           "observation": "The speaker returns at the same registered circle after the held key ring. Its housing, centered cap and cone survive the cut without a frame-position reset. Actual listening remains pending."
         }
       ],
-      "issues": []
+      "issues": [
+        {
+          "status": "open",
+          "observation": "Circle registration is visible, but it does not establish the promised release of tension from the preceding static ring.",
+          "required_evidence": "Changed rendered passage in the film's musical context, with the relevant theme, motion and geometry review. Whole-film rejection is not an individual verdict against every reusable mechanism."
+        }
+      ],
+      "previous_assessment": {
+        "decision": "keep",
+        "reviewed": true,
+        "reason": "The speaker returns at the same registered circle after the held key ring. Its housing, centered cap and cone survive the cut without a frame-position reset. Actual listening remains pending.",
+        "status": "withdrawn as a current creative recommendation; samples below are historical encoded-frame observations"
+      }
     },
     {
       "id": "vinyl_reprise",
-      "decision": "keep",
+      "decision": "rework",
       "reviewed": true,
-      "reason": "The returning deck and rotating coral record label remain recognizable in the shorter passage. The paired cut frames preserve the music object and circle instead of adding explanatory text.",
+      "reason": "The shortened return repeats a recognizable object without showing a new musical relationship.",
       "samples": [
         {
           "at": 17.633333333333333,
@@ -163,13 +272,25 @@
           "observation": "The returning deck and rotating coral record label remain recognizable in the shorter passage. The paired cut frames preserve the music object and circle instead of adding explanatory text."
         }
       ],
-      "issues": []
+      "issues": [
+        {
+          "status": "open",
+          "observation": "The shortened return repeats a recognizable object without showing a new musical relationship.",
+          "required_evidence": "Changed rendered passage in the film's musical context, with the relevant theme, motion and geometry review. Whole-film rejection is not an individual verdict against every reusable mechanism."
+        }
+      ],
+      "previous_assessment": {
+        "decision": "keep",
+        "reviewed": true,
+        "reason": "The returning deck and rotating coral record label remain recognizable in the shorter passage. The paired cut frames preserve the music object and circle instead of adding explanatory text.",
+        "status": "withdrawn as a current creative recommendation; samples below are historical encoded-frame observations"
+      }
     },
     {
       "id": "cymbal_reprise",
-      "decision": "keep",
+      "decision": "rework",
       "reviewed": true,
-      "reason": "The returning brass plate retains the same center and outer boundary, with its reflection in a new orientation. Its physical identity is still clear in the short revisit.",
+      "reason": "A new reflection orientation and matched boundary do not establish a distinct musical development.",
       "samples": [
         {
           "at": 18.633333333333333,
@@ -177,13 +298,25 @@
           "observation": "The returning brass plate retains the same center and outer boundary, with its reflection in a new orientation. Its physical identity is still clear in the short revisit."
         }
       ],
-      "issues": []
+      "issues": [
+        {
+          "status": "open",
+          "observation": "A new reflection orientation and matched boundary do not establish a distinct musical development.",
+          "required_evidence": "Changed rendered passage in the film's musical context, with the relevant theme, motion and geometry review. Whole-film rejection is not an individual verdict against every reusable mechanism."
+        }
+      ],
+      "previous_assessment": {
+        "decision": "keep",
+        "reviewed": true,
+        "reason": "The returning brass plate retains the same center and outer boundary, with its reflection in a new orientation. Its physical identity is still clear in the short revisit.",
+        "status": "withdrawn as a current creative recommendation; samples below are historical encoded-frame observations"
+      }
     },
     {
       "id": "piano_helix",
-      "decision": "keep",
+      "decision": "rework",
       "reviewed": true,
-      "reason": "Sixteen decoded samples across 19–23 seconds show the key ring opening into a vertical helix with readable front/back overlap and individual sounding keys. The surface no longer has the earlier triangle cracks. This is 2.5D artwork.",
+      "reason": "Actual white-key solids intersect during early unfolding. Main helix growth is time-eased, while the musical event mapping remains local to individual keys.",
       "samples": [
         {
           "at": 21,
@@ -191,13 +324,25 @@
           "observation": "Sixteen decoded samples across 19–23 seconds show the key ring opening into a vertical helix with readable front/back overlap and individual sounding keys. The surface no longer has the earlier triangle cracks. This is 2.5D artwork."
         }
       ],
-      "issues": []
+      "issues": [
+        {
+          "status": "open",
+          "observation": "Actual white-key solids intersect during early unfolding. Main helix growth is time-eased, while the musical event mapping remains local to individual keys.",
+          "required_evidence": "Changed rendered passage in the film's musical context, with the relevant theme, motion and geometry review. Whole-film rejection is not an individual verdict against every reusable mechanism."
+        }
+      ],
+      "previous_assessment": {
+        "decision": "keep",
+        "reviewed": true,
+        "reason": "Sixteen decoded samples across 19–23 seconds show the key ring opening into a vertical helix with readable front/back overlap and individual sounding keys. The surface no longer has the earlier triangle cracks. This is 2.5D artwork.",
+        "status": "withdrawn as a current creative recommendation; samples below are historical encoded-frame observations"
+      }
     },
     {
       "id": "resonator",
-      "decision": "keep",
+      "decision": "rework",
       "reviewed": true,
-      "reason": "The decoded ensemble retains the recognizable piano rim and two string-bearing rings. The 22.983-to-23-second pair preserves the helix geometry while changing the stage; the 27.483-second sample returns to one front-facing ring.",
+      "reason": "The helix return intersects at its ends, and solid colored rings intersect piano-key surfaces; the depth buffer did not remove these collisions.",
       "samples": [
         {
           "at": 25.25,
@@ -205,13 +350,25 @@
           "observation": "The decoded ensemble retains the recognizable piano rim and two string-bearing rings. The 22.983-to-23-second pair preserves the helix geometry while changing the stage; the 27.483-second sample returns to one front-facing ring."
         }
       ],
-      "issues": []
+      "issues": [
+        {
+          "status": "open",
+          "observation": "The helix return intersects at its ends, and solid colored rings intersect piano-key surfaces; the depth buffer did not remove these collisions.",
+          "required_evidence": "Changed rendered passage in the film's musical context, with the relevant theme, motion and geometry review. Whole-film rejection is not an individual verdict against every reusable mechanism."
+        }
+      ],
+      "previous_assessment": {
+        "decision": "keep",
+        "reviewed": true,
+        "reason": "The decoded ensemble retains the recognizable piano rim and two string-bearing rings. The 22.983-to-23-second pair preserves the helix geometry while changing the stage; the 27.483-second sample returns to one front-facing ring.",
+        "status": "withdrawn as a current creative recommendation; samples below are historical encoded-frame observations"
+      }
     },
     {
       "id": "resolve",
-      "decision": "keep",
+      "decision": "rework",
       "reviewed": true,
-      "reason": "The final cut preserves the circular boundary, then the circle shrinks and acquires a stem. By 29 seconds the Chinese title and spaced English title are sharp; the ending keeps both inside the frame with no recurrent labels.",
+      "reason": "The ending's note and title are readable, but that static evidence does not resolve the owner's failure to perceive the music theme.",
       "samples": [
         {
           "at": 29.75,
@@ -219,7 +376,19 @@
           "observation": "The final cut preserves the circular boundary, then the circle shrinks and acquires a stem. By 29 seconds the Chinese title and spaced English title are sharp; the ending keeps both inside the frame with no recurrent labels."
         }
       ],
-      "issues": []
+      "issues": [
+        {
+          "status": "open",
+          "observation": "The ending's note and title are readable, but that static evidence does not resolve the owner's failure to perceive the music theme.",
+          "required_evidence": "Changed rendered passage in the film's musical context, with the relevant theme, motion and geometry review. Whole-film rejection is not an individual verdict against every reusable mechanism."
+        }
+      ],
+      "previous_assessment": {
+        "decision": "keep",
+        "reviewed": true,
+        "reason": "The final cut preserves the circular boundary, then the circle shrinks and acquires a stem. By 29 seconds the Chinese title and spaced English title are sharp; the ending keeps both inside the frame with no recurrent labels.",
+        "status": "withdrawn as a current creative recommendation; samples below are historical encoded-frame observations"
+      }
     }
   ],
   "discarded": [],
@@ -245,7 +414,26 @@
     "loudness_range_lu": 3.7,
     "source": "encoded AAC stream"
   },
-  "owner_acceptance": "not requested or collected",
+  "owner_acceptance": "rejected",
   "public_media_publication": false,
-  "completion_state": "rendered-and-frame-reviewed; complete playback and listening pending"
+  "completion_state": "rejected-negative-example; creative rework required; complete playback and listening remain unperformed",
+  "classification": "negative-example",
+  "status": "rejected",
+  "recommendation_eligible": false,
+  "promotional_publication_eligible": false,
+  "feedback_record": "../../skills/motion-skills/references/feedback/resonance.json",
+  "owner_feedback": {
+    "quote": "反面教材，很僵硬，不灵动，没有看到主题，有穿模",
+    "date": "2026-12-09",
+    "scope": "Complete delivered film; specific failure mechanisms below are assistant diagnosis."
+  },
+  "previous_assessment": {
+    "reviewer": "Primary author and independent frame reviewer; no human taste approval claimed",
+    "intent": "Music becomes its instruments, recording surfaces and notation before its individual piano keys open into a sounding helix.",
+    "calibration": "Current brief: music-centered Fable spectacle. Applied the collection feedback against generic reskins, repeated labels and material-only circles; retained music-specific objects, playing gestures and an original helix.",
+    "comparison": "The earlier sampled speaker read as an off-center vortex. The revised encoded frame adds a centered convex dust cap, preserving the cone and fixed surround. The new frame has a clear speaker structure.",
+    "subtraction": "Removed two unrelated miniature score notes. In the decoded result the oversized note and staff remain readable and continue the circular match without those competing accents.",
+    "completion_state": "rendered-and-frame-reviewed; complete playback and listening pending",
+    "status": "Historical frame-only assessment. All prior Keep recommendations and positive whole-film conclusions are withdrawn."
+  }
 }

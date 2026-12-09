@@ -10,9 +10,9 @@
   "tonal_center": "D minor / Dm9",
   "break": [
     15.5,
-    16.0
+    16
   ],
-  "coda": 28.0,
+  "coda": 28,
   "anchor": {
     "x": 540,
     "y": 990,
@@ -226,11 +226,12 @@
     "departure": "The same sounding note becomes recording, playback, percussion, notation, and an impossible keyboard in matched physical worlds.",
     "resolution": "One shared note/event timeline drives sound attacks, key motion and membrane displacement.",
     "payoff": "Music is perceived as material and movement; the single rest changes both sound and physical tension.",
-    "audience_evidence": "not collected",
+    "audience_evidence": "Owner rejected the delivered film: 反面教材，很僵硬，不灵动，没有看到主题，有穿模",
     "copy": [
       "RESONANCE",
       "共振"
-    ]
+    ],
+    "intent_status": "Historical plan for a rejected artifact. Purpose, departure, resolution and payoff describe intended behavior, not achieved audience results."
   },
   "schema_version": 1,
   "video": {
@@ -304,5 +305,7 @@
         "height": 270
       }
     }
-  ]
+  ],
+  "production_status": "rejected-negative-example",
+  "feedback_record": "../../skills/motion-skills/references/feedback/resonance.json"
 }
