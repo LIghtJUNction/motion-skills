@@ -1,4 +1,4 @@
 interface:
   display_name: "Reactive Icon Field"
-  short_description: "Let a real interaction drive a restrained ambient response"
-  default_prompt: "Use $reactive-icon-field to design clear state feedback and a product-specific response around a focused control."
+  short_description: "Design event feedback and continuous loading motion"
+  default_prompt: "Use $reactive-icon-field to design clear local state feedback or a continuous loading loop tied to the operation and its real outcome."

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "b2de7072fab5497b1cc0fd524b24a0783f65d29b83e02f1ed5cbd605c86de157",
+  "catalogDigest": "9d7bd20a13579f322f0acb36b8c4f4774da1bcc2af0d6ef8a08e512a4b555e5e",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -638,7 +638,7 @@
     },
     {
       "id": "reactive-icon-field",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "entry": "techniques/reactive-icon-field/REFERENCE.md",
       "files": [
         {
@@ -654,6 +654,12 @@
           "sourceSha256": "53708a9eaedf5bc658dfe37da60b6e376f30968d3f5cbdcfeabd7312b65dfd74"
         },
         {
+          "path": "references/loading-loops.md",
+          "sha256": "1a7a4b267f4f7c15b729a4bebfd45299baac4cae6de333e73cef1a2a5f0058e5",
+          "source": "references/loading-loops.md",
+          "sourceSha256": "1a7a4b267f4f7c15b729a4bebfd45299baac4cae6de333e73cef1a2a5f0058e5"
+        },
+        {
           "path": "references/propagation.md",
           "sha256": "9f81523c67489efeae244c071d1eca0cd3293389152d7cddae0385c0eb5bbf84",
           "source": "references/propagation.md",
@@ -666,6 +672,18 @@
           "sourceSha256": "542ceb47277dc5e5040252cb70e9d6def3f6e545bd2c2bbe87e87fc741a8ddf7"
         },
         {
+          "path": "scripts/cycle-motion.mjs",
+          "sha256": "9c53df66d018e7c0e4a26106f351f18c8d02a854e472ea7e5e5cb03d620f5061",
+          "source": "scripts/cycle-motion.mjs",
+          "sourceSha256": "9c53df66d018e7c0e4a26106f351f18c8d02a854e472ea7e5e5cb03d620f5061"
+        },
+        {
+          "path": "scripts/cycle-motion.test.mjs",
+          "sha256": "35b9aac96ac4d6bed3752fff304603462a1a32ea453e99609a0a8a5c121e512e",
+          "source": "scripts/cycle-motion.test.mjs",
+          "sourceSha256": "35b9aac96ac4d6bed3752fff304603462a1a32ea453e99609a0a8a5c121e512e"
+        },
+        {
           "path": "scripts/reactive-field.mjs",
           "sha256": "bdfc89b784ef425ab2bbcbb969a8b4e84b85ee6a7e4f15d813a6823e9bff3d25",
           "source": "scripts/reactive-field.mjs",
@@ -673,9 +691,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "78920f0f6668eba1b62157dbdefc40e20155cda678cc0d44df97e930ead1e217",
+          "sha256": "717b24b214a693fb5471af4018aa6f0b7655a570fd3970ab26380fd63a05ebb7",
           "source": "SKILL.md",
-          "sourceSha256": "cc8fe926f43fd86c22ee6cff33fd3d4160361e5c9761a968957dab540ae7f169"
+          "sourceSha256": "5260513e307ed34462e3867f64d7b2556eb059dc382b7ca899cd92ea73ce712d"
         }
       ]
     },

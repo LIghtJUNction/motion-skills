@@ -366,20 +366,24 @@
     {
       "id": "reactive-icon-field",
       "name": "Reactive Icon Field",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "path": "skills/reactive-icon-field",
-      "description": "Connect verified events to bounded local and surrounding feedback, coherent boundary treatments and auxiliary views; separate activity, material motion and measured progress.",
+      "description": "Connect verified events and pending operations to bounded local feedback; share phase, paths and geometry across loading loops while preserving truthful status, interruption and reduced motion.",
       "tags": [
         "interaction",
         "feedback",
         "events",
-        "propagation"
+        "propagation",
+        "loading",
+        "loops",
+        "phase"
       ],
       "preview": "skills/reactive-icon-field/assets/templates/reference.svg",
       "kind": "visual",
       "routing": {
         "goals": [
-          "interaction-feedback"
+          "interaction-feedback",
+          "loading-feedback"
         ],
         "requires_any": [
           [
@@ -387,7 +391,14 @@
           ]
         ],
         "role": "primary"
-      }
+      },
+      "style_aliases": [
+        "加载动效",
+        "循环加载",
+        "状态微动效",
+        "loading loops",
+        "cyclic feedback"
+      ]
     },
     {
       "id": "palette-led-montage",

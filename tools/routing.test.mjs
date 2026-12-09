@@ -608,3 +608,24 @@ test('updating motion methods selects authoring unless an explicit mode override
     assert.equal(route({ prompt, goals: ['subtitle-collage'] }).mode, 'produce');
   }
 });
+
+test('loading feedback requires inspected state events and keeps exclusions', () => {
+  const goals = ['loading-feedback'];
+  assert.deepEqual(ids(route({ goals, assets: [] })), []);
+  assert.deepEqual(ids(route({ goals, assets: [asset('feedback-events', 'planned')] })), []);
+  assert.deepEqual(ids(route({ goals, assets: [asset('feedback-events')] })), ['reactive-icon-field']);
+  assert.deepEqual(ids(route({ goals, assets: [asset('feedback-events')], avoid_skills: ['reactive-icon-field'] })), []);
+  for (const style of ['加载动效', '循环加载', '状态微动效', 'loading loops', 'cyclic feedback']) {
+    assert.deepEqual(ids(route({ style, assets: [asset('feedback-events')] })), ['reactive-icon-field']);
+  }
+});
+
+test('learning cyclic feedback stays in method authoring without producing media', () => {
+  const result = route({
+    prompt: '更新 motion skills，学习循环加载动效',
+    goals: ['loading-feedback'],
+    assets: [asset('feedback-events')],
+  });
+  assert.equal(result.mode, 'create-skill');
+  assert.deepEqual(ids(result), ['create-motion-skill']);
+});

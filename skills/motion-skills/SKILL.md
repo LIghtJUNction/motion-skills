@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Manually invoke this director to create a product-specific promotional video, transform ordinary footage into an artwork with a custom algorithm, create a science or educational explainer, direct voiced character comedy, explain a technical mechanism, demonstrate real interactions, design voiceover, captions and sound, direct reflective subtitle collages with contemplative music, direct illustrated essays where character action and words share the story, create or update a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; design meaningful surprise from audience expectations, an observable departure and a worthwhile payoff. Prohibit template substitution and decorative effects without a purpose.
+description: Manually invoke this director to create a product-specific promotional video, transform ordinary footage into an artwork with a custom algorithm, create a science or educational explainer, direct voiced character comedy, explain a technical mechanism, demonstrate real interactions, design cyclic loading and state feedback, design voiceover, captions and sound, direct reflective subtitle collages with contemplative music, direct illustrated essays where character action and words share the story, create or update a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; design meaningful surprise from audience expectations, an observable departure and a worthwhile payoff. Prohibit template substitution and decorative effects without a purpose.
 disable-model-invocation: true
 ---
 
@@ -41,6 +41,14 @@ Accept natural language after the skill name. The user can provide a product or 
 Read [references/catalog.json](references/catalog.json). Run `node scripts/list-skills.mjs` from this package for availability. Installing only this entry point includes an offline technique resource library; its children are not registered as additional global skills. Load the returned `path` for each selected technique, then only its relevant linked references. Resolve helper and asset paths relative to `package_root`. Do not assume that a child is a sibling or that its instruction file is named `SKILL.md`.
 
 The resolver prefers a separately installed sibling with the exact frontmatter `name`, including host-renamed `skill-*` directories. It rejects duplicate identities before considering bundled resources. When no sibling exists, it uses the integrity-checked `resources/techniques/<id>/REFERENCE.md` copy. It never downloads code or installs children. See [references/installation.md](references/installation.md) for the single-entry package and failure behavior.
+
+## Direct compact activity feedback
+
+For 加载动效、循环加载、状态微动效 or compact loading indicators, select `reactive-icon-field` and read [cyclic loading and state feedback](resources/techniques/reactive-icon-field/references/loading-loops.md). Derive `loading-feedback` or `interaction-feedback` from the brief and supply inspected `feedback-events` with the target, pending condition and actual or explicitly illustrative terminal-event contract.
+
+Choose the mechanism for the operation: path travel, delayed highlights, waves, supported oscillation, connected projection, folding or local deformation. Share the clock, geometry and attachment constraints; inspect the repeat and interruption at the actual display size. Use static readable status for reduced motion, and derive progress or success only from the real process state.
+
+A request to learn these methods extends the existing package through `create-skill`. Keep the update to reusable methods and code unless the user also requests a production deliverable.
 
 ## Direct reflective subtitle films
 
