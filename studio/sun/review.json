@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "sun-2026-12-10",
+  "classification": "positive-example",
+  "status": "approved",
+  "recommendation_eligible": true,
+  "feedback_date": "2026-12-10",
+  "owner_feedback": {
+    "quote": "这个我给到优秀，放readme里面!",
+    "rating": "excellent",
+    "numeric_rating": null,
+    "scope": "The delivered original 88-second film, not a separate aesthetic rating of its GIF or every individual technique."
+  },
+  "artifacts": [
+    {
+      "role": "source-or-subtitles",
+      "name": "Motion-Skills-Sun-source.zip",
+      "bytes": 55767,
+      "sha256": "f47f3a622942384587648b7b547990cfce68a72e792358c2a9e40bc30f0d8ce5",
+      "release": "sun-2026-12-10"
+    },
+    {
+      "role": "derived-gallery-preview",
+      "name": "Motion-Skills-Sun.gif",
+      "bytes": 9283024,
+      "sha256": "1db2e0837544fcc95cc7ca0a872bf176afb8e6ee447c1ed994f55147a27b9cb7",
+      "release": "sun-2026-12-10"
+    },
+    {
+      "role": "approved-film",
+      "name": "Motion-Skills-Sun.mp4",
+      "bytes": 104458323,
+      "sha256": "6dfdffdcb591be7e6cbb9c10558cf10d05bf9a064e354553138c44b5121ee4ad",
+      "release": "sun-2026-12-10"
+    },
+    {
+      "role": "source-or-subtitles",
+      "name": "Motion-Skills-Sun.zh-CN.srt",
+      "bytes": 2791,
+      "sha256": "8ef6668b56ee2c3c40d98a7cc61a84f5f7adb97add1b4b8bbf0bd11b72e98f08",
+      "release": "sun-2026-12-10"
+    }
+  ],
+  "review_scope": {
+    "completed": [
+      "Owner acceptance of the delivered film",
+      "Original files compared with published asset SHA-256 digests",
+      "GIF container inspected; original delivery performed frame and duration checks"
+    ],
+    "not_performed": [
+      "Independent complete real-time listening or playback in the publication session",
+      "Separate owner rating of the preview"
+    ]
+  },
+  "assistant_observation": "A persistent orange focal point and purposeful match cuts connect contrasting visual worlds; the default picture omits explanatory narration and keeps the technique index optional. This describes the production choice, not an additional owner statement."
+}

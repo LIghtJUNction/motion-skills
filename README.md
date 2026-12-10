@@ -5,8 +5,8 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 <!-- Motion Skills: animated exhibition. Editable scenes and link map: studio/gallery/. -->
 
 <!-- github-gif-gallery:start -->
-<a href="studio/print-metamorph/README.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/print-metamorph-2026-12-09/print-metamorph-preview.gif" alt="PRINT / metamorph — print across programming languages, assembly, WAT and mathematical forms. A 7.2-second silent preview links to the complete 36-second film with original sound. 点击观看完整有声影片。" width="100%" />
+<a href="studio/sun/README.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/sun-2026-12-10/Motion-Skills-Sun.gif" alt="Motion Skills · Sun / 逐日 — one orange dot travels through typography, paper, mechanics, painted landscapes, character animation and luminous fibers. A 12.54-second silent preview opens the original 88-second film with sound. 点击观看完整有声影片。" width="100%" />
 </a>
 
 <a href="docs/finite.md">

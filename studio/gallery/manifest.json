@@ -109,18 +109,12 @@
     }
   ],
   "hero": {
-    "release": "microcosmic-bloom-2026-12-09",
-    "asset": "microcosmic-bloom-preview.gif",
-    "href": "docs/microcosmic-bloom.md",
-    "alt": "Microcosmic Bloom — supplied droplet footage becomes growing gold, blue-violet, layered cyan and glass-bead sculptures. This seven-second synchronized source/result preview opens the complete 32-second film with original sound."
+    "release": "sun-2026-12-10",
+    "asset": "Motion-Skills-Sun.gif",
+    "href": "studio/sun/README.md",
+    "alt": "Motion Skills · Sun / 逐日 — one orange dot travels through typography, paper, mechanics, painted landscapes, character animation and luminous fibers. A 12.54-second silent preview opens the original 88-second film with sound. 点击观看完整有声影片。"
   },
   "featured": [
-    {
-      "release": "print-metamorph-2026-12-09",
-      "asset": "print-metamorph-preview.gif",
-      "href": "studio/print-metamorph/README.md",
-      "alt": "PRINT / metamorph — print across programming languages, assembly, WAT and mathematical forms. A 7.2-second silent preview links to the complete 36-second film with original sound. 点击观看完整有声影片。"
-    },
     {
       "release": "material-playground-2026-12-09",
       "asset": "material-playground-preview.gif",
@@ -132,6 +126,12 @@
       "asset": "aperture-preview.gif",
       "href": "docs/aperture.md",
       "alt": "APERTURE — spatial lines become a structural frame, precision iris, finished materials and light. This chronological preview opens the complete 40-second film with original sound. 从线到光：点击观看完整制作过程与最终成品。"
+    },
+    {
+      "release": "microcosmic-bloom-2026-12-09",
+      "asset": "microcosmic-bloom-preview.gif",
+      "href": "docs/microcosmic-bloom.md",
+      "alt": "Microcosmic Bloom — supplied droplet footage becomes growing gold, blue-violet, layered cyan and glass-bead sculptures. This seven-second synchronized source/result preview opens the complete 32-second film with original sound."
     },
     {
       "release": "loss-film-2026-12-09",

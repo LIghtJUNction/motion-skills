@@ -1,0 +1,6 @@
+.venv/
+*.so
+*.gif
+*.png
+/machine
+/craftshade
