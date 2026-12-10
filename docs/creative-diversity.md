@@ -46,7 +46,7 @@ node tools/check-creativity.mjs \
 
 Use [review-template.json](../tests/creativity/review-template.json) to record the visual review. Copy the reported `candidateDigest` and `rendererDigest` into the review only after opening the corresponding evidence. The candidate digest binds the candidate JSON, repository's neutral briefs, renderer, detection policy and current skill files. A change to any of those covered inputs invalidates the old review. External private briefs are outside this digest: retain their exact versions and hashes with the review evidence, and require a fresh review when they change. The separate renderer digest identifies that component. Empty scores and missing reviewer information remain incomplete; they are never converted to a pass.
 
-The automatic result and human review status are separate. A run without `--review` can pass its structural checks while retaining a pending human review. Use both gates before describing a new set of films as accepted for creative diversity.
+The automatic result and human review status are separate. A run without `--review` can pass its structural checks while retaining a pending human review. Use both gates when assessing a set under this geometric regression protocol. For films outside the harness, compare actual playback along the dimensions the brief depends on, such as graphic language, character performance, pacing, type or sound.
 
 Generated evidence includes a standalone HTML viewer with synchronized playback, timeline scrubbing and a neutral-view switch, a vector contact sheet, and a machine-readable pair comparison. Inspect playback for temporal judgments and use the contact sheet for settled compositions. Generated evidence stays under the output directory.
 

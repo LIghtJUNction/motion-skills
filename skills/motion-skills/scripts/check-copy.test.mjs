@@ -41,6 +41,21 @@ test('a lexical exception does not suppress another causative phrase', () => {
   assert.equal(result.violations.length, 3);
 });
 
+test('preserves ordinary dialogue while flagging promotional promises by purpose', () => {
+  assert.equal(checkCopy(inventory(['请让一让', '让开！'])).status, 'passed');
+  const data = inventory(['不妨让画面停在这里', '让开心成为每天的习惯']);
+  data.entries[0].purpose = 'dialogue';
+  data.entries[1].purpose = 'promotional';
+  const result = checkCopy(data);
+  assert.equal(result.status, 'failed');
+  assert.equal(result.violations[0].text, data.entries[1].text);
+  assert.equal(result.review_candidates[0].text, data.entries[0].text);
+  data.entries.pop();
+  assert.equal(checkCopy(data).status, 'passed');
+  data.entries[0].purpose = 'skip';
+  assert.equal(checkCopy(data).status, 'invalid');
+});
+
 test('rejects caller-controlled skip and allow fields', () => {
   const data = inventory(['让想法舒展']);
   data.allow = true;

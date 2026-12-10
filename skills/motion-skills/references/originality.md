@@ -4,9 +4,9 @@
 
 Extract the actual change the product makes: what enters, what happens, what becomes possible, and what the viewer can inspect. Choose a perspective that makes that change visible. A dependency relationship, an interaction consequence, a changing signal, or an observed result can carry an entire film.
 
-Before arranging effects, write one sentence for the viewer's starting belief and one for the intended belief after watching. List the facts that bridge them. Remove claims with no support or identify them as a stated goal or an illustration.
+Before arranging effects, state what the viewer should notice, feel or understand. For a factual argument, identify the starting understanding, the intended change and the facts that bridge them. Remove claims with no support or identify them as a stated goal or an illustration.
 
-Use [surprise design](surprise-design.md) to turn that belief change into an observable discovery. State the audience's expectation, what departs from it, how the event becomes understandable and why it is worth seeing. Keep reference frequency, rendered evidence and human response separate; use [the study protocol](surprise-study.md) for a statistical comparison.
+Use [surprise design](surprise-design.md) when discovery serves the brief. State the audience's expectation, what departs from it, how the event becomes understandable and why it is worth seeing. Keep reference frequency, rendered evidence and human response separate; use [the study protocol](surprise-study.md) for a statistical comparison.
 
 ## Explore directions without creating a menu for the user
 
@@ -36,7 +36,7 @@ Use the relevant rejection conditions:
 | Candidate failure | Evidence required to continue |
 | --- | --- |
 | A generic cover, centered object or card sequence could serve an unrelated subject | A visible relationship or action that depends on this subject's real content |
-| Removing the headline removes the entire idea | A clear image, event or interaction that survives without promotional wording |
+| An interchangeable promotional headline carries the entire idea | A specific visual event, interaction or relationship between words and image |
 | Recoloring, renaming, changing material or adding effects accounts for the claimed originality | A different operation, narrative relation, spatial organization or expressive development |
 | An unfamiliar interface hides frequent actions or arbitrarily limits active work | An ordinary task completed with discoverable controls, preserved state and an explained benefit |
 | Deleting slogans produces a quieter version of the same rejected structure | New structural evidence when a replacement design is requested; copy cleanup alone leaves the creative rejection in place |
@@ -44,7 +44,7 @@ Use the relevant rejection conditions:
 
 Render the passage most likely to expose a weak idea using real content. Include a representative whole image and the hardest continuous action at delivery size before extending production. Judge focal hierarchy, readable contact, depth, surface treatment and acting intention against the brief; cropping to a successful mechanism can hide a weak composition. Confirm that the active renderer produces the lighting, material and camera effects being credited.
 
-Compare the passage without its name, explanatory copy or implementation description. Give an independent reviewer the brief and rendered passage before the author's preferred conclusion or technical results. Keep the observed reason for continuing or rebuilding in the existing production notes. An internal review must not be recorded as owner acceptance.
+Compare the rendered passage before adding the author's explanation. Temporarily remove redundant promotional copy if it obscures the underlying idea. Retain words and sound that carry the expressive structure when judging the complete passage. Give an independent reviewer the brief and render before sharing the author's preferred conclusion or technical results. Keep the observed reason for continuing or rebuilding in the existing production notes. An internal review must not be recorded as owner acceptance.
 
 For desktop concepts, test a task outside the rehearsed demonstration: locate two reports, compare them, add a figure to a note, handle an interruption, return to the previous content and recover an accidentally closed item. Observe discovery, repeated attempts, lost state and recovery. Use the user's familiar method as a practical comparison when available. Preserve useful restraint and whitespace; an empty promotional home and a hidden launcher do not establish a better desktop.
 
@@ -66,6 +66,6 @@ Record concept review, rendered visual review, technical checks, actual playback
 
 - Replace the product name mentally. If all scenes still work, add the product's real objects, mechanism and proof to the story.
 - Compare previous deliverables when available. Repeated openings, geometry, camera routes and beat patterns need a reason.
-- Identify each effect's job. Remove effects with no explanation, emphasis or continuity role.
+- Identify each effect's job. Review effects for a specific expressive, rhythmic, sensory or explanatory contribution.
 - Check that variation has not harmed accessibility, factual accuracy or readable holds.
 - Record the selected concept and its product-specific reason in the production brief. Do not claim novelty from a random seed.

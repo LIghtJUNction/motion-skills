@@ -16,7 +16,7 @@ Represent the shared scheduling subset with [production-plan.md](production-plan
 | Coordinates | World, screen or normalized space; axis orientation; units and transform |
 | Identity | Persistent IDs for a tracked object, trace, selected item or data series |
 | Time | Start, end, local clock, data clock, hold and transition overlap |
-| Ownership | One camera owner and one dominant motion at a time |
+| Ownership | One owner per camera or transform channel, with a planned relationship between concurrent movements |
 | State | Exact exit pose and the next shot's matching entry pose |
 | Semantics | Color meaning, measured/simulated/illustrative status, labels and units |
 
@@ -80,11 +80,11 @@ Separate movement inside a surface from changes to its coverage. A reflection or
 
 Inspect the intended still regions as well as the animated ones. Compare maximum excursion, contact, mask edges and exposed background at delivery size. Use the selected material skill's attachment rules instead of reseeding texture to manufacture movement.
 
-Choose the exit explicitly. A held result must stop every intended motion channel, including texture and lighting; a continuous loop must join those channels at the actual boundary. Similar endpoint poses prove neither. A deliberate editorial-cut loop is a different valid choice; inspect its reset as a cut. Use [temporal review](temporal-review.md) for native-frame measurements, local regions and the half-open export interval. A static reduced-motion version can preserve the entire relationship.
+Choose the exit explicitly. A held result must protect what the viewer needs to inspect. Secondary texture, light or sound can continue while the result remains legible. A continuous loop must join all animated channels at the boundary. Similar endpoint poses alone cannot verify the join. A deliberate editorial-cut loop is a different valid choice; inspect its reset as a cut. Use [temporal review](temporal-review.md) for native-frame measurements, local regions and the half-open export interval. A static reduced-motion version can preserve the entire relationship.
 
 ## Attention, rhythm and sound
 
-Budget attention per shot: one primary action, an interpretable response, and enough quiet time to understand it. Let measured data run at its declared clock even when decorative entrances are eased. Align a sound cue with a semantic event rather than every frame or every cut. Record intentional silence as a valid choice.
+Plan where attention should gather, alternate or divide. Check whether concurrent actions can be followed at the intended size and speed. Give required reading and recognition enough time. Let measured data run at its declared clock even when decorative entrances are eased. Align a sound cue with a semantic event rather than every frame or every cut. Record intentional silence as a valid choice.
 
 Let scene and sound code read the same event IDs. Set a cue's explicit offset only when an audible lead or delay serves the action, then inspect that relationship in the encoded result. Choose the sound character from the subject: material response, action feedback, environment, voice, music or silence. A cut does not require a hit, and a film does not require a fixed musical arc.
 

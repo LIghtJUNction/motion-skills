@@ -54,6 +54,9 @@ function requestsSkillAuthoring(prompt = '') {
 
 export function routeBrief(brief, catalog, availability) {
   if (!brief || typeof brief !== 'object' || Array.isArray(brief)) throw new Error('Brief must be an object.');
+  if (brief.art_direction !== undefined && (typeof brief.art_direction !== 'string' || !brief.art_direction.trim())) {
+    throw new Error('art_direction must be a nonempty string.');
+  }
   const namedStyle = requestsFableStyle(brief);
   const requested = strings(brief.requested_skills, 'requested_skills');
   const goals = strings(brief.goals, 'goals');
@@ -64,6 +67,7 @@ export function routeBrief(brief, catalog, availability) {
   if (!['produce', 'list', 'publish-existing', 'preview-existing', 'create-skill', 'score-existing'].includes(mode)) throw new Error(`Unknown mode: ${mode}`);
   const styleMatches = matchStyle(brief, catalog);
   const hasStyle = Boolean(brief.style?.trim());
+  const artDirection = mode === 'produce' ? brief.art_direction?.trim() : undefined;
   if (mode === 'produce') {
     if (styleMatches.length === 1) {
       const goal = styleMatches[0].routing?.goals?.[0];
@@ -73,7 +77,7 @@ export function routeBrief(brief, catalog, availability) {
         goals.unshift(goal);
       }
       else if (!goal && !requested.includes(styleMatches[0].id)) requested.unshift(styleMatches[0].id);
-    } else if (!hasStyle && namedStyle && !goals.includes('style-fable')) {
+    } else if (!hasStyle && !artDirection && namedStyle && !goals.includes('style-fable')) {
       goals.unshift('style-fable');
     }
   }
@@ -119,7 +123,7 @@ export function routeBrief(brief, catalog, availability) {
   const result = {
     mode, proposals: [], blocked_goals: [], explicit_requests: [], requirements: [],
     reduced_motion: brief.reduced_motion === true,
-    note: 'Declared readiness only. Inspect evidence and design a product-specific narrative before production.',
+    note: 'Declared readiness only. Inspect evidence and develop a direction for this subject before production.',
   };
   if (mode === 'list') return { ...result, capabilities: candidates };
   if (mode === 'create-skill') {
@@ -175,6 +179,7 @@ export function routeBrief(brief, catalog, availability) {
       ? `Ambiguous explicit style: ${brief.style}. Use a unique skill id.`
       : `Unknown explicit style: ${brief.style}. Resolve it to a registered style or an original art direction.`);
   }
+  if (artDirection) result.art_direction = artDirection;
   for (const id of requested) {
     const item = candidates.find(candidate => candidate.id === id);
     if (!item) result.explicit_requests.push({ id, eligible: false, reasons: ['Unknown child skill'] });
@@ -191,10 +196,10 @@ export function routeBrief(brief, catalog, availability) {
     if (eligible.length) result.proposals.push({ goal, candidates: eligible });
     else result.blocked_goals.push({ goal, candidates: matching, reason: matching.length ? 'No ready candidate' : 'No registered technique for this goal' });
   }
-  if (!goals.length && !requested.length) result.requirements.push('Derive editorial goals from the product brief.');
+  if (!goals.length && !requested.length && !artDirection) result.requirements.push('Derive editorial goals from the product brief.');
   const hasPrimary = [...result.proposals.flatMap(item => item.candidates), ...result.explicit_requests]
     .some(item => item.eligible && item.role === 'primary');
-  if (!hasPrimary) result.requirements.push('Choose a product-specific primary scene; no generic hero fallback is selected.');
+  if (!hasPrimary && !artDirection) result.requirements.push('Choose a product-specific primary scene; no generic hero fallback is selected.');
   return result;
 }
 

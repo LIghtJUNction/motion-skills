@@ -1,6 +1,17 @@
 # Turn a brief into a visual system
 
-Choose the visible argument before choosing its surface treatment. Identify what the viewer should understand, the object or action that can demonstrate it, and the evidence that makes the demonstration credible. A style supports that argument through spatial relationships, materials, motion and sound.
+Define what the viewer should notice, understand or feel under the intended viewing conditions. Beauty in this workflow is the fit between that experience and the work’s composition, material, type, motion and sound, developed over time. It can come from precise restraint, expressive density, a sustained performance or a break in an established pattern.
+
+## Study a relationship and test it in the new subject
+
+[Peekdesign’s design library](https://peekdesign.space/) and its [launch-video breakdowns](https://peekdesign.space/launch-videos) motivate this workflow. They describe concrete choices in palette, type, staging, timing and transitions. Study how those choices work together when references are available. Keep supplied learning references and their derivatives within the [reference boundary](private-reference-boundary.md).
+
+1. Describe a relationship that creates the intended effect. Observe what stays stable, what changes, where attention goes and what the timing makes possible. Mark proposed implementation separately from observed behavior.
+2. Specify the relationship for this subject. Set framing and type roles, assign color and material, describe the motion and sound, and name what should become perceptible and when. Choose values from the actual assets and viewing conditions.
+3. When a choice is uncertain, compare short treatments of the same passage. Change a meaningful relationship, such as simultaneous versus sequential action, held framing versus a moving viewpoint, or sound-led versus image-led timing. Use comparable content and sufficient finish to judge both.
+4. Record a timestamped observation and a decision in the existing direction or curation notes. Inspect the whole frame at delivery size and the passage at normal speed with its intended sound.
+
+A quiet observational film might hold framing while reflected light tracks a material change. An illustrated essay might give a spoken line time to change the meaning of an image. In a dense ensemble, a shared accent can bring separately moving subjects together. Judge each choice by its effect on the intended experience.
 
 ## Write rules that leave room for invention
 
@@ -15,13 +26,13 @@ Record a short visual system with four parts:
 
 Keep these rules separate from a demonstration's shot order, subject and duration. A mechanism may survive while every scene changes. Match the requested brand or named style where appropriate; derive new subjects and scene logic from the current project.
 
-Use [the expression review](expression-review.md) to separate the intended meaning, the image's hierarchy and typography's role. Resolve a weak visible event through staging and relationships before adding explanatory copy. Choose a clear attention center, purposeful empty space and material detail that survives the target viewing size; recompose after removing labels.
+Use [the expression review](expression-review.md) to judge meaning, visual hierarchy and typography. Decide where text supports the event and where text is part of it. If removing a redundant label leaves the composition weak, adjust framing, spacing or emphasis in the whole frame.
 
 ## Assign attention and camera ownership
 
-Identify the subject, its necessary context and any ambient detail in each shot. Give the subject enough contrast, size and quiet space to make the intended action observable. Let supporting detail wait when it competes with evidence or reading.
+Identify the subject, its necessary context and any ambient detail in each shot. Give the subject enough contrast, size and quiet space to make the intended action observable. Protect a reading interval when the task requires it. Distributed attention can help the viewer compare actions or discover details over time.
 
-Keep world state independent of the camera. Evaluate positions, selections, results and object identities from the shared timeline, then project that state into the current view. A camera move needs a reason such as revealing a relationship, following a meaningful action or making a detail readable. A stable view is valid. Do not impose a quota of moves, cuts or effects.
+Keep world state independent of the camera. Evaluate positions, selections, results and object identities from the shared timeline, then project that state into the current view. Choose camera behavior for its effect on the experience, such as intimacy, distance, rhythm, discovery or legibility. A stable view is valid. Do not impose a quota of moves, cuts or effects.
 
 For a handoff, specify which object or relationship the viewer follows into the next shot. Inspect the state before, during and after the handoff. Maintain identity, orientation, scale meaning and chronology where continuity is intended. Use a clear cut when the underlying states have no continuous relationship.
 

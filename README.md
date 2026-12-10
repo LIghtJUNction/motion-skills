@@ -86,6 +86,10 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 </a>
 <!-- github-gif-gallery:end -->
 
+## Art direction
+
+Start with what the viewer should notice, understand or feel. Specify how framing, material, typography, motion and sound create that experience, then judge a short rendered passage at its intended size and speed. See the [art direction workflow](skills/motion-skills/references/art-direction.md).
+
 ## Virtual characters
 
 Keep one character recognizable across new scenes and tasks. The [character performance method](skills/elastic-character-performance/SKILL.md) covers identity, performance transfer, moving supports, grasping and release, with a dependency-free contact helper. Visual direction and performance quality require their own rendered review.

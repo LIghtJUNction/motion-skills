@@ -8,7 +8,7 @@ The [LOSS positive feedback record](feedback/loss-film.json) binds the owner's e
 
 Record the user's accepted and rejected examples with the scope of their feedback. Separate an explicit preference from your explanation of it. Approval of a complete film does not approve every shot, and rejection does not condemn every technique it contains. When no examples are available, use the brief and label your aesthetic assumptions.
 
-Write the change the audience should notice in one sentence. Give each proposed shot a job in that change: introduce, demonstrate, complicate, compare, resolve or deliberately pause. A purely sensory film can use tension, contrast and release as its jobs. Do not substitute an effect count for an editorial purpose.
+Write the experience the audience should have in one sentence. Use the project’s [visual direction](art-direction.md) to judge framing, material, typography, motion and sound together. Give each proposed shot a job in that change: introduce, demonstrate, complicate, compare, resolve or deliberately pause. A purely sensory film can use tension, contrast and release as its jobs. Do not substitute an effect count for an editorial purpose.
 
 ## Calibrate continuous sensory work
 
@@ -60,7 +60,7 @@ Render the uncertain action, its settled pose and the handoff to the next shot. 
 | Criterion | Evidence to inspect | Rework or removal trigger |
 | --- | --- | --- |
 | Purpose | Describe what changes for the viewer before and after this shot. | The shot repeats an existing contribution without adding useful emphasis or rhythm. |
-| Hierarchy | Find the intended subject immediately in a thumbnail, then inspect its critical details at delivery size. | Texture, background or simultaneous motion hides the intended action. |
+| Hierarchy | Check when and where attention arrives in the passage. Inspect critical details at delivery size. | Texture, background or simultaneous motion hides the intended action. |
 | Construction | Follow attachments, edges, marks, occlusion and lighting through the largest movement. | An unexplained discontinuity breaks the material or geometry the film asks the viewer to believe. Clearly authored impossibility can be intentional. |
 | Identity | Compare outgoing and incoming frames and the motion between meaningful states. | The focal object disappears, resets or changes position without an understandable handoff. A deliberate rupture needs a clear editorial job. |
 | Rhythm | Watch the sequence at normal speed, including its quiet intervals. | A cut prevents recognition, a hold adds no tension or information, or repeated equal beats flatten the intended progression. |

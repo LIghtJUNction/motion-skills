@@ -38,6 +38,8 @@ Make a short adjacent passage with the intended final assets, including two cont
 
 ## Shape the rhythm
 
+Apply the full cadence below to a requested Fable direction. For another visual direction that needs a local match cut, use the registration and continuity method and choose the overall rhythm for that film.
+
 For a mathematical or scientific spectacle, follow [mathematical spectacle](../motion-skills/references/mathematical-spectacle.md): make a variable, operator, conservation relation or meaningful contour the cut anchor. Give first-use formulas readable holds; accelerate a reprise of previously established symbols, not unseen premises.
 
 Read [rhythm and continuity](references/rhythm-and-continuity.md). Author an explicit shot plan in seconds with a purpose, focal invariant, media treatment, cut condition, internal motion and readable hold for every shot.

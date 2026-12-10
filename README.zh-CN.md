@@ -86,6 +86,10 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 </a>
 <!-- github-gif-gallery:end -->
 
+## 美术指导
+
+先定观众要注意、理解或感受到什么，再设计构图、材质、字形、运动和声音之间的关系。用实际渲染的短段按交付尺寸和正常速度判断效果。参见[美术指导流程](skills/motion-skills/references/art-direction.md)。
+
 ## 虚拟角色
 
 让同一角色进入不同场景，完成有明确过程和结果的动作。[角色表演方法](docs/character-performance.zh-CN.md)包含身份一致性、表演重定向、移动地面、抓握与放手，以及零依赖接触计算。造型、构图和身体表演另行验收，计算正确不代表作品达标。

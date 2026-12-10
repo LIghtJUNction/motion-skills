@@ -136,9 +136,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "fb372934e405661d5601614c6eb8c1ed9a1795b42c9c54ce9871bbc38a2abf60",
+          "sha256": "fe80d96fdde485172eafaab402debd57364ae46cdeea7e1b6ee920142c172151",
           "source": "SKILL.md",
-          "sourceSha256": "714852b65d956bc37d028cf523054bce1d72883f6296255b6420fb4f810bcd53"
+          "sourceSha256": "ab43599415ed3b6bcb96d8be1f26abc9b506fe74e2794a07e49b890a2e507371"
         }
       ]
     },

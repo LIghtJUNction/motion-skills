@@ -2,11 +2,11 @@
 
 Read this before choosing a storyboard and again when curating the encoded result. Apply it to product films, abstract showcases and new technique demonstrations. For a sensory film, a perceptible change, tension or visual joke can be the purpose. For an explanation, preserve the facts and labels needed to understand the mechanism.
 
-## Start with a visible event
+## Start with the viewer's experience
 
-Write one internal sentence per shot: what the viewer follows, what changes, and why that result matters here. Use the production plan's existing purpose, evidence and focal-subject notes. Keep this direction off screen. A skill name, a rendering method or words such as “innovation,” “energy” and “possibility” do not describe an event.
+Write one internal sentence per passage about what the viewer should notice or feel. A contribution can accumulate across shots or emerge through the relationship between image and words. Use the production plan's existing purpose, evidence and focal-subject notes. Keep this direction off screen. A skill name, a rendering method or words such as “innovation,” “energy” and “possibility” do not describe an event.
 
-Choose the mechanism after that sentence. Develop the incoming state into a changed relation, discovery, decision or deliberate release. A quiet hold can earn its place by making a result felt. Do not turn a request to demonstrate many skills into one labeled scene per catalog entry.
+Choose the mechanism from that intention. Attention might change through a discovery, evolving detail, the accumulation of repeated gestures or a deliberate release. A quiet hold can make a result felt. Do not turn a request to demonstrate many skills into one labeled scene per catalog entry.
 
 ## Compare the image with the intended finish
 
@@ -45,10 +45,10 @@ Read the actual text at these surfaces: initial screen, application content, men
 Collect the current visible and spoken strings in a small JSON inventory:
 
 ```json
-{"schema_version":1,"entries":[{"surface":"screen","source":"rendered DOM","at":12.5,"text":"打开文件"}]}
+{"schema_version":1,"entries":[{"surface":"screen","source":"rendered DOM","at":12.5,"purpose":"interface","text":"打开文件"}]}
 ```
 
-Run `node scripts/check-copy.mjs /absolute/copy-inventory.json` from the master package. The conservative scan catches the prohibited Chinese construction even without commas or with fragmented spacing; it does not measure originality, usefulness or the completeness of the inventory. Check the final encoded text visually as well. If no text is deliberately present, record the reason explicitly.
+Run `node scripts/check-copy.mjs /absolute/copy-inventory.json` from the master package. Record each line’s actual purpose. Use `promotional` for a claim or slogan on any surface, including one delivered by a character. Use `dialogue`, `factual`, `quotation` or `interface` for their respective functions. The scan reports matches in promotional and unclassified entries as violations and lists matches in other entries for contextual review. Review their meaning in the encoded result and correct any mislabeled promotional copy. Check the final encoded text visually as well. If no text is deliberately present, record the reason explicitly.
 
 After a rejection, correct the active source, generated standalone files, persisted defaults and any retained video or subtitle derivative that repeats the wording. Rebuild and inspect the affected outputs before claiming the copy has been removed. A filename change or an updated instruction cannot change already encoded pixels. Retain exact historical quotations only in a clearly separated feedback record, never as active sample copy.
 
@@ -74,7 +74,7 @@ Abstract forms, large empty areas, a single letter, 3D, fixed cameras and quiet 
 ## Review the render and record a decision
 
 1. Inspect the opening, the busiest state, the decisive change and the settled result at the intended small viewing size. Find the first attention point and check whether fine detail survives.
-2. Temporarily remove explanatory copy. Check whether the intended subject and relation remain clear. Use a thumbnail or grayscale view to diagnose scale and value separation when useful; these views do not impose a monochrome style.
+2. When words explain something already visible, compare without them. When words and image share the story, inspect their joint timing and meaning in the complete passage. Use a thumbnail or grayscale view to diagnose scale and value separation when useful; these views do not impose a monochrome style.
 3. Compare the weakest passage with its unnecessary label, effect or shot removed. Recompose and retime the neighbors. Record what is gained or lost.
 4. Watch the complete encoded passage at normal speed for action, response, handoff and rhythm; review the actual mix when present. A collage supports composition and wording observations. Timing, fluidity, weight and spoken delivery need their respective playback or listening evidence.
 5. In each shot's existing curation `reason`, `samples[].observation` and `issues`, address meaning/copy, picture and type. State a deliberate absence of text when applicable. Cite a timestamp and actual frame or playback finding; “clean,” “advanced” and “looks good” alone are insufficient.

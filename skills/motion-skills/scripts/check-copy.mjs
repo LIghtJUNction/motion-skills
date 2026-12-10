@@ -6,13 +6,16 @@ const SCOPE = 'Checks only the supplied, decoded audience-facing text. A pass do
 const object = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 const normalize = value => value.normalize('NFKC').replace(/[\p{Cf}\s]/gu, '');
 const nonblank = value => typeof value === 'string' && normalize(value).length > 0;
-const entryKeys = new Set(['surface', 'text', 'at', 'source']);
+const entryKeys = new Set(['surface', 'text', 'at', 'source', 'purpose']);
 const rootKeys = new Set(['schema_version', 'entries', 'text_absent_reason']);
+const purposes = new Set(['promotional', 'dialogue', 'factual', 'quotation', 'interface']);
 
 function hasCausativeCandidate(text) {
   const normalized = normalize(text);
   for (let i = 0; i < normalized.length; i += 1) {
     if (normalized[i] !== '\u8ba9') continue;
+    if (normalized.slice(i, i + 3) === '让一让') { i += 2; continue; }
+    if (normalized[i + 1] === '开' && !/[\p{L}\p{N}]/u.test(normalized[i + 2] || '')) continue;
     // Fixed lexical exceptions, not a caller-controlled allowlist.
     if (normalized[i - 1] === '转' || normalized[i - 1] === '谦') continue;
     // Do not mistake the noun/verb 让步 for a causative sentence. The longer
@@ -24,13 +27,13 @@ function hasCausativeCandidate(text) {
 }
 
 export function checkCopy(inventory) {
-  const errors = [], violations = [];
+  const errors = [], violations = [], review_candidates = [];
   let entriesChecked = 0;
   const report = () => ({
     check: 'copy-regression',
     status: errors.length ? 'invalid' : violations.length ? 'failed' : 'passed',
     entries_checked: entriesChecked,
-    errors, violations, scope: SCOPE,
+    errors, violations, review_candidates, scope: SCOPE,
   });
   if (!object(inventory)) {
     errors.push('Inventory must be a JSON object.');
@@ -59,17 +62,25 @@ export function checkCopy(inventory) {
     }
     if (!nonblank(entry.surface)) errors.push(`entries[${index}].surface must name the audience-facing surface.`);
     if (!nonblank(entry.text)) errors.push(`entries[${index}].text must contain decoded text; omit absent text instead of adding a blank entry.`);
+    if (Object.hasOwn(entry, 'purpose') && !purposes.has(entry.purpose)) {
+      errors.push(`entries[${index}].purpose must be promotional, dialogue, factual, quotation or interface.`);
+    }
     if (Object.hasOwn(entry, 'at') && (!Number.isFinite(entry.at) || entry.at < 0)) errors.push(`entries[${index}].at must be a finite, nonnegative time in seconds.`);
     if (Object.hasOwn(entry, 'source') && !nonblank(entry.source)) errors.push(`entries[${index}].source must be a nonblank string when supplied.`);
     if (!nonblank(entry.text)) continue;
     entriesChecked += 1;
     if (hasCausativeCandidate(entry.text)) {
-      violations.push({
+      const requiresRewrite = entry.purpose === undefined || entry.purpose === 'promotional';
+      const findings = requiresRewrite ? violations : review_candidates;
+      findings.push({
         surface: entry.surface ?? null,
         ...(Object.hasOwn(entry, 'at') ? { at: entry.at } : {}),
         ...(Object.hasOwn(entry, 'source') ? { source: entry.source } : {}),
+        ...(Object.hasOwn(entry, 'purpose') ? { purpose: entry.purpose } : {}),
         text: entry.text,
-        reason: 'Contains a Chinese causative-copy candidate. Rewrite the promotional promise; punctuation, line breaks and invisible characters do not exempt it. Review the meaning as well as this match.',
+        reason: requiresRewrite
+          ? 'Contains a Chinese causative-copy candidate. Rewrite the promotional promise; punctuation, line breaks and invisible characters do not exempt it. Review the meaning as well as this match.'
+          : 'Check the line in context and confirm its stated purpose. Revise a promotional promise if the line functions as one.',
       });
     }
   }
@@ -87,7 +98,7 @@ export function main(args = process.argv.slice(2)) {
     catch { throw new Error('Inventory file is not valid JSON.'); }
     result = checkCopy(inventory);
   } catch (error) {
-    result = { check: 'copy-regression', status: 'invalid', entries_checked: 0, errors: [error.message], violations: [], scope: SCOPE };
+    result = { check: 'copy-regression', status: 'invalid', entries_checked: 0, errors: [error.message], violations: [], review_candidates: [], scope: SCOPE };
   }
   console.log(JSON.stringify(result, null, 2));
   return result.status === 'passed' ? 0 : result.status === 'failed' ? 1 : 2;

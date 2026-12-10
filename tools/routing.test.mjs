@@ -449,6 +449,22 @@ test('a resolved style composes with an explanation and respects exclusions', ()
   assert(excluded.blocked_goals[0].candidates[0].reasons.includes('Excluded by the brief'));
 });
 
+test('an original art direction can own a custom scene and compose with catalog skills', () => {
+  const direction = '无对白的慢观察纪录片，混合纸雕与实拍';
+  const custom = route({ art_direction: ` ${direction} ` });
+  assert.equal(custom.art_direction, direction);
+  assert.deepEqual(custom.requirements, []);
+  assert.deepEqual(custom.proposals, []);
+
+  const supporting = route({ art_direction: direction, style: '折纸', assets: [asset('fold-plan')] });
+  assert.deepEqual(ids(supporting), ['paper-fold-engineering']);
+  assert.deepEqual(supporting.requirements, []);
+
+  const blocked = route({ art_direction: direction, style: '折纸' });
+  assert.equal(blocked.blocked_goals[0].reason, 'No ready candidate');
+  assert.throws(() => route({ art_direction: ' ' }), /nonempty string/);
+});
+
 test('an unknown or ambiguous style remains unresolved even with supporting goals', () => {
   const unknown = route({ style: 'unregistered-style', goals: ['typography'] });
   assert(unknown.requirements.some(item => item.includes('Unknown explicit style')));

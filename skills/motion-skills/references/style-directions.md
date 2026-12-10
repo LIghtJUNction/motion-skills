@@ -1,6 +1,6 @@
 # Select a visual direction
 
-Choose a mechanism that helps the viewer understand this product. A style controls representation; the narrative still follows the actual action, audience and evidence. Compare materially different directions, choose the useful one, then construct its production inputs. A new palette over the same scene sequence fails the originality check.
+Start with the [intended experience and visual relationships](art-direction.md). Choose mechanisms that contribute to it, then construct and inspect their production inputs. The catalog describes available techniques. A custom direction can combine techniques or use its own scene and renderer.
 
 ## Direction and input map
 
