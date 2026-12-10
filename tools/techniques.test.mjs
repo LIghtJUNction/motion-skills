@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { sharedEvidenceTime, sampleStep, completionVisual } from '../skills/synchronized-comparison/scripts/comparison.mjs';
-import { cursorPoint, projectPoint as uiPoint, eventStage } from '../skills/cursor-led-ui-demo/scripts/ui-demo.mjs';
+import { cursorPoint, projectPoint as uiPoint, eventStage, planFeatureCuts } from '../skills/cursor-led-ui-demo/scripts/ui-demo.mjs';
 import { scanState, probeX, traceUntil, integrateWindow } from '../skills/causal-scan-trace/scripts/scan-trace.mjs';
 import { normalizeFieldValue, seedParticles, advectParticles, buildFlowCache } from '../skills/field-flow-overlay/scripts/field-flow.mjs';
 import { fitBounds, cameraAt, projectPoint as atlasPoint } from '../skills/semantic-atlas-camera/scripts/atlas-camera.mjs';
@@ -78,6 +78,53 @@ test('UI cursor, target and lifecycle stay aligned through viewport transforms',
   const events = { arriveAt: 1, activateAt: 1.5, resultAt: 2, leaveAt: 4 };
   assert.deepEqual([0, 1, 1.5, 2, 4].map(t => eventStage(t, events)), ['travel', 'dwell', 'waiting', 'reading', 'left']);
   assert.throws(() => eventStage(1, { ...events, resultAt: 0 }), /require/);
+});
+
+test('a later result can pull the previous cut earlier without moving the phrase', () => {
+  const cuts = planFeatureCuts({
+    fps: 25,
+    marks: [2, 2.4, 3, 3.6, 4, 4.8],
+    shots: [
+      { id: 'guide', endMark: 3, leadFrames: 7, holdFrames: 15 },
+      { id: 'page', endMark: 5, leadFrames: 8, holdFrames: 32, tailFrames: 3 },
+    ],
+  });
+  assert.deepEqual(cuts, [
+    { id: 'guide', startFrame: 50, endFrame: 75, endMark: 2, shiftFrames: -15, readableFrom: 57, readableUntil: 75 },
+    { id: 'page', startFrame: 75, endFrame: 120, endMark: 5, shiftFrames: 0, readableFrom: 83, readableUntil: 117 },
+  ]);
+});
+
+test('a late response spends spare marks and returns to the original cue grid', () => {
+  const fps = 30000 / 1001;
+  const marks = Array.from({ length: 101 }, (_, i) => 0.1 + i * 60 / 127);
+  const shots = [
+    { id: 'touch', endMark: 1, leadFrames: 8, holdFrames: 12 },
+    { id: 'detail', endMark: 3, holdFrames: 10 },
+    { id: 'output', endMark: 100, holdFrames: 30 },
+  ];
+  const plan = planFeatureCuts({ fps, marks, shots });
+  assert.deepEqual(plan.map(s => s.endMark), [2, 3, 100]);
+  assert.equal(plan[0].endFrame, plan[1].startFrame);
+  assert.equal(plan[0].shiftFrames, Math.round(marks[2] * fps) - Math.round(marks[1] * fps));
+  assert.equal(plan[2].endFrame, Math.round(marks[100] * fps));
+  assert.equal(shots[0].endMark, 1);
+});
+
+test('feature cuts reject missing holds, collapsed cues and impossible phrases', () => {
+  const first = { id: 'one', endMark: 1, holdFrames: 10 };
+  const last = { id: 'two', endMark: 2, holdFrames: 10 };
+  const base = { fps: 10, marks: [0, 1, 2], shots: [first, last] };
+  assert.equal(planFeatureCuts(base)[0].readableUntil, 10);
+  for (const patch of [
+    { fps: 0 }, { marks: [0, 0.01, 2] }, { marks: [0, NaN, 2] }, { marks: [0, 2, 1] },
+    { shots: [] }, { shots: [first] }, { shots: [first, first] },
+    ...[{ holdFrames: 0 }, { holdFrames: undefined }, { id: 'two' }, { leadFrames: -1 },
+      { tailFrames: 0.5 }, { endMark: 2 }, { endMark: 0 }].map(change => ({ shots: [{ ...first, ...change }, last] })),
+  ]) assert.throws(() => planFeatureCuts({ ...base, ...patch }));
+  assert.throws(() => planFeatureCuts({ ...base, shots: [first, { ...last, tailFrames: 1 }] }), /Insufficient/);
+  // There are enough frames overall, but no cut at the only feasible boundary.
+  assert.throws(() => planFeatureCuts({ ...base, marks: [0, 0.9, 2] }), /Insufficient/);
 });
 
 test('a fixed probe aligns the operation and accumulating output, including discrete jumps', () => {

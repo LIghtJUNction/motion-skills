@@ -221,20 +221,22 @@
     {
       "id": "cursor-led-ui-demo",
       "name": "Cursor-led UI Demo",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "path": "skills/cursor-led-ui-demo",
-      "description": "Show verified UI actions and readable results; preserve focus identity when attached emphasis becomes an explicitly editorial transition.",
+      "description": "Show verified UI actions and readable results. Direct multi-feature tours with protected reading time and a clear distinction between recorded outcomes and explanatory graphics.",
       "tags": [
         "interface",
         "cursor",
         "interaction",
-        "evidence"
+        "evidence",
+        "feature-tour"
       ],
       "preview": "skills/cursor-led-ui-demo/assets/templates/reference.svg",
       "kind": "visual",
       "routing": {
         "goals": [
-          "interaction"
+          "interaction",
+          "feature-tour"
         ],
         "requires_any": [
           [

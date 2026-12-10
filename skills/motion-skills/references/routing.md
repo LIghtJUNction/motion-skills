@@ -37,6 +37,7 @@ The authoring child decides what reference material and validations the new tech
 | `video-art` | `source-video`, `edited-video` or `finished-video` | Inspect the footage, design a custom representation, temporal treatment or editorial composition, implement it and review the encoded work |
 | `style-fable` | Actual product brief, then newly authored subjects and media | Preserve a recognizable invariant across match cuts with a tightening middle and a long resolution |
 | `interaction` | `ui-capture` or `ui-model` | Show an action and visible response; label a model as illustrative |
+| `feature-tour` | `ui-capture` or `ui-model` | Follow related actions across several results. Label illustrative models. Read `references/feature-tour.md` inside the resolved UI package |
 | `comparison` | `paired-measurements`, `paired-simulation`, `category-measurements` or `equation-model` | Match conditions and scales; use one input state for mathematical panels, keep dimmed states running, and separate categorical reveals from observation time |
 | `mechanism` | `process-trace` or `equation-model` | Show an operation and dependent output histories; derive several channels from one state with explicit units and transforms |
 | `spatial-navigation` | `semantic-map` | Navigate stable relationships; preserve construction state across changes of scale and verify imagery/height registration before using relief |
@@ -71,6 +72,10 @@ A resolved style is selected before supporting goals. The helper matches explici
 The single-entry installation bundles these directions as offline resources. Follow [installation](installation.md), load each resolver result's `path` and resolve resources from `package_root`. Installed siblings and bundled references share the same prerequisite and exclusion checks; no additional global skill installation is required.
 
 The route output contains proposals in requested goal order, blocked goals, explicit requests, excluded packages, and unresolved production requirements. Select the relevant candidates per shot. Do not assemble the catalog table top to bottom. The helper may return several primary candidates for different goals; it never means that all should animate at once.
+
+## Software feature tours
+
+Choose `feature-tour` for a sequence or `interaction` for a single operation. Inspect each claim separately. A model can support an illustrative walkthrough. Cross-device continuity needs a recognizable result on each side. Add `comparison` for matched evidence, `representation-change` for a verified mapping, or `visual-coherence` for an independently curated montage when the corresponding assets exist. A private reference supplies none of those assets.
 
 ## Cute anime and cartoon ensembles
 

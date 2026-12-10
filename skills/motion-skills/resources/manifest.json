@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "b542688dff98dff7fc969981dcf5dc6eb72a9e9c051798aaa4669853aab681db",
+  "catalogDigest": "404b416dc25a502951b9a055e096e5f50c246a90407cb1f9ffca493958a76293",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -399,7 +399,7 @@
     },
     {
       "id": "cursor-led-ui-demo",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "entry": "techniques/cursor-led-ui-demo/REFERENCE.md",
       "files": [
         {
@@ -415,6 +415,12 @@
           "sourceSha256": "b578490458882ca2ab0fcf8bcdae6f49f41f4b5b820c54e0344c4ad4de3a8826"
         },
         {
+          "path": "references/feature-tour.md",
+          "sha256": "9c06b016265c0fb1dced7eb4ae752edbc02f4130525009d69c9d9a6ed3259a0e",
+          "source": "references/feature-tour.md",
+          "sourceSha256": "9c06b016265c0fb1dced7eb4ae752edbc02f4130525009d69c9d9a6ed3259a0e"
+        },
+        {
           "path": "references/filmed-interaction.md",
           "sha256": "d07adfcbc01bf69096266b534fc5aa19e764a1b7a92c9083a5900a7aeeae302b",
           "source": "references/filmed-interaction.md",
@@ -428,21 +434,21 @@
         },
         {
           "path": "references/helper-api.md",
-          "sha256": "0588f5bdd455beafce43549e370f20baa50b19461ee3f727d722b7f9c249e0f1",
+          "sha256": "2ea6b873725f19211672002675ea6336933a7283796f4dfc5227566a0a80f8ee",
           "source": "references/helper-api.md",
-          "sourceSha256": "0588f5bdd455beafce43549e370f20baa50b19461ee3f727d722b7f9c249e0f1"
+          "sourceSha256": "2ea6b873725f19211672002675ea6336933a7283796f4dfc5227566a0a80f8ee"
         },
         {
           "path": "scripts/ui-demo.mjs",
-          "sha256": "166034f3d0e7c0fe663ad0809e16ee469fbb6c4c8a2c2e2c9dfb76e9693753cf",
+          "sha256": "2196d824a591abad748457fcbda9cee4efd8b5e8692b90c0024085940269ddcb",
           "source": "scripts/ui-demo.mjs",
-          "sourceSha256": "166034f3d0e7c0fe663ad0809e16ee469fbb6c4c8a2c2e2c9dfb76e9693753cf"
+          "sourceSha256": "2196d824a591abad748457fcbda9cee4efd8b5e8692b90c0024085940269ddcb"
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "ffedf5d22d3dafb8131e96048452e543e921e156306b572d1a3e69e0b8676a30",
+          "sha256": "8b40f9176113d7e726cc68d4423a9c847bd8b18359e15862edc7e95140557766",
           "source": "SKILL.md",
-          "sourceSha256": "8c6baf67960d74e219e5ff7ae7f10ef1ac0199b4d198c07cee2167297de40f3d"
+          "sourceSha256": "ea19182e004e956c96c17860fd5475f69ff5c54885a2a2046530df1280fdfdd2"
         }
       ]
     },

@@ -257,6 +257,10 @@ Translate the brief into editorial goals and available asset types using [refere
 
 Use one primary technique per shot and only necessary supports. The film may have different primary techniques across shots. A technique can be omitted even when available. No default point-cloud opening, three-card feature section, text reveal on every cut, or obligatory logo ending. A delivery-only request skips visual routing. Publishing still requires authorization in the user's task.
 
+## Direct a software feature tour
+
+For 多功能软件演示、跨端功能串讲 or a software feature tour, use `feature-tour` with `cursor-led-ui-demo` and read `references/feature-tour.md` under the resolved package root. Use `interaction` for a single action. Follow one task through different questions. Keep a recognizable detail across cuts, break the rhythm when the result needs another view and protect time to inspect it. Let later evidence change how the opening is understood. Use `planFeatureCuts` in the UI package to protect reading time between cuts.
+
 ## Compose filmed product evidence
 
 For a real hand, device or interface demonstration, select `cursor-led-ui-demo` and read its `references/filmed-interaction.md` from the resolved package root. Connect the actual action, verified interface state and resulting artifact. Choose task context, control close-ups and result views from the evidence; preserve identity through screen-to-result cuts.

@@ -17,6 +17,8 @@ Read [interface focus and editorial release](references/focus-lighting.md) when 
 
 For a filmed hand or device, read [filmed interaction and output evidence](references/filmed-interaction.md). Preserve action-to-response timing, physical occlusion and content identity when a screen view becomes the result. It also supplies generic production prompts and a private-reference extraction prompt.
 
+For a tour of related tasks, read [cut a feature tour around one task](references/feature-tour.md). Give each return a different question and preserve a visible landmark between the action and its output. Use `planFeatureCuts` from the [helper API](references/helper-api.md#protect-the-result-between-cuts) when several shots compete for reading time.
+
 ## Choreograph causality
 
 1. Establish a readable state and orient the viewer with the actual target's surroundings.

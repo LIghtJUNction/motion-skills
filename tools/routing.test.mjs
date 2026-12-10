@@ -27,6 +27,22 @@ test('reveals and feature annotations require inspected geometry or tracks', () 
 });
 const ids = result => result.proposals.flatMap(item => item.candidates.map(candidate => candidate.id));
 
+test('feature tours use UI evidence and keep optional comparisons independent', () => {
+  const goals = ['feature-tour', 'comparison'];
+  for (const source of ['ui-model', 'ui-capture']) {
+    const result = route({ goals, assets: [asset(source)], reduced_motion: true });
+    assert.deepEqual(ids(result), ['cursor-led-ui-demo']);
+    assert.deepEqual(result.proposals[0].candidates[0].evidence_assets, [source]);
+    assert.deepEqual(result.blocked_goals.map(item => item.goal), ['comparison']);
+    assert.equal(result.reduced_motion, true);
+  }
+  const planned = [asset('ui-capture', 'planned'), asset('source-video')];
+  assert.deepEqual(ids(route({ goals, assets: planned })), []);
+  const assets = [asset('ui-capture'), asset('paired-measurements')];
+  assert.deepEqual(ids(route({ goals, assets })), ['cursor-led-ui-demo', 'synchronized-comparison']);
+  assert.deepEqual(ids(route({ goals, assets, mode: 'create-skill' })), ['create-motion-skill']);
+});
+
 test('local GIF conversion accepts inspected video without publication authorization', () => {
   for (const type of ['source-video', 'edited-video', 'finished-video']) {
     const result = route({ mode: 'preview-existing', assets: [asset(type)], publication_authorized: false });
@@ -307,6 +323,13 @@ test('copying only the director supports listing, routing, helpers and all local
     assert.equal(selected.path, join(resourcesRoot, 'techniques/cursor-led-ui-demo/REFERENCE.md'));
     assert.equal(selected.package_root, dirname(selected.path));
     const helper = await import(pathToFileURL(join(selected.package_root, 'scripts/ui-demo.mjs')));
+    const tour = routeBrief({ goals: ['feature-tour'], assets: [asset('ui-model')] }, catalog, listed);
+    assert.deepEqual(ids(tour), ['cursor-led-ui-demo']);
+    const guide = join(selected.package_root, 'references/feature-tour.md');
+    assert.match(readFileSync(guide, 'utf8'), /planFeatureCuts/);
+    assert.equal(helper.planFeatureCuts({
+      fps: 24, marks: [0, 1], shots: [{ id: 'overview', endMark: 1, holdFrames: 24 }],
+    })[0].readableUntil, 24);
     assert.deepEqual(helper.cursorPoint(0.5, { start: 0, duration: 1, from: [0, 0], to: [1, 1] }), [0.5, 0.5]);
     assert(readFileSync(join(selected.package_root, 'assets/templates/reference.svg'), 'utf8').includes('<svg'));
     const delivery = listed.find(item => item.id === 'github-video-embed');
