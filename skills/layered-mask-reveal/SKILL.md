@@ -1,6 +1,6 @@
 ---
 name: layered-mask-reveal
-description: Reveal meaningful product content through stable openings or a moving cover with explicit layer ownership. Use for interiors, dependency boundaries, progressive access and material separation when changing visibility explains the subject. Derive the shape, reveal order and pacing from the product; avoid generic wipes, copied peel scenes and unsupported physical claims.
+description: Reveal meaningful product content through stable openings, moving covers or a shared light sweep across a motion poster. Use for interiors, dependency boundaries, progressive access and material separation when changing visibility explains the subject. Derive the shape, reveal order and pacing from the product; avoid generic wipes, copied peel scenes and unsupported physical claims.
 ---
 
 # Layered Mask Reveal
@@ -43,8 +43,9 @@ Preserve the final progress, exposed region and subject anchor for the next shot
 
 - [Stable aperture and backing](references/aperture.md): vector mask, stencil, alpha matte or physical opening with a sliding backing.
 - [Flexible foreground](references/material-peel.md): shared separation edge, attached region, free edge and coherent depth cues.
+- [Light sweeps across a motion poster](references/light-sweep.md) use one moving boundary to reveal different textures, marks or lettering on aligned surfaces. Verify the full reading interval and the loop of every moving layer.
 - [Registered image treatments](references/structured-coverage.md): blend paired treatments before aperture clipping; separate selection events from coverage lifetime and interruption.
-- [Coverage helper](references/helper-api.md): renderer-independent alpha, boundary and coordinate calculations in [coverage.mjs](scripts/coverage.mjs). It does not choose a scene or simulate a material.
+- Use the [coverage helper](references/helper-api.md) in [coverage.mjs](scripts/coverage.mjs) for boundaries, coordinate transforms and clear reading intervals.
 
 ## Composition contract
 

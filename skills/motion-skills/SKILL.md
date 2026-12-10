@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Manually invoke this director to create a product-specific promotional video, transform ordinary footage into an artwork with a custom algorithm, create a science or educational explainer, direct voiced character comedy or lively anime and cartoon ensembles, explain a technical mechanism, demonstrate real interactions, design cyclic loading and state feedback, design voiceover, captions and sound, direct reflective subtitle collages with contemplative music, direct illustrated essays where character action and words share the story, create or update a reusable motion skill, list capabilities, or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept; design meaningful surprise from audience expectations, an observable departure and a worthwhile payoff. Prohibit template substitution and decorative effects without a purpose.
+description: Manually invoke this director for product-specific promotional videos, custom algorithms for video art, science and educational explainers, voiced character comedy, lively anime and cartoon ensembles, technical mechanisms, real interactions, light sweep posters, cyclic loading and state feedback, voiceover, captions, sound, reflective subtitle collages with contemplative music and illustrated essays. Create or update reusable motion skills, list capabilities or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Require an original narrative and visual concept. Design meaningful surprise from audience expectations, an observable departure and a worthwhile payoff. Prohibit template substitution and decorative effects without a purpose.
 disable-model-invocation: true
 ---
 
@@ -256,6 +256,10 @@ Translate the brief into editorial goals and available asset types using [refere
 | Which spoken idea or action should the viewer hear and feel? | `motion-sound-design` | A production plan or inspected picture; choose voice, music, action sounds and quiet from the brief |
 
 Use one primary technique per shot and only necessary supports. The film may have different primary techniques across shots. A technique can be omitted even when available. No default point-cloud opening, three-card feature section, text reveal on every cut, or obligatory logo ending. A delivery-only request skips visual routing. Publishing still requires authorization in the user's task.
+
+## Direct a light sweep poster
+
+For 扫光海报、光束显影 or a moving light that reveals different treatments on a fixed composition, select `layered-mask-reveal` with `layer-reveal` and inspected `layered-content`. Read [light sweeps](resources/techniques/layered-mask-reveal/references/light-sweep.md). Choose what the viewer discovers at the crossing. Share one boundary across surfaces, preserve the underlying layout and check the clear reading interval separately from the loop. For character or dot sampling, consult [sampled graphic fields](resources/techniques/cinematic-point-cloud/references/sampled-graphic-fields.md). For shaped lettering, consult [procedural type](resources/techniques/soft-type-reveals/references/procedural-type-materials.md).
 
 ## Direct a software feature tour
 

@@ -43,9 +43,11 @@ function requestsFableStyle(brief) {
 
 function requestsSkillAuthoring(prompt = '') {
   prompt = prompt.normalize('NFKC');
-  const negative = /(?:不要|不需要|无需|别|\b(?:don't|do not|no need to)\b)[^，。！？,.;!?\n]{0,24}(?:创建|新增|添加|编写|制作|开发|提取|封装|更新|改进|完善|修订|create|add|author|build|write|develop|extract|update|refine|revise|improve)[^，。！？,.;!?\n]{0,30}(?:技能|\bskills?\b)/i;
+  const negative = /(?:不要|不需要|无需|别|\b(?:don't|do not|no need to)\b)[^，。！？,.;!?\n]{0,24}(?:创建|新增|添加|编写|制作|开发|提取|封装|更新|改进|完善|修订|迭代|create|add|author|build|write|develop|extract|update|refine|revise|improve)[^，。！？,.;!?\n]{0,30}(?:技能|\bskills?\b)/i;
   if (negative.test(prompt)) return false;
-  return /(?:创建|新增|添加|编写|开发|提取|抽取|抽离|封装|更新|改进|完善|修订|制作(?=一个|新的|新|可复用))[^，。！？,.;!?\n]{0,24}(?:技能|\bskills?\b)/i.test(prompt) ||
+  // Keep the object adjacent so iterating a film with Motion Skills stays in production.
+  return /迭代\s*(?:现有(?:的)?\s*)?(?:[$/]?(?:motion[\s_-]*)?skills?\b|(?:动效|动画|视频)?技能)/i.test(prompt) ||
+    /(?:创建|新增|添加|编写|开发|提取|抽取|抽离|封装|更新|改进|完善|修订|制作(?=一个|新的|新|可复用))[^，。！？,.;!?\n]{0,24}(?:技能|\bskills?\b)/i.test(prompt) ||
     /\b(?:create|add|author|build|write|develop|extract|update|refine|revise|improve)\s+(?:(?:a|an|the|new|existing|installed|reusable|custom|independent|motion|animation|video)\s+){0,6}skills?\b/i.test(prompt) ||
     /\b(?:turn|convert|extract)\b[^.!?,;\n]{0,60}\b(?:into|as)\s+(?:(?:a|an|new|reusable|motion|animation|video)\s+){0,5}skills?\b/i.test(prompt);
 }

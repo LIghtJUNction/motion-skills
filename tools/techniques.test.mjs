@@ -6,7 +6,7 @@ import { scanState, probeX, traceUntil, integrateWindow } from '../skills/causal
 import { normalizeFieldValue, seedParticles, advectParticles, buildFlowCache } from '../skills/field-flow-overlay/scripts/field-flow.mjs';
 import { fitBounds, cameraAt, projectPoint as atlasPoint } from '../skills/semantic-atlas-camera/scripts/atlas-camera.mjs';
 import { selectionAt, waveAt, fieldAt } from '../skills/reactive-icon-field/scripts/reactive-field.mjs';
-import { revealAlpha, halfPlaneCoverage, projectPoint as maskPoint, unprojectPoint } from '../skills/layered-mask-reveal/scripts/coverage.mjs';
+import { revealAlpha, halfPlaneCoverage, rotatingSweep, longestClearHold, projectPoint as maskPoint, unprojectPoint } from '../skills/layered-mask-reveal/scripts/coverage.mjs';
 import { polarityCoverage } from '../skills/figure-ground-inversion/scripts/polarity.mjs';
 
 import { axialDeform, localControlDeform } from '../skills/cinematic-point-cloud/scripts/rest-deformation.mjs';
@@ -53,6 +53,75 @@ test('closed coverage cannot leak content and softened boundaries preserve alpha
   assert.throws(() => revealAlpha(1, -0.1, 1), /coverage/);
   assert.throws(() => halfPlaneCoverage([0, 0], { normal: [0, 0] }), /normal/);
   assert.throws(() => unprojectPoint([0, 0], [1, 2, 2, 4, 0, 0]), /degenerate/);
+});
+
+test('a rotating mask follows its pivot, separates rays and closes on the requested cycle', () => {
+  const options = { pivot: [4, -2], phase: 0, halfAngle: Math.PI / 6 };
+  const east = rotatingSweep(options);
+  assert.equal(east(4, -2), 0);
+  assert.equal(east(7, -2), 1);
+  assert.equal(east(1, -2), 0);
+  assert.equal(east(4, 7), 0);
+  assert.equal(rotatingSweep({ ...options, phase: 0.25 })(4, 7), 1);
+  assert.equal(rotatingSweep({ ...options, phase: -0.25 })(4, -7), 1);
+  const pair = rotatingSweep({ ...options, phase: 0.5, opposed: true });
+  assert.equal(pair(7, -2), 0);
+  assert.equal(pair(4, 4), 1);
+  assert.equal(pair(4, -9), 1);
+  for (const opposed of [true, false]) {
+    const build = phase => rotatingSweep({ ...options, startAngle: -0.08, phase, opposed, feather: 0.2 });
+    const previous = build(-0.125), later = build(2.875);
+    for (let i = 0; i < 64; i++) {
+      const x = 4 + Math.cos(i / 10), y = -2 + Math.sin(i / 10);
+      near(previous(x, y), later(x, y));
+    }
+    near(build(-1e-8)(6, -1), build(1e-8)(6, -1), 1e-6);
+  }
+});
+
+test('sweep feather tracks angle through the branch cut and remains registered across layers', () => {
+  const options = { pivot: [0, 0], phase: 0, startAngle: Math.PI, halfAngle: Math.PI / 4, feather: 0.2 };
+  const mask = rotatingSweep(options);
+  const pose = [0, 2, -3, 0, 7, 11];
+  for (const local of [[-1, -1], [-2, 2], [-6, -6]]) {
+    const point = unprojectPoint(maskPoint(local, pose), pose);
+    near(mask(...point), 0.5);
+    near(revealAlpha(0.7, 0.5, mask(...point)), 0.175);
+    assert.equal(revealAlpha(1, 0, mask(...point)), 0);
+  }
+  assert.equal(mask(-1, 0), 1);
+  assert.equal(mask(1, 0), 0);
+  assert.equal(mask(-1, 2), 0);
+  for (const invalid of [{ pivot: [1] }, { phase: NaN }, { startAngle: Infinity }, { halfAngle: 0 },
+    { halfAngle: Math.PI / 2 }, { feather: -1 }, { feather: 2 }, { opposed: 1 }]) {
+    assert.throws(() => rotatingSweep({ ...options, ...invalid }));
+  }
+  assert.throws(() => mask(0, NaN), /finite/);
+});
+
+test('a narrow sweep can cross a word while all four corners remain clear', () => {
+  const gate = rotatingSweep({ pivot: [0, 0], phase: 0, halfAngle: 0.1 });
+  const corners = [[2, -1], [6, -1], [6, 1], [2, 1]];
+  assert.ok(corners.every(([x, y]) => gate(x, y) === 0));
+  const region = [];
+  for (let y = -1; y <= 1; y++) {
+    for (let x = 2; x <= 6; x++) region.push(gate(x, y));
+  }
+  assert.equal(longestClearHold([Math.max(...region)]), null);
+});
+
+test('reading holds require every sampled stroke to clear together and wrap only during repeat playback', () => {
+  const peaks = [0, 0, 0.001, 0, 0, 1, 0];
+  assert.deepEqual(longestClearHold(peaks), { startFrame: 0, frames: 2 });
+  assert.deepEqual(longestClearHold(peaks, { loop: true }), { startFrame: 6, frames: 3 });
+  assert.deepEqual(longestClearHold([0, 0], { loop: true }), { startFrame: 0, frames: 2 });
+  assert.equal(longestClearHold([1, 0.01]), null);
+  for (const invalid of [[], [NaN], [-0.1], [1.01]]) assert.throws(() => longestClearHold(invalid));
+  const crossings = Array.from({ length: 8 }, (_, frame) => {
+    const sample = rotatingSweep({ pivot: [0, 0], phase: frame / 8, halfAngle: 0.2 });
+    return Math.max(sample(1, 0), sample(0, 1));
+  });
+  assert.deepEqual(longestClearHold(crossings), { startFrame: 3, frames: 5 });
 });
 
 test('a shared clock preserves asynchronous completion without invented measurements', () => {

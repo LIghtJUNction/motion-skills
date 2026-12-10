@@ -26,7 +26,7 @@ For editable material scenes, `editable-scene` means inspected geometry or calib
 
 ## Skill authoring
 
-`create-skill` selects only `create-motion-skill`, with role `author`. Without an explicit mode, that requested ID, the `create-motion-skill` goal, or an unambiguous request such as “新增一个动效技能”, “从视频提取一个独立技能”, or “create a reusable motion skill” selects authoring. A request to make a video using existing skills remains production. The helper respects explicit exclusions and negated authoring requests; it does not treat a style request as permission to author a new package.
+`create-skill` selects only `create-motion-skill`, with role `author`. Without an explicit mode, that requested ID, the `create-motion-skill` goal, or an unambiguous request such as “新增一个动效技能”, “继续迭代 motion skills”, “从视频提取一个独立技能”, or “create a reusable motion skill” selects authoring. A request to make a video using existing skills remains production. The helper respects explicit exclusions and negated authoring requests; it does not treat a style request as permission to author a new package.
 
 The authoring child decides what reference material and validations the new technique needs. Producing a demonstration video, delivery and publication remain separate tasks. An explicit `produce` mode does not route authoring or delivery children as visual techniques; `publish-existing` still selects only the delivery stage.
 
@@ -72,6 +72,12 @@ A resolved style is selected before supporting goals. The helper matches explici
 The single-entry installation bundles these directions as offline resources. Follow [installation](installation.md), load each resolver result's `path` and resolve resources from `package_root`. Installed siblings and bundled references share the same prerequisite and exclusion checks; no additional global skill installation is required.
 
 The route output contains proposals in requested goal order, blocked goals, explicit requests, excluded packages, and unresolved production requirements. Select the relevant candidates per shot. Do not assemble the catalog table top to bottom. The helper may return several primary candidates for different goals; it never means that all should animate at once.
+
+## Light sweep posters
+
+Map 扫光海报、光束显影、扫光显影, `light sweep poster` and `rotating light reveal` to `layer-reveal`. Read `references/light-sweep.md` in the resolved `layered-mask-reveal` package. Inspect the aligned layers, alternate treatments and intended path before marking `layered-content` available. A flat reference alone leaves that work planned.
+
+Use `typography` if a word needs its own treatment. A graphic sweep can reveal an illustration without implying a successful scan or a change in system state. Use `mechanism` for an actual process trace or `continuous-form` for light emerging between moving solids when that relationship drives the scene.
 
 ## Software feature tours
 

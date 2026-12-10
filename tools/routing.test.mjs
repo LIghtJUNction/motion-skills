@@ -27,6 +27,20 @@ test('reveals and feature annotations require inspected geometry or tracks', () 
 });
 const ids = result => result.proposals.flatMap(item => item.candidates.map(candidate => candidate.id));
 
+test('light sweep posters require inspected layers and keep style separate from authoring', () => {
+  const assets = [asset('layered-content')];
+  for (const style of ['光束显影', '扫光海报', '扫光显影', 'Light_Sweep_Poster', 'rotating light reveal']) {
+    const result = route({ style, assets, reduced_motion: true });
+    assert.deepEqual(ids(result), ['layered-mask-reveal']);
+    assert.equal(result.proposals[0].goal, 'layer-reveal');
+    assert.deepEqual(result.proposals[0].candidates[0].evidence_assets, ['layered-content']);
+    assert.equal(result.reduced_motion, true);
+    assert.deepEqual(ids(route({ style, assets: [asset('source-video'), asset('layered-content', 'planned')] })), []);
+    assert.deepEqual(ids(route({ style, assets, avoid_skills: ['layered-mask-reveal'] })), []);
+    assert.deepEqual(ids(route({ style, assets, prompt: '继续迭代motion skills' })), ['create-motion-skill']);
+  }
+});
+
 test('feature tours use UI evidence and keep optional comparisons independent', () => {
   const goals = ['feature-tour', 'comparison'];
   for (const source of ['ui-model', 'ui-capture']) {
@@ -332,6 +346,12 @@ test('copying only the director supports listing, routing, helpers and all local
     })[0].readableUntil, 24);
     assert.deepEqual(helper.cursorPoint(0.5, { start: 0, duration: 1, from: [0, 0], to: [1, 1] }), [0.5, 0.5]);
     assert(readFileSync(join(selected.package_root, 'assets/templates/reference.svg'), 'utf8').includes('<svg'));
+    const poster = routeBrief({ style: '扫光海报', assets: [asset('layered-content')] }, catalog, listed);
+    const maskRoot = poster.proposals[0].candidates[0].package_root;
+    const masks = await import(pathToFileURL(join(maskRoot, 'scripts/coverage.mjs')));
+    assert.match(readFileSync(join(maskRoot, 'references/light-sweep.md'), 'utf8'), /rotatingSweep/);
+    assert.equal(masks.rotatingSweep({ pivot: [0, 0], phase: 0, halfAngle: 0.4 })(1, 0), 1);
+    assert.deepEqual(masks.longestClearHold([0.2, 0, 0]), { startFrame: 1, frames: 2 });
     const delivery = listed.find(item => item.id === 'github-video-embed');
     const help = execFileSync('python3', [join(delivery.package_root, 'scripts/video-embed.py'), '--help'], { cwd: dir, encoding: 'utf8' });
     assert.match(help, /usage:/i);
@@ -620,6 +640,9 @@ test('updating motion methods selects authoring unless an explicit mode override
   for (const prompt of [
     '学习字幕拼图和哲理配乐的方法，更新motion skills',
     '改进现有视频技能',
+    '参考这段片子，继续迭代motion skills',
+    '迭代现有的动效技能',
+    '迭代 $motion-skills',
     'Update the existing motion skill for reflective films',
     'Refine motion skills for subtitle collages',
   ]) {
@@ -627,7 +650,11 @@ test('updating motion methods selects authoring unless an explicit mode override
     assert.deepEqual(ids(route({ prompt })), ['create-motion-skill']);
     assert.equal(route({ prompt, mode: 'produce', goals: ['subtitle-collage'] }).mode, 'produce');
   }
-  for (const prompt of ['不要更新motion skills，制作一个短片', 'Do not update the motion skill; make a film']) {
+  for (const prompt of [
+    '不要更新motion skills，制作一个短片', 'Do not update the motion skill; make a film',
+    '别继续迭代 motion skills，做海报', '继续迭代这部短片并用 motion skills 制作',
+    '用 motion skills 迭代这个视频', '迭代视频，用 motion skills',
+  ]) {
     assert.equal(route({ prompt, goals: ['subtitle-collage'] }).mode, 'produce');
   }
 });

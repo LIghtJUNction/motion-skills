@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.8.4",
+      "version": "0.8.5",
       "path": "skills/motion-skills",
       "description": "Direct original films, reflective essays and lively cartoon ensembles with subject-specific visual targets, shared action timing, expressive performance, and separate playback, sound and audience review.",
       "tags": [
@@ -449,14 +449,22 @@
     {
       "id": "layered-mask-reveal",
       "name": "Layered Mask Reveal",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "path": "skills/layered-mask-reveal",
-      "description": "Expose meaningful content through stable apertures, moving covers or registered image treatments; separate alpha coverage, selection state and camera ownership.",
+      "description": "Expose hidden layers through apertures, moving covers or a shared light sweep. Keep alternate treatments aligned and reserve clear reading time.",
       "tags": [
         "mask",
         "reveal",
         "layers",
-        "coverage"
+        "coverage",
+        "light-sweep"
+      ],
+      "style_aliases": [
+        "扫光海报",
+        "光束显影",
+        "扫光显影",
+        "light sweep poster",
+        "rotating light reveal"
       ],
       "preview": "skills/layered-mask-reveal/assets/templates/reference.svg",
       "kind": "visual",

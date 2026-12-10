@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "404b416dc25a502951b9a055e096e5f50c246a90407cb1f9ffca493958a76293",
+  "catalogDigest": "d06430b59449e76cb6d47e2aab66766cef8a2d01a4134769e9152ef241b67745",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -796,7 +796,7 @@
     },
     {
       "id": "layered-mask-reveal",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "entry": "techniques/layered-mask-reveal/REFERENCE.md",
       "files": [
         {
@@ -813,9 +813,15 @@
         },
         {
           "path": "references/helper-api.md",
-          "sha256": "a3e1eec1a71de4cc8627c47e13fb3fe6c5c3cc2b190a552846c2dde1ebc0b922",
+          "sha256": "d4fc46498c8598276a53bcc38a7d0bc16b70ed0593d20afd49595edbd2131265",
           "source": "references/helper-api.md",
-          "sourceSha256": "a3e1eec1a71de4cc8627c47e13fb3fe6c5c3cc2b190a552846c2dde1ebc0b922"
+          "sourceSha256": "d4fc46498c8598276a53bcc38a7d0bc16b70ed0593d20afd49595edbd2131265"
+        },
+        {
+          "path": "references/light-sweep.md",
+          "sha256": "f5ccaf6643937f468ca474db5335b1ff95695bcb60f9badb8fe8b88736bef87f",
+          "source": "references/light-sweep.md",
+          "sourceSha256": "f5ccaf6643937f468ca474db5335b1ff95695bcb60f9badb8fe8b88736bef87f"
         },
         {
           "path": "references/material-peel.md",
@@ -831,15 +837,15 @@
         },
         {
           "path": "scripts/coverage.mjs",
-          "sha256": "eecdf7dc543a5551fc41bd03f3dbc3c176c13ec51f74f0a775b9869a80997956",
+          "sha256": "49047173d562815711243e833a47db85e4a8d11f718eabce7121a8a7147c5bc8",
           "source": "scripts/coverage.mjs",
-          "sourceSha256": "eecdf7dc543a5551fc41bd03f3dbc3c176c13ec51f74f0a775b9869a80997956"
+          "sourceSha256": "49047173d562815711243e833a47db85e4a8d11f718eabce7121a8a7147c5bc8"
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "d9156cb8861cad202b095f3e74d0db7082a702de2b29ce60b2cd2e47634490dd",
+          "sha256": "53cf377047f26f6d476bbd28f8ab6c2fb082261df83feb02ff0e647a46d85459",
           "source": "SKILL.md",
-          "sourceSha256": "5e5494be215f8dccad5c8217079563d4c83778628c8bd39d0e0bd253a78976e1"
+          "sourceSha256": "e1174925ee4fc0b65ed88b2d965c9859d73f320554631fa81fecab4312517808"
         }
       ]
     },
