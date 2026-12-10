@@ -2,6 +2,14 @@
 
 Define what the viewer should notice, understand or feel under the intended viewing conditions. Beauty in this workflow is the fit between that experience and the work’s composition, material, type, motion and sound, developed over time. It can come from precise restraint, expressive density, a sustained performance or a break in an established pattern.
 
+## Start with less
+
+Make the simplest version that carries the intended feeling. Describe the change in one sentence. Try the passage with a still camera, the real subject and only the marks needed to understand it. Preserve required labels, evidence, focus and accessibility cues.
+
+Compare that passage with one proposed addition at the same size and speed. What becomes easier to see or more affecting, and at which moment? When both versions work equally well, keep the simpler one. Apply the same test to sound. A pause, a change in density or a widening gap can carry a beat without a cut.
+
+For a crowded subject, direct what the group does as a whole. Check the silhouette at thumbnail size, then inspect the individual contacts at full size. Keep the framing stable while testing whether the motion itself changes the balance of occupied and empty space. If a camera move cancels that change, take it out. Restore detail when removing it weakens depth, touch, rhythm or meaning.
+
 ## Study a relationship and test it in the new subject
 
 [Peekdesign’s design library](https://peekdesign.space/) and its [launch-video breakdowns](https://peekdesign.space/launch-videos) motivate this workflow. They describe concrete choices in palette, type, staging, timing and transitions. Study how those choices work together when references are available. Keep supplied learning references and their derivatives within the [reference boundary](private-reference-boundary.md).

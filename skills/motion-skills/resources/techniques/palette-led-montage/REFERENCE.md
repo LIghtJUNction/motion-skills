@@ -4,6 +4,10 @@
 
 Help the viewer recognize what a set of views has in common. Make color support that relationship while each shot contributes a new piece of the product's visual story.
 
+## Animate a mark
+
+For Logo 动画、字标动效 or a single animated identity, read [motion from the shape of a logo](references/logo-motion.md). Start with the finished arrangement and choose a contour, gap or joint that changes meaning in motion. Use [traceStroke](scripts/logo-motion.mjs) to bind a moving tool to a drawn path. Review the settled artwork at its smallest size. Skip the multi-shot workflow when a single gesture is enough.
+
 ## Choose meaningful views
 
 1. State the viewer's question and the product-specific relationship the media can show. Give each candidate a job, such as context, material detail, use or contrast. Reject a shot whose only justification is that its color matches.
@@ -21,7 +25,7 @@ For a cinematic sequence that connects different scales through attention, motio
 
 Use [slice-relay.mjs](scripts/slice-relay.mjs) when an existing image needs directional strip stretching. It supplies image sampling, not a required sequence or sound grid. Compose typography, finite instances and continuous surfaces only for the passages that need them.
 
-For 素材驱动、图片拼贴、Logo 动画、贴图变形 or asset-rich mixed-media work, read [asset-first choreography](references/assets-first-choreography.md). Curate and inspect the actual media before planning movement; preserve source and instance identities through group/detail handoffs, attach texture coordinates to deforming surfaces, and give local poses, group poses, depth and compositing explicit owners. Generate or acquire appropriate assets when the brief calls for them. Use the image-plane helper for cropped UV geometry and pose composition, then review the rendered material behavior and the complete edit.
+For 素材驱动、图片拼贴、贴图变形 or asset-rich mixed-media work, read [asset-first choreography](references/assets-first-choreography.md). Curate and inspect the actual media before planning movement; preserve source and instance identities through group/detail handoffs, attach texture coordinates to deforming surfaces, and give local poses, group poses, depth and compositing explicit owners. Generate or acquire appropriate assets when the brief calls for them. Use the image-plane helper for cropped UV geometry and pose composition, then review the rendered material behavior and the complete edit.
 
 ## Define color roles
 

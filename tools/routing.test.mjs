@@ -27,6 +27,28 @@ test('reveals and feature annotations require inspected geometry or tracks', () 
 });
 const ids = result => result.proposals.flatMap(item => item.candidates.map(candidate => candidate.id));
 
+test('logo, hand-drawn interaction and discrete group directions keep separate evidence', () => {
+  const cases = [
+    [['Logo动画', 'Logo 动画', '字标动效', 'Wordmark_Animation', 'ロゴモーション'], 'curated-media-set', 'palette-led-montage'],
+    [['logo motion', 'logo animation'], 'illustrative-media-set', 'palette-led-montage'],
+    [['stepped UI feedback', '抽帧交互'], 'ui-model', 'cursor-led-ui-demo'],
+    [['低帧率交互', 'low fps interaction'], 'ui-capture', 'cursor-led-ui-demo'],
+    [['minimal particle motion', '极简粒子动效'], 'custom-geometry', 'cinematic-point-cloud'],
+  ];
+  for (const [aliases, type, id] of cases) {
+    for (const style of aliases) {
+      const brief = { style, assets: [asset(type)] };
+      assert.deepEqual(ids(route(brief)), [id]);
+      assert.deepEqual(ids(route({ ...brief, avoid_skills: [id] })), []);
+      assert.deepEqual(ids(route({ style, assets: [asset(type, 'planned'), asset('source-video')] })), []);
+      assert.deepEqual(ids(route({ ...brief, prompt: 'Improve motion skills from this example' })), ['create-motion-skill']);
+    }
+  }
+  const restrained = route({ art_direction: 'less is more', assets: [asset('custom-geometry')] });
+  assert.deepEqual(restrained.proposals, []);
+  assert.deepEqual(restrained.requirements, []);
+});
+
 test('light sweep posters require inspected layers and keep style separate from authoring', () => {
   const assets = [asset('layered-content')];
   for (const style of ['光束显影', '扫光海报', '扫光显影', 'Light_Sweep_Poster', 'rotating light reveal']) {
@@ -346,6 +368,13 @@ test('copying only the director supports listing, routing, helpers and all local
     })[0].readableUntil, 24);
     assert.deepEqual(helper.cursorPoint(0.5, { start: 0, duration: 1, from: [0, 0], to: [1, 1] }), [0.5, 0.5]);
     assert(readFileSync(join(selected.package_root, 'assets/templates/reference.svg'), 'utf8').includes('<svg'));
+    const identity = routeBrief({ style: '字标动效', assets: [asset('illustrative-media-set')] }, catalog, listed);
+    const markRoot = identity.proposals[0].candidates[0].package_root;
+    const logo = await import(pathToFileURL(join(markRoot, 'scripts/logo-motion.mjs')));
+    assert.match(readFileSync(join(markRoot, 'references/logo-motion.md'), 'utf8'), /traceStroke/);
+    assert.deepEqual(logo.traceStroke([[0, 0], [4, 0]], 0.5).tip, [2, 0]);
+    assert.match(readFileSync(join(selected.package_root, 'references/stepped-feedback.md'), 'utf8'), /reactionTicks/);
+    assert.deepEqual(helper.reactionTicks(1, { motion: [[0, 0.5]], motionHz: 6 }), { motionTick: 3, accentTick: 0 });
     const poster = routeBrief({ style: '扫光海报', assets: [asset('layered-content')] }, catalog, listed);
     const maskRoot = poster.proposals[0].candidates[0].package_root;
     const masks = await import(pathToFileURL(join(maskRoot, 'scripts/coverage.mjs')));

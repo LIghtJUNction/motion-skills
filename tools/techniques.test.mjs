@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { sharedEvidenceTime, sampleStep, completionVisual } from '../skills/synchronized-comparison/scripts/comparison.mjs';
-import { cursorPoint, projectPoint as uiPoint, eventStage, planFeatureCuts } from '../skills/cursor-led-ui-demo/scripts/ui-demo.mjs';
+import { traceStroke } from '../skills/palette-led-montage/scripts/logo-motion.mjs';
+import { reactionTicks, cursorPoint, projectPoint as uiPoint, eventStage, planFeatureCuts } from '../skills/cursor-led-ui-demo/scripts/ui-demo.mjs';
 import { scanState, probeX, traceUntil, integrateWindow } from '../skills/causal-scan-trace/scripts/scan-trace.mjs';
 import { normalizeFieldValue, seedParticles, advectParticles, buildFlowCache } from '../skills/field-flow-overlay/scripts/field-flow.mjs';
 import { fitBounds, cameraAt, projectPoint as atlasPoint } from '../skills/semantic-atlas-camera/scripts/atlas-camera.mjs';
@@ -12,6 +13,63 @@ import { polarityCoverage } from '../skills/figure-ground-inversion/scripts/pola
 import { axialDeform, localControlDeform } from '../skills/cinematic-point-cloud/scripts/rest-deformation.mjs';
 
 const near = (a, b, tolerance = 1e-10) => assert(Math.abs(a - b) <= tolerance, `${a} differs from ${b}`);
+
+test('a drawing tip and its visible stroke agree by length through corners and pen stops', () => {
+  const points = [[0, 0], [0, 0], [0, 6], [8, 6], [8, 6]];
+  const before = structuredClone(points);
+  const sample = p => traceStroke(points, p);
+  assert.deepEqual(sample(1).prefix, [[0, 0], [0, 6], [8, 6]]);
+  assert.deepEqual(sample(0), { prefix: [[0, 0]], tip: [0, 0], angle: Math.PI / 2 });
+  assert.deepEqual(sample(6 / 14), { prefix: [[0, 0], [0, 6]], tip: [0, 6], angle: Math.PI / 2 });
+  assert.deepEqual(sample(0.5), { prefix: [[0, 0], [0, 6], [1, 6]], tip: [1, 6], angle: 0 });
+  assert.deepEqual(points, before);
+  const corner = traceStroke([[0, 0], [7, 0], [7, 18]], 7 / 25);
+  assert.deepEqual(corner.tip, [7, 0]);
+  assert.equal(corner.angle, 0);
+  for (const path of [[], [[1, 1], [1, 1]], [[0, 1], [NaN, 1]], [[1, 2], null]]) {
+    assert.throws(() => traceStroke(path, 0.5));
+  }
+  for (const p of [NaN, -1, 1.001]) assert.throws(() => sample(p));
+});
+
+test('reaction drawings keep their phase through rest, re-grab, reversal and a skipped frame', () => {
+  const plan = { motion: [[0, 0.09], [3.09]], motionHz: 10, accentHz: 4 };
+  const sample = t => reactionTicks(t, plan);
+  assert.deepEqual(sample(3.11), { motionTick: 1, accentTick: 12 });
+  assert.deepEqual(sample(0.09), { motionTick: 0, accentTick: 0 });
+  assert.deepEqual(sample(3.09), { motionTick: 0, accentTick: 12 });
+  assert.equal(sample(3.1).motionTick, 1);
+  assert.equal(sample(3.0999).motionTick, 0);
+  assert.deepEqual(sample(4), { motionTick: 10, accentTick: 16 });
+  assert.deepEqual(reactionTicks(4, { ...plan, reducedMotion: true }), { motionTick: 0, accentTick: 0 });
+  assert.deepEqual(reactionTicks(4, { motion: [], motionHz: 9 }), { motionTick: 0, accentTick: 0 });
+
+  // Cross a selection boundary and reverse within one exposure.
+  const contact = [7, 8, 7].map((x, i) => ({
+    x, selected: x >= 8, ...reactionTicks(i / 120, { motion: [[0]], motionHz: 10 }),
+  }));
+  assert.deepEqual(contact.map(f => f.selected), [false, true, false]);
+  assert.deepEqual(contact.map(f => f.motionTick), [0, 0, 0]);
+});
+
+test('drawing times are independent of refresh rate and do not drift during idle frames', () => {
+  const plan = { motion: [[0.1, 0.6], [0.8, 1.3]], motionHz: 9, accentHz: 7 };
+  for (const fps of [60, 90, 120, 144]) {
+    for (let i = 0; i < 2 * fps; i++) {
+      const live = Math.min(5 * fps, Math.max(0, 10 * i - fps)) +
+        Math.min(5 * fps, Math.max(0, 10 * i - 8 * fps));
+      assert.deepEqual(reactionTicks(i / fps, plan), {
+        motionTick: Math.floor(9 * live / (10 * fps)), accentTick: Math.floor(7 * i / fps),
+      });
+    }
+  }
+  for (const motion of [[[1], [2]], [[1, 2], [1.5, 3]], [[0, 0]], [[-1, 0]], [[NaN]], [[0, Infinity]]]) {
+    assert.throws(() => reactionTicks(1, { ...plan, motion }));
+  }
+  for (const bad of [{ motionHz: 0 }, { motionHz: NaN }, { accentHz: -2 }, { reducedMotion: 'no' }]) {
+    assert.throws(() => reactionTicks(1, { ...plan, ...bad }));
+  }
+});
 
 test('complementary masks preserve both field polarities and expose sampling limits', () => {
   for (const field of [0, 1]) {

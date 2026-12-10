@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "d06430b59449e76cb6d47e2aab66766cef8a2d01a4134769e9152ef241b67745",
+  "catalogDigest": "9a50f8f72de27b694d6e676a0ed3e6b13e8c52147eceb399fc115512e10e7ae2",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -144,7 +144,7 @@
     },
     {
       "id": "cinematic-point-cloud",
-      "version": "0.2.6",
+      "version": "0.2.7",
       "entry": "techniques/cinematic-point-cloud/REFERENCE.md",
       "files": [
         {
@@ -161,9 +161,9 @@
         },
         {
           "path": "references/discrete-samples.md",
-          "sha256": "0e6cee7d2d348df6a9583f928294b998df0cbfbfe80f3c4a6c53b96d7178935c",
+          "sha256": "11daf93a38ff40494d4c753e0f802a5669d4408c0f51378bb73e73cefc95bc19",
           "source": "references/discrete-samples.md",
-          "sourceSha256": "0e6cee7d2d348df6a9583f928294b998df0cbfbfe80f3c4a6c53b96d7178935c"
+          "sourceSha256": "11daf93a38ff40494d4c753e0f802a5669d4408c0f51378bb73e73cefc95bc19"
         },
         {
           "path": "references/motion.md",
@@ -197,9 +197,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "2f1288e2156bb77c387ae5a5cd791b33b80d67853c81da47f78c29ab610e69a0",
+          "sha256": "b10cc24449abb1181db057a26c9483a8058343f99522168598a22ba8272216eb",
           "source": "SKILL.md",
-          "sourceSha256": "fb305141b4cb4219d86d3d9d84282ad8562871de8d7f5ff0ffc012435a745316"
+          "sourceSha256": "3a0b4731c4b08042ec82540ccd680766724494bdc36917ea684ea399620b041b"
         }
       ]
     },
@@ -399,7 +399,7 @@
     },
     {
       "id": "cursor-led-ui-demo",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "entry": "techniques/cursor-led-ui-demo/REFERENCE.md",
       "files": [
         {
@@ -434,21 +434,27 @@
         },
         {
           "path": "references/helper-api.md",
-          "sha256": "2ea6b873725f19211672002675ea6336933a7283796f4dfc5227566a0a80f8ee",
+          "sha256": "c8f403e88a27dae7d80420c12ce14d170ce654b247cedac6d87b7ff3840e9df7",
           "source": "references/helper-api.md",
-          "sourceSha256": "2ea6b873725f19211672002675ea6336933a7283796f4dfc5227566a0a80f8ee"
+          "sourceSha256": "c8f403e88a27dae7d80420c12ce14d170ce654b247cedac6d87b7ff3840e9df7"
+        },
+        {
+          "path": "references/stepped-feedback.md",
+          "sha256": "fbfc0d5d09dfa4db3a82576d0ed19b1262874af9f99a0f8000a257720368d43b",
+          "source": "references/stepped-feedback.md",
+          "sourceSha256": "fbfc0d5d09dfa4db3a82576d0ed19b1262874af9f99a0f8000a257720368d43b"
         },
         {
           "path": "scripts/ui-demo.mjs",
-          "sha256": "2196d824a591abad748457fcbda9cee4efd8b5e8692b90c0024085940269ddcb",
+          "sha256": "6cf21a508ff1cd744f39b753c7251e395bd2f3f4593498cc08254de448c60f90",
           "source": "scripts/ui-demo.mjs",
-          "sourceSha256": "2196d824a591abad748457fcbda9cee4efd8b5e8692b90c0024085940269ddcb"
+          "sourceSha256": "6cf21a508ff1cd744f39b753c7251e395bd2f3f4593498cc08254de448c60f90"
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "8b40f9176113d7e726cc68d4423a9c847bd8b18359e15862edc7e95140557766",
+          "sha256": "6f63f15d5edbbfb9e7f5c9fefd7cf8d3039c30afeb8d9178d0e61d0de4a6a0b8",
           "source": "SKILL.md",
-          "sourceSha256": "ea19182e004e956c96c17860fd5475f69ff5c54885a2a2046530df1280fdfdd2"
+          "sourceSha256": "996b0933ba55029e4c954f401cf026917c4f2f4e6b4d21f9f64804c122197c02"
         }
       ]
     },
@@ -717,7 +723,7 @@
     },
     {
       "id": "palette-led-montage",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "entry": "techniques/palette-led-montage/REFERENCE.md",
       "files": [
         {
@@ -751,6 +757,12 @@
           "sourceSha256": "687019b20009e1b733466325a1a91044245455a3123dbbd785440947c18eb641"
         },
         {
+          "path": "references/logo-motion.md",
+          "sha256": "9cb426cfa55dd9eb379e847169d10e89c8c6bb7fd731fe6569c96d71819259aa",
+          "source": "references/logo-motion.md",
+          "sourceSha256": "9cb426cfa55dd9eb379e847169d10e89c8c6bb7fd731fe6569c96d71819259aa"
+        },
+        {
           "path": "references/scale-relay-compositing.md",
           "sha256": "402923e88b883d3c3714cc38c7977b4e2e216ee67a65ec8ecb08bc711884aa95",
           "source": "references/scale-relay-compositing.md",
@@ -775,6 +787,12 @@
           "sourceSha256": "051801b4a822cfb159c66bcc99785dae21dee3c1e1c576b6e21f44e1e40aed8f"
         },
         {
+          "path": "scripts/logo-motion.mjs",
+          "sha256": "6d30a4771d182deb9a9ca353e4ebdea4421968058b768e74d386331e89c39e98",
+          "source": "scripts/logo-motion.mjs",
+          "sourceSha256": "6d30a4771d182deb9a9ca353e4ebdea4421968058b768e74d386331e89c39e98"
+        },
+        {
           "path": "scripts/slice-relay.mjs",
           "sha256": "fd25b0c062a3ff8629b6a8f33621a32e345f16b71f0359de7b20634691c66df6",
           "source": "scripts/slice-relay.mjs",
@@ -788,9 +806,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "dd10f0492e59f5e74117e058926dbe0f668377103ed73e82e25bfac64879b914",
+          "sha256": "57b1c57400a11046e7f7e6675b798ac4f71d04f17f066e845b0c288373611fef",
           "source": "SKILL.md",
-          "sourceSha256": "c1025345a0a9a9bc64c2227782a93171ab0e1892f47e14c96ed6f7ceb2eb7624"
+          "sourceSha256": "3ebc70271901736198cda21af80bd787cfd3a7c0bfdf5ecc42235d29f59d29b2"
         }
       ]
     },

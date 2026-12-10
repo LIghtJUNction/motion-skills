@@ -47,8 +47,8 @@ The authoring child decides what reference material and validations the new tech
 | `interaction-feedback` | `feedback-events` | Connect a semantic action to local and surrounding responses |
 | `structure` | `interface-structure` or `editable-scene` | Expose hierarchy or spatial dependencies the audience needs to understand |
 | `material-editing` | Inspected `editable-scene`, or an `interface-structure` that includes its actual scene bindings | Edit source text or an object once, then derive refraction, curved labels, illumination, receiver shadows and fold wrapping from the same scene state |
-| `abstract-identity` | `custom-geometry` | Use geometry rooted in the product, with an explicit communicative role; choose sample, instance or glyph units and their renderer deliberately |
-| `visual-coherence` | `curated-media-set` or `illustrative-media-set` | Connect meaningful views through palette roles and editing; inspect media rights |
+| `abstract-identity` | `custom-geometry` | Choose samples, instances or glyphs from the product geometry or the intended visual change in an abstract study |
+| `visual-coherence` | `curated-media-set` or `illustrative-media-set` | Animate the mark or connect views through palette and editing. Inspect media rights. |
 | `layer-reveal` | `layered-content` | Expose a meaningful hidden layer with shared coverage and subject coordinates |
 | `feature-annotation` | `tracked-footage` or `subject-model` | Attach callouts to verified features with explicit identity and occlusion handling |
 | `contrast-boundary` | `contrast-model` | Maintain subject identity through complementary field regions; verify shared-edge sampling |
@@ -73,6 +73,18 @@ A resolved style is selected before supporting goals. A supplied `art_direction`
 The single-entry installation bundles these directions as offline resources. Follow [installation](installation.md), load each resolver result's `path` and resolve resources from `package_root`. Installed siblings and bundled references share the same prerequisite and exclusion checks; no additional global skill installation is required.
 
 The route output contains proposals in requested goal order, blocked goals, explicit requests, excluded packages, and unresolved production requirements. Select the relevant candidates per shot. Do not assemble the catalog table top to bottom. The helper may return several primary candidates for different goals; it never means that all should animate at once.
+
+## Match the movement to the subject
+
+Treat “less is more” as direction for any passage. Apply [the simpler treatment](art-direction.md#start-with-less) within the chosen technique. Use `art_direction` when the brief needs a custom treatment.
+
+| Resolved style | Goal and inspected input | Package and reading path |
+| --- | --- | --- |
+| Logo 动画, 字标动效, logo animation | `visual-coherence` with a `curated-media-set` or `illustrative-media-set`. One authorized mark with its layout constraints or one original study is enough. | `palette-led-montage/references/logo-motion.md` |
+| 抽帧交互, stepped UI feedback | `interaction` with `ui-capture` or `ui-model`. Identify the actual control and how it settles. | `cursor-led-ui-demo/references/stepped-feedback.md` |
+| 极简粒子动效, minimal particle motion | `abstract-identity` with `custom-geometry`. Inspect the repeated unit and the gaps that define the group. | `cinematic-point-cloud/references/discrete-samples.md` |
+
+A learning reference alone supplies none of these production assets. A request to improve these methods stays in `create-skill` mode.
 
 ## Light sweep posters
 

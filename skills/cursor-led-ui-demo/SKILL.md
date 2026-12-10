@@ -1,6 +1,6 @@
 ---
 name: cursor-led-ui-demo
-description: Choreograph readable product interface demonstrations through purposeful cursor travel, dwell, activation, visible state changes, and detail-to-context reframing. Use for software launches, multi-feature tours, hover disclosures, menus, selection flows, and workflow proof. Derive every move from the actual interface and user task; avoid generic clicking tours, invented capabilities, and fixed camera templates.
+description: Choreograph readable product interface demonstrations through purposeful cursor travel, dwell, activation, visible state changes, and detail-to-context reframing. Use for software launches, multi-feature tours, stepped UI feedback, hover disclosures, menus, selection flows, and workflow proof. Derive every move from the actual interface and user task; avoid generic clicking tours, invented capabilities, and fixed camera templates.
 ---
 
 # Cursor Led UI Demo
@@ -21,6 +21,8 @@ Read [interface focus and editorial release](references/focus-lighting.md) when 
 For a filmed hand or device, read [filmed interaction and output evidence](references/filmed-interaction.md). Preserve action-to-response timing, physical occlusion and content identity when a screen view becomes the result. It also supplies generic production prompts and a private-reference extraction prompt.
 
 For a tour of related tasks, read [cut a feature tour around one task](references/feature-tour.md). Give each return a different question and preserve a visible landmark between the action and its output. Use `planFeatureCuts` from the [helper API](references/helper-api.md#protect-the-result-between-cuts) when several shots compete for reading time.
+
+For 抽帧交互、低帧率交互 or direct manipulation with hand-drawn feedback, read [smooth control with stepped drawing](references/stepped-feedback.md). Use `reactionTicks` to pause motion-driven redraws at rest. Keep tracking, focus and value changes independent of the drawing rate.
 
 ## Choreograph causality
 

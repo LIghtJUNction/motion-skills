@@ -7,6 +7,9 @@ Import from `scripts/ui-demo.mjs`. All functions are deterministic and have no d
 | `cursorPoint` | `(time, {start, duration, from, to, control})` → `[x, y]`. Use two-number arrays for points. The optional quadratic Bézier `control` defaults to the midpoint. Smoothstep time eases travel; before/after the interval it returns the respective endpoint. `start` is nonnegative and `duration` positive. |
 | `projectPoint` | `(point, {scale = 1, offset = [0, 0]} = {})` → `[x, y]` in final-screen coordinates. Apply this exact scale and offset to the interface and attached graphics. `scale` must be positive. |
 | `eventStage` | `(time, {arriveAt, activateAt, resultAt, leaveAt})` → `travel`, `dwell`, `waiting`, `reading`, or `left`. Require `0 ≤ arriveAt ≤ activateAt ≤ resultAt < leaveAt`. The result interval begins at `resultAt`; its end is exclusive. |
+| `reactionTicks` | `(time, {motion, motionHz, accentHz = 0, reducedMotion = false})` → `{motionTick, accentTick}`. The first counts complete drawing periods over accumulated movement, the second over elapsed time. Rates are positive Hz with zero allowed to disable the accent. Reduced motion returns zero for both. |
+
+Use nonnegative seconds for `time` and each movement interval `[start, end)`. Supply an array of ordered, disjoint, positive-duration spans. Only the last can be open as `[start]`. An empty array means no movement. See [stepped feedback](stepped-feedback.md) for live use and a pause/resume example.
 
 Use the cursor's **hotspot** as the point. Keep the pointer glyph at a separately chosen screen size, then render it around the projected hotspot. For a cropped source, include the crop in the offset: `offset = screenOrigin - cropOrigin * scale`.
 

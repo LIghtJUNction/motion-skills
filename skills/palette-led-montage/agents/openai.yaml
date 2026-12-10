@@ -1,4 +1,4 @@
 interface:
   display_name: "Palette-led Montage"
-  short_description: "Unify related media with color and deliberate cuts"
-  default_prompt: "Use $palette-led-montage to compose my supplied media into a product-specific montage with coherent color, stable framing and deliberate shot changes."
+  short_description: "Animate logos from their shape and edit related media"
+  default_prompt: "Use $palette-led-montage to choreograph my artwork or related media around their distinctive shapes, color and timing."

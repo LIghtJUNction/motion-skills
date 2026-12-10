@@ -115,3 +115,39 @@ export function planFeatureCuts({ fps, marks, shots } = {}) {
     };
   });
 }
+
+/** Index local drawings from elapsed seconds. Never quantize the control's pose. */
+export function reactionTicks(time, { motion, motionHz, accentHz = 0, reducedMotion = false } = {}) {
+  nonnegative(time, 'time');
+  if (!Array.isArray(motion)) throw new TypeError('motion must be an array of movement intervals');
+  if (finite(motionHz, 'motionHz') <= 0) throw new RangeError('motionHz must be positive');
+  nonnegative(accentHz, 'accentHz');
+  if (typeof reducedMotion !== 'boolean') throw new TypeError('reducedMotion must be boolean');
+
+  let moving = 0, lastMotion = 0, previousEnd = 0;
+  for (const span of motion) {
+    if (!Array.isArray(span) || (span.length !== 1 && span.length !== 2)) {
+      throw new TypeError('Use [start, end] or a final open [start]');
+    }
+    const start = nonnegative(span[0], 'start');
+    const end = span.length === 1 ? Infinity : nonnegative(span[1], 'end');
+    if (start < previousEnd || end <= start) throw new RangeError('Use ordered, disjoint positive intervals');
+    if (time > start) {
+      lastMotion = Math.min(time, end);
+      moving += lastMotion - start;
+    }
+    previousEnd = end;
+  }
+
+  function tick(seconds, hz, timestamp) {
+    if (reducedMotion || hz === 0) return 0;
+    const value = seconds * hz;
+    // Correct round-off at a drawing boundary after subtracting timestamps.
+    const nearest = Math.round(value);
+    const tolerance = 4 * Number.EPSILON * Math.max(1, timestamp * hz);
+    const index = Math.abs(value - nearest) <= tolerance ? nearest : Math.floor(value);
+    if (!Number.isSafeInteger(index)) throw new RangeError('Drawing index exceeds integer precision');
+    return index;
+  }
+  return { motionTick: tick(moving, motionHz, lastMotion), accentTick: tick(time, accentHz, time) };
+}

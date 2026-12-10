@@ -21,6 +21,16 @@ For finite units, check the path using their bounds rather than their centers al
 
 Sort translucent samples consistently for the chosen camera, or use a rendering method with a declared compositing rule. Keep alpha conventions consistent. Inspect the silhouette, overlapping layers and distant details at the delivered resolution before increasing density.
 
+## Shape a group through negative space
+
+Start with the outline the viewer should follow. Many pieces can read as one gesture when they respond to the same change. Choose what moves and what stays fixed. A closing aperture can hold its outside diameter while the hole shrinks. A comb can bend around a spine while the gaps widen along one edge.
+
+For an aperture study, place identical slats on fixed pivots. Rotate each from its local tangent toward the center by the same authored angle. Keep the camera and slat lengths fixed. The open area supplies the timing cue. Adjust the angle curve by watching the last visible gap, which can close well before the rotation ends. Inspect the center at delivery resolution for an unintended pinhole. Overlapping silhouettes are sufficient for a graphic study. Physical blades need a depth and clearance model.
+
+For a changing population, keep stable IDs and give each member an active interval. Choose an entry or departure the viewer can track. Distinguish removal from occlusion, compression and camera scale. Lock the view and compare the group's occupied area, the scale of one member and the remaining gaps. A late arrival, a slow release or a quiet empty frame may finish the action. Keep only the beats that change the reading.
+
+Compare the full composition with the secondary motion muted. If a simpler version preserves the intended tension and release, keep it. For reduced motion, use the clearest still or compare settled states.
+
 ## Depth and scale editing
 
 Give finite geometry a hierarchy before increasing instance count. Assign a near layer to scale or occlusion, a middle layer to the recognizable subject, and a far layer to spatial context. These are editorial roles rather than mandatory equal-sized depth bins. A few bounded shapes may communicate depth more clearly than a uniformly dense cloud.

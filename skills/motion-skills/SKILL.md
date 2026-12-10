@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Manually invoke this director for product-specific promotional videos, custom algorithms for video art, science and educational explainers, voiced character comedy, lively anime and cartoon ensembles, technical mechanisms, real interactions, light sweep posters, cyclic loading and state feedback, voiceover, captions, sound, reflective subtitle collages with contemplative music and illustrated essays. Create or update reusable motion skills, list capabilities or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Direct an original visual concept through composition, materials, movement and sound. Use meaningful surprise when discovery serves the brief.
+description: Manually invoke this director for product-specific promotional videos, logo animation, stepped UI feedback, custom algorithms for video art, science and educational explainers, voiced character comedy, lively anime and cartoon ensembles, technical mechanisms, real interactions, light sweep posters, cyclic loading and state feedback, voiceover, captions, sound, reflective subtitle collages with contemplative music and illustrated essays. Create or update reusable motion skills, list capabilities or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Direct an original visual concept through composition, materials, movement and sound. Use meaningful surprise when discovery serves the brief.
 disable-model-invocation: true
 ---
 
@@ -15,6 +15,8 @@ Read [the reference boundary](references/private-reference-boundary.md) before e
 ## Establish the visual direction before production
 
 Read [art direction](references/art-direction.md). Define what the viewer should notice, understand or feel. Study how relevant examples achieve an effect, then design the relationships and contrasts that serve this subject. Compare short treatments when the direction is uncertain and choose from rendered evidence at the intended viewing size.
+
+Start with [the simplest effective treatment](references/art-direction.md#start-with-less). Give the viewer a change to follow. Add motion, copy or sound where it improves that specific moment. When two treatments work equally well, keep the quieter one.
 
 Treat anti-mediocrity as a creative requirement of this collection. Establish a distinctive, subject-specific visual idea or useful interaction, then prove its decisive passage with actual rendered evidence before expanding production. A polished default layout, generic headline or familiar effect sequence fails when its only differences are branding, palette or material. Apply the [early originality checks](references/originality.md#reject-an-ordinary-concept-before-expansion); keep expressive ambition, practical use and technical correctness as separate review scopes.
 
@@ -78,6 +80,8 @@ Allow a thought to span several cuts and a shot to hold several thoughts. Read [
 
 ## Direct a continuous sensory study
 
+For a study of many pieces forming one silhouette, read [shape a group through negative space](resources/techniques/cinematic-point-cloud/references/discrete-samples.md#shape-a-group-through-negative-space). Use `cinematic-point-cloud` for discrete instances with inspected geometry. A request for restraint alone leaves the choice of technique open.
+
 For 光影雕塑、内光显露、遮挡光场 or a continuous sensory study, select `abstract-field-sculpture` and read [light revealed by moving occlusion](resources/techniques/abstract-field-sculpture/references/occlusion-and-emission.md). Compose solid mass, changing gaps and visible light from shared scene state. Separate broad progression from local reconfiguration, and inspect trajectories, depth, solid clearance and light response independently. A sustained shot and deliberate silence can serve the brief.
 
 Use the existing `continuous-form` goal with an authored and inspected `custom-geometry`, scalar or vector field; keep missing geometry planned until it exists. Choose subject, framing, motion law and appearance afresh. For sensory work, state the perceptual intent; for product or named-theme work, retain its separate subject-recognition and evidence checks. Approval of a reference guides this context and does not certify a new film or establish a universal palette, primitive or shot structure.
@@ -129,7 +133,9 @@ For a scientific small-multiple or shared-parameter comparison, select `synchron
 
 For experimental graphic films or a requested relay of visual languages, select `palette-led-montage` for passage timing and compositor-owned handoffs, then read its graphic-relay reference. Choose `soft-type-reveals` for clear/diffuse type, `cinematic-point-cloud` for finite geometry and depth staging, and `abstract-field-sculpture` for continuous surfaces only where those mechanisms serve the current passage. This is a choice of roles, not a fixed shot order. Subjects may change at declared cuts while focal position, scale or direction carries the editorial connection.
 
-For 素材驱动、图片拼贴、Logo 动画、贴图变形 or a showcase asking for many image assets, select `palette-led-montage` and read its asset-first-choreography reference. Build a cast of generated, supplied or licensed media with stable source/instance identities before writing the choreography. Give photographic cutouts, marks and material maps distinct roles; attach textures to the surfaces that deform, and preserve a readable focal subject through group/detail/return handoffs. Inspect alpha edges, source resolution, depth order and the hardest transformation with final assets. Let code orchestrate the media and its motion; the asset requirement must remain visible in the encoded film.
+For Logo 动画、字标动效 or logo animation, choose `palette-led-montage` and read [motion from the shape of a logo](resources/techniques/palette-led-montage/references/logo-motion.md). Derive the gesture from a feature of the final artwork. Protect the finished shape and reading time. A single mark can carry the film.
+
+For 素材驱动、图片拼贴、贴图变形 or a showcase asking for many image assets, select `palette-led-montage` and read its asset-first-choreography reference. Build a cast of generated, supplied or licensed media with stable source/instance identities before writing the choreography. Give photographic cutouts, marks and material maps distinct roles; attach textures to the surfaces that deform, and preserve a readable focal subject through group/detail/return handoffs. Inspect alpha edges, source resolution, depth order and the hardest transformation with final assets. Let code orchestrate the media and its motion; the asset requirement must remain visible in the encoded film.
 
 For cross-scale cinematic montage with bounded negative-color or channel-remapped partitions, select `palette-led-montage` and read its scale-relay-compositing reference. Give the underlying imagery a product-specific relationship before adding the color pass. Use one source frame, crop and camera for clean and treated regions; match attention or direction across cuts without asserting shared object identity. Reserve `subject-registered-overlays` for a region attached to a real feature, and `context-detail-handoff` for an actual fragment carried from its exact source location.
 
@@ -264,6 +270,8 @@ Choose techniques by their contribution to each passage. Give each shared state 
 For 扫光海报、光束显影 or a moving light that reveals different treatments on a fixed composition, select `layered-mask-reveal` with `layer-reveal` and inspected `layered-content`. Read [light sweeps](resources/techniques/layered-mask-reveal/references/light-sweep.md). Choose what the viewer discovers at the crossing. Share one boundary across surfaces, preserve the underlying layout and check the clear reading interval separately from the loop. For character or dot sampling, consult [sampled graphic fields](resources/techniques/cinematic-point-cloud/references/sampled-graphic-fields.md). For shaped lettering, consult [procedural type](resources/techniques/soft-type-reveals/references/procedural-type-materials.md).
 
 ## Direct a software feature tour
+
+For 抽帧交互、低帧率交互 or stepped UI feedback, use `interaction` with `cursor-led-ui-demo` and read [smooth control with stepped drawing](resources/techniques/cursor-led-ui-demo/references/stepped-feedback.md). Keep the live position, selection and focus current. Step only the drawn response.
 
 For 多功能软件演示、跨端功能串讲 or a software feature tour, use `feature-tour` with `cursor-led-ui-demo` and read `references/feature-tour.md` under the resolved package root. Use `interaction` for a single action. Follow one task through different questions. Keep a recognizable detail across cuts, break the rhythm when the result needs another view and protect time to inspect it. Let later evidence change how the opening is understood. Use `planFeatureCuts` in the UI package to protect reading time between cuts.
 

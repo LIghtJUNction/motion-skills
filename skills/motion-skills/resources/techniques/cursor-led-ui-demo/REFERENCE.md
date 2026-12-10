@@ -19,6 +19,8 @@ For a filmed hand or device, read [filmed interaction and output evidence](refer
 
 For a tour of related tasks, read [cut a feature tour around one task](references/feature-tour.md). Give each return a different question and preserve a visible landmark between the action and its output. Use `planFeatureCuts` from the [helper API](references/helper-api.md#protect-the-result-between-cuts) when several shots compete for reading time.
 
+For 抽帧交互、低帧率交互 or direct manipulation with hand-drawn feedback, read [smooth control with stepped drawing](references/stepped-feedback.md). Use `reactionTicks` to pause motion-driven redraws at rest. Keep tracking, focus and value changes independent of the drawing rate.
+
 ## Choreograph causality
 
 1. Establish a readable state and orient the viewer with the actual target's surroundings.
