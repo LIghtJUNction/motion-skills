@@ -49,7 +49,7 @@
     "check:editable-materials": "blender --background --factory-startup --python-exit-code 1 --python skills/spatial-interface-motion/scripts/check_editable_scene.py",
     "check:surprise": "node --test tools/surprise-evaluation.test.mjs",
     "evaluate:surprise": "node skills/motion-skills/scripts/surprise-evaluation.mjs",
-    "check:playbook": "node --test tools/production-playbook.test.mjs skills/motion-skills/references/director-cases/smoke.test.mjs"
+    "check:playbook": "node --test tools/production-playbook.test.mjs skills/motion-skills/references/director-cases/smoke.test.mjs skills/motion-skills/references/director-cases/layout-comparison.test.mjs"
   },
   "dependencies": {
     "@napi-rs/canvas": "0.1.100",
