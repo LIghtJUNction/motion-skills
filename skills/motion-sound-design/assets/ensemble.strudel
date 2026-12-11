@@ -1,0 +1,28 @@
+// Cats in the booth • four chords, then take the lead away for the voices
+setcps(0.5)
+const keys = note("<[a3,c4,e4,g4] [b3,d4,e4,g4] [g3,b3,d4,e4] [g3,b3,c4,e4]>")
+  .s("sine").fm(1.5).fmh(2).adsr(".008:.32:.07:.25").room(.16).gain(.13)
+const chops = keys.struct("1 ~ ~ 1 ~ ~ 1 ~").release(.1).dec(.13).pan(".4 .6")
+const down = note("<f2 g2 e2 a1>").struct("1 ~ ~ 1 ~ 1 ~ ~").s("triangle")
+  .lpf(320).adsr(".005:.18:.3:.07").gain(.45)
+const kick = note("a1 ~ ~ [~ a1] a1 ~ [a1 ~] ~").s("sine").penv(28).pdec(.066)
+  .adsr(".002:.19:0:.09").gain(.63)
+const off = stack(
+  s("~ white ~ white").hpf(1400).lpf(8700).dec(.096).sustain(0).gain(.26),
+  note("~ d3 ~ d3").s("triangle").penv(9).pdec(.042).dec(.095).sustain(0).gain(.24))
+const hats = s("white*16").hpf(7500).dec(.042).sustain(0)
+  .gain(".075 .026 .18 .042 .08 .023 .13 .07").pan(".4 .65 .52 .3")
+const wood = note("~ e5 ~ [a4 ~] ~ ~ c5 b4").s("sine").fm(2.6).fmh(2.6)
+  .dec(.075).sustain(0).gain(.085).pan(".35 .7")
+const lead = note("a4 ~ c5 [e5 g5] ~ e5 d5 ~").s("triangle")
+  .adsr(".01:.17:.02:.16").delay(.2).delaytime(.375).gain(.17)
+const trio = stack(down,keys,wood)
+const rhythm = stack(kick,off,hats)
+const allIn = stack(chops,down,rhythm,keys.gain(.065))
+const roll = s("~ ~ white*4 white*8").hpf(2600).dec(.042).sustain(0).gain(.16)
+const finish = note("[a2,c3,e3,g3,b3,e4]").s("triangle").adsr(".003:.74:.04:.9").gain(.14)
+arrange([1,silence],[1,wood],[2,trio],[1,stack(trio,off)],[1,wood],
+  [2,stack(trio,off,hats)],[2,allIn],[1,stack(allIn,roll)],
+  [2,silence],[2,stack(keys,wood)],[1,stack(down,roll)],
+  [2,allIn],[1,stack(allIn,wood)],[1,stack(allIn,roll)],
+  [1,stack(trio,lead)],[1,finish],[1,silence],[1,finish.late(.75)])

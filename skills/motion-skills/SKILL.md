@@ -317,6 +317,8 @@ Load `motion-sound-design` for spoken delivery and complete captions. Follow its
 
 ## Direct the sound
 
+For Strudel or strudel.cc, open the [Strudel workflow](resources/techniques/motion-sound-design/references/strudel.md) in the bundled sound design package. Use the actual engine for the audible effects. Keep dialogue, effects and music separate and carry the event times into picture editing.
+
 Load the selected `motion-sound-design` resource before producing voiceover or a soundtrack. Decide which layer carries each section: speech, a physical action, music or quiet. Adapt its voice, material, timing and density to the product. A silent film is valid; a repeated stock soundtrack is not a default.
 
 For a broad 配音 request, distinguish narration, short vocal cues, rhythmic voice material, music and action sound from the available evidence. Read the audio package’s rhythmic-voice reference for short-phrase and fragment workflows; do not infer a speaker or words from a waveform. Add `motion-soundtrack` only when an original synthesized score is needed.

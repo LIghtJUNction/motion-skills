@@ -1,0 +1,27 @@
+// Line one • 120 bpm • 48 seconds • built-in synths only
+setcps(0.5)
+const ring = stack(
+  note("[e6 a6]*3 ~ [e6 a6]*3 ~").s("sine").fm(1.9).fmh(2.41)
+    .adsr(".002:.045:.09:.085").pan(".38 .62").gain(.125),
+  note("a5 ~ a5 ~").s("triangle").tremolo(17).decay(.38).sustain(0).gain(.14)
+)
+const clack = stack(
+  s("white").hpf(2600).dec(.018).sustain(0).gain(.26),
+  note("g3").s("triangle").penv(13).pdec(.022).dec(.048).sustain(0).gain(.37)
+)
+const flip = note("~ ~ ~ [~ ~ a4 e5]").s("sine").penv(-7).pdec(.05)
+  .fm(1.5).adsr(".002:.046:0:.05").pan(".23 .77").gain(.14)
+const step = stack(clack,flip)
+const whirl = s("~ ~ ~ white").lpf(3400).hpf(700).attack(.43).dec(.04).sustain(0).gain(.12)
+const cut = note("a4").s("sawtooth").lpf(900).penv(-22).pdec(.23)
+  .adsr(".001:.15:0:.06").gain(.14)
+const drop = note("a5 e5 ~ ~").s("sine").penv(7).pdec(.04)
+  .adsr(".001:.08:0:.045").gain(.13)
+const chime = note("[a4,e5] b4 [e5,a5] ~").s("sine").fm(1.1).fmh(3.001)
+  .adsr(".003:.17:.01:.3").delay(.18).delaytime(.25).gain(.11)
+arrange([1,stack(ring,clack.late(.75))],[1,flip],
+  [2,step],[1,stack(step,whirl)],[1,drop],
+  [4,step],[1,stack(clack,whirl)],[1,stack(cut,clack)],
+  [1,silence],[1,clack],[1,silence],[1,stack(whirl,flip)],
+  [2,clack],[1,flip],[1,whirl],[1,chime],[1,silence],
+  [1,ring],[1,clack.late(.75)])

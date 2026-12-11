@@ -1950,10 +1950,22 @@
       "entry": "techniques/motion-sound-design/REFERENCE.md",
       "files": [
         {
+          "path": "assets/ensemble.strudel",
+          "sha256": "50ce6fc602f53238fc714203dc34d8b7664860c428e51b92160f55f8f6053acf",
+          "source": "assets/ensemble.strudel",
+          "sourceSha256": "50ce6fc602f53238fc714203dc34d8b7664860c428e51b92160f55f8f6053acf"
+        },
+        {
           "path": "assets/narration-captions.example.json",
           "sha256": "9104e4326ed9d532f1f7aef3ac3bee41c28f0e5cf3ccb7ad11cf01650ae5f899",
           "source": "assets/narration-captions.example.json",
           "sourceSha256": "9104e4326ed9d532f1f7aef3ac3bee41c28f0e5cf3ccb7ad11cf01650ae5f899"
+        },
+        {
+          "path": "assets/receiver.strudel",
+          "sha256": "eaf0003f885b948f7d37e5ffec67cc88fd307919fd19521732dc332204b5876e",
+          "source": "assets/receiver.strudel",
+          "sourceSha256": "eaf0003f885b948f7d37e5ffec67cc88fd307919fd19521732dc332204b5876e"
         },
         {
           "path": "assets/templates/reference.svg",
@@ -2064,6 +2076,12 @@
           "sourceSha256": "56dd7b88f6619c089022657d0b8aa51edbd34951e11d4a1a8c540077e474d15c"
         },
         {
+          "path": "references/strudel.md",
+          "sha256": "6ec4ebb8cfc62ded6242b84011d93a264b824cdb50e80444070ed8bb76cbc933",
+          "source": "references/strudel.md",
+          "sourceSha256": "6ec4ebb8cfc62ded6242b84011d93a264b824cdb50e80444070ed8bb76cbc933"
+        },
+        {
           "path": "references/voicebox.md",
           "sha256": "80d906d4da01dc735b6e13a8781df3b498e4945788838d9987755e6751fecab0",
           "source": "references/voicebox.md",
@@ -2100,6 +2118,12 @@
           "sourceSha256": "fbe0902b2504bdf6376e2416f4e8d9188f127db2eaaad2870577e472366b4da8"
         },
         {
+          "path": "scripts/strudel_render.py",
+          "sha256": "3289ba986622e31b3bd2146d75f4024d44b676f88c92a0be6cf6bc44a6d28911",
+          "source": "scripts/strudel_render.py",
+          "sourceSha256": "3289ba986622e31b3bd2146d75f4024d44b676f88c92a0be6cf6bc44a6d28911"
+        },
+        {
           "path": "scripts/test_audio_plan.py",
           "sha256": "c93ec34795b6b65d201f26b4a844777559d66c84c6dcfa31a961ecdef1b7b29b",
           "source": "scripts/test_audio_plan.py",
@@ -2116,6 +2140,12 @@
           "sha256": "abee69b334c578dcbe1133ddebb1ce6c57ca53c9ecb113a861249a30079b3a99",
           "source": "scripts/test_reference_audio.py",
           "sourceSha256": "abee69b334c578dcbe1133ddebb1ce6c57ca53c9ecb113a861249a30079b3a99"
+        },
+        {
+          "path": "scripts/test_strudel_render.py",
+          "sha256": "78a6a549d1d6a4ff2c9ac4f5772aa0fc38d0edf6145a78c0c58d77730cf29fe3",
+          "source": "scripts/test_strudel_render.py",
+          "sourceSha256": "78a6a549d1d6a4ff2c9ac4f5772aa0fc38d0edf6145a78c0c58d77730cf29fe3"
         },
         {
           "path": "scripts/test_voice_cast.py",
@@ -2149,9 +2179,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "28e72539a27bea8e871a5d8493471902c0ae62c51acf413c6bdcc923581215e7",
+          "sha256": "252713f206c7cd89ac7e14514325bb1a8a24a05b2616c4ed0d629f8e213ea592",
           "source": "SKILL.md",
-          "sourceSha256": "ded90abfdfb280361dd7dc0d19b4c0e8875808f530f7efd993bb6d74aa186abb"
+          "sourceSha256": "946b8000c49e8ada4d2b9b01445f3c3a56f679b95b7b0604d994fbe8c63d4590"
         }
       ]
     },

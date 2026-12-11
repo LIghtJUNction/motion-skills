@@ -40,6 +40,10 @@ If a brief still explicitly requires speech, give it a concrete dramatic or info
 
 Text used artistically, captions explicitly requested or otherwise required by the actual brief, and narration for an actual educational brief retain their separate roles. Do not invent an educational purpose to retain a rejected promo's explanation layer.
 
+## Compose Strudel effects for a voice scene
+
+For Strudel, strudel.cc or a request for live-coded sound, follow [the Strudel workflow](references/strudel.md). Start with one audible action. Render separate effects and music from the editable scores, then align the local cast and review the encoded mix. Keep a clean performance before arranging a multi-voice relay.
+
 ## Build the sound concept
 
 1. State what the audience must hear or understand. Separate real captured behavior from illustrative sound. A fictional confirmation sound must not imply a real product notification.
