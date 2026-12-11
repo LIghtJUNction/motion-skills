@@ -1,0 +1,67 @@
+{
+  "baseline_sha": "8f9d4341b85084beac4893d7311b8042baf1b29a",
+  "date": "2026-12-11",
+  "mode": "CJS entry body executed in JavaScript isolate with in-memory fs/path/process adapters; shebang omitted; no Node process or physical files",
+  "files": [
+    "/smoke/contact.wav",
+    "/smoke/contact.stem.wav",
+    "/smoke/confirm.wav",
+    "/smoke/confirm.stem.wav",
+    "/smoke/space.wav",
+    "/smoke/space.stem.wav",
+    "/smoke/mix.wav",
+    "/smoke/plan.json",
+    "/smoke/mix.json",
+    "/smoke/report.json"
+  ],
+  "report": {
+    "fixture": "original-synthetic-contact-ui-space",
+    "sample_rate": 48000,
+    "seconds": 3,
+    "raw_sample_peak_dbfs": -18.695073385593457,
+    "raw_rms_dbfs": -43.402352643710564,
+    "true_peak_dbtp": null,
+    "integrated_lufs": null,
+    "encoded_measurement": "not-performed",
+    "listening": "not-reviewed",
+    "quiet_interval": [
+      0.8,
+      1.2
+    ],
+    "anchors": [
+      {
+        "cue": "contact",
+        "designed_anchor_seconds": 0.35,
+        "source_anchor_seconds": 0.004,
+        "note": "Designed envelope landmark; perceptual attack requires listening"
+      },
+      {
+        "cue": "confirm",
+        "designed_anchor_seconds": 1.4,
+        "source_anchor_seconds": 0.004,
+        "note": "Designed envelope landmark; perceptual attack requires listening"
+      },
+      {
+        "cue": "space",
+        "designed_anchor_seconds": 1.4,
+        "source_anchor_seconds": 0.024,
+        "note": "Designed envelope landmark; perceptual attack requires listening"
+      }
+    ]
+  },
+  "checks": [
+    "PCM WAV header and data length",
+    "encoded PCM silence .8–1.2s",
+    "finite signal and headroom",
+    "float stem sum",
+    "zero final sample",
+    "existing directory rejected"
+  ],
+  "not_verified": [
+    "Real Node filesystem entry",
+    "Python audio-plan compile/render/inspect",
+    "True peak and AAC encode",
+    "Picture sync",
+    "Listening"
+  ]
+}
