@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "cloud-nine-2026-12-11",
+  "classification": "positive-example",
+  "status": "approved",
+  "recommendation_eligible": true,
+  "feedback_date": "2026-12-11",
+  "timezone": "Asia/Taipei",
+  "owner_feedback": {
+    "quote": "刚刚的那个宣传片可以放readme，优秀案例。",
+    "rating": "excellent",
+    "numeric_rating": null,
+    "scope": "The owner gave the finished 33-second film a high rating and selected it for the README. The rating applies to the film as a whole."
+  },
+  "artifacts": [
+    {
+      "role": "approved-film",
+      "name": "Cloud-Nine.mp4",
+      "bytes": 159847306,
+      "sha256": "4a151537a9cdd42b01ac9014b16c767ac002a12e12bcf1c24db58ef00ef7ca9c",
+      "release": "cloud-nine-2026-12-11",
+      "duration_seconds": 33,
+      "width": 1920,
+      "height": 1080,
+      "fps": 60
+    },
+    {
+      "role": "derived-gallery-preview",
+      "name": "cloud-nine-preview.gif",
+      "bytes": 7855350,
+      "sha256": "7b874b0c65105b4f082d492a4882fba6a1eca50e04519d9903f4c1ae7d65a52b",
+      "release": "cloud-nine-2026-12-11",
+      "duration_seconds": 7.47,
+      "width": 576,
+      "height": 324,
+      "frames": 112,
+      "source_interval_seconds": [
+        10.4,
+        21.6
+      ],
+      "speed": 1.5
+    }
+  ],
+  "analysis_attribution": "The production observations below are the editor’s interpretation. The owner rated the complete film.",
+  "findings": [
+    {
+      "observation": "The cloud compresses at the fingertip and rebounds. The camera follows the cloud through changing type and architecture.",
+      "transfer": "Show how a character sets another subject in motion before following it. Give the viewer one visible feature to track through the change in scale."
+    },
+    {
+      "observation": "The cloud fills the frame before the cut to a small, startled character.",
+      "transfer": "Compare a held reaction with continued camera movement. Choose the one that best reveals the consequence for this actor."
+    }
+  ],
+  "review_scope": {
+    "completed": [
+      "Owner acceptance of the original film",
+      "Full MP4 and GIF decode, sampled film frames, GIF frame and loop boundary inspection",
+      "Both asset sizes and SHA-256 digests matched the published Release"
+    ],
+    "not_performed": [
+      "Independent complete real-time viewing and listening during publication",
+      "Separate owner rating of the preview or individual techniques"
+    ]
+  }
+}

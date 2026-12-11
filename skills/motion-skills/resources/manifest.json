@@ -1239,9 +1239,9 @@
         },
         {
           "path": "references/character-direction.md",
-          "sha256": "8d2e2f55699239b427f2219e53cfbba911a0b6120e8c28c109bb7aecad134969",
+          "sha256": "593ef435e686678f974397c552e373c5a3c63949c42cef4fe55122f32b3da377",
           "source": "references/character-direction.md",
-          "sourceSha256": "8d2e2f55699239b427f2219e53cfbba911a0b6120e8c28c109bb7aecad134969"
+          "sourceSha256": "593ef435e686678f974397c552e373c5a3c63949c42cef4fe55122f32b3da377"
         },
         {
           "path": "references/closed-form-motion.md",

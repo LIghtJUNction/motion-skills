@@ -116,6 +116,12 @@
   },
   "featured": [
     {
+      "release": "cloud-nine-2026-12-11",
+      "asset": "cloud-nine-preview.gif",
+      "href": "studio/cloud-nine/README.md",
+      "alt": "Cloud Nine · 云上龙娘 — A tiny cloud bounces off a fingertip, darts through an arcade of letters and lands between two horns. Open the 33-second film with original sound. 云上龙娘 · 优秀案例。小蓝云从指尖弹起，穿过字母拱廊，落在龙娘的两只角之间。点击查看 33 秒有声原片。"
+    },
+    {
       "release": "material-playground-2026-12-09",
       "asset": "material-playground-preview.gif",
       "href": "docs/material-playground.md",

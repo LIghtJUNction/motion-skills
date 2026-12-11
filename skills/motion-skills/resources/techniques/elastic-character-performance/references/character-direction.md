@@ -58,6 +58,18 @@ Define each critical pose before interpolation. Show the target through gaze or 
 
 Make the scene respond to the action. Move or deform the contacted object according to the authored relationship, reveal the changed state, then let the character react to that result. Do not let a prop begin its causal response before the action that drives it. A remotely driven, magnetic or anticipatory response needs its own visible cause and declared rules.
 
+## Follow a change of lead
+
+Use this when something the actor notices can lead the audience into a different space, scale or drawing style. Give that subject a verb. A detail that merely follows the camera adds little. Keep the focus on the actor for a subtle expression or a precise hand movement.
+
+1. **Show the connection.** Frame both participants long enough to see who notices whom. Point the eyes, body or working hand at a specific feature. Identify the event that gives the other subject a reason to move.
+2. **Choose what survives the cut.** Note the leading feature, its screen position and direction in the last readable pose and the first clear pose after the cut. Preserve one cue such as the shape of a moving extremity or the rhythm of a wobble. When perspective reverses, show a turn or pause that explains the reversal. Let the new subject determine where the camera goes.
+3. **Return with a consequence.** Decide what the first actor does differently as a result. For a comic beat, compare a continuing move with a held camera and a single delayed response. Keep the version that gives the response room to register. Place any contact sound on the shared event and try leaving the reaction quiet.
+
+For example, a potter lifts a hand from the wheel and spots a wobbling rim. At rim height the high spot sweeps past the lens once per turn. In the wider view the potter eases the pedal and steadies the vessel. The uneven rotation identifies the same pot at both scales. A pianist listening for a missed entrance could stay in one uninterrupted shot, with a raised wrist and a glance carrying the change.
+
+**Test the edit.** Compare the passage with a version that stays on the actor. At phone width, watch both muted at delivery speed. Can a viewer point to what took the lead and what changed on return? If the lead gets lost, reduce competing motion or reveal the shared feature sooner. If removing the excursion leaves the reaction equally clear and rewarding, try the shorter cut. Record untested viewing conditions separately.
+
 ## Own contact and support explicitly
 
 Give each planted foot, gripping surface and supported prop a named target. A contact record needs its participants, support surface, local anchor, active interval and permitted motion. Distinguish fixed support from rolling, sliding, pivoting and intentional release. A hand may have an orientation constraint as well as a position constraint.
