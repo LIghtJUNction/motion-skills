@@ -9,6 +9,10 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/sun-2026-12-10/Motion-Skills-Sun.gif" alt="Motion Skills · Sun / 逐日 — one orange dot travels through typography, paper, mechanics, painted landscapes, character animation and luminous fibers. A 12.54-second silent preview opens the original 88-second film with sound. 点击观看完整有声影片。" width="100%" />
 </a>
 
+<a href="docs/opening-line.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/opening-line-2026-12-11/opening-line-preview.gif" alt="Opening Line — one studio audition becomes a multi-voice performance and six-part choral arrangement drawn from 95 synthesized voice timbres. Silent preview; open the complete 45-second film with sound." width="100%" />
+</a>
+
 <a href="studio/cloud-nine/README.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/cloud-nine-2026-12-11/cloud-nine-preview.gif" alt="Cloud Nine · 云上龙娘 — A tiny cloud bounces off a fingertip, darts through an arcade of letters and lands between two horns. Open the 33-second film with original sound." width="100%" />
 </a>

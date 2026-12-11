@@ -9,6 +9,10 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/sun-2026-12-10/Motion-Skills-Sun.gif" alt="Motion Skills · Sun / 逐日 — one orange dot travels through typography, paper, mechanics, painted landscapes, character animation and luminous fibers. A 12.54-second silent preview opens the original 88-second film with sound. 点击观看完整有声影片。" width="100%" />
 </a>
 
+<a href="docs/opening-line.md">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/opening-line-2026-12-11/opening-line-preview.gif" alt="开场白：同一句台词由多种音色试读，最终汇入由 95 种合成音色编排的六声部合唱。无声节选，点击观看完整 45 秒有声宣传片。" width="100%" />
+</a>
+
 <a href="studio/cloud-nine/README.md">
   <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/cloud-nine-2026-12-11/cloud-nine-preview.gif" alt="云上龙娘 · 优秀案例。小蓝云从指尖弹起，穿过字母拱廊，落在龙娘的两只角之间。点击查看 33 秒有声原片。" width="100%" />
 </a>

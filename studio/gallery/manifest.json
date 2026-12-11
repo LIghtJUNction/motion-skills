@@ -116,6 +116,12 @@
   },
   "featured": [
     {
+      "release": "opening-line-2026-12-11",
+      "asset": "opening-line-preview.gif",
+      "href": "docs/opening-line.md",
+      "alt": "Opening Line — one studio audition becomes a multi-voice performance and six-part choral arrangement drawn from 95 synthesized voice timbres. Silent preview; open the complete 45-second film with sound. 开场白：同一句台词由多种音色试读，最终汇入由 95 种合成音色编排的六声部合唱。无声节选，点击观看完整 45 秒有声宣传片。"
+    },
+    {
       "release": "cloud-nine-2026-12-11",
       "asset": "cloud-nine-preview.gif",
       "href": "studio/cloud-nine/README.md",
