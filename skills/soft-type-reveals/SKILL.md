@@ -1,6 +1,6 @@
 ---
 name: soft-type-reveals
-description: Design product-specific typographic motion from the message, audience, language and viewing context. Use restrained blur-to-sharp reveals only when they support the content; rebuild hierarchy, composition and rhythm instead of applying one title template throughout. Use for titles, captions, interface labels, verified polyglot code and formula montages, and presentation text with deliberate, readable timing, expressive clear/diffuse type, or procedural text material with local refraction, temporal outline echoes and coherent strip displacement. Protect required reading layers. Use bounded pixel resolves, stable semantic slots and moving text lenses with exact readable endpoints. Direct reflective subtitle collages, 字幕拼图 and text-led essays with connected semantic units, accurate bilingual pairing and deliberate reading and thinking intervals. Coordinate phrase activation with illustrated action and a stable reading path.
+description: Design product-specific typographic motion from the message, audience, language and viewing context. Use restrained blur-to-sharp reveals only when they support the content; rebuild hierarchy, composition and rhythm instead of applying one title template throughout. Use for titles, captions, interface labels, verified polyglot code and formula montages, and presentation text with deliberate, readable timing, expressive clear/diffuse type, or procedural text material with local refraction, temporal outline echoes and coherent strip displacement. Protect required reading layers. Use bounded pixel resolves, stable semantic slots and moving text lenses with exact readable endpoints. Direct reflective subtitle collages, 字幕拼图 and text-led essays with connected semantic units, accurate bilingual pairing and deliberate reading and thinking intervals. Keep a steady reading path through illustrated action and multi-voice interview trailers.
 ---
 
 # Soft Type Reveals
@@ -26,6 +26,8 @@ Apply these rules even when this skill is invoked directly, without the collecti
 Do not directly fill the sample text slots or copy its title sequence. If soft reveals weaken clarity, distract from product behavior, or do not fit the brief, omit them and use a suitable treatment. Do not add random staggering, decorative glyph motion or extra effects merely to claim novelty. Preserve brand requirements, legibility and appropriate reading time.
 
 ## Workflow
+
+For 播客预告 or a text-led interview, read [interview windows](references/interview-windows.md). Keep speaker identity and pauses intact. Use [turnWindow](scripts/turn-window.mjs) to move a margin independently of the text when that helps the exchange.
 
 For 插画叙事 or words sharing a story with a drawn character, compose with `elastic-character-performance` and read [illustrated essays](../elastic-character-performance/references/illustrated-essays.md). Let the image supply an observable situation or action and the wording add context, qualification or a changed interpretation. Use [phrase activation and picture ownership](references/reflective-subtitle-collage.md#activate-phrases-without-moving-the-reading-path) to manage pending/current/context text, stable shaping and subject clearance; choose one attention owner per interval.
 

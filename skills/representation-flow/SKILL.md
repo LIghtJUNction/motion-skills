@@ -1,6 +1,6 @@
 ---
 name: representation-flow
-description: Explain a change of representation while preserving the identity and declared correspondence of its parts. Use for geometry-to-sequence transformations, structured records becoming charts, field expansion, and explicit aggregation. Choose the mapping, encoding, pacing and sound from the subject; reject decorative token streams, invented statistics and repeated pipeline templates.
+description: Explain a change of representation while preserving the identity and declared correspondence of its parts. Use for geometry-to-sequence transformations, structured records becoming charts, field expansion, explicit aggregation and sound edits with traceable samples. Choose the mapping, encoding, pacing and sound from the subject; reject decorative token streams, invented statistics and repeated pipeline templates.
 ---
 
 # Representation Flow
@@ -28,6 +28,8 @@ If two views have no verified item mapping, use a staged transition between sett
 Use `context-detail-handoff` to enlarge an unchanged fragment before this operation, or `semantic-atlas-camera` to navigate the surrounding structure. This skill owns the correspondence and changed encoding. Give each composed operation a separate time window and preserve its shared clock.
 
 ## Sound and reading
+
+For 声画切片 or a sample-based edit, use [sound phrases](references/sound-phrases.md) and `phraseFrames` in the [flow helper](scripts/representation-flow.mjs). Keep source membership through repeats, group coincident picture accents and preserve absolute audio times.
 
 Pass representation starts, meaningful arrivals and reading rests to `motion-soundtrack`. Use a sparse cue for the first representative transfer and a controlled texture for a dense batch. A large group must not become louder merely because it contains more drawn items. Let the final labels and comparison breathe.
 

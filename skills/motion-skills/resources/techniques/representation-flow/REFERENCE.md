@@ -26,6 +26,8 @@ Use `context-detail-handoff` to enlarge an unchanged fragment before this operat
 
 ## Sound and reading
 
+For 声画切片 or a sample-based edit, use [sound phrases](references/sound-phrases.md) and `phraseFrames` in the [flow helper](scripts/representation-flow.mjs). Keep source membership through repeats, group coincident picture accents and preserve absolute audio times.
+
 Pass representation starts, meaningful arrivals and reading rests to `motion-soundtrack`. Use a sparse cue for the first representative transfer and a controlled texture for a dense batch. A large group must not become louder merely because it contains more drawn items. Let the final labels and comparison breathe.
 
 If a supplied clip has no audio stream, describe the soundtrack as a new production choice. Choose music, effects and narration from the actual topic and delivery. Preserve separate stems and inspect the encoded mix; an event list is not an audio render.

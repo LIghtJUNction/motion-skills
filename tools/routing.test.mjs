@@ -789,3 +789,19 @@ test('surface mosaics route with geometry and keep backdrop and learning request
   }
   assert.deepEqual(ids(route({ style: '半调背景', assets: [...assets, asset('backdrop-model')] })), ['halftone-focus-stage']);
 });
+
+test('sound phrases and interview edits keep separate evidence and primary roles', () => {
+  const mix = asset('production-plan');
+  const score = { goals: ['representation-change', 'sound-design'], assets: [mix] };
+  assert.deepEqual(ids(route(score)), ['motion-sound-design']);
+  assert.deepEqual(ids(route({ ...score, assets: [mix, asset('representation-map')] })),
+    ['representation-flow', 'motion-sound-design']);
+  const interview = route({ goals: ['subtitle-collage', 'sound-design'], assets: [mix] });
+  assert.deepEqual(ids(interview), ['soft-type-reveals', 'motion-sound-design']);
+  assert.equal(interview.proposals[0].candidates[0].role, 'primary');
+  for (const goal of ['representation-change', 'subtitle-collage']) {
+    const request = { goals: [goal, 'sound-design'], assets: [asset('edited-video'), asset('representation-map')] };
+    assert.deepEqual(ids(route({ ...request, mode: 'score-existing' })), ['motion-sound-design']);
+    assert.deepEqual(ids(route({ ...request, prompt: '学习这两个，更新 motion skills' })), ['create-motion-skill']);
+  }
+});
