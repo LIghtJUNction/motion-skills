@@ -24,6 +24,10 @@ Read the audience, intended viewing context, actual product behavior, delivery f
 
 Foreground can change over time. A film need not use every layer. Omit this skill for an intentionally silent deliverable; omit narration when it merely repeats readable text or explains an already clear action. Preserve an existing approved soundtrack when the task only concerns packaging or publication.
 
+## Generate spoken lines with Voicebox
+
+For new narration, dubbing, character dialogue or short spoken cues, use [Voicebox](references/voicebox.md) by default. Run [the local speech helper](scripts/voicebox.py) once per take. Keep approved recordings and honor specific provider requests. Leave speech out when the brief calls only for music, effects, captions or silence.
+
 ## Visual showcase default: no explanatory voice
 
 For a spectacle promo, default to action sound, music and deliberate quiet, with no explanatory narration or subtitle layer. Use [the director's spectacle standards](../motion-skills/references/spectacle-promos.md). A request to show every audio method does not justify continuous explanation; the latest request to remove voice takes precedence. Record an exclusion honestly instead of claiming that a waveform or label demonstrated a voice performance.
@@ -80,7 +84,7 @@ For sound accompanying a character's interface operation, read [performable inte
 
 ## Produce the layers
 
-1. For narration, write a spoken script and pronunciation notes, record or generate complete phrases, select a natural performance, and align the picture to its actual timing. Use the available recording or speech engine; keep its exact voice choice and supported controls explicit.
+1. For narration, write a spoken script and pronunciation notes, record or generate complete phrases, select a natural performance, and align the picture to its actual timing. Record the selected voice ID and the controls used for each take.
 2. For action sound, choose or make source material that serves the object's motion, material, scale and space. Shape the attack, body and tail. Keep a single clear foreground accent when several layers describe one event.
 3. For music, place meaningful sections against the film's argument. Preserve musical continuity across ordinary cuts and microactions. Develop the necessary aspects of level, timbre, arrangement or space over a passage, recording editable automation and layer entries. Author transitions or edit at suitable phrase boundaries when the structure changes.
 4. For silence, declare which layers withdraw, the interval and whether existing tails remain. A quiet interval can prepare an event or grant reading time. Do not automatically fill it or remove it as dead air.
@@ -98,7 +102,7 @@ Choose an output loudness and true-peak ceiling from the actual destination's cu
 
 Render, inspect and listen to the actual encoded delivery. Recheck after AAC or another delivery encoding, after retiming, and after any mix change that affects the reviewed passage. Check the final frame and complete tail instead of using an export option that hides a short audio source.
 
-Use the [audio-plan helper](references/audio-plan.md) to compile shared cue times, render the supplied local audio assets and inspect media measurements. Follow its manifest contract for source trims and mix controls. Produce speech with the selected recording or speech engine, and perform listening review separately.
+Use the [audio-plan helper](references/audio-plan.md) to compile shared cue times, render the supplied local audio assets and inspect media measurements. Follow its manifest contract for source trims and mix controls. Perform listening review separately.
 
 ## Acceptance and delivery
 
