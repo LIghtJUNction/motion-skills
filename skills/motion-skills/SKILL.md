@@ -110,6 +110,8 @@ Use the existing `continuous-form` goal with an authored and inspected `custom-g
 
 ## Direct a fast visual showcase
 
+For a match cut, 匹配剪辑 or a seamless loop, [compare the moving feature at the join](references/match-joins.md). Check its projected size and motion at the same instant in both shots. Where a beat matters, compare the shutter samples and the sound attack with that beat.
+
 For a 炫技宣传片, visual showreel or a brief asking for fast, fluid, cool imagery, read [spectacle promo standards](references/spectacle-promos.md) before planning shots. Apply the latest feedback to the current brief.
 
 - Keep the picture free of persistent editorial labels: corner skill names, chapter headings, shot counters and progress displays. Reappearing at every cut still counts as persistent.
