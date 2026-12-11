@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.8.8",
+      "version": "0.8.9",
       "path": "skills/motion-skills",
       "description": "Direct original films, surface mosaics, machine reveals, action montages, animated identities, interface gestures, reflective essays and character performances. Start with the simplest effective treatment and review picture, sound and audience response separately.",
       "tags": [
@@ -1466,7 +1466,7 @@
     {
       "id": "motion-sound-design",
       "name": "Motion Sound Design",
-      "version": "0.4.3",
+      "version": "0.4.4",
       "path": "skills/motion-sound-design",
       "description": "Direct voice, dialogue and contemplative scoring; align selected takes with captions, mix material sounds and deliberate quiet, and distinguish measured from heard review.",
       "tags": [

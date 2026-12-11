@@ -25,6 +25,8 @@ Foreground can change over time. A film need not use every layer. Omit this skil
 
 For new narration, dubbing, character dialogue or short spoken cues, use [Voicebox](references/voicebox.md) by default. Run [the local speech helper](scripts/voicebox.py) once per take. Keep approved recordings and honor specific provider requests. Leave speech out when the brief calls only for music, effects, captions or silence.
 
+For natural Chinese delivery, read [Mandarin direction and connected A/B auditions](references/natural-mandarin-direction.md). Use its offline record gate to keep unmeasured timings and unheard takes pending; the gate does not synthesize speech or validate listening claims.
+
 ## Visual showcase default: no explanatory voice
 
 For a spectacle promo, default to action sound, music and deliberate quiet, with no explanatory narration or subtitle layer. Use [the director's spectacle standards](../../../references/spectacle-promos.md). A request to show every audio method does not justify continuous explanation; the latest request to remove voice takes precedence. Record an exclusion honestly instead of claiming that a waveform or label demonstrated a voice performance.
@@ -42,6 +44,8 @@ Text used artistically, captions explicitly requested or otherwise required by t
 5. Analyze references with [the reference-analysis method](references/reference-analysis.md): preserve a common presentation clock, inspect both continuous development and discrete events, and record matched and unmatched sound/picture changes. Separate viewed, measured, heard and inferred observations. Transfer the relationship that serves the new subject.
 
 Read [material actions and optional voice](references/material-action-voice.md) for removal, tension, closure and contact passages with distinct material envelopes and optional narration. Read [voiceover](references/voiceover.md) for spoken delivery, [short phrases and rhythmic voice](references/rhythmic-voice.md) for selecting a vocal role and editing original recordings, [sound design](references/sound-design.md) for action cues and continuous passages, [the reference-audio report](references/reference-audio.md) for local level, spectral and stereo measurements, [the audio-plan contract](references/audio-plan.md) for cue rendering, and [listening review](references/listening-review.md) for acceptance. The [neutral timing study](assets/templates/reference.svg) illustrates event and audio-anchor relationships; it prescribes no film structure.
+
+For contact, UI transients, sparse space and intentional quiet, read the [action sound lab](references/action-sound-lab.zh-CN.md). Its original standard-library fixture feeds this existing mixer; it supplies no default cue sequence or accepted sound palette.
 
 ## Score a reflective text-led film
 

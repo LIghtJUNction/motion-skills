@@ -46,6 +46,10 @@ Read [references/catalog.json](references/catalog.json). Run `node scripts/list-
 
 The resolver prefers a separately installed sibling with the exact frontmatter `name`, including host-renamed `skill-*` directories. It rejects duplicate identities before considering bundled resources. When no sibling exists, it uses the integrity-checked `resources/techniques/<id>/REFERENCE.md` copy. It never downloads code or installs children. See [references/installation.md](references/installation.md) for the single-entry package and failure behavior.
 
+## Improve a production passage
+
+Read the [production playbook](references/production-playbook.md) ([中文](references/production-playbook.zh-CN.md)) for case-led directing, action sound, scene-driven compositing, natural Mandarin and local asset/subtitle preflight. Select only the relevant method after establishing the visual direction. Keep the existing audio provider, shared clock and delivery inspector; optional tools do not imply installation or publication. The original studies are diagnostics, with playback and listening tracked separately from numeric checks.
+
 ## Direct large machines and action montages
 
 For 机甲出场、巨型机械、重型机械 or a heavy machine reveal, choose `component-assembly` for an inspected model. Read [weight and scale](resources/techniques/mechanical-assembly-choreography/references/weight-and-scale.md). Make the viewer locate a familiar detail on the full machine. Show which support takes the load and what keeps moving afterward. Add `material-event` for an authored or observed response when its inputs are ready.

@@ -95,3 +95,7 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 让同一角色进入不同场景，完成有明确过程和结果的动作。[角色表演方法](docs/character-performance.zh-CN.md)包含身份一致性、表演重定向、移动地面、抓握与放手，以及零依赖接触计算。造型、构图和身体表演另行验收，计算正确不代表作品达标。
 
 直接告诉总技能：`使用 motion skills，让这个角色在这个场景完成这个动作。`
+
+## 制作手册
+
+[音效、合成、配音、工具与导演方法](docs/production-playbook.zh-CN.md) · [English](docs/production-playbook.md)。原创可运行练习汇聚到同一个主技能入口。

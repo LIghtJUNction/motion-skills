@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "1b4ac1e3ec342c344aca19269e2446d282c0fe170eaf0f5115c2debc26e9f800",
+  "catalogDigest": "8509f4cb8d1b4a849c0532a68bac0a35ace5ebb147ad79ec7ff1824872886367",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -1946,7 +1946,7 @@
     },
     {
       "id": "motion-sound-design",
-      "version": "0.4.3",
+      "version": "0.4.4",
       "entry": "techniques/motion-sound-design/REFERENCE.md",
       "files": [
         {
@@ -1960,6 +1960,18 @@
           "sha256": "584f7a84824df72293521dd6114d9066fdb8c89c0f1394762588b17b42b4fe8b",
           "source": "assets/templates/reference.svg",
           "sourceSha256": "584f7a84824df72293521dd6114d9066fdb8c89c0f1394762588b17b42b4fe8b"
+        },
+        {
+          "path": "assets/voice-audition.example.json",
+          "sha256": "7afa3e7adfa9291d772834e8e3079f5dd02817db5cfb992e48583df9c4bacf92",
+          "source": "assets/voice-audition.example.json",
+          "sourceSha256": "7afa3e7adfa9291d772834e8e3079f5dd02817db5cfb992e48583df9c4bacf92"
+        },
+        {
+          "path": "references/action-sound-lab.zh-CN.md",
+          "sha256": "465d6497b7d97e873cbbc9798abd99c9d2009a91df770dbb504ae94c98b25888",
+          "source": "references/action-sound-lab.zh-CN.md",
+          "sourceSha256": "455b2cbc556c8ccf0c450dcd5b828743417f623e22b17e36c2bd7ebc438683cc"
         },
         {
           "path": "references/audio-plan.md",
@@ -1998,6 +2010,12 @@
           "sourceSha256": "9382cffb9b84dd785dbf6f7b1bca9656c74aa0da2e972960cdf1a9d4d8ae25de"
         },
         {
+          "path": "references/natural-mandarin-direction.md",
+          "sha256": "1cff14324a0841f9d236880a05ad246dac6278fe034066c7fefda14c8aa852e3",
+          "source": "references/natural-mandarin-direction.md",
+          "sourceSha256": "1cff14324a0841f9d236880a05ad246dac6278fe034066c7fefda14c8aa852e3"
+        },
+        {
           "path": "references/reference-analysis.md",
           "sha256": "65c76353e4b9ddfaafd22b5946b63c6e88510b303163264ff4ebabc4a0706cca",
           "source": "references/reference-analysis.md",
@@ -2034,6 +2052,12 @@
           "sourceSha256": "1401f3c3bbcbc9751b37ca1783367f0218eec76ead0bdbc113d08f409c8fb022"
         },
         {
+          "path": "references/sound-smoke-validation.json",
+          "sha256": "56dd7b88f6619c089022657d0b8aa51edbd34951e11d4a1a8c540077e474d15c",
+          "source": "references/sound-smoke-validation.json",
+          "sourceSha256": "56dd7b88f6619c089022657d0b8aa51edbd34951e11d4a1a8c540077e474d15c"
+        },
+        {
           "path": "references/voicebox.md",
           "sha256": "c5f0c521a41082b5e66db13281d33b0e664a64c0350feadd512050ae14d13167",
           "source": "references/voicebox.md",
@@ -2064,6 +2088,12 @@
           "sourceSha256": "b3dfdb219b2eeb87705057e5a042312b1ae501c9c03c7b8691ee9ab6f15df9bd"
         },
         {
+          "path": "scripts/sound-smoke.cjs",
+          "sha256": "fbe0902b2504bdf6376e2416f4e8d9188f127db2eaaad2870577e472366b4da8",
+          "source": "scripts/sound-smoke.cjs",
+          "sourceSha256": "fbe0902b2504bdf6376e2416f4e8d9188f127db2eaaad2870577e472366b4da8"
+        },
+        {
           "path": "scripts/test_audio_plan.py",
           "sha256": "c93ec34795b6b65d201f26b4a844777559d66c84c6dcfa31a961ecdef1b7b29b",
           "source": "scripts/test_audio_plan.py",
@@ -2088,6 +2118,12 @@
           "sourceSha256": "37989c443c491cfa568b0ebbd19c766e43295a73e82c5fa7685c4d1779aaa8ab"
         },
         {
+          "path": "scripts/voice-audition-review.py",
+          "sha256": "7cc962c3d624bbd65a6f6514bf55df36adff4f060ed71f94556d3ea5e325cb28",
+          "source": "scripts/voice-audition-review.py",
+          "sourceSha256": "7cc962c3d624bbd65a6f6514bf55df36adff4f060ed71f94556d3ea5e325cb28"
+        },
+        {
           "path": "scripts/voicebox.py",
           "sha256": "ad2aa1164c8a4b179f6b245f1e7bec986c507bbd2554c7eaee37037a8e085de1",
           "source": "scripts/voicebox.py",
@@ -2095,9 +2131,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "2965010e2106c35713d247d07c31967b529f5dbe182d3569c8cbad3f19a2772e",
+          "sha256": "641b9128fb2480201bab1a8e16eba9272de015ba13f321569eaceddad9e022a2",
           "source": "SKILL.md",
-          "sourceSha256": "2b2f7ec5b29fd9ada292105e6000a00c226c1e8320354eba6a9634fe34f56711"
+          "sourceSha256": "507309a6cee1461dc36bf336295de70bd5944b11986c3f2a4634477e1e5ab723"
         }
       ]
     },

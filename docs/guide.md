@@ -43,6 +43,10 @@ You can supply recordings, brand assets, verified data, a target audience, durat
 
 The director compares distinct concepts before producing scenes. Renaming a demonstration, recoloring it, changing a random seed or repeating its shot order does not make a new product film. Read the [originality rules](../skills/motion-skills/references/originality.md), [routing contract](../skills/motion-skills/references/routing.md) and [composition rules](../skills/motion-skills/references/composition.md).
 
+## Improve a production passage
+
+Use the [production playbook](production-playbook.md) for action sound, compositing, natural Mandarin, asset/subtitle checks and case-led directing. It includes portable English/Chinese navigation and original runnable diagnostics, with no additional registered skill or mandatory software.
+
 ## Explore the collection
 
 To transform existing footage, ask the director to use [Adaptive Video Art](../skills/adaptive-video-art/SKILL.md). It inspects the subject, movement, texture and useful moments, compares different creative methods, writes a local processing recipe and curates the encoded result. Its portable inspector and streaming renderer supply no default artistic effect. See the [two reproducible studies](../studio/video-art-studies/README.md) for distinct source-driven algorithms and their stated review coverage.
@@ -107,7 +111,7 @@ Both methods ship inside the director installation. In a repository checkout, ru
 
 ## Produce a new scene
 
-For the included Canvas renderer, use Node.js 20 or newer, FFmpeg and DejaVu Sans. The project has one pinned Node dependency, `@napi-rs/canvas`. Render sources and authored SVGs stay in Git; finished media lives in Releases.
+For the included Canvas renderer, use Node.js 20 or newer, FFmpeg and DejaVu Sans. The Canvas renderer uses the pinned `@napi-rs/canvas` dependency; the repository also pins Three.js and p5 for other scene workflows. Render sources and authored SVGs stay in Git; finished media lives in Releases.
 
 ```bash
 git clone https://github.com/LIghtJUNction/motion-skills.git
