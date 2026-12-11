@@ -1239,9 +1239,9 @@
         },
         {
           "path": "references/character-direction.md",
-          "sha256": "593ef435e686678f974397c552e373c5a3c63949c42cef4fe55122f32b3da377",
+          "sha256": "02403a33bc8990f625bcfb5d3dfd6785649e23e5187378f2cc4c0cb7c087e439",
           "source": "references/character-direction.md",
-          "sourceSha256": "593ef435e686678f974397c552e373c5a3c63949c42cef4fe55122f32b3da377"
+          "sourceSha256": "02403a33bc8990f625bcfb5d3dfd6785649e23e5187378f2cc4c0cb7c087e439"
         },
         {
           "path": "references/closed-form-motion.md",
@@ -1317,9 +1317,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "93401e1133397c44923d74d82e87c8e5480625bb415237561385b8fbc6515dea",
+          "sha256": "6ec6d4cec90334522eb00e330924ef2097a926fba589424588459cf0f35d2ae0",
           "source": "SKILL.md",
-          "sourceSha256": "a3833023a63ed6b9273f20084284023642c4ace1795de7a3a58f8f51effae61a"
+          "sourceSha256": "ba1c458373635e36130f8f917bb2e5a0d25195780dcff2c84aa21dbd03ca3b84"
         }
       ]
     },

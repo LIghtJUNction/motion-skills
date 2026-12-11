@@ -70,6 +70,18 @@ For example, a potter lifts a hand from the wheel and spots a wobbling rim. At r
 
 **Test the edit.** Compare the passage with a version that stays on the actor. At phone width, watch both muted at delivery speed. Can a viewer point to what took the lead and what changed on return? If the lead gets lost, reduce competing motion or reveal the shared feature sooner. If removing the excursion leaves the reaction equally clear and rewarding, try the shorter cut. Record untested viewing conditions separately.
 
+## Test the lead through the climax
+
+When the brief promises a character performance, render the decisive action and its aftermath before extending the surrounding spectacle. Choose a passage from an accepted work with a comparable dramatic job. Describe what the new actor wants in their own scene. Keep the comparison about how clearly that intention comes across.
+
+1. **Hide the camera move.** Line up the preparation, peak and recovery at a common character scale. For broad physical acting, compare silhouettes with the set and effects hidden. Can you locate the working limb, the shift of weight and the point of contact? If an important reach disappears inside the hair or costume, test a side view or lead with a step. For quiet acting, restore the face and watch a locked close-up for a change in gaze, breath or timing.
+2. **Try the short cut.** If another subject carries the spectacle, temporarily cut from the last decision to the first reaction. Watch both versions muted at phone size. What does the full passage make the actor do, understand or risk that the short cut loses? If both versions land the same way, shorten the detour or give the lead a choice that affects the outcome.
+3. **Cover the end title.** Compare the last readable image with the earlier pose it echoes. Identify the change a viewer can see in the actor, a relationship or an object. Even a return to the initial pose can work when a small change tells the story.
+
+A tightrope walker reaches for a hat in a gust. In a frontal view the hand vanishes against the coat. A profile shows the heel lifting off the rope, then the walker chooses balance and lets the hat go. The empty hand closing around the pole pays off the choice. A close-up of a singer deciding when to breathe calls for the facial test instead.
+
+Keep the chosen take and a short reason tied to a visible moment. Recheck redesigned action in motion with the final framing and sound. These comparisons guide the edit. They supply no automatic score or owner approval.
+
 ## Own contact and support explicitly
 
 Give each planted foot, gripping surface and supported prop a named target. A contact record needs its participants, support surface, local anchor, active interval and permitted motion. Distinguish fixed support from rolling, sliding, pivoting and intentional release. A hand may have an orientation constraint as well as a position constraint.

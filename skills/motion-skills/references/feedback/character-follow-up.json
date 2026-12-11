@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "character-follow-up-2026-12-11",
+  "classification": "negative-example",
+  "status": "rejected",
+  "recommendation_eligible": false,
+  "feedback_date": "2026-12-11",
+  "timezone": "Asia/Taipei",
+  "artifact_scope": "The privately delivered follow-up to the accepted character film, including both encodes of the same cut. The associated project is retained for diagnosis. Exact artifact bindings remain private.",
+  "compared_with": "cloud-nine-2026-12-11",
+  "owner_feedback": {
+    "creative_decision": "rejected",
+    "scope": "The owner classified the follow-up as a negative example and judged its overall quality clearly below the preceding film. No particular cause or numeric rating was given.",
+    "numeric_rating": null
+  },
+  "assistant_diagnosis": [
+    "The lead often returns to a similar front-facing outline. In an isolated pose comparison several important hand actions disappear against the character's silhouette.",
+    "The supporting subject carries the most dramatic change of scale. The return gives the lead little new physical action, and the ending repeats a familiar pose."
+  ],
+  "correction": [
+    "Prove the lead's decisive action in a short rendered passage. Compare the preparation, contact and recovery at a common scale.",
+    "Compare a continuous performance with the cutaway. Cover the end title and identify the visible consequence for the lead."
+  ],
+  "review_boundary": "The diagnosis comes from sampled frames, the timeline and isolated poses. The owner rated the complete film. This decision does not reject a character design, a drawing style, a soundtrack or the change of lead as a technique. Any replacement needs fresh rendered evidence and a new review."
+}

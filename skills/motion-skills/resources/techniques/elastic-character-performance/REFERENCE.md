@@ -10,6 +10,8 @@ Before choosing an implementation, identify the visible qualities required by th
 
 Render representative intention, difficult-contact and result poses with the intended character and environment, then a short passage of the hardest action. Review the whole image at delivery size before contact crops. Verify that the active renderer actually supports the lighting, material and camera effects being credited. Rework weak design, composition or acting before extending the film. These are internal production decisions, not an extra user-approval ceremony.
 
+For a character showcase, [test the lead through the climax](references/character-direction.md#test-the-lead-through-the-climax) in a rendered pilot. Check whether the performance remains legible when the camera stops and what changes for the actor when an effect or supporting character takes over.
+
 ## Direct cute anime and cartoon ensembles
 
 For 可爱动漫、可爱卡通、Q版群舞、依次入场 or an expressive dance ensemble, read [cute cartoon ensembles](references/cute-cartoon-ensemble.md). Preserve the requested character art, including polished chibi proportions when appropriate. Design a cast with distinct movement personalities and a phrase that changes as performers arrive.
