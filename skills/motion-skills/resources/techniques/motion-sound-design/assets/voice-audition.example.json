@@ -1,0 +1,45 @@
+{
+  "note": "Original timing fixture only. No speech generated or auditioned. Replace illustrative times with actual measured take anchors.",
+  "selected": null,
+  "reason": "",
+  "takes": [
+    {
+      "id": "A",
+      "revision": "fixture-A-1",
+      "text": "关小一点，杯子反而接得更稳。",
+      "direction": "清楚演示，把重音放在关小。",
+      "start": 0.2,
+      "stress": 0.6,
+      "end": 3.6,
+      "anchors": "illustrative",
+      "checks": {
+        "dry": "pending",
+        "meaning": "pending",
+        "naturalness": "pending",
+        "mixed": "pending",
+        "low_volume": "pending",
+        "mono": "pending",
+        "encoded": "pending"
+      }
+    },
+    {
+      "id": "B",
+      "revision": "fixture-B-1",
+      "text": "关小一点，杯子反而接得更稳。",
+      "direction": "向身边一人提醒，把重音放在稳。",
+      "start": 0.2,
+      "stress": 2.8,
+      "end": 3.1,
+      "anchors": "illustrative",
+      "checks": {
+        "dry": "pending",
+        "meaning": "pending",
+        "naturalness": "pending",
+        "mixed": "pending",
+        "low_volume": "pending",
+        "mono": "pending",
+        "encoded": "pending"
+      }
+    }
+  ]
+}

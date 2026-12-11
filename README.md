@@ -95,3 +95,7 @@ Start with what the viewer should notice, understand or feel. Specify how framin
 Keep one character recognizable across new scenes and tasks. The [character performance method](skills/elastic-character-performance/SKILL.md) covers identity, performance transfer, moving supports, grasping and release, with a dependency-free contact helper. Visual direction and performance quality require their own rendered review.
 
 Invoke the director with `Use motion skills to make this character perform this action in this scene.`
+
+## Production playbook
+
+[Sound, compositing, voice, tools and directing](docs/production-playbook.md) · [中文](docs/production-playbook.zh-CN.md). Original runnable studies extend the single director entry.
