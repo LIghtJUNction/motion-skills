@@ -16,6 +16,8 @@ Read [the reference boundary](references/private-reference-boundary.md) before e
 
 Read [art direction](references/art-direction.md). Define what the viewer should notice, understand or feel. Study how relevant examples achieve an effect, then design the relationships and contrasts that serve this subject. Compare short treatments when the direction is uncertain and choose from rendered evidence at the intended viewing size.
 
+For this owner, choose a mature tone at concept selection, including product and [voice promos](references/feedback/voice-casting.json). A request for multiple voices, a chorus or quick pacing gives sound direction. Keep the visual audience a separate choice. If the brief calls for cute or anime characters, preserve their appeal and check the [visual age of the scene](#calibrate-cute-character-requests).
+
 Start with [the simplest effective treatment](references/art-direction.md#start-with-less). Give the viewer a change to follow. Add motion, copy or sound where it improves that specific moment. When two treatments work equally well, keep the quieter one.
 
 Treat anti-mediocrity as a creative requirement of this collection. Establish a distinctive, subject-specific visual idea or useful interaction, then prove its decisive passage with actual rendered evidence before expanding production. A polished default layout, generic headline or familiar effect sequence fails when its only differences are branding, palette or material. Apply the [early originality checks](references/originality.md#reject-an-ordinary-concept-before-expansion); keep expressive ambition, practical use and technical correctness as separate review scopes.

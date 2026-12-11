@@ -738,6 +738,15 @@ test('cartoon ensemble directions require inspected performance inputs and respe
   }
 });
 
+test('casting and a chorus leave the visual direction open even with a character plan', () => {
+  const result = route({
+    prompt: '用多音色人声和合唱做配音宣传片，音效用 Strudel',
+    goals: ['voiceover', 'soundtrack'],
+    assets: [asset('production-plan'), asset('character-plan')],
+  });
+  assert.deepEqual(ids(result), ['motion-sound-design', 'motion-soundtrack']);
+});
+
 test('ensemble choreography keeps sound, authoring and publication in their declared stages', () => {
   const brief = { goals: ['character-dance'], assets: [asset('character-plan')] };
   assert.deepEqual(ids(route(brief)), ['elastic-character-performance']);

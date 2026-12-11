@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "voice-casting-2026-12-12",
+  "classification": "negative-example",
+  "status": "rejected",
+  "recommendation_eligible": false,
+  "feedback_date": "2026-12-12",
+  "timezone": "Asia/Taipei",
+  "owner_feedback": {
+    "quote": "反面教材，我不喜欢幼稚风格",
+    "scope": "The owner rejected the voice casting film for its childish style.",
+    "numeric_rating": null
+  },
+  "artifacts": [
+    {
+      "name": "Motion-Skills-Casting.mp4",
+      "role": "rejected-film",
+      "sha256": "f1a3627e6b28693675919f11275bb72665376a75d48b35f329b4fd51e057e649",
+      "bytes": 25367457,
+      "duration_seconds": 48,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30
+    }
+  ],
+  "assistant_diagnosis": [
+    "The premise turned each change of voice into the entrance of another round animal mascot. Repeated bouncing, oversized reactions and the final gag reinforced the impression of a show for young children.",
+    "The brief asked for a demonstration of voice performance. The production inferred a young audience from a playful arrangement without evidence."
+  ],
+  "correction": [
+    "Choose the intended audience and dramatic situation before designing a cast. For an open voice brief, start with two performances of the same line and show how the listener's understanding changes.",
+    "Review the opening and climax muted, then listen without pictures. If the sequence still relies on a children's skit, replace the premise and staging together."
+  ],
+  "review_boundary": "Keep the rejected cut and its previews out of positive examples. The owner gave no separate verdict on the audio tools, the cast, the chorus or the audition player. Preserve explicitly requested anime and cute character work under the existing visual direction guidance."
+}

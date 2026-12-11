@@ -31,6 +31,8 @@ For natural Chinese delivery, read [Mandarin direction and connected A/B auditio
 
 ## Visual showcase default: no explanatory voice
 
+When voice performance is the product, start with a short scene that changes meaning with the delivery. For example, audition the same line as reassurance and as a warning. Keep the framing stable long enough to hear the change. For this owner, avoid inferring a children's comedy, mascot cast or dance routine from the number of voices or a lively score. Follow an explicit character brief when present.
+
 For a spectacle promo, default to action sound, music and deliberate quiet, with no explanatory narration or subtitle layer. Use [the director's spectacle standards](../../../references/spectacle-promos.md). A request to show every audio method does not justify continuous explanation; the latest request to remove voice takes precedence. Record an exclusion honestly instead of claiming that a waveform or label demonstrated a voice performance.
 
 If a brief still explicitly requires speech, give it a concrete dramatic or informational job. Use short, situational, conversational language with natural stress and room around it. Remove generic manifesto lines and narration that describes an already visible action. A shorter poetic slogan is still a slogan. Read the copy aloud and audition the selected take; a voice preset or speaking-rate setting cannot make stiff writing conversational.

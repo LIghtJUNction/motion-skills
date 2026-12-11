@@ -1,11 +1,25 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {mkdtempSync, writeFileSync, rmSync} from 'node:fs';
+import {mkdtempSync, readFileSync, writeFileSync, rmSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {spawnSync} from 'node:child_process';
 import {dirname, join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {validateCuration} from './check-curation.mjs';
+import {assertGalleryEligible} from './gallery-disposition.mjs';
+
+test('gallery checks identify rejected films by content and keep other cuts independent', () => {
+  const read = name => JSON.parse(readFileSync(new URL(
+    '../skills/motion-skills/references/feedback/' + name + '.json', import.meta.url)));
+  const rejected = read('voice-casting');
+  assert.equal(rejected.recommendation_eligible, false);
+  const film = rejected.artifacts.find(item => item.role === 'rejected-film');
+  const check = asset => assertGalleryEligible({release: 'fresh-cut', assets: [asset]});
+  assert.throws(() => check(film), /Rejected film/);
+  assert.throws(() => check({name: 'renamed.mp4', digest: 'sha256:' + film.sha256}), /Rejected film/);
+  const approved = read('cloud-nine').artifacts.find(item => item.role === 'approved-film');
+  assert.doesNotThrow(() => check({name: film.name, sha256: approved.sha256}));
+});
 
 const plan = {video: {audio: 'required'}, shots: [{id: 'fold', start: 0, end: 3}]};
 const fresh = () => ({
