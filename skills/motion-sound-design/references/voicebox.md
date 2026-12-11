@@ -13,6 +13,30 @@ curl -fsS http://127.0.0.1:17493/models/status
 
 Match a listed voice ID and language with a downloaded model. The voice list includes presets whose weights or voice files may still be missing. Use a preset or an authorized profile. Never upload a learning reference or infer cloning permission from it. If the service, engine or preset is unavailable, report the missing item and keep the script and cue plan usable. Do not silently switch providers.
 
+## Cast a part
+
+Use the [voice catalogue](../assets/voice-catalog.json) and [casting helper](../scripts/voice_cast.py) from the resolved package root. The catalogue lists 32 Mandarin designs (D01–D32), nine Qwen CustomVoice presets (Q01–Q09) and 54 Kokoro presets (K01–K54). A code identifies a casting choice. Check the local installation before promising synthesis.
+
+```sh
+python3 scripts/voice_cast.py list --lang zh --engine D --gender F
+python3 scripts/voice_cast.py list 河南
+python3 scripts/voice_cast.py show D04
+python3 scripts/voice_cast.py status
+```
+
+1. Shortlist two contrasting delivery styles for the same scene. For everyday Mandarin, try D01 or D08. For a product walkthrough, try D09 or D20. For a story, try D04 or Q03. Compare the same complete thought at native speed. Filter by `--lang` before choosing a preset. Accent and age describe intent. Check both in the generated take.
+2. D codes use Qwen VoiceDesign 1.7B. Save the chosen design to the local service once with `register D01 D08`. A repeat reuses an exact matching profile and refuses conflicting identities. Use `register ALL` only when installing the full set of 32 design profiles. Registration stores descriptions. It does not install model weights or save a fixed voice recording.
+3. Q and K codes resolve directly to built-in Voicebox IDs. Use Qwen CustomVoice 1.7B for acting directions. Kokoro drafts need their speaker file and language dependencies. An engine can be listed while an individual preset is unavailable.
+4. Keep the design stable across scenes. Give fresh direction for the current line. Reserve catalogue `text` and `direction` for auditioning the sample. When a role recurs, keep approved audio and compare each new take with it. VoiceDesign can vary between generations even with the same description. Never guarantee the same voice from a label or a seed.
+
+```sh
+python3 scripts/voice_cast.py register D01
+printf '%s' '你等我一下，我马上就到。' | python3 scripts/voice_cast.py render D01 first.wav --direction '边往外走边给朋友回语音，后半句轻快一点。'
+printf '%s' '你等我一下，我马上就到。' | python3 scripts/voice_cast.py render Q02 second.wav --direction '边往外走边给朋友回语音，后半句轻快一点。'
+```
+
+Use [the Mandarin listening review](natural-mandarin-direction.md) for a second pass on a chosen voice. Change just one acting choice per comparison. Keep actual text, settings, dry takes and audition records in the private project. Do not infer naturalness from pitch, speed or transcription.
+
 ## Direct the exchange before mixing
 
 For conversational Mandarin, audition an expressive model such as Qwen CustomVoice 1.7B first when available. Keep a connected question and answer together during review. Give each speaker a reason to speak. Distinguish an absent-minded first question from a startled follow-up. Leave time for a reluctant reply and let a quick correction come in earlier. Avoid evening out the rhythm by accelerating every line.

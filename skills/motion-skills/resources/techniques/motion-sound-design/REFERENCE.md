@@ -25,6 +25,8 @@ Foreground can change over time. A film need not use every layer. Omit this skil
 
 For new narration, dubbing, character dialogue or short spoken cues, use [Voicebox](references/voicebox.md) by default. Run [the local speech helper](scripts/voicebox.py) once per take. Keep approved recordings and honor specific provider requests. Leave speech out when the brief calls only for music, effects, captions or silence.
 
+For casting, use the [voice catalogue](assets/voice-catalog.json) and [casting helper](scripts/voice_cast.py) to shortlist contrasting voices in the target language. Carry an approved voice across scenes. Check the same line in context before choosing a new role.
+
 For natural Chinese delivery, read [Mandarin direction and connected A/B auditions](references/natural-mandarin-direction.md). Use its offline record gate to keep unmeasured timings and unheard takes pending; the gate does not synthesize speech or validate listening claims.
 
 ## Visual showcase default: no explanatory voice
