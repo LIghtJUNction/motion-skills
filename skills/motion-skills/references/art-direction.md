@@ -36,6 +36,8 @@ Keep these rules separate from a demonstration's shot order, subject and duratio
 
 Use [the expression review](expression-review.md) to judge meaning, visual hierarchy and typography. Decide where text supports the event and where text is part of it. If removing a redundant label leaves the composition weak, adjust framing, spacing or emphasis in the whole frame.
 
+For repeated shot layouts or fixed corner copy, use the [controlled layout comparison](director-cases/layout-comparison.md). Its original paired scene holds action and timing constant so a new caption cannot stand in for a new visual event.
+
 ## Assign attention and camera ownership
 
 Identify the subject, its necessary context and any ambient detail in each shot. Give the subject enough contrast, size and quiet space to make the intended action observable. Protect a reading interval when the task requires it. Distributed attention can help the viewer compare actions or discover details over time.
