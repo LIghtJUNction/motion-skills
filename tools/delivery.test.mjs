@@ -276,3 +276,49 @@ test('outputs cannot overwrite a production plan, source film or existing sample
     assert(readFileSync(join(out, 'report.json')).equals(oldReport));
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
+
+
+test('the CLI checks displayed dimensions after MP4 rotation and samples the same orientation', { skip: !hasFFmpeg }, () => {
+  const dir = mkdtempSync(join(tmpdir(), 'motion delivery rotation '));
+  try {
+    const source = join(dir, 'source.mp4'), rotated = join(dir, 'rotated.mp4');
+    encode(source, { width: 64, height: 128 });
+    // Set the ISO BMFF track display matrix directly: newer FFmpeg versions
+    // no longer write rotation via -metadata, and the fixture needs no remuxer.
+    const bytes = readFileSync(source);
+    const trackHeader = bytes.indexOf(Buffer.from('tkhd'));
+    assert(trackHeader > 0);
+    assert.equal(bytes[trackHeader + 4], 0, 'Fixture uses a version-zero track header.');
+    [0, 65536, 0, -65536, 0, 0, 0, 0, 1073741824].forEach((value, index) => {
+      bytes.writeInt32BE(value, trackHeader + 44 + index * 4);
+    });
+    writeFileSync(rotated, bytes);
+    const wrong = runCLI(dir, 'wrong-orientation', rotated, plan({ width: 64, height: 128 }));
+    assert.notEqual(wrong.status, 0, 'Coded dimensions must not hide a rotated delivery.');
+    assert.equal(wrong.report.technical.checks.find(item => item.name === 'width').passed, false);
+    const correct = runCLI(dir, 'display-orientation', rotated, plan({ width: 128, height: 64 }), { probeOnly: false });
+    assert.equal(correct.status, 0, correct.stderr);
+    assert.equal(Math.abs(correct.report.technical.actual.rotation), 90);
+    for (const sample of correct.report.sampling.samples) {
+      const png = readFileSync(join(correct.out, sample.file));
+      assert.equal(png.readUInt32BE(16), 128);
+      assert.equal(png.readUInt32BE(20), 64);
+    }
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+
+test('display rotation supports legacy tags and fails closed on unsupported angles', () => {
+  const compiled = compilePlan(plan({ width: 128, height: 64 }));
+  const input = probe({ width: 64, height: 128, tags: { rotate: '-270' } });
+  assert.equal(evaluateProbe(input, compiled).status, 'passed');
+  input.streams[0].side_data_list = [{ side_data_type: 'Display Matrix', rotation: -90 }];
+  input.streams[0].tags.rotate = '0';
+  assert.equal(evaluateProbe(input, compiled).status, 'passed', 'Display matrix takes precedence over tags.');
+  for (const rotation of [45, 'invalid', null]) {
+    input.streams[0].side_data_list[0].rotation = rotation;
+    const result = evaluateProbe(input, compiled);
+    assert.equal(result.checks.find(item => item.name === 'display-rotation').passed, false);
+  }
+  assert.equal(evaluateProbe(probe({ tags: { rotate: '360' } }), compilePlan(plan())).status, 'passed');
+});
