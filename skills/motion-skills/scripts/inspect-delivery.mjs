@@ -86,8 +86,18 @@ export function evaluateProbe(probe, compiled) {
     return { index: stream.index, codec: stream.codec_name ?? null, start: finite(stream.start_time) ?? 0,
       duration: length.value, duration_source: length.source };
   });
+  // FFmpeg sampling and players apply the display matrix, while ffprobe's
+  // width/height describe the coded pixels. Check the orientation users see.
+  const rotationData = video.side_data_list?.find(item => item.side_data_type === 'Display Matrix');
+  const rotation = finite(rotationData ? rotationData.rotation : video.tags?.rotate ?? 0);
+  const normalizedRotation = rotation === null ? null : ((rotation % 360) + 360) % 360;
+  const orthogonal = [0, 90, 180, 270].includes(normalizedRotation);
+  const swapped = normalizedRotation === 90 || normalizedRotation === 270;
   const actual = {
-    video_index: video.index, width: video.width ?? null, height: video.height ?? null,
+    video_index: video.index,
+    width: (swapped ? video.height : video.width) ?? null,
+    height: (swapped ? video.width : video.height) ?? null,
+    coded_width: video.width ?? null, coded_height: video.height ?? null, rotation,
     fps: actualFps, fps_source: avgRate ? 'avg_frame_rate' : nominalRate ? 'r_frame_rate' : 'unavailable',
     duration: duration.value, duration_source: duration.source, start: videoStart,
     frame_count: finite(video.nb_frames), codec: video.codec_name ?? null, pixel_format: video.pix_fmt ?? null,
@@ -97,6 +107,8 @@ export function evaluateProbe(probe, compiled) {
   const durationTolerance = 1 / fps + 0.002;
   const fpsTolerance = Math.max(0.001, fps * 0.00001);
   const audioTolerance = Math.max(0.05, Math.min(2 / fps, 0.1));
+  check('display-rotation', orthogonal, 'a multiple of 90 degrees', rotation,
+    'Dimensions account for display rotation; bake other transforms into the encoded frames.');
   check('width', actual.width === expected.width, expected.width, actual.width);
   check('height', actual.height === expected.height, expected.height, actual.height);
   check('fps', actualFps !== null && Math.abs(actualFps - fps) <= fpsTolerance, fps, actualFps,
