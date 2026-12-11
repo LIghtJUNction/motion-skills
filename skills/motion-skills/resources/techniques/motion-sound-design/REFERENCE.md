@@ -29,6 +29,12 @@ For casting, use the [voice catalogue](assets/voice-catalog.json) and [casting h
 
 For natural Chinese delivery, read [Mandarin direction and connected A/B auditions](references/natural-mandarin-direction.md). Use its offline record gate to keep unmeasured timings and unheard takes pending; the gate does not synthesize speech or validate listening claims.
 
+### When a performance sounds artificial
+
+Play one uninterrupted thought at the original pitch and speed. Give the listener the dry recording first, then the same passage with the scene at a comparable level. If the dry take already sounds read aloud, change the delivery or cast. Move captions and cuts to follow the new take. Keep a timing draft labeled as a draft until its delivery has been heard.
+
+If the dry voice works, mute every voice source and listen to the remaining tracks. Check effects returns, transitions and music for reversed speech, stretched syllables and repeated tails. Keep vocal effects on a separate track so a dialogue mute can remove them too. Bring layers back one at a time. For intimate dialogue, start with a clean voice and room tone. Use the mechanical sound of the action itself for a rewind. Reserve vocal transformations for a deliberate performance choice.
+
 ## Visual showcase default: no explanatory voice
 
 When voice performance is the product, start with a short scene that changes meaning with the delivery. For example, audition the same line as reassurance and as a warning. Keep the framing stable long enough to hear the change. For this owner, avoid inferring a children's comedy, mascot cast or dance routine from the number of voices or a lively score. Follow an explicit character brief when present.
