@@ -2023,9 +2023,9 @@
         },
         {
           "path": "references/voicebox.md",
-          "sha256": "a435b49fe055195a9630bd047aab5e7e24298a80bcc1cd0c3d5e4298e17cad55",
+          "sha256": "55451862dedbc9613f46dae49c766e06066f9232ad9d5c9cfd41ecff6d7e5ba3",
           "source": "references/voicebox.md",
-          "sourceSha256": "a435b49fe055195a9630bd047aab5e7e24298a80bcc1cd0c3d5e4298e17cad55"
+          "sourceSha256": "55451862dedbc9613f46dae49c766e06066f9232ad9d5c9cfd41ecff6d7e5ba3"
         },
         {
           "path": "references/voiceover.md",
@@ -2071,15 +2071,15 @@
         },
         {
           "path": "scripts/test_voicebox.py",
-          "sha256": "03e17c79727a736c1529871d7bc4db9709a3cb88e62ae651561a5f7eb7f0eb24",
+          "sha256": "37989c443c491cfa568b0ebbd19c766e43295a73e82c5fa7685c4d1779aaa8ab",
           "source": "scripts/test_voicebox.py",
-          "sourceSha256": "03e17c79727a736c1529871d7bc4db9709a3cb88e62ae651561a5f7eb7f0eb24"
+          "sourceSha256": "37989c443c491cfa568b0ebbd19c766e43295a73e82c5fa7685c4d1779aaa8ab"
         },
         {
           "path": "scripts/voicebox.py",
-          "sha256": "0e97f5515c38d5b668425099060d3393f28d0934e4f951667b2f8a70357a505f",
+          "sha256": "ad2aa1164c8a4b179f6b245f1e7bec986c507bbd2554c7eaee37037a8e085de1",
           "source": "scripts/voicebox.py",
-          "sourceSha256": "0e97f5515c38d5b668425099060d3393f28d0934e4f951667b2f8a70357a505f"
+          "sourceSha256": "ad2aa1164c8a4b179f6b245f1e7bec986c507bbd2554c7eaee37037a8e085de1"
         },
         {
           "path": "REFERENCE.md",

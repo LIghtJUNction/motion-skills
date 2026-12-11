@@ -34,6 +34,7 @@ def main():
     parser.add_argument("output", type=Path, help="New WAV file. Read the spoken line from stdin.")
     parser.add_argument("--voice", required=True, help="Exact ID from /v1/audio/voices")
     parser.add_argument("--model", required=True, help="Matching engine or variant from /v1/models")
+    parser.add_argument("--instructions", help="Acting direction for a supported model, separate from dialogue")
     parser.add_argument("--speed", type=float, default=1.0)
     parser.add_argument("--port", type=int, default=17493)
     args = parser.parse_args()
@@ -43,6 +44,10 @@ def main():
     if args.output.suffix.lower() != ".wav" or args.output.exists():
         parser.error("Choose a fresh .wav filename")
     settings = {"model": args.model, "voice": args.voice, "speed": args.speed}
+    if args.instructions:
+        if args.model in {"kokoro", "qwen-custom-voice-0.6B"} or args.voice.startswith("kokoro:"):
+            parser.error("This voice ignores acting instructions. Use a compatible model such as Qwen CustomVoice 1.7B.")
+        settings["instructions"] = args.instructions
     request = Request(
         f"http://127.0.0.1:{args.port}/v1/audio/speech",
         data=json.dumps(dict(settings, input=line, response_format="wav")).encode(),
