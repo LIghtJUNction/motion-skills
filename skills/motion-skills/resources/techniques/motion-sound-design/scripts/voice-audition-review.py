@@ -2,6 +2,7 @@
 """Offline audition-record gate; never infers heard performance from numbers."""
 import argparse
 import copy
+import hashlib
 import json
 import math
 from pathlib import Path
@@ -14,13 +15,51 @@ def number(value):
     return isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
 
 
-def review(data):
+def material_binding(take, base_dir=None):
+    """Local SHA-256 snapshot; audio_files paths are relative to the record.
+
+    Bind before listening with --bind, then mark checks as heard. Keep records
+    containing private paths/digests local; this tool never uploads anything.
+    """
+    material = {key: take.get(key) for key in
+                ('id', 'text', 'revision', 'direction', 'start', 'stress', 'end', 'anchors')}
+    files = take.get('audio_files', {})
+    if not isinstance(files, dict) or any(
+            not isinstance(key, str) or not key.strip() or
+            not isinstance(path, str) or not path.strip()
+            for key, path in files.items()):
+        raise ValueError('audio_files must map material names to local paths')
+    material['audio_files'] = {}
+    for key, path in sorted(files.items()):
+        digest = hashlib.sha256()
+        with ((Path(base_dir) if base_dir is not None else Path.cwd()) / path).open('rb') as stream:
+            for chunk in iter(lambda: stream.read(1024 * 1024), b''):
+                digest.update(chunk)
+        material['audio_files'][key] = {'path': path, 'sha256': digest.hexdigest()}
+    payload = json.dumps(material, ensure_ascii=False, sort_keys=True,
+                         separators=(',', ':'), allow_nan=False).encode('utf-8')
+    return {'version': 1, 'sha256': hashlib.sha256(payload).hexdigest()}
+
+
+def bind_record(data, base_dir=None):
+    """Prepare a review without inheriting listening claims from other material."""
+    review(data, base_dir)
+    bound = copy.deepcopy(data)
+    for take in bound['takes']:
+        binding = material_binding(take, base_dir)
+        if take.get('review_binding') != binding:
+            take['checks'] = dict.fromkeys(CHECKS, 'pending')
+        take['review_binding'] = binding
+    return bound
+
+
+def review(data, base_dir=None):
     if not isinstance(data, dict):
         raise ValueError('record must be an object')
     takes = data.get('takes')
     if not isinstance(takes, list) or len(takes) != 2:
         raise ValueError('exactly two connected takes required')
-    ids, pending, failed, densities = set(), [], [], {}
+    ids, pending, failed, densities, bindings = set(), [], [], {}, {}
     for take in takes:
         if not isinstance(take, dict):
             raise ValueError('take must be an object')
@@ -50,6 +89,11 @@ def review(data):
                 pending.append(ident + ': ' + key)
             if status == 'failed':
                 failed.append(ident + ': ' + key)
+        current = material_binding(take, base_dir)
+        saved = take.get('review_binding')
+        bindings[ident] = 'unbound' if saved is None else 'current' if saved == current else 'stale'
+        if bindings[ident] != 'current':
+            pending.append(ident + ': ' + bindings[ident] + ' review binding; rebind and listen again')
         # Diagnostic only: punctuation remains included; no universal speed pass.
         densities[ident] = round(len(text) / (end - start), 2)
     selected = data.get('selected')
@@ -61,6 +105,7 @@ def review(data):
         raise ValueError('selection needs an audible reason')
     return {'status': 'failed' if failed else 'pending' if pending else 'record_complete',
             'failed': failed, 'pending': pending, 'characters_per_second': densities,
+            'bindings': bindings,
             'scope': 'record consistency only; listening claims are user supplied'}
 
 
@@ -72,6 +117,8 @@ def self_test():
     for take in complete['takes']:
         take['anchors'] = 'measured'
         take['checks'] = dict.fromkeys(CHECKS, 'heard')
+    for take in complete['takes']:
+        take['review_binding'] = material_binding(take)
     complete.update(selected='B', reason='Fixture only: connected reminder intention.')
     assert review(complete)['status'] == 'record_complete'
     complete['takes'][0]['checks']['meaning'] = 'failed'
@@ -99,6 +146,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('record', nargs='?', type=Path)
     parser.add_argument('--self-test', action='store_true')
+    parser.add_argument('--bind', action='store_true',
+                        help='print a locally bound record before listening; changed/unbound checks reset to pending')
     args = parser.parse_args()
     if args.self_test:
         self_test()
@@ -106,7 +155,11 @@ def main():
     if not args.record:
         parser.error('record or --self-test required')
     try:
-        result = review(json.loads(args.record.read_text(encoding='utf-8')))
+        data = json.loads(args.record.read_text(encoding='utf-8'))
+        if args.bind:
+            print(json.dumps(bind_record(data, args.record.parent), ensure_ascii=False, indent=2))
+            return 0
+        result = review(data, args.record.parent)
     except (OSError, ValueError, TypeError) as exc:
         print('invalid record: ' + str(exc), file=sys.stderr)
         return 1

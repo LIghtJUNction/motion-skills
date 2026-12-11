@@ -2166,6 +2166,12 @@
           "sourceSha256": "78a6a549d1d6a4ff2c9ac4f5772aa0fc38d0edf6145a78c0c58d77730cf29fe3"
         },
         {
+          "path": "scripts/test_voice_audition_review.py",
+          "sha256": "76208c438a0bb757e21a8e4d6aacdf0f9f1c9e0c989a42da141b838e51af0261",
+          "source": "scripts/test_voice_audition_review.py",
+          "sourceSha256": "76208c438a0bb757e21a8e4d6aacdf0f9f1c9e0c989a42da141b838e51af0261"
+        },
+        {
           "path": "scripts/test_voice_cast.py",
           "sha256": "3dfb85341cd4b84d2c196a27af80dacd774efce6be2a71dbaa060934cefbde95",
           "source": "scripts/test_voice_cast.py",
@@ -2185,9 +2191,9 @@
         },
         {
           "path": "scripts/voice-audition-review.py",
-          "sha256": "7cc962c3d624bbd65a6f6514bf55df36adff4f060ed71f94556d3ea5e325cb28",
+          "sha256": "4a267f075bcefd69adbfa1d2197a482b3746c470499c582005ec87fddeadbb23",
           "source": "scripts/voice-audition-review.py",
-          "sourceSha256": "7cc962c3d624bbd65a6f6514bf55df36adff4f060ed71f94556d3ea5e325cb28"
+          "sourceSha256": "4a267f075bcefd69adbfa1d2197a482b3746c470499c582005ec87fddeadbb23"
         },
         {
           "path": "scripts/voicebox.py",
