@@ -32,6 +32,7 @@ Options:
   --font PATH         Register a font file as DejaVu Sans (or set FONT_PATH)
   --scene PATH        Custom module exporting render(ctx, seconds, width, height, plan)
   --plan PATH         Production plan supplying settings and timing; requires --scene
+  --shutter-samples N Average 2..16 subframes in linear light (180° shutter, --plan video only)
   --force             Replace an existing output file
   --help              Print this help
 
@@ -42,7 +43,7 @@ FFMPEG_PATH can select a particular FFmpeg executable.
 
 async function parse(argv) {
   const opts = { width: 1920, height: 1080, fps: 60, duration: 36, force: false };
-  const values = new Set(['output', 'width', 'height', 'fps', 'duration', 'poster', 'audio', 'font', 'scene', 'plan']);
+  const values = new Set(['output', 'width', 'height', 'fps', 'duration', 'poster', 'audio', 'font', 'scene', 'plan', 'shutter-samples']);
   const explicit = new Set();
   for (let i = 0; i < argv.length; i++) {
     const flag = argv[i];
@@ -53,6 +54,12 @@ async function parse(argv) {
     if (value === undefined || value.startsWith('--')) throw new Error(`Missing value for ${flag}`);
     opts[key] = ['output', 'audio', 'font', 'scene', 'plan', 'fps'].includes(key) ? value : Number(value);
     explicit.add(key);
+  }
+  if (explicit.has('shutter-samples')) {
+    const count = opts['shutter-samples'];
+    if (!Number.isInteger(count) || count < 2 || count > 16 || !opts.plan || opts.poster !== undefined) {
+      throw new Error('--shutter-samples requires an integer from 2 to 16 and a --plan video export.');
+    }
   }
   if (opts.plan) {
     if (!opts.scene) throw new Error('--plan requires an explicit --scene that implements the production plan.');
@@ -147,6 +154,10 @@ async function main() {
   }
 
   const frameCount = opts.productionPlan?.frameCount ?? Math.max(1, Math.round(opts.duration * opts.fps));
+  const expose = opts['shutter-samples']
+    ? (await import('../skills/motion-skills/scripts/shutter.mjs')).createExposure(opts.productionPlan, opts['shutter-samples'])
+    : null;
+  const draw = async seconds => { await frame(seconds); return canvas.data(); };
   const actualDuration = frameCount / opts.fps;
   const args = ['-hide_banner', '-loglevel', 'warning', '-y', '-f', 'rawvideo', '-pixel_format', 'rgba',
     '-video_size', `${opts.width}x${opts.height}`, '-framerate', opts.frameRate, '-i', 'pipe:0'];
@@ -167,8 +178,8 @@ async function main() {
   try {
     for (let i = 0; i < frameCount; i++) {
       if (encoderError || exitResult) throw new Error('FFmpeg stopped before all frames were rendered.');
-      await frame(i / opts.fps);
-      if (!encoder.stdin.write(canvas.data())) {
+      const pixels = expose ? await expose(i, draw) : await draw(i / opts.fps);
+      if (!encoder.stdin.write(pixels)) {
         await Promise.race([once(encoder.stdin, 'drain'), ended]);
         if (encoderError || exitResult) throw new Error('FFmpeg stopped while receiving frames.');
       }

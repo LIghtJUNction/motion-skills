@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { compilePlan } from '../skills/motion-skills/scripts/production-plan.mjs';
-import { evaluateProbe } from '../skills/motion-skills/scripts/inspect-delivery.mjs';
+import { evaluateProbe, summarizeShots } from '../skills/motion-skills/scripts/inspect-delivery.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const inspector = join(root, 'skills/motion-skills/scripts/inspect-delivery.mjs');
@@ -126,6 +126,7 @@ test('the real CLI probes encoded silent, voiced and fractional-fps clips and re
     assert.equal(passing.status, 0, passing.stderr);
     assert.equal(passing.report.sampling.status, 'not-requested');
     assert.equal(passing.report.sampling.completed, 0);
+    assert.equal(passing.report.motion.status, 'not-requested');
     assert.match(passing.report.sampling.reason, /probe-only/);
     for (const [name, changes] of [
       ['width', { width: 128 }], ['fps', { fps: 24 }], ['duration', { duration: 2 }],
@@ -164,6 +165,10 @@ test('real frame extraction completes the plan and generates an escaped contact 
     assert.equal(result.status, 0, result.stderr);
     assert.equal(result.report.technical.status, 'passed');
     assert.equal(result.report.sampling.status, 'passed');
+    assert.equal(result.report.motion.status, 'measured');
+    assert.equal(result.report.motion.frame_count, 12);
+    assert.equal(result.report.motion.temporal_summary.low_change_fraction, 1);
+    assert.equal(result.report.motion.shots[0].temporal_summary.effective_change_fraction, null);
     assert(result.report.sampling.requested > 0);
     assert.equal(result.report.sampling.completed, result.report.sampling.requested);
     assert.equal(result.report.sampling.samples.length, compilePlan(plan()).samples.length);
@@ -321,4 +326,57 @@ test('display rotation supports legacy tags and fails closed on unsupported angl
     assert.equal(result.checks.find(item => item.name === 'display-rotation').passed, false);
   }
   assert.equal(evaluateProbe(probe({ tags: { rotate: '360' } }), compilePlan(plan())).status, 'passed');
+});
+
+test('shot summaries exclude cross-cut pairs and keep global VFR time and indices', () => {
+  const samples = [0, 0.1, 0.5, 0.7, 1, 1.1].map((time, i) => ({ time, change: [null, 0, 1, 0, 1, 1][i] }));
+  const shots = [[0, 0.5], [0.5, 1], [1, 1.1], [1.1, 1.2]].map(([start, end], id) => ({ id, start, end }));
+  shots[1].start += 1e-8;
+  const result = summarizeShots(samples, { shots, video: { fps: 24, duration: 1.2 } }, 0.002);
+  assert.deepEqual(result.map(s => s.frame_count), [2, 2, 1, 1]);
+  assert.equal(result[0].temporal_summary.low_change_fraction, 1);
+  const second = result[1].temporal_summary;
+  assert.equal(second.effective_change_fraction, null);
+  assert.equal(second.longest_low_change.start, 0.5);
+  assert.equal(second.longest_low_change.first_frame, 2);
+  assert.equal(second.longest_low_change.last_frame, 3);
+  assert.equal(result[2].temporal_summary, null);
+  assert.equal(samples[2].change, 1);
+});
+
+test('encoded half-second slides reveal concentrated change and still interiors', { skip: !hasFFmpeg }, () => {
+  const dir = mkdtempSync(join(tmpdir(), 'motion slides '));
+  try {
+    const video = join(dir, 'slides.mp4');
+    const output = spawnSync('ffmpeg', ['-v', 'error', '-f', 'lavfi', '-i',
+      "nullsrc=s=64x64:r=24:d=2,geq=lum='32+64*mod(floor(N/12),2)':cb=128:cr=128",
+      '-threads', '1', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', video], { encoding: 'utf8' });
+    assert.equal(output.status, 0, output.stderr);
+    const p = plan({ duration: 2, fps: 24 });
+    p.shots = Array.from({ length: 4 }, (_, i) => ({
+      ...p.shots[0], id: 'plate-' + i, start: i / 2, end: (i + 1) / 2, focal_subject: 'A <shape>',
+    }));
+    const result = runCLI(dir, 'review', video, p, { probeOnly: false });
+    assert.equal(result.status, 0, result.stderr);
+    const { temporal_summary: film, shots } = result.report.motion;
+    assert(Math.abs(film.low_change_fraction - 44 / 47) < 1e-9);
+    assert(Math.abs(film.effective_change_fraction - 3 / 47) < 1e-9);
+    assert(shots.every(s => s.temporal_summary.low_change_fraction === 1));
+    const sheet = readFileSync(join(result.out, 'contact-sheet.html'), 'utf8');
+    assert.match(sheet, /plate-3 · A &lt;shape&gt;/);
+    assert.match(sheet, /93\.6%/);
+    assert.match(sheet, /1\.500–1\.958 s/);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('a one-frame delivery leaves temporal comparisons unmeasured', { skip: !hasFFmpeg }, () => {
+  const dir = mkdtempSync(join(tmpdir(), 'motion single '));
+  try {
+    const video = join(dir, 'one.mp4');
+    encode(video, { fps: '1' });
+    const result = runCLI(dir, 'one', video, plan({ fps: 1 }), { probeOnly: false });
+    assert.equal(result.status, 0, result.stderr);
+    assert.equal(result.report.motion.status, 'insufficient-frames');
+    assert.equal(result.report.sampling.completed, 1);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
 });

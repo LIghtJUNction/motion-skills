@@ -165,3 +165,89 @@ test('audio policy applies to video and plan posters stay inside the timeline', 
     assert.equal(existsSync(video), false);
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
+
+test('motion tracks carry speed through waypoints, preserve intentional holds and seek independently', async () => {
+  const { motionTrack } = await import('../skills/motion-skills/scripts/motion-track.mjs');
+  const keys = [[0, 0], [0.23, 1], [2.1, 6], [3, 6], [4, -2], [5, 2]];
+  const sample = motionTrack(keys);
+  const at = sample(0.23), epsilon = 1e-6;
+  assert(at.velocity > 0);
+  assert.equal(at.value, 1);
+  for (const dt of [epsilon, -epsilon]) {
+    assert(Math.abs((sample(0.23 + dt).value - at.value) / dt - at.velocity) < 1e-4);
+  }
+  for (let i = 1; i < keys.length; i++) {
+    const [start, a] = keys[i - 1], [end, b] = keys[i];
+    for (let j = 0; j < 100; j++) {
+      const { value } = sample(start + j / 100 * (end - start));
+      assert(value >= Math.min(a, b) && value <= Math.max(a, b));
+    }
+  }
+  for (const [time, value] of [[-2, 0], [2.7, 6], [4, -2], [6, 2]]) {
+    assert.deepEqual(sample(time), { value, velocity: 0 });
+  }
+  keys[1][1] = -1;
+  assert.deepEqual(sample(0.23), at);
+  assert.throws(() => sample(NaN), /finite/);
+  for (const bad of [[], [[0, 1], [0, 2]], [[0, 1], [1, Infinity]], [[1, 0], [0, 1]]]) {
+    assert.throws(() => motionTrack(bad));
+  }
+});
+
+test('subframe exposure averages light without bleeding through a planned cut', async () => {
+  const { createExposure, exposureTimes } = await import('../skills/motion-skills/scripts/shutter.mjs');
+  const fps = 30000 / 1001, cut = 2 / fps;
+  const plan = { frameCount: 30, video: { width: 1, height: 1, fps, duration: 1 }, shots: [{ start: 0, end: cut }, { start: cut, end: 1 }] };
+  assert(exposureTimes(0, plan, 8).every(t => t >= 0));
+  assert(exposureTimes(2, plan, 8).every(t => t >= cut));
+  const late = structuredClone(plan);
+  late.shots[1].start += 1e-9;
+  assert(exposureTimes(2, late, 4).every(t => t >= late.shots[1].start));
+  const expose = createExposure(plan, 4);
+  const draw = t => Buffer.from([t < 1 / fps ? 0 : 255, 34, 255, 255]);
+  const fractional = structuredClone(plan);
+  const at = 7 * (1 / fps);
+  fractional.shots[0].end = fractional.shots[1].start = at;
+  assert(exposureTimes(7, fractional, 4).every(t => t >= at));
+  assert.throws(() => exposureTimes(30, plan, 4), /outside/);
+  assert.throws(() => exposureTimes(1, plan, 0), /samples/);
+  await assert.rejects(expose(1, () => Buffer.alloc(1)), /RGBA/);
+  const frame = await expose(1, draw);
+  assert.deepEqual([...(await expose(2, draw))], [255, 34, 255, 255]);
+  assert.deepEqual([...frame], [188, 34, 255, 255]);
+});
+
+test('renderer actually samples a moving scene and clips the exposure to the shot', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'motion-shutter-'));
+  try {
+    const scene = join(dir, 'scene.mjs'), plan = join(dir, 'plan.json'), out = join(dir, 'out.mp4');
+    const p = productionPlan({ fps: 10, duration: 0.4 });
+    p.shots[0].end = 0.2;
+    p.shots.push({ ...p.shots[0], id: 'after', start: 0.2, end: 0.4 });
+    writeFileSync(plan, JSON.stringify(p));
+    writeFileSync(scene, `export function render(ctx, t, w, h) {
+      ctx.fillStyle = t < 0.1 || t >= 0.2 ? 'black' : 'white';
+      ctx.fillRect(0, 0, w, h);
+    }`);
+    const args = ['--scene', scene, '--plan', plan, '--output', out, '--shutter-samples'];
+    for (const invalid of ['0', '2.1', '17']) assert.match(render([...args, invalid]).stderr, /shutter-samples/);
+    const output = render([...args, '4']);
+    assert.equal(output.status, 0, output.stderr);
+    const frames = spawnSync('ffmpeg', ['-v', 'error', '-i', out, '-pix_fmt', 'gray', '-f', 'rawvideo', 'pipe:1']);
+    assert.equal(frames.status, 0, frames.stderr?.toString());
+    assert.equal(frames.stdout.length, 4 * 64 * 64);
+    [0, 188, 0, 0].forEach((v, i) => assert(Math.abs(v - frames.stdout[i * 64 * 64]) < 4));
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('the filament study preserves the same poses when switching the clock', async () => {
+  const { phaseAt } = await import('../skills/motion-skills/references/director-cases/filament.mjs');
+  const { readFileSync } = await import('node:fs');
+  const { events } = JSON.parse(readFileSync(join(root, 'skills/motion-skills/references/director-cases/filament.json')));
+  for (const event of events) {
+    assert.equal(phaseAt(event.at, events), event.radians);
+    assert.equal(phaseAt(event.at, events, true), event.radians);
+  }
+  assert.equal(phaseAt(0.89, events, true), events[1].radians);
+  assert(phaseAt(0.89, events) > events[1].radians && phaseAt(0.89, events) < events[2].radians);
+});

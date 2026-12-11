@@ -69,6 +69,14 @@ export function render(ctx, seconds, width, height, plan) {
 
 Other renderers can import the compiled plan or consume its JSON output. The original demonstration storyboard remains descriptive unless its scene explicitly consumes it. Passing JSON to a tool that does not read it changes nothing.
 
+## Expose fast motion
+
+When a fast edge breaks into separate positions, compare the same shot with `--shutter-samples 4` added to the repository render command. Each output frame averages four evaluations of the scene in linear light over half a frame period. The shutter centers on the frame timestamp and clips to its planned shot. Put every hard cut at a shot boundary. Keep text, pixel art and intentionally stepped action sharp when their timing matters.
+
+The default uses one evaluation at the frame timestamp. Multiple samples require a video plan, accept 2 to 16 evaluations and cost more render time. Use a scene that draws the same pose at a given time regardless of render order. Test repeated seeks and subframes before a full export. The encoder keeps the plan's frame count, rate and audio clock.
+
+A stand-alone Node scene can import `createExposure` from [the shutter helper](../scripts/shutter.mjs). Pass a compiled plan and a sample count. The returned function takes a zero-based frame index and a draw function that returns the full premultiplied RGBA byte buffer for the supplied time in seconds. Await the result to obtain opaque RGBA over black.
+
 ## Inspect the actual export
 
 Run the installed master skill's inspection helper:
@@ -82,9 +90,11 @@ FFprobe checks actual streams against declared dimensions, frame rate, duration,
 
 The sample list covers the first and last frames, each shot's boundaries and midpoint, event neighborhoods, and each readable interval. Multiple reasons at the same frame remain visible in the report. The compiler rejects more than 512 unique samples; split a long film into scoped review plans or reduce redundant declared events deliberately. Do not silently drop required samples.
 
-Use `--probe-only` for a metadata-only check. Treat its sampling stage as unperformed. A failed contract, missing tool, failed extraction or mismatched required output exits nonzero. Keep outputs in the product project or an ignored `dist/` directory, outside Git.
+Full inspection also decodes the primary video at its native timestamps. The contact sheet and `report.json` show [movement by shot](temporal-review.md#measure-the-encoded-frames) under `motion`. The default compares grayscale frames at up to 320 pixels wide with a threshold of 0.002. Each shot uses timestamps in its half-open interval. Pairs that cross a boundary contribute only to the film total. Times and frame indices refer to the whole film. A shot with fewer than two frames has no comparison.
 
-For continuous-frame measurements, use [temporal review](temporal-review.md) and `scripts/measure-motion.mjs`. Its native-frame timing, region comparisons and low-change candidates complement this inspector's planned stills. Measurements leave playback, semantic motion, source seek determinism and sound quality unreviewed.
+Use `--probe-only` for metadata alone. This skips frame extraction and motion measurement. A failed contract, missing tool, failed extraction or mismatched required output exits nonzero. Keep outputs in the product project or an ignored `dist/` directory, outside Git.
+
+For a moving background, isolate the subject with `scripts/measure-motion.mjs --region`. Use its detailed report to check individual differences, repeated frames and native timestamp gaps. Measurements leave playback, semantic motion, source seek determinism and sound quality unreviewed.
 
 ## Finish the review
 

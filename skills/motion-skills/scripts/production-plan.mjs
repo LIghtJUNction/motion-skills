@@ -13,7 +13,7 @@ const finite = value => typeof value === 'number' && Number.isFinite(value);
 const record = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
 // Allow arithmetic noise, not gaps measured in frames.
-const tolerance = (duration, fps) => Math.max(
+export const tolerance = (duration, fps) => Math.max(
   Number.EPSILON * Math.max(Number.MIN_VALUE, duration) * 8,
   Math.min(1e-7, fps === undefined ? 1e-7 : (1 / fps) * 1e-6),
 );

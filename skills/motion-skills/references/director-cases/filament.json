@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "video": { "width": 640, "height": 360, "fps": 60, "duration": 3, "audio": "forbidden" },
+  "shots": [
+    { "id": "orbit", "start": 0, "end": 3, "purpose": "Follow a pulse as it lifts the wires.", "focal_subject": "the amber core", "camera_reason": "A shallow orbit exposes the near and far sides of the fold." }
+  ],
+  "events": [
+    { "id": "entry", "at": 0, "kind": "phase", "radians": -2.6 },
+    { "id": "rise", "at": 0.6, "kind": "phase", "radians": -1.6 },
+    { "id": "bend", "at": 1.2, "kind": "phase", "radians": -0.55 },
+    { "id": "cross", "at": 1.8, "kind": "phase", "radians": 0.72 },
+    { "id": "return", "at": 2.4, "kind": "phase", "radians": 1.9 },
+    { "id": "settle", "at": 3, "kind": "phase", "radians": 2.85 }
+  ],
+  "text": [],
+  "sound_cues": []
+}

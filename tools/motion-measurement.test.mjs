@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { after, before, test } from 'node:test';
-import { analyzeSamples, GrayFrames, meanDifference, regionPixels } from '../skills/motion-skills/scripts/measure-motion.mjs';
+import { analyzeSamples, GrayFrames, meanDifference, regionPixels, summarizeSamples } from '../skills/motion-skills/scripts/measure-motion.mjs';
 
 const script = fileURLToPath(new URL('../skills/motion-skills/scripts/measure-motion.mjs', import.meta.url));
 const directory = mkdtempSync(join(tmpdir(), 'motion-measurement-'));
@@ -57,6 +57,30 @@ test('low-change durations use PTS, while long VFR presentations remain visible'
   assert.equal(analyzeSamples([{ time: 0, change: null }, { time: 1, change: 0.9 }]).long_presentation_intervals.length, 1);
 });
 
+test('four short slides concentrate change even though no hold reaches the minimum', () => {
+  const slides = Array.from({ length: 48 }, (_, i) => ({ time: i / 24, change: i === 0 ? null : i % 12 === 0 ? 1 : 0 }));
+  const { temporal_summary: summary, low_change_intervals } = analyzeSamples(slides);
+  assert.deepEqual(low_change_intervals, []);
+  assert.deepEqual(summary, summarizeSamples(slides));
+  assert.deepEqual(summary.longest_low_change, { start: 0, end: 11 / 24, duration: 11 / 24, first_frame: 0, last_frame: 11 });
+  assert(Math.abs(summary.low_change_fraction - 44 / 47) < 1e-10);
+  assert(Math.abs(summary.effective_change_fraction - 3 / 47) < 1e-10);
+});
+
+test('uneven sample spacing weights time, excludes the last frame tail and preserves constant change rates', () => {
+  const samples = [{ time: 7, change: null }, { time: 7.75, change: 0.75 }, { time: 8, change: 0.25 }];
+  const summary = summarizeSamples(samples, { threshold: 0.25 });
+  assert.deepEqual(summary, analyzeSamples(samples, { threshold: 0.25, finalDuration: 2 }).temporal_summary);
+  assert.deepEqual(summary, {
+    comparison_seconds: 1, low_change_fraction: 0.25, effective_change_fraction: 1,
+    longest_low_change: { start: 7.75, end: 8, duration: 0.25, first_frame: 1, last_frame: 2 },
+  });
+  assert.equal(summarizeSamples(samples).longest_low_change, null);
+  samples[1].change = 0;
+  assert.equal(summarizeSamples(samples).effective_change_fraction, 0.25);
+  assert.equal(summarizeSamples(samples).low_change_fraction, 0.75);
+});
+
 test('isolated low-change pairs retain frame spacing even below the hold duration', () => {
   const samples = [null, 1, 0, 1, 1, 0.002, 1, 1, 0, 1, 0, 1]
     .map((change, i) => ({ time: i * i / 1000, change }));
@@ -98,6 +122,10 @@ test('encoded moving background does not hide a frozen inspected region', () => 
   assert.equal(full.low_change_intervals.length, 0);
   assert.equal(subject.low_change_intervals.length, 1);
   assert(subject.low_change_intervals[0].duration > 1.1);
+  assert.equal(subject.temporal_summary.effective_change_fraction, null);
+  assert.equal(subject.temporal_summary.low_change_fraction, 1);
+  assert.equal(full.temporal_summary.low_change_fraction, 0);
+  assert(full.temporal_summary.effective_change_fraction > 0.99);
   assert(full.samples.slice(1).every(item => item.change > 0.1));
   assert(subject.samples.slice(1).every(item => item.change === 0));
   assert(Object.values(report.review).every(value => value === 'not-reviewed'));

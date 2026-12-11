@@ -2047,9 +2047,9 @@
         },
         {
           "path": "references/natural-mandarin-direction.md",
-          "sha256": "1cff14324a0841f9d236880a05ad246dac6278fe034066c7fefda14c8aa852e3",
+          "sha256": "feab305f801b7b7908dd41c6ea37a6c0f2c36874f28d5d0713fa5fb9acfe5c62",
           "source": "references/natural-mandarin-direction.md",
-          "sourceSha256": "1cff14324a0841f9d236880a05ad246dac6278fe034066c7fefda14c8aa852e3"
+          "sourceSha256": "feab305f801b7b7908dd41c6ea37a6c0f2c36874f28d5d0713fa5fb9acfe5c62"
         },
         {
           "path": "references/reference-analysis.md",
@@ -2179,9 +2179,9 @@
         },
         {
           "path": "scripts/test_voicebox.py",
-          "sha256": "37989c443c491cfa568b0ebbd19c766e43295a73e82c5fa7685c4d1779aaa8ab",
+          "sha256": "cefa2a5d87bbffa3ea61b69a07bb42c1b54367ef00c8436a64e635725dcc35b1",
           "source": "scripts/test_voicebox.py",
-          "sourceSha256": "37989c443c491cfa568b0ebbd19c766e43295a73e82c5fa7685c4d1779aaa8ab"
+          "sourceSha256": "cefa2a5d87bbffa3ea61b69a07bb42c1b54367ef00c8436a64e635725dcc35b1"
         },
         {
           "path": "scripts/voice_cast.py",
@@ -2197,9 +2197,9 @@
         },
         {
           "path": "scripts/voicebox.py",
-          "sha256": "ad2aa1164c8a4b179f6b245f1e7bec986c507bbd2554c7eaee37037a8e085de1",
+          "sha256": "b55d83f70c6050f38d3b0e874b14159efefab82b14740935581911b6bcff03b9",
           "source": "scripts/voicebox.py",
-          "sourceSha256": "ad2aa1164c8a4b179f6b245f1e7bec986c507bbd2554c7eaee37037a8e085de1"
+          "sourceSha256": "b55d83f70c6050f38d3b0e874b14159efefab82b14740935581911b6bcff03b9"
         },
         {
           "path": "REFERENCE.md",

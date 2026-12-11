@@ -20,6 +20,8 @@ to the encoded pixel frame; display rotation is not applied. The full frame is
 always measured. --width limits analysis width (16..2048); no upscaling occurs.
 Threshold is mean absolute gray8 difference / 255, not a universal freeze test.
 Native decoded frames and timestamps are retained; there is no FPS resampling.
+Each region summarizes low-change time and how concentrated the changes are.
+--min-still filters interval lists. Shorter runs count in the summary too.
 FFPROBE_PATH / FFMPEG_PATH select executables. No npm dependencies are required.
 
 Writes report.json and plot.svg without replacing files. Exit 0 means measurement
@@ -63,7 +65,16 @@ export class GrayFrames {
   }
 }
 
-export function analyzeSamples(samples, { threshold = 0.002, minStill = 0.5, finalDuration = null } = {}) {
+/** Single pass with constant extra space. Times preserve the input PTS and frame indices start at zero. */
+export function summarizeSamples(samples, { threshold } = {}) {
+  return scanSamples(samples, { threshold }, false);
+}
+
+export function analyzeSamples(samples, options) {
+  return scanSamples(samples, options, true);
+}
+
+function scanSamples(samples, { threshold = 0.002, minStill = 0.5, finalDuration = null } = {}, details) {
   if (!Number.isFinite(threshold) || threshold < 0 || threshold > 1 || !Number.isFinite(minStill) || minStill <= 0) {
     throw new Error('Threshold must be in [0,1] and minimum still duration must be positive.');
   }
@@ -73,9 +84,14 @@ export function analyzeSamples(samples, { threshold = 0.002, minStill = 0.5, fin
   // Count single low-change pairs bounded by motion. A sustained hold breaks the sequence.
   const spacing = new Map();
   let lowPairs = 0, isolatedPairs = 0, previousPair = null;
-  let active = null;
+  let active = null, longest = null, lowSeconds = 0, totalChange = 0, rateEnergy = 0;
   const flush = () => {
-    if (active && active.first_frame > 0 && active.last_frame < samples.length - 1 &&
+    if (!active) return;
+    const { start, end, first_frame, last_frame } = active;
+    const duration = end - start;
+    lowSeconds += duration;
+    if (!longest || duration > longest.duration + 1e-10) longest = { start, end, duration, first_frame, last_frame };
+    if (details && active.first_frame > 0 && active.last_frame < samples.length - 1 &&
         active.last_frame === active.first_frame + 1) {
       isolatedPairs++;
       if (previousPair !== null) {
@@ -83,8 +99,8 @@ export function analyzeSamples(samples, { threshold = 0.002, minStill = 0.5, fin
         spacing.set(frames, (spacing.get(frames) ?? 0) + 1);
       }
       previousPair = active.last_frame;
-    } else if (active) previousPair = null;
-    if (active && active.end - active.start + 1e-10 >= minStill) intervals.push({ ...active, duration: active.end - active.start });
+    } else previousPair = null;
+    if (details && duration + 1e-10 >= minStill) intervals.push({ ...active, duration });
     active = null;
   };
   for (let i = 0; i < samples.length; i++) {
@@ -98,7 +114,9 @@ export function analyzeSamples(samples, { threshold = 0.002, minStill = 0.5, fin
     }
     if (!Number.isFinite(sample.change) || sample.change < 0 || sample.change > 1) throw new Error('Invalid normalized frame difference.');
     const before = samples[i - 1].time, gap = sample.time - before;
-    if (gap + 1e-10 >= minStill) longFrames.push({ frame: i - 1, start: before, end: sample.time, duration: gap, source: 'next decoded PTS' });
+    totalChange += sample.change;
+    rateEnergy += sample.change * sample.change / gap;
+    if (details && gap + 1e-10 >= minStill) longFrames.push({ frame: i - 1, start: before, end: sample.time, duration: gap, source: 'next decoded PTS' });
     if (sample.change <= threshold) {
       lowPairs++;
       if (!active) active = { start: before, end: sample.time, first_frame: i - 1, last_frame: i, max_difference: sample.change };
@@ -107,10 +125,21 @@ export function analyzeSamples(samples, { threshold = 0.002, minStill = 0.5, fin
   }
   flush();
   const lastTime = samples.at(-1).time;
+  const seconds = lastTime - samples[0].time;
+  // Squared time-weighted mean rate divided by mean squared rate. A constant
+  // rate scores one even with uneven PTS. Identical frames have no rate to compare.
+  const summary = {
+    comparison_seconds: seconds,
+    low_change_fraction: Math.min(1, lowSeconds / seconds),
+    longest_low_change: longest,
+    effective_change_fraction: rateEnergy === 0 ? null : Math.min(1, totalChange ** 2 / (seconds * rateEnergy)),
+  };
+  if (!details) return summary;
   if (finalDuration !== null && finalDuration + 1e-10 >= minStill) longFrames.push({
     frame: samples.length - 1, start: lastTime, end: lastTime + finalDuration, duration: finalDuration, source: 'decoder frame duration',
   });
   return {
+    temporal_summary: summary,
     low_change_intervals: intervals, long_presentation_intervals: longFrames,
     low_change_spacing: {
       adjacent_pairs: samples.length - 1, low_pairs: lowPairs, isolated_pairs: isolatedPairs,
@@ -175,7 +204,7 @@ async function hashFile(path) {
   return hash.digest('hex');
 }
 
-async function decodeRegion(video, index, pixels, ffmpeg) {
+export async function decodeRegion(video, index, pixels, ffmpeg = process.env.FFMPEG_PATH || 'ffmpeg') {
   const collector = new GrayFrames(pixels.analysis_width * pixels.analysis_height), timestamps = [];
   const filter = `setpts=PTS-STARTPTS,format=gray,crop=${pixels.width}:${pixels.height}:${pixels.x}:${pixels.y}:exact=1,scale=${pixels.analysis_width}:${pixels.analysis_height}:flags=area,showinfo`;
   const child = spawn(ffmpeg, ['-hide_banner', '-nostdin', '-loglevel', 'info', '-xerror', '-noautorotate', '-i', video,
@@ -259,6 +288,7 @@ export async function measureMotion(argv = process.argv.slice(2)) {
     regions: [], review: { visual: 'not-reviewed', playback: 'not-reviewed', sound: 'not-reviewed', seek_determinism: 'not-reviewed', loop_continuity: 'not-reviewed' },
     limitations: [
       'Low-change intervals are candidates, including intentional holds; interpret them against the shot plan.',
+      'Effective change fraction describes how evenly change is distributed in time. Cuts can concentrate it, flicker can spread it, and zero change yields null.',
       'Spacing counts decoded frame indices between isolated low-change pairs. It cannot identify an original frame rate.',
       'Noise, camera motion, lighting or other objects can conceal a frozen subject. Fixed regions do not track objects.',
       'Crop rounding, gray conversion and spatial downsampling affect differences; choose thresholds and regions for this subject.',

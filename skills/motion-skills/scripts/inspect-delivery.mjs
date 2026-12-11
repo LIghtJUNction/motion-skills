@@ -4,7 +4,8 @@ import { lstat, mkdir, open, readFile, realpath, stat, writeFile } from 'node:fs
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { promisify } from 'node:util';
-import { compilePlan, parseFps, validatePlan } from './production-plan.mjs';
+import { compilePlan, parseFps, tolerance, validatePlan } from './production-plan.mjs';
+import { decodeRegion, regionPixels, summarizeSamples } from './measure-motion.mjs';
 
 const execute = promisify(execFile);
 const help = `Inspect an encoded film against its production plan.
@@ -13,6 +14,7 @@ Usage:
   node inspect-delivery.mjs --video FILE --plan PLAN --out DIR [--probe-only]
 
 Writes report.json, sampled PNGs and contact-sheet.html into DIR.
+Measures whole-frame change across native timestamps and within each planned shot.
 Existing output files are never replaced. Choose a fresh directory for another run.
 --probe-only checks encoded metadata and explicitly leaves sampling undone.
 FFPROBE_PATH / FFMPEG_PATH can select the corresponding executables.
@@ -167,13 +169,63 @@ function escapeHTML(value) {
   return String(value).replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[character]));
 }
 
+// Keep cut pairs in the film total and out of both adjacent shots. The first
+// PTS is zero. All reported timestamps and frame indices belong to the film.
+export function summarizeShots(samples, { shots, video }, threshold) {
+  const epsilon = tolerance(video.duration, video.fps);
+  let cursor = 0;
+  return shots.map(({ id, start, end, focal_subject }) => {
+    while (cursor < samples.length && samples[cursor].time + epsilon < start) cursor++;
+    const first = cursor;
+    while (cursor < samples.length && samples[cursor].time + epsilon < end) cursor++;
+    const shot = { id, start, end, focal_subject, frame_count: cursor - first };
+    if (shot.frame_count < 2) return { ...shot, temporal_summary: null };
+    const part = samples.slice(first, cursor);
+    part[0] = { time: part[0].time, change: null };
+    const summary = summarizeSamples(part, { threshold });
+    if (summary.longest_low_change) {
+      summary.longest_low_change.first_frame += first;
+      summary.longest_low_change.last_frame += first;
+    }
+    return { ...shot, temporal_summary: summary };
+  });
+}
+
+async function inspectMotion(video, compiled, actual) {
+  if (compiled.frameCount === 1) return { status: 'insufficient-frames' };
+  const threshold = 0.002;
+  const pixels = regionPixels({ bounds: [0, 0, 1, 1] }, actual.coded_width, actual.coded_height);
+  const { samples } = await decodeRegion(video, actual.video_index, pixels);
+  return {
+    status: 'measured', frame_count: samples.length, pixels, threshold,
+    metric: 'mean absolute gray8 difference / 255',
+    temporal_summary: summarizeSamples(samples, { threshold }),
+    shots: summarizeShots(samples, compiled, threshold),
+  };
+}
+
+function motionTable(motion) {
+  if (motion.status !== 'measured') return '<p>Fewer than two planned frames. No motion comparison.</p>';
+  const percent = value => value === null ? '—' : (value * 100).toFixed(1) + '%';
+  const row = (label, summary) => {
+    if (!summary) return `<tr><th scope="row">${escapeHTML(label)}</th><td colspan="3">Fewer than two frames</td></tr>`;
+    const hold = summary.longest_low_change;
+    const range = hold ? `${hold.start.toFixed(3)}–${hold.end.toFixed(3)} s` : '—';
+    return `<tr><th scope="row">${escapeHTML(label)}</th><td>${percent(summary.low_change_fraction)}</td><td>${range}</td><td>${percent(summary.effective_change_fraction)}</td></tr>`;
+  };
+  return `<section><h2>Movement by shot</h2>
+<p>Review the longest low-change spans against the intended action. Cuts count only in the film total. A small effective fraction means most change occurs in brief bursts. A dash in that column means no change. Camera moves and flicker can conceal a still subject.</p>
+<div style="overflow:auto"><table><thead><tr><th>Shot · subject</th><th>Low change</th><th>Longest span</th><th>Effective fraction</th></tr></thead>
+<tbody>${row('Entire film', motion.temporal_summary)}${motion.shots.map(s => row(s.id + ' · ' + s.focal_subject, s.temporal_summary)).join('')}</tbody></table></div></section>`;
+}
+
 function contactSheet(report) {
   const cards = report.sampling.samples.map(sample => `<figure><a href="${escapeHTML(sample.file)}"><img src="${escapeHTML(sample.file)}" alt="Frame ${sample.frame}" loading="lazy"></a><figcaption><strong>${sample.seconds.toFixed(3)} s · frame ${sample.frame}</strong><p>${sample.reasons.map(escapeHTML).join(' · ')}</p></figcaption></figure>`).join('\n');
   return `<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Motion delivery contact sheet</title>
-<style>body{margin:0;padding:32px;font:16px/1.5 system-ui,sans-serif;color:#17221c;background:#f7f8f6}main{max-width:1440px;margin:auto}h1{font-weight:550;letter-spacing:-.03em}header{margin-bottom:32px}header p{max-width:80ch;color:#4b584f}.frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}figure{margin:0;background:white}img{display:block;width:100%;height:260px;object-fit:contain;background:#e9ece7}figcaption{padding:16px}figcaption p{font-size:13px;color:#4b584f;overflow-wrap:anywhere}strong{font-weight:600}</style>
-<main><header><h1>Delivery contact sheet</h1><p>${escapeHTML(basename(report.input.video))} · ${report.sampling.completed} sampled frames. Technical checks passed. Visual, playback and audio-sync review remain <strong>not-reviewed</strong>.</p><p>Open a thumbnail to inspect its original-resolution frame. Review each action, handoff and reading hold against the plan. These stills do not establish full playback or audio synchronization.</p></header><section class="frames">${cards}</section></main></html>\n`;
+<style>body{margin:0;padding:32px;font:16px/1.5 system-ui,sans-serif;color:#17221c;background:#f7f8f6}main{max-width:1440px;margin:auto}h1{font-weight:550;letter-spacing:-.03em}header{margin-bottom:32px}header p{max-width:80ch;color:#4b584f}.frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}figure{margin:0;background:white}img{display:block;width:100%;height:260px;object-fit:contain;background:#e9ece7}figcaption{padding:16px}figcaption p{font-size:13px;color:#4b584f;overflow-wrap:anywhere}strong{font-weight:600}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:8px 12px;border-bottom:1px solid #dfe5df;text-align:left}td{white-space:nowrap}th{overflow-wrap:anywhere}h2{font-size:1.2rem}</style>
+<main><header><h1>Delivery contact sheet</h1><p>${escapeHTML(basename(report.input.video))} · ${report.sampling.completed} sampled frames. Technical checks passed. Visual, playback and audio-sync review remain <strong>not-reviewed</strong>.</p><p>Open a thumbnail to inspect its original-resolution frame. Review each action, handoff and reading hold against the plan. These stills do not establish full playback or audio synchronization.</p>${motionTable(report.motion)}</header><section class="frames">${cards}</section></main></html>\n`;
 }
 
 async function runTool(executable, args, options = {}) {
@@ -227,9 +279,7 @@ async function sampleFrames(opts, compiled, report, inputs) {
     report.sampling.completed++;
   }
   if (report.sampling.completed !== report.sampling.requested) throw new Error('Not every planned frame was extracted.');
-  await writeFile(join(opts.out, 'contact-sheet.html'), contactSheet(report), { flag: 'wx' });
   report.sampling.status = 'passed';
-  report.sampling.contact_sheet = 'contact-sheet.html';
 }
 
 export async function inspectDelivery(argv = process.argv.slice(2)) {
@@ -252,6 +302,7 @@ export async function inspectDelivery(argv = process.argv.slice(2)) {
     technical: { status: 'not-run', errors: [], checks: [] },
     sampling: { status: opts.probeOnly ? 'not-requested' : 'not-run', requested: 0, completed: 0, samples: [],
       ...(opts.probeOnly ? { reason: '--probe-only: no frames were extracted.' } : {}) },
+    motion: { status: opts.probeOnly ? 'not-requested' : 'not-run' },
     visual: { status: 'not-reviewed' }, playback: { status: 'not-reviewed' }, audio_sync: { status: 'not-reviewed' },
   };
   let phase = 'plan', exitCode = 1;
@@ -269,11 +320,20 @@ export async function inspectDelivery(argv = process.argv.slice(2)) {
     if (report.technical.status !== 'passed') {
       if (!opts.probeOnly) report.sampling = { ...report.sampling, status: 'blocked', reason: 'Technical contract did not pass.' };
     } else {
-      if (!opts.probeOnly) { phase = 'sampling'; await sampleFrames(opts, compiled, report, inputs); }
+      if (!opts.probeOnly) {
+        phase = 'sampling';
+        await sampleFrames(opts, compiled, report, inputs);
+        phase = 'motion';
+        report.motion = await inspectMotion(opts.video, compiled, report.technical.actual);
+        phase = 'sampling';
+        await writeFile(join(opts.out, 'contact-sheet.html'), contactSheet(report), { flag: 'wx' });
+        report.sampling.contact_sheet = 'contact-sheet.html';
+      }
       exitCode = 0;
     }
   } catch (error) {
-    if (phase === 'sampling') report.sampling = { ...report.sampling, status: 'failed', error: error.message };
+    if (phase === 'motion') report.motion = { status: 'failed', error: error.message };
+    else if (phase === 'sampling') report.sampling = { ...report.sampling, status: 'failed', error: error.message };
     else {
       report.technical = { status: 'failed', phase, errors: [error.message], checks: [] };
       if (!opts.probeOnly) report.sampling = { ...report.sampling, status: 'blocked', reason: `${phase} failed.` };
@@ -281,8 +341,8 @@ export async function inspectDelivery(argv = process.argv.slice(2)) {
   } finally {
     try { await reportFile.writeFile(`${JSON.stringify(report, null, 2)}\n`); } finally { await reportFile.close(); }
   }
-  process.stdout.write(`Report: ${reportPath}\nTechnical: ${report.technical.status}; sampling: ${report.sampling.status} (${report.sampling.completed}/${report.sampling.requested}).\nVisual, playback and audio-sync review: not-reviewed.\n`);
-  if (exitCode) process.stderr.write(`${[...(report.technical.errors || []), report.sampling.error].filter(Boolean).join('\n')}\n`);
+  process.stdout.write(`Report: ${reportPath}\nTechnical: ${report.technical.status}; sampling: ${report.sampling.status} (${report.sampling.completed}/${report.sampling.requested}). Motion: ${report.motion.status}.\nVisual, playback and audio-sync review: not-reviewed.\n`);
+  if (exitCode) process.stderr.write(`${[...(report.technical.errors || []), report.sampling.error, report.motion.error].filter(Boolean).join('\n')}\n`);
   return exitCode;
 }
 

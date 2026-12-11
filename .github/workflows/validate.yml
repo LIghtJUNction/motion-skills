@@ -26,6 +26,7 @@ jobs:
       - run: npm run check:authoring
       - run: npm run check:techniques
       - run: npm run check:render
+      - run: npm run check:temporal
       - run: npm run check:production
       - run: npm run check:audio
       - run: npm run check:soundtrack
