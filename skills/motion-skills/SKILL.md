@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Manually invoke this director for product-specific promotional videos, logo animation, stepped UI feedback, custom algorithms for video art, science and educational explainers, voiced character comedy, lively anime and cartoon ensembles, technical mechanisms, heavy machinery, cinematic action montages, real interactions, light sweep posters, surface mosaics, cyclic loading and state feedback, voiceover, captions, sound, reflective subtitle collages with contemplative music and illustrated essays. Create or update reusable motion skills, list capabilities or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Direct an original visual concept through composition, materials, movement and sound. Use meaningful surprise when discovery serves the brief.
+description: Manually invoke this director for product-specific promotional videos, logo animation, stepped UI feedback, custom algorithms for video art, science and educational explainers, voiced character comedy, lively anime and cartoon ensembles, technical mechanisms, heavy machinery, cinematic action montages, real interactions, light sweep posters, surface mosaics, cyclic loading and state feedback, voiceover, captions, sound, sample-based edits, interview trailers, reflective subtitle collages with contemplative music and illustrated essays. Create or update reusable motion skills, list capabilities or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Direct an original visual concept through composition, materials, movement and sound. Use meaningful surprise when discovery serves the brief.
 disable-model-invocation: true
 ---
 
@@ -73,6 +73,14 @@ For 加载动效、循环加载、状态微动效 or compact loading indicators,
 Choose the mechanism for the operation: path travel, delayed highlights, waves, supported oscillation, connected projection, folding or local deformation. Share the clock, geometry and attachment constraints; inspect the repeat and interruption at the actual display size. Use static readable status for reduced motion, and derive progress or success only from the real process state.
 
 A request to learn these methods extends the existing package through `create-skill`. Keep the update to reusable methods and code unless the user also requests a production deliverable.
+
+## Direct sound-led edits and interview trailers
+
+For 声画切片、采样重组 or a sound-led product demonstration, follow [sound phrases](resources/techniques/representation-flow/references/sound-phrases.md). Use `representation-change` with an inspected `representation-map`. Make one audible part recognizable through a change in order or role. Match the result to the real control only with verified interface evidence.
+
+For 播客预告、多人采访 or an interview led by the words on screen, follow [interview windows](resources/techniques/soft-type-reveals/references/interview-windows.md). Use `subtitle-collage` when the text carries the scene. Cut the chosen voices first and let the surrounding image respond while the words stay readable. Use ordinary captions when the picture carries the exchange.
+
+Add `sound-design` for the mix with an inspected production plan or picture. Keep audible events on their original clock. A musical accent can share a frame with another hit. A speaker's pause can pass without any accent.
 
 ## Direct reflective subtitle films
 

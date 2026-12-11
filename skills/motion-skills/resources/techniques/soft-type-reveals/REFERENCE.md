@@ -24,6 +24,8 @@ Do not directly fill the sample text slots or copy its title sequence. If soft r
 
 ## Workflow
 
+For 播客预告 or a text-led interview, read [interview windows](references/interview-windows.md). Keep speaker identity and pauses intact. Use [turnWindow](scripts/turn-window.mjs) to move a margin independently of the text when that helps the exchange.
+
 For 插画叙事 or words sharing a story with a drawn character, compose with `elastic-character-performance` and read [illustrated essays](../elastic-character-performance/references/illustrated-essays.md). Let the image supply an observable situation or action and the wording add context, qualification or a changed interpretation. Use [phrase activation and picture ownership](references/reflective-subtitle-collage.md#activate-phrases-without-moving-the-reading-path) to manage pending/current/context text, stable shaping and subject clearance; choose one attention owner per interval.
 
 For 字幕拼图, reflective essays or a text-led film intended to prompt reconsideration, read [reflective subtitle collage](references/reflective-subtitle-collage.md). Build a connected argument from authorized sources or original writing; give each strip a reasoning role and each translation pair the same meaning. Convert a static collage into an intentional reading timeline, preserve useful context and provide a thinking interval after the final new words. This treatment can own the primary scene when typography carries the argument. Compose with the audio methods for requested music.

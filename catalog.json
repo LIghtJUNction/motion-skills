@@ -5,9 +5,9 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.8.9",
+      "version": "0.8.10",
       "path": "skills/motion-skills",
-      "description": "Direct original films, surface mosaics, machine reveals, action montages, animated identities, interface gestures, reflective essays and character performances. Start with the simplest effective treatment and review picture, sound and audience response separately.",
+      "description": "Direct original films, surface mosaics, machine reveals, action montages, animated identities, interface gestures, sound-led edits, interview trailers, reflective essays and character performances. Start with the simplest effective treatment and review picture, sound and audience response separately.",
       "tags": [
         "orchestrator",
         "manual",
@@ -28,7 +28,9 @@
         "subtitle-collage",
         "reflective-film",
         "character-dance",
-        "cartoon-ensemble"
+        "cartoon-ensemble",
+        "sound-phrases",
+        "interview-trailers"
       ],
       "preview": "skills/motion-skills/assets/templates/reference.svg",
       "kind": "orchestrator",
@@ -181,9 +183,9 @@
     {
       "id": "soft-type-reveals",
       "name": "Soft Type Reveals",
-      "version": "0.5.1",
+      "version": "0.6.0",
       "path": "skills/soft-type-reveals",
-      "description": "Direct readable and expressive typography, local pixel resolves and reflective subtitle collages with connected statements, paired translations and explicit reading intervals.",
+      "description": "Direct expressive typography, local pixel resolves, subtitle collages and interview trailers. Keep phrases readable across changes in image, speaker and rhythm.",
       "tags": [
         "typography",
         "blur",
@@ -195,7 +197,8 @@
         "semantic-slot",
         "subtitle-collage",
         "semantic-segments",
-        "bilingual-alignment"
+        "bilingual-alignment",
+        "interview-trailers"
       ],
       "preview": "skills/soft-type-reveals/assets/templates/reference.svg",
       "kind": "visual",
@@ -1286,13 +1289,14 @@
     {
       "id": "representation-flow",
       "name": "Representation Flow",
-      "version": "0.1.0",
-      "description": "Preserve item identities across changed encodings, explicit splits and computed aggregation; keep units, membership and reading holds visible.",
+      "version": "0.2.0",
+      "description": "Track item identities through changes of encoding, splits, aggregation and sample-based edits. Keep membership, units and audible landmarks explicit.",
       "tags": [
         "representation",
         "identity",
         "mapping",
-        "aggregation"
+        "aggregation",
+        "sound-phrases"
       ],
       "kind": "visual",
       "path": "skills/representation-flow",

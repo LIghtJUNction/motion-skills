@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "8509f4cb8d1b4a849c0532a68bac0a35ace5ebb147ad79ec7ff1824872886367",
+  "catalogDigest": "577ee36ced51cd0241f1a28a938b6b434f915fbfb511a1ed965aed398dd31cee",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -278,7 +278,7 @@
     },
     {
       "id": "soft-type-reveals",
-      "version": "0.5.1",
+      "version": "0.6.0",
       "entry": "techniques/soft-type-reveals/REFERENCE.md",
       "files": [
         {
@@ -316,6 +316,12 @@
           "sha256": "51efcdf05c2d0186a4900d006fb5f8452d6566a5089a4354dc0611e5cdd8d4fa",
           "source": "references/focus-counterpoint.md",
           "sourceSha256": "51efcdf05c2d0186a4900d006fb5f8452d6566a5089a4354dc0611e5cdd8d4fa"
+        },
+        {
+          "path": "references/interview-windows.md",
+          "sha256": "c1ce066d0ba5dd338dd153b6d697dfc1f6c2f8c98b6d635bee12fbde4d8dae39",
+          "source": "references/interview-windows.md",
+          "sourceSha256": "c1ce066d0ba5dd338dd153b6d697dfc1f6c2f8c98b6d635bee12fbde4d8dae39"
         },
         {
           "path": "references/local-text-fields.md",
@@ -366,6 +372,12 @@
           "sourceSha256": "87cf0e3440875041000fb2b6582d472e9f6849d2c24294142d83f11080365f7e"
         },
         {
+          "path": "scripts/turn-window.mjs",
+          "sha256": "68e847f93162e1961de307751c82ad3cdfcc1472bd694f8c25fc7d5f5f151a30",
+          "source": "scripts/turn-window.mjs",
+          "sourceSha256": "68e847f93162e1961de307751c82ad3cdfcc1472bd694f8c25fc7d5f5f151a30"
+        },
+        {
           "path": "scripts/type-field-webgl.test.mjs",
           "sha256": "020fe0b28af116b6952b0ce2386deb0123ba9d368a540fba257bc00af4b11be6",
           "source": "scripts/type-field-webgl.test.mjs",
@@ -391,9 +403,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "e4f5e9fd9d3a0c17815eda9e50379f233d08e0ab9eb4a1a0001ef259659d48ad",
+          "sha256": "f13a6a6ce940e07894f6eb8a3ea5f29ba1030197f9257f7a426a59ea04ec3d8b",
           "source": "SKILL.md",
-          "sourceSha256": "649c78bced9fb454176d30901bcf15d3bd7aaba664a817301e854873ee7c58e4"
+          "sourceSha256": "78c80aad5d1cb140abc4a5fb4dc818332f00e0dec5651b3da4733cf1c127ffde"
         }
       ]
     },
@@ -1670,7 +1682,7 @@
     },
     {
       "id": "representation-flow",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "entry": "techniques/representation-flow/REFERENCE.md",
       "files": [
         {
@@ -1686,10 +1698,16 @@
           "sourceSha256": "3c4d2e5345edf778ba70e51545bffb7dc32f4784a9da81723e6ddbd399210514"
         },
         {
+          "path": "references/sound-phrases.md",
+          "sha256": "ee57afc8de9e9a79bab32c62442a3883c5c187081c8d4bfca283f49677f79f8c",
+          "source": "references/sound-phrases.md",
+          "sourceSha256": "ee57afc8de9e9a79bab32c62442a3883c5c187081c8d4bfca283f49677f79f8c"
+        },
+        {
           "path": "scripts/representation-flow.mjs",
-          "sha256": "b9f138a7a1bc5dd74511c434e305d5a3699ccecf7f2f4f17277eea15dcede33a",
+          "sha256": "aa0c3397941a96f7d708a94c3337605c8301396c215909a8e5ad0808430f0388",
           "source": "scripts/representation-flow.mjs",
-          "sourceSha256": "b9f138a7a1bc5dd74511c434e305d5a3699ccecf7f2f4f17277eea15dcede33a"
+          "sourceSha256": "aa0c3397941a96f7d708a94c3337605c8301396c215909a8e5ad0808430f0388"
         },
         {
           "path": "scripts/representation-flow.test.mjs",
@@ -1699,9 +1717,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "14ce0a8e057e37e087bdf3f6f1d95fda9018a82da69fa3100b9fbca8d7739730",
+          "sha256": "3a49d4cde55e3b229d67c4acaaeda0e143b79db30a606f476d0b42990059d313",
           "source": "SKILL.md",
-          "sourceSha256": "38475225559674391598bc14f742fa78fce09582f693258e4ba52ef7b71d0103"
+          "sourceSha256": "61e02d8af5161795e6f8e692ef56fe3ab5130220e60d364e841ab4ba7ece759b"
         }
       ]
     },

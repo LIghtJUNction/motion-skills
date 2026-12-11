@@ -64,6 +64,7 @@ The authoring child decides what reference material and validations the new tech
 | `character-dance` | `character-plan`, `character-rig` or `performance-contract` | Direct cute anime or cartoon ensembles through distinct entrances, shared accents, articulated movement, expressions and continuous recovery; inspect choreography and actual animation controls |
 | `character-dialogue` | `character-plan`, `character-rig` or `performance-contract` | Direct the speaker and listener through an original comic exchange; use with `dialogue-voice` and actual selected-take timing |
 | `dialogue-voice` | `production-plan`, `edited-video`, `finished-video` or `animatic` | Cast and direct audible character dialogue, preserve reply gaps and align reactions, mouth activity and captions; use with `character-dialogue` during new-film production |
+| `subtitle-collage` | Inspected wording, attribution and selected takes for spoken interviews | Make the words primary across a text-led essay or interview. Use supporting captions for a picture-led scene. |
 | `typography` | Final copy in the brief | Support a message without becoming the film's universal main effect |
 | `voiceover`, `sound-design` or `captions` | `production-plan`, `edited-video`, `finished-video` or `animatic` | Design spoken phrasing, action-linked sounds, music and deliberate quiet from semantic events; choose only the layers the brief needs |
 
@@ -81,6 +82,8 @@ Treat “less is more” as direction for any passage. Apply [the simpler treatm
 
 | Resolved style | Goal and inspected input | Package and reading path |
 | --- | --- | --- |
+| 声画切片, sample-based product edit | `representation-change` with a verified `representation-map` and `sound-design` with an inspected plan or picture. | `representation-flow/references/sound-phrases.md` |
+| 多人采访, 播客预告, interview trailer | `subtitle-collage` for a text-led edit. Inspect the selected takes and speaker assignments. Add `sound-design` for a planned mix. | `soft-type-reveals/references/interview-windows.md` |
 | 机甲出场, 巨型机械, heavy machine reveal | `component-assembly` for a rigged or authored model. Add `material-event` when a surface or medium visibly responds. | `mechanical-assembly-choreography/references/weight-and-scale.md` |
 | 机甲混剪, 动作混剪, cinematic action montage | `visual-coherence` for inspected production views. Add `sound-design` for action accents or `soundtrack` for original music with its own timing evidence. | `palette-led-montage/references/action-montage.md` |
 | Logo 动画, 字标动效, logo animation | `visual-coherence` with a `curated-media-set` or `illustrative-media-set`. One authorized mark with its layout constraints or one original study is enough. | `palette-led-montage/references/logo-motion.md` |

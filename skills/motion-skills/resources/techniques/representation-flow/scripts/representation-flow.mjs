@@ -119,3 +119,28 @@ export function arrivalEvents(plan) {
     sourceIds: plan.transfers.filter(item => item.targetId === target.id).map(item => item.sourceId) }))
     .sort((a, b) => a.seconds - b.seconds || a.targetId.localeCompare(b.targetId));
 }
+
+/** Assign audible landmarks to complete visual targets. Preserve the audio clock. */
+export function phraseFrames(plan, hits, fps) {
+  finite(fps, 'fps');
+  if (fps <= 0) throw new RangeError('fps must be positive.');
+  const targets = new Map(arrivalEvents(plan).map(item => [item.targetId, item]));
+  const ordered = [...indexItems(hits, 'hit', false).values()].map(hit => {
+    const target = targets.get(hit.targetId);
+    if (!target) throw new Error(`Unknown phrase target: ${hit.targetId}`);
+    const time = finite(hit.time, 'hit time');
+    if (time < 0 || time + Number.EPSILON * Math.max(1, time) * 4 < target.seconds) throw new RangeError(`Hit ${hit.id} precedes its complete target.`);
+    // A nearest-frame accent can land before the last carrier is drawn.
+    let frame = Math.round(time * fps);
+    if (frame / fps < target.seconds) frame++;
+    if (!Number.isSafeInteger(frame)) throw new RangeError('Invalid hit frame.');
+    return { id: hit.id, targetId: target.targetId, sourceIds: [...target.sourceIds], time, frame };
+  }).sort((a, b) => a.time - b.time);
+
+  const groups = [];
+  for (const { frame, ...hit } of ordered) {
+    if (groups.at(-1)?.frame !== frame) groups.push({ frame, hits: [] });
+    groups.at(-1).hits.push(hit);
+  }
+  return groups;
+}
