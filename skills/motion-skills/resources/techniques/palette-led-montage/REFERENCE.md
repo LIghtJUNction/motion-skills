@@ -4,6 +4,10 @@
 
 Help the viewer recognize what a set of views has in common. Make color support that relationship while each shot contributes a new piece of the product's visual story.
 
+## Edit a continuous action
+
+For 动作混剪、机甲混剪 or a cinematic action montage, read [cutting on action](references/action-montage.md). Choose views that reveal a new relationship. Preserve direction and show the change of support or receiver response. Compare with a sustained angle across the same accents. Use [planActionEdit](scripts/action-edit.mjs) to align synchronized angles and retime action landmarks for the production plan.
+
 ## Animate a mark
 
 For Logo 动画、字标动效 or a single animated identity, read [motion from the shape of a logo](references/logo-motion.md). Start with the finished arrangement and choose a contour, gap or joint that changes meaning in motion. Use [traceStroke](scripts/logo-motion.mjs) to bind a moving tool to a drawn path. Review the settled artwork at its smallest size. Skip the multi-shot workflow when a single gesture is enough.
@@ -15,7 +19,7 @@ For Logo 动画、字标动效 or a single animated identity, read [motion from 
 3. Choose sequential views or simultaneous views from the relationship. Use one viewport when attention should pass from one subject to the next; use multiple viewports only when seeing them together adds meaning. Do not prescribe a panel count, portrait frame, equal split, three-chapter order or mandatory swatch rail.
 4. Compare at least two plausible shot relationships before settling the sequence. Change the story, crop and rhythm for the product. A new palette over a familiar shot order is insufficient.
 
-Omit this technique when one action, a measured outcome, a system mechanism or a meaningful map is the actual question. Those need their own evidence and explanatory structure. If meaningful media is missing, identify that input instead of substituting unrelated attractive footage.
+Omit this technique when one uninterrupted view already answers the question. If a measured outcome, a system mechanism or a meaningful map is the actual question, choose its own evidence and explanatory structure. If meaningful media is missing, identify that input instead of substituting unrelated attractive footage.
 
 ## Direct graphic passages
 

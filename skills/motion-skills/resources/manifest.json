@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "9a50f8f72de27b694d6e676a0ed3e6b13e8c52147eceb399fc115512e10e7ae2",
+  "catalogDigest": "4537e4718212aa8d451034dfbb1d4e8f4122590bcdc5095d67b73e81496db51e",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -723,7 +723,7 @@
     },
     {
       "id": "palette-led-montage",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "entry": "techniques/palette-led-montage/REFERENCE.md",
       "files": [
         {
@@ -743,6 +743,12 @@
           "sha256": "5fa9da46049fa54b088eba300619e6246ea292f6b4b130bf3267905c347f37c4",
           "source": "assets/templates/slice-relay.svg",
           "sourceSha256": "5fa9da46049fa54b088eba300619e6246ea292f6b4b130bf3267905c347f37c4"
+        },
+        {
+          "path": "references/action-montage.md",
+          "sha256": "968801271fcbcf6dbfec1a5e4cb5d06f08c5c65a1676d7410597b9102e2a7052",
+          "source": "references/action-montage.md",
+          "sourceSha256": "968801271fcbcf6dbfec1a5e4cb5d06f08c5c65a1676d7410597b9102e2a7052"
         },
         {
           "path": "references/assets-first-choreography.md",
@@ -773,6 +779,12 @@
           "sha256": "356a64fd77fa6c8c6c726087fc66e303a034eba924d59de28f069ccdea5b7638",
           "source": "references/shot-score.md",
           "sourceSha256": "356a64fd77fa6c8c6c726087fc66e303a034eba924d59de28f069ccdea5b7638"
+        },
+        {
+          "path": "scripts/action-edit.mjs",
+          "sha256": "fe4c951fdc5b84a4cd1990ca6de72e3e5a21e327a0478789a44a8204e4036b87",
+          "source": "scripts/action-edit.mjs",
+          "sourceSha256": "fe4c951fdc5b84a4cd1990ca6de72e3e5a21e327a0478789a44a8204e4036b87"
         },
         {
           "path": "scripts/asset-plane.mjs",
@@ -806,9 +818,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "57b1c57400a11046e7f7e6675b798ac4f71d04f17f066e845b0c288373611fef",
+          "sha256": "163095b5590f5754002e38911020c4e4b79afc0ce66c7fcbe0e1e3108e6aeb21",
           "source": "SKILL.md",
-          "sourceSha256": "3ebc70271901736198cda21af80bd787cfd3a7c0bfdf5ecc42235d29f59d29b2"
+          "sourceSha256": "f7200bc1af9390a518916518263dac63f3b5bd86fb2daa635ec14d98f76e4655"
         }
       ]
     },
@@ -1313,7 +1325,7 @@
     },
     {
       "id": "mechanical-assembly-choreography",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "entry": "techniques/mechanical-assembly-choreography/REFERENCE.md",
       "files": [
         {
@@ -1335,10 +1347,16 @@
           "sourceSha256": "ef75d0b750086de8e04cd9ca2d31a17df132def31242c91a128f5ed3bf97780d"
         },
         {
+          "path": "references/weight-and-scale.md",
+          "sha256": "276b93f92892461f6486c3abb26ce7f2a53c82a491392d82325c1d2843e3477a",
+          "source": "references/weight-and-scale.md",
+          "sourceSha256": "276b93f92892461f6486c3abb26ce7f2a53c82a491392d82325c1d2843e3477a"
+        },
+        {
           "path": "REFERENCE.md",
-          "sha256": "60cf79b084297bf4511a37780d836d66b50bf5b92a9a7c412bd3cf1c0962316a",
+          "sha256": "45bb5eabd176818e0fcd78dce3b3ef32b02220eab6854adebecc1445dcd4401c",
           "source": "SKILL.md",
-          "sourceSha256": "0facc30e11c59ea9bbbf860837deaec9200786186ce80d9efcac4b1669b3a1a6"
+          "sourceSha256": "7e030c847f5f69fbfcb3df60bc1b5bbd9479affacf9c97fb27117ed056ac9dfb"
         }
       ]
     },

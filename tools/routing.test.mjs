@@ -750,3 +750,20 @@ test('ensemble choreography keeps sound, authoring and publication in their decl
   assert.deepEqual(ids(route({ ...brief, mode: 'publish-existing', assets: [asset('finished-video')], publication_authorized: false })), []);
   assert.deepEqual(ids(route({ ...brief, mode: 'publish-existing', assets: [asset('finished-video')], publication_authorized: true })), ['github-video-embed']);
 });
+
+test('machine reveals and action montages use different evidence and preserve authoring mode', () => {
+  for (const style of ['机甲启动', '机甲出场', '巨型机械', '重型机械', 'Mecha_Reveal', 'heavy machine reveal']) {
+    assert.deepEqual(ids(route({ style, assets: [asset('subject-model')] })), ['mechanical-assembly-choreography']);
+    assert.deepEqual(ids(route({ style, assets: [asset('curated-media-set')] })), []);
+  }
+  for (const style of ['动作混剪', '机甲混剪', '电影动作混剪', 'action montage', 'cinematic action montage', 'mecha montage']) {
+    assert.deepEqual(ids(route({ style, assets: [asset('curated-media-set')] })), ['palette-led-montage']);
+    assert.deepEqual(ids(route({ style, assets: [asset('source-video'), asset('curated-media-set', 'planned')] })), []);
+  }
+  const assets = [asset('subject-model'), asset('material-event'), asset('production-plan')];
+  const goals = ['material-event', 'sound-design', 'soundtrack'];
+  const brief = { style: '机甲出场', assets, goals };
+  assert.deepEqual(ids(route(brief)), ['mechanical-assembly-choreography', 'material-event-cinema',
+    'motion-sound-design', 'motion-soundtrack']);
+  assert.deepEqual(ids(route({ ...brief, prompt: '更新 motion skills，学习镜头语言' })), ['create-motion-skill']);
+});

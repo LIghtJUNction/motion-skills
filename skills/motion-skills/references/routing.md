@@ -48,7 +48,8 @@ The authoring child decides what reference material and validations the new tech
 | `structure` | `interface-structure` or `editable-scene` | Expose hierarchy or spatial dependencies the audience needs to understand |
 | `material-editing` | Inspected `editable-scene`, or an `interface-structure` that includes its actual scene bindings | Edit source text or an object once, then derive refraction, curved labels, illumination, receiver shadows and fold wrapping from the same scene state |
 | `abstract-identity` | `custom-geometry` | Choose samples, instances or glyphs from the product geometry or the intended visual change in an abstract study |
-| `visual-coherence` | `curated-media-set` or `illustrative-media-set` | Animate the mark or connect views through palette and editing. Inspect media rights. |
+| `component-assembly` | `assembly-model` or `subject-model` | Establish scale, part motion, support and contact from inspected geometry. |
+| `visual-coherence` | `curated-media-set` or `illustrative-media-set` | Animate the mark or connect views through palette, action and editing. Inspect media rights. |
 | `layer-reveal` | `layered-content` | Expose a meaningful hidden layer with shared coverage and subject coordinates |
 | `feature-annotation` | `tracked-footage` or `subject-model` | Attach callouts to verified features with explicit identity and occlusion handling |
 | `contrast-boundary` | `contrast-model` | Maintain subject identity through complementary field regions; verify shared-edge sampling |
@@ -80,6 +81,8 @@ Treat “less is more” as direction for any passage. Apply [the simpler treatm
 
 | Resolved style | Goal and inspected input | Package and reading path |
 | --- | --- | --- |
+| 机甲出场, 巨型机械, heavy machine reveal | `component-assembly` for a rigged or authored model. Add `material-event` when a surface or medium visibly responds. | `mechanical-assembly-choreography/references/weight-and-scale.md` |
+| 机甲混剪, 动作混剪, cinematic action montage | `visual-coherence` for inspected production views. Add `sound-design` for action accents or `soundtrack` for original music with its own timing evidence. | `palette-led-montage/references/action-montage.md` |
 | Logo 动画, 字标动效, logo animation | `visual-coherence` with a `curated-media-set` or `illustrative-media-set`. One authorized mark with its layout constraints or one original study is enough. | `palette-led-montage/references/logo-motion.md` |
 | 抽帧交互, stepped UI feedback | `interaction` with `ui-capture` or `ui-model`. Identify the actual control and how it settles. | `cursor-led-ui-demo/references/stepped-feedback.md` |
 | 极简粒子动效, minimal particle motion | `abstract-identity` with `custom-geometry`. Inspect the repeated unit and the gaps that define the group. | `cinematic-point-cloud/references/discrete-samples.md` |

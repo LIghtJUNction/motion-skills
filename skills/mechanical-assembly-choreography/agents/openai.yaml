@@ -1,4 +1,4 @@
 interface:
   display_name: "Mechanical Assembly Choreography"
-  short_description: "Expose interfaces through ordered part motion"
-  default_prompt: "Use $mechanical-assembly-choreography to design a product-specific motion study with original subjects, composition and pacing."
+  short_description: "Show how parts fit, move and carry weight"
+  default_prompt: "Use $mechanical-assembly-choreography to stage a machine's movement around its real geometry, scale and points of contact."

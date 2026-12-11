@@ -11,6 +11,10 @@ Make the viewer understand how meaningful parts meet. Treat each component as a 
 3. Design component silhouettes, grouping, focal interface and timing for that argument. A repair explanation may keep the base fixed; a modular system may keep the joining surface fixed. Do not reuse a centered turntable or predetermined stack.
 4. Explain what each movement communicates. Remove parts that only fill the frame. With branding hidden, substituting an unrelated product must require new parts and scene logic.
 
+## Show weight and scale
+
+For 机甲出场、巨型机械 or a machine moving under load, read [weight and scale](references/weight-and-scale.md). Establish a scale reference in the scene, keep the supporting contact fixed in its receiver's coordinates and carry the resulting motion through a change of view. Check the decisive action muted with a still camera. Hand the event time and world position to the material and sound artists.
+
 ## Establish a credible assembly
 
 Assign every part a stable ID, rest transform, pivot, connection interface and parent. Declare physical units or label the model as normalized illustration. A neat exploded layout does not establish actual installation order.

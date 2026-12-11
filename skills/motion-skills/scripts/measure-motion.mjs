@@ -70,8 +70,20 @@ export function analyzeSamples(samples, { threshold = 0.002, minStill = 0.5, fin
   if (!Array.isArray(samples) || samples.length < 2) throw new Error('At least two timestamped samples are required.');
   if (finalDuration !== null && (!Number.isFinite(finalDuration) || finalDuration <= 0)) throw new Error('Invalid final frame duration.');
   const intervals = [], longFrames = [];
+  // Count single low-change pairs bounded by motion. A sustained hold breaks the sequence.
+  const spacing = new Map();
+  let lowPairs = 0, isolatedPairs = 0, previousPair = null;
   let active = null;
   const flush = () => {
+    if (active && active.first_frame > 0 && active.last_frame < samples.length - 1 &&
+        active.last_frame === active.first_frame + 1) {
+      isolatedPairs++;
+      if (previousPair !== null) {
+        const frames = active.last_frame - previousPair;
+        spacing.set(frames, (spacing.get(frames) ?? 0) + 1);
+      }
+      previousPair = active.last_frame;
+    } else if (active) previousPair = null;
     if (active && active.end - active.start + 1e-10 >= minStill) intervals.push({ ...active, duration: active.end - active.start });
     active = null;
   };
@@ -88,6 +100,7 @@ export function analyzeSamples(samples, { threshold = 0.002, minStill = 0.5, fin
     const before = samples[i - 1].time, gap = sample.time - before;
     if (gap + 1e-10 >= minStill) longFrames.push({ frame: i - 1, start: before, end: sample.time, duration: gap, source: 'next decoded PTS' });
     if (sample.change <= threshold) {
+      lowPairs++;
       if (!active) active = { start: before, end: sample.time, first_frame: i - 1, last_frame: i, max_difference: sample.change };
       else { active.end = sample.time; active.last_frame = i; active.max_difference = Math.max(active.max_difference, sample.change); }
     } else flush();
@@ -99,6 +112,11 @@ export function analyzeSamples(samples, { threshold = 0.002, minStill = 0.5, fin
   });
   return {
     low_change_intervals: intervals, long_presentation_intervals: longFrames,
+    low_change_spacing: {
+      adjacent_pairs: samples.length - 1, low_pairs: lowPairs, isolated_pairs: isolatedPairs,
+      gaps: [...spacing].map(([frames, count]) => ({ frames, count }))
+        .sort((a, b) => b.count - a.count || a.frames - b.frames),
+    },
     comparison_coverage: { start: samples[0].time, end: lastTime },
     final_frame_duration: finalDuration,
     // Adjacent differences do not establish what happens beyond the last PTS.
@@ -241,6 +259,7 @@ export async function measureMotion(argv = process.argv.slice(2)) {
     regions: [], review: { visual: 'not-reviewed', playback: 'not-reviewed', sound: 'not-reviewed', seek_determinism: 'not-reviewed', loop_continuity: 'not-reviewed' },
     limitations: [
       'Low-change intervals are candidates, including intentional holds; interpret them against the shot plan.',
+      'Spacing counts decoded frame indices between isolated low-change pairs. It cannot identify an original frame rate.',
       'Noise, camera motion, lighting or other objects can conceal a frozen subject. Fixed regions do not track objects.',
       'Crop rounding, gray conversion and spatial downsampling affect differences; choose thresholds and regions for this subject.',
       'Endpoint difference does not establish loop continuity; declared cut loops can have different endpoints.',

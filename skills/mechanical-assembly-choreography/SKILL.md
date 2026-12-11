@@ -1,6 +1,6 @@
 ---
 name: mechanical-assembly-choreography
-description: Explain a product through ordered assembly, exploded views, moving housings and visible interfaces. Use when part relationships, service access or modular construction carry the message. Derive part geometry, motion dependencies, camera and rhythm from the actual subject; reject generic flying parts, template reskins and unsupported manufacturing claims.
+description: Stage a machine's assembly, first movement and visible transfer of weight. Use for mecha reveals, heavy machinery, exploded views, moving housings and service access. Derive part geometry, supports, camera and rhythm from the subject. Distinguish illustration from verified construction.
 ---
 
 # Mechanical Assembly Choreography
@@ -13,6 +13,10 @@ Make the viewer understand how meaningful parts meet. Treat each component as a 
 2. Compare an ordered exploded view, a cutaway and an action demonstration when each fits the brief. Choose the argument before the camera. Use a still diagram when moving parts adds no information.
 3. Design component silhouettes, grouping, focal interface and timing for that argument. A repair explanation may keep the base fixed; a modular system may keep the joining surface fixed. Do not reuse a centered turntable or predetermined stack.
 4. Explain what each movement communicates. Remove parts that only fill the frame. With branding hidden, substituting an unrelated product must require new parts and scene logic.
+
+## Show weight and scale
+
+For 机甲出场、巨型机械 or a machine moving under load, read [weight and scale](references/weight-and-scale.md). Establish a scale reference in the scene, keep the supporting contact fixed in its receiver's coordinates and carry the resulting motion through a change of view. Check the decisive action muted with a still camera. Hand the event time and world position to the material and sound artists.
 
 ## Establish a credible assembly
 

@@ -57,6 +57,24 @@ test('low-change durations use PTS, while long VFR presentations remain visible'
   assert.equal(analyzeSamples([{ time: 0, change: null }, { time: 1, change: 0.9 }]).long_presentation_intervals.length, 1);
 });
 
+test('isolated low-change pairs retain frame spacing even below the hold duration', () => {
+  const samples = [null, 1, 0, 1, 1, 0.002, 1, 1, 0, 1, 0, 1]
+    .map((change, i) => ({ time: i * i / 1000, change }));
+  const result = analyzeSamples(samples);
+  assert.deepEqual(result.low_change_intervals, []);
+  assert.deepEqual(result.low_change_spacing, {
+    adjacent_pairs: 11, low_pairs: 4, isolated_pairs: 4,
+    gaps: [{ frames: 3, count: 2 }, { frames: 2, count: 1 }],
+  });
+});
+
+test('unbounded, held and intervening still pairs never create a cadence across a hold', () => {
+  const samples = [null, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0]
+    .map((change, time) => ({ time, change }));
+  assert.deepEqual(analyzeSamples(samples).low_change_spacing,
+    { adjacent_pairs: 10, low_pairs: 6, isolated_pairs: 2, gaps: [] });
+});
+
 test('invalid or insufficient observations cannot become a successful review', () => {
   assert.throws(() => analyzeSamples([]), /two timestamped/);
   assert.throws(() => analyzeSamples([{ time: 0, change: null }]), /two timestamped/);

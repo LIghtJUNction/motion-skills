@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { sharedEvidenceTime, sampleStep, completionVisual } from '../skills/synchronized-comparison/scripts/comparison.mjs';
+import { planActionEdit } from '../skills/palette-led-montage/scripts/action-edit.mjs';
+import { compilePlan } from '../skills/motion-skills/scripts/production-plan.mjs';
 import { traceStroke } from '../skills/palette-led-montage/scripts/logo-motion.mjs';
 import { reactionTicks, cursorPoint, projectPoint as uiPoint, eventStage, planFeatureCuts } from '../skills/cursor-led-ui-demo/scripts/ui-demo.mjs';
 import { scanState, probeX, traceUntil, integrateWindow } from '../skills/causal-scan-trace/scripts/scan-trace.mjs';
@@ -387,3 +389,62 @@ test('local controls bound displacement and preserve rest inputs, pins and finit
 
 import '../skills/soft-type-reveals/scripts/type-field.test.mjs';
 import '../skills/soft-type-reveals/scripts/type-field-webgl.test.mjs';
+
+const seating = {
+  id: 'platform-seated', fps: 25, contactFrame: 25,
+  views: [
+    { id: 'bearing', firstFrame: 0, endFrame: 25, availableIn: 0, availableOut: 4, sourceContact: 2 },
+    { id: 'balcony', firstFrame: 25, endFrame: 75, availableIn: 3, availableOut: 7, sourceContact: 5, rate: 0.5 },
+  ],
+  marks: [{ id: 'cable-turn', kind: 'response', offset: 0.4 }],
+};
+
+test('a camera change owns contact once and retimes the response before sound placement', () => {
+  const { shots, events } = planActionEdit(seating);
+  assert.deepEqual(shots.map(s => [s.sourceIn, s.sourceOut, s.ownsContact]), [[1, 2, false], [5, 6, true]]);
+  assert.deepEqual(events.map(e => [e.id, e.at]), [['platform-seated', 1], ['cable-turn', 1.8]]);
+  const compiled = compilePlan({
+    schema_version: 1, video: { fps: 25, duration: 3, width: 800, height: 450, audio: 'required' },
+    shots: shots.map(s => ({ ...s, purpose: 'Show settling', focal_subject: s.id, camera_reason: 'Expose support' })),
+    events, text: [], sound_cues: [{ id: 'swing', event: 'cable-turn', asset_anchor: 0.3, duration: 0.6 }],
+  });
+  assert.equal(compiled.sound_cues[0].at, 1.5);
+  assert.equal(compiled.sound_cues[0].anchor_at, 1.8);
+});
+
+test('action time continues across different rates on both sides of contact', () => {
+  const edit = planActionEdit({
+    id: 'seat', fps: 20, contactFrame: 30,
+    views: [
+      { id: 'a', firstFrame: 0, endFrame: 20, availableIn: 0, availableOut: 6, sourceContact: 4, rate: 2 },
+      { id: 'b', firstFrame: 20, endFrame: 40, availableIn: 1, availableOut: 3, sourceContact: 2 },
+      { id: 'c', firstFrame: 40, endFrame: 60, availableIn: 2, availableOut: 4, sourceContact: 3, rate: 0.5 },
+    ],
+    marks: [{ id: 'rest', kind: 'settle', offset: 0.75 }, { id: 'load', kind: 'approach', offset: -1.5 }],
+  });
+  assert.deepEqual(edit.shots.map(s => [s.sourceIn, s.sourceOut]), [[1.5, 3.5], [1.5, 2.5], [3.5, 4]]);
+  assert.deepEqual(edit.events.map(e => e.at), [0.5, 1.5, 2.5]);
+});
+
+test('decimal roundoff never extends an edit through its exclusive end', () => {
+  const action = {
+    id: 'seat', fps: 10, contactFrame: 0,
+    views: [
+      { id: 'a', firstFrame: 0, endFrame: 1, availableIn: 0, availableOut: 1, sourceContact: 0 },
+      { id: 'b', firstFrame: 1, endFrame: 3, availableIn: 0, availableOut: 0.3, sourceContact: 0 },
+    ],
+  };
+  assert.equal(planActionEdit(action).shots[1].sourceOut, 0.3);
+  assert.throws(() => planActionEdit({ ...action, marks: [{ id: 'edge', kind: 'rest', offset: 0.3 }] }), /outside/);
+});
+
+test('action edits reject missing coverage, overlap, invalid speed, duplicate and trimmed events', () => {
+  const [a, b] = seating.views;
+  for (const patch of [{ rate: 0 }, { firstFrame: 24 }, { firstFrame: 26 }, { availableOut: 5.9 }, { id: a.id }]) {
+    assert.throws(() => planActionEdit({ ...seating, views: [a, { ...b, ...patch }] }));
+  }
+  assert.throws(() => planActionEdit({ ...seating, contactFrame: 75 }), /show contact/);
+  for (const patch of [{ kind: 'contact' }, { id: seating.id }, { offset: 1 }, { offset: -1.1 }]) {
+    assert.throws(() => planActionEdit({ ...seating, marks: [{ ...seating.marks[0], ...patch }] }));
+  }
+});

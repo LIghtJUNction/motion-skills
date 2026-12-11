@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Manually invoke this director for product-specific promotional videos, logo animation, stepped UI feedback, custom algorithms for video art, science and educational explainers, voiced character comedy, lively anime and cartoon ensembles, technical mechanisms, real interactions, light sweep posters, cyclic loading and state feedback, voiceover, captions, sound, reflective subtitle collages with contemplative music and illustrated essays. Create or update reusable motion skills, list capabilities or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Direct an original visual concept through composition, materials, movement and sound. Use meaningful surprise when discovery serves the brief.
+description: Manually invoke this director for product-specific promotional videos, logo animation, stepped UI feedback, custom algorithms for video art, science and educational explainers, voiced character comedy, lively anime and cartoon ensembles, technical mechanisms, heavy machinery, cinematic action montages, real interactions, light sweep posters, cyclic loading and state feedback, voiceover, captions, sound, reflective subtitle collages with contemplative music and illustrated essays. Create or update reusable motion skills, list capabilities or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Direct an original visual concept through composition, materials, movement and sound. Use meaningful surprise when discovery serves the brief.
 disable-model-invocation: true
 ---
 
@@ -45,6 +45,12 @@ Accept natural language after the skill name. The user can provide a product or 
 Read [references/catalog.json](references/catalog.json). Run `node scripts/list-skills.mjs` from this package for availability. Installing only this entry point includes an offline technique resource library; its children are not registered as additional global skills. Load the returned `path` for each selected technique, then only its relevant linked references. Resolve helper and asset paths relative to `package_root`. Do not assume that a child is a sibling or that its instruction file is named `SKILL.md`.
 
 The resolver prefers a separately installed sibling with the exact frontmatter `name`, including host-renamed `skill-*` directories. It rejects duplicate identities before considering bundled resources. When no sibling exists, it uses the integrity-checked `resources/techniques/<id>/REFERENCE.md` copy. It never downloads code or installs children. See [references/installation.md](references/installation.md) for the single-entry package and failure behavior.
+
+## Direct large machines and action montages
+
+For 机甲出场、巨型机械、重型机械 or a heavy machine reveal, choose `component-assembly` for an inspected model. Read [weight and scale](resources/techniques/mechanical-assembly-choreography/references/weight-and-scale.md). Make the viewer locate a familiar detail on the full machine. Show which support takes the load and what keeps moving afterward. Add `material-event` for an authored or observed response when its inputs are ready.
+
+For 动作混剪、机甲混剪 or a cinematic action montage, use `visual-coherence` with authorized coverage or an inspected set of original renders. Read [cutting on action](resources/techniques/palette-led-montage/references/action-montage.md). Try a held view with accents inside the movement and an alternative that changes scale. Map action sound through `sound-design` and compose new music through `soundtrack` when requested. Keep one contact across camera changes. Check [frame spacing](references/temporal-review.md) before taking a stutter as a timing choice. A private learning example alone stays in the authoring workflow.
 
 ## Direct cute anime and cartoon ensembles
 

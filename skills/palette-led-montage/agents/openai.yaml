@@ -1,4 +1,4 @@
 interface:
   display_name: "Palette-led Montage"
-  short_description: "Animate logos from their shape and edit related media"
-  default_prompt: "Use $palette-led-montage to choreograph my artwork or related media around their distinctive shapes, color and timing."
+  short_description: "Animate logos and cut between views of an action"
+  default_prompt: "Use $palette-led-montage to shape my artwork or footage around its color, movement and strongest visual landmarks."
