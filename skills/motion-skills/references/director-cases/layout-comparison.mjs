@@ -25,14 +25,19 @@ export function drawPanel(ctx, state) {
   ctx.fillText(state.word, ...state.label);
 }
 export function render(ctx, seconds, width, height) {
-  ctx.save(); ctx.scale(width / 1280, height / 400);
-  for (const [index, variant] of ['repeated', 'event'].entries()) {
-    ctx.save(); ctx.translate(index * 640, 40);
-    drawPanel(ctx, sampleLayout(seconds, variant)); ctx.restore();
-  }
-  ctx.fillStyle = '#080f16'; ctx.fillRect(0, 0, 1280, 40);
-  ctx.fillStyle = '#eef1e8'; ctx.font = '18px DejaVu Sans'; ctx.textAlign = 'left';
-  ctx.fillText('A / repeated staging', 24, 27);
-  ctx.fillText('B / event-led staging', 664, 27);
-  ctx.restore();
+  ctx.save();
+  try {
+    ctx.scale(width / 1280, height / 400);
+    for (const [index, variant] of ['repeated', 'event'].entries()) {
+      ctx.save();
+      try {
+        ctx.translate(index * 640, 40);
+        drawPanel(ctx, sampleLayout(seconds, variant));
+      } finally { ctx.restore(); }
+    }
+    ctx.fillStyle = '#080f16'; ctx.fillRect(0, 0, 1280, 40);
+    ctx.fillStyle = '#eef1e8'; ctx.font = '18px DejaVu Sans'; ctx.textAlign = 'left';
+    ctx.fillText('A / repeated staging', 24, 27);
+    ctx.fillText('B / event-led staging', 664, 27);
+  } finally { ctx.restore(); }
 }
