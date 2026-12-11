@@ -14,6 +14,30 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const fixtureDir = join(root, 'tests/creativity/candidates');
 const candidates = await Promise.all(PRODUCTS.map(async product => JSON.parse(await readFile(join(fixtureDir, `${product}.json`), 'utf8'))));
 const canvas = loadCanvas();
+function reportViewer(html) {
+  const elements = new Map();
+  for (const id of ['timeline', 'neutral', 'play', 'speed', 'mode', 'mode-note', 'time', ...PRODUCTS.map((_, i) => `shot-${i}`)]) {
+    elements.set(id, { value: id === 'speed' ? '1' : id === 'mode' ? 'native' : '0', checked: false, textContent: '', handlers: {}, attributes: {},
+      addEventListener(event, fn) { this.handlers[event] = fn; }, setAttribute(key, value) { this.attributes[key] = value; } });
+  }
+  PRODUCTS.forEach((_, i) => elements.set(`canvas-${i}`, canvas.createCanvas(320, 180)));
+  let tick;
+  new Script(html.match(/<script>([\s\S]*)<\/script>/)[1]).runInContext(createContext({
+    document: { getElementById: id => elements.get(id) }, requestAnimationFrame: fn => { tick = fn; },
+  }));
+  return { get: id => elements.get(id), frame: now => tick(now),
+    fire(id, event, value) { const element = elements.get(id); if (value !== undefined) element.value = value; element.handlers[event](); } };
+}
+
+async function unequalDurationViewer() {
+  const studies = structuredClone(candidates);
+  studies[0].duration /= 2;
+  for (const shot of studies[0].shots) { shot.start /= 2; shot.end /= 2; }
+  studies.forEach(validateCandidate);
+  const rendererSource = await readFile(join(root, 'tests/creativity/renderer.mjs'), 'utf8');
+  const report = { automatic: { pairs: [], pass: true }, human: { status: 'pending', errors: [] }, suiteKind: 'candidate-evaluation' };
+  return reportViewer(htmlReport(report, studies, rendererSource));
+}
 const original = extractFeatures(candidates[0], canvas);
 const copy = () => { const candidate = structuredClone(candidates[0]); candidate.product = PRODUCTS[1]; candidate.title = 'Different study'; return candidate; };
 const compare = candidate => compareFeatures(original, extractFeatures(candidate, canvas));
@@ -223,22 +247,78 @@ test('report keeps a missing visual review pending and escapes candidate text in
   const html = htmlReport(report, evil, rendererSource);
   assert(!html.includes(evil[0].title));
   assert.equal([...html.matchAll(/<script>/g)].length, 1);
-  const script = new Script(html.match(/<script>([\s\S]*)<\/script>/)[1]);
-  const elements = new Map();
-  for (const id of ['timeline', 'neutral', 'play', 'speed', 'time', ...PRODUCTS.map((_, i) => `shot-${i}`)]) {
-    elements.set(id, { value: id === 'speed' ? '1' : '0', checked: false, textContent: '', handlers: {}, addEventListener(event, fn) { this.handlers[event] = fn; } });
-  }
-  PRODUCTS.forEach((_, i) => elements.set(`canvas-${i}`, canvas.createCanvas(320, 180)));
-  let tick;
-  script.runInContext(createContext({ document: { getElementById: id => elements.get(id) }, requestAnimationFrame: fn => { tick = fn; } }));
-  assert.match(elements.get('shot-0').textContent, /^0.00 s/);
-  elements.get('timeline').value = '500'; elements.get('timeline').handlers.input();
-  assert.match(elements.get('shot-1').textContent, /^9.00 s/);
-  elements.get('neutral').checked = true; elements.get('neutral').handlers.change();
-  elements.get('play').handlers.click(); tick(1000); tick(1500);
-  assert(Number(elements.get('timeline').value) > 500);
-  assert.equal(elements.get('play').textContent, 'Pause');
+  const viewer = reportViewer(html);
+  assert.match(viewer.get('shot-0').textContent, /^0.00 s/);
+  viewer.fire('timeline', 'input', '500');
+  assert.match(viewer.get('shot-1').textContent, /^9.00 s/);
+  viewer.get('neutral').checked = true; viewer.fire('neutral', 'change');
+  viewer.fire('play', 'click'); viewer.frame(1000); viewer.frame(1500);
+  assert(Number(viewer.get('timeline').value) > 500);
+  assert.equal(viewer.get('play').textContent, 'Pause');
   assert(contactSheet(sorted, { canonical: true }).includes('Neutral geometry'));
+});
+
+test('report plays unequal durations at native speed, holds the short ending and replays', async () => {
+  const viewer = await unequalDurationViewer();
+  assert.equal(viewer.get('timeline').attributes['aria-label'], 'Shared elapsed time');
+  assert.match(viewer.get('mode-note').textContent, /original speed/);
+  viewer.fire('play', 'click'); viewer.frame(0); viewer.frame(4500);
+  for (let i = 0; i < 3; i++) assert.match(viewer.get(`shot-${i}`).textContent, /^4.50 s/);
+  assert.equal(viewer.get('time').textContent, '4.50 / 18.00 s');
+  viewer.frame(9000);
+  const finalFrame = viewer.get('canvas-0').toBuffer('image/png');
+  assert.match(viewer.get('shot-0').textContent, /Ended — holding final frame/);
+  assert.doesNotMatch(viewer.get('shot-1').textContent, /Ended/);
+  viewer.frame(13500);
+  assert.match(viewer.get('shot-0').textContent, /^9.00 s/);
+  assert.deepEqual(viewer.get('canvas-0').toBuffer('image/png'), finalFrame);
+  assert.match(viewer.get('shot-1').textContent, /^13.50 s/);
+  viewer.frame(18000); viewer.frame(25000);
+  assert.equal(viewer.get('timeline').value, 1000);
+  for (let i = 0; i < 3; i++) assert.match(viewer.get(`shot-${i}`).textContent, /Ended/);
+  assert.equal(viewer.get('play').textContent, 'Replay together');
+  viewer.fire('play', 'click');
+  assert.equal(viewer.get('timeline').value, 0);
+  assert.doesNotMatch(viewer.get('shot-0').textContent, /Ended/);
+  viewer.frame(30000); viewer.frame(31000);
+  assert.match(viewer.get('shot-0').textContent, /^1.00 s/);
+});
+
+test('report pause, seeks and rate changes preserve the clock; diagnostic mode is explicit', async () => {
+  const viewer = await unequalDurationViewer();
+  viewer.fire('play', 'click'); viewer.frame(0); viewer.frame(4500);
+  viewer.fire('play', 'click'); viewer.frame(15000);
+  assert.match(viewer.get('shot-0').textContent, /^4.50 s/);
+  viewer.fire('play', 'click'); viewer.frame(30000); viewer.frame(31000);
+  assert.match(viewer.get('shot-0').textContent, /^5.50 s/);
+  viewer.fire('timeline', 'input', '250'); viewer.frame(40000); viewer.frame(41000);
+  assert.match(viewer.get('shot-0').textContent, /^5.50 s/);
+  assert.equal(viewer.get('play').textContent, 'Pause');
+  viewer.fire('speed', 'change', '0.5'); viewer.frame(50000); viewer.frame(51000);
+  assert.match(viewer.get('shot-0').textContent, /^6.00 s/);
+  viewer.fire('timeline', 'input', '1000'); viewer.frame(60000);
+  assert.equal(viewer.get('play').textContent, 'Replay together');
+  viewer.fire('timeline', 'input', '250'); viewer.frame(61000);
+  assert.match(viewer.get('shot-0').textContent, /^4.50 s/);
+  assert.equal(viewer.get('play').textContent, 'Play together');
+  viewer.fire('play', 'click');
+  viewer.fire('mode', 'change', 'normalized');
+  assert.equal(viewer.get('play').textContent, 'Play together');
+  assert.equal(viewer.get('timeline').value, 0);
+  assert.equal(viewer.get('timeline').attributes['aria-label'], 'Shared relative progress');
+  assert.match(viewer.get('mode-note').textContent, /Diagnostic only.*stretches shorter films/);
+  viewer.fire('speed', 'change', '1');
+  viewer.fire('play', 'click'); viewer.frame(70000); viewer.frame(74500);
+  assert.match(viewer.get('shot-0').textContent, /^2.25 s/);
+  assert.match(viewer.get('shot-1').textContent, /^4.50 s/);
+  assert.equal(viewer.get('time').textContent, '25%');
+  viewer.fire('timeline', 'input', '500');
+  assert.match(viewer.get('shot-0').textContent, /^4.50 s/);
+  assert.match(viewer.get('shot-1').textContent, /^9.00 s/);
+  viewer.fire('mode', 'change', 'native'); viewer.frame(80000);
+  assert.equal(viewer.get('play').textContent, 'Play together');
+  assert.match(viewer.get('shot-0').textContent, /^0.00 s/);
+  assert.equal(viewer.get('time').textContent, '0.00 / 18.00 s');
 });
 
 test('visual review requires current digests, all pairs, study gates and timestamped reasons', async () => {

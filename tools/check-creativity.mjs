@@ -102,7 +102,7 @@ export function htmlReport(report, candidates, rendererSource) {
   return `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Creative diversity evidence</title>
 <style>body{margin:0;background:#0c0d0e;color:#eee;font:15px/1.6 system-ui,sans-serif}main{max-width:1440px;margin:auto;padding:36px 24px}h1{font-size:30px;letter-spacing:-.03em;margin:0}h2{font-size:17px;font-weight:500}p{max-width:100ch}.muted{color:#aaa;font-size:13px}.controls{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:18px 0 28px}input[type=range]{flex:1;min-width:220px}button,select{background:#252729;color:#fff;border:1px solid #555;border-radius:5px;padding:8px 14px}.films{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}canvas{width:100%;height:auto;background:#000}table{border-collapse:collapse;margin:28px 0;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:10px 14px;border-bottom:1px solid #333}.clear{font-weight:750;color:#fff}code{overflow-wrap:anywhere;font-size:12px}details{margin:24px 0}.table{overflow:auto}@media(max-width:850px){.films{grid-template-columns:1fr}main{padding:22px 16px}}</style>
 <main><h1>Creative diversity evidence</h1><p>Automatic structure: <strong>${report.automatic.pass ? 'passed' : 'failed'}</strong>. Visual review: <strong>${escape(report.human.status)}</strong>. Suite: ${escape(report.suiteKind)}.</p><p class="muted">The fixed examples test this detector. For a skill change, author three new candidates from the same briefs, inspect the complete playback and complete the visual review. Distances below are engineering indicators, not originality or aesthetic scores.</p>
-<div class="controls"><button id="play" type="button">Play together</button><input id="timeline" aria-label="Shared normalized timeline" type="range" min="0" max="1000" value="0"><output id="time">0%</output><label><input type="checkbox" id="neutral"> Neutral geometry</label><label>Speed <select id="speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option></select></label></div><section class="films">${panels}</section>
+<div class="controls"><label>Playback <select id="mode"><option value="native" selected>Original timing</option><option value="normalized">Equal progress (diagnostic)</option></select></label><button id="play" type="button">Play together</button><input id="timeline" aria-label="Shared elapsed time" type="range" min="0" max="1000" value="0"><output id="time">0.00 s</output><label><input type="checkbox" id="neutral"> Neutral geometry</label><label>Clock rate <select id="speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option></select></label></div><p id="mode-note" class="muted"></p><section class="films">${panels}</section>
 <div class="table"><table><caption>Pairwise distance, 0 = same, 1 = most different. Bold cells clear their threshold.</caption><thead><tr><th>Pair</th>${AXES.map(axis => `<th>${escape(axis)}<br><span class="muted">≥ ${POLICY.thresholds[axis].toFixed(2)}</span></th>`).join('')}<th>Shot reuse</th><th>Structure</th></tr></thead><tbody>${rows}</tbody></table></div>
 <p>Every pair needs at least ${POLICY.minimumMeasuredAxes} of the four measured axes above threshold, including rendered composition or shape structure. Narrative annotations are reported for review and never supply a passing vote. Shared shot coverage ≥ ${POLICY.maximumReusedDuration * 100}% fails even when shots are reordered. Text, color, font and prose labels do not add visual difference.</p>
 ${failures.length ? `<h2>Findings</h2><ul>${failures.map(item => `<li>${escape(item)}</li>`).join('')}</ul>` : ''}
@@ -111,21 +111,37 @@ ${failures.length ? `<h2>Findings</h2><ul>${failures.map(item => `<li>${escape(i
 <script>${browserRenderer}
 const candidates = ${json(candidates)};
 const slider = document.getElementById('timeline'), neutral = document.getElementById('neutral');
-const play = document.getElementById('play'), speed = document.getElementById('speed');
+const play = document.getElementById('play'), speed = document.getElementById('speed'), mode = document.getElementById('mode');
+const longest = Math.max(...candidates.map(c => c.duration));
 let running = false, progress = 0, previous = null;
 function draw() {
+  const normalized = mode.value === 'normalized';
   candidates.forEach((candidate, i) => {
-    const canvas = document.getElementById('canvas-' + i), seconds = progress * candidate.duration;
+    const canvas = document.getElementById('canvas-' + i);
+    const seconds = normalized ? progress * candidate.duration : Math.min(progress * longest, candidate.duration);
     const sample = renderCandidate(canvas.getContext('2d'), candidate, seconds, canvas.width, canvas.height, {canonical:neutral.checked});
-    document.getElementById('shot-' + i).textContent = seconds.toFixed(2) + ' s · ' + sample.shot.beat + ' · ' + sample.shot.purpose;
+    document.getElementById('shot-' + i).textContent = seconds.toFixed(2) + ' s · ' + sample.shot.beat + ' · ' + sample.shot.purpose + (seconds === candidate.duration ? ' · Ended — holding final frame' : '');
   });
-  slider.value = Math.round(progress * 1000); document.getElementById('time').textContent = Math.round(progress * 100) + '%';
+  slider.value = Math.round(progress * 1000);
+  slider.setAttribute('aria-label', normalized ? 'Shared relative progress' : 'Shared elapsed time');
+  const time = normalized ? Math.round(progress * 100) + '%' : (progress * longest).toFixed(2) + ' / ' + longest.toFixed(2) + ' s';
+  slider.setAttribute('aria-valuetext', time); document.getElementById('time').textContent = time;
+  document.getElementById('mode-note').textContent = normalized
+    ? 'Diagnostic only: equal progress stretches shorter films to the longest duration. Judge rhythm using Original timing at 1×. Switching playback mode pauses and restarts all films.'
+    : 'At 1×, every film plays at its original speed. Shorter films hold their final frame. Switching playback mode pauses and restarts all films.';
+  play.textContent = running ? 'Pause' : progress === 1 ? 'Replay together' : 'Play together';
 }
-play.addEventListener('click', () => {running = !running; if (progress === 1) progress = 0; previous = null; play.textContent = running ? 'Pause' : 'Play together';});
-slider.addEventListener('input', () => {progress = Number(slider.value) / 1000; previous = null; draw();});
+play.addEventListener('click', () => {running = !running; if (progress === 1) progress = 0; previous = null; draw();});
+slider.addEventListener('input', () => {progress = Number(slider.value) / 1000; if (progress === 1) running = false; previous = null; draw();});
+mode.addEventListener('change', () => {running = false; progress = 0; previous = null; draw();});
+speed.addEventListener('change', () => {previous = null;});
 neutral.addEventListener('change', draw);
 function tick(now) {
-  if (running && previous !== null) {progress = Math.min(1, progress + (now - previous) / 1000 / Math.max(...candidates.map(c => c.duration)) * Number(speed.value)); draw(); if (progress === 1) {running = false; play.textContent = 'Play together';}}
+  if (running && previous !== null) {
+    progress = Math.min(1, progress + (now - previous) / 1000 / longest * Number(speed.value));
+    if (progress === 1) running = false;
+    draw();
+  }
   previous = now; requestAnimationFrame(tick);
 }
 draw(); requestAnimationFrame(tick);
