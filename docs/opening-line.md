@@ -10,4 +10,4 @@ One audition line, ten featured voices in seven languages, and a six-part harmon
 
 The choir uses arranged synthetic vocal samples; the portraits are stylized and not lip-synchronized. The GIF is silent. / 合唱由合成人声采样编排，肖像未制作口型同步；GIF 不含声音。
 
-[Motion Skills](/) · [Voice synthesis](../skills/motion-sound-design/references/voicebox.md)
+[Motion Skills](../README.md) · [Voice synthesis](../skills/motion-sound-design/references/voicebox.md)
