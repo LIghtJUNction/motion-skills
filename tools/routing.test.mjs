@@ -767,3 +767,16 @@ test('machine reveals and action montages use different evidence and preserve au
     'motion-sound-design', 'motion-soundtrack']);
   assert.deepEqual(ids(route({ ...brief, prompt: '更新 motion skills，学习镜头语言' })), ['create-motion-skill']);
 });
+
+test('surface mosaics route with geometry and keep backdrop and learning requests separate', () => {
+  const assets = [asset('custom-geometry')];
+  for (const style of ['马赛克光影', '彩片光影', '曲面半调', 'Voronoi 光影', 'Mosaic_Lighting', 'surface halftone']) {
+    const result = route({ style, assets });
+    assert.deepEqual(ids(result), ['abstract-field-sculpture']);
+    assert.equal(result.proposals[0].goal, 'continuous-form');
+    assert.deepEqual(ids(route({ style, assets: [asset('source-video'), asset('custom-geometry', 'planned')] })), []);
+    assert.deepEqual(ids(route({ style, assets, avoid_skills: ['abstract-field-sculpture'] })), []);
+    assert.deepEqual(ids(route({ style, assets, prompt: '更新motion skills，学会做这种视频' })), ['create-motion-skill']);
+  }
+  assert.deepEqual(ids(route({ style: '半调背景', assets: [...assets, asset('backdrop-model')] })), ['halftone-focus-stage']);
+});

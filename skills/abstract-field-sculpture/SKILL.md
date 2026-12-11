@@ -1,6 +1,6 @@
 ---
 name: abstract-field-sculpture
-description: Make an original continuous field or light-and-occluder composition the visual subject through coherent surfaces, contours, flow paths and controlled light. Use for a justified product metaphor, an explicit sensory artwork, supplied field geometry, or gesture-driven material previews. Coordinate persistent forms, negative space and illumination; label illustrative fields honestly and redesign the subject and motion for each brief.
+description: Make an original continuous field or light-and-occluder composition the visual subject through coherent surfaces, contours, flow paths and controlled light. For mosaic lighting or surface halftones, reveal depth through colored coverage and cast shadows. Use for a justified product metaphor, an explicit sensory artwork, supplied field geometry, or gesture-driven material previews. Coordinate persistent forms, negative space and illumination; label illustrative fields honestly and redesign the subject and motion for each brief.
 ---
 
 # Abstract Field Sculpture
@@ -45,6 +45,12 @@ Control highlight width, exposure and roughness so ridges and gaps remain distin
 For a continuous luminous study or a form whose gaps reveal light, read [light revealed by moving occlusion](references/occlusion-and-emission.md). Stage the solid silhouette, open gaps and visible light as related parts of one composition. Give the ensemble stable identities and a shared motion cause, then separate its broad progression from local reconfiguration. Keep illumination and visibility coupled to the scene state.
 
 Choose the actual subject, placement, palette, light source and ending for the brief. The method requires no sphere, centered cluster, dark background, emissive material, camera orbit or fixed phase order. An external light behind articulated surfaces can use the same visibility relationship. Inspect depth and solid clearance independently from the projected overlap.
+
+## Draw light with colored cells
+
+For a surface mosaic, read [cell lighting](references/cell-light.md). Give the surface and its shadow receiver the same light. Keep each pigment tied to a persistent site and change the area it covers as the light moves. Trace a mark into darkness and back. Check the silhouette with a single pigment before adding color variation.
+
+The [cell helper](scripts/cell-light.mjs) builds periodic Voronoi polygons, scales marks by illuminated area and computes fractional shadows for one convex caster on a plane. Supply the surface map and camera. Use scene visibility for openings, multiple casters or a curved receiver.
 
 ## Couple input to a material response
 

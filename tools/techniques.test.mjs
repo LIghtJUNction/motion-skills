@@ -12,6 +12,7 @@ import { selectionAt, waveAt, fieldAt } from '../skills/reactive-icon-field/scri
 import { revealAlpha, halfPlaneCoverage, rotatingSweep, longestClearHold, projectPoint as maskPoint, unprojectPoint } from '../skills/layered-mask-reveal/scripts/coverage.mjs';
 import { polarityCoverage } from '../skills/figure-ground-inversion/scripts/polarity.mjs';
 
+import { createCellField, lightCell, planeShadow } from '../skills/abstract-field-sculpture/scripts/cell-light.mjs';
 import { axialDeform, localControlDeform } from '../skills/cinematic-point-cloud/scripts/rest-deformation.mjs';
 
 const near = (a, b, tolerance = 1e-10) => assert(Math.abs(a - b) <= tolerance, `${a} differs from ${b}`);
@@ -447,4 +448,62 @@ test('action edits reject missing coverage, overlap, invalid speed, duplicate an
   for (const patch of [{ kind: 'contact' }, { id: seating.id }, { offset: 1 }, { offset: -1.1 }]) {
     assert.throws(() => planActionEdit({ ...seating, marks: [{ ...seating.marks[0], ...patch }] }));
   }
+});
+
+const cellArea = polygon => Math.abs(polygon.reduce((sum, [x, y], i) => {
+  const [a, b] = polygon[(i + 1) % polygon.length];
+  return sum + x * b - y * a;
+}, 0)) / 2;
+
+test('periodic mosaic covers its chart and keeps identities through seeking and the loop', () => {
+  for (const [columns, rows] of [[1, 1], [2, 7], [9, 11]]) {
+    const field = createCellField({ columns, rows, seed: 41, drift: 0.2 });
+    const start = field(0);
+    for (const phase of [0.67, -0.25, 0.12, 0.75]) {
+      const cells = field(phase);
+      assert.deepEqual(cells.map(c => c.id), start.map(c => c.id));
+      near(cells.reduce((sum, c) => sum + cellArea(c.polygon), 0), columns * rows);
+      for (const { center, polygon } of cells) {
+        for (const p of polygon) assert.ok(Math.hypot(p[0] - center[0], p[1] - center[1]) <= Math.SQRT2 + 1e-10);
+      }
+    }
+    assert.deepEqual(field(1), start);
+    assert.deepEqual(field(-0.25), field(0.75));
+    const h = 1e-5;
+    const next = field(h), last = field(1 - h);
+    for (const { id, center } of start) {
+      for (const axis of [0, 1]) {
+        near((next[id].center[axis] - center[axis]) / h, (center[axis] - last[id].center[axis]) / h, 1e-4);
+      }
+    }
+  }
+  const still = createCellField({ columns: 3, rows: 5, drift: 0 });
+  assert.deepEqual(still(0), still(0.38));
+  assert.throws(() => still(NaN));
+  assert.throws(() => createCellField({ columns: 4, rows: 2, drift: 0.3 }));
+});
+
+test('pigment area follows incidence and visible fraction while the support stays intact', () => {
+  const cell = createCellField({ columns: 5, rows: 4 })(0.3)[9];
+  const original = structuredClone(cell);
+  const light = { normal: [0, 0, 3], toLight: [0, 3, 4], fill: 0.9 };
+  const patch = lightCell(cell, { ...light, visibility: 0.25 });
+  near(cellArea(patch) / cellArea(cell.polygon), 0.9 * 0.8 * 0.25);
+  near(cellArea(lightCell(cell, { ...light, exposure: 2 })) / cellArea(cell.polygon), 0.9);
+  assert.deepEqual(lightCell(cell, { ...light, visibility: 0 }), []);
+  assert.deepEqual(lightCell(cell, { ...light, toLight: [0, 0, -1] }), []);
+  assert.throws(() => lightCell(cell, { ...light, normal: [0, 0, 0] }));
+  assert.throws(() => lightCell(cell, { ...light, visibility: -1 }));
+  assert.deepEqual(cell, original);
+});
+
+test('a sliding convex shadow crosses a cell continuously and moves away from the light', () => {
+  const cell = { center: [0.5, 0.5], polygon: [[0, 0], [1, 0], [1, 1], [0, 1]] };
+  const panel = [[1, 0, 1], [2, 1, 1], [2, 0, 1], [1, 1, 1], [1.5, 0.5, 1]];
+  for (const dx of [-1, 0, 0.2, 0.5, 1, 1.5, 2]) {
+    near(planeShadow(panel, [dx, 0, 1])(cell), Math.min(1, Math.abs(dx - 1)));
+  }
+  near(planeShadow([[0, 0, 0], [1, 0, 0], [1, 0, 2]], [0, 0, 1])(cell), 1);
+  assert.throws(() => planeShadow(panel, [1, 0, 0]));
+  assert.throws(() => planeShadow([...panel, [1, 2, -1]], [0, 0, 1]));
 });

@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Manually invoke this director for product-specific promotional videos, logo animation, stepped UI feedback, custom algorithms for video art, science and educational explainers, voiced character comedy, lively anime and cartoon ensembles, technical mechanisms, heavy machinery, cinematic action montages, real interactions, light sweep posters, cyclic loading and state feedback, voiceover, captions, sound, reflective subtitle collages with contemplative music and illustrated essays. Create or update reusable motion skills, list capabilities or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Direct an original visual concept through composition, materials, movement and sound. Use meaningful surprise when discovery serves the brief.
+description: Manually invoke this director for product-specific promotional videos, logo animation, stepped UI feedback, custom algorithms for video art, science and educational explainers, voiced character comedy, lively anime and cartoon ensembles, technical mechanisms, heavy machinery, cinematic action montages, real interactions, light sweep posters, surface mosaics, cyclic loading and state feedback, voiceover, captions, sound, reflective subtitle collages with contemplative music and illustrated essays. Create or update reusable motion skills, list capabilities or deliver an existing film. Route and combine bundled techniques or installed children from the brief and evidence, share production timing, and inspect the encoded result. Direct an original visual concept through composition, materials, movement and sound. Use meaningful surprise when discovery serves the brief.
 disable-model-invocation: true
 ---
 
@@ -87,6 +87,8 @@ Allow a thought to span several cuts and a shot to hold several thoughts. Read [
 ## Direct a continuous sensory study
 
 For a study of many pieces forming one silhouette, read [shape a group through negative space](resources/techniques/cinematic-point-cloud/references/discrete-samples.md#shape-a-group-through-negative-space). Use `cinematic-point-cloud` for discrete instances with inspected geometry. A request for restraint alone leaves the choice of technique open.
+
+For 马赛克光影、彩片光影、曲面半调 or mosaic lighting, use `abstract-field-sculpture` and read [draw light with colored cells](resources/techniques/abstract-field-sculpture/references/cell-light.md). Bind each pigment to a surface cell. Let the same light change the colored area on the form and in its cast shadow. Keep the support opaque. Test a fixed view before adding local drift and inspect the encoded loop.
 
 For 光影雕塑、内光显露、遮挡光场 or a continuous sensory study, select `abstract-field-sculpture` and read [light revealed by moving occlusion](resources/techniques/abstract-field-sculpture/references/occlusion-and-emission.md). Compose solid mass, changing gaps and visible light from shared scene state. Separate broad progression from local reconfiguration, and inspect trajectories, depth, solid clearance and light response independently. A sustained shot and deliberate silence can serve the brief.
 
@@ -264,6 +266,7 @@ Translate the brief into editorial goals and available asset types using [refere
 | How do fine connections hold a material structure together? | `fiber-macro-worlds` | Inspected surface design or model with stable strand anchors |
 | How does a material prepare, release and settle? | `material-event-cinema` | Inspected footage, cached simulation or authored material event |
 | How does continuous input change a persistent material field? | `abstract-field-sculpture` | Mapped gesture field or a declared continuous field model |
+| How can changing colored area reveal surface curvature and cast shadows? | `abstract-field-sculpture` | Inspected geometry or a field defining surface coordinates, normals and light visibility |
 | How do moving forms and gaps reveal a coherent light region? | `abstract-field-sculpture` | Authored custom geometry or a field with explicit light and occluder roles |
 | What music and sound cues support the visual event? | `motion-soundtrack` | Shared production plan or inspected edit; author the score for this subject |
 | What wording needs a readable arrival? | `soft-type-reveals` | Final copy; use as a supporting treatment |

@@ -43,6 +43,12 @@ For a continuous luminous study or a form whose gaps reveal light, read [light r
 
 Choose the actual subject, placement, palette, light source and ending for the brief. The method requires no sphere, centered cluster, dark background, emissive material, camera orbit or fixed phase order. An external light behind articulated surfaces can use the same visibility relationship. Inspect depth and solid clearance independently from the projected overlap.
 
+## Draw light with colored cells
+
+For a surface mosaic, read [cell lighting](references/cell-light.md). Give the surface and its shadow receiver the same light. Keep each pigment tied to a persistent site and change the area it covers as the light moves. Trace a mark into darkness and back. Check the silhouette with a single pigment before adding color variation.
+
+The [cell helper](scripts/cell-light.mjs) builds periodic Voronoi polygons, scales marks by illuminated area and computes fractional shadows for one convex caster on a plane. Supply the surface map and camera. Use scene visibility for openings, multiple casters or a curved receiver.
+
 ## Couple input to a material response
 
 For a visible gesture or continuous control, use [gesture response](references/gesture-response.md). Map the input into the material's coordinates, preserve each input identity, and keep its emitted history after release. Drive control values and the dependent geometry from the same time. A deliberate reading hold should expose the resulting state.

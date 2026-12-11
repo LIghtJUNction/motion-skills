@@ -123,6 +123,8 @@ The `captions` goal opens the final-take alignment and export workflow. It does 
 
 For a coherent form, moving apertures or light revealed through an authored arrangement, derive `continuous-form` and select `abstract-field-sculpture`. Its occlusion-and-emission reference covers stable object identities, negative space, independent motion time scales and consistent light response. Use inspected geometry or a declared field; a reference clip is learning input, not an available scene model.
 
+For 马赛克光影、彩片光影、曲面半调、Voronoi 光影 or surface halftone, derive `continuous-form`. Read [draw light with colored cells](../resources/techniques/abstract-field-sculpture/references/cell-light.md) with the inspected surface or field. Establish the surface map, normals and shadow receiver before rendering. Use `background-focus` when a screen pattern recedes for reading and `abstract-identity` when individual pieces move through space. A request to learn the technique follows `create-skill`.
+
 An explicitly sensory brief can use perceptual progression as its subject. Product claims and named themes keep their separate communication checks. Do not add a montage, voice, score or new authoring package merely because the scene uses abstract forms. A request to learn this treatment remains `create-skill` mode and can refine the existing package.
 
 ## Incomplete briefs

@@ -1,4 +1,4 @@
 interface:
   display_name: "Abstract Field Sculpture"
-  short_description: "Compose continuous forms, light and moving gaps"
-  default_prompt: "Use $abstract-field-sculpture to develop a product-specific field or an explicitly sensory artwork with coherent form, negative space, controlled light and continuous motion."
+  short_description: "Shape surfaces with light, gaps and colored cells"
+  default_prompt: "Use $abstract-field-sculpture to develop a product-specific field or an explicitly sensory artwork with coherent form, negative space, controlled light and continuous motion. For a surface mosaic, vary mark area with illumination and cast visibility."
