@@ -2,6 +2,8 @@
 
 Use this reference for conversational animation, character comedy, playful call-and-response and short fictional scenes. Compose it with [dialogue comedy performance](../../elastic-character-performance/references/dialogue-comedy.md). Treat voice as an actor: the selected performance determines the timing that picture, captions and supporting sound follow.
 
+For a cast that speaks in sound effects, start with [nonverbal dialogue](chatter.md). Carry the generated gestures into the performance as acting cues. Use balloons or action to convey exact meaning. Apply the spoken casting and pronunciation steps below only to intelligible lines.
+
 ## Direct a playable exchange
 
 Write an intention beside each line before choosing a voice. Name what the speaker does to the listener: boast, reassure, test, interrupt, dodge or concede. Keep words short enough to be spoken in one natural thought. Let a response change the scene instead of repeating what the audience can already see.

@@ -1,6 +1,6 @@
 ---
 name: motion-sound-design
-description: Design product-specific video voiceover, character dialogue, comic exchanges, short vocal phrases, rhythmic voice material, aligned captions, music, foley, tactile material releases and deliberate silence when asked to add sound, 配音, 旁白, 卡通对话, 喜剧配声, 科普解说, 字幕, 音效, 配乐, study reference soundtracks, direct contemplative music for subtitle collages, or improve audiovisual timing. Build sound around semantic events and the actual performance, align an audible landmark rather than the file boundary, vary material envelopes, develop continuous passages, and mix separate stems. Distinguish measured output checks from listening review and adapt every sound palette and rhythm to the subject.
+description: Design product-specific video voiceover, character dialogue, comic exchanges, short vocal phrases, rhythmic voice material, aligned captions, music, foley, tactile material releases and deliberate silence when asked to add sound, 配音, 旁白, 卡通对话, 音效模拟说话, 拟声配音, nonverbal character chatter, 喜剧配声, 科普解说, 字幕, 音效, 配乐, study reference soundtracks, direct contemplative music for subtitle collages, or improve audiovisual timing. Build sound around semantic events and the actual performance, align an audible landmark rather than the file boundary, vary material envelopes, develop continuous passages, and mix separate stems. Distinguish measured output checks from listening review and adapt every sound palette and rhythm to the subject.
 ---
 
 # Motion Sound Design
@@ -25,6 +25,10 @@ Read the audience, intended viewing context, actual product behavior, delivery f
 | Silence or ambience | Allow anticipation, reading, scale or reflection | Preserve a deliberate space instead of filling every gap |
 
 Foreground can change over time. A film need not use every layer. Omit this skill for an intentionally silent deliverable; omit narration when it merely repeats readable text or explains an already clear action. Preserve an existing approved soundtrack when the task only concerns packaging or publication.
+
+## Let sound effects speak
+
+For 音效模拟说话, 拟声配音 and comic exchanges without spoken words, use [nonverbal character dialogue](references/chatter.md) and the [offline renderer](scripts/chatter.py). For this owner's playful character scenes, audition this option first when dialogue is wanted and the voice is open. Perform entire turns with shaped bursts, contrasting answers and pauses. Drive the mouth and listener reactions from the same sample clock. Keep speech synthesis off this path. Preserve explicit spoken, silent and music-only choices.
 
 ## Generate spoken lines with Voicebox
 

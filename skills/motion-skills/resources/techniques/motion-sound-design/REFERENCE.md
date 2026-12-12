@@ -23,6 +23,10 @@ Read the audience, intended viewing context, actual product behavior, delivery f
 
 Foreground can change over time. A film need not use every layer. Omit this skill for an intentionally silent deliverable; omit narration when it merely repeats readable text or explains an already clear action. Preserve an existing approved soundtrack when the task only concerns packaging or publication.
 
+## Let sound effects speak
+
+For 音效模拟说话, 拟声配音 and comic exchanges without spoken words, use [nonverbal character dialogue](references/chatter.md) and the [offline renderer](scripts/chatter.py). For this owner's playful character scenes, audition this option first when dialogue is wanted and the voice is open. Perform entire turns with shaped bursts, contrasting answers and pauses. Drive the mouth and listener reactions from the same sample clock. Keep speech synthesis off this path. Preserve explicit spoken, silent and music-only choices.
+
 ## Generate spoken lines with Voicebox
 
 For new narration, dubbing, character dialogue or short spoken cues, use [Voicebox](references/voicebox.md) by default. Run [the local speech helper](scripts/voicebox.py) once per take. Keep approved recordings and honor specific provider requests. Leave speech out when the brief calls only for music, effects, captions or silence.

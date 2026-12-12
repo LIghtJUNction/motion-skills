@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "1b2dac14bd27eae8c59cbce11f8c63f7127ca76c3dc3b13b7ae2c13afa29873d",
+  "catalogDigest": "6b1d70f1ad5028ad5435f2a95f3553a1e91567554eafc26309bd36fbdcbd1cd5",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -2048,7 +2048,7 @@
     },
     {
       "id": "motion-sound-design",
-      "version": "0.4.6",
+      "version": "0.4.7",
       "entry": "techniques/motion-sound-design/REFERENCE.md",
       "files": [
         {
@@ -2101,9 +2101,15 @@
         },
         {
           "path": "references/character-dialogue.md",
-          "sha256": "4550c2b4e85188fa39bbecf7506a0cb9687c1e7816fc3e8b5be88e9d392db263",
+          "sha256": "d0861a7588dd502e9b866f14d8cd767a4a3a646122ddc5729beebce7158e2c68",
           "source": "references/character-dialogue.md",
-          "sourceSha256": "37a823e92532e467358cc9abe294874c240effb1ebe25a3c4fe5923b41125c5e"
+          "sourceSha256": "353cd6f86a3f651d4c45f124c7cf7c8626f7a5cc427d4a7b7e1ac38a36f23cdd"
+        },
+        {
+          "path": "references/chatter.md",
+          "sha256": "cd286d5c0f317ddc700fa16e70979a200dac2cd374d870335bfc7f4c2cb58c2f",
+          "source": "references/chatter.md",
+          "sourceSha256": "cd286d5c0f317ddc700fa16e70979a200dac2cd374d870335bfc7f4c2cb58c2f"
         },
         {
           "path": "references/explainer-voice.md",
@@ -2202,6 +2208,12 @@
           "sourceSha256": "13321867da9624b01498dddbf552272e56500c2be868a4f9e69746ae9e5106fb"
         },
         {
+          "path": "scripts/chatter.py",
+          "sha256": "e811b9f6700043b6cb0e85260cdf4af67f3304863a4d4c95e720c19090ee16c0",
+          "source": "scripts/chatter.py",
+          "sourceSha256": "e811b9f6700043b6cb0e85260cdf4af67f3304863a4d4c95e720c19090ee16c0"
+        },
+        {
           "path": "scripts/narration-captions.py",
           "sha256": "418211b45517dcbe6469d9d62bafc543798109989e2d23daee521613c1fb1736",
           "source": "scripts/narration-captions.py",
@@ -2230,6 +2242,12 @@
           "sha256": "6d4658029414ec2d06b7e4b849b36d735021f865f59f331ef905767df4b18cf6",
           "source": "scripts/test_audio_plan.py",
           "sourceSha256": "6d4658029414ec2d06b7e4b849b36d735021f865f59f331ef905767df4b18cf6"
+        },
+        {
+          "path": "scripts/test_chatter.py",
+          "sha256": "7cbda8ccd4f9dfb101e84d070adb78d02d0883c6bdbca3d51ca7eac936012167",
+          "source": "scripts/test_chatter.py",
+          "sourceSha256": "7cbda8ccd4f9dfb101e84d070adb78d02d0883c6bdbca3d51ca7eac936012167"
         },
         {
           "path": "scripts/test_narration_captions.py",
@@ -2287,9 +2305,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "39dc0beca0da01f6ce909352dbe7be324b690f6ac4895aa97e743244d74eab82",
+          "sha256": "4a2934306b1f264d1b23b2a68dad23e8bd1ab291a5e3517d69bf7f4b453932df",
           "source": "SKILL.md",
-          "sourceSha256": "3c8d4d88bb0b2e94086e2382d7b2e0d8f9dd5ae383b01bd05df032edfd7b5013"
+          "sourceSha256": "bba3aeb4f1a7bf1ffc6eac76a002a7c472828d569c155fa2d8e3ea201f372133"
         }
       ]
     },
