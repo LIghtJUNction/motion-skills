@@ -27,6 +27,22 @@ Vary the decisions that carry meaning:
 
 Do not mechanically cycle through these choices or randomize them for variety. Justify the choices through the product. Respect a user's explicit style or series identity, including its requested cadence and transition grammar, while inventing the argument, visual subjects, scene organization, copy and sound for this product. A style invocation such as `fable-promo` authorizes those structural similarities; it does not authorize filling the reference's content slots.
 
+## Test whether routing narrows expression
+
+Use a subject-matched method as a useful control, not a mandatory answer. An unconstrained brief does not select a catalog style merely by mentioning its topic. Decide what changes for the viewer before committing to the medium, viewpoint, shot structure or technique. Explicitly requested styles, accessibility, exclusions, factual accuracy and material constraints remain binding.
+
+When investigating repeated work or a possible routing bias, compare short rendered treatments of one brief under the same intended duration, viewing conditions and production budget. A useful comparison can include:
+
+- **Subject-matched:** the closest eligible catalog method, directed competently; do not deliberately weaken the control.
+- **Open direction:** a premise and expressive mechanism chosen without assigning a topic-specific method first; use `art_direction` even when no catalog package is needed.
+- **Cross-medium:** complementary representations of an identifiable event, object or relationship. Each representation must contribute a different perception or meaning; preserve the relevant state at a handoff and inspect the decoded frames on both sides. Do not require a seamless transition or a particular number of media.
+
+These are experimental conditions, not three mandatory stages or production templates. Compare the argument, visual language, composition, camera, temporal development, sound and ending at comparable finish. Record timestamped observations, the strongest and weakest passage of each version, and keep, rework or discard decisions. A quiet single-medium film can be the strongest direction. Recoloring, motion energy, cut count and representation count are not evidence of creative quality.
+
+For a skill change, retain the brief, exact routing inputs, editable render sources, encoded outputs and review notes outside Git. Distinguish a hand-authored comparison showing possible outcomes from an independent generation experiment measuring the effect of instructions. To claim the latter, hold the model and resources constant, vary only the instruction condition, use several briefs and independently sampled runs, and have reviewers judge unlabeled films before disclosing the conditions. Keep technical checks, frame inspection, complete playback, listening and human acceptance separate. No thresholds or quotas substitute for the observed expressive contribution.
+
+For a cross-medium cut, inspect continuity of identity, phase, direction and spatial anchors when those are intended to carry the event. Judge scale, exposure and contrast discontinuities separately: a purposeful hard cut can be effective, while a large uncontrolled jump can obscure the handoff even if the event clock is correct. Rework only the failed relationship; do not reject the medium itself.
+
 ## Reject an ordinary concept before expansion
 
 Apply the owner's anti-mediocrity requirement to the idea itself. Compare a candidate with the nearest routine treatment before spending time on a full film. Identify the actual difference in subject, interaction, composition or temporal development. Adjectives about quality, a new name and more animation supply no such evidence.

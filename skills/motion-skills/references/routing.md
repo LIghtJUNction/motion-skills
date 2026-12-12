@@ -1,6 +1,6 @@
 # Routing contract
 
-The model reads the brief, inspects assets and chooses the argument. The local helper makes missing prerequisites and unavailable packages visible. It uses semantic goals supplied by the model. Resolve named visual directions through catalog IDs, display names and `style_aliases`; the Fable production prompt also retains its explicit-language trigger. Product names alone do not choose a visual treatment.
+The model reads the brief, inspects assets and chooses the argument before locking a technique for an open production brief. Subject matches are recommendations, not implicit style requests. For an original or mixed premise, pass `art_direction` without inventing an explicit `style`; include only goals that serve the chosen treatment. An explicitly requested style, exclusions and asset prerequisites retain their existing behavior. The local helper makes missing prerequisites and unavailable packages visible. It uses semantic goals supplied by the model. Resolve named visual directions through catalog IDs, display names and `style_aliases`; the Fable production prompt also retains its explicit-language trigger. Product names alone do not choose a visual treatment.
 
 ## Brief input
 
