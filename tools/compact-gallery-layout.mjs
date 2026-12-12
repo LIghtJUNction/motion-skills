@@ -26,8 +26,8 @@ const indexPath=(m,zh)=>zh?m.showcase.href_zh:m.showcase.href;
 export const compactSource=m=>download(m,m.showcase);
 export const isReleasePage=(m,item)=>item.href===releaseRoot(m)+'tag/'+item.release;
 export function compactAnchor(m,zh=false){
-  const alt=zh?'Motion Skills 作品集，串联角色动画、动态排版与材质实验。点击查看影片和制作方法。':'Motion Skills reel with character animation, kinetic type and material studies. Open the films and techniques.';
-  return '<a href="'+escape(indexPath(m,zh))+'">\n  <img src="'+escape(compactSource(m))+'" alt="'+escape(alt)+'" width="100%" />\n</a>';
+  const alt=zh?'《起飞》里的红色纸飞机掠过夜海，飞向晨光中的群山。点击观看 40 秒有声完整版。':'A red paper plane skims the sea at night and flies over the mountains at dawn. Watch Take Flight with sound (40 seconds).';
+  return '<a href="'+escape(download(m,m.showcase,m.showcase.film))+'">\n  <img src="'+escape(compactSource(m))+'" alt="'+escape(alt)+'" width="100%" />\n</a>';
 }
 export function localPanelHref(href,zh){
   if(!zh||!href)return href;
@@ -45,6 +45,7 @@ export function indexBody(m,zh){
   const nav=zh?'[返回首页](../README.zh-CN.md) · [English](gallery-index.md)':'[Back to Motion Skills](../README.md) · [中文](gallery-index.zh-CN.md)';
   const premiere=link(zh?'**起飞**':'**Take Flight**',download(m,m.showcase,m.showcase.film));
   const blocks=['# '+title,nav,premiere+(zh?' · 40 秒 · 有声 MP4':' · 40 s · MP4 with sound')];
+  blocks.push(link(zh?'查看 22 张动图的合集（GIF）':'Watch the combined reel of 22 previews (GIF)',download(m,m.showcase,m.showcase.montage)));
   const entries=films(m);
   for(const item of entries){
     if(!sections.some(([id])=>item.section===id)||!item.titles?.[zh?1:0])throw new Error('Missing film section or title for '+item.asset);
@@ -68,8 +69,10 @@ export function replaceGalleryTail(html,m,zh){
   const archive=new Map(films(m).map(item=>[download(m,item),localPanelHref(item.href,zh)]));
   archive.set(download(m,m.compact),zh?m.compact.href_zh:m.compact.href);
   const original=anchors.length===archive.size&&anchors.every(([,href,src])=>archive.get(src)===href&&archive.delete(src));
-  const current=anchors.length===1&&anchors[0][1]===indexPath(m,zh)&&anchors[0][2]===compactSource(m);
-  if(!original&&!current)throw new Error('Unexpected gallery. Refusing to remove unindexed media.');
+  const single=(href,src)=>anchors.length===1&&anchors[0][1]===href&&anchors[0][2]===src;
+  const montage=single(indexPath(m,zh),download(m,m.showcase,m.showcase.montage));
+  const current=single(download(m,m.showcase,m.showcase.film),compactSource(m));
+  if(!original&&!montage&&!current)throw new Error('Unexpected gallery. Refusing to remove unindexed media.');
   return html.slice(0,i+start.length)+'\n'+compactAnchor(m,zh)+'\n'+html.slice(j);
 }
 export async function writeCompactReadmes(root,m){

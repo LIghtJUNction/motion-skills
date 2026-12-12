@@ -4,7 +4,7 @@ import { dirname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { checkCompactReadme, isReleasePage, localPanelHref } from './compact-gallery-layout.mjs';
+import { checkCompactReadme, compactAnchor, isReleasePage, localPanelHref } from './compact-gallery-layout.mjs';
 import { assertGalleryEligible } from './gallery-disposition.mjs';
 
 const root=resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -63,7 +63,9 @@ if(args.includes('--readme')) {
   const entries=[...films,...m.panels.map(p=>({...p,source:expected+p.id+'.gif'}))];
   for(const file of ['README.md','README.zh-CN.md']) {
     const html=await readFile(join(root,file),'utf8');
-    check(!/<video\b|user-attachments\/assets|\.mp4(?:["\s<]|$)/i.test(html),file+': embedded video is forbidden.');
+    // The approved GIF links to the film download. The page itself embeds no player.
+    const rest=m.showcase?html.replace(compactAnchor(m,file==='README.zh-CN.md'),''):html;
+    check(!/<video\b|user-attachments\/assets|\.mp4(?:["\s<]|$)/i.test(rest),file+': embedded video is forbidden.');
     if(m.showcase){
       try{await checkCompactReadme(root,m,file,html);}catch(e){errors.push(e.message);}
       check(html.includes('```bash\nnpx skills add LIghtJUNction/motion-skills --skill motion-skills --global\n```'),file+': missing director install block.');

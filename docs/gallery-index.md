@@ -4,6 +4,8 @@
 
 [**Take Flight**](https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Take-Flight.mp4) · 40 s · MP4 with sound
 
+[Watch the combined reel of 22 previews (GIF)](https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Motion-Skills.gif)
+
 ## Stories and performances
 
 - [Sun](../studio/sun/README.md) · [GIF](https://github.com/LIghtJUNction/motion-skills/releases/download/sun-2026-12-10/Motion-Skills-Sun.gif)

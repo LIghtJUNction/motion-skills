@@ -5,8 +5,8 @@
 Motion Skills helps coding agents turn a brief into a short film. Describe the subject, the action and the final shot. The agent plans the shots, animates the scene, scores the cut and renders the film.
 
 <!-- github-gif-gallery:start -->
-<a href="docs/gallery-index.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Motion-Skills.gif" alt="Motion Skills reel with character animation, kinetic type and material studies. Open the films and techniques." width="100%" />
+<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Take-Flight.mp4">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Take-Flight.gif" alt="A red paper plane skims the sea at night and flies over the mountains at dawn. Watch Take Flight with sound (40 seconds)." width="100%" />
 </a>
 <!-- github-gif-gallery:end -->
 

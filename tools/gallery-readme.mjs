@@ -19,14 +19,14 @@ if(manifest.showcase){
   const assets=(published.assets||[]).filter(a=>a.name===c.asset);
   const a=assets[0];
   if(published.draft!==false||published.tag_name!==c.release||assets.length!==1||a.browser_download_url!==compactSource(manifest)||a.size<20||a.size>c.max_bytes||a.content_type!=='image/gif'||a.state!=='uploaded')throw new Error('Published showcase GIF is missing or invalid.');
-  for (const name of [c.film, c.source]) {
+  for (const name of [c.film, c.source, c.montage]) {
     const matches=published.assets.filter(asset=>asset.name===name);
     const url=compactSource(manifest).replace(/[^/]+$/,name);
     if(matches.length!==1 || matches[0].browser_download_url!==url || matches[0].size<1 || matches[0].state!=='uploaded')
       throw new Error('Missing published download: '+name);
   }
   await writeCompactReadmes(root,manifest);
-  console.log('Updated both READMEs and linked indexes with one combined GIF.');
+  console.log('Updated both READMEs and linked indexes with the featured film GIF.');
   process.exit(0);
 }
 

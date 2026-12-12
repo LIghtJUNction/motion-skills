@@ -356,16 +356,17 @@
   },
   "showcase": {
     "release": "take-flight-2026-12-12",
-    "asset": "Motion-Skills.gif",
+    "asset": "Take-Flight.gif",
     "film": "Take-Flight.mp4",
-    "width": 960,
-    "height": 540,
-    "fps": 12,
-    "duration": 12,
-    "colors": 80,
+    "width": 768,
+    "height": 432,
+    "fps": 16,
+    "duration": 13.69,
+    "colors": 96,
     "max_bytes": 10000000,
     "href": "docs/gallery-index.md",
     "href_zh": "docs/gallery-index.zh-CN.md",
-    "source": "Take-Flight-Source.zip"
+    "source": "Take-Flight-Source.zip",
+    "montage": "Motion-Skills.gif"
   }
 }

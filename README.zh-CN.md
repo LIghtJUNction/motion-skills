@@ -5,8 +5,8 @@
 Motion Skills 帮助 AI 编程助手把一句创意拍成短片。你来定主角、动作和结尾，助手负责分镜、动画、配乐和渲染。
 
 <!-- github-gif-gallery:start -->
-<a href="docs/gallery-index.zh-CN.md">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Motion-Skills.gif" alt="Motion Skills 作品集，串联角色动画、动态排版与材质实验。点击查看影片和制作方法。" width="100%" />
+<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Take-Flight.mp4">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Take-Flight.gif" alt="《起飞》里的红色纸飞机掠过夜海，飞向晨光中的群山。点击观看 40 秒有声完整版。" width="100%" />
 </a>
 <!-- github-gif-gallery:end -->
 

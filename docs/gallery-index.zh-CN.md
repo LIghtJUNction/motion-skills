@@ -4,6 +4,8 @@
 
 [**起飞**](https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Take-Flight.mp4) · 40 秒 · 有声 MP4
 
+[查看 22 张动图的合集（GIF）](https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Motion-Skills.gif)
+
 ## 故事与表演
 
 - [逐日](../studio/sun/README.md) · [GIF](https://github.com/LIghtJUNction/motion-skills/releases/download/sun-2026-12-10/Motion-Skills-Sun.gif)
