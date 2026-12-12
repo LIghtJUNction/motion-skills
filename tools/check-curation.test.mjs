@@ -7,6 +7,29 @@ import {dirname, join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {validateCuration} from './check-curation.mjs';
 import {assertGalleryEligible} from './gallery-disposition.mjs';
+import {checkCompactReadme} from './compact-gallery-layout.mjs';
+
+test('the README meter is separate from gallery media and cannot hide extra images', async () => {
+  const root = dirname(dirname(fileURLToPath(import.meta.url)));
+  const manifest = JSON.parse(readFileSync(join(root, 'studio/gallery/manifest.json'), 'utf8'));
+  const file = 'README.md';
+  const plain = readFileSync(join(root, file), 'utf8').replace(/<!-- readmeter:views -->[\s\S]*?<!-- \/readmeter:views -->/, '');
+  const meter = [
+    '<!-- readmeter:views -->',
+    '![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1.gif)' +
+      '![README views (estimated)](https://img.shields.io/badge/dynamic/json?url=example)',
+    '<!-- /readmeter:views -->',
+  ].join('\n');
+  const source = meter + '\n' + plain;
+  const check = html => checkCompactReadme(root, manifest, file, html);
+  await check(source);
+  await check(plain);
+  for (const extra of ['![extra](extra.gif)', '<img src="extra.png" />', meter]) {
+    await assert.rejects(check(source + '\n' + extra), /exactly one/);
+    await assert.rejects(check(source.replace('<!-- /readmeter:views -->', extra + '\n<!-- /readmeter:views -->')), /exactly one/);
+  }
+  await assert.rejects(check(source.replace('gh-readmeter/', 'another-project/')), /exactly one/);
+});
 
 test('gallery checks identify rejected films by content and keep other cuts independent', () => {
   const read = name => JSON.parse(readFileSync(new URL(
