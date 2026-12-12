@@ -5,9 +5,9 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.9.3",
+      "version": "0.10.0",
       "path": "skills/motion-skills",
-      "description": "Direct original short films, surface mosaics, machine reveals, action montages, animated identities, interface gestures, sound-led edits, interview trailers, reflective essays and character performances. Start with the simplest effective treatment and review picture, sound and audience response separately.",
+      "description": "Optional references and tools for making or revising films, motion graphics, animation and sound.",
       "tags": [
         "orchestrator",
         "manual",
@@ -891,9 +891,9 @@
     {
       "id": "elastic-character-performance",
       "name": "Character Performance",
-      "version": "0.4.1",
+      "version": "0.5.0",
       "path": "skills/elastic-character-performance",
-      "description": "Direct virtual actors through tasks, dialogue, live-action comedy and ensemble dance. Preserve their design and coordinate entrances, weight shifts, prop handoffs and reactions to partners.",
+      "description": "Acting examples and tools for character animation, weight shifts, prop handoffs, dialogue, dance and performance transfer.",
       "tags": [
         "character",
         "elasticity",
@@ -911,7 +911,11 @@
         "character-dance",
         "cartoon-ensemble",
         "choreography",
-        "expressive-acting"
+        "expressive-acting",
+        "foot-plant",
+        "角色动作",
+        "脚滑",
+        "重心"
       ],
       "preview": "skills/elastic-character-performance/assets/templates/reference.svg",
       "kind": "visual",
@@ -1488,9 +1492,9 @@
     {
       "id": "motion-sound-design",
       "name": "Motion Sound Design",
-      "version": "0.4.7",
+      "version": "0.5.0",
       "path": "skills/motion-sound-design",
-      "description": "Direct voice, sound-effect dialogue and contemplative scoring; align selected takes with captions, mix material sounds and deliberate quiet, and distinguish measured from heard review.",
+      "description": "Techniques for dialogue, wordless voices, captions, music, foley, mixing and listening.",
       "tags": [
         "audio",
         "voiceover",
@@ -1506,7 +1510,11 @@
         "voice-direction",
         "nonverbal-dialogue",
         "reflective-scoring",
-        "thinking-intervals"
+        "thinking-intervals",
+        "音效",
+        "配音",
+        "拟声对话",
+        "字幕"
       ],
       "preview": "skills/motion-sound-design/assets/templates/reference.svg",
       "kind": "audio",

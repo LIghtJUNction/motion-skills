@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "0b922da6e749db7124b5d1ce681b290c75201e94d3eb8a0cdf3716e1fa9b7960",
+  "catalogDigest": "41a69f82279b470d377fcacaab87216ade36614a1afaf588d9858bb7e09bbe81",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -1246,7 +1246,7 @@
     },
     {
       "id": "elastic-character-performance",
-      "version": "0.4.1",
+      "version": "0.5.0",
       "entry": "techniques/elastic-character-performance/REFERENCE.md",
       "files": [
         {
@@ -1365,9 +1365,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "24337674b0ad4c306ce36fcf4d4787eef83e23a5f257bab98d39f27838758852",
+          "sha256": "9d90b8e292d764bc0de5194c84c6c8e44c59404f9c20627894bd053a62e5e1b5",
           "source": "SKILL.md",
-          "sourceSha256": "e404f4d350ace44fb0a549f13ceb76be06acea004383f421077a1764099b6aa1"
+          "sourceSha256": "11c307c39350c8bdb47fda13ad0e879f02cf3e46c0ed890eb629d788bebfd03d"
         }
       ]
     },
@@ -2048,7 +2048,7 @@
     },
     {
       "id": "motion-sound-design",
-      "version": "0.4.7",
+      "version": "0.5.0",
       "entry": "techniques/motion-sound-design/REFERENCE.md",
       "files": [
         {
@@ -2305,9 +2305,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "4a2934306b1f264d1b23b2a68dad23e8bd1ab291a5e3517d69bf7f4b453932df",
+          "sha256": "347b9268d37eb0105152f5e0ada69e1ff6bff99e2dcf3fdf9ff182ad7de496e6",
           "source": "SKILL.md",
-          "sourceSha256": "bba3aeb4f1a7bf1ffc6eac76a002a7c472828d569c155fa2d8e3ea201f372133"
+          "sourceSha256": "29499f320c8c263f6b7436e28e36768e2d6d64dd5b2aee5feefe185c26afe7dc"
         }
       ]
     },

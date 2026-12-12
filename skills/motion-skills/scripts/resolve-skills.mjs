@@ -60,8 +60,14 @@ function resolveBundle(item, bundled) {
 // Read names only from catalog-named or host-renamed sibling packages.
 // Disabled packages in nested directories are deliberately excluded.
 // A single installed director also carries non-registering, offline resources.
-export function resolveSkills(catalog, skillsRoot, { resourcesRoot = join(skillsRoot, 'motion-skills', 'resources') } = {}) {
-  const ids = new Set(catalog.skills.map(item => item.id));
+export function resolveSkills(catalog, skillsRoot, {
+  resourcesRoot = join(skillsRoot, 'motion-skills', 'resources'),
+  include = () => true,
+} = {}) {
+  // Resolve just the requested files. The manifest still checks the full catalog digest.
+  const selected = catalog.skills.filter(include);
+  if (!selected.length) return [];
+  const ids = new Set(selected.map(item => item.id));
   for (const id of ids) {
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)) throw new Error(`Invalid catalog identifier: ${id}`);
   }
@@ -82,7 +88,7 @@ export function resolveSkills(catalog, skillsRoot, { resourcesRoot = join(skills
     if (matches.has(name)) matches.get(name).push(file);
   }
   let bundled;
-  return catalog.skills.map(item => {
+  return selected.map(item => {
     const paths = matches.get(item.id);
     // An explicit duplicate installation remains ambiguous; a bundled copy must
     // not silently decide which user-installed version should be used.

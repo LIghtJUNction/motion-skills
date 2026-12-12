@@ -4,16 +4,19 @@ Keep this package's `SKILL.md`, `agents/`, `scripts/`, `references/`, `assets/` 
 
 Only the director has a registered `SKILL.md` inside this package. Its offline library lives under `resources/techniques/<id>/`. Each technique has `REFERENCE.md`, its own helper scripts, linked references and neutral assets. Bundled instructions omit agent registration metadata. The library files are available on disk without adding every technique to the host's global skill list or loading every instruction into the model's context.
 
-## Resolve, then load
+## Find a reference
 
-Run the helpers from this package, or give their absolute paths from any working directory:
+The notes in the [topic index](index.md) are readable without a production plan or a routing step. These commands run from the installed package and work offline.
 
 ```bash
+node scripts/list-skills.mjs --find 角色表演
+node scripts/list-skills.mjs --find moving-support
 node scripts/list-skills.mjs
-node scripts/route-skills.mjs /absolute/brief.json
 ```
 
-Read the selected result's `path`. Resolve its relative links and helper paths from `package_root`. For example, a bundled cursor technique returns a path ending in `resources/techniques/cursor-led-ui-demo/REFERENCE.md`; its helper is `scripts/ui-demo.mjs` inside that same technique directory. Do not reconstruct a global path or ask the host to invoke an unregistered child by name.
+`--find` matches part of a technique ID, name, tag, goal or style alias. Case, hyphens, spaces and underscores are interchangeable. A miss returns `[]`. Each match includes its status and entry path. The command without arguments retains the full JSON list with descriptions, tags and routing data. For a structured project, [route-skills.mjs](routing.md) can also check declared assets against a brief.
+
+A technique's relative links and scripts resolve from its entry directory (`package_root` in the full list). A bundled entry ends in `REFERENCE.md`. A separately installed sibling has its own `SKILL.md`.
 
 | Resolver result | Meaning |
 | --- | --- |

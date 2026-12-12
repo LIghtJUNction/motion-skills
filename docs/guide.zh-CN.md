@@ -2,7 +2,7 @@
 
 [回到动态展厅](../README.zh-CN.md) · [English](guide.md)
 
-Motion Skills 让模型根据产品的实际用途、受众和证据，选择并组合适合的运动方式。展厅里的几何、示意界面和数学模型展示的是制作方法，具体影片仍需为产品重新设计。
+Motion Skills 是一套可按需查阅的影像、动作和声音资料。可以只借用其中一个做法，也可以从零设计。剧情、画风、时长和节奏由这次创作决定。
 
 ## 安装主技能
 
@@ -21,24 +21,17 @@ npx skills update motion-skills
 
 主技能已经内置离线技术资料库。全局只注册这一个入口，模型就可以按任务读取和组合其中的制作方法；子技能的说明、脚本和模板作为主技能内部资源保存，无需把每种风格都加入全局技能列表。更新时保留整个技能目录，详见[安装与资料发现规则](../skills/motion-skills/references/installation.md)。
 
-## 手动调用，自动编排
+## 按需使用
 
-Codex 中使用 `$motion-skills`，Claude Code 中使用 `/motion-skills`。其他模型可直接说“使用 motion-skills 主技能”。
+Codex 用 `$motion-skills`，Claude Code 用 `/motion-skills`。可以直接描述成片，也可以只问一个细节。
 
-```text
-$motion-skills 为这个项目制作一支 30 秒宣传片。
-先阅读项目，弄清实际用途和受众。
-提出适合它的独立创意，自动选择并组合可用技能，
-完成渲染，并检查最终观看尺寸下的效果。使用 16:9。
-```
+> $motion-skills 拍一段追逐。镜头始终留在终点线，靠声音交代谁在领先。
 
-```text
-$motion-skills list
-```
+> $motion-skills 角色踩上正在转动的平台后脚底打滑。只帮我找出原因。
 
-可以提供界面录屏、品牌资料、实测数据、受众、时长和发布位置。无需事先指定每个子技能。主技能会识别真正缺少的输入，并给出有依据的制作决定。
+[剧情与节奏](../skills/motion-skills/references/short-film.md)、[动作与重量](../skills/motion-skills/references/character-direction.md)和[声音](../skills/motion-skills/references/sound-direction.md)可以分开看。[主题索引](../skills/motion-skills/references/index.md)收录其他资料。示例不规定镜头顺序，制作计划和选型工具也都可选。
 
-每个产品都需要自己的叙事、主体、构图与节奏。替换名字、换颜色或照搬演示片的镜头顺序，都会触发重做要求。明确指定某种风格时，可以沿用其节奏和连续性方法，并重新设计具体内容。
+在主技能目录中运行 `node scripts/list-skills.mjs --find 角色表演` 可以直接定位资料。省略 `--find 角色表演` 可查看完整目录。
 
 ## 改善一个制作片段
 

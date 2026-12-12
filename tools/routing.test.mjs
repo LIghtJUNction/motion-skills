@@ -427,13 +427,33 @@ test('copying only the director supports listing, routing, helpers and all local
         assert(path === installed || path.startsWith(installed + sep), `${file}: dependency escapes the installed package: ${raw}`);
         assert(statSync(path), `${file}: missing packaged dependency: ${raw}`);
         // The director routes by section. A valid filename can still hide a stale destination.
-        if (file === join(installed, 'SKILL.md') && raw.includes('.md#')) {
+        if ((file === join(installed, 'SKILL.md') || file === join(installed, 'references/index.md')) && raw.includes('.md#')) {
           const headings = [...readFileSync(path, 'utf8').matchAll(/^#+ (.+)$/gm)]
             .map(([, heading]) => heading.toLowerCase().replace(/[^\p{L}\p{N} _-]/gu, '').replaceAll(' ', '-'));
           assert(headings.includes(decodeURIComponent(raw.split('#')[1])), `Missing director section: ${raw}`);
         }
       }
     }
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('a term finds a portable reference without an asset brief or a style decision', () => {
+  const { dir, installed, resourcesRoot } = isolatedDirector('skill-host-renamed');
+  try {
+    const find = (...words) => JSON.parse(execFileSync(process.execPath,
+      [join(installed, 'scripts/list-skills.mjs'), '--find', ...words], { cwd: dir, encoding: 'utf8' }));
+    const id = 'elastic-character-performance';
+    const path = join(resourcesRoot, 'techniques', id, 'REFERENCE.md');
+    for (const words of [['角色表演'], ['脚滑'], ['MOVING_support'], ['character', 'performance'], [id]]) {
+      assert.deepEqual(find(...words), [{ id, status: 'bundled', path }]);
+    }
+    assert.deepEqual(find('no-such-method'), []);
+    assert.deepEqual(find('拟声对话').map(row => row.id), ['motion-sound-design']);
+    writeFileSync(path, 'modified');
+    const [broken] = find(id);
+    assert.equal(broken.status, 'invalid-bundle');
+    assert.equal(broken.path, null);
+    assert.match(broken.reason, /manifest/);
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 

@@ -2,7 +2,7 @@
 
 [Return to the animated exhibition](../README.md) · [中文使用说明](guide.zh-CN.md)
 
-Motion Skills helps an agent turn a product brief into a film with its own narrative, imagery and rhythm. Invoke the director, describe the audience and the idea to communicate, and let it choose suitable techniques. The exhibition demonstrates the collection through original geometric studies; its illustrated interfaces and mathematical models do not claim measured product results.
+Motion Skills is a collection of film, animation and sound references. Borrow an individual technique or work from scratch. The brief leaves as much room as you want for the story, medium, duration and rhythm.
 
 ## Install the director
 
@@ -27,23 +27,15 @@ Standalone technique packages remain available for users who deliberately want a
 
 ## Give it a real brief
 
-In Codex, use `$motion-skills`; in Claude Code, use `/motion-skills`. Other hosts can use an explicit instruction to use the `motion-skills` director.
+In Codex, use `$motion-skills`. In Claude Code, use `/motion-skills`. A brief can cover an entire film or one detail.
 
-```text
-$motion-skills Make a 30-second film for this repository.
-Read what the product actually does and who it helps.
-Develop an original visual idea, choose suitable skills,
-render the film, and inspect it at the intended viewing size.
-Use 16:9. Make the product mechanism visible.
-```
+> $motion-skills Film a chase from a fixed position at the finish line. Use sound to tell us who's ahead.
 
-```text
-$motion-skills list
-```
+> $motion-skills My character's foot slips on a rotating platform. Just help me diagnose the slide.
 
-You can supply recordings, brand assets, verified data, a target audience, duration, aspect ratio and a destination. The director states practical assumptions and asks only when a missing input blocks production. You do not need to name every technique. An explicit style request can preserve a style's rhythm while the subject, story and imagery are designed for your product.
+Browse [story and pacing](../skills/motion-skills/references/short-film.md), [movement and weight](../skills/motion-skills/references/character-direction.md), [sound](../skills/motion-skills/references/sound-direction.md) or [other topics](../skills/motion-skills/references/index.md) independently. Shot lists, production plans and technique routing are optional.
 
-The director compares distinct concepts before producing scenes. Renaming a demonstration, recoloring it, changing a random seed or repeating its shot order does not make a new product film. Read the [originality rules](../skills/motion-skills/references/originality.md), [routing contract](../skills/motion-skills/references/routing.md) and [composition rules](../skills/motion-skills/references/composition.md).
+From the installed package, `node scripts/list-skills.mjs --find "character performance"` locates a reference. Omit the flag and search term for the full catalog.
 
 ## Improve a production passage
 
