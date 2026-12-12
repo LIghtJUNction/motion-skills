@@ -1,6 +1,6 @@
 ---
 name: elastic-character-performance
-description: Direct a consistent virtual character performing a new task in a new scene, or transfer an inspected performance to a different character. Use for character animation, voiced conversations, cute anime or cartoon dance, successive ensemble entrances, comic reactions, avatars, mascots, human or nonhuman actors, prop interaction, illustrated essays and expressive elastic acting. Lock identity, solve reach and moving-support contacts, preserve object ownership, and review rendered motion. Design the cast, action and scene for the brief; elasticity is optional.
+description: Direct a consistent virtual character performing a new task in a new scene, or transfer an inspected performance to a different character. Use for character animation, voiced conversations, cute anime or cartoon dance, successive ensemble entrances, live-action character comedy, comic reactions, avatars, mascots, human or nonhuman actors, prop interaction, illustrated essays and expressive elastic acting. Lock identity, solve reach and moving-support contacts, preserve object ownership, and review rendered motion. Design the cast, action and scene for the brief; elasticity is optional.
 ---
 
 # Character Performance
@@ -14,6 +14,10 @@ Before choosing an implementation, identify the visible qualities required by th
 Render representative intention, difficult-contact and result poses with the intended character and environment, then a short passage of the hardest action. Review the whole image at delivery size before contact crops. Verify that the active renderer actually supports the lighting, material and camera effects being credited. Rework weak design, composition or acting before extending the film. These are internal production decisions, not an extra user-approval ceremony.
 
 For a character showcase, [test the lead through the climax](references/character-direction.md#test-the-lead-through-the-climax) in a rendered pilot. Check whether the performance remains legible when the camera stops and what changes for the actor when an effect or supporting character takes over.
+
+## Stage a character in live action
+
+For 实景角色喜剧, 真人与动画互动 or POV cartoon comedy, use [live-action character comedy](references/live-action-comedy.md) and its [editable rehearsal plan](references/live-action-rehearsal.json). Give the camera operator a decision that changes the outcome. Solve a shared grip and its occlusion on the actual plate, keep the physical consequence in view and let the camera react to a cue it can perceive. Compare a steady take. When only the observer speaks, direct the character's listening and body response.
 
 ## Direct cute anime and cartoon ensembles
 

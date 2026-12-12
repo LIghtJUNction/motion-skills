@@ -215,6 +215,19 @@ test('a retained audio attack aligns with the event instead of the file start', 
   assert.equal(plan.sound_cues[0].asset_anchor, 0.25);
 });
 
+test('the live-action rehearsal transfers the grip and lets the sound motivate the camera', () => {
+  const path = join(root, 'skills/elastic-character-performance/references/live-action-rehearsal.json');
+  const plan = compilePlan(JSON.parse(readFileSync(path, 'utf8')));
+  const at = id => plan.events.find(event => event.id === id).at;
+  assert(at('grip') < at('transfer') && at('transfer') < at('open'));
+  const bell = plan.sound_cues.find(cue => cue.id === 'swinging-bell');
+  assert(Math.abs(bell.at + bell.duration - at('damp')) < 1e-9);
+  const strings = plan.sound_cues.find(cue => cue.id === 'strings');
+  assert.equal(strings.anchor_at, at('pluck'));
+  assert(at('brush') < strings.anchor_at && strings.anchor_at < at('follow'));
+  assert.equal(plan.story_beats.at(-1).last_frame, plan.frameCount - 1);
+});
+
 test('audio anchors remain inside the retained clip and cannot move it outside the film', () => {
   const make = () => {
     const plan = basic(); plan.video.audio = 'optional';

@@ -777,6 +777,21 @@ test('learning cyclic feedback stays in method authoring without producing media
   assert.deepEqual(ids(result), ['create-motion-skill']);
 });
 
+test('live-action comedy needs a performance input and keeps sound and learning distinct', () => {
+  const styles = ['实景角色喜剧', '实景卡通互动', '真人与动画互动', '第一人称角色喜剧',
+    'live-action character comedy', 'POV cartoon comedy'];
+  const actor = 'elastic-character-performance';
+  for (const style of styles) {
+    const brief = { style, assets: [asset('character-plan')] };
+    assert.deepEqual(ids(route(brief)), [actor]);
+    assert.deepEqual(ids(route({ style, assets: [asset('source-video'), asset('character-plan', 'planned')] })), []);
+    assert.deepEqual(ids(route({ ...brief, avoid_skills: [actor] })), []);
+  }
+  const brief = { style: styles[0], goals: ['sound-design'], assets: [asset('character-rig'), asset('production-plan')] };
+  assert.deepEqual(ids(route(brief)), [actor, 'motion-sound-design']);
+  assert.deepEqual(ids(route({ ...brief, prompt: '把这个拍法更新到 motion skills' })), ['create-motion-skill']);
+});
+
 test('cartoon ensemble directions require inspected performance inputs and respect exclusions', () => {
   const aliases = ['可爱动漫', '可爱卡通', '动漫群舞', '卡通群舞', '依次入场群舞', 'Q版群舞', 'chibi ensemble', 'cute cartoon ensemble', 'anime dance'];
   for (const style of aliases) {

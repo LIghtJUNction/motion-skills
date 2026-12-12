@@ -107,6 +107,12 @@ Use `typography` if a word needs its own treatment. A graphic sweep can reveal a
 
 Choose `feature-tour` for a sequence or `interaction` for a single operation. Inspect each claim separately. A model can support an illustrative walkthrough. Cross-device continuity needs a recognizable result on each side. Add `comparison` for matched evidence, `representation-change` for a verified mapping, or `visual-coherence` for an independently curated montage when the corresponding assets exist. A private reference supplies none of those assets.
 
+## Live-action character comedy
+
+For a drawn actor interacting with a real scene or the person filming, use `character-in-scene` or an explicit style such as `实景角色喜剧`, `实景卡通互动`, `真人与动画互动`, `第一人称角色喜剧`, `live-action character comedy` or `POV cartoon comedy`. Read the [staging method](../resources/techniques/elastic-character-performance/references/live-action-comedy.md) in `elastic-character-performance`. A reviewed character plan, rig or performance contract enables direction. Inspect the plate, scale, grips and moving occluders separately. Reference footage alone supplies none of these readiness declarations.
+
+Use `sound-design` with an inspected production plan or picture for the observer's perspective and physical cues. Add `dialogue-voice` for voiced exchanges. A reaction to a sound can play silently on the character's face. Keep learning requests in `create-skill`.
+
 ## Cute anime and cartoon ensembles
 
 For 可爱动漫、可爱卡通、Q版群舞 or 依次入场群舞, derive `character-dance` and select `elastic-character-performance`. The catalog also accepts those registered style aliases, `chibi ensemble`, `cute cartoon ensemble` and `anime dance`. Read the selected package's [ensemble method](../resources/techniques/elastic-character-performance/references/cute-cartoon-ensemble.md) for cast direction, beats/phrases/actions, contacts, gaze, expressions and follow-through.

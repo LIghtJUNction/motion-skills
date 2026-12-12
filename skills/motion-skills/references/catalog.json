@@ -888,7 +888,7 @@
       "name": "Character Performance",
       "version": "0.4.0",
       "path": "skills/elastic-character-performance",
-      "description": "Direct persistent virtual actors through tasks, dialogue and cute anime or cartoon ensemble dance; coordinate successive entrances, support, articulated acting, expressions, partner reactions and shared musical accents.",
+      "description": "Direct virtual actors through tasks, dialogue, live-action comedy and cute anime or cartoon ensemble dance. Coordinate entrances, support, prop handoffs, expressions, partner reactions and shared musical accents.",
       "tags": [
         "character",
         "elasticity",
@@ -950,7 +950,13 @@
         "Q版群舞",
         "chibi ensemble",
         "cute cartoon ensemble",
-        "anime dance"
+        "anime dance",
+        "实景角色喜剧",
+        "实景卡通互动",
+        "真人与动画互动",
+        "第一人称角色喜剧",
+        "live-action character comedy",
+        "POV cartoon comedy"
       ]
     },
     {

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "video": { "width": 1080, "height": 1920, "fps": 30, "duration": 8, "audio": "required" },
+  "shots": [
+    {
+      "id": "quiet",
+      "start": 0,
+      "end": 8,
+      "purpose": "纸燕让一件乐器安静下来，却弄响了另一件。",
+      "focal_subject": "从指间转到鸟喙的毛毡，以及被忽视的长尾",
+      "camera_reason": "保留握点和铜铃，画边露出琴弦。扫弦后才稍微往旁边让出空间，拍到手接住尾尖。"
+    }
+  ],
+  "events": [
+    { "id": "room-start", "at": 0, "kind": "room-tone" },
+    { "id": "swing", "at": 0.3, "kind": "bell-clapper-contact" },
+    { "id": "grip", "at": 1.1, "kind": "beak-grips-free-edge" },
+    { "id": "transfer", "at": 1.3, "kind": "felt-follows-beak" },
+    { "id": "open", "at": 1.4, "kind": "fingers-release" },
+    { "id": "damp", "at": 2.5, "kind": "felt-wedges-in-bell" },
+    { "id": "pride", "at": 3.3, "kind": "turn-to-camera" },
+    { "id": "brush", "at": 4, "kind": "tail-deflects-strings" },
+    { "id": "pluck", "at": 4.1, "kind": "first-string-released" },
+    { "id": "follow", "at": 4.3, "kind": "camera-follows-sound" },
+    { "id": "catch", "at": 5.3, "kind": "finger-stops-return-sweep" },
+    { "id": "fold", "at": 6.2, "kind": "bird-folds-tail" },
+    { "id": "rest", "at": 6.9, "kind": "tail-clears-strings" }
+  ],
+  "story_beats": [
+    { "event": "open", "visible": "手指分开，纸燕独自衔着毛毡。", "min_hold": 0.4 },
+    { "event": "damp", "visible": "毛毡卡住铃舌，铜铃仍在轻晃。", "min_hold": 0.6 },
+    { "event": "pluck", "visible": "尾尖离弦，弦在振动，纸燕还望着镜头。", "min_hold": 0.4 },
+    { "event": "catch", "visible": "手指挡在尾尖与琴弦之间。", "min_hold": 0.5, "until": "fold" },
+    { "event": "rest", "visible": "尾尖折短露出折痕，手撤开，毛毡仍在铃里。", "min_hold": 0.8 }
+  ],
+  "sound_cues": [
+    { "id": "room", "event": "room-start", "duration": 8 },
+    { "id": "swinging-bell", "event": "swing", "asset_anchor": 0.1, "duration": 2.3 },
+    { "id": "felt-rub", "event": "damp", "asset_anchor": 0.2, "duration": 0.4 },
+    { "id": "strings", "event": "pluck", "asset_anchor": 0.1, "duration": 3.8 },
+    { "id": "paper", "event": "fold", "asset_anchor": 0.1, "duration": 0.6 }
+  ],
+  "text": []
+}

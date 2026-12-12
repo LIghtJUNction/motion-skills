@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "92bfa2f935c9b2dcf400a88759fb2152fdeb69478060a9ccba1f0334ed665f71",
+  "catalogDigest": "0fa6f1e6cc92cb2e57e023557f0eeb2401ff11fcc8c35870afccf3da8be92a9d",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -1286,6 +1286,18 @@
           "sourceSha256": "f39d1a251e0ce0d58c569644f15ee003c2fd4420fb48fa6f92bb68914b2ea661"
         },
         {
+          "path": "references/live-action-comedy.md",
+          "sha256": "50e5e1e01906d8a772449b0ffbafd919b614917bc30460211c3d19f6ad47d22c",
+          "source": "references/live-action-comedy.md",
+          "sourceSha256": "c0882f28de06750cb5b4097a2db097adb445e6eb1d5e78d8e6a0102696bb45c5"
+        },
+        {
+          "path": "references/live-action-rehearsal.json",
+          "sha256": "1e83346744d6ec08f2ec9af4358510a67b3e3aa76d910551395e09101f0eeafb",
+          "source": "references/live-action-rehearsal.json",
+          "sourceSha256": "1e83346744d6ec08f2ec9af4358510a67b3e3aa76d910551395e09101f0eeafb"
+        },
+        {
           "path": "references/performance-review.md",
           "sha256": "84c1a37b4de25c293cc75df01d59b9c7015b1203617de6c7c701eb502042e032",
           "source": "references/performance-review.md",
@@ -1329,9 +1341,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "6ec6d4cec90334522eb00e330924ef2097a926fba589424588459cf0f35d2ae0",
+          "sha256": "43afa889f0caf230dc550aaef20f8017cafd5c2abd16463fd886692371fc387e",
           "source": "SKILL.md",
-          "sourceSha256": "ba1c458373635e36130f8f917bb2e5a0d25195780dcff2c84aa21dbd03ca3b84"
+          "sourceSha256": "49f39e46217cc34418347c11e98be6bf990bc1d5df95016fbe26573b341b8f16"
         }
       ]
     },

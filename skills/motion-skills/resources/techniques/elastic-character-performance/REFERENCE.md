@@ -12,6 +12,10 @@ Render representative intention, difficult-contact and result poses with the int
 
 For a character showcase, [test the lead through the climax](references/character-direction.md#test-the-lead-through-the-climax) in a rendered pilot. Check whether the performance remains legible when the camera stops and what changes for the actor when an effect or supporting character takes over.
 
+## Stage a character in live action
+
+For 实景角色喜剧, 真人与动画互动 or POV cartoon comedy, use [live-action character comedy](references/live-action-comedy.md) and its [editable rehearsal plan](references/live-action-rehearsal.json). Give the camera operator a decision that changes the outcome. Solve a shared grip and its occlusion on the actual plate, keep the physical consequence in view and let the camera react to a cue it can perceive. Compare a steady take. When only the observer speaks, direct the character's listening and body response.
+
 ## Direct cute anime and cartoon ensembles
 
 For 可爱动漫、可爱卡通、Q版群舞、依次入场 or an expressive dance ensemble, read [cute cartoon ensembles](references/cute-cartoon-ensemble.md). Preserve the requested character art, including polished chibi proportions when appropriate. Design a cast with distinct movement personalities and a phrase that changes as performers arrive.
