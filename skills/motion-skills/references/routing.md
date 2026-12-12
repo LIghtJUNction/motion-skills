@@ -86,6 +86,7 @@ Treat “less is more” as direction for any passage. Apply [the simpler treatm
 
 | Resolved style | Goal and inspected input | Package and reading path |
 | --- | --- | --- |
+| 雨窗, 雨滴折射, 挡风玻璃, wet windshield | Use `macro-mechanism` with an inspected `custom-geometry` drop study. Use `sound-design` with a `production-plan` for sweep and thunder cues. | `scientific-macro-cinema/references/rain-on-glass.md` |
 | 写实水面, photoreal water | `macro-mechanism` with a `subject-model`, `scientific-model` or `custom-geometry`. Inspect a rendered wave and its reflection before marking a procedural surface available. | `scientific-macro-cinema/references/water-surface.md` |
 | 声画切片, sample-based product edit | `representation-change` with a verified `representation-map` and `sound-design` with an inspected plan or picture. | `representation-flow/references/sound-phrases.md` |
 | 多人采访, 播客预告, interview trailer | `subtitle-collage` for a text-led edit. Inspect the selected takes and speaker assignments. Add `sound-design` for a planned mix. | `soft-type-reveals/references/interview-windows.md` |

@@ -46,6 +46,10 @@ Keep the camera quiet while the material changes. Show the input position and le
 
 Render the least forgiving view first: a transparent boundary over a textured support, the first contact, and the developed material. Inspect them at the delivery size before extending the sequence. Revise geometry, light or the material model when the image reads as a floating solid, a flat overlay or a uniformly glowing rim. Use the reference's observation method while authoring a new subject, support, event and composition.
 
+## Film rain on glass
+
+For 雨窗, 挡风玻璃 or a wet window, follow [rain on glass](references/rain-on-glass.md). Use a local still or moving plate. Let a pinned bead invert a moving light, let coalescence release the bead and check both sides of a wiper pass. Use a separate focus pull to reveal the distance. Add sea reflections and delayed thunder only when the setting calls for them.
+
 ## Film a water surface
 
 For 写实水面 or photoreal water, follow [water surface production](references/water-surface.md). Choose a visible change such as a crest interrupting a reflection or sunlight concentrating beneath a ripple. Keep the camera still for the first test. Track the same wave through adjacent frames and check that its shape drives the highlight and the view through the surface.

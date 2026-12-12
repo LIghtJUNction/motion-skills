@@ -1489,6 +1489,12 @@
           "sourceSha256": "81c3cfda8da9f149e582a55d2388392f5b8e6c77f64d8a3128ea2ed88cce54be"
         },
         {
+          "path": "references/rain-on-glass.md",
+          "sha256": "0bea0022c005f52f9134e97484a3992b533398e3321a60b60bdcc2b5c318c16f",
+          "source": "references/rain-on-glass.md",
+          "sourceSha256": "0bea0022c005f52f9134e97484a3992b533398e3321a60b60bdcc2b5c318c16f"
+        },
+        {
           "path": "references/scale-and-focus.md",
           "sha256": "f68e369f4d406d215e716525a4342165a333c39103b4bb4a1dda6b2deee13b6d",
           "source": "references/scale-and-focus.md",
@@ -1499,6 +1505,24 @@
           "sha256": "276bdf47e412a4504fa6a7845f3cdc78f4daf67f95727850c8b4823d2a1920f3",
           "source": "references/water-surface.md",
           "sourceSha256": "276bdf47e412a4504fa6a7845f3cdc78f4daf67f95727850c8b4823d2a1920f3"
+        },
+        {
+          "path": "scripts/rain_ambience.py",
+          "sha256": "b273ff62fd33166c40a3703e4a4fb0158976d591e750b94615e6db08ec403f21",
+          "source": "scripts/rain_ambience.py",
+          "sourceSha256": "b273ff62fd33166c40a3703e4a4fb0158976d591e750b94615e6db08ec403f21"
+        },
+        {
+          "path": "scripts/rain.cpp",
+          "sha256": "66df7c5458db115f1b8cfd92d03fcc9660a801c1fd7e42bcd174a581e7e31734",
+          "source": "scripts/rain.cpp",
+          "sourceSha256": "66df7c5458db115f1b8cfd92d03fcc9660a801c1fd7e42bcd174a581e7e31734"
+        },
+        {
+          "path": "scripts/render-rain.py",
+          "sha256": "e5d70372b7e3ca55560dae5e01c860dba85e418537622ac173cd05b4a9ba0597",
+          "source": "scripts/render-rain.py",
+          "sourceSha256": "e5d70372b7e3ca55560dae5e01c860dba85e418537622ac173cd05b4a9ba0597"
         },
         {
           "path": "scripts/render-water.sh",
@@ -1520,9 +1544,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "de2bc8997cb645842673b684978028180bf419cdd42a770b0791dac68d02f690",
+          "sha256": "945162b334a79537562a1408af018a9c6289ea86cb8163cf5920a18097f4cc86",
           "source": "SKILL.md",
-          "sourceSha256": "c4ae50c56ea095671232cd14d24c8be0574446b75eac6bab1760304b73d5e1d3"
+          "sourceSha256": "a5566a001188567b271e8d88a9931e950d3f4674e5e7b772ca5150b2c38c6fe6"
         }
       ]
     },
