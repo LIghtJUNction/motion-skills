@@ -1,6 +1,6 @@
 ---
 name: adaptive-video-art
-description: Transform ordinary or visually weak footage into an authored video artwork by inspecting its content, designing and implementing a footage-specific algorithm, and revising the encoded result. Use for video art, computational filmmaking, experimental footage processing, video remix, 视频艺术化, or requests to turn a mundane clip into art. Change the representation, temporal logic and composition when the footage demands it; never substitute a fixed filter or preset for that design work.
+description: Transform ordinary or visually weak footage into an authored video artwork by inspecting its content, designing and implementing a footage-specific algorithm, and revising the encoded result. Use for video art, computational filmmaking, experimental footage processing, video remix, live-action music videos, 实拍 MV, 双重曝光 MV, 视频艺术化, or requests to turn a mundane clip into art. Change the representation, temporal logic and composition when the footage demands it; never substitute a fixed filter or preset for that design work.
 ---
 
 # Adaptive Video Art
@@ -29,6 +29,8 @@ Specify the actual input region and time range, coordinates and units, how much 
 Choose one dominant mechanism and add supporting operations only when they strengthen the work. The mechanism may use segmentation, tracked contours, luminance, motion estimates, texture, space-time sampling, learned representations, typography or editing. Write new code or change the graph when the source requires it. There is no mandatory palette, grid, particle system, font, flash, opening or ending.
 
 Borrow focused mechanisms from other installed or bundled skills where useful: subject registration, sampled fields, masking, palette-led montage, typography and sound. This skill owns the source analysis and custom processing design; those packages supply particular operations. Read their returned instruction paths instead of assuming sibling installation.
+
+For a [live-action music video](references/live-action-mv.md), mark performed phrases, compare a clean cut with registered moving exposures and time color or type to the action. The guide includes an optional NumPy compositor and an AAC stream-copy check for a locked recording.
 
 ## Implement and render
 

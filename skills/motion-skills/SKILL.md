@@ -17,6 +17,7 @@ Read [the reference boundary](references/private-reference-boundary.md) before l
 | List capabilities | Run `node scripts/list-skills.mjs` from this package. Return the relevant paths and availability. |
 | Create or revise a film | Use `produce`. Identify what viewers should notice and what needs to change. For revisions, inspect the current cut and locate the first point of confusion. |
 | Transform existing footage / 视频艺术化 | Use `adaptive-video-art` with inspected footage. Derive a processing method from its visual and temporal features and compare rendered alternatives. |
+| Live-action music video / 实拍 MV、双重曝光 MV | Read [live-action music videos](resources/techniques/adaptive-video-art/references/live-action-mv.md). Cut authorized footage to the performance, test a tracked reflection or silhouette against a plain cut, and verify a locked soundtrack after muxing. |
 | Change sound on an existing edit | Use `score-existing` with inspected picture. Keep the edit intact and follow [sound direction](references/sound-direction.md). |
 | Make a local GIF / 视频转 GIF | Use `preview-existing` and `video-gif-preview`. Choose the excerpt, palette, cadence, loop and byte budget. Inspect the encoded GIF. Keep an audio-capable source for listening. |
 | Publish an existing film or GIF in a README | Use `publish-existing` and `github-video-embed` with an inspected source and explicit authorization. Follow its full-width Release-hosted GIF workflow. |

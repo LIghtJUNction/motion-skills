@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "0fa6f1e6cc92cb2e57e023557f0eeb2401ff11fcc8c35870afccf3da8be92a9d",
+  "catalogDigest": "1b2dac14bd27eae8c59cbce11f8c63f7127ca76c3dc3b13b7ae2c13afa29873d",
   "techniques": [
     {
       "id": "adaptive-video-art",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "entry": "techniques/adaptive-video-art/REFERENCE.md",
       "files": [
         {
@@ -32,6 +32,12 @@
           "sourceSha256": "c9c0514d61f01f59889a46d849d9b0314a1bee365ae0338bd866a7d6822816c1"
         },
         {
+          "path": "references/live-action-mv.md",
+          "sha256": "e8bf7282bc8f1496b376893be0d36f6ceac6539556e9575893ba4eff9dfb503d",
+          "source": "references/live-action-mv.md",
+          "sourceSha256": "e8bf7282bc8f1496b376893be0d36f6ceac6539556e9575893ba4eff9dfb503d"
+        },
+        {
           "path": "references/runtime.md",
           "sha256": "85a0fc9c274eb60c43df841153cccf41d7ff1959bba16a3cc2d7b80aa4bbbb47",
           "source": "references/runtime.md",
@@ -44,6 +50,18 @@
           "sourceSha256": "61aa44d47006ecf9a7c6e99f127be83e384e84af6ec79e3354980937c7cdeceb"
         },
         {
+          "path": "scripts/check_audio_copy.py",
+          "sha256": "11a595a1e383e61876af11d4aa13b95656aeefb23b9f83fb17f49b6147635278",
+          "source": "scripts/check_audio_copy.py",
+          "sourceSha256": "11a595a1e383e61876af11d4aa13b95656aeefb23b9f83fb17f49b6147635278"
+        },
+        {
+          "path": "scripts/exposure.py",
+          "sha256": "9ae4ab96c9727496aadb8bb9468c91f63ef40726c778e57bf42b301c51af1f3b",
+          "source": "scripts/exposure.py",
+          "sourceSha256": "9ae4ab96c9727496aadb8bb9468c91f63ef40726c778e57bf42b301c51af1f3b"
+        },
+        {
           "path": "scripts/inspect-video.py",
           "sha256": "b222ca4a79b18aca8b1d4362fed0c5e87285228c6296a441041aa5b51c233845",
           "source": "scripts/inspect-video.py",
@@ -54,6 +72,12 @@
           "sha256": "3d7d96eede70ac4d26bb534df923ce10db6da8480d4ca1095b593f66a127b81a",
           "source": "scripts/render-video.py",
           "sourceSha256": "3d7d96eede70ac4d26bb534df923ce10db6da8480d4ca1095b593f66a127b81a"
+        },
+        {
+          "path": "scripts/test_live_action.py",
+          "sha256": "5b123e5691f8988c8de8c89b89cae112f25e74b5ca7f091817ec2108e71d3bd3",
+          "source": "scripts/test_live_action.py",
+          "sourceSha256": "5b123e5691f8988c8de8c89b89cae112f25e74b5ca7f091817ec2108e71d3bd3"
         },
         {
           "path": "scripts/test_runtime.py",
@@ -69,9 +93,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "001303586b5fa463f9421d1c973f3f7e5fc00cbedfb095079d98e50956d5db75",
+          "sha256": "d4aea8cec5a51cfdf4296deaf9e7c1b714f103b970390c6c7bed17d4b3131cc7",
           "source": "SKILL.md",
-          "sourceSha256": "b75a33b2923820dd659e723c1354613e4333e728f2e31227405720edbdee9ad9"
+          "sourceSha256": "373a4b48c2dd390e36300e0b952ec050c38be78370c2d23affc4e308257ae16f"
         }
       ]
     },

@@ -126,7 +126,10 @@ test('video art requires inspected footage and preserves production-stage bounda
     assert.deepEqual(ids(route({ goals: ['video-art'], assets: [asset(type)] })), ['adaptive-video-art']);
     assert.deepEqual(ids(route({ goals: ['video-art'], assets: [asset(type, 'planned')] })), []);
   }
-  for (const style of ['视频艺术化', '普通视频艺术加工', 'adaptive video art']) {
+  for (const style of ['视频艺术化', '普通视频艺术加工', 'adaptive video art',
+    '实拍 MV', '实拍MV', '胶片感 MV', '双重曝光 MV', 'live-action music video']) {
+    assert.deepEqual(ids(route({ style, assets: [] })), []);
+    assert.deepEqual(ids(route({ style, assets: [asset('source-video', 'planned')] })), []);
     const result = route({ style, assets: [asset('source-video')] });
     assert.deepEqual(ids(result), ['adaptive-video-art']);
     assert.deepEqual(result.requirements, []);

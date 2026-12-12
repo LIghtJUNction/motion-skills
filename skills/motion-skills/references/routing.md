@@ -144,6 +144,8 @@ An explicitly sensory brief can use perceptual progression as its subject. Produ
 
 ## Incomplete briefs
 
+For `实拍 MV`, `实拍MV`, `胶片感 MV`, `双重曝光 MV` or `live-action music video`, use [live-action music videos](../resources/techniques/adaptive-video-art/references/live-action-mv.md) with `video-art` and inspected production footage. A locked song constrains the picture edit. Use `score-existing` only when changing sound on fixed picture. A song alone cannot satisfy the visual prerequisite.
+
 For “把普通视频加工成艺术品” or an equivalent request, derive `video-art` and supply the inspected clip as `source-video`. The model makes this semantic decision; the helper accepts the declared goal or a registered alias such as `视频艺术化`. A single source is sufficient: additional crops, regions and moments may come from it. An edited reference can inform the method without becoming the production source. Keep `create-skill`, `score-existing` and `publish-existing` precedence when the user is authoring a capability, changing only sound or publishing a finished film.
 
 If the product is known but materials are sparse, inspect its documentation or existing project assets. A mechanism can support an authored illustrative model; label it and derive its rules explicitly. Avoid invented measurements and fabricated UI results. State a practical default for duration or aspect ratio when these are preferences. Ask for an input only if its absence blocks the requested result.

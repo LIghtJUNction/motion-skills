@@ -27,6 +27,8 @@ Choose one dominant mechanism and add supporting operations only when they stren
 
 Borrow focused mechanisms from other installed or bundled skills where useful: subject registration, sampled fields, masking, palette-led montage, typography and sound. This skill owns the source analysis and custom processing design; those packages supply particular operations. Read their returned instruction paths instead of assuming sibling installation.
 
+For a [live-action music video](references/live-action-mv.md), mark performed phrases, compare a clean cut with registered moving exposures and time color or type to the action. The guide includes an optional NumPy compositor and an AAC stream-copy check for a locked recording.
+
 ## Implement and render
 
 Build a short prototype around the most uncertain part of the method. Use a locally authored renderer or the streaming harness:
