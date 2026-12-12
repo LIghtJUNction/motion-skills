@@ -85,7 +85,7 @@ Use the character method for a recognizable actor completing a task, including t
 
 The same method handles rigid robots, articulated actors and drawn characters. A nonhuman design needs its own support and manipulation surfaces. The catalog retains the original `elastic-character-performance` ID; aliases include `虚拟角色`, `角色替换`, `virtual character` and `character performance`. Existing elastic styles and springs remain available.
 
-For cute anime or cartoon ensembles, derive `character-dance` and use aliases such as `可爱动漫`, `可爱卡通`, `Q版群舞`, `动漫群舞`, `卡通群舞` or `依次入场群舞`. Follow the character package's [ensemble method](../resources/techniques/elastic-character-performance/references/cute-cartoon-ensemble.md). Preserve the brief's art direction, stage distinct arrivals and continuous local performance, and share musical accents without cloning the whole cast's motion. Choose full-body or closer framing for the actual action, with contact diagnosis separately when necessary.
+For group dance or `依次入场群舞`, derive `character-dance` and follow [ensemble movement](character-direction.md#direct-ensemble-movement). Use style aliases such as `可爱动漫`, `可爱卡通`, `Q版群舞`, `动漫群舞` or `卡通群舞` only when requested. Preserve the brief's art direction, stage distinct arrivals and continuous local performance, and share musical accents without cloning the whole cast's motion. Choose full-body or closer framing for the actual action, with contact diagnosis separately when necessary.
 
 ## Making-of passages
 

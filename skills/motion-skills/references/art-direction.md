@@ -10,6 +10,16 @@ Compare that passage with one proposed addition at the same size and speed. What
 
 For a crowded subject, direct what the group does as a whole. Check the silhouette at thumbnail size, then inspect the individual contacts at full size. Keep the framing stable while testing whether the motion itself changes the balance of occupied and empty space. If a camera move cancels that change, take it out. Restore detail when removing it weakens depth, touch, rhythm or meaning.
 
+## Keep accents in proportion
+
+Choose what carries the film before adding a flourish. In a missed connection, a hand can hesitate as two reflections slide apart on a train window. In a hardware study, rake light across a seam as it closes. In a graphic piece, change the spacing of the type with the rhythm. Follow the subject into a different medium when that helps.
+
+For an open brief, try the passage without anime or cartoon cues first. If a drawn accent helps, name the moment it enters, what it reveals and when it clears. A single ink stroke might carry the eye across a cut. Compare the same cut without it. Keep the stroke only if it improves the passage. When a ring of panels opens, for instance, watch for the first gap between panels. Remove speed lines if they draw the eye past that gap.
+
+Review the opening, turning point and ending together, then watch the transitions at speed. Repeated speed lines, exaggerated reactions, springy lettering and comic sound effects can set the tone even when each lasts a few frames. If that look dominates by accident, remove the recurring cues and restage the action through timing, contact or a change in viewpoint. Check the result with sound.
+
+Compare the treatment with recent work when available. If the same cartoon device keeps returning, leave it out of the next open brief. Preserve a requested series identity, a supplied character's proportions and any explicitly chosen full-film style. If the request limits the effect to one beat or rules it out, respect that boundary throughout the edit.
+
 ## Study a relationship and test it in the new subject
 
 [Peekdesign’s design library](https://peekdesign.space/) and its [launch-video breakdowns](https://peekdesign.space/launch-videos) motivate this workflow. They describe concrete choices in palette, type, staging, timing and transitions. Study how those choices work together when references are available. Keep supplied learning references and their derivatives within the [reference boundary](private-reference-boundary.md).

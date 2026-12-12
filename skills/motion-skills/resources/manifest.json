@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "6b1d70f1ad5028ad5435f2a95f3553a1e91567554eafc26309bd36fbdcbd1cd5",
+  "catalogDigest": "0b922da6e749db7124b5d1ce681b290c75201e94d3eb8a0cdf3716e1fa9b7960",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -1246,7 +1246,7 @@
     },
     {
       "id": "elastic-character-performance",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "entry": "techniques/elastic-character-performance/REFERENCE.md",
       "files": [
         {
@@ -1299,9 +1299,9 @@
         },
         {
           "path": "references/dialogue-comedy.md",
-          "sha256": "b41cf1733f0d92eea8012cac630e4223ba88f8296586348b39e47d7b7e565388",
+          "sha256": "c6f56d82d8987759bb873659ab82dcb79cdd05cda265bde87ff965fbae4b0518",
           "source": "references/dialogue-comedy.md",
-          "sourceSha256": "4c178f00a1c2118a22d78986cedf525715e300fca0fe9cf265eb4b6d5f8cc7f7"
+          "sourceSha256": "5158884feab679164e6893d146710afdc30b88487b80ac9a1b803ff6584aea3b"
         },
         {
           "path": "references/illustrated-essays.md",
@@ -1365,9 +1365,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "43afa889f0caf230dc550aaef20f8017cafd5c2abd16463fd886692371fc387e",
+          "sha256": "24337674b0ad4c306ce36fcf4d4787eef83e23a5f257bab98d39f27838758852",
           "source": "SKILL.md",
-          "sourceSha256": "49f39e46217cc34418347c11e98be6bf990bc1d5df95016fbe26573b341b8f16"
+          "sourceSha256": "e404f4d350ace44fb0a549f13ceb76be06acea004383f421077a1764099b6aa1"
         }
       ]
     },

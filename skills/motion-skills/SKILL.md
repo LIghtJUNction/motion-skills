@@ -30,6 +30,12 @@ For `produce`, decide the intended experience and a subject-specific premise bef
 
 Load each selected technique from its returned `path` and resolve helpers relative to `package_root`. The [resolver](references/installation.md) prefers a uniquely named sibling, including a renamed install, then checks the offline bundle. Treat duplicate identities or damaged resources as errors. Never assume a sibling directory or a file called `SKILL.md`. The single-entry installation registers only this director.
 
+## Choose the look
+
+When the brief leaves the look open, start with the subject's own movement, light, materials or graphic forms. Keep anime and cartoon touches occasional and brief. Skip them entirely when they add little. Animation, humor, cuteness and dance leave the medium open. Preserve a supplied character's design and honor any explicit style or exclusion within its requested scope.
+
+Use [the whole-film check](references/art-direction.md#keep-accents-in-proportion) before expanding a pilot and when reviewing the cut. Compare recent work when available.
+
 ## Direct the hardest passage first
 
 1. State the audience's question or intended feeling. Separate observed behavior, measurements, simulations and illustration. For sensory art, name the perceptible change. For a product, inspect the actual operation, evidence and result. For a story, identify the decision and its consequence.
@@ -53,7 +59,7 @@ The table is a starting point after the premise, not a mandatory topic-to-style 
 | --- | --- |
 | Fable 风格宣传片 or requested Fable-style film | Select `fable-promo` directly. Follow [Fable direction](references/style-combinations.md#fable-direction) and its [world-production workflow](resources/techniques/fable-promo/references/world-production.md). Preserve the cadence and match cuts. Rebuild the visual worlds for this subject. A product name alone does not select this style. |
 | 炫技宣传片, fast showreel, music-led spectacle | Use [spectacle standards](references/spectacle-promos.md) and [music-led direction](references/style-combinations.md#music-led-spectacles). Vary rhythm through action. Keep technique names, counters, recurring corner labels and coverage notes off screen. For “all skills”, combine complementary actions and record coverage outside the film. Default to no explanatory voice or subtitles. Preserve requested accessibility captions, factual labels and necessary UI. |
-| 虚拟角色, comedy, replacement, anime, dance | Use `elastic-character-performance` and [character direction](references/character-direction.md). Inspect supports, rig, gaze, reach and reactions. Keep a mature tone for this owner, including [voice promos](references/feedback/voice-casting.json). Preserve requested cuteness. Verify articulated performance and lip timing on the hardest exchange. |
+| 虚拟角色, character comedy, replacement, dance | Use `elastic-character-performance` and [character direction](references/character-direction.md) for the acting. Choose the look separately. Inspect supports, rig, gaze, reach and reactions. Keep a mature tone, including in [voice promos](references/feedback/voice-casting.json). Preserve requested cuteness. Verify lip timing on the hardest exchange. |
 | 实景角色喜剧, 真人与动画互动, POV cartoon comedy | Read [live-action character comedy](resources/techniques/elastic-character-performance/references/live-action-comedy.md). Stage one shared action with the camera operator, track the prop through occlusion and keep the consequence visible when the view returns. |
 | 机甲出场, heavy machines, action montage | Use [weight and action editing](references/scene-direction.md#direct-large-machines-and-action-montages). Show which support takes the load and what keeps moving. |
 | 写实雨窗, 雨刷, 挡风玻璃, rain on glass | Use [rain on glass](resources/techniques/scientific-macro-cinema/references/rain-on-glass.md) in `scientific-macro-cinema`. Check the inverted view inside a bead, the cleared arc, the focus handoff and the delay from lightning to thunder. |

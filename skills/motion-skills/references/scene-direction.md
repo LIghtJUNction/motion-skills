@@ -68,7 +68,9 @@ For the routing helper, derive `subtitle-collage` for the primary text-led compo
 
 ## Direct illustrated essays
 
-For 插画叙事、情绪短片、图文共同讲述 or an illustrated essay, compose `elastic-character-performance` with `soft-type-reveals` and read [illustrated essays](../resources/techniques/elastic-character-performance/references/illustrated-essays.md). Establish a concrete question, an observable action or comparison, and a changed interpretation. Choose the acting medium for the brief, preserve character and object identity, and give picture and wording different jobs.
+For 情绪短片, choose the medium from the feeling and the action. A change of focus, an empty space or a sound off screen can carry the moment.
+
+For 插画叙事 or an essay built around a drawn character and text, compose `elastic-character-performance` with `soft-type-reveals` and read [illustrated essays](../resources/techniques/elastic-character-performance/references/illustrated-essays.md). Establish a concrete question, an observable action or comparison, and a changed interpretation. Choose the acting medium for the brief, preserve character and object identity, and give picture and wording different jobs.
 
 Plan where attention should gather, alternate or divide. Use the existing `character-action` goal when an inspected, available character plan, rig or performance contract supports the scene; use `subtitle-collage` when the text carries the primary argument and `typography` for supporting words. Let the image and text share or exchange attention as the passage develops. Add `sound-design` for requested audio with an inspected production plan or picture, and `soundtrack` only for original composition.
 

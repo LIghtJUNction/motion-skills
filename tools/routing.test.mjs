@@ -795,6 +795,31 @@ test('live-action comedy needs a performance input and keeps sound and learning 
   assert.deepEqual(ids(route({ ...brief, prompt: '把这个拍法更新到 motion skills' })), ['create-motion-skill']);
 });
 
+test('performance goals preserve the scope of a visual choice', () => {
+  const assets = [asset('character-rig')];
+  const dance = { goals: ['character-dance'], assets };
+  const neutral = route({ ...dance, prompt: '舞者依次入场，动作俏皮，避免卡通感' });
+  assert.deepEqual(ids(neutral), ['elastic-character-performance']);
+  assert.equal(neutral.style, undefined);
+  assert.equal(neutral.art_direction, undefined);
+
+  const accent = 'Keep the stage in natural light. Draw one line at touchdown and clear it as the heel settles.';
+  const mixed = route({ ...dance, art_direction: accent });
+  assert.equal(mixed.art_direction, accent);
+  assert.equal(mixed.style, undefined);
+  assert.deepEqual(mixed.requirements, []);
+
+  for (const style of ['依次入场群舞', 'Q版群舞', 'anime dance']) {
+    const result = route({ ...dance, style });
+    assert.equal(result.style, style);
+    assert.deepEqual(result.proposals.map(p => p.goal), ['character-dance']);
+    assert.deepEqual(ids(result), ids(neutral));
+  }
+  const dialogue = route({ style: '虚拟角色', goals: ['character-dialogue'], assets });
+  assert.deepEqual(dialogue.proposals.map(p => p.goal), ['character-dialogue']);
+  assert.equal(route({ ...dance, mode: 'create-skill', style: 'Q版群舞' }).style, undefined);
+});
+
 test('cartoon ensemble directions require inspected performance inputs and respect exclusions', () => {
   const aliases = ['可爱动漫', '可爱卡通', '动漫群舞', '卡通群舞', '依次入场群舞', 'Q版群舞', 'chibi ensemble', 'cute cartoon ensemble', 'anime dance'];
   for (const style of aliases) {

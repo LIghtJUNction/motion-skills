@@ -2,7 +2,7 @@
 
 # Character Performance
 
-Direct a recognizable actor through an observable action and changed world state. Keep the existing package ID for compatibility; its performance method also supports rigid, articulated and drawn characters. Use squash and stretch only when the character's construction permits it.
+Direct a recognizable actor through an observable action and changed world state. Keep the existing package ID for compatibility; its performance method also supports rigid, articulated and drawn characters. Preserve the supplied design. For an open brief, play the action through gaze, weight transfer, contact and timing. Keep any anime or cartoon accents brief and occasional unless the brief calls for that look. Use squash and stretch only when the character's construction permits it.
 
 ## Establish the visual and acting standard
 
@@ -16,9 +16,11 @@ For a character showcase, [test the lead through the climax](references/characte
 
 For 实景角色喜剧, 真人与动画互动 or POV cartoon comedy, use [live-action character comedy](references/live-action-comedy.md) and its [editable rehearsal plan](references/live-action-rehearsal.json). Give the camera operator a decision that changes the outcome. Solve a shared grip and its occlusion on the actual plate, keep the physical consequence in view and let the camera react to a cue it can perceive. Compare a steady take. When only the observer speaks, direct the character's listening and body response.
 
-## Direct cute anime and cartoon ensembles
+## Direct ensemble movement
 
-For 可爱动漫、可爱卡通、Q版群舞、依次入场 or an expressive dance ensemble, read [cute cartoon ensembles](references/cute-cartoon-ensemble.md). Preserve the requested character art, including polished chibi proportions when appropriate. Design a cast with distinct movement personalities and a phrase that changes as performers arrive.
+For 群舞 or 依次入场, give each performer a reason to enter. Show how the group adjusts. A late arrival might take a partner's weight just as the partner loses balance. Try the phrase with a steady camera and check the shift in support before adding a reaction.
+
+For a requested style such as 可爱动漫、可爱卡通 or Q版群舞, read [cute cartoon ensembles](references/cute-cartoon-ensemble.md). Keep the specified proportions and visual finish. Give each performer a distinct movement and response.
 
 Separate musical beats, group phrases and the internal phases of each action. Carry preparation, articulated movement, support, recovery and expression into the next event; coordinate gaze, head, chest, pelvis and limbs according to the action's cause. Let hair, ears and clothing follow the main motion and settle. Keep shared accents readable while varying gestures, effort and responses across the cast.
 
@@ -28,11 +30,11 @@ Use `character-dance` in the director's brief with an inspected character plan, 
 
 ## Direct an illustrated essay
 
-For 插画叙事、情绪短片 or a character sharing a reflective story with editorial text, read [illustrated essays](references/illustrated-essays.md). Compose with `soft-type-reveals` and requested sound methods. Ground the thought in an observable choice or changed object state, keep identity and visual treatment coherent, and assign text and action distinct work. Choose held illustration, selective animation or a fuller acting system from the brief; direct meaningful action where its result matters. Narrator voiceover alone does not require a speaking character.
+For 插画叙事 or a drawn character sharing a story with editorial text, read [illustrated essays](references/illustrated-essays.md). Compose with `soft-type-reveals` and requested sound methods. Ground the thought in an observable choice or changed object state, keep identity and visual treatment coherent, and assign text and action distinct work. Choose held illustration, selective animation or a fuller acting system from the brief; direct meaningful action where its result matters. Narrator voiceover alone does not require a speaking character.
 
 ## Direct a voiced exchange
 
-For cute cartoon conversations, character comedy or a spoken reversal, read [dialogue comedy](references/dialogue-comedy.md) and compose with `motion-sound-design`. Establish opposing intentions, audition the hardest exchange, then let the chosen takes drive mouth activity, listener reactions and captions on one clock. Distinguish amplitude-driven speech activity from phoneme-aligned articulation. Preserve the listener's changed state and deliberate silence; a bouncing portrait alone does not demonstrate body performance.
+For character comedy or a spoken reversal, read [dialogue comedy](references/dialogue-comedy.md) and compose with `motion-sound-design`. Establish opposing intentions, audition the hardest exchange, then let the chosen takes drive mouth activity, listener reactions and captions on one clock. Distinguish amplitude-driven speech activity from phoneme-aligned articulation. Preserve the listener's changed state and deliberate silence; a bouncing portrait alone does not demonstrate body performance.
 
 For cute or anime dialogue, apply the visual-age and media calibration in [dialogue comedy](references/dialogue-comedy.md#calibrate-the-characters-visual-age-and-medium). Inspect the actual cast artwork and representative composition before choosing a rig. When the user asks for supplied, generated or sourced artwork and textures, make those assets visible in the final scene; do not lower the design to a convenient procedural mascot.
 

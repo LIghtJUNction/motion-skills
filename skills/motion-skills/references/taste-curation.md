@@ -4,6 +4,8 @@ Use this review when choosing a direction, reducing a rough cut, or replacing wo
 
 ## Calibrate before judging
 
+For an open brief, apply the [whole-film check](art-direction.md#keep-accents-in-proportion) before borrowing from earlier character films. Record where an optional flourish changes the reading of the scene. Cut it when it simply repeats a familiar cartoon reaction.
+
 The [LOSS positive feedback record](feedback/loss-film.json) binds the owner's explicit praise of the complete film to the original MP4 hash. The derived preview and the assistant's observations have separate scopes. For analogous mathematical showcases, use [mathematical spectacle](mathematical-spectacle.md) to reproduce the underlying relationships, not the sample's specific glyphs, colors or shot sequence.
 
 The [Cloud Nine feedback record](feedback/cloud-nine.json) documents a high rating for the finished character film. A useful question for a new brief is whether [changing the lead](../resources/techniques/elastic-character-performance/references/character-direction.md#follow-a-change-of-lead) would reveal something the actor cannot show alone. Try a version that stays with the actor. Choose the stronger performance for this subject. Leave the original cast, palette, camera path and punchline with the original film.

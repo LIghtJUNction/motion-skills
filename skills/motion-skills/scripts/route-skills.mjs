@@ -77,7 +77,10 @@ export function routeBrief(brief, catalog, availability) {
   const artDirection = mode === 'produce' ? brief.art_direction?.trim() : undefined;
   if (mode === 'produce') {
     if (styleMatches.length === 1) {
-      const goal = styleMatches[0].routing?.goals?.[0];
+      // Several looks can use the same acting technique. Keep a declared
+      // dance or dialogue goal ahead of the technique's generic fallback.
+      const supported = styleMatches[0].routing?.goals ?? [];
+      const goal = goals.find(item => supported.includes(item)) ?? supported[0];
       if (goal) {
         const existing = goals.indexOf(goal);
         if (existing >= 0) goals.splice(existing, 1);
@@ -186,7 +189,12 @@ export function routeBrief(brief, catalog, availability) {
       ? `Ambiguous explicit style: ${brief.style}. Use a unique skill id.`
       : `Unknown explicit style: ${brief.style}. Resolve it to a registered style or an original art direction.`);
   }
+  // A technique ID alone loses the distinction between different style aliases.
+  if (styleMatches.length === 1) result.style = brief.style.trim();
   if (artDirection) result.art_direction = artDirection;
+  if (!hasStyle && !artDirection && !namedStyle) {
+    result.note += ' Where the look is open, start with the subject’s motion, materials or graphics. Keep any anime or cartoon accent brief and optional.';
+  }
   for (const id of requested) {
     const item = candidates.find(candidate => candidate.id === id);
     if (!item) result.explicit_requests.push({ id, eligible: false, reasons: ['Unknown child skill'] });
