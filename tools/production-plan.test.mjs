@@ -233,3 +233,129 @@ test('audio anchors remain inside the retained clip and cannot move it outside t
   marker.sound_cues[0].asset_anchor = 0;
   assert.equal(compilePlan(marker).sound_cues[0].at, 0.1);
 });
+
+test('readable boxes conflict only on shared frames with positive area', () => {
+  const a = { ...text(), id: 'caption', readable_until: 3, min_hold: 1 };
+  const b = { ...text(), id: 'label', readable_from: 3, min_hold: 1 };
+  const plan = { ...basic(), text: [b, a] };
+  assert.equal(validatePlan(plan).valid, true, 'a handoff reuses the same bounds');
+  b.readable_from = 2.999;
+  assert.equal(validatePlan(plan).valid, true, 'the overlap falls between frames');
+  b.readable_from = 89 / 30;
+  expectInvalid(plan, /"caption" and "label" overlap on frames 89–89/);
+  b.bounds.y = a.bounds.y + a.bounds.height;
+  assert.equal(validatePlan(plan).valid, true, 'touching edges do not cover pixels');
+  b.bounds.y -= 1;
+  expectInvalid(plan, /overlap on frames/);
+  b.bounds.x += b.bounds.width;
+  assert.equal(validatePlan(plan).valid, true);
+});
+
+test('intentional lettering layers share a named exception without hiding another caption', () => {
+  const plan = { ...basic(), text: [text(), { ...text(), id: 'inlay', overlap_group: 'wordmark' }] };
+  expectInvalid(plan, /overlap on frames/);
+  plan.text[0].overlap_group = ' ';
+  expectInvalid(plan, /overlap_group/);
+  plan.text[0].overlap_group = 'wordmark';
+  assert.equal(compilePlan(plan).text.length, 2);
+  plan.text.push({ ...text(), id: 'captions', overlap_group: 'translation' });
+  expectInvalid(plan, /"captions" overlap/);
+});
+
+test('every shot owns its midpoint and at least one timestamp, even at fractional rates', () => {
+  const plan = basic(), fps = 30000 / 1001;
+  plan.video.fps = '30000/1001';
+  const shot = plan.shots[0];
+  shot.end = 1 / fps;
+  plan.shots.push({ ...shot, id: 'next', start: shot.end, end: 6 });
+  assert(compilePlan(plan).samples[0].reasons.includes('shot:single:midpoint'));
+  plan.shots[1].end = 1.1 / fps;
+  plan.shots.push({ ...shot, id: 'flash', start: 1.1 / fps, end: 1.8 / fps },
+    { ...shot, id: 'rest', start: 1.8 / fps, end: 6 });
+  expectInvalid(plan, /shots\[2\] has no encoded frame/);
+});
+
+function storyPlan() {
+  const plan = basic();
+  plan.shots[0].end = 4;
+  plan.shots.push({ ...plan.shots[0], id: 'result', start: 4, end: 6 });
+  plan.events = [
+    { id: 'open', at: 4, kind: 'result' }, { id: 'release', at: 2, kind: 'action' },
+    { id: 'fade', at: 5.4, kind: 'transition' },
+  ];
+  plan.story_beats = [
+    { event: 'release', visible: 'The latch lifts clear.', min_hold: 1 },
+    { event: 'open', visible: 'The door opens.', until: 'fade', min_hold: 1.4 },
+  ];
+  return plan;
+}
+
+test('story samples remain inside the shot and stop before the first obscured frame', () => {
+  const plan = storyPlan(), before = structuredClone(plan);
+  const compiled = compilePlan(plan);
+  assert.deepEqual(plan, before);
+  assert.deepEqual(compiled.story_beats.map(b => [b.shot, b.first_frame, b.last_frame]), [
+    ['single', 60, 119], ['result', 120, 161],
+  ]);
+  const frames = compiled.samples.filter(s => s.reasons.some(r => r.startsWith('story:open:')));
+  assert.deepEqual(frames.map(s => s.frame), [120, 140, 161]);
+  assert(frames[0].reasons.includes('event:open:nearest'));
+  assert.equal(compilePlan(basic()).story_beats, undefined);
+});
+
+test('a cut, a new beat, a fade or the end cannot inflate visible time', () => {
+  const plan = storyPlan();
+  plan.story_beats[0].min_hold = 2.01;
+  expectInvalid(plan, /release.*shorter than min_hold/);
+  plan.story_beats[0].min_hold = 1;
+  plan.events[0].at = 2.25;
+  expectInvalid(plan, /release.*Found 8 frames/);
+  plan.events[0].at = 4;
+  plan.events[2].at = 5;
+  expectInvalid(plan, /open.*Found 30 frames/);
+  delete plan.story_beats[1].until;
+  plan.events[0].at = 5.98;
+  expectInvalid(plan, /open.*Found 0 frames/);
+  plan.events[0].at = 6;
+  expectInvalid(plan, /no encoded frame/);
+});
+
+test('story budgets survive fractional rates and reject subframe shortfalls', () => {
+  const plan = storyPlan(), fps = 30000 / 1001;
+  plan.video.fps = '30000/1001';
+  plan.events[0].at = 122 / fps;
+  plan.events[2].at = 164 / fps;
+  plan.story_beats[1].min_hold = 42 / fps;
+  assert.equal(compilePlan(plan).story_beats[1].last_frame, 163);
+  plan.events[0].at = 122.1 / fps;
+  plan.story_beats[1].min_hold = 41.8 / fps;
+  expectInvalid(plan, /Found 41 frames, need 42/);
+});
+
+test('invalid story evidence, budgets, event references and order are reported', () => {
+  for (const story_beats of [null, {}, [null], [...storyPlan().story_beats].reverse()]) {
+    expectInvalid({ ...storyPlan(), story_beats }, /story_beats/);
+  }
+  for (const change of [{ event: 'unknown' }, { visible: ' ' }, { min_hold: 0 }, { min_hold: '1' },
+    { min_hold: Infinity }, { until: 'missing' }, { until: 'fade' }, { until: 'release' }]) {
+    const plan = storyPlan();
+    Object.assign(plan.story_beats[0], change);
+    expectInvalid(plan, /story_beats\[0\]/);
+  }
+});
+
+test('a fractional readable interval must supply the requested number of frames', () => {
+  const cue = { ...text(), readable_from: 1.01, readable_until: 1.12, min_hold: 0.11 };
+  expectInvalid({ ...basic(), text: [cue] }, /too few readable frames/);
+  cue.readable_until = 1.14;
+  assert.equal(validatePlan({ ...basic(), text: [cue] }).valid, true);
+});
+
+test('a beat at a computed shot boundary belongs to the incoming shot', () => {
+  const plan = storyPlan();
+  plan.shots[0].end = plan.shots[1].start = 0.1 + 0.2;
+  plan.events[1].at = 0.3;
+  const [beat] = compilePlan(plan).story_beats;
+  assert.equal(beat.shot, 'result');
+  assert.equal(beat.first_frame, 9);
+});

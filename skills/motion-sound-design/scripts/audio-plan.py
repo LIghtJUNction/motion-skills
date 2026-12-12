@@ -219,11 +219,45 @@ def render(schedule, output):
             "technical_inspection": "not-performed", "listening_review": "not-reviewed"}
 
 
+def mono_comparison(metadata, rate):
+    """Compare mean channel power with the power of (L+R)/2 in decoded time."""
+    windows, start = [], 0
+    for block in re.split(r"^frame:", metadata, flags=re.MULTILINE)[1:]:
+        fields = dict(re.findall(r"^lavfi\.astats\.([^=\n]+)=(\S+)", block, re.MULTILINE))
+        count = int(float(fields["Overall.Number_of_samples"]))
+        levels = [float(fields[f"{channel}.RMS_level"]) for channel in (1, 2, 3)]
+        require(0 < count <= rate and all(math.isfinite(x) or x == -math.inf for x in levels),
+                "Invalid FFmpeg mono comparison data.")
+        left, right, mono = levels
+        power = (10 ** (left / 10) + 10 ** (right / 10)) / 2
+        stereo_db = 10 * math.log10(power) if power else None
+        mono_db = mono if math.isfinite(mono) else None
+        windows.append({
+            "start_seconds": start / rate, "end_seconds": (start + count) / rate,
+            "stereo_rms_dbfs": stereo_db, "mono_rms_dbfs": mono_db,
+            "loss_db": round(stereo_db - mono_db, 6) if power and mono_db is not None else None,
+            "cancelled": bool(power) and mono_db is None,
+        })
+        start += count
+    require(windows, "FFmpeg returned no mono comparison windows.")
+    return {"clock": "decoded sample zero", "mix": "(L+R)/2", "windows": windows}
+
+
 def inspect(path):
     path = Path(path).resolve()
     data, stream = probe(path)
-    result = run(["ffmpeg", "-hide_banner", "-nostdin", "-i", str(path), "-map", "0:a:0", "-vn",
-                  "-af", "loudnorm=print_format=json", "-f", "null", "-"])
+    rate = int(stream["sample_rate"])
+    stereo = stream.get("channels") == 2
+    filters = ["-map", "0:a:0", "-af", "loudnorm=print_format=json"]
+    if stereo:
+        # Measure the unprocessed channels and their mono sum in one decode.
+        graph = ("[0:a:0]asplit[full][pair];[full]loudnorm=print_format=json[out];"
+                 f"[pair]aformat=sample_fmts=dblp:sample_rates={rate},asetnsamples=n={rate}:p=0,"
+                 "pan=3.0|c0=c0|c1=c1|c2=0.5*c0+0.5*c1,"
+                 "astats=metadata=1:reset=1:measure_perchannel=RMS_level:measure_overall=Number_of_samples,"
+                 "ametadata=mode=print:file=-,anullsink")
+        filters = ["-filter_complex", graph, "-map", "[out]"]
+    result = run(["ffmpeg", "-hide_banner", "-nostdin", "-i", str(path), *filters, "-vn", "-f", "null", "-"])
     blocks = re.findall(r'\{\s*"input_i"\s*:[^{}]+\}', result.stderr, re.DOTALL)
     require(bool(blocks), "FFmpeg returned no input loudness measurement.")
     raw = json.loads(blocks[-1])
@@ -232,7 +266,8 @@ def inspect(path):
         return value if math.isfinite(value) else None
     integrated, peak = measurement("input_i"), measurement("input_tp")
     return {"status": "measured", "media": str(path), "selected_audio_stream": stream.get("index"),
-            "codec": stream.get("codec_name"), "sample_rate": int(stream["sample_rate"]),
+            "codec": stream.get("codec_name"), "sample_rate": rate,
+            "mono_fold_down": mono_comparison(result.stdout, rate) if stereo else None,
             "channels": stream.get("channels"), "channel_layout": stream.get("channel_layout"),
             "audio_start_time": stream.get("start_time"), "audio_duration": stream.get("duration"),
             "container_duration": data.get("format", {}).get("duration"),

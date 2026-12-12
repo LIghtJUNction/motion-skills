@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "cd73424d1d4350d5109cfe381f5a6501ca45d623dc043804295f9b912bdc9880",
+  "catalogDigest": "d0950409f02d001e9906b47b198f33fea9ae2e285d7b091969eeec0182f5ef88",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -1964,7 +1964,7 @@
     },
     {
       "id": "motion-sound-design",
-      "version": "0.4.4",
+      "version": "0.4.5",
       "entry": "techniques/motion-sound-design/REFERENCE.md",
       "files": [
         {
@@ -2011,9 +2011,9 @@
         },
         {
           "path": "references/audio-plan.md",
-          "sha256": "ce5ef5071241354a60d3c1530dd7eea7e5860d81765ff9708b0e1128e1aa0458",
+          "sha256": "a2deb8cda82280c0b2664174555c45541cd0df3bba41f3dcb24c8c2c8889e5a4",
           "source": "references/audio-plan.md",
-          "sourceSha256": "ce5ef5071241354a60d3c1530dd7eea7e5860d81765ff9708b0e1128e1aa0458"
+          "sourceSha256": "a2deb8cda82280c0b2664174555c45541cd0df3bba41f3dcb24c8c2c8889e5a4"
         },
         {
           "path": "references/character-dialogue.md",
@@ -2113,9 +2113,9 @@
         },
         {
           "path": "scripts/audio-plan.py",
-          "sha256": "a24346488b9f07492c032c90746c12a61e5d6193acf7005ee616fc6382f9049a",
+          "sha256": "a83fa6ec6e379d59297915e7b1321c4d6d10dc8631461a61d7d3469bf91b4c8d",
           "source": "scripts/audio-plan.py",
-          "sourceSha256": "a24346488b9f07492c032c90746c12a61e5d6193acf7005ee616fc6382f9049a"
+          "sourceSha256": "a83fa6ec6e379d59297915e7b1321c4d6d10dc8631461a61d7d3469bf91b4c8d"
         },
         {
           "path": "scripts/narration-captions.py",
@@ -2143,9 +2143,9 @@
         },
         {
           "path": "scripts/test_audio_plan.py",
-          "sha256": "c93ec34795b6b65d201f26b4a844777559d66c84c6dcfa31a961ecdef1b7b29b",
+          "sha256": "6d4658029414ec2d06b7e4b849b36d735021f865f59f331ef905767df4b18cf6",
           "source": "scripts/test_audio_plan.py",
-          "sourceSha256": "c93ec34795b6b65d201f26b4a844777559d66c84c6dcfa31a961ecdef1b7b29b"
+          "sourceSha256": "6d4658029414ec2d06b7e4b849b36d735021f865f59f331ef905767df4b18cf6"
         },
         {
           "path": "scripts/test_narration_captions.py",
@@ -2203,9 +2203,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "6c480a8807af29477e6ff9e0b668de4b38169607722a8be394514d43b98664f5",
+          "sha256": "9647c6bced685139769a61a13c24380432cf589ab1698ba8d367ac31e7597c9c",
           "source": "SKILL.md",
-          "sourceSha256": "e377b5f007100de14451d681a009579921d531ac438977caa621fd5f8d79dbb8"
+          "sourceSha256": "b01d4090dd9f96f1dca0f995b22080b71f4ae7948950f2c598e75ff517bfb74e"
         }
       ]
     },

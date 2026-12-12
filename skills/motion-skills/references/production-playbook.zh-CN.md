@@ -4,6 +4,9 @@
 
 | 当前问题 | 先做的决定 | 详细方法 |
 | --- | --- | --- |
+| 微电影看不懂、结尾仓促 | 先剪出选择和回应，用 `story_beats` 记录结果最早看清的时刻。在抽帧页先看画面，再展开导演备注，最后按正常速度回看片尾 | [微电影与收尾](short-film.md) |
+| 字幕重叠 | 用最终排版的坐标检查同帧可读区域。分别开关播放器外挂字幕，确认没有与压制字幕重复显示 | [字幕区域和时间](production-plan.md#measure-the-readable-state) |
+| 手机外放丢声 | 查看 `mono_fold_down.windows`，定位左右声道相加后声音抵消的时段，再分别听人声、音乐和音效 | [音频检查](../resources/techniques/motion-sound-design/references/audio-plan.md) |
 | 动作不够可信、声音过密 | 确定接触、确认与余韵的主次，把攻击锚点接到共享事件；比较撤掉声音的版本 | [动作音效实验](../resources/techniques/motion-sound-design/references/action-sound-lab.zh-CN.md) |
 | 遮挡、粒子与反光争夺主体 | 主体与遮罩同坐标，固定前后层次与接剪锚点；先让无粒子版成立 | [场景驱动合成](vfx-compositing/production.md) |
 | 中文旁白机械、慢、像朗读 | 给说话一个真实理由，同句连贯 A/B，先听再选，再按实测重音锁定画面与字幕 | [中文自然配音](../resources/techniques/motion-sound-design/references/natural-mandarin-direction.md) |

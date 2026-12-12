@@ -120,7 +120,7 @@ Choose an output loudness and true-peak ceiling from the actual destination's cu
 
 Render, inspect and listen to the actual encoded delivery. Recheck after AAC or another delivery encoding, after retiming, and after any mix change that affects the reviewed passage. Check the final frame and complete tail instead of using an export option that hides a short audio source.
 
-Use the [audio-plan helper](references/audio-plan.md) to compile shared cue times, render the supplied local audio assets and inspect media measurements. Follow its manifest contract for source trims and mix controls. Perform listening review separately.
+Use the [audio-plan helper](references/audio-plan.md) to compile shared cue times, render the supplied local audio assets and inspect media measurements. Follow its manifest contract for source trims and mix controls. For stereo delivery, replay the windows with cancellation or a large level drop in `mono_fold_down`. Check the foreground on a single speaker even if the overall loudness looks right.
 
 ## Acceptance and delivery
 

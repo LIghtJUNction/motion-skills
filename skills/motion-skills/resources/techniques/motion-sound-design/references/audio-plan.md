@@ -123,6 +123,10 @@ The float WAV preserves over-range sums for inspection. It is an intermediate mi
 
 `inspect` reports input integrated loudness, true peak, loudness range, metadata and an over-zero true-peak flag. It uses FFmpeg `loudnorm` input statistics while discarding the processed output. It does not replace or alter the input file. A silent or below-gate measurement uses JSON `null` for unavailable values; `digital_silence` is based on the peak measurement, not on integrated loudness alone.
 
+For two-channel media, check `mono_fold_down.windows` before playing the mix on a phone. Each one-second window compares the mean power of the two channels with the power of their average `(L+R)/2`. Times start at decoded sample zero. The last window includes only the remaining samples. Other channel counts return `mono_fold_down: null`.
+
+A positive `loss_db` measures the drop in RMS level when summed to mono. Identical channels lose 0 dB. A signal in just one channel loses about 3 dB. If a nonzero pair sums to silence, `cancelled` is true and both mono level and loss are null. For silent input, `cancelled` is false and loss is null. Listen across large drops with the voice, music and effects isolated in turn. Check polarity, widening and delayed copies on the affected stem before changing gain. Brief losses can hide inside a window, and a steady music bed can hide a missing voice.
+
 The report leaves intelligibility, pronunciation, sound alignment, mix balance and mono/mobile review as `not-reviewed`. Complete those judgments by listening to the encoded result. Short clips may have unavailable or unrepresentative integrated loudness and range; choose acceptance targets from the destination and brief instead of copying the example numbers.
 
 ## Executable verification

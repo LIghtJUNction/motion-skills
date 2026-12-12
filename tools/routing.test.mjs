@@ -404,6 +404,12 @@ test('copying only the director supports listing, routing, helpers and all local
         const path = resolve(dirname(file), decodeURIComponent(target));
         assert(path === installed || path.startsWith(installed + sep), `${file}: dependency escapes the installed package: ${raw}`);
         assert(statSync(path), `${file}: missing packaged dependency: ${raw}`);
+        // The director routes by section. A valid filename can still hide a stale destination.
+        if (file === join(installed, 'SKILL.md') && raw.includes('.md#')) {
+          const headings = [...readFileSync(path, 'utf8').matchAll(/^#+ (.+)$/gm)]
+            .map(([, heading]) => heading.toLowerCase().replace(/[^\p{L}\p{N} _-]/gu, '').replaceAll(' ', '-'));
+          assert(headings.includes(decodeURIComponent(raw.split('#')[1])), `Missing director section: ${raw}`);
+        }
       }
     }
   } finally { rmSync(dir, { recursive: true, force: true }); }
@@ -702,6 +708,33 @@ test('updating motion methods selects authoring unless an explicit mode override
   ]) {
     assert.equal(route({ prompt, goals: ['subtitle-collage'] }).mode, 'produce');
   }
+});
+
+test('film revisions keep Motion Skills as the tool while method revisions select the author', () => {
+  const art_direction = 'Trace the change in a single locked view.';
+  for (const prompt of [
+    '改进这部微电影并用 motion skills 制作', '制作一个短片使用 $motion-skills',
+    '更新这条宣传片，借助 motion skills 调整结尾', '优化 motion skills 制作的微电影',
+    '改进这部短片 using Motion Skills', 'Improve the Motion Skills short film',
+    'Revise this film with Motion Skills', '不要优化 motion skills，只调整结尾',
+    'Do not improve $motion-skills. Revise the ending.',
+  ]) {
+    const result = route({ prompt, art_direction });
+    assert.equal(result.mode, 'produce', prompt);
+    assert.equal(result.art_direction, art_direction);
+    assert.deepEqual(result.requirements, []);
+    assert.deepEqual(result.proposals, []);
+  }
+  for (const prompt of [
+    '迭代改进motion skills,提高技能质量', '优化 $motion-skills', '提高 motion skills 的质量',
+    '制作一个可复用技能', '新增一个短片剪辑技能', 'Improve $motion-skills for short films',
+    'Use this film to refine the existing motion skill', '改进 motion skills 的视频剪辑能力',
+    '制作一个可复用 motion skill', '用 motion skills 做片之后，继续更新 motion skills',
+  ]) {
+    assert.deepEqual(ids(route({ prompt, art_direction })), ['create-motion-skill'], prompt);
+    assert.equal(route({ prompt, mode: 'produce', art_direction }).mode, 'produce');
+  }
+  assert.deepEqual(ids(route({ prompt: '改进这部 Fable 风格微电影并用 motion skills 制作' })), ['fable-promo']);
 });
 
 test('loading feedback requires inspected state events and keeps exclusions', () => {

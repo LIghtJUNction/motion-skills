@@ -380,3 +380,31 @@ test('a one-frame delivery leaves temporal comparisons unmeasured', { skip: !has
     assert.equal(result.report.sampling.completed, 1);
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
+
+test('the story strip shows the planned frames before disclosing the intended result', { skip: !hasFFmpeg }, () => {
+  const dir = mkdtempSync(join(tmpdir(), 'motion story '));
+  try {
+    const video = join(dir, 'beat.mp4');
+    encode(video);
+    const input = plan();
+    input.events.push({ id: 'fade', kind: 'exit', at: 11 / 12 });
+    input.story_beats = [{ event: 'result', visible: 'Green <script> & light', until: 'fade', min_hold: 0.4 }];
+    const result = runCLI(dir, 'story', video, input, { probeOnly: false });
+    assert.equal(result.status, 0, result.stderr);
+    const [beat] = result.report.plan.story_beats;
+    assert.deepEqual([beat.first_frame, beat.last_frame], [6, 10]);
+    const html = readFileSync(join(result.out, 'contact-sheet.html'), 'utf8');
+    const strip = html.split('<h2>Story beats</h2>')[1].split('</section>')[0];
+    assert.deepEqual([...strip.matchAll(/alt="Frame (\d+)"/g)].map(m => Number(m[1])), [6, 8, 10]);
+    assert.match(strip, /<details><summary>Show planned change<\/summary><p>Green &lt;script&gt; &amp; light<\/p>/);
+    assert.equal(result.report.visual.status, 'not-reviewed');
+    const probe = runCLI(dir, 'metadata', video, input);
+    assert.equal(probe.report.sampling.status, 'not-requested');
+    assert(!existsSync(join(probe.out, 'contact-sheet.html')));
+    input.story_beats[0].min_hold = 0.5;
+    const rejected = runCLI(dir, 'truncated', video, input, { probeOnly: false });
+    assert.equal(rejected.status, 1);
+    assert.equal(rejected.report.technical.phase, 'plan');
+    assert.equal(rejected.report.sampling.status, 'blocked');
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});

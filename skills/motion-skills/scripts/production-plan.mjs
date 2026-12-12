@@ -37,7 +37,84 @@ export function parseFps(value) {
   return result;
 }
 
-export function validatePlan(plan) {
+// Frames are indexed at their presentation timestamps. End is exclusive.
+function frameRange(start, end, fps, frameCount) {
+  const first = Math.ceil(nearInteger(start * fps));
+  const last = Math.min(frameCount, Math.ceil(nearInteger(end * fps))) - 1;
+  return { first, last };
+}
+
+const requiredFrames = (seconds, fps) => Math.max(1, Math.ceil(nearInteger(seconds * fps)));
+
+function checkTextPlacement(items, fps, frameCount, errors) {
+  const ranges = items.map(item => ({
+    ...frameRange(item.readable_from, item.readable_until, fps, frameCount), item,
+  })).sort((a, b) => a.first - b.first);
+  for (let i = 0; i < ranges.length; i++) {
+    const { item: left, last } = ranges[i];
+    for (let j = i + 1; j < ranges.length && ranges[j].first <= last; j++) {
+      const { item: right, first } = ranges[j];
+      if (left.overlap_group && left.overlap_group === right.overlap_group) continue;
+      const a = left.bounds, b = right.bounds;
+      if (a.x + a.width <= b.x || b.x + b.width <= a.x || a.y + a.height <= b.y || b.y + b.height <= a.y) continue;
+      errors.push(`Readable text ${JSON.stringify(left.id)} and ${JSON.stringify(right.id)} overlap on frames ${first}–${Math.min(last, ranges[j].last)}. Separate their bounds or timing.`);
+    }
+  }
+}
+
+// A beat begins when its evidence first reads. Neither another beat nor a cut
+// may supply the frames missing from this one.
+function resolveStory(beats, eventTimes, shots, fps, frameCount, errors) {
+  if (beats === undefined) return [];
+  if (!Array.isArray(beats)) {
+    errors.push('story_beats must be an array when supplied.');
+    return [];
+  }
+  const resolved = [];
+  let shotIndex = 0;
+  for (const [i, beat] of beats.entries()) {
+    const path = `story_beats[${i}]`;
+    if (!record(beat)) { errors.push(`${path} must be an object.`); continue; }
+    if (!nonempty(beat.visible)) errors.push(`${path}.visible must describe the visible evidence.`);
+    if (!finite(beat.min_hold) || beat.min_hold <= 0) {
+      errors.push(`${path}.min_hold must be positive finite seconds.`);
+      continue;
+    }
+    if (!eventTimes.has(beat.event)) { errors.push(`${path}.event must name a known event.`); continue; }
+    const start = eventTimes.get(beat.event);
+    if (i && start <= eventTimes.get(beats[i - 1]?.event)) {
+      errors.push(`${path}.event must follow the previous beat in presentation order.`);
+      continue;
+    }
+    // Treat 0.3 and 0.1 + 0.2 as the same editorial cut.
+    while (shotIndex < shots.length && start + tolerance(start, fps) >= shots[shotIndex].end) shotIndex++;
+    const shot = shots[shotIndex];
+    if (!shot) {
+      errors.push(`${path}.event has no encoded frame before the cut.`);
+      continue;
+    }
+    const next = eventTimes.get(beats[i + 1]?.event);
+    let end = Math.min(shot.end, next ?? shot.end);
+    if (beat.until !== undefined) {
+      const until = eventTimes.get(beat.until);
+      if (until === undefined || until <= start || until > end + tolerance(end, fps)) {
+        errors.push(`${path}.until must name a later event at or before the next beat or cut.`);
+        continue;
+      }
+      end = Math.min(end, until);
+    }
+    const { first, last } = frameRange(start, end, fps, frameCount);
+    const needed = requiredFrames(beat.min_hold, fps);
+    if (end <= start || last - first + 1 < needed || end - start + tolerance(end, fps) < beat.min_hold) {
+      errors.push(`${path} (${beat.event}) is shorter than min_hold before ${end}s. Found ${Math.max(0, last - first + 1)} frames, need ${needed} for ${beat.min_hold}s.`);
+    }
+    resolved.push({ ...beat, shot: shot.id, start, end,
+      first_frame: first, middle_frame: first + Math.floor((last - first) / 2), last_frame: last });
+  }
+  return resolved;
+}
+
+function analyzePlan(plan) {
   const errors = [];
   if (!record(plan)) return { valid: false, errors: ['plan must be an object.'] };
   if (plan.schema_version !== 1) errors.push('schema_version must be 1.');
@@ -100,6 +177,10 @@ export function validatePlan(plan) {
     for (const key of ['purpose', 'focal_subject', 'camera_reason']) textField(shot[key], `${path}.${key}`);
     const start = timeField(shot.start, `${path}.start`), end = timeField(shot.end, `${path}.end`);
     if (start && end && shot.end <= shot.start) errors.push(`${path}.end must be after start.`);
+    if (start && end && frameCount !== undefined && shot.end > shot.start) {
+      const { first, last } = frameRange(shot.start, shot.end, fps, frameCount);
+      if (first > last) errors.push(`${path} has no encoded frame between cuts.`);
+    }
     if (index === 0 && start && Math.abs(shot.start) > eps) errors.push('shots must start at zero.');
     const previous = shots[index - 1];
     if (index > 0 && start && record(previous) && finite(previous.end) && Math.abs(shot.start - previous.end) > eps) {
@@ -144,6 +225,7 @@ export function validatePlan(plan) {
     if (!record(item)) return;
     const path = `text[${index}]`;
     textField(item.text, `${path}.text`);
+    if (item.overlap_group !== undefined) textField(item.overlap_group, `${path}.overlap_group`);
     const timesOk = ['enter', 'readable_from', 'readable_until', 'exit'].map(key => timeField(item[key], `${path}.${key}`)).every(Boolean);
     const holdOk = numberField(item.min_hold, `${path}.min_hold`, n => n > 0, 'explicit positive finite seconds');
     if (timesOk) {
@@ -154,9 +236,11 @@ export function validatePlan(plan) {
         errors.push(`${path} readable hold is shorter than min_hold; entrance/reveal time does not count.`);
       }
       if (frameCount !== undefined && fps !== undefined) {
-        const first = Math.ceil(nearInteger(item.readable_from * fps));
-        const last = Math.min(frameCount - 1, Math.ceil(nearInteger(item.readable_until * fps)) - 1);
+        const { first, last } = frameRange(item.readable_from, item.readable_until, fps, frameCount);
         if (first > last) errors.push(`${path} has no encoded frame inside its readable interval.`);
+        else if (holdOk && last - first + 1 < requiredFrames(item.min_hold, fps)) {
+          errors.push(`${path} has too few readable frames for min_hold at ${fps} fps.`);
+        }
       }
     }
     if (!record(item.bounds)) { errors.push(`${path}.bounds must be an object.`); return; }
@@ -168,11 +252,19 @@ export function validatePlan(plan) {
       if (finite(video.height) && b.y + b.height > video.height + 1e-7) errors.push(`${path}.bounds is clipped vertically.`);
     }
   });
-  return { valid: errors.length === 0, errors };
+  if (errors.length) return { valid: false, errors };
+  checkTextPlacement(texts, fps, frameCount, errors);
+  const story = resolveStory(plan.story_beats, eventTimes, shots, fps, frameCount, errors);
+  return { valid: errors.length === 0, errors, story };
+}
+
+export function validatePlan(plan) {
+  const { valid, errors } = analyzePlan(plan);
+  return { valid, errors };
 }
 
 export function compilePlan(plan) {
-  const result = validatePlan(plan);
+  const result = analyzePlan(plan);
   if (!result.valid) throw new Error(`Invalid production plan:\n${result.errors.join('\n')}`);
   const copy = structuredClone(plan), video = { ...copy.video, fps: parseFps(copy.video.fps) };
   const frameCount = Math.round(nearInteger(video.duration * video.fps));
@@ -202,23 +294,30 @@ export function compilePlan(plan) {
   for (const shot of copy.shots) {
     around(shot.start, `shot:${shot.id}:start`);
     around(shot.end, `shot:${shot.id}:end`);
-    add(Math.round(nearInteger((shot.start + (shot.end - shot.start) / 2) * video.fps)), `shot:${shot.id}:midpoint`);
+    const { first, last } = frameRange(shot.start, shot.end, video.fps, frameCount);
+    const middle = Math.round(nearInteger((shot.start + (shot.end - shot.start) / 2) * video.fps));
+    add(Math.max(first, Math.min(last, middle)), `shot:${shot.id}:midpoint`);
   }
   for (const event of copy.events) around(event.at, `event:${event.id}`);
   for (const cue of sound_cues.filter(item => item.asset_anchor > 0)) {
     around(cue.at, `sound:${cue.id}:clip-start`);
     around(cue.anchor_at, `sound:${cue.id}:anchor`);
   }
+  for (const beat of result.story) {
+    add(beat.first_frame, `story:${beat.event}:first`);
+    add(beat.middle_frame, `story:${beat.event}:middle`);
+    add(beat.last_frame, `story:${beat.event}:last`);
+  }
   for (const item of copy.text) {
-    const first = Math.ceil(nearInteger(item.readable_from * video.fps));
-    const last = Math.min(frameCount - 1, Math.ceil(nearInteger(item.readable_until * video.fps)) - 1);
+    const { first, last } = frameRange(item.readable_from, item.readable_until, video.fps, frameCount);
     const middle = Math.max(first, Math.min(last, Math.round(nearInteger((item.readable_from + (item.readable_until - item.readable_from) / 2) * video.fps))));
     add(first, `text:${item.id}:readable-first`);
     add(middle, `text:${item.id}:readable-middle`);
     add(last, `text:${item.id}:readable-last`);
   }
   const samples = [...frames].sort(([a], [b]) => a - b).map(([frame, reasons]) => ({ frame, seconds: frame / video.fps, reasons: [...reasons].sort() }));
-  return { video, frameCount, shots: copy.shots, events: copy.events, sound_cues, text: copy.text, samples };
+  return { video, frameCount, shots: copy.shots, events: copy.events, sound_cues, text: copy.text, samples,
+    ...(copy.story_beats !== undefined ? { story_beats: structuredClone(result.story) } : {}) };
 }
 
 async function main(args) {

@@ -31,6 +31,10 @@
     { "id": "contact", "at": 2.5, "kind": "alignment-complete" },
     { "id": "detail", "at": 7, "kind": "detail-reached" }
   ],
+  "story_beats": [
+    { "event": "contact", "visible": "The moving edge meets the guide.", "min_hold": 0.6 },
+    { "event": "detail", "visible": "The close view shows both edges staying together.", "min_hold": 1.2 }
+  ],
   "sound_cues": [
     { "id": "contact-sound", "event": "contact", "duration": 0.18 }
   ],

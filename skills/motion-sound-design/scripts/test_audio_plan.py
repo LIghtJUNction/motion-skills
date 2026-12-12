@@ -180,7 +180,39 @@ class EncodedAudioTests(unittest.TestCase):
         self.assertIsInstance(report["integrated_lufs"], float)
         self.assertTrue(all(value == "not-reviewed" for value in report["listening_review"].values()))
         self.assertFalse(report["digital_silence"])
+        self.assertAlmostEqual(report["mono_fold_down"]["windows"][0]["loss_db"], 0, delta=0.1)
         self.assertNotIn("output_i", report)
+
+    def test_mono_comparison_locates_cancellation_and_preserves_partial_tail(self):
+        path = self.root / "polarity change.wav"
+        # Identical channels, opposite channels, then a left-only tail.
+        with wave.open(str(path), "wb") as output:
+            output.setparams((2, 2, RATE, 0, "NONE", "not compressed"))
+            for right, count in ((8000, RATE), (-8000, RATE), (0, RATE // 4)):
+                pcm = array.array("h", [8000, right, -8000, -right]) * (count // 2)
+                if sys.byteorder != "little":
+                    pcm.byteswap()
+                output.writeframes(pcm.tobytes())
+        report = audio.inspect(path)
+        self.assertFalse(report["digital_silence"])
+        intact, lost, tail = report["mono_fold_down"]["windows"]
+        self.assertAlmostEqual(intact["loss_db"], 0, places=5)
+        self.assertEqual(intact["stereo_rms_dbfs"], lost["stereo_rms_dbfs"])
+        self.assertTrue(lost["cancelled"])
+        self.assertIsNone(lost["loss_db"])
+        self.assertIsNone(lost["mono_rms_dbfs"])
+        self.assertEqual((lost["start_seconds"], lost["end_seconds"]), (1, 2))
+        self.assertEqual(tail["end_seconds"], 2.25)
+        self.assertAlmostEqual(tail["loss_db"], 3.0103, places=4)
+        self.assertEqual(report["listening_review"]["mono_mobile"], "not-reviewed")
+        json.dumps(report, allow_nan=False)
+
+    def test_mono_source_skips_stereo_comparison(self):
+        path = self.root / "single channel.wav"
+        with wave.open(str(path), "wb") as output:
+            output.setparams((1, 2, RATE, 0, "NONE", "not compressed"))
+            output.writeframes(bytes(2 * RATE))
+        self.assertIsNone(audio.inspect(path)["mono_fold_down"])
 
     def test_silence_is_json_safe_without_fabricated_loudness(self):
         path = self.root / "silence.wav"
@@ -189,6 +221,9 @@ class EncodedAudioTests(unittest.TestCase):
         self.assertIsNone(report["integrated_lufs"])
         self.assertIsNone(report["true_peak_dbfs"])
         self.assertTrue(report["digital_silence"])
+        for window in report["mono_fold_down"]["windows"]:
+            self.assertFalse(window["cancelled"])
+            self.assertIsNone(window["loss_db"])
         json.dumps(report, allow_nan=False)
 
     def test_missing_audio_stream_is_not_an_empty_pass(self):

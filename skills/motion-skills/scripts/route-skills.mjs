@@ -34,7 +34,7 @@ function requestsFableStyle(brief) {
   const aliases = /^(?:fable|fable[- ](?:style|promo)|fable(?:[- ]style)? (?:promo|launch[- ]film)|fable\s*(?:宣传片)?风格)$/i;
   if (aliases.test(style)) return true;
   const prompt = (brief.prompt ?? '').normalize('NFKC');
-  if (!/(?:视频|宣传片|短片|片子|\b(?:promo|film|video)\b)/i.test(prompt)) return false;
+  if (!/(?:视频|宣传片|短片|微电影|片子|\b(?:promo|film|video)\b)/i.test(prompt)) return false;
   const negative = /(?:不要|不用|别用|别做|避免|无需|\b(?:not|no|don't|without)\b)[^，。！？,.;!?\n]{0,24}fable/i;
   if (negative.test(prompt)) return false;
   return /\bfable\b\s*(?:[-–—]\s*)?(?:style|风格|宣传片\s*风格)/i.test(prompt) ||
@@ -42,12 +42,19 @@ function requestsFableStyle(brief) {
 }
 
 function requestsSkillAuthoring(prompt = '') {
-  prompt = prompt.normalize('NFKC');
-  const negative = /(?:不要|不需要|无需|别|\b(?:don't|do not|no need to)\b)[^，。！？,.;!?\n]{0,24}(?:创建|新增|添加|编写|制作|开发|提取|封装|更新|改进|完善|修订|迭代|create|add|author|build|write|develop|extract|update|refine|revise|improve)[^，。！？,.;!?\n]{0,30}(?:技能|\bskills?\b)/i;
+  // In a revision brief the package can be the tool ("用 motion skills") or
+  // describe the existing cut ("Motion Skills short film"). Neither is a
+  // request to edit the package. Leave independent authoring clauses intact.
+  prompt = prompt.normalize('NFKC')
+    .replace(/[$/]?\bmotion[\s_-]*skills?\b/gi, 'motion skills')
+    .replace(/(?:(?<!复)用|借助|通过|\b(?:using|with|via)\b)\s*(?:(?:这套|这个|现有的?|the\s+)?\s*motion skills\b|(?:这个|这套)技能)/gi, ' ')
+    .replace(/\bmotion skills\b\s*(?:(?:制作|生成|渲染|做)的(?:微电影|短片|宣传片|成片|视频)|(?:short\s+)?(?:film|video|promo)\b)/gi, ' ');
+  const negative = /(?:不要|不需要|无需|别|\b(?:don't|do not|no need to)\b)[^，。！？,.;!?\n]{0,24}(?:创建|新增|添加|编写|制作|开发|提取|封装|更新|改进|优化|提高|提升|完善|修订|迭代|create|add|author|build|write|develop|extract|update|refine|revise|improve)[^，。！？,.;!?\n]{0,30}(?:技能|\bskills?\b)/i;
   if (negative.test(prompt)) return false;
   // Keep the object adjacent so iterating a film with Motion Skills stays in production.
-  return /迭代\s*(?:现有(?:的)?\s*)?(?:[$/]?(?:motion[\s_-]*)?skills?\b|(?:动效|动画|视频)?技能)/i.test(prompt) ||
-    /(?:创建|新增|添加|编写|开发|提取|抽取|抽离|封装|更新|改进|完善|修订|制作(?=一个|新的|新|可复用))[^，。！？,.;!?\n]{0,24}(?:技能|\bskills?\b)/i.test(prompt) ||
+  return /(?:提高|提升)\s*(?:motion skills|技能)\s*(?:的\s*)?质量/i.test(prompt) ||
+    /迭代\s*(?:现有(?:的)?\s*)?(?:[$/]?(?:motion[\s_-]*)?skills?\b|(?:动效|动画|视频)?技能)/i.test(prompt) ||
+    /(?:创建|新增|添加|编写|开发|提取|抽取|抽离|封装|更新|改进|优化|完善|修订|制作(?=一个|新的|新|可复用))[^，。！？,.;!?\n]{0,24}(?:技能|\bskills?\b)/i.test(prompt) ||
     /\b(?:create|add|author|build|write|develop|extract|update|refine|revise|improve)\s+(?:(?:a|an|the|new|existing|installed|reusable|custom|independent|motion|animation|video)\s+){0,6}skills?\b/i.test(prompt) ||
     /\b(?:turn|convert|extract)\b[^.!?,;\n]{0,60}\b(?:into|as)\s+(?:(?:a|an|new|reusable|motion|animation|video)\s+){0,5}skills?\b/i.test(prompt);
 }

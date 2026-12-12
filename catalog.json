@@ -5,14 +5,15 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.8.11",
+      "version": "0.9.0",
       "path": "skills/motion-skills",
-      "description": "Direct original films, surface mosaics, machine reveals, action montages, animated identities, interface gestures, sound-led edits, interview trailers, reflective essays and character performances. Start with the simplest effective treatment and review picture, sound and audience response separately.",
+      "description": "Direct original short films, surface mosaics, machine reveals, action montages, animated identities, interface gestures, sound-led edits, interview trailers, reflective essays and character performances. Start with the simplest effective treatment and review picture, sound and audience response separately.",
       "tags": [
         "orchestrator",
         "manual",
         "workflow",
         "production-plan",
+        "short-film",
         "delivery-inspection",
         "educational-explainer",
         "tool-selection",
@@ -1470,7 +1471,7 @@
     {
       "id": "motion-sound-design",
       "name": "Motion Sound Design",
-      "version": "0.4.4",
+      "version": "0.4.5",
       "path": "skills/motion-sound-design",
       "description": "Direct voice, dialogue and contemplative scoring; align selected takes with captions, mix material sounds and deliberate quiet, and distinguish measured from heard review.",
       "tags": [

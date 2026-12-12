@@ -4,8 +4,9 @@ Use this reference after choosing the communication goal and visual direction. S
 
 ## Choose a passage to improve
 
-| Need | First decision and practical method | Detailed method (Chinese) |
+| Need | First decision and practical method | Detailed method |
 | --- | --- | --- |
+| Abrupt ending | Check when the consequence first becomes visible and compare the cut with and without its reaction. | [Short film review](short-film.md) |
 | Action sound | Give contact, a completed UI state or a spatial tail one foreground role. Keep source attacks, retained preparation and shared event IDs distinct. Compare with the sound removed before increasing density. | [Action sound lab](../resources/techniques/motion-sound-design/references/action-sound-lab.zh-CN.md) |
 | Compositing | Establish the subject coordinate system, foreground coverage and focal anchor. Add finite particles or a material highlight only if the underlying event stays readable without them. | [Scene-driven compositing](vfx-compositing/production.md) |
 | Natural Mandarin | Decide why this person speaks to this listener. Audition two connected takes of the same thought, choose from actual listening, then measure stresses and align picture and captions. Use the existing Voicebox workflow. | [Mandarin direction](../resources/techniques/motion-sound-design/references/natural-mandarin-direction.md) |

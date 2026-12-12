@@ -21,12 +21,13 @@ Use seconds for every time and output pixels for text bounds. Require `schema_ve
 | `video` | `width`, `height`, `fps`, `duration`, `audio`; optional `codec` and `pixel_format` |
 | `shots` | A nonempty array of `{id, start, end, purpose, focal_subject, camera_reason}` |
 | `events` | An array of `{id, at, kind}` |
+| `story_beats` (optional) | Ordered array of `{event, visible, min_hold, until?}` for important visual changes |
 | `sound_cues` | An array of `{id, event, offset?, duration?, asset_anchor?}` |
-| `text` | An array of `{id, text, enter, readable_from, readable_until, exit, min_hold, bounds}` |
+| `text` | An array of `{id, text, enter, readable_from, readable_until, exit, min_hold, bounds, overlap_group?}` |
 
-Set `fps` to a positive finite number or a rational string such as `"30000/1001"`. Set `audio` explicitly to `required`, `optional` or `forbidden`. Use empty arrays to declare no events, no sound cues or no on-screen text. An omitted array is incomplete data.
+Set `fps` to a positive finite number or a rational string such as `"30000/1001"`. Set `audio` explicitly to `required`, `optional` or `forbidden`. Use empty arrays to declare no events, no sound cues or no on-screen text. Only `story_beats` may be omitted.
 
-Shots partition the presentation timeline from zero to `video.duration`. Their count and timing follow the film's argument. For a transition spanning two shots, keep the shot boundary as an editorial timestamp and describe the overlap in scene code or additional project data. Do not overlap the shot intervals to represent an overlapping compositor effect.
+Shots partition the presentation timeline from zero to `video.duration`. Each shot must own at least one output frame at the planned rate. Their count and timing follow the film's argument. For a transition spanning two shots, keep the shot boundary as an editorial timestamp and describe the overlap in scene code or additional project data. Do not overlap the shot intervals to represent an overlapping compositor effect.
 
 IDs are unique within each array. Events must occur inside the film. A cue's `event` names an event ID. Its audible landmark belongs at `event.at + offset`; `offset` defaults to zero and records an intentional lead or delay. Set `asset_anchor` to the landmark's time **inside the retained audio clip, after source trimming**. It defaults to zero. The compiled clip start is `at = event.at + offset - asset_anchor`. A supplied anchor also produces `anchor_at`, the landmark's presentation time.
 
@@ -34,13 +35,30 @@ IDs are unique within each array. Events must occur inside the film. A cue's `ev
 
 A forbidden audio track requires an empty cue array. Silence, irregular rhythms and unscored events are valid. The `motion-sound-design` resource can compile and render local stems from this same plan; load it through the director's resolver. Its mix manifest maps cue IDs to files, source trims, gains and fades. Source trimming changes where the clip starts inside a file; `asset_anchor` always measures from the retained clip's new start.
 
+## Protect visible story beats
+
+For a [narrative short](short-film.md) or a demonstration where the result disappears too soon, add `story_beats` in viewing order. Omit this array for work that needs no story checks. The [example plan](production-plan.example.json) shows two beats on the same event clock as the soundtrack.
+
+- Set `event` to the ID of the first visible evidence. If a physical action and its visible result occur at different times, give each its own event.
+- In `visible`, describe what the reviewer should see. This is a production note kept off screen.
+- Set `min_hold` to the positive number of seconds needed to recognize that change in the pilot. Use the actual audience, motion and viewing size. The subject can keep moving.
+- The interval ends at the next beat or shot boundary, whichever comes first. Supply `until` as the ID of a later event within that interval to stop earlier, for instance when a fade begins. To review a second angle, mark the evidence in that shot separately.
+
+The compiler checks both elapsed seconds and the number of output frames in the half-open interval. It requires at least `ceil(min_hold × fps)` frames and samples the first, middle and last. At 24 fps, a result that becomes clear at 5.5 s before a cut at 6 s has 12 frames. A 0.75 s budget needs 18. Bring the reveal forward, move the cut or change what must be read.
+
+Full delivery inspection places the sampled frames above the motion table with the intended change folded away. Read them in sequence before opening each note. The JSON keeps the planned shot and zero-based frame range in `plan.story_beats`. The check uses the declared frame rate. Verify actual visibility and timing during playback, especially after retiming or variable-rate encoding.
+
 ## Measure the readable state
 
 Set `readable_from` to the first moment all required text is sharp, fully revealed, sufficiently visible and stable. End `readable_until` before the text blurs, leaves, is obscured or changes. Entrance and exit animation do not count toward this continuous hold.
 
-Set `min_hold` to a positive, explicit reading budget for the actual message and audience. Establish that budget with a timed reading or playback check, considering language, unfamiliar terms, viewing size and competing action. There is no universal reading speed in the helper. A changed message or a second appearance needs its own interval; two short appearances cannot be added together to pass one continuous hold.
+Set `min_hold` to a positive, explicit reading budget for the actual message and audience. Establish that budget with a timed reading or playback check, considering language, unfamiliar terms, viewing size and competing action. The readable interval must include at least `ceil(min_hold × fps)` frames. Choose the reading speed for this audience. A changed message or a second appearance needs its own interval; two short appearances cannot be added together to pass one continuous hold.
 
 Declare `bounds: {x, y, width, height}` for the fully readable text in output pixels, after layout and projection. Bounds must fit the canvas. For moving text, use a conservative envelope over the entire readable interval, or split the intervals. During rendering, measure actual text with the chosen font and keep the declaration aligned with the result.
+
+If two readable boxes cover the same area on a shared output frame, validation reports both IDs and the frame range. Separate the lines, reflow the copy or retime them. Touching edges and back-to-back intervals are valid. For intentional overlapping layers of a single lettering treatment, give only those layers the same nonempty `overlap_group` name. They are still checked against other text.
+
+Use final rendered bounds for every layer, including subtitles and labels. Check entrance and exit paths, unlisted text baked into footage, and player captions with the actual player. If the video already has burned-in captions, test with the optional subtitle track both off and on to catch duplicate display.
 
 The helper checks declared times and bounds. It has no OCR, visibility sensor or automatic font measurement. Inspect the exported frames to establish actual legibility. An absent render inspection remains unreviewed even when the declaration is valid.
 
@@ -88,7 +106,7 @@ node scripts/inspect-delivery.mjs --video /absolute/project/final.mp4 \
 
 FFprobe checks actual streams against declared dimensions, frame rate, duration, optional encoding requirements and audio policy. FFmpeg extracts planned frame indices into PNGs at the video's original pixel dimensions. The output includes `report.json` and `contact-sheet.html` with timestamps and sample reasons; open a thumbnail to inspect its full-size PNG. Node.js, FFmpeg and FFprobe are required; no browser automation or paid service is required. Choose a fresh output directory for each run; the inspector preserves existing files.
 
-The sample list covers the first and last frames, each shot's boundaries and midpoint, event neighborhoods, and each readable interval. Multiple reasons at the same frame remain visible in the report. The compiler rejects more than 512 unique samples; split a long film into scoped review plans or reduce redundant declared events deliberately. Do not silently drop required samples.
+The sample list covers the first and last frames, each shot's boundaries and midpoint, event neighborhoods, declared story beats and each readable interval. Multiple reasons at the same frame remain visible in the report. The compiler rejects more than 512 unique samples; split a long film into scoped review plans or reduce redundant declared events deliberately. Do not silently drop required samples.
 
 Full inspection also decodes the primary video at its native timestamps. The contact sheet and `report.json` show [movement by shot](temporal-review.md#measure-the-encoded-frames) under `motion`. The default compares grayscale frames at up to 320 pixels wide with a threshold of 0.002. Each shot uses timestamps in its half-open interval. Pairs that cross a boundary contribute only to the film total. Times and frame indices refer to the whole film. A shot with fewer than two frames has no comparison.
 

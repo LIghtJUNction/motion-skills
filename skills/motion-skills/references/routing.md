@@ -25,6 +25,10 @@ For each `routing.requires_any` group in the catalog, at least one listed asset 
 
 For editable material scenes, `editable-scene` means inspected geometry or calibrated surface maps together with their text bindings, lights, receivers and camera. A source video supplies reference evidence; it does not supply these scene dependencies by itself. The director must inspect them before declaring the asset available. An interface structure without these bindings remains suitable for interface layout only.
 
+## Narrative shorts and revisions
+
+Use `produce` for an original 微电影 or a revision to its picture. Describe the original scene in `art_direction` and follow [short film direction](short-film.md). Add goals such as `character-action` or `sound-design` when their prerequisites are ready. Revising a film with Motion Skills keeps the film as the target. Revising the reusable methods themselves selects authoring.
+
 ## Skill authoring
 
 `create-skill` selects only `create-motion-skill`, with role `author`. Without an explicit mode, that requested ID, the `create-motion-skill` goal, or an unambiguous request such as “新增一个动效技能”, “继续迭代 motion skills”, “从视频提取一个独立技能”, or “create a reusable motion skill” selects authoring. A request to make a video using existing skills remains production. The helper respects explicit exclusions and negated authoring requests; it does not treat a style request as permission to author a new package.

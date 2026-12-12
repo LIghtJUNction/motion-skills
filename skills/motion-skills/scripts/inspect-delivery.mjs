@@ -4,7 +4,7 @@ import { lstat, mkdir, open, readFile, realpath, stat, writeFile } from 'node:fs
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { promisify } from 'node:util';
-import { compilePlan, parseFps, tolerance, validatePlan } from './production-plan.mjs';
+import { compilePlan, parseFps, tolerance } from './production-plan.mjs';
 import { decodeRegion, regionPixels, summarizeSamples } from './measure-motion.mjs';
 
 const execute = promisify(execFile);
@@ -219,13 +219,37 @@ function motionTable(motion) {
 <tbody>${row('Entire film', motion.temporal_summary)}${motion.shots.map(s => row(s.id + ' · ' + s.focal_subject, s.temporal_summary)).join('')}</tbody></table></div></section>`;
 }
 
+// Keep the director's intentions folded away on first viewing.
+function storyStrip(report) {
+  if (!report.plan.story_beats?.length) return '';
+  const frames = new Map(report.sampling.samples.map(sample => [sample.frame, sample]));
+  const cards = report.plan.story_beats.map(beat => {
+    const { first_frame: first, last_frame: last } = beat;
+    const moments = new Set([first, beat.middle_frame, last]);
+    const stills = [...moments].map(frame => {
+      const sample = frames.get(frame);
+      return `<a href="${sample.file}"><img src="${sample.file}" alt="Frame ${frame}"></a>`;
+    }).join('');
+    return `<figure><div class="strip">${stills}</div><figcaption>Frames ${first}–${last} · ${last - first + 1} frames
+<details><summary>Show planned change</summary><p>${escapeHTML(beat.visible)}</p>
+<p>${escapeHTML(beat.shot)} · ${escapeHTML(beat.event)} · planned minimum ${beat.min_hold} s</p></details></figcaption></figure>`;
+  });
+  return `<section><h2>Story beats</h2>
+<p>Read the images in order before opening the notes. What changed, why, and what remained visible at the end? These samples use planned frame numbers. Check timing and comprehension during playback.</p>
+<div class="beats">${cards.join('')}</div></section>`;
+}
+
 function contactSheet(report) {
   const cards = report.sampling.samples.map(sample => `<figure><a href="${escapeHTML(sample.file)}"><img src="${escapeHTML(sample.file)}" alt="Frame ${sample.frame}" loading="lazy"></a><figcaption><strong>${sample.seconds.toFixed(3)} s · frame ${sample.frame}</strong><p>${sample.reasons.map(escapeHTML).join(' · ')}</p></figcaption></figure>`).join('\n');
   return `<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Motion delivery contact sheet</title>
-<style>body{margin:0;padding:32px;font:16px/1.5 system-ui,sans-serif;color:#17221c;background:#f7f8f6}main{max-width:1440px;margin:auto}h1{font-weight:550;letter-spacing:-.03em}header{margin-bottom:32px}header p{max-width:80ch;color:#4b584f}.frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}figure{margin:0;background:white}img{display:block;width:100%;height:260px;object-fit:contain;background:#e9ece7}figcaption{padding:16px}figcaption p{font-size:13px;color:#4b584f;overflow-wrap:anywhere}strong{font-weight:600}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:8px 12px;border-bottom:1px solid #dfe5df;text-align:left}td{white-space:nowrap}th{overflow-wrap:anywhere}h2{font-size:1.2rem}</style>
-<main><header><h1>Delivery contact sheet</h1><p>${escapeHTML(basename(report.input.video))} · ${report.sampling.completed} sampled frames. Technical checks passed. Visual, playback and audio-sync review remain <strong>not-reviewed</strong>.</p><p>Open a thumbnail to inspect its original-resolution frame. Review each action, handoff and reading hold against the plan. These stills do not establish full playback or audio synchronization.</p>${motionTable(report.motion)}</header><section class="frames">${cards}</section></main></html>\n`;
+<style>body{margin:0;padding:32px;font:16px/1.5 system-ui,sans-serif;color:#17221c;background:#f7f8f6}main{max-width:1440px;margin:auto}h1{font-weight:550;letter-spacing:-.03em}header{margin-bottom:32px}header p{max-width:80ch;color:#4b584f}.frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}figure{margin:0;background:white}img{display:block;width:100%;height:260px;object-fit:contain;background:#e9ece7}figcaption{padding:16px}figcaption p{font-size:13px;color:#4b584f;overflow-wrap:anywhere}strong{font-weight:600}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:8px 12px;border-bottom:1px solid #dfe5df;text-align:left}td{white-space:nowrap}th{overflow-wrap:anywhere}h2{font-size:1.2rem}
+.beats{display:grid;gap:24px}.strip{display:flex;gap:4px;background:#f7f8f6}
+.strip a{flex:1;min-width:0}.strip img{height:auto;max-height:44vh}summary{cursor:pointer;color:#126549}
+@media(max-width:600px){body{padding:16px}.strip{overflow:auto;scroll-snap-type:x mandatory}.strip a{flex:1 0 85%;scroll-snap-align:start}}
+</style>
+<main><header><h1>Delivery contact sheet</h1><p>${escapeHTML(basename(report.input.video))} · ${report.sampling.completed} sampled frames. Technical checks passed. Visual, playback and audio-sync review remain <strong>not-reviewed</strong>.</p><p>Open a thumbnail to inspect its original-resolution frame. Review each action, handoff and reading hold against the plan. These stills do not establish full playback or audio synchronization.</p></header>${storyStrip(report)}${motionTable(report.motion)}<section class="frames">${cards}</section></main></html>\n`;
 }
 
 async function runTool(executable, args, options = {}) {
@@ -308,10 +332,9 @@ export async function inspectDelivery(argv = process.argv.slice(2)) {
   let phase = 'plan', exitCode = 1;
   try {
     const plan = JSON.parse(await readFile(opts.plan, 'utf8'));
-    const validation = validatePlan(plan);
-    if (!validation.valid) throw new Error(`Invalid production plan: ${validation.errors.join('; ')}`);
     const compiled = compilePlan(plan);
     report.plan = { frame_count: compiled.frameCount, fps: compiled.video.fps, sample_count: compiled.samples.length };
+    if (compiled.story_beats?.length) report.plan.story_beats = compiled.story_beats;
     phase = 'probe';
     const { stdout } = await runTool(process.env.FFPROBE_PATH || 'ffprobe', ['-v', 'error', '-show_streams', '-show_format', '-of', 'json', opts.video]);
     let probe;
