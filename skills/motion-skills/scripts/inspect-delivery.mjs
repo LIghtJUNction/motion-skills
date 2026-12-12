@@ -34,7 +34,26 @@ function rate(value) {
   } catch { return null; }
 }
 
-function durationOf(stream, format, fps = null) {
+function matroskaDuration(stream, end, packets) {
+  const start = finite(stream.start_time);
+  // With missing leading PTS, a reordered frame can supply a misleading start_time.
+  const badPictureStart = stream.codec_type === 'video' && Array.isArray(packets) && packets.some(packet => {
+    if (!packet || packet.stream_index !== stream.index) return false;
+    const pts = finite(packet.pts_time);
+    return pts === null || pts < start;
+  });
+  if (start === null || badPictureStart) return { value: null, source: 'unreliable Matroska start timestamp' };
+
+  // Codec delay shifts demuxed audio timestamps earlier than Lavf's millisecond clock.
+  const padding = finite(stream.initial_padding), sampleRate = finite(stream.sample_rate);
+  if (stream.codec_type === 'audio' && padding > 0 && sampleRate > 0) {
+    const delay = Math.round(1000 * padding / sampleRate) / 1000;
+    return { value: end - start - delay, source: 'stream.tags.DURATION - stream.start_time - codec delay' };
+  }
+  return { value: end - start, source: start === 0 ? 'stream.tags.DURATION' : 'stream.tags.DURATION - stream.start_time' };
+}
+
+function durationOf(stream, { format, packets }, fps = null) {
   // A container can outlast its picture because of a long soundtrack. Never use
   // format.duration as proof of either a video track or an audio track's length.
   if (stream.duration !== undefined && stream.duration !== 'N/A') {
@@ -50,10 +69,9 @@ function durationOf(stream, format, fps = null) {
     const [hours, minutes, seconds] = clock.split(':').map(Number);
     if (minutes < 60 && seconds < 60) {
       const value = hours * 3600 + minutes * 60 + seconds;
-      // FFmpeg's Matroska muxer writes the track's end timestamp into this tag.
-      const start = finite(stream.start_time);
-      if (start > 0 && format?.format_name === 'matroska,webm' && /^Lavf\d/.test(format.tags?.ENCODER)) {
-        return { value: value - start, source: 'stream.tags.DURATION - stream.start_time' };
+      // Lavf writes an end timestamp. The track can start on either side of zero.
+      if (value > 0 && format?.format_name === 'matroska,webm' && /^Lavf\d/.test(format.tags?.ENCODER)) {
+        return matroskaDuration(stream, value, packets);
       }
       return { value, source: 'stream.tags.DURATION' };
     }
@@ -89,10 +107,10 @@ export function evaluateProbe(probe, compiled) {
   const video = videos[0];
   const avgRate = rate(video.avg_frame_rate), nominalRate = rate(video.r_frame_rate);
   const actualFps = avgRate ?? nominalRate;
-  const duration = durationOf(video, probe.format, actualFps);
+  const duration = durationOf(video, probe, actualFps);
   const videoStart = finite(video.start_time) ?? 0;
   const audio = probe.streams.filter(stream => stream?.codec_type === 'audio').map(stream => {
-    const length = durationOf(stream, probe.format);
+    const length = durationOf(stream, probe);
     return { index: stream.index, codec: stream.codec_name ?? null, start: finite(stream.start_time) ?? 0,
       duration: length.value, duration_source: length.source };
   });
@@ -352,7 +370,9 @@ export async function inspectDelivery(argv = process.argv.slice(2)) {
     }
     if (compiled.story_beats?.length) report.plan.story_beats = compiled.story_beats;
     phase = 'probe';
-    const { stdout } = await runTool(process.env.FFPROBE_PATH || 'ffprobe', ['-v', 'error', '-show_streams', '-show_format', '-of', 'json', opts.video]);
+    // Check a bounded packet prefix for missing or contradictory picture timestamps.
+    const { stdout } = await runTool(process.env.FFPROBE_PATH || 'ffprobe', ['-v', 'error', '-show_streams', '-show_format',
+      '-read_intervals', '%+#32', '-show_entries', 'packet=stream_index,pts_time', '-of', 'json', opts.video]);
     let probe;
     try { probe = JSON.parse(stdout); } catch { throw new Error('ffprobe returned invalid JSON.'); }
     report.technical = evaluateProbe(probe, compiled);
