@@ -23,6 +23,8 @@ The director contains the offline technique library inside its own package. One 
 
 Standalone technique packages remain available for users who deliberately want a direct child invocation. The [Skills CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) covers agent selection and installation options.
 
+[Audio installation check and runnable entry](audio-entry.md) documents the verified package install, audio smoke test and conditional speech synthesis entry.
+
 ## Give it a real brief
 
 In Codex, use `$motion-skills`; in Claude Code, use `/motion-skills`. Other hosts can use an explicit instruction to use the `motion-skills` director.
