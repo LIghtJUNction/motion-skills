@@ -251,3 +251,36 @@ test('the filament study preserves the same poses when switching the clock', asy
   assert.equal(phaseAt(0.89, events, true), events[1].radians);
   assert(phaseAt(0.89, events) > events[1].radians && phaseAt(0.89, events) < events[2].radians);
 });
+
+test('a score clock finds every pass through a cue on the authored curve', async () => {
+  const { scoreClock } = await import('../skills/motion-skills/scripts/score-clock.mjs');
+  const keys = [[0, 0], [1, 2], [2, 3], [3, 0], [4, 2]];
+  const clock = scoreClock(keys);
+  keys[1][1] = 19;
+  const hits = clock.visits(0.75);
+  assert.deepEqual(hits.map(h => [h.incoming, h.outgoing]), [[1, 1], [-1, -1], [1, 1]]);
+  assert(Math.abs(hits[0].start - 0.375) > 0.01);
+  for (const { start, end, incoming } of hits) {
+    assert.equal(start, end);
+    assert(Math.abs(clock.sample(start).value - 0.75) < 1e-12);
+    assert.equal(Math.sign(clock.sample(start).velocity), incoming);
+  }
+  assert.deepEqual(clock.visits(2).map(h => h.start === 1), [true, false, false]);
+  assert.deepEqual(clock.visits(3), [{ start: 2, end: 2, incoming: 1, outgoing: -1 }]);
+  assert.deepEqual(clock.visits(4), []);
+  assert.deepEqual(clock.visits(0.75), hits);
+});
+
+test('a held cue occupies one interval even across redundant keys', async () => {
+  const { scoreClock } = await import('../skills/motion-skills/scripts/score-clock.mjs');
+  const clock = scoreClock([[0, 5], [1, 5], [2, 3], [3, 3], [4, 3], [5, 5], [6, 5]]);
+  assert.deepEqual(clock.visits(3), [{ start: 2, end: 4, incoming: -1, outgoing: 1 }]);
+  assert.deepEqual(clock.visits(5), [
+    { start: 0, end: 1, incoming: 0, outgoing: -1 },
+    { start: 5, end: 6, incoming: 1, outgoing: 0 },
+  ]);
+  assert.deepEqual(clock.sample(3.5), { value: 3, velocity: 0 });
+  assert.throws(() => scoreClock([[0, -1], [1, 2]]), /nonnegative/);
+  assert.throws(() => scoreClock([[0, 1], [0, 2]]), /increase/);
+  for (const bad of [NaN, -1, Infinity, '1']) assert.throws(() => clock.visits(bad), /finite/);
+});

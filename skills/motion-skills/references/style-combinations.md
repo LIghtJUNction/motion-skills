@@ -55,3 +55,20 @@ For the optional routing helper, pass the exact request in `prompt`, a style ali
 Give each audible part a visible role. For example, let pitch choose a contact point, velocity set the rebound and a second voice answer along the path it leaves. Preserve rests and releases. For a busy score, [select phrase landmarks for inspection](production-plan.md#inspect-a-dense-score) while keeping every note on the shared clock.
 
 For music-led spectacles, apply the [RESONANCE negative example](feedback/resonance.json): recognizable instruments and matched circles did not establish the theme, movement or spatial credibility. Build a perceptible musical relationship through the action and its handoffs; inspect it at phone size. Check solid clearance through the complete transformation separately from front/back drawing order. Previous static-frame approval cannot close these failures.
+
+### Follow a phrase through a change in playback speed
+
+If a passage slows, retraces its path or pauses, give the scene and the music the same source clock. Use [scoreClock](../scripts/score-clock.mjs) for continuous edits with eased turns. Pass pairs of output seconds and source seconds. Split at jumps. The helper uses the same interpolation as [motionTrack](temporal-review.md#carry-motion-through-a-waypoint).
+
+```js
+import { scoreClock } from './scripts/score-clock.mjs';
+
+const clock = scoreClock([[0, 0], [1, 2], [2, 1], [2.25, 1], [3, 2]]);
+const { value, velocity } = clock.sample(1.5);
+const passes = clock.visits(1.5); // forward, backward, forward
+const pause = clock.visits(1).at(-1); // from 2 to 2.25 output seconds
+```
+
+Use `value` to seek the performance and `velocity` for signed playback speed. Evaluate at each frame and at each audio sample on their own output grids. For recorded audio, use a suitable resampler and fade or release the sound during a hold. Keep any sounds made by the playback controls on output time. Decide which effect tails travel with the performance.
+
+For a cue in source seconds, `visits` returns each point or held interval within the authored keys. Inspect both ends of each interval. The signs of `incoming` and `outgoing` describe travel on either side, with zero at a missing side. A turn counts once. Give repeated passes separate IDs in the output plan and check an offbeat accent on every pass. The helper only supplies timing. Listen to the encoded transition for clicks, unwanted retriggers and the first clear attack after the pause.

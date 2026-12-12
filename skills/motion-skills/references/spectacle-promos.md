@@ -68,6 +68,12 @@ Read the words aloud before recording the full script. Hear the chosen take with
 
 Keep required accessibility captions aligned to retained speech and essential sounds according to the real brief. Do not remove needed access information under the clean-frame rule, and do not invent captions merely to demonstrate a captioning tool.
 
+## Test whether the music changes the picture
+
+For a music-led piece, play one phrase with the picture hidden. Identify the hook and the moment it changes. Mute the sound and track the action that answers that change. Then shift the score by one beat in a disposable preview. If the relationship still feels identical, check whether the action follows only the pulse. Try a pickup, a missing beat or a change of articulation that the viewer can actually see. Restore the intended timing before export.
+
+When feedback covers the whole piece, reconsider the musical hook, the look of the closest shot, the discovery that changes how the opening reads and the pacing of the return. Compare rough alternatives at matched loudness and phone size. Record what changed in each area and leave the new cut open for the viewer's verdict.
+
 ## Review the experience before expanding the render
 
 1. Render an uncertain transformation, a difficult handoff and a representative dense passage using the actual scene and mix. Inspect them before scaling the treatment across the full runtime.
