@@ -13,68 +13,83 @@ const labels=[
   ['Causal motion','因果动效'],['Motion Skills director','主技能与创作流程'],
   ['Open studio','贡献指南']
 ];
-export const compactSource=m=>'https://github.com/'+m.repository+'/releases/download/'+m.compact.release+'/'+m.compact.asset;
+const sections=[
+  ['stories','Stories and performances','故事与表演'],
+  ['material','Materials and light','材质与光影'],
+  ['type','Type and language','字形与语言'],
+  ['science','Math and computation','数学与计算']
+];
+const films=m=>[m.hero,...m.featured];
+const releaseRoot=m=>'https://github.com/'+m.repository+'/releases/';
+const download=(m,item,asset=item.asset)=>releaseRoot(m)+'download/'+item.release+'/'+asset;
+const indexPath=(m,zh)=>zh?m.showcase.href_zh:m.showcase.href;
+export const compactSource=m=>download(m,m.showcase);
+export const isReleasePage=(m,item)=>item.href===releaseRoot(m)+'tag/'+item.release;
 export function compactAnchor(m,zh=false){
-  const href=zh?m.compact.href_zh:m.compact.href;
-  const alt=zh?'十三种动态视觉研究，点击打开技能索引。':'Thirteen animated visual studies. Open the linked skill index.';
-  return '<a href="'+escape(href)+'">\n  <img src="'+escape(compactSource(m))+'" alt="'+escape(alt)+'" width="100%" />\n</a>';
+  const alt=zh?'Motion Skills 作品集，串联角色动画、动态排版与材质实验。点击查看影片和制作方法。':'Motion Skills reel with character animation, kinetic type and material studies. Open the films and techniques.';
+  return '<a href="'+escape(indexPath(m,zh))+'">\n  <img src="'+escape(compactSource(m))+'" alt="'+escape(alt)+'" width="100%" />\n</a>';
 }
 export function localPanelHref(href,zh){
-  if(zh&&href==='docs/guide.md')return 'docs/guide.zh-CN.md';
-  if(zh&&href==='docs/guide.md#install-the-director')return 'docs/guide.zh-CN.md#安装主技能';
-  return href;
+  if(!zh||!href)return href;
+  if(href==='docs/guide.md#install-the-director')return 'docs/guide.zh-CN.md#安装主技能';
+  return href.replace(/^docs\/(guide|showreel|math-film|language-film|loss-film|motion-studies|three-film)\.md(?=#|$)/,'docs/$1.zh-CN.md');
 }
 export function indexBody(m,zh){
-  const lines=m.panels.map((p,i)=>{
-    const href=localPanelHref(p.href,zh);
-    return '- ['+labels[i][zh?1:0]+']('+ (href.startsWith('docs/')?href.slice(5):'../'+href)+')';
-  });
-  return '# '+(zh?'动效技能索引':'Motion Skills index')+'\n\n'+(zh?'拼图保留了十三个原始动态研究。点击下方链接进入对应的技能或指南。':'The mosaic preserves all thirteen original motion studies. Open the corresponding technique or guide below.')+'\n\n'+lines.join('\n')+'\n';
+  const link=(label,href)=>'['+label+']('+href+')';
+  const relative=item=>{
+    if(isReleasePage(m,item))return item.href;
+    const href=localPanelHref(item.href,zh);
+    return href.startsWith('docs/')?href.slice(5):'../'+href;
+  };
+  const title=zh?'Motion Skills 作品集':'Motion Skills films';
+  const nav=zh?'[返回首页](../README.zh-CN.md) · [English](gallery-index.md)':'[Back to Motion Skills](../README.md) · [中文](gallery-index.zh-CN.md)';
+  const premiere=link(zh?'**起飞**':'**Take Flight**',download(m,m.showcase,m.showcase.film));
+  const blocks=['# '+title,nav,premiere+(zh?' · 40 秒 · 有声 MP4':' · 40 s · MP4 with sound')];
+  const entries=films(m);
+  for(const item of entries){
+    if(!sections.some(([id])=>item.section===id)||!item.titles?.[zh?1:0])throw new Error('Missing film section or title for '+item.asset);
+  }
+  for(const [section,en,cn] of sections){
+    const list=entries.filter(item=>item.section===section);
+    if(!list.length)continue;
+    blocks.push('## '+(zh?cn:en),list.map(item=>'- '+link(item.titles[zh?1:0],relative(item))+' · '+link('GIF',download(m,item))).join('\n'));
+  }
+  blocks.push('## '+(zh?'制作方法':'Techniques'),link(zh?'查看 13 个动效示例的拼图（GIF）':'Watch the 13 studies together (GIF)',download(m,m.compact)));
+  blocks.push(m.panels.map((p,i)=>'- '+link(labels[i][zh?1:0],relative(p))).join('\n'));
+  return blocks.join('\n\n')+'\n';
 }
 export function replaceGalleryTail(html,m,zh){
   const i=html.indexOf(start),j=html.indexOf(end);
   if(i<0||j<i||html.indexOf(start,i+1)!==-1||html.indexOf(end,j+1)!==-1)throw new Error('Expected exactly one gallery region.');
   const region=html.slice(i+start.length,j);
+  if(region.replace(anchorPattern,'').trim())throw new Error('Gallery contains additional content.');
   const anchors=[...region.matchAll(anchorPattern)];
-  const old='https://github.com/'+m.repository+'/releases/download/'+m.release+'/';
-  const compactPrefix='https://github.com/'+m.repository+'/releases/download/';
-  const compactEdition=a=>a[2].startsWith(compactPrefix)&&/^gallery-compact-[A-Za-z0-9._-]+\/motion-skills-grid\.gif$/.test(a[2].slice(compactPrefix.length));
-  const first=anchors.findIndex(a=>a[2].startsWith(old)||compactEdition(a));
-  if(first<0)throw new Error('No existing skill gallery found; refusing to replace films.');
-  const tail=anchors.slice(first);
-  const expected=m.panels.map(p=>old+p.id+'.gif');
-  const isOld=tail.length===expected.length&&tail.every((a,n)=>a[2]===expected[n]&&a[1]===localPanelHref(m.panels[n].href,zh));
-  const isCompact=tail.length===1&&compactEdition(tail[0])&&tail[0][1]===(zh?m.compact.href_zh:m.compact.href);
-  if(!isOld&&!isCompact)throw new Error('Unexpected gallery tail; refusing to remove unknown media.');
-  if(region.slice(tail[0].index).replace(anchorPattern,'').trim())throw new Error('Gallery tail contains unexpected content.');
-  return html.slice(0,i+start.length+tail[0].index)+compactAnchor(m,zh)+'\n'+html.slice(j);
+  // Only replace media that still have an entry in this locale's index.
+  const archive=new Map(films(m).map(item=>[download(m,item),localPanelHref(item.href,zh)]));
+  archive.set(download(m,m.compact),zh?m.compact.href_zh:m.compact.href);
+  const original=anchors.length===archive.size&&anchors.every(([,href,src])=>archive.get(src)===href&&archive.delete(src));
+  const current=anchors.length===1&&anchors[0][1]===indexPath(m,zh)&&anchors[0][2]===compactSource(m);
+  if(!original&&!current)throw new Error('Unexpected gallery. Refusing to remove unindexed media.');
+  return html.slice(0,i+start.length)+'\n'+compactAnchor(m,zh)+'\n'+html.slice(j);
 }
 export async function writeCompactReadmes(root,m){
+  const updates=[];
   for(const [file,zh] of [['README.md',false],['README.zh-CN.md',true]]){
     const path=resolve(root,file);
     const html=await readFile(path,'utf8');
-    await writeFile(path,replaceGalleryTail(html,m,zh));
-    await writeFile(resolve(root,zh?m.compact.href_zh:m.compact.href),indexBody(m,zh));
+    updates.push([path,replaceGalleryTail(html,m,zh)],[resolve(root,indexPath(m,zh)),indexBody(m,zh)]);
   }
+  for(const [path,body] of updates)await writeFile(path,body);
 }
-export async function checkCompactReadme(root,m,file,html,films){
+export async function checkCompactReadme(root,m,file,html){
   const zh=file==='README.zh-CN.md';
-  if(replaceGalleryTail(html,m,zh)!==html)throw new Error(file+': expected the one compact gallery anchor.');
-  const anchors=[...html.matchAll(anchorPattern)];
-  if(anchors.length!==[...html.matchAll(/<img\s+[^>]+>/g)].length)throw new Error(file+': all images must be full-width linked GIFs.');
-  const prefix='https://github.com/'+m.repository+'/releases/';
-  for(const a of anchors){
-    if(!a[2].startsWith(prefix+'download/')||!a[2].endsWith('.gif'))throw new Error(file+': non-fixed GIF source.');
-    if(a[1].startsWith(prefix+'tag/')){
-      if(a[2].slice((prefix+'download/').length).split('/')[0]!==a[1].slice((prefix+'tag/').length))throw new Error(file+': film tag differs from source.');
-    }else{
-      const target=resolve(root,a[1].split('#')[0]);
-      if(!target.startsWith(root+sep))throw new Error(file+': invalid navigation target.');
-      await access(target);
-    }
+  if(replaceGalleryTail(html,m,zh)!==html||[...html.matchAll(/<img\b/gi)].length!==1||/!\[[^\]]*\]/.test(html))
+    throw new Error(file+': expected exactly one full-width linked GIF.');
+  for(const name of [m.showcase.film,m.showcase.source]){
+    if(!html.includes(']('+download(m,m.showcase,name)+')'))throw new Error(file+': missing download link for '+name);
   }
-  for(const f of films)if(!anchors.some(a=>a[2]===f.source))throw new Error(file+': missing configured featured film '+f.source);
-  const index=resolve(root,zh?m.compact.href_zh:m.compact.href);
-  if(await readFile(index,'utf8')!==indexBody(m,zh))throw new Error(file+': linked index differs from manifest.');
+  const index=resolve(root,indexPath(m,zh));
+  if(!index.startsWith(root+sep)||await readFile(index,'utf8')!==indexBody(m,zh))
+    throw new Error(file+': linked index differs from manifest.');
   for(const p of m.panels)await access(resolve(root,localPanelHref(p.href,zh).split('#')[0]));
 }

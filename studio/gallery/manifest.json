@@ -109,6 +109,11 @@
     }
   ],
   "hero": {
+    "section": "stories",
+    "titles": [
+      "Sun",
+      "逐日"
+    ],
     "release": "sun-2026-12-10",
     "asset": "Motion-Skills-Sun.gif",
     "href": "studio/sun/README.md",
@@ -116,102 +121,220 @@
   },
   "featured": [
     {
+      "section": "stories",
+      "titles": [
+        "Opening Line",
+        "开场白"
+      ],
       "release": "opening-line-2026-12-11",
       "asset": "opening-line-preview.gif",
       "href": "docs/opening-line.md",
       "alt": "Opening Line — one studio audition becomes a multi-voice performance and six-part choral arrangement drawn from 95 synthesized voice timbres. Silent preview; open the complete 45-second film with sound. 开场白：同一句台词由多种音色试读，最终汇入由 95 种合成音色编排的六声部合唱。无声节选，点击观看完整 45 秒有声宣传片。"
     },
     {
+      "section": "stories",
+      "titles": [
+        "Cloud Nine",
+        "云上龙娘"
+      ],
       "release": "cloud-nine-2026-12-11",
       "asset": "cloud-nine-preview.gif",
       "href": "studio/cloud-nine/README.md",
       "alt": "Cloud Nine · 云上龙娘 — A tiny cloud bounces off a fingertip, darts through an arcade of letters and lands between two horns. Open the 33-second film with original sound. 云上龙娘 · 优秀案例。小蓝云从指尖弹起，穿过字母拱廊，落在龙娘的两只角之间。点击查看 33 秒有声原片。"
     },
     {
+      "section": "science",
+      "titles": [
+        "Finite",
+        "有限之形"
+      ],
+      "release": "finite-2026-12-09",
+      "asset": "finite-preview.gif",
+      "href": "docs/finite.md",
+      "alt": "FINITE / 有限之形 — a perforated plate becomes a triangular mesh, displacement and computed stress fields, then a cantilever and a typographic mark. Silent 9.58-second time-compressed preview of the complete 30-second film with original sound."
+    },
+    {
+      "section": "science",
+      "titles": [
+        "Memory in Motion",
+        "内存、显存与交换空间"
+      ],
+      "release": "memory-in-motion-2026-12-09",
+      "asset": "memory-vram-swap-preview-v1.gif",
+      "href": "studio/memory-in-motion/README.md",
+      "alt": "MEMORY / IN MOTION — RAM page exchanges, VRAM image reconstruction and swap retrieval. A 5.81-second silent excerpt opens the complete 40-second film with original sound."
+    },
+    {
+      "section": "science",
+      "titles": [
+        "Bootstrap",
+        "自举"
+      ],
+      "release": "bootstrap-2026-12-09",
+      "asset": "bootstrap-preview.gif",
+      "href": "https://github.com/LIghtJUNction/motion-skills/releases/tag/bootstrap-2026-12-09",
+      "alt": "bootstrap — one tool creates its successor, which takes over and recreates the seed. An 8.81-second silent excerpt links to the full 32-second film with original sound."
+    },
+    {
+      "section": "material",
+      "titles": [
+        "Material Playground",
+        "素材游乐场"
+      ],
       "release": "material-playground-2026-12-09",
       "asset": "material-playground-preview.gif",
       "href": "docs/material-playground.md",
       "alt": "Material Playground — photographic-style cutouts, textured ribbons and original graphic marks move through orbital choreography, close-ups and collage. Watch the complete 24-second film with original sound. 素材游乐场：摄影风格切片、物件、材质贴图与原创标记在群像、特写、曲面变形和拼贴之间转换。6.5 秒静音节选，点击观看完整 24 秒有声影片。"
     },
     {
+      "section": "material",
+      "titles": [
+        "Aperture",
+        "光圈"
+      ],
       "release": "aperture-2026-12-09",
       "asset": "aperture-preview.gif",
       "href": "docs/aperture.md",
       "alt": "APERTURE — spatial lines become a structural frame, precision iris, finished materials and light. This chronological preview opens the complete 40-second film with original sound. 从线到光：点击观看完整制作过程与最终成品。"
     },
     {
+      "section": "material",
+      "titles": [
+        "Microcosmic Bloom",
+        "微观绽放"
+      ],
       "release": "microcosmic-bloom-2026-12-09",
       "asset": "microcosmic-bloom-preview.gif",
       "href": "docs/microcosmic-bloom.md",
       "alt": "Microcosmic Bloom — supplied droplet footage becomes growing gold, blue-violet, layered cyan and glass-bead sculptures. This seven-second synchronized source/result preview opens the complete 32-second film with original sound."
     },
     {
+      "section": "science",
+      "titles": [
+        "Loss · The Cost of Prediction",
+        "预测的代价"
+      ],
       "release": "loss-film-2026-12-09",
       "asset": "LOSS-preview.gif",
       "href": "docs/loss-film.md",
       "alt": "LOSS — The Cost of Prediction. A probability becomes a cost, decomposes into information and entropy, and returns as a gradient. This 14.8-second silent excerpt opens the complete 90-second film with original music."
     },
     {
+      "section": "material",
+      "titles": [
+        "Specular Relay",
+        "折光接力"
+      ],
       "release": "specular-relay-2026-12-09",
       "asset": "specular-relay-preview.gif",
       "href": "docs/specular-relay.md",
       "alt": "Specular Relay — chrome and glass unfold into a reflective corridor, gather and reassemble. Open the complete 30-second film with original sound."
     },
     {
+      "section": "type",
+      "titles": [
+        "Type / Shift",
+        "字形变奏"
+      ],
       "release": "type-shift-2026-12-09",
       "asset": "type-shift-preview.gif",
       "href": "docs/type-shift.md",
       "alt": "TYPE / SHIFT — large letterforms resolve from pixels, bend through optical fields and leave delayed outlines. Open the complete 32-second film with original sound and editable source. 字形变奏：点击观看完整有声影片与制作方法。"
     },
     {
+      "section": "type",
+      "titles": [
+        "Between Glyphs",
+        "字间"
+      ],
       "release": "zijian-2026-12-09",
       "asset": "zijian-preview.gif",
       "href": "studio/zijian/README.md",
       "alt": "字间 · Between Glyphs — 问、间、闷、闻 transform through optical distortion, sliced lettering and a dense typographic wall. Click for the complete 20-second film with original sound. 点击观看完整有声影片。"
     },
     {
+      "section": "material",
+      "titles": [
+        "YubiKey · Material 01",
+        "YubiKey 材质研究"
+      ],
       "release": "yubikey-material-2026-12-08",
       "asset": "yubikey-material-preview.gif",
       "href": "studio/yubikey-material/README.md",
       "alt": "YubiKey — Material / 01: a 3D product study in tethered material separation and macro cinematography. Click for the complete film with original sound."
     },
     {
+      "section": "material",
+      "titles": [
+        "Coiled Light",
+        "卷光"
+      ],
       "release": "coiled-light-2026-12-08",
       "asset": "coiled-light-preview.gif",
       "href": "studio/coiled-light/README.md",
       "alt": "Coiled Light — folded surfaces, attached microcrystals and recessed light become one sculptural identity. A silent 12-second selection links to the complete 36-second film with original sound. 卷光：点击观看完整有声影片。"
     },
     {
+      "section": "stories",
+      "titles": [
+        "Try Otherwise",
+        "越界"
+      ],
       "release": "try-otherwise-2026-12-09",
       "asset": "try-otherwise-preview.gif",
       "href": "docs/try-otherwise.md",
       "alt": "Try Otherwise — one square leaves its grid, becomes a folded surface, changes representation and opens into an organic form. This silent 6.37-second excerpt links to the full 26-second film with original sound. 越界：大胆尝试，点击观看完整有声影片与 p5.js 预览。"
     },
     {
+      "section": "science",
+      "titles": [
+        "Between Ratios",
+        "比例之间"
+      ],
       "release": "golden-ratio-2026-12-08",
       "asset": "between-ratios-preview.gif",
       "href": "docs/golden-ratio.md",
       "alt": "Between Ratios — a golden division becomes recursive space, paper, thread, relief, refraction and geometric lettering through 57 original shots. This silent 12-second preview links to the complete 48-second film with original sound. 比例之间：点击观看完整有声影片。"
     },
     {
+      "section": "stories",
+      "titles": [
+        "From a Line",
+        "一线成形"
+      ],
       "release": "showreel-2026-12-08-v3",
       "asset": "motion-skills-film.gif",
       "href": "docs/showreel.md",
       "alt": "From a Line — a line gains width, folds into depth, curves into an opening and becomes the final mark. A silent 16-second preview links to the full 44-second film with original sound. 一线成形：点击观看完整影片。"
     },
     {
+      "section": "type",
+      "titles": [
+        "One Function, Many Forms",
+        "一个函数，多种字形"
+      ],
       "release": "math-film-2026-12-08",
       "asset": "one-function-many-forms-preview.gif",
       "href": "docs/math-film.md",
       "alt": "One Function, Many Forms — x ↦ x² + 1 becomes mathematical notation, code and logic through 27 glyph constructions. A silent 12-second preview of the complete 60-second film with sound. 同一个函数，27 种字形构造，点击观看完整影片。"
     },
     {
+      "section": "type",
+      "titles": [
+        "Beyond the Period",
+        "句点之外"
+      ],
       "release": "language-film-2026-12-08",
       "asset": "beyond-the-period-preview.gif",
       "href": "docs/language-film.md",
       "alt": "Beyond the Period — one comma travels through language, typography and logic in 77 segments and 16 constructions. The silent 16-second preview links to the full 52-second film with original sound. 句点之外：点击观看完整影片。"
     },
     {
+      "section": "science",
+      "titles": [
+        "One Signal, Three Forms",
+        "一个信号，三种形变"
+      ],
       "release": "parameter-study-2026-12-09",
       "asset": "one-signal-preview.gif",
       "href": "studio/parameter-study/README.md",
@@ -230,5 +353,19 @@
     "max_bytes": 1048576,
     "href": "docs/gallery-index.md",
     "href_zh": "docs/gallery-index.zh-CN.md"
+  },
+  "showcase": {
+    "release": "take-flight-2026-12-12",
+    "asset": "Motion-Skills.gif",
+    "film": "Take-Flight.mp4",
+    "width": 960,
+    "height": 540,
+    "fps": 12,
+    "duration": 12,
+    "colors": 80,
+    "max_bytes": 10000000,
+    "href": "docs/gallery-index.md",
+    "href_zh": "docs/gallery-index.zh-CN.md",
+    "source": "Take-Flight-Source.zip"
   }
 }
