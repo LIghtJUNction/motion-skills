@@ -408,3 +408,25 @@ test('the story strip shows the planned frames before disclosing the intended re
     assert.equal(rejected.report.sampling.status, 'blocked');
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
+
+test('the delivery report identifies selected events and measures every frame', { skip: !hasFFmpeg }, () => {
+  const dir = mkdtempSync(join(tmpdir(), 'motion selection '));
+  try {
+    const video = join(dir, 'clip.mp4');
+    encode(video);
+    const input = plan();
+    input.events.push({ id: 'end', at: 0.8, kind: 'release' });
+    input.inspection_events = ['result'];
+    const result = runCLI(dir, 'scoped', video, input, { probeOnly: false });
+    assert.equal(result.status, 0, result.stderr);
+    assert.equal(result.report.plan.event_count, 2);
+    assert.deepEqual(result.report.plan.inspection_events, ['result']);
+    assert.equal(result.report.motion.frame_count, 12);
+    const sheet = readFileSync(join(result.out, 'contact-sheet.html'), 'utf8');
+    assert.match(sheet, /Selected 1 of 2 events/);
+    assert.match(sheet, /event:result:nearest/);
+    assert.doesNotMatch(sheet, /event:end:/);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});

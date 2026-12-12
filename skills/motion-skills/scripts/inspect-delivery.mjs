@@ -240,6 +240,10 @@ function storyStrip(report) {
 }
 
 function contactSheet(report) {
+  const selection = report.plan.inspection_events;
+  const coverage = selection
+    ? `<p>Selected ${selection.length} of ${report.plan.event_count} events for frame sampling. Shot boundaries, story beats, text holds and audio anchors are sampled independently.</p>`
+    : '';
   const cards = report.sampling.samples.map(sample => `<figure><a href="${escapeHTML(sample.file)}"><img src="${escapeHTML(sample.file)}" alt="Frame ${sample.frame}" loading="lazy"></a><figcaption><strong>${sample.seconds.toFixed(3)} s · frame ${sample.frame}</strong><p>${sample.reasons.map(escapeHTML).join(' · ')}</p></figcaption></figure>`).join('\n');
   return `<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -249,7 +253,7 @@ function contactSheet(report) {
 .strip a{flex:1;min-width:0}.strip img{height:auto;max-height:44vh}summary{cursor:pointer;color:#126549}
 @media(max-width:600px){body{padding:16px}.strip{overflow:auto;scroll-snap-type:x mandatory}.strip a{flex:1 0 85%;scroll-snap-align:start}}
 </style>
-<main><header><h1>Delivery contact sheet</h1><p>${escapeHTML(basename(report.input.video))} · ${report.sampling.completed} sampled frames. Technical checks passed. Visual, playback and audio-sync review remain <strong>not-reviewed</strong>.</p><p>Open a thumbnail to inspect its original-resolution frame. Review each action, handoff and reading hold against the plan. These stills do not establish full playback or audio synchronization.</p></header>${storyStrip(report)}${motionTable(report.motion)}<section class="frames">${cards}</section></main></html>\n`;
+<main><header><h1>Delivery contact sheet</h1><p>${escapeHTML(basename(report.input.video))} · ${report.sampling.completed} sampled frames. Technical checks passed. Visual, playback and audio-sync review remain <strong>not-reviewed</strong>.</p>${coverage}<p>Open a thumbnail to inspect its original-resolution frame. Review each action, handoff and reading hold against the plan. These stills do not establish full playback or audio synchronization.</p></header>${storyStrip(report)}${motionTable(report.motion)}<section class="frames">${cards}</section></main></html>\n`;
 }
 
 async function runTool(executable, args, options = {}) {
@@ -334,6 +338,10 @@ export async function inspectDelivery(argv = process.argv.slice(2)) {
     const plan = JSON.parse(await readFile(opts.plan, 'utf8'));
     const compiled = compilePlan(plan);
     report.plan = { frame_count: compiled.frameCount, fps: compiled.video.fps, sample_count: compiled.samples.length };
+    if (compiled.inspection_events) {
+      report.plan.event_count = compiled.events.length;
+      report.plan.inspection_events = compiled.inspection_events;
+    }
     if (compiled.story_beats?.length) report.plan.story_beats = compiled.story_beats;
     phase = 'probe';
     const { stdout } = await runTool(process.env.FFPROBE_PATH || 'ffprobe', ['-v', 'error', '-show_streams', '-show_format', '-of', 'json', opts.video]);

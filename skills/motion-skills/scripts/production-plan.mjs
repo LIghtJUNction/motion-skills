@@ -198,6 +198,21 @@ function analyzePlan(plan) {
     if (timeField(event.at, `events[${index}].at`) && nonempty(event.id)) eventTimes.set(event.id, event.at);
   });
 
+  // Frame selection must never prune the performance clock used by renderers.
+  if (plan.inspection_events !== undefined) {
+    if (!Array.isArray(plan.inspection_events) || !plan.inspection_events.length) {
+      errors.push('inspection_events must be a nonempty array of event IDs when supplied.');
+    } else {
+      const selected = new Set();
+      for (const [index, id] of plan.inspection_events.entries()) {
+        const path = `inspection_events[${index}]`;
+        if (!eventTimes.has(id)) errors.push(`${path} must name a known event.`);
+        else if (selected.has(id)) errors.push(`${path} duplicates event ${JSON.stringify(id)}.`);
+        selected.add(id);
+      }
+    }
+  }
+
   const cues = collection('sound_cues');
   if (video.audio === 'forbidden' && cues.length) errors.push('sound_cues must be empty when video.audio is forbidden.');
   cues.forEach((cue, index) => {
@@ -278,7 +293,7 @@ export function compilePlan(plan) {
   const add = (requested, reason) => {
     const frame = Math.max(0, Math.min(frameCount - 1, requested));
     if (!frames.has(frame)) {
-      if (frames.size === MAX_SAMPLES) throw new Error(`Production plan needs more than ${MAX_SAMPLES} inspection samples; split it into explicit review segments.`);
+      if (frames.size === MAX_SAMPLES) throw new Error(`Production plan needs more than ${MAX_SAMPLES} inspection samples. Select inspection_events for dense scores or split the review into segments.`);
       frames.set(frame, new Set());
     }
     frames.get(frame).add(reason + (frame === requested ? '' : ':clamped'));
@@ -298,7 +313,10 @@ export function compilePlan(plan) {
     const middle = Math.round(nearInteger((shot.start + (shot.end - shot.start) / 2) * video.fps));
     add(Math.max(first, Math.min(last, middle)), `shot:${shot.id}:midpoint`);
   }
-  for (const event of copy.events) around(event.at, `event:${event.id}`);
+  const selected = copy.inspection_events && new Set(copy.inspection_events);
+  for (const event of copy.events) {
+    if (!selected || selected.has(event.id)) around(event.at, `event:${event.id}`);
+  }
   for (const cue of sound_cues.filter(item => item.asset_anchor > 0)) {
     around(cue.at, `sound:${cue.id}:clip-start`);
     around(cue.anchor_at, `sound:${cue.id}:anchor`);
@@ -317,6 +335,7 @@ export function compilePlan(plan) {
   }
   const samples = [...frames].sort(([a], [b]) => a - b).map(([frame, reasons]) => ({ frame, seconds: frame / video.fps, reasons: [...reasons].sort() }));
   return { video, frameCount, shots: copy.shots, events: copy.events, sound_cues, text: copy.text, samples,
+    ...(selected && { inspection_events: copy.inspection_events }),
     ...(copy.story_beats !== undefined ? { story_beats: structuredClone(result.story) } : {}) };
 }
 

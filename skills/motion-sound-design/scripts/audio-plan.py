@@ -251,12 +251,14 @@ def inspect(path):
     filters = ["-map", "0:a:0", "-af", "loudnorm=print_format=json"]
     if stereo:
         # Measure the unprocessed channels and their mono sum in one decode.
+        # Map both outputs to the null muxer. An internal anullsink can leave
+        # FFmpeg 7.1 without a schedulable input as loudnorm drains short clips.
         graph = ("[0:a:0]asplit[full][pair];[full]loudnorm=print_format=json[out];"
                  f"[pair]aformat=sample_fmts=dblp:sample_rates={rate},asetnsamples=n={rate}:p=0,"
                  "pan=3.0|c0=c0|c1=c1|c2=0.5*c0+0.5*c1,"
                  "astats=metadata=1:reset=1:measure_perchannel=RMS_level:measure_overall=Number_of_samples,"
-                 "ametadata=mode=print:file=-,anullsink")
-        filters = ["-filter_complex", graph, "-map", "[out]"]
+                 "ametadata=mode=print:file=-[stats]")
+        filters = ["-filter_complex", graph, "-map", "[out]", "-map", "[stats]"]
     result = run(["ffmpeg", "-hide_banner", "-nostdin", "-i", str(path), *filters, "-vn", "-f", "null", "-"])
     blocks = re.findall(r'\{\s*"input_i"\s*:[^{}]+\}', result.stderr, re.DOTALL)
     require(bool(blocks), "FFmpeg returned no input loudness measurement.")

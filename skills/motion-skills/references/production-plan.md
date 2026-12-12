@@ -21,6 +21,7 @@ Use seconds for every time and output pixels for text bounds. Require `schema_ve
 | `video` | `width`, `height`, `fps`, `duration`, `audio`; optional `codec` and `pixel_format` |
 | `shots` | A nonempty array of `{id, start, end, purpose, focal_subject, camera_reason}` |
 | `events` | An array of `{id, at, kind}` |
+| `inspection_events` (optional) | Nonempty array of distinct event IDs to sample around. Omit to sample around every event. |
 | `story_beats` (optional) | Ordered array of `{event, visible, min_hold, until?}` for important visual changes |
 | `sound_cues` | An array of `{id, event, offset?, duration?, asset_anchor?}` |
 | `text` | An array of `{id, text, enter, readable_from, readable_until, exit, min_hold, bounds, overlap_group?}` |
@@ -106,13 +107,27 @@ node scripts/inspect-delivery.mjs --video /absolute/project/final.mp4 \
 
 FFprobe checks actual streams against declared dimensions, frame rate, duration, optional encoding requirements and audio policy. FFmpeg extracts planned frame indices into PNGs at the video's original pixel dimensions. The output includes `report.json` and `contact-sheet.html` with timestamps and sample reasons; open a thumbnail to inspect its full-size PNG. Node.js, FFmpeg and FFprobe are required; no browser automation or paid service is required. Choose a fresh output directory for each run; the inspector preserves existing files.
 
-The sample list covers the first and last frames, each shot's boundaries and midpoint, event neighborhoods, declared story beats and each readable interval. Multiple reasons at the same frame remain visible in the report. The compiler rejects more than 512 unique samples; split a long film into scoped review plans or reduce redundant declared events deliberately. Do not silently drop required samples.
+The sample list covers the first and last frames, each shot's boundaries and midpoint, event neighborhoods, declared story beats and each readable interval. Multiple reasons at the same frame remain visible in the report. The compiler rejects more than 512 unique frame samples. For a dense score, [select the events to inspect](#inspect-a-dense-score) or split the review into segments.
 
 Full inspection also decodes the primary video at its native timestamps. The contact sheet and `report.json` show [movement by shot](temporal-review.md#measure-the-encoded-frames) under `motion`. The default compares grayscale frames at up to 320 pixels wide with a threshold of 0.002. Each shot uses timestamps in its half-open interval. Pairs that cross a boundary contribute only to the film total. Times and frame indices refer to the whole film. A shot with fewer than two frames has no comparison.
 
 Use `--probe-only` for metadata alone. This skips frame extraction and motion measurement. A failed contract, missing tool, failed extraction or mismatched required output exits nonzero. Keep outputs in the product project or an ignored `dist/` directory, outside Git.
 
 For a moving background, isolate the subject with `scripts/measure-motion.mjs --region`. Use its detailed report to check individual differences, repeated frames and native timestamp gaps. Measurements leave playback, semantic motion, source seek determinism and sound quality unreviewed.
+
+## Inspect a dense score
+
+Keep the full performance in `events` and `sound_cues`. Select a few event IDs for close inspection when a dense score would produce too many frames. Merge the following object into a plan that uses these three IDs.
+
+```json
+{
+  "inspection_events": ["phrase-entry", "syncopated-answer", "final-release"]
+}
+```
+
+Choose moments where timing changes what the viewer sees. Include a pickup, a fast response, the last contact before a rest and the action that resolves it. Follow the same performer across the cut. Check whether two copies briefly compete for attention or the next shot loses the motion. Compare contact, travel and release at phone size with sound muted, then check the accent against the encoded mix.
+
+The selection only controls the frames requested around individual events. Every event and cue still undergoes validation and reaches the renderer. The compiler always samples shot boundaries and midpoints, story beats, text holds and the starts and anchors of clips with positive `asset_anchor`. The 512-frame limit still applies to the combined selection. The report records the chosen IDs and the total event count. Whole-film motion measurement continues across every decoded frame.
 
 ## Finish the review
 

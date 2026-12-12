@@ -52,4 +52,6 @@ For the optional routing helper, pass the exact request in `prompt`, a style ali
 
 ## Music-led spectacles
 
+Give each audible part a visible role. For example, let pitch choose a contact point, velocity set the rebound and a second voice answer along the path it leaves. Preserve rests and releases. For a busy score, [select phrase landmarks for inspection](production-plan.md#inspect-a-dense-score) while keeping every note on the shared clock.
+
 For music-led spectacles, apply the [RESONANCE negative example](feedback/resonance.json): recognizable instruments and matched circles did not establish the theme, movement or spatial credibility. Build a perceptible musical relationship through the action and its handoffs; inspect it at phone size. Check solid clearance through the complete transformation separately from front/back drawing order. Previous static-frame approval cannot close these failures.

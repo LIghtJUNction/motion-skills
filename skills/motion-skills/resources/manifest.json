@@ -2113,9 +2113,9 @@
         },
         {
           "path": "scripts/audio-plan.py",
-          "sha256": "a83fa6ec6e379d59297915e7b1321c4d6d10dc8631461a61d7d3469bf91b4c8d",
+          "sha256": "13321867da9624b01498dddbf552272e56500c2be868a4f9e69746ae9e5106fb",
           "source": "scripts/audio-plan.py",
-          "sourceSha256": "a83fa6ec6e379d59297915e7b1321c4d6d10dc8631461a61d7d3469bf91b4c8d"
+          "sourceSha256": "13321867da9624b01498dddbf552272e56500c2be868a4f9e69746ae9e5106fb"
         },
         {
           "path": "scripts/narration-captions.py",

@@ -359,3 +359,52 @@ test('a beat at a computed shot boundary belongs to the incoming shot', () => {
   assert.equal(beat.shot, 'result');
   assert.equal(beat.first_frame, 9);
 });
+
+test('dense scores retain all notes and cues while selecting event neighborhoods for inspection', () => {
+  const plan = basic();
+  Object.assign(plan.video, { fps: 60, duration: 40, audio: 'required' });
+  plan.shots[0].end = 40;
+  plan.events = Array.from({ length: 600 }, (_, i) => ({ id: 'note-' + i, at: i * 0.06, kind: 'key' }));
+  plan.sound_cues = plan.events.map(({ id }) => ({ id: 'cue-' + id, event: id }));
+  assert.throws(() => compilePlan(plan), /more than 512 inspection samples/);
+  plan.inspection_events = ['note-5', 'note-250', 'note-599'];
+  const original = structuredClone(plan);
+  const result = compilePlan(plan);
+  assert.deepEqual(plan, original);
+  assert.deepEqual(result.events, plan.events);
+  assert.deepEqual(result.sound_cues.map(cue => cue.at), plan.events.map(event => event.at));
+  assert.deepEqual(result.inspection_events, plan.inspection_events);
+  const reasons = result.samples.flatMap(sample => sample.reasons);
+  for (const id of plan.inspection_events) {
+    for (const phase of ['before', 'nearest', 'after']) assert(reasons.includes('event:' + id + ':' + phase));
+  }
+  assert.equal(reasons.filter(reason => reason.startsWith('event:')).length, 9);
+  plan.inspection_events = plan.events.map(event => event.id);
+  assert.throws(() => compilePlan(plan), /more than 512 inspection samples/);
+});
+
+test('inspection selections require distinct known IDs and leave every event subject to validation', () => {
+  const plan = basic();
+  plan.events = [{ id: 'intro', at: 1, kind: 'note' }, { id: 'end', at: 5, kind: 'note' }];
+  for (const selection of [null, [], 'intro', [1], ['unlisted'], ['intro', 'intro']]) {
+    expectInvalid({ ...plan, inspection_events: selection }, /inspection_events/);
+  }
+  plan.inspection_events = ['intro'];
+  plan.events[1].at = 7;
+  expectInvalid(plan, /events\[1\].at/);
+});
+
+test('frame selection preserves cuts, story holds, readable text and sound anchors for other events', () => {
+  const plan = basic();
+  plan.video.audio = 'required';
+  plan.shots[0].end = 3;
+  plan.shots.push({ ...plan.shots[0], id: 'second', start: 3, end: 6 });
+  plan.events = [{ id: 'hit', at: 1, kind: 'note' }, { id: 'rest', at: 4, kind: 'release' }];
+  plan.story_beats = [{ event: 'rest', visible: 'Key rises.', min_hold: 0.5 }];
+  plan.text = [text()];
+  plan.sound_cues = [{ id: 'lift', event: 'rest', duration: 0.7, asset_anchor: 0.25 }];
+  const expected = compilePlan(plan).samples
+    .map(sample => ({ ...sample, reasons: sample.reasons.filter(reason => !reason.startsWith('event:rest:')) }))
+    .filter(sample => sample.reasons.length);
+  assert.deepEqual(compilePlan({ ...plan, inspection_events: ['hit'] }).samples, expected);
+});
