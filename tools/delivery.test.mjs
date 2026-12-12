@@ -98,11 +98,12 @@ test('audio policies include coverage, start offset and an explicit silent-film 
   assert.equal(evaluateProbe(probe({}, [audio]), compilePlan(plan({ audio: 'optional' }))).status, 'passed');
 });
 
-function encode(file, { fps = '12', duration = '1', audioDuration, width = 64, height = 64 } = {}) {
+function encode(file, { fps = '12', duration = '1', audioDuration, width = 64, height = 64, offset } = {}) {
   const args = ['-hide_banner', '-loglevel', 'error', '-nostdin', '-y', '-f', 'lavfi', '-i', `color=c=0x2f735b:s=${width}x${height}:r=${fps}:d=${duration}`];
   if (audioDuration) args.push('-f', 'lavfi', '-i', `sine=frequency=440:sample_rate=48000:duration=${audioDuration}`);
   args.push('-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-threads', '1');
   if (audioDuration) args.push('-c:a', 'aac');
+  if (offset) args.push('-output_ts_offset', offset);
   args.push(file);
   const output = spawnSync('ffmpeg', args, { encoding: 'utf8' });
   assert.equal(output.status, 0, output.stderr);
@@ -116,6 +117,21 @@ function runCLI(directory, name, video, inputPlan, { probeOnly = true, env = {} 
   const reportPath = join(out, 'report.json');
   return { ...result, out, report: existsSync(reportPath) ? JSON.parse(readFileSync(reportPath, 'utf8')) : null };
 }
+
+test('an offset Matroska clip uses elapsed picture time, not its end timestamp', { skip: !hasFFmpeg }, () => {
+  const dir = mkdtempSync(join(tmpdir(), 'motion offset '));
+  try {
+    const video = join(dir, 'shifted.mkv');
+    encode(video, { offset: '0.5' });
+    const correct = runCLI(dir, 'elapsed', video, plan());
+    assert.equal(correct.status, 0, correct.stderr);
+    assert.equal(correct.report.technical.actual.start, 0.5);
+    assert.equal(correct.report.technical.actual.duration, 1);
+    const wrong = runCLI(dir, 'end', video, plan({ duration: 1.5 }));
+    assert.equal(wrong.status, 1);
+    assert.equal(wrong.report.technical.checks.find(item => item.name === 'duration').passed, false);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
 
 test('the real CLI probes encoded silent, voiced and fractional-fps clips and rejects mismatches', { skip: !hasFFmpeg }, () => {
   const dir = mkdtempSync(join(tmpdir(), 'motion delivery metadata '));

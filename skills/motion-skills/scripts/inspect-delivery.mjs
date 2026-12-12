@@ -34,7 +34,7 @@ function rate(value) {
   } catch { return null; }
 }
 
-function durationOf(stream, fps = null) {
+function durationOf(stream, format, fps = null) {
   // A container can outlast its picture because of a long soundtrack. Never use
   // format.duration as proof of either a video track or an audio track's length.
   if (stream.duration !== undefined && stream.duration !== 'N/A') {
@@ -48,7 +48,15 @@ function durationOf(stream, fps = null) {
   const clock = stream.tags?.DURATION;
   if (typeof clock === 'string' && /^\d+:\d{2}:\d{2}(?:\.\d+)?$/.test(clock)) {
     const [hours, minutes, seconds] = clock.split(':').map(Number);
-    if (minutes < 60 && seconds < 60) return { value: hours * 3600 + minutes * 60 + seconds, source: 'stream.tags.DURATION' };
+    if (minutes < 60 && seconds < 60) {
+      const value = hours * 3600 + minutes * 60 + seconds;
+      // FFmpeg's Matroska muxer writes the track's end timestamp into this tag.
+      const start = finite(stream.start_time);
+      if (start > 0 && format?.format_name === 'matroska,webm' && /^Lavf\d/.test(format.tags?.ENCODER)) {
+        return { value: value - start, source: 'stream.tags.DURATION - stream.start_time' };
+      }
+      return { value, source: 'stream.tags.DURATION' };
+    }
   }
   const frames = finite(stream.nb_frames);
   if (fps && Number.isInteger(frames) && frames > 0) return { value: frames / fps, source: 'stream.nb_frames / fps' };
@@ -81,10 +89,10 @@ export function evaluateProbe(probe, compiled) {
   const video = videos[0];
   const avgRate = rate(video.avg_frame_rate), nominalRate = rate(video.r_frame_rate);
   const actualFps = avgRate ?? nominalRate;
-  const duration = durationOf(video, actualFps);
+  const duration = durationOf(video, probe.format, actualFps);
   const videoStart = finite(video.start_time) ?? 0;
   const audio = probe.streams.filter(stream => stream?.codec_type === 'audio').map(stream => {
-    const length = durationOf(stream);
+    const length = durationOf(stream, probe.format);
     return { index: stream.index, codec: stream.codec_name ?? null, start: finite(stream.start_time) ?? 0,
       duration: length.value, duration_source: length.source };
   });
