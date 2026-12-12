@@ -1,10 +1,10 @@
 # Score an action in Strudel
 
-Write the sound of one action first. Keep a ringing phone recognizable at low volume, stop it as the paw closes and leave room for the first consonant. Give the melody to a different stem so the editor can make the phone louder without raising the entire score.
+Write the sound of one action first. Let a phone vibrate against the desk. Stop the motor as the receiver lifts, then leave room for the first consonant. Keep this action on its own stem so the editor can adjust it under speech.
 
 ## Play and change the examples
 
-Paste [the receiver](../assets/receiver.strudel) or [the ensemble](../assets/ensemble.strudel) into [Strudel](https://strudel.cc/) and press Play. Each is a complete 24-cycle pattern. The fixed tempo of 0.5 cycles per second gives two seconds per cycle. With four beats per cycle this is 120 BPM. At this tempo a delay of 0.75 cycles moves a click to 1.5 seconds. A second ring at 44 seconds recalls the opening after the music has resolved.
+Paste [the receiver](../assets/receiver.strudel) or [the ensemble](../assets/ensemble.strudel) into [Strudel](https://strudel.cc/) and press Play. Each is a complete 24-cycle pattern. The fixed tempo of 0.5 cycles per second gives two seconds per cycle. With four beats per cycle this is 120 BPM. At this tempo a delay of 0.75 cycles moves a click to 1.5 seconds. The receiver uses a low motor buzz, a dry latch and filtered line noise. The ensemble leaves its last two cycles empty so the returning vibration at 44 seconds has space. Change that ending with the story. Avoid a decorative chime on every turn or resolution.
 
 Change the gesture and the instrument for a new film. Try a shorter decay on the click before increasing gain. Mark the contact frame in seconds, convert it to cycles with `seconds * cps` and check where the sound actually starts. A slow attack can place the perceived hit after the scheduled event.
 

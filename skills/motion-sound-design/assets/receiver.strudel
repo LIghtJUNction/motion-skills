@@ -1,27 +1,24 @@
-// Line one • 120 bpm • 48 seconds • built-in synths only
+// A phone vibrating on a desk, the pickup and the line going quiet • 24 cycles
 setcps(0.5)
-const ring = stack(
-  note("[e6 a6]*3 ~ [e6 a6]*3 ~").s("sine").fm(1.9).fmh(2.41)
-    .adsr(".002:.045:.09:.085").pan(".38 .62").gain(.125),
-  note("a5 ~ a5 ~").s("triangle").tremolo(17).decay(.38).sustain(0).gain(.14)
+const buzz = stack(
+  note("a2 ~ [a2@3 ~] ~").s("sawtooth").lpf(420).tremolo(19)
+    .adsr(".036:.13:.5:.06").gain(.18),
+  s("white ~ [white@3 ~] ~").hpf(140).lpf(650).tremolo(19)
+    .adsr(".024:.08:.32:.04").gain(.24)
 )
-const clack = stack(
-  s("white").hpf(2600).dec(.018).sustain(0).gain(.26),
-  note("g3").s("triangle").penv(13).pdec(.022).dec(.048).sustain(0).gain(.37)
+const latch = stack(
+  s("white").lpf(2300).dec(.022).sustain(0).gain(.32),
+  note("d3").s("triangle").penv(8).pdec(.014).dec(.043).sustain(0).gain(.28)
 )
-const flip = note("~ ~ ~ [~ ~ a4 e5]").s("sine").penv(-7).pdec(.05)
-  .fm(1.5).adsr(".002:.046:0:.05").pan(".23 .77").gain(.14)
-const step = stack(clack,flip)
-const whirl = s("~ ~ ~ white").lpf(3400).hpf(700).attack(.43).dec(.04).sustain(0).gain(.12)
-const cut = note("a4").s("sawtooth").lpf(900).penv(-22).pdec(.23)
-  .adsr(".001:.15:0:.06").gain(.14)
-const drop = note("a5 e5 ~ ~").s("sine").penv(7).pdec(.04)
-  .adsr(".001:.08:0:.045").gain(.13)
-const chime = note("[a4,e5] b4 [e5,a5] ~").s("sine").fm(1.1).fmh(3.001)
-  .adsr(".003:.17:.01:.3").delay(.18).delaytime(.25).gain(.11)
-arrange([1,stack(ring,clack.late(.75))],[1,flip],
-  [2,step],[1,stack(step,whirl)],[1,drop],
-  [4,step],[1,stack(clack,whirl)],[1,stack(cut,clack)],
-  [1,silence],[1,clack],[1,silence],[1,stack(whirl,flip)],
-  [2,clack],[1,flip],[1,whirl],[1,chime],[1,silence],
-  [1,ring],[1,clack.late(.75)])
+const turn = s("~ ~ ~ white").hpf(190).lpf(1200).attack(.19).dec(.09).sustain(0).gain(.19)
+const line = s("white").hpf(320).lpf(1400).adsr(".34:.6:.36:.3").gain(.064)
+const setDown = stack(
+  note("a2").s("sine").penv(15).pdec(.025).dec(.09).sustain(0).gain(.29),
+  s("white").lpf(760).dec(.06).sustain(0).gain(.28)
+)
+arrange([1,stack(buzz,latch.late(.75))],[1,turn],
+  [2,line],[1,stack(line,turn)],[1,silence],
+  [4,line],[1,turn],[1,setDown],
+  [1,silence],[1,latch],[1,silence],[1,turn],
+  [2,line],[1,turn],[1,stack(turn,line)],[1,setDown],[1,silence],
+  [1,buzz],[1,latch.late(.75)])

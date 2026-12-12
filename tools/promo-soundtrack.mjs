@@ -49,25 +49,20 @@ function voice(target, start, duration, pan, gain, oscillator, room = 0.28) {
   }
 }
 
-function mallet(target, at, midi, gain, pan, seed, brightness = 0.58, length = 1.8) {
+// Carry the line through the cut. The upper partials open with the phrase.
+function legato(target, at, length, midi, gain, pan, seed) {
   const hz = frequency(midi);
   const rand = randomSource(seed);
-  // Slightly stretched modes suggest wood and a small struck metal tine.
-  const modes = [1, 2.006, 3.97, 6.13, 8.48];
-  const weights = [1, 0.29, 0.14 * brightness, 0.065 * brightness, 0.027 * brightness];
-  const decays = [0.70, 0.32, 0.17, 0.10, 0.065];
-  const phases = modes.map(() => (rand() - 0.5) * 0.15);
-  let noise = 0;
-  voice(target, at, length, pan, gain, (t) => {
-    let result = 0;
-    for (let k = 0; k < modes.length; k++) {
-      result += weights[k] * Math.sin(TAU * hz * modes[k] * t + phases[k])
-        * Math.exp(-t / decays[k]);
-    }
-    noise = noise * 0.45 + (rand() * 2 - 1) * 0.55;
-    const contact = noise * Math.exp(-t / 0.009) * 0.12 * brightness;
-    return (result + contact) * smooth(t / 0.0025) * smooth((length - t) / 0.08);
-  }, 0.38);
+  const phase = rand() * TAU;
+  let air = 0;
+  voice(target, at, length, pan, gain, t => {
+    const swell = Math.sin(Math.PI * t / length);
+    const p = TAU * hz * t + phase + .05 * Math.sin(TAU * 4.7 * t) * swell;
+    const tone = Math.sin(p) + .27 * Math.sin(2 * p) + .15 * swell * Math.sin(3 * p);
+    air += .16 * (rand() * 2 - 1 - air);
+    return (tone + air * .12) * (.58 + .42 * swell)
+      * smooth(t / Math.min(.23, length * .32)) * smooth((length - t) / (.4 * length));
+  }, .3);
 }
 
 function bass(target, at, midi, gain, length = 0.74) {
@@ -119,8 +114,7 @@ function swell(target, end, duration, gain, seed) {
     const envelope = t < duration
       ? smooth(t / duration) ** 2
       : Math.exp(-(t - duration) / 0.035);
-    const shimmer = Math.sin(TAU * (880 * t + 90 * t * t)) * 0.024;
-    return (low + shimmer) * envelope * smooth((duration + 0.16 - t) / 0.04);
+    return low * envelope * smooth((duration + 0.16 - t) / 0.04);
   }, 0.72);
 }
 
@@ -158,22 +152,9 @@ function room(target, decay = 1.65) {
   }
 }
 
-function chime(target, at, midi, gain, pan, seed) {
-  const hz = frequency(midi);
-  const rand = randomSource(seed);
-  const phase = rand() * 0.2;
-  voice(target, at, 2.8, pan, gain, (t) => {
-    const tone = Math.sin(TAU * hz * t + phase) * Math.exp(-t / 1.25)
-      + 0.21 * Math.sin(TAU * hz * 2.003 * t) * Math.exp(-t / 0.57)
-      + 0.052 * Math.sin(TAU * hz * 4.19 * t) * Math.exp(-t / 0.19);
-    return tone * smooth(t / 0.004) * smooth((2.8 - t) / 0.22);
-  }, 0.72);
-}
-
 function compose() {
   const main = track();
   const ending = track();
-  const rand = randomSource(0x6d6f7469);
 
   // A new D-add9 theme: recognition, accelerating construction, a deliberate
   // human revision, then five seconds of space for the finished work.
@@ -184,41 +165,35 @@ function compose() {
     [13.0, 3.8, [52, 59, 66, 71], .016], [16.0, 3.5, [50, 57, 64, 66], .014],
   ];
   harmony.forEach(([at, length, chord, gain], i) => pad(main, at, length, chord, gain, 7410 + i));
+  // The fork opens in one breath. Shorter overlaps move the middle forward.
   const melody = [
-    [.14, 74, .18], [.83, 81, .105], [1.55, 78, .13], [2.43, 76, .11],
-    [3.02, 74, .18], [3.64, 78, .12], [4.19, 83, .13], [4.82, 81, .12], [5.39, 78, .14],
-    [5.81, 79, .18], [6.22, 86, .10], [6.64, 83, .13], [7.04, 81, .12], [7.43, 78, .13],
-    [7.81, 81, .17], [8.14, 86, .12], [8.45, 90, .10], [8.78, 88, .10], [9.10, 86, .12],
-    [9.41, 83, .17], [9.71, 78, .11], [10.00, 81, .12], [10.29, 86, .11], [10.71, 79, .18],
-    [11.03, 83, .12], [11.34, 86, .12], [11.67, 90, .10], [12.01, 88, .18], [12.30, 86, .11], [12.59, 83, .12], [12.87, 81, .11],
-    [13.23, 78, .15], [14.15, 76, .12], [15.05, 83, .12], [15.80, 81, .10],
-    [16.26, 78, .13], [17.16, 74, .12], [18.20, 76, .10],
+    [.14, 2.16, 50, .095], [1.91, 1.62, 57, .077], [3.02, 1.85, 59, .086],
+    [4.51, 1.38, 55, .073], [5.81, 1.43, 62, .084], [6.96, 1.03, 59, .074],
+    [7.81, 1.04, 57, .085], [8.62, .91, 54, .072], [9.41, .84, 59, .084],
+    [10.07, .81, 62, .068], [10.71, .79, 66, .078], [11.32, .83, 64, .073],
+    [12.01, 1.23, 62, .09], [14.15, 1.8, 59, .056], [16.26, 2.75, 57, .064],
   ];
-  melody.forEach(([at, midi, gain], i) => mallet(main, at, midi, gain, Math.sin(i * 1.61) * .52, 8900 + i, .62, 1.6));
+  melody.forEach(([at, length, midi, gain], i) =>
+    legato(main, at, length, midi, gain, Math.sin(i * .63) * .27, 8900 + i));
 
   const initial = 116 / 60, acceleration = 30 / (60 * 13.2);
   for (let beat = 0; ; beat++) {
     const t = .14 + (-initial + Math.sqrt(initial * initial + 2 * acceleration * beat)) / acceleration;
     if (t >= 18.6) break;
     const next = 60 / (116 + 30 * Math.min(t, 13.2) / 13.2);
-    const chord = t < 3 ? [50, 57, 64, 66] : t < 5.8 ? [52, 59, 66, 69] : t < 7.8 ? [55, 62, 69, 74]
-      : t < 9.4 ? [50, 57, 64, 78] : t < 10.7 ? [47, 54, 62, 69] : t < 13.2 ? [55, 62, 66, 74]
-      : t < 16.2 ? [52, 59, 66, 71] : [50, 57, 64, 66];
+    const root = harmony.findLast(([at]) => t >= at)[2][0];
     const space = t >= 13.2;
-    if (beat % 4 === 0 || (!space && t > 3 && beat % 4 === 2)) bass(main, t, chord[0] - 12, space ? .13 : .24);
-    if (!space || beat % 3 === 0) mallet(main, t + .012, chord[(beat * 3 + 1) % chord.length], space ? .035 : .055, -.5 + (beat % 4) * .3, 9500 + beat, .25, .8);
-    if (t > 3 && !space) brush(main, t + next * .5, .055, beat % 2 ? -.5 : .5, 10200 + beat);
-    if (t > 7.8 && t < 13.2) {
-      mallet(main, t + next * .75, chord[(beat + 2) % chord.length] + 12, .035, beat % 2 ? .65 : -.65, 11000 + beat, .35, .65);
-      if (beat % 2 === 0) brush(main, t + next * .25, .03, -.2, 11500 + beat, .07);
-    }
+    if (beat % 4 === 0 || (!space && t > 3 && beat % 4 === 2)) bass(main, t, root - 12, space ? .13 : .24);
+    if (t > 3 && !space && beat % 4 !== 1) brush(main, t + next * .5, .06, beat % 2 ? -.5 : .5, 10200 + beat);
+    if (t > 7.8 && t < 13.2 && beat % 2 === 0) brush(main, t + next * .25, .036, -.2, 11500 + beat, .07);
   }
   [[3, 40, .13], [5.8, 43, .14], [7.8, 38, .18], [9.4, 35, .15], [10.7, 43, .17], [12, 38, .19], [13.2, 40, .1], [16.2, 38, .1]].forEach(([at, note, gain]) => bass(main, at, note, gain, .9));
   swell(main, 3, .85, .13, 12320); swell(main, 7.8, .7, .15, 12321); swell(main, 12, .5, .17, 12322);
   swell(main, 13.2, .55, .15, 12323); swell(main, 19, .8, .13, 12324); room(main, 1.4);
-  pad(ending, 18.8, 5.1, [50, 57, 64, 78], .006, 13800);
-  chime(ending, 19.0, 78, .09, -.18, 14001); chime(ending, 21.2, 74, .12, -.22, 14002);
-  chime(ending, 21.31, 81, .075, .22, 14003); chime(ending, 21.47, 88, .04, .4, 14004); room(ending, 1.8);
+  // Resolve once. Let the lower voice fall away underneath the identity.
+  pad(ending, 18.8, 5.1, [38, 50, 57, 64], .016, 13800);
+  legato(ending, 18.85, 3.8, 50, .063, 0, 14001);
+  room(ending, 1.8);
 
   const left = new Float32Array(LENGTH), right = new Float32Array(LENGTH);
   let peak = 0;

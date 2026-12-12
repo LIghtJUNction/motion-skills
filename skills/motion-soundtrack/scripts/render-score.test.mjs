@@ -1,4 +1,5 @@
 import test from 'node:test';
+import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { compileScore, renderScore, encodeWave, duckGainAt } from './render-score.mjs';
 
@@ -83,4 +84,52 @@ test('music ducking leaves loud effects unchanged even under peak attenuation', 
   assert.ok(dry.report.attenuationDb < 0);
   assert.equal(dry.report.attenuationDb, ducked.report.attenuationDb);
   assert.deepEqual(dry.stems.sfx, ducked.stems.sfx);
+});
+
+test('brush and thud are seeded, unpitched and have different envelopes', () => {
+  for (const sampleRate of [8000, 48000, 96000]) {
+    for (const voice of ['brush', 'thud']) {
+      const fx = { ...cue, voice, notes: undefined, stem: 'sfx', attack: .003, release: .02 };
+      const input = score({ sampleRate, cues: [fx] });
+      const a = renderScore(input);
+      assert.deepEqual(a.mix, renderScore(input).mix);
+      assert.notDeepEqual(a.mix, renderScore({ ...input, seed: 92 }).mix);
+      assert.equal(a.report.stems.music.samplePeakDb, null);
+      const samples = a.stems.sfx[0];
+      assert.ok(samples.every(Number.isFinite));
+      const energy = t => samples.subarray(Math.round(t * sampleRate), Math.round((t + .06) * sampleRate))
+        .reduce((sum, x) => sum + x * x, 0);
+      assert.ok(energy(.11) > 0);
+      const ratio = energy(.4) / energy(.11);
+      assert.ok(voice === 'thud' ? ratio < .001 : ratio > .05);
+      assert.throws(() => compileScore(score({ cues: [{ ...cue, voice }] })), /takes no notes/);
+    }
+  }
+});
+
+test('report groups close pitched attacks by resolved time, preserving layers, rests and order', () => {
+  const cues = [
+    { ...cue, id: 'third', at: undefined, beat: 1, duration: .15, notes: [81] },
+    { ...cue, id: 'first', voice: 'bell' },
+    { ...cue, id: 'layer', at: .105, voice: 'pluck' },
+    { ...cue, id: 'middle', stem: 'sfx', at: undefined, event: 'mark', offset: -.1, voice: 'pluck' },
+    { ...cue, id: 'next', at: 1.75, voice: 'bell' },
+  ];
+  const input = score({ duration: 3, tempoBpm: 120, cues, events: [{ id: 'mark', at: .4 }] });
+  const { report } = renderScore(input);
+  assert.deepEqual(report.repeatedAccents, [[
+    { at: .1, ids: ['first', 'layer'] }, { at: .4 - .1, ids: ['middle'] }, { at: .5, ids: ['third'] },
+  ]]);
+  assert.deepEqual(report.cues.map(c => c.id), cues.map(c => c.id));
+  assert.deepEqual(renderScore({ ...input, cues: cues.slice(1) }).report.repeatedAccents, []);
+  assert.deepEqual(renderScore({ ...input, cues: cues.map(c => ({ ...c, voice: 'triangle', attack: .1 })) }).report.repeatedAccents, []);
+});
+
+test('starter score ends the slide with one unpitched contact and lets the music decay', () => {
+  const input = JSON.parse(readFileSync(new URL('../assets/score.example.json', import.meta.url), 'utf8'));
+  const { score, report } = renderScore(input);
+  assert.deepEqual(score.cues.filter(c => c.stem === 'sfx').map(c => c.voice), ['brush', 'thud']);
+  assert.equal(score.cues.find(c => c.voice === 'thud').at, input.events[0].at);
+  assert.deepEqual(report.repeatedAccents, []);
+  assert.ok(report.stems.sfx.lastNonSilentSample < report.stems.music.lastNonSilentSample);
 });

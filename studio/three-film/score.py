@@ -85,12 +85,10 @@ def generate_mix():
         for index, note in enumerate(notes):
             f = frequency(note)
             phase = rng.uniform(-math.pi, math.pi)
-            # Very small independent detuning makes width; the low fundamentals
-            # remain correlated so the result also works on a phone speaker.
-            for channel, cents in enumerate([-2.1, 2.0]):
-                fr = f * 2 ** (cents / 1200)
-                drift = 0.019 * np.sin(2 * math.pi * (0.13 + index * 0.017) * t + phase)
-                base = 2 * math.pi * fr * t + drift + phase
+            # Limit interchannel phase drift during long holds.
+            drift = 0.31 * np.sin(2 * math.pi * (0.13 + index * 0.017) * t + phase)
+            for channel, side in enumerate([-1, 1]):
+                base = 2 * math.pi * f * t + side * drift + phase
                 signal = np.sin(base) + brightness * np.sin(base * 2.003 + 0.3)
                 signal += brightness * 0.22 * np.sin(base * 3.001 + 1.1)
                 sound[:, channel] += signal / len(notes)
@@ -98,22 +96,14 @@ def generate_mix():
         shape *= 0.91 + 0.09 * np.sin(2 * math.pi * 0.105 * t)
         add(sound * shape[:, None], start, gain, echo=0.20)
 
-    def felt(start, note, gain=0.11, pan=0.0, duration=2.3):
+    def draw(start, duration, note, gain, pan):
         t = np.arange(round(duration * SAMPLE_RATE)) / SAMPLE_RATE
-        f = frequency(note)
-        sound = np.sin(2 * math.pi * f * t) * np.exp(-t / 0.83)
-        sound += 0.26 * np.sin(2 * math.pi * f * 2.002 * t + 0.3) * np.exp(-t / 0.37)
-        sound += 0.085 * np.sin(2 * math.pi * f * 3.989 * t) * np.exp(-t / 0.17)
-        sound *= envelope(t, duration, 0.009, 0.4)
-        add(sound, start, gain, pan, echo=0.75, label="felt tone")
-
-    def tick(start, gain=0.025, pan=0.0, pitch=1800):
-        duration = 0.115
-        t = np.arange(round(duration * SAMPLE_RATE)) / SAMPLE_RATE
-        sound = filtered_noise(rng, len(t), 1000, 6000) * np.exp(-t / 0.009)
-        sound += 0.24 * np.sin(2 * math.pi * pitch * t) * np.exp(-t / 0.028)
-        sound *= envelope(t, duration, 0.0017, 0.025)
-        add(sound, start, gain, pan, echo=0.45, label="construction tick")
+        pressure = np.sin(math.pi * t / duration) ** 2
+        phase = 2 * math.pi * frequency(note) * t + 0.12 * pressure
+        sound = np.sin(phase) + 0.21 * pressure * np.sin(phase * 2)
+        sound += 0.04 * filtered_noise(rng, len(t), 240, 1250)
+        sound *= envelope(t, duration, duration * 0.28, duration * 0.47)
+        add(sound, start, gain, pan, echo=0.23, label="drawn line")
 
     def thump(start, gain=0.075, pan=0.0):
         duration = 0.72
@@ -142,67 +132,49 @@ def generate_mix():
     pad(32.3, 11.8, [31, 43, 50, 57, 62], 0.164, 1.5, 2.4, 0.27)
     pad(40.9, 7.1, [38, 45, 54, 62, 64], 0.174, 1.1, 3.5, 0.21)
 
-    # Curve construction: sparse, directionally placed precision.
-    for i, at in enumerate([0.72, 1.46, 2.31, 3.27, 4.42, 5.34]):
-        tick(at, 0.019 + 0.0015 * i, -0.46 + i * 0.17, 1550 + 110 * i)
-    felt(2.1, 74, 0.050, -0.24, 2.9)
-    felt(4.7, 81, 0.036, 0.31, 2.9)
-
-    # The ribbon has gentle weight and rounded attacks.
+    # A continuous stroke crosses the frame, then gains weight as it widens.
+    brush(0.72, 3.9, 0.008, -0.36, (300, 1150))
+    brush(2.8, 2.9, 0.006, 0.31, (550, 1850))
+    draw(2.1, 3.9, 50, 0.051, -0.24)
     thump(6.0, 0.095)
-    for at, note, pan in [(6.1, 62, -0.2), (7.4, 69, 0.25), (8.65, 76, -0.1),
-                           (10.0, 66, 0.35), (11.05, 69, -0.28)]:
-        felt(at, note, 0.080, pan)
+    draw(6.1, 3.5, 57, 0.068, -0.19)
+    draw(8.65, 3.25, 64, 0.055, 0.25)
     brush(8.0, 3.4, 0.0045, 0.24, (350, 1500))
 
-    # A small string of clicks matches separated ribs, then deliberately rests.
+    # Let the separation open from left to right without scoring every rib.
     thump(12.0, 0.070)
-    for i, offset in enumerate([0.08, 0.34, 0.66, 1.05, 1.51, 2.05, 2.68, 3.40]):
-        tick(12 + offset, 0.029 * (1 - i * 0.055), -0.58 + 0.16 * i, 2050 - 80 * i)
-    felt(13.7, 64, 0.060, -0.15)
-    felt(16.1, 71, 0.050, 0.22)
+    brush(12.08, 1.75, 0.011, -0.58, (180, 580))
+    brush(13.22, 2.18, 0.009, 0.51, (340, 1400))
+    draw(13.7, 3.15, 52, 0.053, -0.15)
 
-    # Ignition is a harmonic arrival, not a loud impact or a sweeping alarm.
+    # The upper line opens with the first light. Let the harmony answer.
     brush(16.7, 4.9, 0.0075, -0.24, (450, 2200))
     thump(18.0, 0.095)
-    for at, note, pan, gain in [(18.06, 62, -0.25, 0.103), (18.32, 69, 0.22, 0.060),
-                                (19.1, 78, -0.33, 0.070), (20.45, 76, 0.33, 0.065),
-                                (21.65, 73, -0.18, 0.064), (22.9, 69, 0.23, 0.069),
-                                (24.1, 78, -0.28, 0.048), (25.2, 81, 0.30, 0.038)]:
-        felt(at, note, gain, pan, 3.4)
+    draw(18.06, 3.3, 62, 0.077, -0.25)
+    draw(20.45, 3.1, 66, 0.051, 0.27)
+    draw(22.9, 3.5, 61, 0.054, 0.08)
 
-    # Macro detail: overlapping grains derived from the same harmonic material.
-    # Grain placement and pan are seeded; no noise state changes with playback.
-    brush(25.8, 8.7, 0.0095, -0.35, (1000, 3000))
-    brush(27.0, 6.9, 0.0075, 0.42, (600, 2100))
-    for i in range(20):
-        at = 26.25 + i * 0.365 + rng.uniform(-0.08, 0.08)
-        duration = rng.uniform(0.22, 0.43)
-        t = np.arange(round(duration * SAMPLE_RATE)) / SAMPLE_RATE
-        f = frequency([71, 73, 78, 81, 85][i % 5])
-        shape = np.sin(math.pi * np.clip(t / duration, 0, 1)) ** 2
-        tone = (np.sin(2 * math.pi * f * t) + 0.18 * np.sin(2 * math.pi * f * 2.005 * t)) * shape
-        add(tone, at, rng.uniform(0.008, 0.016), rng.uniform(-0.6, 0.6), echo=0.8, label="woven grain")
-    felt(26.05, 59, 0.074, -0.08, 3.2)
-    felt(29.0, 66, 0.066, 0.22, 3.2)
-    felt(31.8, 73, 0.049, -0.2, 3.2)
+    # Grains overlap within the fiber noise, with no stepped pitch sequence.
+    brush(25.8, 8.7, 0.0065, -0.35, (650, 2100))
+    brush(27.0, 6.9, 0.0055, 0.42, (390, 1580))
+    for _ in range(14):
+        at = rng.uniform(26.25, 32.65)
+        duration = rng.uniform(0.43, 1.1)
+        center = rng.uniform(300, 950)
+        brush(at, duration, rng.uniform(0.002, 0.005), rng.uniform(-0.6, 0.6),
+              (0.65 * center, 1.5 * center))
+    draw(26.05, 4.1, 47, 0.055, -0.08)
+    draw(29.0, 4.55, 54, 0.047, 0.22)
 
-    # A bounded assembly phrase, 110 bpm, ends before the title is held.
+    # At 110 bpm the assembly compresses from four beats to two.
     beat = 60 / 110
-    sequence = [62, 69, 74, 78, 76, 69, 66, 74, 69, 78, 81, 76, 74, 69]
-    for i, note in enumerate(sequence):
-        at = 34 + i * beat
-        strength = 0.072 + 0.025 * math.sin(math.pi * i / (len(sequence) - 1))
-        felt(at, note, strength, -0.32 + 0.64 * (i % 4) / 3, 2.2)
-        if i % 2 == 0:
-            thump(at, 0.062)
-        if 3 <= i <= 10:
-            tick(at + beat * 0.5, 0.009, 0.35 if i % 2 else -0.35, 2200)
+    for index, beats, note, pan in [(0, 4, 50, -0.32), (4, 4, 57, 0.18),
+                                    (8, 3, 62, 0.32), (11, 2, 59, -0.12)]:
+        at = 34 + index * beat
+        draw(at, (beats + 0.6) * beat, note, 0.066, pan)
+        thump(at, 0.062)
 
-    # A single soft chord resolves, with an intentionally quiet natural tail.
-    thump(42.0, 0.064)
-    for offset, note, pan in [(0, 62, -0.1), (0.055, 69, 0.18), (0.13, 78, -0.25), (0.22, 88, 0.29)]:
-        felt(42 + offset, note, 0.075 if note < 80 else 0.029, pan, 5.6 - offset)
+    # The final pad already spans the title. Leave the reading hold clear.
 
     # Remove DC and apply only broad timeline dynamics. No hard clipping.
     mix -= np.mean(mix, axis=0, keepdims=True)

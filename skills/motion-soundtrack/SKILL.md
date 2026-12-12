@@ -11,7 +11,7 @@ Make the viewer hear the same cause, change and resolution that the picture expl
 
 1. Inspect the actual media streams. A silent reference supplies visual timing only. Record separately what was heard, measured and proposed; a waveform cannot identify an instrument, spoken wording or a song.
 2. Name the subject's action and emotional direction. Choose the musical density, tonal center or deliberate non-tonal treatment, phrase lengths, acoustic scale, texture and ending. Write an original motif or use a track whose license covers the intended release.
-3. Compare distinct arrangements. An interactive surface can use sparse pitched responses and a restrained pulse; a representation diagram can use an ordered motif with rests during reading; a continuous material event can use a sustained texture with a long release. These are decision examples, not preset scores or required genres.
+3. Audition the action without a pitched accent. Try a sustained line across several changes, a single material gesture or a rest. Avoid repeated bell tones, high plucks and short sine notes as routine punctuation for cuts, reveals and endings. Keep intentional music, requested signals and audible story clues.
 4. Preserve source licenses in the product project. Keep reference music, extracted waveforms and recognizable melodies out of reusable packages. Synthesized demonstration stems are original sound-design studies, not recordings of physical materials.
 
 ## Compose around a reflective argument
@@ -38,7 +38,7 @@ The plan is optional for a standalone score. With a plan, use its duration and e
 
 The helper supplies oscillators, envelopes and a deterministic noise source. It supplies no default melody, arrangement, genre or reference recording. Author every note, rest, accent and tail. Use a DAW, recorded material or an authorized music service when a brief needs acoustic performance beyond these synthesis primitives.
 
-Use [the small editable score](assets/score.example.json) to learn the input shape. Replace its musical content and time structure for each film. The [neutral stem study](assets/templates/reference.svg) illustrates overlapping layers and rests, not a shot order.
+Use [the small editable score](assets/score.example.json) to learn the input shape. Replace its musical content and time structure for each film. Its `brush` describes friction and its `thud` carries weight. Neither belongs on every transition. The [neutral stem study](assets/templates/reference.svg) illustrates overlapping layers and rests, not a shot order.
 
 ## Mix for the message
 
@@ -53,7 +53,7 @@ Follow [mixing and delivery](references/mixing.md) for loudness measurement, two
 
 1. Check cue references, total duration, stem timing, sample rate, stereo channels, fades and peak statistics. Render twice only when determinism is a concrete requirement.
 2. Inspect the encoded video for its actual audio stream, audible duration and measured loudness/true peak. Re-measure after encoding or normalization.
-3. Play the entire film with sound and inspect dense cues, reading rests, the ending and a quiet playback level. Check the mix in mono when spatial separation carries information.
+3. Review any `repeatedAccents` passages in the score report with both stems on. Remove redundant attacks or carry one sound through the action. Play the entire film with sound and inspect dense cues, reading rests, the ending and a quiet playback level. Check the mix in mono when spatial separation carries information.
 4. Report signal checks and listening separately. Keep listening marked pending if playback was unavailable; never describe measurements as having heard the film.
 
 Omit a soundtrack when the brief requires silence. Avoid musical scoring of real alerts, safety demonstrations or measurement recordings when it would mask the evidence. Preserve the original evidence track and add explanation separately where appropriate.

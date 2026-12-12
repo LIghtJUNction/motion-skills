@@ -53,7 +53,7 @@ Every frame evaluates the actual three-dimensional scene. The generator authors 
 
 The source uses artistic lighting and soft shadows for a readable material study. Reflections, refraction and global illumination are not ray traced. Crossing surfaces use triangle sorting rather than a depth buffer; the scene avoids broad coplanar overlaps. These limits matter when adapting the renderer to new geometry.
 
-The soundtrack is synthesized from oscillators, deterministic noise, struck resonances and stereo room reflections. A new melodic phrase develops with the accelerating construction sequence, thins during the creator’s revision and releases at 19 seconds. Three final chimes leave space around the resolved identity. Audio levels and the 24 second PCM duration are checked before encoding.
+A low melodic line crosses the opening cuts. Overlapping notes shorten as the sculpture takes shape, with bass and brushed percussion carrying the acceleration. The rhythm drops away for the revision. At 19 seconds the melody settles on a single sustained D and fades under the project name. The renderer synthesizes the voices, noise and stereo reflections locally. Check the levels and 24-second PCM duration before encoding.
 
 ## Product claims and evidence
 

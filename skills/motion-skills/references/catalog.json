@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "path": "skills/motion-skills",
       "description": "Direct original short films, surface mosaics, machine reveals, action montages, animated identities, interface gestures, sound-led edits, interview trailers, reflective essays and character performances. Start with the simplest effective treatment and review picture, sound and audience response separately.",
       "tags": [
@@ -1367,7 +1367,7 @@
     {
       "id": "motion-soundtrack",
       "name": "Motion Soundtrack",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "description": "Compose original music and synthesized effects from explicit notes and shared picture events, including reflective phrases and thinking intervals; render editable stems and inspect encoded audio.",
       "tags": [
         "audio",
@@ -1477,7 +1477,7 @@
     {
       "id": "motion-sound-design",
       "name": "Motion Sound Design",
-      "version": "0.4.5",
+      "version": "0.4.6",
       "path": "skills/motion-sound-design",
       "description": "Direct voice, dialogue and contemplative scoring; align selected takes with captions, mix material sounds and deliberate quiet, and distinguish measured from heard review.",
       "tags": [

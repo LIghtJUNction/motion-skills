@@ -8,8 +8,8 @@ const data=Buffer.alloc(frames*4),clamp=x=>Math.max(0,Math.min(1,x));
 const ease=x=>{x=clamp(x);return x*x*(3-2*x);};
 const chords=[[146.832,174.614,220.000,293.665],[130.813,174.614,220,261.626],
   [130.813,164.814,195.998,261.626],[110,146.832,174.614,220]];
-const notes=[293.665,440,349.228,523.251,440,349.228,261.626,391.995];
-const cues=[1.25,5.0,7.7,11.2,17.05,18.7,20.2,22.0,24.1,25.3,29.4,31.65];
+// Slow moves across the stereo field, separated by exposed harmony.
+const gestures = [[1.25, 3.7, -.5], [9.2, 2.4, .35], [17.05, 6.3, -.3], [27.6, 4.05, .6]];
 let seed=971,noiseLow=0,peak=0,sum=0;
 for(let i=0;i<frames;i++){
   const t=i/rate;
@@ -21,16 +21,22 @@ for(let i=0;i<frames;i++){
     const f=current[k],f0=last[k],weight=.020/(1+k*.3);
     padL+=(Math.sin(TAU*f*t)+.23*Math.sin(TAU*f*2*t))*(q)*weight;
     padL+=(Math.sin(TAU*f0*t)+.23*Math.sin(TAU*f0*2*t))*(1-q)*weight;
-    padR+=(Math.sin(TAU*(f+.13)*t)+.23*Math.sin(TAU*(f*2+.09)*t))*(q)*weight;
-    padR+=(Math.sin(TAU*(f0+.13)*t)+.23*Math.sin(TAU*(f0*2+.09)*t))*(1-q)*weight;
+    // Bound the phase offset so the harmony survives a mono fold-down.
+    const drift=.75*Math.sin(TAU*.13*t+k);
+    padR+=(Math.sin(TAU*f*t+drift)+.23*Math.sin(TAU*f*2*t+drift))*q*weight;
+    padR+=(Math.sin(TAU*f0*t+drift)+.23*Math.sin(TAU*f0*2*t+drift))*(1-q)*weight;
   }
-  const step=Math.floor(t/.75),age=t-step*.75,f=notes[step%notes.length];
-  const pluck=.024*Math.exp(-age*8)*ease(age/.015)*(Math.sin(TAU*f*age)+.22*Math.sin(TAU*f*3*age));
   const low=.018*Math.sin(TAU*55*t)*(.8+.2*Math.sin(TAU*.06*t));
-  let sweep=0;
-  for(const cue of cues){const z=(t-cue)/.45;if(z>-.8&&z<1.6)sweep+=Math.exp(-z*z*4)*.14*(noise-noiseLow);}
+  let left=0,right=0;
+  for(const [start,span,pan] of gestures){
+    const u=(t-start)/span;
+    if(u<=0||u>=1)continue;
+    const breath=noiseLow*.2*Math.sin(Math.PI*u)**2;
+    const position=pan*Math.cos(Math.PI*u);
+    left+=breath*(1-position);right+=breath*(1+position);
+  }
   const fade=ease(t/1.4)*(1-ease((t-34.2)/1.8));
-  const l=(padL+pluck+low+sweep)*fade, r=(padR+pluck*.88+low+sweep*.92)*fade;
+  const l=(padL+low+left)*fade, r=(padR+low+right)*fade;
   peak=Math.max(peak,Math.abs(l),Math.abs(r));sum+=l*l+r*r;
   data.writeInt16LE(Math.max(-32768,Math.min(32767,Math.round(l*32767))),i*4);
   data.writeInt16LE(Math.max(-32768,Math.min(32767,Math.round(r*32767))),i*4+2);

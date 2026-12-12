@@ -4,6 +4,8 @@ The project owner rejected the complete film. It is archived as a **negative exa
 
 One sampled stroke becomes a reflective ribbon, separated construction layers, a luminous fiber shell and a coordinated array. The implementation shares geometry, time, material and camera state; that technical integration did not establish a successful visual result.
 
+The archived film retains its original audio. The current score follows the stroke with sustained tones and filtered friction, then lets the existing chord carry the title. Commit `65dc636` preserves the earlier score.
+
 The scene uses Three.js 0.187.0. Its objects, lights and cameras are evaluated from absolute seconds, so the exporter can seek to a frame or render separate intervals. Geometry and sound are authored procedurally; the film contains no copied reference footage or audio.
 
 ## Render

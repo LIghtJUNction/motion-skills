@@ -23,7 +23,7 @@ const wav = channels => {
 };
 let seed = 12345;
 const noise = () => { seed = (Math.imul(seed,1664525)+1013904223)>>>0; return seed/2147483648-1; };
-const tone = (hz,t) => Math.sin(2*Math.PI*hz*t);
+const latch = new Float64Array(Math.round(.12 * SR));
 const definitions = [
   {id:'contact',at:.35,duration:.22,anchor:.004,pan:0,role:'effects'},
   {id:'confirm',at:1.4,duration:.12,anchor:.004,pan:0,role:'effects'},
@@ -33,19 +33,25 @@ const mix=silence(N), files={}, stems={};
 for(const d of definitions){
   const n=Math.round(d.duration*SR), src=silence(n), stem=silence(N);
   const start=Math.round((d.at-d.anchor)*SR);
+  let surface=0, body=0;
   for(let i=0;i<n;i++){
     const t=i/SR, fade=Math.min(t/.004,1)*Math.min((n-1-i)/(SR*.012),1);
     let x;
-    if(d.id==='contact') x=.19*fade*Math.exp(-t/0.035)*(.7*tone(270,t)+.3*noise());
-    else if(d.id==='confirm') x=.12*fade*Math.exp(-t/.026)*tone(1200,t);
-    else {
-      // Sparse deterministic reflections; original model, not a measured room IR.
+    if(d.id==='space'){
+      // The space reflects the same latch, with a progressively softer edge.
       x=0;
-      for(const [delay,gain,hz] of [[.024,.045,730],[.061,.027,670],[.109,.016,590]]){
-        const u=t-delay;
-        if(u>=0) x+=gain*Math.min(u/.004,1)*Math.exp(-u/.07)*tone(hz,u);
+      for(const [delay,gain] of [[.024,.32],[.061,.18],[.109,.09]]){
+        const index=i-Math.round(delay*SR);
+        if(index>=0 && index<latch.length) x+=gain*latch[index];
       }
-      x*=fade;
+      body+=.14*(x-body);
+      x=body*fade;
+    } else {
+      const tap=d.id==='contact';
+      surface+=(tap ? .16 : .32)*(noise()-surface);
+      body+=(tap ? .026 : .06)*(surface-body);
+      x=fade*Math.exp(-t/(tap ? .035 : .026))*(tap ? .73*body+.14*surface : .36*(surface-body));
+      if(!tap) latch[i]=x;
     }
     const a=(d.pan+1)*Math.PI/4;
     src[0][i]=x*Math.cos(a); src[1][i]=x*Math.sin(a);

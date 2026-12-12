@@ -35,11 +35,7 @@
     "sample_rate": 48000,
     "channels": 2,
     "major_release_at": 19,
-    "identity_chimes_at": [
-      21.2,
-      21.31,
-      21.47
-    ]
+    "identity_tail": "A sustained low D fades into the existing harmony without another attack."
   },
   "shots": [
     {

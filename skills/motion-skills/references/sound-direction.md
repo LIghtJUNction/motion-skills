@@ -1,5 +1,13 @@
 # Direct sound and original music
 
+## Avoid the recurring “叮叮叮” pattern
+
+Start with the cut, result or logo unaccented. If removing the accent loses information, score the cause. A dragged object can make one continuous rub that stops on release. A list can populate across a single musical phrase. A character can stop moving and leave only the room. Give the end of a film its own shape without a three-note sign-off.
+
+Check music and effects together, including scores written in Python, a DAW or Strudel. A bell, a high pluck and a short sine note can sound like the same alert even across different tracks. Changing their pitch, key, pan or volume leaves the attack pattern intact. Listen across several actions and compare with recent accessible work. If the same punctuation keeps returning, remove it or reshape the passage. Avoid replacing every ping with the same thump or sweep.
+
+Keep requested music and meaningful signals such as a real doorbell, a demonstrated alert or an established sonic identity. Let the source speak once where possible and keep decorative doubles out of its way.
+
 ## Direct the sound
 
 For Strudel or strudel.cc, open the [Strudel workflow](../resources/techniques/motion-sound-design/references/strudel.md) in the bundled sound design package. Use the actual engine for the audible effects. Keep dialogue, effects and music separate and carry the event times into picture editing.
@@ -22,4 +30,4 @@ Use the audio package's compile/render helper for explicit local cue placement a
 
 When the brief asks for music, select `motion-soundtrack` and author an arrangement for the visual concept. Share the scene's semantic event IDs, keep musical phrasing separate from reading holds, and render music and effects as editable stems. A reference with no audio stream supplies no original soundtrack to imitate. Inspect the encoded sound and distinguish signal measurements from actual listening.
 
-For an already edited video, `score-existing` mode accepts an inspected `edited-video`, `finished-video` or `animatic`, then routes the `soundtrack` goal without selecting another visual scene. New films can combine that audio goal with their visual goals in `produce` mode. The neutral repository studies demonstrate different arrangements for gestures, representation changes and continuous material events; recompose for the current subject.
+For an already edited video, `score-existing` mode accepts an inspected `edited-video`, `finished-video` or `animatic`, then routes the `soundtrack` goal without selecting another visual scene. New films can combine that audio goal with their visual goals in `produce` mode. Treat archived studies as timing examples. Compose the sound palette and ending afresh for the current subject.

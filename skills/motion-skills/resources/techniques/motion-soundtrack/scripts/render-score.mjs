@@ -3,7 +3,8 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const voices = new Set(['sine', 'triangle', 'pluck', 'bell', 'noise', 'kick']);
+const textures = new Set(['noise', 'brush', 'thud']);
+const voices = new Set(['sine', 'triangle', 'pluck', 'bell', 'kick', ...textures]);
 const clamp = value => Math.max(0, Math.min(1, value));
 const smooth = value => { const x = clamp(value); return x * x * (3 - 2 * x); };
 const amplitude = db => 10 ** (db / 20);
@@ -74,23 +75,27 @@ export function compileScore(input, plan) {
     finite(at, `${cue.id} onset`, 0, duration);
     const span = finite(cue.duration, `${cue.id} duration`, 1 / sampleRate, duration);
     if (at + span > duration + 1e-8) throw new Error(`${cue.id}: tail exceeds score duration.`);
-    const attack = finite(cue.attack ?? Math.min(.01, span / 4), `${cue.id} attack`, 0, span);
+    const onset = cue.voice === 'thud' ? .003 : cue.voice === 'brush' ? .08 : .01;
+    const attack = finite(cue.attack ?? Math.min(onset, span / 4), `${cue.id} attack`, 0, span);
     const release = finite(cue.release ?? Math.min(.12, span / 4), `${cue.id} release`, 0, span);
     if (attack + release > span + 1e-8) throw new Error(`${cue.id}: attack and release exceed duration.`);
     const notes = cue.notes ?? [];
-    if (!Array.isArray(notes) || notes.length > 16 || (cue.voice !== 'noise' && !notes.length)) throw new Error(`${cue.id}: pitched voices need 1–16 explicit notes.`);
+    if (!Array.isArray(notes) || notes.length > 16 || (!textures.has(cue.voice) && !notes.length)) throw new Error(`${cue.id}: pitched voices need 1–16 explicit notes.`);
+    if (['brush', 'thud'].includes(cue.voice) && notes.length) throw new Error(`${cue.id}: ${cue.voice} takes no notes.`);
     const frequencies = notes.map(note => {
       finite(note, `${cue.id} MIDI note`, 0, 127);
       const f = 440 * 2 ** ((note - 69) / 12);
       if (f >= sampleRate / 2) throw new Error(`${cue.id}: pitch exceeds Nyquist.`);
       return f;
     });
+    const cutoff = cue.voice === 'thud' ? 320 : cue.voice === 'brush' ? 1400 : 2000;
+    const decay = cue.voice === 'thud' ? Math.min(.055, span / 3) : Math.max(.02, span / 3);
     return {
       ...cue, at, duration: span, attack, release, notes: [...notes], frequencies,
       gainDb: finite(cue.gainDb, `${cue.id} gainDb`, -96, 0),
       pan: finite(cue.pan ?? 0, `${cue.id} pan`, -1, 1),
-      decay: finite(cue.decay ?? Math.max(.02, span / 3), `${cue.id} decay`, Number.MIN_VALUE, 600),
-      cutoffHz: finite(cue.cutoffHz ?? Math.min(2000, sampleRate * .4), `${cue.id} cutoffHz`, 1, sampleRate / 2 - 1),
+      decay: finite(cue.decay ?? decay, `${cue.id} decay`, Number.MIN_VALUE, 600),
+      cutoffHz: finite(cue.cutoffHz ?? Math.min(cutoff, sampleRate * .4), `${cue.id} cutoffHz`, 1, sampleRate / 2 - 1),
     };
   });
   const rawWindows = input.voiceWindows ?? [];
@@ -141,6 +146,49 @@ function oscillator(voice, frequency, t, decay, nyquist) {
   return value;
 }
 
+// A single band of noise can carry either sustained friction or a damped impact.
+// Keep filter state and pressure local to each gesture, even when cues overlap.
+function textureSource(cue, rate, random) {
+  const pole = hz => 1 - Math.exp(-2 * Math.PI * hz / rate);
+  const alpha = pole(cue.cutoffHz);
+  const floor = pole(cue.cutoffHz * .18);
+  const pressure = pole(12);
+  let filtered = 0, low = 0, drift = 0;
+  return t => {
+    const white = random();
+    filtered += alpha * (white - filtered);
+    if (cue.voice === 'noise') return filtered;
+    low += floor * (filtered - low);
+    const band = filtered - low;
+    if (cue.voice === 'thud') {
+      // A brief surface sound gives way to a soft, low body.
+      return (3 * band + .18 * white * Math.exp(-t / .006)) * Math.exp(-t / cue.decay);
+    }
+    drift += pressure * (random() - drift);
+    return band * (1 + .55 * Math.tanh(35 * drift));
+  };
+}
+
+// Flag repeated attacks for audition across both stems. Never rewrite a score.
+function repeatedAccents(cues) {
+  const candidates = cues.filter(c => c.voice === 'bell' || c.voice === 'pluck' ||
+    (['sine', 'triangle'].includes(c.voice) && c.attack <= .04 && c.duration <= .5 &&
+      c.notes.some(n => n >= 69))).sort((a, b) => a.at - b.at);
+  const runs = [];
+  let attacks = [];
+  for (const cue of candidates) {
+    const previous = attacks.at(-1);
+    if (!previous || cue.at - previous.at > 1) attacks = [];
+    else if (cue.at - previous.at < .04) {
+      previous.ids.push(cue.id);
+      continue;
+    }
+    attacks.push({ at: cue.at, ids: [cue.id] });
+    if (attacks.length === 3) runs.push(attacks);
+  }
+  return runs;
+}
+
 function stats(channels) {
   let peak = 0, energy = 0, first = null, last = null;
   for (let i = 0; i < channels[0].length; i++) {
@@ -161,13 +209,11 @@ export function renderScore(input, plan) {
     const channels = stems[cue.stem], first = Math.round(cue.at * score.sampleRate), count = Math.round(cue.duration * score.sampleRate);
     const attack = Math.max(1, cue.attack * score.sampleRate), release = Math.max(1, cue.release * score.sampleRate);
     const gains = [Math.cos((cue.pan + 1) * Math.PI / 4), Math.sin((cue.pan + 1) * Math.PI / 4)].map(g => g * amplitude(cue.gainDb));
-    const random = rng(seedFor(score.seed, cue.id));
-    const alpha = 1 - Math.exp(-2 * Math.PI * cue.cutoffHz / score.sampleRate);
-    let filtered = 0;
+    const texture = textures.has(cue.voice) ? textureSource(cue, score.sampleRate, rng(seedFor(score.seed, cue.id))) : null;
     for (let i = 0; i < count && first + i < score.length; i++) {
       const t = i / score.sampleRate, env = smooth(i / attack) * smooth((count - 1 - i) / release);
       let wave = 0;
-      if (cue.voice === 'noise') { filtered += alpha * (random() - filtered); wave = filtered; }
+      if (texture) wave = texture(t);
       else for (const f of cue.frequencies) wave += oscillator(cue.voice, f, t, cue.decay, score.sampleRate / 2) / cue.frequencies.length;
       for (let c = 0; c < 2; c++) channels[c][first + i] += wave * env * gains[c];
     }
@@ -197,6 +243,7 @@ export function renderScore(input, plan) {
     duration: score.length / score.sampleRate, sampleRate: score.sampleRate, channels: 2, attenuationDb: level(gain),
     peakBasis: 'unducked-mix-and-stems', metricDomain: 'decoded-pcm16', mix: stats(mix), stems: Object.fromEntries(Object.entries(stems).map(([key, channels]) => [key, stats(channels)])),
     cues: score.cues.map(c => ({ id: c.id, stem: c.stem, at: c.at, duration: c.duration, event: c.event ?? null })),
+    repeatedAccents: repeatedAccents(score.cues),
     listeningReview: 'pending', loudnessReview: 'measure the encoded complete mix with an R128/true-peak meter',
   } };
 }

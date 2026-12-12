@@ -27,6 +27,8 @@ The director carries these methods offline. Update the single installed `motion-
 
 ## Reproduce and edit
 
+The linked films retain their archived scores. Current renders follow the gestures with friction, let one phrase span a group of arrivals and give the shell a damped impact. The earlier score source is preserved at commit `65dc636`.
+
 Run from the repository with its renderer dependencies installed:
 
 ```bash

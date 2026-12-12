@@ -10,6 +10,8 @@ Analyze a private reference locally. Keep its recordings, excerpts, stems, trans
 
 ## Choose the foreground
 
+Leave routine cuts, text reveals and confirmations unaccented by default. For a sequence of similar actions, try one changing texture across the gesture or let the music continue alone. Keep a bell or alert when its identity matters to the action or the user requests it. Check for a repeated “叮叮叮” effect across music and effects together, even when the notes or instruments differ.
+
 Read the audience, intended viewing context, actual product behavior, delivery format and available recordings. Decide which layer carries each passage:
 
 | Foreground | Communication job | Supporting choices |
