@@ -1,6 +1,6 @@
 ---
 name: scientific-macro-cinema
-description: Create original macro material scenes with grounded contact, coherent optics, coiled surfaces, attached microcrystals and controlled focus. Use when small structure or a material interaction carries the message; preserve stable identities and distinguish authored imagery from scientific evidence.
+description: Direct close views of material interactions, photoreal water, coiled surfaces and attached microcrystals. Use when motion, reflection, refraction or contact reveals structure. Keep scale and focus consistent and distinguish rendered scenes from observed evidence.
 ---
 
 # Scientific Macro Cinema
@@ -45,6 +45,12 @@ For a realistic macro request, read [observational realism](references/observati
 Keep the camera quiet while the material changes. Show the input position and let the visible response propagate from that location, preserving intermediate structures and the aftermath. When combining `material-event-cinema`, give it ownership of the event clock and phase boundaries; this skill owns optical appearance, framing, focus and scale. Both consume the same contact time and persistent subject state.
 
 Render the least forgiving view first: a transparent boundary over a textured support, the first contact, and the developed material. Inspect them at the delivery size before extending the sequence. Revise geometry, light or the material model when the image reads as a floating solid, a flat overlay or a uniformly glowing rim. Use the reference's observation method while authoring a new subject, support, event and composition.
+
+## Film a water surface
+
+For 写实水面 or photoreal water, follow [water surface production](references/water-surface.md). Choose a visible change such as a crest interrupting a reflection or sunlight concentrating beneath a ripple. Keep the camera still for the first test. Track the same wave through adjacent frames and check that its shape drives the highlight and the view through the surface.
+
+For a water-only study, fill the frame with water. Keep the light source and surroundings outside the frame. Let the changing reflection or refraction establish scale and depth. For a breaking wave or a splash with detached drops, use inspected footage or a simulation that can represent the separation.
 
 ## Build sculptural surface detail
 

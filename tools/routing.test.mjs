@@ -49,6 +49,19 @@ test('logo, hand-drawn interaction and discrete group directions keep separate e
   assert.deepEqual(restrained.requirements, []);
 });
 
+test('photoreal water uses inspected surface geometry and keeps method updates separate', () => {
+  for (const style of ['写实水面', '超写实水面', 'photoreal water', 'photorealistic water']) {
+    const brief = { style, assets: [asset('custom-geometry')] };
+    const result = route(brief);
+    assert.deepEqual(ids(result), ['scientific-macro-cinema']);
+    assert.equal(result.proposals[0].goal, 'macro-mechanism');
+    assert.deepEqual(result.proposals[0].candidates[0].evidence_assets, ['custom-geometry']);
+    assert.deepEqual(ids(route({ style, assets: [asset('source-video'), asset('custom-geometry', 'planned')] })), []);
+    assert.deepEqual(ids(route({ ...brief, avoid_skills: ['scientific-macro-cinema'] })), []);
+    assert.deepEqual(ids(route({ ...brief, prompt: '更新motion skills，加入写实水面制作方法' })), ['create-motion-skill']);
+  }
+});
+
 test('light sweep posters require inspected layers and keep style separate from authoring', () => {
   const assets = [asset('layered-content')];
   for (const style of ['光束显影', '扫光海报', '扫光显影', 'Light_Sweep_Poster', 'rotating light reveal']) {
@@ -381,6 +394,12 @@ test('copying only the director supports listing, routing, helpers and all local
     assert.match(readFileSync(join(maskRoot, 'references/light-sweep.md'), 'utf8'), /rotatingSweep/);
     assert.equal(masks.rotatingSweep({ pivot: [0, 0], phase: 0, halfAngle: 0.4 })(1, 0), 1);
     assert.deepEqual(masks.longestClearHold([0.2, 0, 0]), { startFrame: 1, frames: 2 });
+    const water = routeBrief({ style: '写实水面', assets: [asset('custom-geometry')] }, catalog, listed);
+    const waterRoot = water.proposals[0].candidates[0].package_root;
+    assert.ok(statSync(join(waterRoot, 'references/water-surface.md')).isFile());
+    for (const name of ['render-water.sh', 'water.cpp', 'water_ambience.py']) {
+      assert.ok(statSync(join(waterRoot, 'scripts', name)).isFile());
+    }
     const delivery = listed.find(item => item.id === 'github-video-embed');
     const help = execFileSync('python3', [join(delivery.package_root, 'scripts/video-embed.py'), '--help'], { cwd: dir, encoding: 'utf8' });
     assert.match(help, /usage:/i);

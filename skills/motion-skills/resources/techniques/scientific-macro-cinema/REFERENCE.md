@@ -43,6 +43,12 @@ Keep the camera quiet while the material changes. Show the input position and le
 
 Render the least forgiving view first: a transparent boundary over a textured support, the first contact, and the developed material. Inspect them at the delivery size before extending the sequence. Revise geometry, light or the material model when the image reads as a floating solid, a flat overlay or a uniformly glowing rim. Use the reference's observation method while authoring a new subject, support, event and composition.
 
+## Film a water surface
+
+For 写实水面 or photoreal water, follow [water surface production](references/water-surface.md). Choose a visible change such as a crest interrupting a reflection or sunlight concentrating beneath a ripple. Keep the camera still for the first test. Track the same wave through adjacent frames and check that its shape drives the highlight and the view through the surface.
+
+For a water-only study, fill the frame with water. Keep the light source and surroundings outside the frame. Let the changing reflection or refraction establish scale and depth. For a breaking wave or a splash with detached drops, use inspected footage or a simulation that can represent the separation.
+
 ## Build sculptural surface detail
 
 For curled membranes, open cavities or attached granular coatings, read [coiled surfaces and microcrystals](references/coiled-microcrystal-surfaces.md). Build the continuous surface, its thickness and its opening before adding detail. Bind grains to persistent surface coordinates, reveal their contact with grazing light, and place focus on the feature the viewer needs to inspect. Use an appropriate 3D renderer for the required geometry, scattering and optical relationships; inspect a rendered close-up before extending the film.

@@ -86,6 +86,7 @@ Treat “less is more” as direction for any passage. Apply [the simpler treatm
 
 | Resolved style | Goal and inspected input | Package and reading path |
 | --- | --- | --- |
+| 写实水面, photoreal water | `macro-mechanism` with a `subject-model`, `scientific-model` or `custom-geometry`. Inspect a rendered wave and its reflection before marking a procedural surface available. | `scientific-macro-cinema/references/water-surface.md` |
 | 声画切片, sample-based product edit | `representation-change` with a verified `representation-map` and `sound-design` with an inspected plan or picture. | `representation-flow/references/sound-phrases.md` |
 | 多人采访, 播客预告, interview trailer | `subtitle-collage` for a text-led edit. Inspect the selected takes and speaker assignments. Add `sound-design` for a planned mix. | `soft-type-reveals/references/interview-windows.md` |
 | 机甲出场, 巨型机械, heavy machine reveal | `component-assembly` for a rigged or authored model. Add `material-event` when a surface or medium visibly responds. | `mechanical-assembly-choreography/references/weight-and-scale.md` |

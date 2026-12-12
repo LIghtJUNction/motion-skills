@@ -1099,9 +1099,9 @@
     {
       "id": "scientific-macro-cinema",
       "name": "Scientific Macro Cinema",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "path": "skills/scientific-macro-cinema",
-      "description": "Create original macro material scenes with grounded contact, coherent optics, coiled surfaces, attached microcrystals and controlled focus. Use when small structure or a material interaction carries the message; preserve stable identities and distinguish authored imagery from scientific evidence.",
+      "description": "Direct close views of material interactions, photoreal water, coiled surfaces and attached microcrystals. Use when motion, reflection, refraction or contact reveals structure. Keep scale and focus consistent and distinguish rendered scenes from observed evidence.",
       "tags": [
         "macro",
         "scale",
@@ -1110,6 +1110,8 @@
         "contact",
         "refraction",
         "observational-realism",
+        "water-surface",
+        "caustics",
         "coiled-surfaces",
         "microcrystals"
       ],
@@ -1135,6 +1137,10 @@
         "microscopic cinema",
         "写实微距",
         "液滴微距",
+        "写实水面",
+        "超写实水面",
+        "photoreal water",
+        "photorealistic water",
         "realistic macro",
         "observational macro",
         "卷曲薄膜",

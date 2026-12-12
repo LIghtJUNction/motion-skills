@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "d0950409f02d001e9906b47b198f33fea9ae2e285d7b091969eeec0182f5ef88",
+  "catalogDigest": "2264a004ba49cd6695e960c42e156220a5127ecb4fd5551d46249396864d7ab7",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -1449,7 +1449,7 @@
     },
     {
       "id": "scientific-macro-cinema",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "entry": "techniques/scientific-macro-cinema/REFERENCE.md",
       "files": [
         {
@@ -1483,10 +1483,34 @@
           "sourceSha256": "f68e369f4d406d215e716525a4342165a333c39103b4bb4a1dda6b2deee13b6d"
         },
         {
+          "path": "references/water-surface.md",
+          "sha256": "276bdf47e412a4504fa6a7845f3cdc78f4daf67f95727850c8b4823d2a1920f3",
+          "source": "references/water-surface.md",
+          "sourceSha256": "276bdf47e412a4504fa6a7845f3cdc78f4daf67f95727850c8b4823d2a1920f3"
+        },
+        {
+          "path": "scripts/render-water.sh",
+          "sha256": "5d39b1ec21c90c29a22bcce964455f378294a094a4930ec396896f6bae78de56",
+          "source": "scripts/render-water.sh",
+          "sourceSha256": "5d39b1ec21c90c29a22bcce964455f378294a094a4930ec396896f6bae78de56"
+        },
+        {
+          "path": "scripts/water_ambience.py",
+          "sha256": "c3d755910f9b5233584994e6a14999d5b34fae40a15b284cc372a476aa710ff5",
+          "source": "scripts/water_ambience.py",
+          "sourceSha256": "c3d755910f9b5233584994e6a14999d5b34fae40a15b284cc372a476aa710ff5"
+        },
+        {
+          "path": "scripts/water.cpp",
+          "sha256": "85fc44e2080b3a565236e75de7c201160f3a06e2a6a8b212aec9177391951a25",
+          "source": "scripts/water.cpp",
+          "sourceSha256": "85fc44e2080b3a565236e75de7c201160f3a06e2a6a8b212aec9177391951a25"
+        },
+        {
           "path": "REFERENCE.md",
-          "sha256": "671fa15e5a6134b391336176e4dea820a1d78962fcf41387c85ce0d57f14bfe3",
+          "sha256": "de2bc8997cb645842673b684978028180bf419cdd42a770b0791dac68d02f690",
           "source": "SKILL.md",
-          "sourceSha256": "78fb5fb1e4e670f41c58d28dafc8b85bb0d1c7bf2393ccc8df878386d1940521"
+          "sourceSha256": "c4ae50c56ea095671232cd14d24c8be0574446b75eac6bab1760304b73d5e1d3"
         }
       ]
     },

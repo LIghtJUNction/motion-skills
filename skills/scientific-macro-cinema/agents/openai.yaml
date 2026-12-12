@@ -1,4 +1,4 @@
 interface:
   display_name: "Scientific Macro Cinema"
-  short_description: "Direct tactile macro surfaces, grains and coherent optics"
-  default_prompt: "Use $scientific-macro-cinema to create an original macro scene with coiled surfaces, attached microcrystals, coherent contact, refraction, focus and event timing; distinguish authored imagery from observed scientific evidence."
+  short_description: "Direct close views of water, grains and other materials"
+  default_prompt: "Use $scientific-macro-cinema to direct an original close view of the requested material. Derive motion and optics from the same geometry, check scale and focus, and distinguish rendered water or other authored surfaces from observed evidence."
