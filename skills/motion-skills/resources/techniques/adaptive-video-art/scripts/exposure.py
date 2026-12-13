@@ -55,6 +55,25 @@ def aperture(frame, center, radii, *, angle=0.0, feather=0.1):
     return t * t * (3 - 2 * t)
 
 
+def outer_edge(matte, pixels=1):
+    """Outside stroke of a normalized H x W matte, using a square brush."""
+    mask = np.asarray(matte, dtype=np.float32)
+    if mask.ndim != 2 or not mask.size:
+        raise ValueError("Expected a nonempty H x W mask")
+    _unit(mask, mask.shape)
+    if type(pixels) is not int or not 1 <= pixels <= max(mask.shape):
+        raise ValueError("Expected a positive brush radius in image pixels")
+    # Two separable max passes. Pad with zero so opposite edges never meet.
+    expanded = mask
+    for axis in (0, 1):
+        pad = [(0, 0), (0, 0)]
+        pad[axis] = (pixels, pixels)
+        windows = np.lib.stride_tricks.sliding_window_view(
+            np.pad(expanded, pad), 2 * pixels + 1, axis=axis)
+        expanded = windows.max(axis=-1)
+    return expanded - mask
+
+
 def expose(base, insert, matte, *, amount=1.0, protect=None, color=1.0):
     """Mix in linear light. Color controls only the insert's saturation.
 

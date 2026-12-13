@@ -8,6 +8,8 @@ Keep a readable line through the sung phrase. Give one stressed word a physical 
 
 [One positive review](feedback/lyric-motion.json) supports trying this approach for a lyric-led MV. The viewer approved the whole film. Treat the specific design ideas above as hypotheses.
 
+**画面停格时**　[抽帧蒙太奇](../resources/techniques/adaptive-video-art/references/stepped-montage.md)可以在一句歌词中途换镜。让字幕跟着歌声走，在停格和转场之后再叠字。画面切黑时，仍按原来的位置和时间读完这一句。
+
 ## Plan a phrase
 
 Use [captionCue](../scripts/caption-cue.mjs) to wrap **between** groups and add the resulting reading interval to [the production plan](production-plan.md). The renderer and the measurement callback must agree on font, size, letter spacing and line width. The example uses a Canvas 2D context with no added spacing. Load the actual fonts before measuring.

@@ -8,7 +8,7 @@
 
 | 参考 / Reference | 素材 / Assets | 代码 / Code |
 | --- | --- | --- |
-| [实拍与倒影 · Adaptive Video Art](../skills/adaptive-video-art/SKILL.md) | [SVG](../skills/adaptive-video-art/assets/templates/reference.svg) | [6 files](../skills/adaptive-video-art/scripts/) |
+| [实拍、倒影与抽帧 · Adaptive Video Art](../skills/adaptive-video-art/SKILL.md) | [SVG](../skills/adaptive-video-art/assets/templates/reference.svg) | [7 files](../skills/adaptive-video-art/scripts/) |
 | [空间转场 · Fable Promo](../skills/fable-promo/SKILL.md) | [SVG](../skills/fable-promo/assets/templates/reference.svg) | [2 files](../skills/fable-promo/scripts/) |
 | [点云与粒子 · Cinematic Point Cloud](../skills/cinematic-point-cloud/SKILL.md) | [SVG](../skills/cinematic-point-cloud/assets/templates/reference.svg) · [All](../skills/cinematic-point-cloud/assets/) | [2 files](../skills/cinematic-point-cloud/scripts/) |
 | [空间界面与材质 · Spatial Interface Motion](../skills/spatial-interface-motion/SKILL.md) | [SVG](../skills/spatial-interface-motion/assets/templates/reference.svg) · [All](../skills/spatial-interface-motion/assets/) | [3 files](../skills/spatial-interface-motion/scripts/) |

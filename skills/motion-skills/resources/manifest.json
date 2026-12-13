@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "a54a8932a55a440ae9ee7677e3b040adc0a473de149d32e8d0fc988e7f9fa737",
+  "catalogDigest": "fffcb38bd7e3cf02efadea6314637f012d3a00d36ea14a6bff2b81e77c6dd83b",
   "techniques": [
     {
       "id": "adaptive-video-art",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "entry": "techniques/adaptive-video-art/REFERENCE.md",
       "files": [
         {
@@ -33,15 +33,21 @@
         },
         {
           "path": "references/live-action-mv.md",
-          "sha256": "8c4e1fbbd116fec07d963434be16fc5ae56b0cd6f434be393d48e17755f7e482",
+          "sha256": "0a060d7adf332f964ba96f80d45768799fc152343d2577b1450510d283b9d603",
           "source": "references/live-action-mv.md",
-          "sourceSha256": "8c4e1fbbd116fec07d963434be16fc5ae56b0cd6f434be393d48e17755f7e482"
+          "sourceSha256": "0a060d7adf332f964ba96f80d45768799fc152343d2577b1450510d283b9d603"
         },
         {
           "path": "references/runtime.md",
           "sha256": "ec83d023afaa3b66f50231f94ef56679baee576b0fed8d202626381ba2b569a6",
           "source": "references/runtime.md",
           "sourceSha256": "ec83d023afaa3b66f50231f94ef56679baee576b0fed8d202626381ba2b569a6"
+        },
+        {
+          "path": "references/stepped-montage.md",
+          "sha256": "2509355f3ed108d45c3686219ed7b1460ff49292a5247a5a588cdf032aad6a3b",
+          "source": "references/stepped-montage.md",
+          "sourceSha256": "2509355f3ed108d45c3686219ed7b1460ff49292a5247a5a588cdf032aad6a3b"
         },
         {
           "path": "references/temporal-coherence.md",
@@ -63,15 +69,21 @@
         },
         {
           "path": "scripts/exposure.py",
-          "sha256": "e49b3ca54e1cafc55b692bac0aff87e93157fdc710f34feaa94604b5fad328f5",
+          "sha256": "6ff906d80a68797f672be6a8750b1b3721c487913e31eaf0ad5340552ad8dc90",
           "source": "scripts/exposure.py",
-          "sourceSha256": "e49b3ca54e1cafc55b692bac0aff87e93157fdc710f34feaa94604b5fad328f5"
+          "sourceSha256": "6ff906d80a68797f672be6a8750b1b3721c487913e31eaf0ad5340552ad8dc90"
         },
         {
           "path": "scripts/inspect-video.py",
           "sha256": "b222ca4a79b18aca8b1d4362fed0c5e87285228c6296a441041aa5b51c233845",
           "source": "scripts/inspect-video.py",
           "sourceSha256": "b222ca4a79b18aca8b1d4362fed0c5e87285228c6296a441041aa5b51c233845"
+        },
+        {
+          "path": "scripts/pose_strip.py",
+          "sha256": "1ec068024c7823d744b40583dea78b66a16810a29275232eccc6fc465046f832",
+          "source": "scripts/pose_strip.py",
+          "sourceSha256": "1ec068024c7823d744b40583dea78b66a16810a29275232eccc6fc465046f832"
         },
         {
           "path": "scripts/reflection.py",
@@ -87,9 +99,15 @@
         },
         {
           "path": "scripts/test_live_action.py",
-          "sha256": "5b123e5691f8988c8de8c89b89cae112f25e74b5ca7f091817ec2108e71d3bd3",
+          "sha256": "2b97b365b80eb1bcf5a45a5245615e46762185cceac30cc8ee7848672c91cc76",
           "source": "scripts/test_live_action.py",
-          "sourceSha256": "5b123e5691f8988c8de8c89b89cae112f25e74b5ca7f091817ec2108e71d3bd3"
+          "sourceSha256": "2b97b365b80eb1bcf5a45a5245615e46762185cceac30cc8ee7848672c91cc76"
+        },
+        {
+          "path": "scripts/test_pose_strip.py",
+          "sha256": "686531b282bbffd15b990ea3f33135bf804416268a871077b946816183663deb",
+          "source": "scripts/test_pose_strip.py",
+          "sourceSha256": "686531b282bbffd15b990ea3f33135bf804416268a871077b946816183663deb"
         },
         {
           "path": "scripts/test_reflection.py",
@@ -111,9 +129,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "a7eab26bc9b2c2dd7533abb83117ee2d0392c9f89032410bc2d1a97e681ea1e6",
+          "sha256": "7c9c1959a4ad4d5a255d4d21fd6bce96f25f5aabaa02d20362898e9c1aadbb3b",
           "source": "SKILL.md",
-          "sourceSha256": "1e6b6bc6c23fa3c6fc6bb6997d03acd37ce3d8d5e5c10d0e8c6d317ca5dbfa94"
+          "sourceSha256": "5f6ad198d34b5cf708e88f3f550c9de9e1e54715fd0748e8eb1c9cda3b543d27"
         }
       ]
     },

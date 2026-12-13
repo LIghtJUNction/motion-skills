@@ -12,7 +12,7 @@ try:
 except ImportError:
     np = None
 else:
-    from exposure import aperture, dark_key, expose
+    from exposure import aperture, dark_key, expose, outer_edge
 
 
 @unittest.skipUnless(np is not None, "optional NumPy compositor")
@@ -57,6 +57,24 @@ class ExposureTests(unittest.TestCase):
         self.assertEqual(out[4, 4, 0], 255)
         with self.assertRaises(ValueError):
             aperture(f, (4, 3), (0, 1))
+
+    def test_outer_edge_preserves_the_subject_and_does_not_wrap(self):
+        matte = np.zeros((5, 7), dtype=np.float32)
+        matte[0, 0] = 1
+        matte[3, 3] = 0.5
+        expected = np.zeros_like(matte)
+        expected[:2, :2] = 1
+        expected[0, 0] = 0
+        expected[2:, 2:5] = 0.5
+        expected[3, 3] = 0
+        np.testing.assert_array_equal(outer_edge(matte), expected)
+        self.assertEqual(outer_edge(matte, 2)[0, 2], 1)
+        self.assertEqual(matte.sum(), 1.5)
+        for invalid in (np.array([[np.nan]]), [[255]], [], [1, 0]):
+            with self.assertRaises(ValueError):
+                outer_edge(invalid)
+        with self.assertRaises(ValueError):
+            outer_edge(matte, 0)
 
     def test_bad_geometry_and_masks(self):
         f = np.zeros((1, 2, 3), dtype=np.uint8)

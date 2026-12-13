@@ -28,6 +28,8 @@ test('offline search finds Chinese terms, combinations, script names and misses'
   const {run} = isolated(t);
   const ids = (...args) => JSON.parse(run('find',...args,'--json')).map(row=>row.id);
   assert.deepEqual(ids('倒影'),['adaptive-video-art']);
+  assert.deepEqual(ids('抽帧MV'),['adaptive-video-art']);
+  assert.deepEqual(ids('定格拼贴','pose_strip.py'),['adaptive-video-art']);
   assert.deepEqual(ids('music_lanes.py','光场'),['abstract-field-sculpture']);
   assert.deepEqual(ids('film-that-does-not-exist'),[]);
   const card=JSON.parse(run('show','parametric-curve-anatomy','--json'));

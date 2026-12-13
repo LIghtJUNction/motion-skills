@@ -47,9 +47,9 @@
     {
       "id": "adaptive-video-art",
       "name": "Adaptive Video Art",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "path": "skills/adaptive-video-art",
-      "description": "Analyze footage, composite tracked reflections and render time-based video art or live-action music videos.",
+      "description": "Analyze footage and make live-action music videos with tracked reflections, stepped montage and custom video processing.",
       "tags": [
         "footage",
         "algorithmic-art",
@@ -83,10 +83,15 @@
         "live-action music video",
         "倒影跟踪",
         "瞳孔倒影",
-        "tracked reflections"
+        "tracked reflections",
+        "抽帧蒙太奇",
+        "抽帧 MV",
+        "抽帧MV",
+        "定格拼贴",
+        "stepped montage"
       ],
-      "zh": "实拍与倒影",
-      "example": "Track a shop window across a passing bus."
+      "zh": "实拍、倒影与抽帧",
+      "example": "Track a reflection or cut from a held gesture to its result."
     },
     {
       "id": "fable-promo",

@@ -8,7 +8,7 @@ Listen through once without pictures. Mark a few phrase entries, breaths, held v
 
 Scrub the plates with sound muted. Log usable handles, subject direction, motion peaks, bright edges, faces and empty regions **through time**. Choose an action that changes meaning on a return. For example, a musician may lower a brass instrument and reveal who has been listening. An unrelated mechanical subject may need only the clean cut from a locked wheel to its first free turn. Avoid implying that unrelated people share a real event.
 
-Try a plain cut first. Keep the simplest treatment that carries the idea.
+Try a plain cut first. If a gesture reads in distinct poses, try [stepped montage](stepped-montage.md). Replace a pose with a shot of its consequence while keeping the same interval. Keep the simplest treatment that carries the idea.
 
 | Evidence in the plates | Treatment | Reason to cut away |
 | --- | --- | --- |
