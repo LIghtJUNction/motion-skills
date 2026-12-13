@@ -1,6 +1,6 @@
 {
   "name": "motion-skills",
-  "version": "0.4.0",
+  "version": "0.12.0",
   "private": true,
   "type": "module",
   "description": "Reusable motion design skills with deterministic Canvas and Three.js film production.",
@@ -49,7 +49,9 @@
     "check:editable-materials": "blender --background --factory-startup --python-exit-code 1 --python skills/spatial-interface-motion/scripts/check_editable_scene.py",
     "check:surprise": "node --test tools/surprise-evaluation.test.mjs",
     "evaluate:surprise": "node skills/motion-skills/scripts/surprise-evaluation.mjs",
-    "check:playbook": "node --test tools/production-playbook.test.mjs skills/motion-skills/references/director-cases/smoke.test.mjs skills/motion-skills/references/director-cases/layout-comparison.test.mjs"
+    "check:playbook": "node --test tools/production-playbook.test.mjs skills/motion-skills/references/director-cases/smoke.test.mjs skills/motion-skills/references/director-cases/layout-comparison.test.mjs",
+    "motion": "node skills/motion-skills/scripts/motion.mjs",
+    "check:tools": "node --test tools/motion.test.mjs"
   },
   "dependencies": {
     "@napi-rs/canvas": "0.1.100",

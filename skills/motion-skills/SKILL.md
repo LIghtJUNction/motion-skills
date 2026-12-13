@@ -1,19 +1,23 @@
 ---
 name: motion-skills
-description: Optional references and tools for creating or revising films, animation, motion graphics, music videos, promos and sound. Use when the user asks for Motion Skills.
+description: Use Motion Skills to create or revise animation, films, music videos, motion graphics and sound. Find offline visual references, editable assets, runnable examples and export tools.
 disable-model-invocation: true
 ---
 
 # Motion Skills
 
-Follow the brief. Choose the story, medium and timing freely wherever the user leaves them open. Methods and examples are optional.
+Start from the brief. Use any files below independently. Run commands from this folder with Node 20+ and write outputs outside the installation.
 
-**Reject lifeless audio.** Never ship listless line-by-line narration, copy-pasted effects with no sense of contact, or a flat loop that buries the turning point. Replace a rejected performance or effect at the source. Speed, pitch and gain alone cannot fix it. Keep purposeful quiet. Follow [sound direction](references/sound-direction.md) for retakes.
+```bash
+node scripts/motion.mjs find 水面
+node scripts/motion.mjs show abstract-field-sculpture
+node scripts/motion.mjs board /tmp/motion.html
+node scripts/motion.mjs get paper-fold-engineering /tmp/fold.svg
+node scripts/motion.mjs demo score /tmp/stems
+```
 
-For narrative electronic music, 叙事电音 MV or a film led by ink and line, start with [engraved music videos](resources/techniques/abstract-field-sculpture/references/engraved-mv.md). Give a moving edge a second role when the music returns.
+[Tools and examples](references/installation.md) · [Reference index](references/index.md) · [Timing](scripts/motion-track.mjs) · [Motion checks](scripts/measure-motion.mjs) · [Delivery](scripts/inspect-delivery.mjs)
 
-[Story and pacing](references/short-film.md) · [Movement and weight](references/character-direction.md) · [Sound](references/sound-direction.md) · [More topics](references/index.md)
+Give showcase films room for the picture and sound. Omit recurring labels and narration unless requested. Replace lifeless reads or interchangeable effects at the source. [Sound examples](references/sound-direction.md)
 
-For a specific technique, try `node scripts/list-skills.mjs --find <term>` from this directory. Omit the flag and term for the full catalog.
-
-Keep [private references](references/private-reference-boundary.md) and their derivatives local. Publish only what the user authorizes. Describe only checks actually performed.
+Keep [private references](references/private-reference-boundary.md) and derivatives local. Publish only authorized work. Distinguish measurements from playback and listening.

@@ -35,7 +35,9 @@ In Codex, use `$motion-skills`. In Claude Code, use `/motion-skills`. A brief ca
 
 Browse [story and pacing](../skills/motion-skills/references/short-film.md), [movement and weight](../skills/motion-skills/references/character-direction.md), [sound](../skills/motion-skills/references/sound-direction.md) or [other topics](../skills/motion-skills/references/index.md) independently. Shot lists, production plans and technique routing are optional.
 
-From the installed package, `node scripts/list-skills.mjs --find "character performance"` locates a reference. Omit the flag and search term for the full catalog.
+[Resource index](resources.md) · [Tools and examples](../skills/motion-skills/references/installation.md)
+
+Run `node scripts/motion.mjs board motion.html` in the installed package to browse images offline, or search with `node scripts/motion.mjs find "character performance"`.
 
 ## Improve a production passage
 

@@ -1,14 +1,11 @@
 <!-- Generated technique reference. Edit skills/motion-sound-design/SKILL.md and run npm run bundle:sync. -->
 
-# Motion sound design
+# Motion Sound Design · 配音与拟音
 
-Reject lifeless narration and interchangeable effects. Record connected thoughts with a change of intent, then time captions to the take. Replace a rejected read or sound at the source. A speed, pitch or level change alone does not count. Check the action with music muted and the final turn at low volume. Keep deliberate quiet.
+Slide a drawer, catch it on a stop and let the contents rattle. Run `node scripts/sound-smoke.cjs mix` for editable cues and stems. Replace flat reads and weak effects at the source. Use authorized voices, keep samples private and distinguish listening from signal checks.
 
-Choose sound for the scene. Any of these notes can be used independently.
+**Assets**　[ensemble.strudel](assets/ensemble.strudel) · [narration-captions.example.json](assets/narration-captions.example.json) · [receiver.strudel](assets/receiver.strudel) · [Vector](assets/templates/reference.svg) · [voice-audition.example.json](assets/voice-audition.example.json) · [voice-catalog.json](assets/voice-catalog.json)
 
-- [Foley](references/sound-design.md) · [Repeated actions](references/repeated-material-actions.md) · [动作音效](references/action-sound-lab.zh-CN.md) · [Strudel](references/strudel.md)
-- [Character dialogue](references/character-dialogue.md) · [Wordless chatter](references/chatter.md) · [Mandarin delivery](references/natural-mandarin-direction.md) · [Voicebox](references/voicebox.md)
-- [Narration and captions](references/narration-captions.md) · [Rhythmic voices](references/rhythmic-voice.md) · [Reflective scoring](references/reflective-scoring.md)
-- [Clip timing and mix tools](references/audio-plan.md) · [Listening](references/listening-review.md) · [Reference analysis](references/reference-analysis.md)
+**Code**　[audio-plan.py](scripts/audio-plan.py) · [chatter.py](scripts/chatter.py) · [narration-captions.py](scripts/narration-captions.py) · [reference-audio.py](scripts/reference-audio.py) · [sound-smoke.cjs](scripts/sound-smoke.cjs) · [strudel_render.py](scripts/strudel_render.py) · [voice-audition-review.py](scripts/voice-audition-review.py) · [voice_cast.py](scripts/voice_cast.py) · [voicebox.py](scripts/voicebox.py)
 
-Use authorized recordings and voices. Keep private audio, transcripts, voice samples and analysis local. Permission to study a voice does not authorize cloning it. Report listening separately from signal measurements.
+**Notes**　[动作音效](references/action-sound-lab.zh-CN.md) · [Audio plan](references/audio-plan.md) · [Character dialogue](references/character-dialogue.md) · [Chatter](references/chatter.md) · [Explainer voice](references/explainer-voice.md) · [Listening review](references/listening-review.md) · [Material action voice](references/material-action-voice.md) · [Narration captions](references/narration-captions.md) · [Natural mandarin direction](references/natural-mandarin-direction.md) · [Reference analysis](references/reference-analysis.md) · [Reference audio](references/reference-audio.md) · [Reflective scoring](references/reflective-scoring.md) · [Repeated material actions](references/repeated-material-actions.md) · [Rhythmic voice](references/rhythmic-voice.md) · [Sound design](references/sound-design.md) · [sound-smoke-validation.json](references/sound-smoke-validation.json) · [Strudel](references/strudel.md) · [Voicebox](references/voicebox.md) · [Voiceover](references/voiceover.md)

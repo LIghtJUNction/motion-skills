@@ -1,35 +1,42 @@
-# One registered entry point
+# Motion tools
 
-Keep this package's `SKILL.md`, `agents/`, `scripts/`, `references/`, `assets/` and `resources/` together. A copy of this directory works independently of the repository and of sibling skill directories. Node.js 20 or later runs the list, routing and JavaScript technique helpers. Renderer, media-inspection and delivery dependencies are determined by the selected workflow; they are not installed implicitly.
-
-Only the director has a registered `SKILL.md` inside this package. Its offline library lives under `resources/techniques/<id>/`. Each technique has `REFERENCE.md`, its own helper scripts, linked references and neutral assets. Bundled instructions omit agent registration metadata. The library files are available on disk without adding every technique to the host's global skill list or loading every instruction into the model's context.
+Keep the full `motion-skills` directory together. Run the commands below from that directory with Node.js 20 or newer. In a repository checkout, replace `node scripts/motion.mjs` with `npm run motion --`. Browsing uses Node's standard library.
 
 ## Find a reference
 
-The notes in the [topic index](index.md) are readable without a production plan or a routing step. These commands run from the installed package and work offline.
-
 ```bash
-node scripts/list-skills.mjs --find 角色表演
-node scripts/list-skills.mjs --find moving-support
-node scripts/list-skills.mjs
+node scripts/motion.mjs board motion.html
+node scripts/motion.mjs find 倒影
+node scripts/motion.mjs find music_lanes.py --json
+node scripts/motion.mjs show paper-fold-engineering
+node scripts/motion.mjs get paper-fold-engineering fold.svg
+node scripts/motion.mjs get motion-soundtrack assets/score.example.json score.json
 ```
 
-`--find` matches part of a technique ID, name, tag, goal or style alias. Case, hyphens, spaces and underscores are interchangeable. A miss returns `[]`. Each match includes its status and entry path. The command without arguments retains the full JSON list with descriptions, tags and routing data. For a structured project, [route-skills.mjs](routing.md) can also check declared assets against a brief.
+Open the HTML locally. Its previews use sample copy. The links point to local originals, so regenerate the page after moving the installation and keep it private. `get` copies one file. For code with relative imports, run it in place or keep the directory structure intact.
 
-A technique's relative links and scripts resolve from its entry directory (`package_root` in the full list). A bundled entry ends in `REFERENCE.md`. A separately installed sibling has its own `SKILL.md`.
+`find` matches all terms across names, aliases, tags, goals, examples and filenames. Omit the query to list everything. Add `--json` to `find` or `show` for absolute paths. Use a new destination for each file or demo.
 
-| Resolver result | Meaning |
+## Render an example
+
+| Command after `node scripts/motion.mjs` | Result |
 | --- | --- |
-| `installed`, `source: sibling` | Exactly one matching child is installed in the same skills root; use it. |
-| `bundled`, `source: bundled` | No matching sibling exists; use this package's local resource copy. |
-| `ambiguous` | Multiple siblings declare the same name; resolve that conflict before selection. The bundle does not conceal it. |
-| `invalid-bundle` | A required resource is missing or differs from its recorded digest; restore or reinstall the complete package. |
-| `missing` | Neither a matching sibling nor a bundled resource is available. |
+| `demo score score-out` | Editable cue sheet, stereo music, effects, mix and levels |
+| `demo foley foley-out` | Three timed sounds, stems and a mix plan |
+| `demo vfx frames-out` | Six PPM frames showing occlusion and a match cut |
+| `demo umbra film-out --draft` | 28 seconds at 960 × 480, 24 fps |
+| `demo umbra master-out` | 28 seconds at 1920 × 960, 48 fps, two exposure samples per frame |
 
-The compatibility field `installed: true` means the technique can be loaded; `status` and `source` distinguish a registered sibling from a bundled reference. The resolver reads catalog-named or host-renamed `skill-*` siblings, does not scan disabled nested directories, and reports duplicate names. Explicitly excluded IDs remain excluded regardless of resource source. No network access is needed for discovery, routing or reading the library.
+The first three need only Node. [Umbra](../assets/umbra/render.mjs) also uses Python 3 with NumPy and SciPy, a C++17 compiler with OpenMP (`g++` or `CXX`), FFmpeg with libx264 and AAC, and ffprobe. No source media or GPU is required. Change the [music](../assets/umbra/score.py), [camera timing](../assets/umbra/clock.mjs) or [wing material](../assets/umbra/scales.py) separately.
 
-## Maintain the resource library
+```bash
+node scripts/inspect-delivery.mjs --video film-out/Umbra.mp4 --plan film-out/plan.json --out review
+```
 
-Edit the authoring packages at repository `skills/<id>/`, not the generated `resources/techniques/` copies. Register additions in the root catalog. Run the catalog synchronization and `node tools/sync-master-resources.mjs` in the repository, then `node tools/sync-master-resources.mjs --check` and the routing tests. This reproduces the reference copies, rewrites local instruction links, preserves script and asset paths, and records per-file content digests. A catalog mismatch or altered bundled file must remain visible.
+## Resolve packages
 
-The digest detects incomplete or inconsistent copies; it is not a signature or proof that externally obtained code is trustworthy. A bundle update comes from the same repository revision as its catalog. Installing or updating the director does not grant permission to publish a film, change unrelated global skills or create external accounts.
+[Topic index](index.md) · [Structured briefs](routing.md) · [JSON listing](../scripts/list-skills.mjs)
+
+The original `node scripts/list-skills.mjs --find moving-support` lookup returns compact paths and status. Omit the flag for routing metadata. One explicit sibling wins over a bundled copy. Duplicate installations report `ambiguous`. A missing or modified bundle reports `missing` or `invalid-bundle`. Restore the complete package if a manifest check fails.
+
+Edit the source under `skills/<id>` and the root catalog in the repository. Run `npm run catalog:sync` and `npm run bundle:check` to refresh and verify the offline copy. Keep private footage and derived material outside the repository.

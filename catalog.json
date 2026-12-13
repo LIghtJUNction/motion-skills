@@ -5,9 +5,9 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.11.0",
+      "version": "0.12.0",
       "path": "skills/motion-skills",
-      "description": "Optional references and tools for making or revising films, motion graphics, animation and sound.",
+      "description": "Find editable vectors, local scripts and film examples. Render animation, mix sound and check exports.",
       "tags": [
         "orchestrator",
         "manual",
@@ -40,14 +40,16 @@
         "goals": [],
         "requires_any": [],
         "role": "director"
-      }
+      },
+      "zh": "动效工具",
+      "example": "Browse the offline collection or render a study."
     },
     {
       "id": "adaptive-video-art",
       "name": "Adaptive Video Art",
       "version": "0.3.0",
       "path": "skills/adaptive-video-art",
-      "description": "Inspect ordinary footage, design and implement a footage-specific artistic transformation, and curate the encoded result with explicit temporal and review decisions.",
+      "description": "Analyze footage, composite tracked reflections and render time-based video art or live-action music videos.",
       "tags": [
         "footage",
         "algorithmic-art",
@@ -82,14 +84,16 @@
         "倒影跟踪",
         "瞳孔倒影",
         "tracked reflections"
-      ]
+      ],
+      "zh": "实拍与倒影",
+      "example": "Track a shop window across a passing bus."
     },
     {
       "id": "fable-promo",
       "name": "Fable Promo",
       "version": "0.1.2",
       "path": "skills/fable-promo",
-      "description": "Create a Fable-style promotional film when asked for “做一个 fable 宣传片风格的视频”, “Fable 风格宣传片” or “Fable-style promo”. Build original visual worlds with usable assets, prove an adjacent passage, then carry a subject-specific relationship through precise match cuts, varied pace and a resolved ending.",
+      "description": "Make Fable-style launch films with matched landmarks and proportional layouts.",
       "tags": [
         "fable",
         "match-cut",
@@ -115,14 +119,16 @@
         "fable 风格",
         "fable 宣传片风格",
         "fable-style launch-film"
-      ]
+      ],
+      "zh": "空间转场",
+      "example": "Cut from an orbiting pendulum to the hand of a clock."
     },
     {
       "id": "cinematic-point-cloud",
       "name": "Cinematic Point Cloud",
       "version": "0.2.7",
       "path": "skills/cinematic-point-cloud",
-      "description": "Compose stable samples, character fields and groups of discrete pieces. Shape the gaps between them with deterministic motion and preserve material identity.",
+      "description": "Sample, deform and project point clouds, particle fields and discrete graphic shapes.",
       "tags": [
         "point-cloud",
         "morph",
@@ -147,14 +153,16 @@
         "minimal particle motion",
         "极简粒子动效",
         "极简粒子动画"
-      ]
+      ],
+      "zh": "点云与粒子",
+      "example": "Turn a flock into the hollow shell of a bell."
     },
     {
       "id": "spatial-interface-motion",
       "name": "Spatial Interface Motion",
       "version": "0.3.1",
       "path": "skills/spatial-interface-motion",
-      "description": "Explain spatial relationships and editable material scenes with shared object, text, surface, lighting and shadow state; render refraction, curved labels and fixed-surface graphic mapping from inspected geometry.",
+      "description": "Project UI onto moving surfaces, animate layered panels and edit linked Blender materials.",
       "tags": [
         "interface",
         "panels",
@@ -188,14 +196,16 @@
         "自适应光影",
         "曲面贴字",
         "editable material scenes"
-      ]
+      ],
+      "zh": "空间界面与材质",
+      "example": "Pin a cursor to a tilting panel with planePoint."
     },
     {
       "id": "soft-type-reveals",
       "name": "Soft Type Reveals",
       "version": "0.6.0",
       "path": "skills/soft-type-reveals",
-      "description": "Direct expressive typography, local pixel resolves, subtitle collages and interview trailers. Keep phrases readable across changes in image, speaker and rhythm.",
+      "description": "Direct expressive typography, local pixel resolves, subtitle collages and interview trailers.",
       "tags": [
         "typography",
         "blur",
@@ -235,14 +245,16 @@
         "local text fields",
         "pixel text resolve",
         "text lens"
-      ]
+      ],
+      "zh": "文字与字幕",
+      "example": "Pass a lens over one word."
     },
     {
       "id": "cursor-led-ui-demo",
       "name": "Cursor-led UI Demo",
       "version": "0.3.0",
       "path": "skills/cursor-led-ui-demo",
-      "description": "Show verified actions and readable results. Keep direct control smooth during stepped redraws. Protect reading time across feature tours and distinguish recorded outcomes from explanatory graphics.",
+      "description": "Animate cursor paths, gestures and verified UI responses for screen demos and product tours.",
       "tags": [
         "interface",
         "cursor",
@@ -273,14 +285,16 @@
         "抽帧交互",
         "低帧率交互",
         "逐帧手绘交互"
-      ]
+      ],
+      "zh": "鼠标与界面演示",
+      "example": "Follow a drag from a file row to an upload well."
     },
     {
       "id": "synchronized-comparison",
       "name": "Synchronized Comparison",
       "version": "0.2.1",
       "path": "skills/synchronized-comparison",
-      "description": "Compare observed, simulated or explicitly modeled outcomes on one clock; connect parameter-driven panels, formulas and geometry while preserving common scales and continuing motion during focus.",
+      "description": "Compare synchronized views and parameter grids with shared timing and scale.",
       "tags": [
         "comparison",
         "benchmark",
@@ -312,7 +326,9 @@
         "科学小多图",
         "参数联动",
         "同步参数面板"
-      ]
+      ],
+      "zh": "同步对比",
+      "example": "Change only the shutter time on three views of one spinning wheel."
     },
     {
       "id": "causal-scan-trace",
@@ -339,14 +355,16 @@
           ]
         ],
         "role": "primary"
-      }
+      },
+      "zh": "扫描与轨迹",
+      "example": "Sweep across a raised seam."
     },
     {
       "id": "field-flow-overlay",
       "name": "Field Flow Overlay",
       "version": "0.1.2",
       "path": "skills/field-flow-overlay",
-      "description": "Explain spatial quantities through calibrated scalar color, registered height surfaces and data-derived direction; paired encodings share one field state.",
+      "description": "Register scalar fields, surface relief and particle flow to a shared view.",
       "tags": [
         "field",
         "flow",
@@ -366,14 +384,16 @@
           ]
         ],
         "role": "primary"
-      }
+      },
+      "zh": "流场叠加",
+      "example": "Release a row of seeds upstream of a stone."
     },
     {
       "id": "semantic-atlas-camera",
       "name": "Semantic Atlas Camera",
       "version": "0.1.4",
       "path": "skills/semantic-atlas-camera",
-      "description": "Guide narrated explanations through persistent spatial relationships, settled evidence views, registered representations and readable screen/world text layers.",
+      "description": "Zoom between regions on maps and diagrams. Register labels and relief to the camera.",
       "tags": [
         "map",
         "camera",
@@ -393,14 +413,16 @@
           ]
         ],
         "role": "primary"
-      }
+      },
+      "zh": "地图与镜头",
+      "example": "Fly from a city block to one rooftop."
     },
     {
       "id": "reactive-icon-field",
       "name": "Reactive Icon Field",
       "version": "0.1.3",
       "path": "skills/reactive-icon-field",
-      "description": "Connect verified events and pending operations to bounded local feedback; share phase, paths and geometry across loading loops while preserving truthful status, interruption and reduced motion.",
+      "description": "Animate icon fields, loading loops and feedback from verified state changes.",
       "tags": [
         "interaction",
         "feedback",
@@ -430,14 +452,16 @@
         "状态微动效",
         "loading loops",
         "cyclic feedback"
-      ]
+      ],
+      "zh": "循环与加载",
+      "example": "Let one key press send a ripple across a keyboard."
     },
     {
       "id": "palette-led-montage",
       "name": "Palette-led Montage",
       "version": "0.5.0",
       "path": "skills/palette-led-montage",
-      "description": "Animate logos from distinctive shapes and edit related views through color, motion and deliberate cuts. Align action across synchronized angles and preserve the visible response when retiming.",
+      "description": "Animate logos from distinctive shapes and edit related views through color, motion and deliberate cuts.",
       "tags": [
         "footage",
         "palette",
@@ -495,14 +519,16 @@
         "action montage",
         "cinematic action montage",
         "mecha montage"
-      ]
+      ],
+      "zh": "拼贴与标志动画",
+      "example": "Carry a diagonal stripe from a ticket to a train window."
     },
     {
       "id": "layered-mask-reveal",
       "name": "Layered Mask Reveal",
       "version": "0.2.0",
       "path": "skills/layered-mask-reveal",
-      "description": "Expose hidden layers through apertures, moving covers or a shared light sweep. Keep alternate treatments aligned and reserve clear reading time.",
+      "description": "Expose hidden layers through apertures, moving covers or a shared light sweep.",
       "tags": [
         "mask",
         "reveal",
@@ -529,7 +555,9 @@
           ]
         ],
         "role": "primary"
-      }
+      },
+      "zh": "遮罩与扫光",
+      "example": "Sweep a light across a folded poster."
     },
     {
       "id": "subject-registered-overlays",
@@ -556,7 +584,9 @@
           ]
         ],
         "role": "primary"
-      }
+      },
+      "zh": "跟踪与标注",
+      "example": "Attach a contour to a turning bowl using three rim landmarks."
     },
     {
       "id": "figure-ground-inversion",
@@ -582,14 +612,16 @@
           ]
         ],
         "role": "primary"
-      }
+      },
+      "zh": "图底反转",
+      "example": "Let the white gap between two black cliffs become a bird."
     },
     {
       "id": "paper-fold-engineering",
       "name": "Paper Fold Engineering",
       "version": "0.1.0",
       "path": "skills/paper-fold-engineering",
-      "description": "Build product-specific paper transformations, cut-paper structures and folded scenes from explicit faces, creases and attachments. Use when flat-to-volume construction, compactness or crafted structure carries the message. Design the topology and staging for the subject; avoid copied folding sequences, arbitrary paper scenery and physically unsupported assembly claims.",
+      "description": "Build product-specific paper transformations, cut-paper structures and folded scenes from explicit faces, creases and attachments.",
       "tags": [
         "paper",
         "fold",
@@ -615,14 +647,16 @@
         "纸艺",
         "origami",
         "paper fold"
-      ]
+      ],
+      "zh": "折纸与铰链",
+      "example": "Fold a ticket into a stair."
     },
     {
       "id": "clay-stop-motion",
       "name": "Clay Stop Motion",
       "version": "0.1.0",
       "path": "skills/clay-stop-motion",
-      "description": "Create product-specific tactile scenes using sculpted clay surfaces, deliberate held poses, replacement parts and readable cross sections. Use when making, reshaping or revealing material carries the story. Design original silhouettes and actions; avoid a universal mascot, cosmetic clay filters and unsupported claims about real material behavior.",
+      "description": "Create product-specific tactile scenes using sculpted clay surfaces, deliberate held poses, replacement parts and readable cross sections.",
       "tags": [
         "clay",
         "stop-motion",
@@ -649,14 +683,16 @@
         "粘土",
         "clay",
         "claymation"
-      ]
+      ],
+      "zh": "黏土定格",
+      "example": "Press a thumb into a clay cup."
     },
     {
       "id": "fiber-macro-worlds",
       "name": "Fiber Macro Worlds",
       "version": "0.2.0",
       "path": "skills/fiber-macro-worlds",
-      "description": "Build product-specific close views from coherent stitches, woven strands or fine tethers joining separated material layers. Use when interconnection, craft or restrained material deconstruction carries the message. Preserve anchors and silhouette, author the structure for the product, and distinguish illustrative connections from measured construction.",
+      "description": "Build product-specific close views from coherent stitches, woven strands or fine tethers joining separated material layers.",
       "tags": [
         "textile",
         "fiber",
@@ -689,14 +725,16 @@
         "材质牵连",
         "tethered material",
         "tethered layers"
-      ]
+      ],
+      "zh": "纤维与织物",
+      "example": "Pull a knitted layer off its backing."
     },
     {
       "id": "fabric-light-sculpture",
       "name": "Fabric Light Sculpture",
       "version": "0.1.0",
       "path": "skills/fabric-light-sculpture",
-      "description": "Design product-specific fabric motion through explicit attachments, coherent folds, surface markings and controlled transmitted light. Use when softness, tension, drape or light passing through a surface carries the message. Rebuild the cloth layout and lighting for each brief; avoid generic waving sheets and unsupported physical material claims.",
+      "description": "Design product-specific fabric motion through explicit attachments, coherent folds, surface markings and controlled transmitted light.",
       "tags": [
         "cloth",
         "drape",
@@ -723,14 +761,16 @@
         "布料",
         "fabric light",
         "cloth light"
-      ]
+      ],
+      "zh": "布料与透光",
+      "example": "Suspend linen from two rings and move a lamp behind it."
     },
     {
       "id": "ink-fluid-type",
       "name": "Ink Fluid Type",
       "version": "0.2.0",
       "path": "skills/ink-fluid-type",
-      "description": "Shape inspected lettering and motifs with bounded ink flow or controlled contour growth, event-linked edge grain and protected readable states; author each material action for the subject.",
+      "description": "Animate ink flow and contour growth on lettering or vector motifs.",
       "tags": [
         "ink",
         "flow",
@@ -757,14 +797,16 @@
         "墨流",
         "ink flow",
         "fluid type"
-      ]
+      ],
+      "zh": "水墨与字形",
+      "example": "Feed ink into a single brush stroke."
     },
     {
       "id": "chalk-drawn-motion",
       "name": "Chalk Drawn Motion",
       "version": "0.1.0",
       "path": "skills/chalk-drawn-motion",
-      "description": "Animate chalk-like marks, cutout shapes and articulated drawings on a tactile ground. Use for approachable explanations, handmade identity and expressive diagram or character motion when visible drawing helps communicate the product. Design the subjects, stroke behavior and rhythm from the brief; reject copied classroom scenes and template reskins.",
+      "description": "Animate chalk-like marks, cutout shapes and articulated drawings on a tactile ground.",
       "tags": [
         "chalk",
         "drawing",
@@ -790,14 +832,16 @@
         "粉笔手绘",
         "chalk",
         "chalk animation"
-      ]
+      ],
+      "zh": "粉笔手绘",
+      "example": "Draw a circle, erase one arc and hinge it outward."
     },
     {
       "id": "archival-schematic",
       "name": "Archival Schematic",
       "version": "0.1.1",
       "path": "skills/archival-schematic",
-      "description": "Explain mechanisms through original drawings and readable editorial layers; separate statement cards, anchored labels, expressive emphasis and complete captions.",
+      "description": "Animate annotated drawings, editorial layers and diagrams of moving mechanisms.",
       "tags": [
         "technical-drawing",
         "paper",
@@ -824,14 +868,16 @@
         "档案手稿",
         "archival drawing",
         "engineering manuscript"
-      ]
+      ],
+      "zh": "工程手稿",
+      "example": "Trace a cam and its follower on separate layers."
     },
     {
       "id": "retro-broadcast-design",
       "name": "Retro Broadcast Design",
       "version": "0.1.0",
       "path": "skills/retro-broadcast-design",
-      "description": "Create an expressive retro broadcast treatment using graphic bursts, bold product staging, character or cutout performance and restrained analog texture. Use for playful launches or culturally appropriate nostalgic communication. Rebuild the visual argument, copy and edit around the product; avoid copied commercials, compulsory mascots and generic VHS overlays.",
+      "description": "Create an expressive retro broadcast treatment using graphic bursts, bold product staging, character or cutout performance and restrained analog texture.",
       "tags": [
         "broadcast",
         "graphic-staging",
@@ -857,14 +903,16 @@
         "复古广告",
         "retro broadcast",
         "retro commercial"
-      ]
+      ],
+      "zh": "复古电视",
+      "example": "Send an orange rolling out of one commercial and into the next."
     },
     {
       "id": "miniature-diorama",
       "name": "Miniature Diorama",
       "version": "0.1.0",
       "path": "skills/miniature-diorama",
-      "description": "Compose a bounded miniature world with legible layers, a coherent ground plane and selective local motion. Use for systems, places and processes that become clearer as a spatial model. Derive its layout, scale hierarchy and camera from the product; omit decorative cities, copied floating islands and template scene substitutions.",
+      "description": "Compose a bounded miniature world with legible layers, a coherent ground plane and selective local motion.",
       "tags": [
         "miniature",
         "spatial-model",
@@ -890,7 +938,9 @@
         "微缩世界",
         "diorama",
         "miniature world"
-      ]
+      ],
+      "zh": "微缩景观",
+      "example": "Lower a street into a matchbox."
     },
     {
       "id": "elastic-character-performance",
@@ -970,14 +1020,16 @@
         "第一人称角色喜剧",
         "live-action character comedy",
         "POV cartoon comedy"
-      ]
+      ],
+      "zh": "角色表演与群舞",
+      "example": "Keep a dancer’s planted foot on a rotating stage with supportTarget and twoBoneIK."
     },
     {
       "id": "mechanical-assembly-choreography",
       "name": "Mechanical Assembly Choreography",
       "version": "0.2.0",
       "path": "skills/mechanical-assembly-choreography",
-      "description": "Stage a machine's assembly, first movement and visible transfer of weight. Use for mecha reveals, heavy machinery, exploded views, moving housings and service access. Derive part geometry, supports, camera and rhythm from the subject. Distinguish illustration from verified construction.",
+      "description": "Stage a machine's assembly, first movement and visible transfer of weight.",
       "tags": [
         "assembly",
         "components",
@@ -1013,14 +1065,16 @@
         "重型机械",
         "mecha reveal",
         "heavy machine reveal"
-      ]
+      ],
+      "zh": "机械装配与拆解",
+      "example": "Lift the cap of a watch, release the gasket, then expose the movement."
     },
     {
       "id": "continuous-terrain-flight",
       "name": "Continuous Terrain Flight",
       "version": "0.1.0",
       "path": "skills/continuous-terrain-flight",
-      "description": "Design continuous journeys through a coherent landscape or spatial scene using grounded camera paths, near-to-far parallax and purposeful landmarks. Use when traversal, scale or a changing environment explains the product or visual brief. Rebuild the world, route and tempo for the subject; prohibit stock flythroughs, arbitrary speed ramps and copied scenery.",
+      "description": "Design continuous journeys through a coherent landscape or spatial scene using grounded camera paths, near-to-far parallax and purposeful landmarks.",
       "tags": [
         "world",
         "camera",
@@ -1046,14 +1100,16 @@
         "地形穿行",
         "terrain flight",
         "continuous flight"
-      ]
+      ],
+      "zh": "地形穿行",
+      "example": "Skim a salt flat and pass under an arch."
     },
     {
       "id": "painterly-scene-motion",
       "name": "Painterly Scene Motion",
       "version": "0.1.1",
       "path": "skills/painterly-scene-motion",
-      "description": "Create product-specific dimensional scenes with broad pigment planes, surface-bound brush marks and deliberate graphic silhouettes. Use when an expressive painted treatment supports the subject, character or authored world. Derive brush scale, palette, lighting, camera and pacing from the brief; avoid generic paint filters, per-frame texture flicker and template reskins.",
+      "description": "Create product-specific dimensional scenes with broad pigment planes, surface-bound brush marks and deliberate graphic silhouettes.",
       "tags": [
         "pigment",
         "brush",
@@ -1079,14 +1135,16 @@
         "绘画场景",
         "painterly motion",
         "painted scene"
-      ]
+      ],
+      "zh": "笔触与绘画",
+      "example": "Move the reflection of a sail through a painted harbor."
     },
     {
       "id": "pixel-world-cinema",
       "name": "Pixel World Cinema",
       "version": "0.1.0",
       "path": "skills/pixel-world-cinema",
-      "description": "Build original pixel scenes with deliberate grid resolution, readable silhouettes, stepped poses, and layered depth. Use when discrete states, playful systems, a compact world, or a retro visual identity serves the product. Derive subjects, action, camera and palette from its actual behavior; reject generic game scenery, cosmetic reskins and reused scene sequences.",
+      "description": "Build original pixel scenes with deliberate grid resolution, readable silhouettes, stepped poses, and layered depth.",
       "tags": [
         "pixel",
         "grid",
@@ -1113,14 +1171,16 @@
         "像素动画",
         "pixel world",
         "pixel cinema"
-      ]
+      ],
+      "zh": "像素动画",
+      "example": "Follow a tram under streetlights."
     },
     {
       "id": "scientific-macro-cinema",
       "name": "Scientific Macro Cinema",
       "version": "0.4.0",
       "path": "skills/scientific-macro-cinema",
-      "description": "Direct close views of material interactions, photoreal water, coiled surfaces and attached microcrystals. Use when motion, reflection, refraction or contact reveals structure. Keep scale and focus consistent and distinguish rendered scenes from observed evidence.",
+      "description": "Direct close views of material interactions, photoreal water, coiled surfaces and attached microcrystals.",
       "tags": [
         "macro",
         "scale",
@@ -1166,14 +1226,16 @@
         "微晶材质",
         "coiled microcrystals",
         "material macro"
-      ]
+      ],
+      "zh": "微距水面与雨滴",
+      "example": "Focus through a bead of water on glass."
     },
     {
       "id": "abstract-field-sculpture",
       "name": "Abstract Field Sculpture",
       "version": "0.3.0",
       "path": "skills/abstract-field-sculpture",
-      "description": "Shape continuous fields with light, contour lines and moving gaps. For music videos, transfer a silhouette across ink and paper and time the marks to a score. For mosaics, vary colored coverage with light and shadow.",
+      "description": "Animate fields, luminous silhouettes, surface mosaics and engraved music videos from audio lanes.",
       "tags": [
         "field",
         "surface",
@@ -1234,14 +1296,16 @@
         "engraved music video",
         "generative music video",
         "audio reactive engraving"
-      ]
+      ],
+      "zh": "光场与音乐可视化",
+      "example": "Let a sustained bass note stretch the lines of a net."
     },
     {
       "id": "halftone-focus-stage",
       "name": "Halftone Focus Stage",
       "version": "0.1.0",
       "path": "skills/halftone-focus-stage",
-      "description": "Author a stable screen-space halftone backdrop and hand attention to a crisp foreground by filtering and reducing background detail. Use when an illustrated surface, contour map or other authored backdrop needs to remain visually continuous while a title, glyph or explanatory line becomes readable. Choose composition and focus timing for the subject; keep geometric sampling, world travel and real data interpretation with their respective skills.",
+      "description": "Author a stable screen-space halftone backdrop and hand attention to a crisp foreground by filtering and reducing background detail.",
       "tags": [
         "halftone",
         "screen-space",
@@ -1265,14 +1329,16 @@
         "半调焦点舞台",
         "半调背景",
         "halftone focus"
-      ]
+      ],
+      "zh": "半调与焦点",
+      "example": "Resolve a face from a screen of ink dots."
     },
     {
       "id": "selection-reel-handoff",
       "name": "Selection Reel Handoff",
       "version": "0.1.0",
       "path": "skills/selection-reel-handoff",
-      "description": "Show an ordered set of meaningful candidates passing through a fixed selection aperture, then carry the chosen object into its next action with the same identity and pose. Use for category selection, symbolic operations or material choices when the choice explains what follows. Derive candidates, layout, timing and destination from the product; omit decorative roulette, cosmetic reskins and unsupported claims of real selection.",
+      "description": "Show an ordered set of meaningful candidates passing through a fixed selection aperture, then carry the chosen object into its next action with the same identity and pose.",
       "tags": [
         "selection",
         "identity",
@@ -1296,14 +1362,16 @@
         "选择轮盘",
         "选项接力",
         "selection reel"
-      ]
+      ],
+      "zh": "选择轮盘",
+      "example": "Spin a tray of keys and follow the selected key to a lock."
     },
     {
       "id": "context-detail-handoff",
       "name": "Context Detail Handoff",
       "version": "0.1.0",
       "path": "skills/context-detail-handoff",
-      "description": "Promote one meaningful fragment from its exact location in a larger composition into a readable detail stage, then return it or hand it onward without changing its identity or data. Use for interface explanations, code inspection, diagram details and evidence-led editorial sequences. Derive the selected fragment, explanation, framing and timing from the subject; reject generic floating metric cards and copied extraction sequences.",
+      "description": "Promote one meaningful fragment from its exact location in a larger composition into a readable detail stage, then return it or hand it onward without changing its identity or data.",
       "tags": [
         "context",
         "detail",
@@ -1327,13 +1395,15 @@
         "上下文细节接力",
         "局部提取讲解",
         "context detail"
-      ]
+      ],
+      "zh": "局部放大",
+      "example": "Pull one stamp out of a letter and enlarge it."
     },
     {
       "id": "representation-flow",
       "name": "Representation Flow",
       "version": "0.2.0",
-      "description": "Track item identities through changes of encoding, splits, aggregation and sample-based edits. Keep membership, units and audible landmarks explicit.",
+      "description": "Track item identities through changes of encoding, splits, aggregation and sample-based edits.",
       "tags": [
         "representation",
         "identity",
@@ -1359,13 +1429,15 @@
         "representation flow",
         "表示转换",
         "对象编码转换"
-      ]
+      ],
+      "zh": "表示转换与声音",
+      "example": "Turn a drum phrase into grouped marks."
     },
     {
       "id": "material-event-cinema",
       "name": "Material Event Cinema",
       "version": "0.2.0",
-      "description": "Direct material events and shell reveals with explicit preparation, coherent geometry, focal handoffs and aftermath; share release events with material-specific sound.",
+      "description": "Time material changes, peeling layers and shell reveals to shared sound events.",
       "tags": [
         "material",
         "continuity",
@@ -1398,13 +1470,15 @@
         "nested material reveal",
         "材质壳体揭示",
         "嵌套材质揭示"
-      ]
+      ],
+      "zh": "材质与破壳",
+      "example": "Peel a ceramic shell from a glowing core."
     },
     {
       "id": "motion-soundtrack",
       "name": "Motion Soundtrack",
       "version": "0.2.0",
-      "description": "Compose original music and synthesized effects from explicit notes and shared picture events, including reflective phrases and thinking intervals; render editable stems and inspect encoded audio.",
+      "description": "Compose music and effects from notes and timed events. Render editable stereo stems.",
       "tags": [
         "audio",
         "music",
@@ -1430,14 +1504,16 @@
           ]
         ],
         "role": "audio"
-      }
+      },
+      "zh": "配乐与分轨",
+      "example": "Let a bowed note continue through a cut, then leave room for a latch falling shut."
     },
     {
       "id": "video-gif-preview",
       "name": "Video GIF Preview",
       "version": "0.1.0",
       "path": "skills/video-gif-preview",
-      "description": "Choose a useful video excerpt, encode a palette-aware GIF within an explicit byte budget, and verify pixel decoding, timing, looping, transparency and disposal before delivery.",
+      "description": "Render local GIF previews from video. Check the byte budget, frame timing and loop.",
       "tags": [
         "gif",
         "video-preview",
@@ -1459,14 +1535,16 @@
           ]
         ],
         "role": "delivery"
-      }
+      },
+      "zh": "视频转动图",
+      "example": "Choose one action and compare the first and last frames at display size."
     },
     {
       "id": "github-video-embed",
       "name": "GitHub GIF Gallery",
       "version": "0.2.2",
       "path": "skills/github-video-embed",
-      "description": "Publish authorized GIFs to a fixed GitHub Release, embed full-width linked README images, and verify delivery without tracking rendered media in Git.",
+      "description": "Publish authorized GIFs through versioned GitHub Releases and link them in a README.",
       "tags": [
         "github",
         "release",
@@ -1487,14 +1565,16 @@
           ]
         ],
         "role": "delivery"
-      }
+      },
+      "zh": "动图发布",
+      "example": "Inspect a loop before linking the verified release asset."
     },
     {
       "id": "create-motion-skill",
       "name": "Create Motion Skill",
       "version": "0.1.0",
       "path": "skills/create-motion-skill",
-      "description": "Explore distinct motion mechanisms, build reusable prototypes and evidence, and prepare a content-bound human review before an authorized repository addition. Reject cosmetic variations and automatic self-approval.",
+      "description": "Prepare and review a proposed motion skill. Require human acceptance and submission authorization for new packages.",
       "tags": [
         "authoring",
         "ideation",
@@ -1508,14 +1588,16 @@
         ],
         "requires_any": [],
         "role": "author"
-      }
+      },
+      "zh": "技能编写",
+      "example": "Compare the closest existing helpers before proposing a new package."
     },
     {
       "id": "motion-sound-design",
       "name": "Motion Sound Design",
       "version": "0.5.0",
       "path": "skills/motion-sound-design",
-      "description": "Techniques for dialogue, wordless voices, captions, music, foley, mixing and listening.",
+      "description": "Optional sound references and tools for film, dialogue, narration, wordless voices, foley, music, mixing, 配音, 拟声对话, 配乐 and timed captions.",
       "tags": [
         "audio",
         "voiceover",
@@ -1555,14 +1637,16 @@
           ]
         ],
         "role": "audio"
-      }
+      },
+      "zh": "配音与拟音",
+      "example": "Slide a drawer, catch it on a stop and let the contents rattle."
     },
     {
       "id": "parametric-curve-anatomy",
       "name": "Parametric Curve Anatomy",
       "version": "0.1.1",
       "path": "skills/parametric-curve-anatomy",
-      "description": "Explain how a continuous shape becomes a spatial surface through control points, stable curve frames, registered construction layers and planar-to-volume motion. Use for original 3D form studies, shape tools, typographic geometry and procedural motion when exposing the construction clarifies the subject. Derive the curve and its transformations from the brief instead of reusing a fixed glyph or technical display.",
+      "description": "Explain how a continuous shape becomes a spatial surface through control points, stable curve frames, registered construction layers and planar-to-volume motion.",
       "tags": [
         "threejs",
         "curve",
@@ -1596,14 +1680,16 @@
         "曲线构造",
         "curve anatomy",
         "parametric surface"
-      ]
+      ],
+      "zh": "曲线与折叠群",
+      "example": "Send a wave through a line of hand fans."
     },
     {
       "id": "luminous-fiber-volumes",
       "name": "Luminous Fiber Volumes",
       "version": "0.1.1",
       "path": "skills/luminous-fiber-volumes",
-      "description": "Construct luminous three-dimensional shells from surface-attached fibers, an inner light and controlled edge detail. Use for material transformations, translucent objects and close-up spatial films where inner structure matters. Author the silhouette, fiber paths and light event for the brief; avoid random glowing clouds, texture-only shells and bloom that erases the material.",
+      "description": "Construct luminous three-dimensional shells from surface-attached fibers, an inner light and controlled edge detail.",
       "tags": [
         "threejs",
         "fiber",
@@ -1633,14 +1719,16 @@
         "纤维光壳",
         "luminous fiber shell",
         "luminous fiber volume"
-      ]
+      ],
+      "zh": "发光纤维",
+      "example": "Run a pulse along a translucent chrysalis."
     },
     {
       "id": "process-to-film",
       "name": "Process to Film",
       "version": "0.1.0",
       "path": "skills/process-to-film",
-      "description": "Include an explicitly requested making-of passage through inspected or reconstructed stages, component refinement, assembly, purposeful camera travel and a final render reveal. Adapt the stages and choreography to the work; keep construction, view modes and camera state independent.",
+      "description": "Show construction, assembly and lighting in a making-of passage that leads into the finished shot.",
       "tags": [
         "making-of",
         "production-stages",
@@ -1670,7 +1758,9 @@
         "making of",
         "making-of",
         "production breakdown"
-      ]
+      ],
+      "zh": "制作过程",
+      "example": "Orbit the unfinished ribs of a pavilion."
     }
   ]
 }

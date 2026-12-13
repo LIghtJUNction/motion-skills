@@ -1,6 +1,6 @@
 # Optional references
 
-Each link stands on its own. The examples, style names and tools leave the creative decisions to the current project.
+[Browse assets and run examples](installation.md) · [Render Umbra](../assets/umbra/render.mjs) · [Inspect a film](../scripts/inspect-delivery.mjs)
 
 | Topic | Notes |
 | --- | --- |

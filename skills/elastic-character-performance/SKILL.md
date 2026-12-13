@@ -1,19 +1,14 @@
 ---
 name: elastic-character-performance
-description: Optional animation references for character acting, dance, dialogue, performance transfer, rigging and contact with props or moving surfaces.
+description: Acting examples and tools for character animation, weight shifts, prop handoffs, dialogue, dance and performance transfer.
 ---
 
-# Character performance
+# Character Performance · 角色表演与群舞
 
-The supplied character and the brief define the performance. A rigid toy, a drawn figure and a dancer can move very differently. Elasticity is optional.
+Keep a dancer’s planted foot on a rotating stage with supportTarget and twoBoneIK. Let the trailing heel lift only after the hips pass over the lead foot. Keep reference performances private.
 
-- [Identity and performance transfer](references/character-direction.md) · [Action examples](references/action-grammar.md)
-- [Foot plants, prop handoffs and reach](references/contact-api.md) · [Deformation](references/production.md) · [Springs](references/closed-form-motion.md)
-- [Live action](references/live-action-comedy.md) · [Illustrated essays](references/illustrated-essays.md) · [Dialogue](references/dialogue-comedy.md) · [Rigged speech](references/rigged-acting-workflow.md)
-- [Motion review](references/performance-review.md) · [Limited portrait animation and its limitations](references/asset-based-anime-dialogue.md)
+**Assets**　[Character contact](assets/templates/character-contact.svg) · [Vector](assets/templates/reference.svg)
 
-## Direct ensemble movement
+**Code**　[character-contact.mjs](scripts/character-contact.mjs) · [spring.mjs](scripts/spring.mjs)
 
-In a duet, one dancer can brace before the other lands. In unison, the same two dancers might hit an accent together and recover at different speeds. [Stylized ensemble examples](references/cute-cartoon-ensemble.md)
-
-Keep private footage and derivatives local. Technical measurements alone cannot establish acting quality or reverse a creative rejection.
+**Notes**　[Action grammar](references/action-grammar.md) · [Asset based anime dialogue](references/asset-based-anime-dialogue.md) · [Character direction](references/character-direction.md) · [Closed form motion](references/closed-form-motion.md) · [Contact API](references/contact-api.md) · [Cute cartoon ensemble](references/cute-cartoon-ensemble.md) · [Dialogue comedy](references/dialogue-comedy.md) · [Illustrated essays](references/illustrated-essays.md) · [Live action comedy](references/live-action-comedy.md) · [live-action-rehearsal.json](references/live-action-rehearsal.json) · [Performance review](references/performance-review.md) · [Production](references/production.md) · [Rigged acting workflow](references/rigged-acting-workflow.md)

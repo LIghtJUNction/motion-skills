@@ -31,7 +31,9 @@ Codex 用 `$motion-skills`，Claude Code 用 `/motion-skills`。可以直接描�
 
 [剧情与节奏](../skills/motion-skills/references/short-film.md)、[动作与重量](../skills/motion-skills/references/character-direction.md)和[声音](../skills/motion-skills/references/sound-direction.md)可以分开看。[主题索引](../skills/motion-skills/references/index.md)收录其他资料。示例不规定镜头顺序，制作计划和选型工具也都可选。
 
-在主技能目录中运行 `node scripts/list-skills.mjs --find 角色表演` 可以直接定位资料。省略 `--find 角色表演` 可查看完整目录。
+[按画面和声音找素材](resources.md) · [工具与样片](../skills/motion-skills/references/installation.md)
+
+在主技能目录运行 `node scripts/motion.mjs board motion.html`，打开生成的网页即可离线看图。也可以用 `node scripts/motion.mjs find 角色表演` 搜文件。
 
 ## 改善一个制作片段
 

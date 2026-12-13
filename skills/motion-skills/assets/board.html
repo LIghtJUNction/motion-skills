@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motion Skills</title>
+<style>
+* { box-sizing:border-box }
+body { background:#101113; color:#f6f6f7; margin:auto; max-width:1580px; padding:4vw; font:15px/1.5 system-ui,sans-serif }
+h1 { margin:0; letter-spacing:-.06em; font-size:clamp(38px,6vw,80px); font-weight:550 }
+nav,footer { display:flex; align-items:center; gap:1rem; flex-wrap:wrap }
+nav { margin:1.6rem 0 2rem }
+input,select { color:inherit; background:#212326; border:0; border-radius:8px; padding:.8em 1em; font:inherit }
+input { flex:1; min-width:150px }
+output { font-variant-numeric:tabular-nums; color:#a0adae }
+main { display:grid; gap:2.6rem 1.5rem; grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr)) }
+img { aspect-ratio:16/9; width:100%; object-fit:contain; background:#191a1d; display:block; border-radius:8px }
+h2 { margin:1rem 0 0; font-size:18px; font-weight:550 }
+p { color:#adb1ba; margin:.3rem 0 .8rem; font-size:14px }
+small { display:block; color:#a2a6b0; font-weight:400; font-size:13px }
+a,summary { color:#a4dace; cursor:pointer; text-decoration:none; overflow-wrap:anywhere }
+a:hover,summary:hover { text-decoration:underline }
+summary { margin-top:.5rem }
+details a { display:block; font:13px/1.8 monospace }
+:focus-visible { outline:2px solid #ffe3ab; outline-offset:3px }
+</style>
+<h1>Motion Skills</h1>
+<nav>
+<input type="search" placeholder="搜索 / Search by subject, file or technique" aria-label="Search">
+<select aria-label="Type"><option value="">全部 / All</option><option value="visual">画面 / Visual</option><option value="audio">声音 / Audio</option><option value="delivery">交付 / Delivery</option><option value="authoring">创作 / Authoring</option></select>
+<output aria-live="polite"></output>
+</nav>
+<main><!-- items --></main>
+<script>
+const search = document.querySelector('input'), kind = document.querySelector('select');
+const entries = [...document.querySelectorAll('article')];
+function update() {
+  let count = 0;
+  const words = search.value.normalize('NFKC').toLowerCase().split(/[-_\s]+/);
+  for (const entry of entries) {
+    entry.hidden = !!(kind.value && entry.dataset.kind !== kind.value) ||
+      !words.every(word => entry.dataset.key.includes(word));
+    if (!entry.hidden) count++;
+  }
+  document.querySelector('output').value = count + ' / ' + entries.length;
+}
+search.oninput = kind.onchange = update;
+update();
+</script>
+</html>

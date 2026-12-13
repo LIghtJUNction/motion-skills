@@ -23,6 +23,7 @@ jobs:
       - run: npm run validate
       - run: npm run bundle:check
       - run: npm run check:routing
+      - run: npm run check:tools
       - run: npm run check:authoring
       - run: npm run check:techniques
       - run: npm run check:render
