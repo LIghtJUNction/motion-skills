@@ -15,6 +15,17 @@ const available = catalog.skills.map(item => ({ id: item.id, installed: true, st
 const asset = (type, status = 'available') => ({ id: type, type, status });
 const route = brief => routeBrief(brief, catalog, available);
 
+test('open briefs avoid electric tech-blue cityscapes and retain explicit art direction', () => {
+  for (const prompt of ['做一个酷炫的 MV', 'Make a spectacular music video', '重新做一遍']) {
+    assert.match(route({prompt}).note, /tech-blue cityscapes unless explicitly requested/);
+  }
+  const art_direction = 'electric blue skyline at night';
+  const choice = route({prompt: 'Keep this location', art_direction});
+  assert.equal(choice.art_direction, art_direction);
+  assert.doesNotMatch(choice.note, /tech-blue cityscapes/);
+  assert.doesNotMatch(route({prompt: 'MV', mode: 'score-existing'}).note, /tech-blue cityscapes/);
+});
+
 test('style fatigue changes staging advice while keeping explicit direction and workflow', () => {
   assert.match(route({prompt: 'Make a striking opener'}).note, /gold silhouettes/);
   for (const prompt of ['这套画风我已经看腻了', '看腻了这种拍法', 'I am tired of the same look']) {

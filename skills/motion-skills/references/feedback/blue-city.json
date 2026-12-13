@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "blue-city-2026-12-14",
+  "classification": "negative-example",
+  "status": "rejected",
+  "recommendation_eligible": false,
+  "feedback_date": "2026-12-14",
+  "timezone": "Asia/Taipei",
+  "artifact_scope": "A privately reviewed music video. Keep delivery details and the original comment private.",
+  "owner_feedback": {
+    "creative_decision": "rejected",
+    "scope": "Avoid the combination of an electric tech-blue palette and city scenery in future work for this viewer.",
+    "numeric_rating": null
+  },
+  "assistant_diagnosis": [
+    "A request for visual impact leaves the setting open. Choose a physical action that can change over the course of the song.",
+    "Watch the opening, refrain and ending in grayscale. If the same urban setting still carries the sequence, change the staging."
+  ],
+  "review_boundary": "Keep the prior response to lyric animation separate. Respect a later explicit request for a particular location or color."
+}

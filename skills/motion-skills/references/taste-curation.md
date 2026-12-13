@@ -43,6 +43,8 @@ The [RESONANCE negative example](feedback/resonance.json) records the owner's ex
 
 ## Style fatigue
 
+The [rejected city treatment](feedback/blue-city.json) pairs electric blue lighting with a city skyline. Avoid that combination in open briefs, including requests for a spectacular MV. When remaking a rejected treatment, replace its setting, central action and camera path. Check the opening, chorus and ending in grayscale with titles hidden. A different tint alone leaves the original staging intact. Honor explicitly requested settings and colors.
+
 The [negative example](feedback/style-fatigue.json) concerns a familiar treatment as a whole. For open briefs, retire the combination of flat, gold-edged figures taking turns on a frontal stage, a bright disc framing each entrance, and metallic lettering over billowing fabric. A request for spectacle gives no reason to revive that combination. Keep any motif the viewer explicitly wants.
 
 When the viewer has tired of a look, preserve the brief and rebuild the action from a different point of view. For example, follow a vibration from inside an instrument until it rattles an object across the room. The physical consequence supplies the cut and the ending. Choose a cause specific to the new subject.

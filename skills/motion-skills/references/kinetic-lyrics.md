@@ -1,5 +1,7 @@
 # Kinetic lyrics · 动态歌词
 
+**选景**　先找出人物在副歌前后做了什么。开放命题避开[科技蓝与城市夜景的组合](feedback/blue-city.json)。重做时遮住字幕、褪去颜色，检查开场、副歌和结尾是否仍在重复旧场面。
+
 Keep a readable line through the sung phrase. Give one stressed word a physical job. For example, let a train pass through the gap between two letters. On the next refrain the gap closes behind the last carriage. Try a different material and camera for the next brief.
 
 **中文断句**　先按听到的语义和呼吸分组。把量词跟前面的数词放在一起，动态助词跟着动词走。唱到重音再让关键词动。用手机大小回看，检查字形最密、人物经过和字幕离场的瞬间。

@@ -201,7 +201,7 @@ export function routeBrief(brief, catalog, availability) {
   if (styleMatches.length === 1) result.style = brief.style.trim();
   if (artDirection) result.art_direction = artDirection;
   if (!hasStyle && !artDirection && !namedStyle) {
-    result.note += ' Where the look is open, start with the subject’s motion, materials or graphics. Keep any anime or cartoon accent brief and optional. Avoid the recurring gold silhouettes and halo stage.';
+    result.note += ' Where the look is open, start with the subject’s motion, materials or graphics. Keep any anime or cartoon accent brief and optional. Avoid the recurring gold silhouettes and halo stage. Skip electric tech-blue cityscapes unless explicitly requested. For a remake, change the setting, action and camera path.';
   }
   if (reportsStyleFatigue(brief.prompt)) {
     result.note += ' Preserve explicit requests. Rebuild the action, viewpoint and ending before adding effects. Compare moving passages without titles or sound using references/taste-curation.md#style-fatigue.';
