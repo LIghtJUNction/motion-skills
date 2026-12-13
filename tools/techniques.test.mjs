@@ -388,6 +388,7 @@ test('local controls bound displacement and preserve rest inputs, pins and finit
   assert.throws(() => localControlDeform(rest, { controls: new Array(1) }), TypeError);
 });
 
+import './ink-field.test.mjs';
 import '../skills/soft-type-reveals/scripts/type-field.test.mjs';
 import '../skills/soft-type-reveals/scripts/type-field-webgl.test.mjs';
 

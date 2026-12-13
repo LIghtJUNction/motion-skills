@@ -1,12 +1,14 @@
 ---
 name: motion-skills
-description: Optional references and tools for creating or revising films, animation, motion graphics, promos and sound. Use when the user asks for Motion Skills.
+description: Optional references and tools for creating or revising films, animation, motion graphics, music videos, promos and sound. Use when the user asks for Motion Skills.
 disable-model-invocation: true
 ---
 
 # Motion Skills
 
 Follow the brief. Choose the story, medium and timing freely wherever the user leaves them open. All methods and examples are optional.
+
+For narrative electronic music, 叙事电音 MV or a film led by ink and line, start with [engraved music videos](resources/techniques/abstract-field-sculpture/references/engraved-mv.md). Give a moving edge a second role when the music returns.
 
 [Story and pacing](references/short-film.md) · [Movement and weight](references/character-direction.md) · [Sound](references/sound-direction.md) · [More topics](references/index.md)
 

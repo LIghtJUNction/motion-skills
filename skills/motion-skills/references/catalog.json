@@ -5,7 +5,7 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "path": "skills/motion-skills",
       "description": "Optional references and tools for making or revising films, motion graphics, animation and sound.",
       "tags": [
@@ -31,7 +31,8 @@
         "character-dance",
         "cartoon-ensemble",
         "sound-phrases",
-        "interview-trailers"
+        "interview-trailers",
+        "engraved-mv"
       ],
       "preview": "skills/motion-skills/assets/templates/reference.svg",
       "kind": "orchestrator",
@@ -1170,9 +1171,9 @@
     {
       "id": "abstract-field-sculpture",
       "name": "Abstract Field Sculpture",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "path": "skills/abstract-field-sculpture",
-      "description": "Compose continuous fields, moving occluders and surface mosaics. Use light and cast shadows to control the area of persistent colored marks for a sensory study or a product-specific form.",
+      "description": "Shape continuous fields with light, contour lines and moving gaps. For music videos, transfer a silhouette across ink and paper and time the marks to a score. For mosaics, vary colored coverage with light and shadow.",
       "tags": [
         "field",
         "surface",
@@ -1181,7 +1182,12 @@
         "occlusion",
         "negative-space",
         "mosaic",
-        "voronoi"
+        "voronoi",
+        "engraved-mv",
+        "audio-reactive",
+        "silhouette",
+        "music-visualization",
+        "频谱驱动"
       ],
       "preview": "skills/abstract-field-sculpture/assets/templates/reference.svg",
       "kind": "visual",
@@ -1215,7 +1221,19 @@
         "Voronoi光影",
         "mosaic lighting",
         "surface halftone",
-        "Voronoi lighting"
+        "Voronoi lighting",
+        "叙事电音 MV",
+        "叙事电音MV",
+        "叙事电音",
+        "水墨线场",
+        "黑白线场",
+        "版画 MV",
+        "版画MV",
+        "程序化 MV",
+        "程序化MV",
+        "engraved music video",
+        "generative music video",
+        "audio reactive engraving"
       ]
     },
     {

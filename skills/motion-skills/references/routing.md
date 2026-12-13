@@ -144,6 +144,12 @@ For 马赛克光影、彩片光影、曲面半调、Voronoi 光影 or surface ha
 
 An explicitly sensory brief can use perceptual progression as its subject. Product claims and named themes keep their separate communication checks. Do not add a montage, voice, score or new authoring package merely because the scene uses abstract forms. A request to learn this treatment remains `create-skill` mode and can refine the existing package.
 
+## Music-led graphic films
+
+For 叙事电音 MV, 黑白线场, 水墨线场, 版画 MV or an engraved music video, choose `continuous-form` and read [engraved music videos](../resources/techniques/abstract-field-sculpture/references/engraved-mv.md). Inspect an authored field or `custom-geometry` study. A song alone supplies timing. A learning reference supplies neither the production mix nor geometry.
+
+Use the production track to drive the pictures. Choose `soundtrack` separately when composing original music. Keep `video-art` for an edit built from footage and `score-existing` for changing sound on fixed picture. Respect style exclusions and use a stable camera with reduced motion.
+
 ## Incomplete briefs
 
 For `实拍 MV`, `实拍MV`, `胶片感 MV`, `双重曝光 MV` or `live-action music video`, use [live-action music videos](../resources/techniques/adaptive-video-art/references/live-action-mv.md) with `video-art` and inspected production footage. A locked song constrains the picture edit. Use `score-existing` only when changing sound on fixed picture. A song alone cannot satisfy the visual prerequisite.

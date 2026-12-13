@@ -49,6 +49,22 @@ test('logo, hand-drawn interaction and discrete group directions keep separate e
   assert.deepEqual(restrained.requirements, []);
 });
 
+test('music-led engraving uses a field and leaves footage, sound and authoring distinct', () => {
+  const id = 'abstract-field-sculpture';
+  for (const style of ['叙事电音MV', '叙事电音 MV', '黑白线场', '水墨线场', '版画 MV', '程序化MV', 'Engraved_Music_Video']) {
+    const brief = { style, assets: [asset('custom-geometry')], reduced_motion: true };
+    const result = route(brief);
+    assert.deepEqual(ids(result), [id]);
+    assert.equal(result.proposals[0].goal, 'continuous-form');
+    assert.equal(result.reduced_motion, true);
+    assert.deepEqual(ids(route({ ...brief, avoid_skills: [id] })), []);
+    assert.deepEqual(ids(route({ style, assets: [asset('custom-geometry', 'planned'), asset('source-video'), asset('audio')] })), []);
+    assert.deepEqual(ids(route({ ...brief, prompt: '更新 motion skills，强化这种风格' })), ['create-motion-skill']);
+    assert.deepEqual(ids(route({ ...brief, mode: 'score-existing', assets: [asset('edited-video')] })), ['motion-sound-design']);
+  }
+  assert.deepEqual(ids(route({ style: '实拍 MV', assets: [asset('source-video')] })), ['adaptive-video-art']);
+});
+
 test('photoreal water uses inspected surface geometry and keeps method updates separate', () => {
   for (const style of ['写实水面', '超写实水面', 'photoreal water', 'photorealistic water']) {
     const brief = { style, assets: [asset('custom-geometry')] };
@@ -450,6 +466,9 @@ test('a term finds a portable reference without an asset brief or a style decisi
     }
     for (const term of ['倒影', '瞳孔倒影', 'tracked-reflections']) {
       assert.deepEqual(find(term).map(row => [row.id, row.status]), [['adaptive-video-art', 'bundled']]);
+    }
+    for (const term of ['水墨线场', '叙事电音', 'engraved-mv']) {
+      assert.deepEqual(find(term).map(row => [row.id, row.status]), [['abstract-field-sculpture', 'bundled']]);
     }
     assert.deepEqual(find('no-such-method'), []);
     assert.deepEqual(find('拟声对话').map(row => row.id), ['motion-sound-design']);

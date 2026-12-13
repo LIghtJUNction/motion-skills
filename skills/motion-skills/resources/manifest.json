@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "b242294efcb7fc6910f994b17c2cb3d8229b5b218821681d8507c0dcabe738c1",
+  "catalogDigest": "75415f327cdf659a0e226771fc951f376d4a6766d219723b1a4e9857efce54c1",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -1594,7 +1594,7 @@
     },
     {
       "id": "abstract-field-sculpture",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "entry": "techniques/abstract-field-sculpture/REFERENCE.md",
       "files": [
         {
@@ -1626,6 +1626,12 @@
           "sha256": "8b353a7677b7eaaf5649087954f2528ea1e56793705e48b565503b6cdccffefd",
           "source": "references/correlated-image-fields.md",
           "sourceSha256": "8b353a7677b7eaaf5649087954f2528ea1e56793705e48b565503b6cdccffefd"
+        },
+        {
+          "path": "references/engraved-mv.md",
+          "sha256": "ec61642cb4fa0004def10ec4f2d223b3b00fa0163073472e9c531c881177aa4d",
+          "source": "references/engraved-mv.md",
+          "sourceSha256": "ec61642cb4fa0004def10ec4f2d223b3b00fa0163073472e9c531c881177aa4d"
         },
         {
           "path": "references/field-construction.md",
@@ -1664,10 +1670,22 @@
           "sourceSha256": "6af3736959f01e0e99832bdf8b72ea358a54ef87118e13b2452673d5de2986e5"
         },
         {
+          "path": "scripts/ink-field.mjs",
+          "sha256": "9dc29bc980dbeed00272d1b700c81aedeb4adddb84b198449c666a6034004db3",
+          "source": "scripts/ink-field.mjs",
+          "sourceSha256": "9dc29bc980dbeed00272d1b700c81aedeb4adddb84b198449c666a6034004db3"
+        },
+        {
+          "path": "scripts/music_lanes.py",
+          "sha256": "7d8f3f176239db38e92e1ae62e0d9224c8144663c7da35e559b05477ee06c34a",
+          "source": "scripts/music_lanes.py",
+          "sourceSha256": "7d8f3f176239db38e92e1ae62e0d9224c8144663c7da35e559b05477ee06c34a"
+        },
+        {
           "path": "REFERENCE.md",
-          "sha256": "fc3c77c181e5e413be076195144a6c7812421d5dd5279b573e647616b79b4b06",
+          "sha256": "b272ec268756e1ac13251a7f480edd0791d469601a561df47ffb49c7f7c49f43",
           "source": "SKILL.md",
-          "sourceSha256": "1c7bfb7fca4eb025c39c2677aba0ca80b325d75dbd6f82fb91b5317ef2f7fb9e"
+          "sourceSha256": "e80082eb4ad2012b0a61b455b3f9b64b8cdbece8b1b86a4aa54e78ab3dd602a1"
         }
       ]
     },

@@ -1,11 +1,15 @@
 ---
 name: abstract-field-sculpture
-description: Make an original continuous field or light-and-occluder composition the visual subject through coherent surfaces, contours, flow paths and controlled light. For mosaic lighting or surface halftones, reveal depth through colored coverage and cast shadows. Use for a justified product metaphor, an explicit sensory artwork, supplied field geometry, or gesture-driven material previews. Coordinate persistent forms, negative space and illumination; label illustrative fields honestly and redesign the subject and motion for each brief.
+description: Make an original continuous field or light-and-occluder composition the visual subject through coherent surfaces, contours, flow paths and controlled light. For mosaic lighting or surface halftones, reveal depth through colored coverage and cast shadows. For 叙事电音 MV, 水墨线场 or an engraved music video, direct the picture from the score with a changing silhouette and persistent line work. Use for a justified product metaphor, an explicit sensory artwork, supplied field geometry, or gesture-driven material previews. Coordinate persistent forms, negative space and illumination; label illustrative fields honestly and redesign the subject and motion for each brief.
 ---
 
 # Abstract Field Sculpture
 
 Give a continuous form a legible cause and a stable identity. Let the surface or contour carry the scene instead of layering an unexplained effect behind a headline.
+
+## Direct a music-led field
+
+For [engraved music videos](references/engraved-mv.md), design the moment a line changes its job. Keep the viewer on one contact as scale or polarity changes. Reserve the first strong color for a consequence. Use [mix analysis](scripts/music_lanes.py) for continuous movement and the [WebGL2 field](scripts/ink-field.mjs) for layered washes, a line family and an independently drawn silhouette. Author the phrase changes and the geometry for this score.
 
 ## Choose the field's job
 

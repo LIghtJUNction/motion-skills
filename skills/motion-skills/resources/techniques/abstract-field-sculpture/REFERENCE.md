@@ -4,6 +4,10 @@
 
 Give a continuous form a legible cause and a stable identity. Let the surface or contour carry the scene instead of layering an unexplained effect behind a headline.
 
+## Direct a music-led field
+
+For [engraved music videos](references/engraved-mv.md), design the moment a line changes its job. Keep the viewer on one contact as scale or polarity changes. Reserve the first strong color for a consequence. Use [mix analysis](scripts/music_lanes.py) for continuous movement and the [WebGL2 field](scripts/ink-field.mjs) for layered washes, a line family and an independently drawn silhouette. Author the phrase changes and the geometry for this score.
+
 ## Choose the field's job
 
 State the product relationship or, for an explicitly sensory artwork, the perceptual change the viewer should experience. Name the event that changes the field. Classify it as measured, simulated, or purely illustrative. Compare narrative and visual directions before choosing it. For a product claim, omit the treatment when no meaningful relationship survives beyond “looks futuristic,” or when a literal object, diagram or interface would communicate the feature more clearly. For sensory work, make the changing form, space or light the concrete subject; an invented product claim or explanatory caption is unnecessary.
