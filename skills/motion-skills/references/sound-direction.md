@@ -1,5 +1,16 @@
 # Sound against picture
 
+## 配音、音效与返工
+
+禁止把逐条读字幕、句句同一个腔调、拖尾泄气的配音当成成品。禁止用一串同力度的轻敲、提示音或转场风声代替动作。轻声也要有意图，安静可以保留。
+
+1. 先找出观众应该听懂的转折。把前因和反应连起来说，录两种有区别的处理。让听众能分辨出说话人何时发现问题、改变判断或松了一口气。整段喊话一样乏味。
+2. 按选定干声的重音和停顿排字幕。画面已锁定就精简台词、调整入点或重录。禁止逐句强拉到固定时长。用户否决了声音就换掉原表演，必要时换声线。不能只调倍速、音高或响度交差。
+3. 先关掉配乐，听关键动作是否有可辨的材质、力度和后果。比如抽屉空滑时轻，卡住时突然收声，脱开后才响起里面零件的碰撞。重做失效的音效，给关键一击腾出空间。
+4. 用相近响度对比干声和最终混音。遮住字幕，在小音量、单声道下复听转折和结尾。记录具体时刻与取舍。可选旁白两版都失败就删掉，要求配音的片子继续换稿重录。无法试听时明示待听，转写、波形和响度都不能证明表演合格。
+
+## Cues against picture
+
 A runner rounds a corner. Hearing the next surface before seeing it can pull the cut forward. Leaving the footsteps behind as the camera rises can open up the space. Silence can hold the turn.
 
 - **Music-led pictures.** In an [engraved music video](../resources/techniques/abstract-field-sculpture/references/engraved-mv.md), a sustained note can pull the lines apart while one attack lights a seam. Save changes in scale and color for the phrase. Check the cue against the final mix.

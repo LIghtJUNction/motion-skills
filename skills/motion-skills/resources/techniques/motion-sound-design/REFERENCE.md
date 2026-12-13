@@ -2,6 +2,8 @@
 
 # Motion sound design
 
+Reject lifeless narration and interchangeable effects. Record connected thoughts with a change of intent, then time captions to the take. Replace a rejected read or sound at the source. A speed, pitch or level change alone does not count. Check the action with music muted and the final turn at low volume. Keep deliberate quiet.
+
 Choose sound for the scene. Any of these notes can be used independently.
 
 - [Foley](references/sound-design.md) · [Repeated actions](references/repeated-material-actions.md) · [动作音效](references/action-sound-lab.zh-CN.md) · [Strudel](references/strudel.md)

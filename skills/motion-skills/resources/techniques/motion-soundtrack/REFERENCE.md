@@ -4,6 +4,8 @@
 
 Make the viewer hear the same cause, change and resolution that the picture explains. Author the musical idea for the current subject before choosing sounds. A complete soundtrack can combine music, material ambience, discrete effects and voice; decide which layers actually help.
 
+Reject effects that give every action the same weak tap or sweep. Play the decisive action with the music off. Rebuild the contact and its aftermath from the subject's motion. Then vary the arrangement around the turn so the payoff survives at low volume. Preserve intentional restraint. Never disguise a rejected read, cue or loop by changing only tempo, pitch or level.
+
 ## Establish the sound brief
 
 1. Inspect the actual media streams. A silent reference supplies visual timing only. Record separately what was heard, measured and proposed; a waveform cannot identify an instrument, spoken wording or a song.

@@ -1953,9 +1953,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "4d6bce0be9d6f58cfd013c50ece49387bfefdf9eaec5f77061c548de9638349b",
+          "sha256": "17c49ab7dba15b467d3f0695984bc0f3f05a051d18b07e7aaa488f31851a3bf0",
           "source": "SKILL.md",
-          "sourceSha256": "202a778e7decb1ad1e15d6980c4f5a039cecb259a37ad31e9191bb00ebb377d0"
+          "sourceSha256": "32838f397ff4b332b572b0bb823b8bb8043a2e4c8af9e2781f0985d515d12fcd"
         }
       ]
     },
@@ -2155,9 +2155,9 @@
         },
         {
           "path": "references/listening-review.md",
-          "sha256": "a05c85b105f7a387bd40be960299bc9dd8931930d86c316f06286cdede6070a5",
+          "sha256": "1229678f5ec8134b9742b81f4fa6b7a15b2fa138e19fab6b5c0f13b34015e498",
           "source": "references/listening-review.md",
-          "sourceSha256": "a05c85b105f7a387bd40be960299bc9dd8931930d86c316f06286cdede6070a5"
+          "sourceSha256": "1229678f5ec8134b9742b81f4fa6b7a15b2fa138e19fab6b5c0f13b34015e498"
         },
         {
           "path": "references/material-action-voice.md",
@@ -2173,9 +2173,9 @@
         },
         {
           "path": "references/natural-mandarin-direction.md",
-          "sha256": "feab305f801b7b7908dd41c6ea37a6c0f2c36874f28d5d0713fa5fb9acfe5c62",
+          "sha256": "7d24bc172fdbbe6fe92b0ed454161c853d43640076adc09c1ef16fb86db7bc64",
           "source": "references/natural-mandarin-direction.md",
-          "sourceSha256": "feab305f801b7b7908dd41c6ea37a6c0f2c36874f28d5d0713fa5fb9acfe5c62"
+          "sourceSha256": "7d24bc172fdbbe6fe92b0ed454161c853d43640076adc09c1ef16fb86db7bc64"
         },
         {
           "path": "references/reference-analysis.md",
@@ -2341,9 +2341,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "347b9268d37eb0105152f5e0ada69e1ff6bff99e2dcf3fdf9ff182ad7de496e6",
+          "sha256": "4dceef251df40f2e1ba15c8b928f544dc545a0edd0372e0c753d7276efa346f3",
           "source": "SKILL.md",
-          "sourceSha256": "29499f320c8c263f6b7436e28e36768e2d6d64dd5b2aee5feefe185c26afe7dc"
+          "sourceSha256": "b9c5e611264457e89bea0d677c16f5f6034d0fd676a8236c374d6230e3605ccd"
         }
       ]
     },

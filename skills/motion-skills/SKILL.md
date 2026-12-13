@@ -6,7 +6,9 @@ disable-model-invocation: true
 
 # Motion Skills
 
-Follow the brief. Choose the story, medium and timing freely wherever the user leaves them open. All methods and examples are optional.
+Follow the brief. Choose the story, medium and timing freely wherever the user leaves them open. Methods and examples are optional.
+
+**Reject lifeless audio.** Never ship listless line-by-line narration, copy-pasted effects with no sense of contact, or a flat loop that buries the turning point. Replace a rejected performance or effect at the source. Speed, pitch and gain alone cannot fix it. Keep purposeful quiet. Follow [sound direction](references/sound-direction.md) for retakes.
 
 For narrative electronic music, 叙事电音 MV or a film led by ink and line, start with [engraved music videos](resources/techniques/abstract-field-sculpture/references/engraved-mv.md). Give a moving edge a second role when the music returns.
 

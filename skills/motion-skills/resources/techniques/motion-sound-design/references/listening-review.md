@@ -42,6 +42,8 @@ Use level-matched comparisons when judging alternate processing or arrangements.
 | Review question | Action when it fails |
 | --- | --- |
 | Can the listener understand the key sentence without reading it? | Rewrite or replace the phrase; reduce competing material |
+| Without captions, can a listener hear where the speaker's thought changes? | Reject a flat or forced read. Rewrite for one listener, record the passage together, and retime the captions |
+| With music muted, can a listener distinguish the action, its force and its consequence? | Replace weightless stock cues. Vary the contact and decay, or let a deliberate stop carry the change |
 | Is each unfamiliar term pronounced as intended? | Correct the pronunciation entry and regenerate or rerecord the complete affected phrase |
 | Does a cue's main attack meet its intended action or semantic event? | Correct the measured source anchor or authored offset, then review the export |
 | Do music edits preserve the intended phrase and energy? | Choose a better section or redesign the transition |
