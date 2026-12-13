@@ -93,7 +93,7 @@ export async function writeCompactReadmes(root,m){
   for(const [path,body] of updates)await writeFile(path,body);
 }
 // Only the paired counter and badge in the readmeter block are metadata.
-const readmeter=/^<!-- readmeter:views -->\r?\n!\[README\]\(https:\/\/github\.com\/LIghtJUNction\/gh-readmeter\/releases\/download\/portfolio-readmeters\/repo-\d+\.gif\)!\[README views \(estimated\)\]\(https:\/\/img\.shields\.io\/badge\/dynamic\/json\?[^()\s<>]+\)\r?\n<!-- \/readmeter:views -->$/m;
+const readmeter=/^<!-- readmeter:views -->\r?\n!\[README\]\(https:\/\/github\.com\/LIghtJUNction\/gh-readmeter\/releases\/download\/portfolio-readmeters\/(repo-\d+\.gif)\)!\[README views \(estimated\)\]\(https:\/\/img\.shields\.io\/(?:badge\/dynamic\/json\?|github\/downloads\/LIghtJUNction\/gh-readmeter\/portfolio-readmeters\/\1\.svg\?)[^()\s<>]+\)\r?\n<!-- \/readmeter:views -->$/m;
 export async function checkCompactReadme(root,m,file,html){
   const zh=file==='README.zh-CN.md';
   const artwork=html.replace(readmeter, '');
