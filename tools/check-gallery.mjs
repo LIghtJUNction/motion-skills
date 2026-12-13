@@ -12,6 +12,17 @@ const m=JSON.parse(await readFile(join(root,'studio/gallery/manifest.json'),'utf
 const args=process.argv.slice(2), errors=[];
 const check=(ok,msg)=>{if(!ok)errors.push(msg);};
 try { assertGalleryEligible({release:m.release}); } catch(error) { errors.push(error.message); }
+if(m.showcase){
+  for(const item of [m.showcase,...m.showcaseArchive,m.montage]){
+    try { assertGalleryEligible({release:item.release}); } catch(error) { errors.push(error.message); }
+    check(/^[a-zA-Z0-9][a-zA-Z0-9._-]+$/.test(item.release)&&item.release!=='latest','Expected a fixed showcase release.');
+    check(/^[a-zA-Z0-9._-]+\.gif$/.test(item.asset),'Expected a showcase GIF.');
+    if(item===m.montage)continue;
+    check(/^[a-zA-Z0-9._-]+\.mp4$/.test(item.film)&&/^[a-zA-Z0-9._-]+\.zip$/.test(item.source),'Invalid film or source name.');
+    check(item.titles?.length===2&&item.titles.every(Boolean)&&item.seconds>0,'Missing film title or duration.');
+  }
+  check(m.showcase.alt?.length===2&&m.showcase.alt.every(s=>s.length>30),'Provide both showcase descriptions.');
+}
 const expected='https://github.com/'+m.repository+'/releases/download/'+m.release+'/';
 const heroBudget=20*1024*1024;
 const localize=(href,file)=>localPanelHref(href,file==='README.zh-CN.md');

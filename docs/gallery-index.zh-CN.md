@@ -2,7 +2,9 @@
 
 [返回首页](../README.zh-CN.md) · [English](gallery-index.md)
 
-[**起飞**](https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Take-Flight.mp4) · 40 秒 · 有声 MP4
+[**蝶蚀**](https://github.com/LIghtJUNction/motion-skills/releases/download/umbra-2026-12-13/Umbra.mp4) · 28 秒 · [GIF](https://github.com/LIghtJUNction/motion-skills/releases/download/umbra-2026-12-13/Umbra.gif) · [工程](https://github.com/LIghtJUNction/motion-skills/releases/download/umbra-2026-12-13/Umbra-Source.zip)
+
+[**起飞**](https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Take-Flight.mp4) · 40 秒 · [GIF](https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Take-Flight.gif) · [工程](https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Take-Flight-Source.zip)
 
 [查看 22 张动图的合集（GIF）](https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Motion-Skills.gif)
 

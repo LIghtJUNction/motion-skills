@@ -355,18 +355,43 @@
     "href_zh": "docs/gallery-index.zh-CN.md"
   },
   "showcase": {
-    "release": "take-flight-2026-12-12",
-    "asset": "Take-Flight.gif",
-    "film": "Take-Flight.mp4",
-    "width": 768,
-    "height": 432,
+    "titles": [
+      "Umbra",
+      "蝶蚀"
+    ],
+    "seconds": 28,
+    "alt": [
+      "A blue butterfly crosses the sun. The corona turns into a pair of wings. Watch Umbra with sound (28 seconds).",
+      "蓝蝶飞过太阳，日冕散成鳞片，重新聚成双翼。点击观看 28 秒有声短片《蝶蚀》。"
+    ],
+    "release": "umbra-2026-12-13",
+    "asset": "Umbra.gif",
+    "film": "Umbra.mp4",
+    "source": "Umbra-Source.zip",
+    "width": 640,
+    "height": 320,
     "fps": 16,
-    "duration": 13.69,
-    "colors": 96,
+    "duration": 7.75,
+    "colors": 112,
     "max_bytes": 10000000,
     "href": "docs/gallery-index.md",
-    "href_zh": "docs/gallery-index.zh-CN.md",
-    "source": "Take-Flight-Source.zip",
-    "montage": "Motion-Skills.gif"
+    "href_zh": "docs/gallery-index.zh-CN.md"
+  },
+  "showcaseArchive": [
+    {
+      "titles": [
+        "Take Flight",
+        "起飞"
+      ],
+      "seconds": 40,
+      "release": "take-flight-2026-12-12",
+      "film": "Take-Flight.mp4",
+      "asset": "Take-Flight.gif",
+      "source": "Take-Flight-Source.zip"
+    }
+  ],
+  "montage": {
+    "release": "take-flight-2026-12-12",
+    "asset": "Motion-Skills.gif"
   }
 }
