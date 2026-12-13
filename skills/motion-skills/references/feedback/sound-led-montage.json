@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "sound-led-montage-2026-12-14",
+  "classification": "positive-example",
+  "status": "approved",
+  "recommendation_eligible": true,
+  "feedback_date": "2026-12-14",
+  "timezone": "Asia/Taipei",
+  "artifact_scope": "A private style reference. Its media and provenance stay private.",
+  "owner_feedback": {
+    "creative_decision": "approved",
+    "preference": "strong",
+    "scope": "Strongly favor this style in comparable work. Actively seek real source material.",
+    "numeric_rating": null
+  },
+  "assistant_diagnosis": [
+    "Let a distinct sound introduce an action. Use its rhythm or decay to connect different materials.",
+    "Carry a shape or gesture across a large change in scale. Give the next shot a consequence the first shot could only suggest."
+  ],
+  "review_boundary": "This preference guides selection. Check each new source independently for authenticity and permitted use. Review the new edit on its own merits."
+}

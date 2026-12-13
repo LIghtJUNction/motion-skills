@@ -153,6 +153,8 @@ Use the production track to drive the pictures. Choose `soundtrack` separately w
 
 ## Incomplete briefs
 
+For 文旅宣传片, 真实素材 or a portrait of a craft, first try [sound-led montage](../resources/techniques/adaptive-video-art/references/sound-led-montage.md). [Source the missing material](installation.md#source-real-material) before declaring `source-video` available. Use `style: "声画蒙太奇"` or `style: "sound-led montage"` with `video-art` for this edit. Honor local-only and no-footage briefs. Routing is offline.
+
 For `实拍 MV`, `实拍MV`, `胶片感 MV`, `双重曝光 MV` or `live-action music video`, use [live-action music videos](../resources/techniques/adaptive-video-art/references/live-action-mv.md) with `video-art` and inspected production footage. A locked song constrains the picture edit. Use `score-existing` only when changing sound on fixed picture. A song alone cannot satisfy the visual prerequisite.
 
 For `抽帧蒙太奇`, `抽帧 MV`, `抽帧MV`, `定格拼贴` or `stepped montage`, use [stepped montage](../resources/techniques/adaptive-video-art/references/stepped-montage.md) with inspected footage. Mark the gesture and its result, then plan the holds separately from the lyrics.

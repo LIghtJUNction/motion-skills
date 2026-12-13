@@ -1,9 +1,11 @@
 ---
 name: adaptive-video-art
-description: Analyze footage and make live-action music videos with tracked reflections, stepped montage and custom video processing.
+description: Source and edit real footage for sound-led montages, live-action music videos, tracked reflections and stepped montage.
 ---
 
 # Adaptive Video Art · 实拍、倒影与抽帧
+
+For a portrait of a place or craft, try [声画蒙太奇 · sound-led montage](references/sound-led-montage.md) first. Find real footage and field recordings before drawing the boards. Match one action across a change of scale.
 
 Track a shop window across a passing bus. Let the reflection disappear behind its frame and return on the same pane. Use reflection.py for sparse oval guides and exposure.py for layered footage. Keep source footage and derivatives private.
 

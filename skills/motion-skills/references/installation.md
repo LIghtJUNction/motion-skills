@@ -17,6 +17,18 @@ Open the HTML locally. Its previews use sample copy. The links point to local or
 
 `find` matches all terms across names, aliases, tags, goals, examples and filenames. Omit the query to list everything. Add `--json` to `find` or `show` for absolute paths. Use a new destination for each file or demo.
 
+## Source real material
+
+Start with permitted local recordings. For local-only briefs, stay offline. Otherwise, search by place and action for missing shots. The optional `source` command sends only your search terms and media filters to Wikimedia Commons. Use fresh public terms. Keep private references, filenames, quotes and links out of searches.
+
+```bash
+node scripts/motion.mjs source video "fishing nets"
+node scripts/motion.mjs source audio "sea waves"
+node scripts/motion.mjs source image "net mending"
+```
+
+Each call returns up to five JSON candidates with source pages, original file links and available credit and license details. It downloads no media. Check the original page for capture method, author, attribution and reuse conditions. Inspect the actual picture and sound before promoting a `planned` candidate to a production asset. Empty results or unsuitable material call for new terms, a local archive or an original recording. [Cut to the recorded action](../resources/techniques/adaptive-video-art/references/sound-led-montage.md).
+
 ## Render an example
 
 | Command after `node scripts/motion.mjs` | Result |

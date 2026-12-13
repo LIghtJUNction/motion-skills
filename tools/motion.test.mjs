@@ -5,6 +5,7 @@ import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync, existsSync } 
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { searchCommons } from '../skills/motion-skills/scripts/source.mjs';
 import { resourceIndex } from './resource-index.mjs';
 import { pictureClock } from '../skills/motion-skills/assets/umbra/clock.mjs';
 
@@ -38,6 +39,51 @@ test('offline search finds Chinese terms, combinations, script names and misses'
   assert.ok(card.scripts.includes('scripts/folded-swarm.mjs'));
   assert.ok(card.assets.includes(card.preview));
   assert.equal(card.source,'bundled');
+});
+
+test('online source lookup keeps page order, provenance and planned status separate from offline find', async t => {
+  const {run,fail}=isolated(t);
+  const ids=term=>JSON.parse(run('find',term,'--json')).map(row=>row.id);
+  for (const term of ['真实素材','文旅宣传片','声画蒙太奇','sound-led montage']) {
+    assert.deepEqual(ids(term), ['adaptive-video-art']);
+  }
+  assert.match(fail('source','audio'),/Usage/);
+  assert.match(fail('source','script','waves'),/Usage/);
+  for (const term of ['https://example.org/ref','/local/file','~/clip','../private.mp4','C:\\local\\file']) {
+    assert.match(fail('source','video',term),/public search terms/);
+  }
+  const page = (index,mediatype,extmetadata) => ({
+    index, title: 'File:Test '+index,
+    imageinfo: [{mediatype,descriptionurl:'page'+index,url:'original'+index,extmetadata}],
+  });
+  for (const [kind,type] of [['video','VIDEO'],['audio','AUDIO'],['image','BITMAP']]) {
+    const result = await searchCommons(kind,['港口','A&B'],async url=>{
+      assert.equal(url.origin,'https://commons.wikimedia.org');
+      assert.equal(url.searchParams.get('gsrsearch'),'港口 A&B filetype:'+type.toLowerCase());
+      assert.equal(url.searchParams.get('gsrnamespace'),'6');
+      return Response.json({query:{pages:[
+        page(2,type,{AttributionRequired:{value:'false'}}), {}, page(3,'DRAWING'),
+        page(1,type,{Artist:{value:'<a>One &amp; Two</a>'},LicenseShortName:{value:'CC BY 4.0'}}),
+      ]}});
+    });
+    const [first,second]=result.candidates;
+    assert.deepEqual(result.candidates.map(p=>p.page),['page1','page2']);
+    assert.equal(first.original,'original1');
+    assert.equal(first.creator,'One & Two');
+    assert.equal(first.license,'CC BY 4.0');
+    assert.equal(second.license,null);
+    assert.equal(first.attributionRequired,null);
+    assert.equal(second.attributionRequired,false);
+    assert.ok(result.candidates.every(p=>p.status==='planned'));
+  }
+});
+
+test('successful empty search differs from HTTP and API failures', async () => {
+  const lookup=response=>searchCommons('audio',['quay'],async()=>response);
+  assert.deepEqual((await lookup(Response.json({batchcomplete:true}))).candidates,[]);
+  await assert.rejects(lookup(new Response(null,{status:429})),/HTTP 429/);
+  await assert.rejects(lookup(Response.json({error:{info:'busy'}})),/busy/);
+  await assert.rejects(lookup(Response.json({})),/Incomplete/);
 });
 
 test('all previews render into the board with local links and editable originals',t=>{

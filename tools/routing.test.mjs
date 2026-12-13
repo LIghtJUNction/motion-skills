@@ -26,6 +26,32 @@ test('open briefs avoid electric tech-blue cityscapes and retain explicit art di
   assert.doesNotMatch(route({prompt: 'MV', mode: 'score-existing'}).note, /tech-blue cityscapes/);
 });
 
+test('suggest sourcing before the edit without authorizing media or overriding a brief', () => {
+  for (const prompt of ['做支文旅宣传片', '用真实素材剪个 MV', '用现场声拍手艺人', 'Make a travel film']) {
+    const result = route({ prompt });
+    assert.match(result.note, /sound-led montage first/);
+    assert.doesNotMatch(result.note, /lyric-poster/);
+    assert.deepEqual(result.proposals, []);
+  }
+  for (const prompt of ['仅用本地素材剪中国宣传片', 'Make a travel film offline', '别联网，找真实素材做MV']) {
+    const {note} = route({ prompt });
+    assert.match(note, /local recordings only/);
+    assert.doesNotMatch(note, /#source-real-material/);
+  }
+  const wish = { prompt: '城市形象片', goals: ['video-art'], assets: [asset('source-video', 'planned')] };
+  assert.equal(route(wish).blocked_goals[0].goal, 'video-art');
+  assert.match(route(wish).note, /Find real footage/);
+  assert.match(route({style: 'sound-led montage'}).note, /#source-real-material/);
+  for (const change of [
+    { style: '折纸' }, { art_direction: 'one continuous take' }, { avoid_skills: ['adaptive-video-art'] },
+    { prompt: '纯动画文旅短片' }, { prompt: '不要实拍的文旅片' }, { prompt: '静音城市宣传片' },
+    { prompt: 'a travel film without real footage' }, { prompt: '更新motion skill，增加真实素材搜索' },
+    { prompt: '这种风格看腻了，重做文旅片' }, { mode: 'score-existing' }, { mode: 'publish-existing' },
+    { mode: 'preview-existing' }, { mode: 'create-skill' },
+  ]) assert.doesNotMatch(route({ ...wish, ...change }).note, /sound-led montage/, JSON.stringify(change));
+  assert.doesNotMatch(routeBrief(wish, catalog, []).note, /sound-led montage/);
+});
+
 test('open music videos favor a lyric poster trial without claiming a primary scene', () => {
   for (const prompt of ['做一个酷炫的ＭＶ', '给这首歌做动态歌词', 'Make a punchy lyric video', 'Make a music video']) {
     const result = route({ prompt });
@@ -206,7 +232,8 @@ test('video art requires inspected footage and preserves production-stage bounda
   for (const style of ['视频艺术化', '普通视频艺术加工', 'adaptive video art',
     '实拍 MV', '实拍MV', '胶片感 MV', '双重曝光 MV', 'live-action music video',
     '倒影跟踪', '瞳孔倒影', 'tracked reflections',
-    '抽帧蒙太奇', '抽帧 MV', '抽帧MV', '定格拼贴', 'stepped montage']) {
+    '抽帧蒙太奇', '抽帧 MV', '抽帧MV', '定格拼贴', 'stepped montage',
+    '声画蒙太奇', '声音驱动蒙太奇', '实拍声画蒙太奇', '实拍文旅', 'sound-led montage', 'sound-driven montage']) {
     assert.deepEqual(ids(route({ style, assets: [] })), []);
     assert.deepEqual(ids(route({ style, assets: [asset('source-video', 'planned')] })), []);
     const result = route({ style, assets: [asset('source-video')] });
@@ -526,7 +553,7 @@ test('a term finds a portable reference without an asset brief or a style decisi
     for (const words of [['角色表演'], ['脚滑'], ['MOVING_support'], ['character', 'performance'], [id]]) {
       assert.deepEqual(find(...words), [{ id, status: 'bundled', path }]);
     }
-    for (const term of ['倒影', '瞳孔倒影', 'tracked-reflections', '抽帧蒙太奇', 'stepped-montage']) {
+    for (const term of ['倒影', '瞳孔倒影', 'tracked-reflections', '抽帧蒙太奇', 'stepped-montage', '真实素材', '声画蒙太奇', 'sound-led-montage']) {
       assert.deepEqual(find(term).map(row => [row.id, row.status]), [['adaptive-video-art', 'bundled']]);
     }
     for (const term of ['水墨线场', '叙事电音', 'engraved-mv']) {

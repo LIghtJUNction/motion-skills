@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "6310f8d7e2b5b7ab9fe0cae15a50a97d41ce89b1095dcaf41dccb8466726e798",
+  "catalogDigest": "3ea24031071efc516a765c6c8ad7e8b6eaf68436a7119d59d52f186ed4932749",
   "techniques": [
     {
       "id": "adaptive-video-art",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "entry": "techniques/adaptive-video-art/REFERENCE.md",
       "files": [
         {
@@ -42,6 +42,12 @@
           "sha256": "ec83d023afaa3b66f50231f94ef56679baee576b0fed8d202626381ba2b569a6",
           "source": "references/runtime.md",
           "sourceSha256": "ec83d023afaa3b66f50231f94ef56679baee576b0fed8d202626381ba2b569a6"
+        },
+        {
+          "path": "references/sound-led-montage.md",
+          "sha256": "b52687150b4ff484f0e3a793eb967cf386ef72dcb9446b5c060a19ef08a8080b",
+          "source": "references/sound-led-montage.md",
+          "sourceSha256": "b52687150b4ff484f0e3a793eb967cf386ef72dcb9446b5c060a19ef08a8080b"
         },
         {
           "path": "references/stepped-montage.md",
@@ -129,9 +135,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "7c9c1959a4ad4d5a255d4d21fd6bce96f25f5aabaa02d20362898e9c1aadbb3b",
+          "sha256": "962eeb12aeae056dd7926b3425b9ceaa4683cd29e846486c6843fde2d206020d",
           "source": "SKILL.md",
-          "sourceSha256": "5f6ad198d34b5cf708e88f3f550c9de9e1e54715fd0748e8eb1c9cda3b543d27"
+          "sourceSha256": "0f20f54511a02fc73a3781f2a76864d2a1a2772947b6cfa9f6a21a924fa22fbd"
         }
       ]
     },

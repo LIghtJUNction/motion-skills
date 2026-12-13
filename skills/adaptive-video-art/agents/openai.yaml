@@ -1,4 +1,4 @@
 interface:
   display_name: "Adaptive Video Art"
-  short_description: "Turn footage into art with custom processing"
-  default_prompt: "Use $adaptive-video-art to inspect this video, design a transformation for its actual content, implement it and review the rendered result."
+  short_description: "Find real footage and cut to sound, shape and gesture"
+  default_prompt: "Use $adaptive-video-art to find or inspect footage for this brief, build the edit around the recorded action and review the result."

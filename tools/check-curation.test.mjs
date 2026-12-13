@@ -41,6 +41,14 @@ test('gallery checks identify rejected films by content and keep other cuts inde
   assert.equal(city.artifacts, undefined);
   assert.equal(city.owner_feedback.quote, undefined);
   assert.equal(read('lyric-motion').status, 'approved');
+  const montage = read('sound-led-montage');
+  assert.equal(montage.status, 'approved');
+  assert.equal(montage.classification, 'positive-example');
+  assert.equal(montage.recommendation_eligible, true);
+  assert.equal(montage.owner_feedback.preference, 'strong');
+  assert.equal(montage.owner_feedback.numeric_rating, null);
+  assert.equal(montage.artifacts, undefined);
+  assert.equal(montage.owner_feedback.quote, undefined);
   const poster = read('lyric-poster');
   assert.equal(poster.classification, 'positive-example');
   assert.equal(poster.status, 'approved');

@@ -3,10 +3,12 @@ import { copyFileSync, constants, mkdirSync, readFileSync, writeFileSync } from 
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import { searchCommons } from './source.mjs';
 import { normalize, records, root } from './collection.mjs';
 
 const help = `Motion Skills · Node 20+
   find [words] [--json]      Match names, aliases, examples and filenames
+  source TYPE words          Search Commons for video, audio or image metadata (online, JSON)
   show ID [--json]           List editable assets, scripts and notes
   board NEW.html             Browse local files without a server
   get ID NEW.svg             Copy the main vector
@@ -67,8 +69,12 @@ function demo(name, dir, draft) {
   }
 }
 
-function main([command, ...args]) {
+async function main([command, ...args]) {
   if (!command || ['-h', '--help'].includes(command)) return console.log(help);
+  if (command === 'source') {
+    const result = await searchCommons(args[0], args.slice(1));
+    return console.log(JSON.stringify(result, null, 2));
+  }
   const json = ['find', 'show'].includes(command) && args.at(-1) === '--json';
   if (json) args.pop();
   const [id, file, out] = args;
@@ -97,5 +103,5 @@ function main([command, ...args]) {
   } else throw new Error(help);
 }
 
-try { main(process.argv.slice(2)); }
+try { await main(process.argv.slice(2)); }
 catch (error) { console.error(error.message); process.exitCode = 1; }

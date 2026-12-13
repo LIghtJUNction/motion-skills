@@ -47,15 +47,21 @@
     {
       "id": "adaptive-video-art",
       "name": "Adaptive Video Art",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "path": "skills/adaptive-video-art",
-      "description": "Analyze footage and make live-action music videos with tracked reflections, stepped montage and custom video processing.",
+      "description": "Source and edit real footage for sound-led montages, live-action music videos, tracked reflections and stepped montage.",
       "tags": [
         "footage",
         "algorithmic-art",
         "adaptive-processing",
         "temporal-coherence",
-        "source-driven"
+        "source-driven",
+        "真实素材",
+        "实拍素材",
+        "现场声",
+        "文旅宣传片",
+        "field recording",
+        "real footage"
       ],
       "preview": "skills/adaptive-video-art/assets/templates/reference.svg",
       "kind": "visual",
@@ -88,10 +94,16 @@
         "抽帧 MV",
         "抽帧MV",
         "定格拼贴",
-        "stepped montage"
+        "stepped montage",
+        "声画蒙太奇",
+        "实拍文旅",
+        "实拍声画蒙太奇",
+        "声音驱动蒙太奇",
+        "sound-led montage",
+        "sound-driven montage"
       ],
       "zh": "实拍、倒影与抽帧",
-      "example": "Track a reflection or cut from a held gesture to its result."
+      "example": "Match a small gesture to a wide shot by sound or shape. Track a reflection or hold a pose across a cut."
     },
     {
       "id": "fable-promo",

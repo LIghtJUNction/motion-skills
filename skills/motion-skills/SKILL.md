@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Use Motion Skills to create or revise animation, films, music videos, motion graphics and sound. Find offline visual references, editable assets, runnable examples and export tools.
+description: Use Motion Skills to create or revise animation, films, music videos, motion graphics and sound. Find real footage and field recordings, offline visual references, editable assets and export tools.
 disable-model-invocation: true
 ---
 
@@ -19,6 +19,8 @@ node scripts/motion.mjs demo score /tmp/stems
 ```
 
 [Tools and examples](references/installation.md) · [Reference index](references/index.md) · [Timing](scripts/motion-track.mjs) · [Motion checks](scripts/measure-motion.mjs) · [Delivery](scripts/inspect-delivery.mjs)
+
+For travel, craft and place portraits, strongly favor [声画蒙太奇 · sound-led montage](resources/techniques/adaptive-video-art/references/sound-led-montage.md). [Find real footage and field recordings](references/installation.md#source-real-material) before storyboarding. Let a sound lead across a cut, keep one shape or motion in view and reveal a new scale. Follow explicit style and source limits.
 
 For a punchy lyric-led MV with an open look, try [歌词海报 · lyric posters](references/kinetic-lyrics.md#lyric-posters) first. Give a word the main action and vary its payoff on the refrain. [Time the reading line by phrase](references/kinetic-lyrics.md#plan-a-phrase).
 

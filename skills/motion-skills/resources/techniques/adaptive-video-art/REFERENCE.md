@@ -2,6 +2,8 @@
 
 # Adaptive Video Art · 实拍、倒影与抽帧
 
+For a portrait of a place or craft, try [声画蒙太奇 · sound-led montage](references/sound-led-montage.md) first. Find real footage and field recordings before drawing the boards. Match one action across a change of scale.
+
 Track a shop window across a passing bus. Let the reflection disappear behind its frame and return on the same pane. Use reflection.py for sparse oval guides and exposure.py for layered footage. Keep source footage and derivatives private.
 
 For [stepped montage · 抽帧蒙太奇](references/stepped-montage.md), carry the timing of a gesture across cuts to its effects. Hold each silhouette with its picture and let the lyrics keep their own timing.

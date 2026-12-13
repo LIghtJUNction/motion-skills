@@ -50,6 +50,14 @@ function allowsLyricPoster(prompt = '') {
   return mv.test(text) && !restrained.test(text) && !noType.test(text);
 }
 
+// A sourcing suggestion may help before a clip exists. Never declare an asset ready here.
+function suggestsSoundLedMontage(prompt = '') {
+  const text = prompt.normalize('NFKC');
+  const subject = /文旅|(?:城市|国家|中国|家乡|文化|旅游)(?:形象|宣传|肖像)|非遗|手艺|真实素材|实拍素材|实拍宣传片|现场声|声画蒙太奇|声音驱动蒙太奇|\b(?:travel (?:film|video|promo)|tourism|city portrait|real footage|field recordings?|sound[- ](?:led|driven) montage)\b/i;
+  const incompatible = /纯(?:动画|代码|图形|CG)|静音|无声(?:片|视频|短片)|(?:动画|手绘)限定|(?:不要|不用|别|不加|避免|无需)[^，。！？,.;!?\n]{0,12}(?:实拍|真实素材|现场声|声音|音频|音效|蒙太奇)|\b(?:silent|animation[- ]only|fully animated|pure animation|(?:no|without|avoid|skip|don't use) (?:any |real |live[- ]action )?(?:footage|recordings?|audio|sound|live[- ]action|montage))\b/i;
+  return subject.test(text) && !incompatible.test(text);
+}
+
 function reportsStyleFatigue(prompt = '') {
   const text = prompt.normalize('NFKC')
     .replace(/(?:没有?|不[曾会]?|未)(?:觉得)?看腻/g, '')
@@ -236,7 +244,19 @@ export function routeBrief(brief, catalog, availability) {
   if (!goals.length && !requested.length && !artDirection) result.requirements.push('Derive editorial goals from the product brief.');
   const hasPrimary = [...result.proposals.flatMap(item => item.candidates), ...result.explicit_requests]
     .some(item => item.eligible && item.role === 'primary');
-  if (openLook && !hasPrimary && !tired && !result.reduced_motion && allowsLyricPoster(brief.prompt) &&
+  const footage = installed.get('adaptive-video-art');
+  const wantsMontage = styleMatches[0]?.id === 'adaptive-video-art' &&
+    /声画蒙太奇|实拍文旅|声音驱动蒙太奇|sound-(?:led|driven)-montage/.test(normalizeStyle(brief.style));
+  const footageBrief = openLook && !tired && suggestsSoundLedMontage(brief.prompt) &&
+    (!hasPrimary || goals.includes('video-art') || requested.includes('adaptive-video-art'));
+  const localOnly = /(?:不要|禁止|不许|别|不)(?:联网|上网|外搜)|(?:仅|只)(?:使用|用)(?:我的?|本地|现有|自带|提供)|\b(?:offline|local[- ]only|no (?:internet|web|online)|only (?:local|my|provided))\b/i.test(brief.prompt ?? '');
+  if ((wantsMontage || footageBrief) && footage?.installed && !avoided.includes('adaptive-video-art')) {
+    result.note += ' Try sound-led montage first.';
+    result.note += localOnly
+      ? ' Use permitted local recordings only. Stay offline.'
+      : ' Find real footage and field recordings within the brief’s source limits. See references/installation.md#source-real-material.';
+    result.note += ' Check provenance and rights. Match an action across a change of scale. See resources/techniques/adaptive-video-art/references/sound-led-montage.md.';
+  } else if (openLook && !hasPrimary && !tired && !result.reduced_motion && allowsLyricPoster(brief.prompt) &&
       candidates.some(item => item.id === 'soft-type-reveals' && item.eligible)) {
     result.note += ' If the lyrics lead an energetic track, try lyric-poster first. Hold a bold word, carry its action into the scene and change the payoff on the refrain. See references/kinetic-lyrics.md#lyric-posters.';
   }
