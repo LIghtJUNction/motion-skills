@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {mkdtempSync, readFileSync, writeFileSync, rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {mkdirSync, mkdtempSync, readFileSync, writeFileSync, rmSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {spawnSync} from 'node:child_process';
 import {dirname, join} from 'node:path';
@@ -34,6 +35,11 @@ test('the README meter is separate from gallery media and cannot hide extra imag
 test('gallery checks identify rejected films by content and keep other cuts independent', () => {
   const read = name => JSON.parse(readFileSync(new URL(
     '../skills/motion-skills/references/feedback/' + name + '.json', import.meta.url)));
+  const fatigue = read('style-fatigue');
+  assert.equal(fatigue.status, 'rejected');
+  assert.equal(fatigue.recommendation_eligible, false);
+  assert.equal(fatigue.artifacts, undefined);
+  assert.equal(fatigue.owner_feedback.quote, undefined);
   const rejected = read('voice-casting');
   assert.equal(rejected.recommendation_eligible, false);
   const film = rejected.artifacts.find(item => item.role === 'rejected-film');
@@ -42,6 +48,34 @@ test('gallery checks identify rejected films by content and keep other cuts inde
   assert.throws(() => check({name: 'renamed.mp4', digest: 'sha256:' + film.sha256}), /Rejected film/);
   const approved = read('cloud-nine').artifacts.find(item => item.role === 'approved-film');
   assert.doesNotThrow(() => check({name: film.name, sha256: approved.sha256}));
+});
+
+test('private rejections prevent renamed uploads without disclosing the record', t => {
+  const state = mkdtempSync(join(tmpdir(), 'gallery-state-'));
+  t.after(() => rmSync(state, {recursive: true, force: true}));
+  const dir = join(state, 'motion-skills/rejections');
+  const script = fileURLToPath(new URL('./gallery-disposition.mjs', import.meta.url));
+  const report = join(state, 'report.json');
+  const run = hash => {
+    writeFileSync(report, JSON.stringify({assets: [{name: 'private-cut', digest: 'sha256:' + hash}]}));
+    return spawnSync(process.execPath, [script, report], {
+      encoding: 'utf8', env: {...process.env, XDG_STATE_HOME: state}
+    });
+  };
+  const hash = 'a'.repeat(64);
+  assert.equal(run(hash).status, 0);
+  mkdirSync(dir, {recursive: true});
+  const file = join(dir, 'private-record.json');
+  writeFileSync(file, JSON.stringify({status: 'rejected', artifacts: [{role: 'rejected-film', sha256: hash}]}));
+  const denied = run(hash.toUpperCase());
+  assert.notEqual(denied.status, 0);
+  assert.match(denied.stderr, /Rejected film/);
+  assert.doesNotMatch(denied.stderr, /private-cut|private-record|a{64}/i);
+  assert.equal(run('b'.repeat(64)).status, 0);
+  writeFileSync(file, 'private-record incomplete');
+  const malformed = run(hash);
+  assert.notEqual(malformed.status, 0);
+  assert.doesNotMatch(malformed.stderr, /private-record/);
 });
 
 const plan = {video: {audio: 'required'}, shots: [{id: 'fold', start: 0, end: 3}]};

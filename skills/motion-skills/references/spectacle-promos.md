@@ -4,6 +4,8 @@ Use this reference for a visual showcase, 炫技宣传片 or a brief explicitly 
 
 The defaults below incorporate [the owner's rejection of the five-minute Grammar of Light film](feedback/grammar-of-light.json). They apply to comparable visual promos, not every tutorial, scientific explanation or accessible caption track. Later explicit feedback overrides an earlier request to demonstrate every method. Do not invent an educational purpose to evade a request for less explanation.
 
+When a revision asks for more impact, name the new event the viewer will see. If faster cuts, particle trails or a louder score are the only changes, run the [style fatigue comparison](taste-curation.md#style-fatigue) before committing to the direction.
+
 ## What good and bad look like
 
 | Dimension | Good evidence in the actual film | Rework or removal trigger |

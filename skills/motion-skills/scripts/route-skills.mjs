@@ -41,6 +41,14 @@ function requestsFableStyle(brief) {
     /\bfable\b\s*(?:promo(?:tional)?(?:\s+(?:film|video))?|launch[- ]film)\s*(?:style|风格)/i.test(prompt);
 }
 
+function reportsStyleFatigue(prompt = '') {
+  const text = prompt.normalize('NFKC')
+    .replace(/(?:没有?|不[曾会]?|未)(?:觉得)?看腻/g, '')
+    .replace(/\b(?:not|never|hardly)\s+(?:really\s+)?(?:tired|bored|sick)\b/gi, '');
+  return /(?:风格|画风|套路|拍法)[^。！？!?\n]{0,12}看腻|看腻[^。！？!?\n]{0,12}(?:风格|画风|套路|拍法)/u.test(text) ||
+    /\b(?:tired|bored|sick) of (?:this|that|the same|the old) (?:visual )?(?:look|style|treatment)\b/i.test(text);
+}
+
 function requestsSkillAuthoring(prompt = '') {
   // In a revision brief the package can be the tool ("用 motion skills") or
   // describe the existing cut ("Motion Skills short film"). Neither is a
@@ -193,7 +201,10 @@ export function routeBrief(brief, catalog, availability) {
   if (styleMatches.length === 1) result.style = brief.style.trim();
   if (artDirection) result.art_direction = artDirection;
   if (!hasStyle && !artDirection && !namedStyle) {
-    result.note += ' Where the look is open, start with the subject’s motion, materials or graphics. Keep any anime or cartoon accent brief and optional.';
+    result.note += ' Where the look is open, start with the subject’s motion, materials or graphics. Keep any anime or cartoon accent brief and optional. Avoid the recurring gold silhouettes and halo stage.';
+  }
+  if (reportsStyleFatigue(brief.prompt)) {
+    result.note += ' Preserve explicit requests. Rebuild the action, viewpoint and ending before adding effects. Compare moving passages without titles or sound using references/taste-curation.md#style-fatigue.';
   }
   for (const id of requested) {
     const item = candidates.find(candidate => candidate.id === id);

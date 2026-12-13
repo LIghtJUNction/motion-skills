@@ -1,4 +1,5 @@
 import { readFile, readdir } from 'node:fs/promises';
+import { homedir } from 'node:os';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -18,10 +19,33 @@ const rejectedFilms = new Set(reviews
   .filter(asset => asset.role === 'rejected-film')
   .map(digest).filter(Boolean));
 
+// Private deliveries can be excluded on the reviewing machine without
+// distributing any identifying information with the skill or gallery.
+const state = process.env.XDG_STATE_HOME || resolve(homedir(), '.local/state');
+const localDir = resolve(state, 'motion-skills/rejections');
+const localFiles = await readdir(localDir).catch(error => {
+  if (error.code === 'ENOENT') return [];
+  throw new Error('Cannot read local motion-skills rejections.');
+});
+for (const name of localFiles.filter(name => name.endsWith('.json'))) {
+  try {
+    const review = JSON.parse(await readFile(resolve(localDir, name), 'utf8'));
+    const films = review.artifacts.filter(asset => asset.role === 'rejected-film');
+    if (review.status !== 'rejected' || !films.length) throw new Error();
+    for (const film of films) {
+      const hash = digest(film);
+      if (!/^[a-f0-9]{64}$/.test(hash)) throw new Error();
+      rejectedFilms.add(hash);
+    }
+  } catch {
+    throw new Error('Check local motion-skills rejections before gallery use.');
+  }
+}
+
 /** Enforce recorded owner rejection. This does not judge a new artwork's beauty. */
 export function assertGalleryEligible({release,assets=[]}) {
   const film = assets.find(asset => rejectedFilms.has(digest(asset)));
-  if (film) throw new Error('Rejected film cannot enter the gallery under a new name: ' + film.name);
+  if (film) throw new Error('Rejected film cannot enter the gallery under a new name.');
   for(const review of rejected) {
     if(release===review.archive.release) throw new Error('Rejected gallery is a negative example, not a promotional candidate: '+release);
     const hashes=new Set(review.archive.artifacts.map(digest).filter(Boolean));

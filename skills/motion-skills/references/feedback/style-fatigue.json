@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "style-fatigue-2026-12-14",
+  "classification": "negative-example",
+  "status": "rejected",
+  "recommendation_eligible": false,
+  "feedback_date": "2026-12-14",
+  "timezone": "Asia/Taipei",
+  "artifact_scope": "One privately delivered film. The exact artifact and original feedback stay private.",
+  "owner_feedback": {
+    "creative_decision": "rejected",
+    "scope": "The owner rejected the overall visual treatment as overused. The owner did not specify a replacement or single out an individual ingredient.",
+    "numeric_rating": null
+  },
+  "assistant_diagnosis": [
+    "A frontal procession of gilded silhouettes repeatedly framed by a luminous circle can make different subjects feel interchangeable.",
+    "Extra fly-throughs and sparks can leave the same staging and ornamental title reveal intact."
+  ],
+  "correction": [
+    "Develop the action, camera position and visible consequence together before selecting a familiar template.",
+    "Compare moving passages without optional decoration. Replace a repeated entrance or ending even when the effects are new."
+  ],
+  "review_boundary": "These are working hypotheses for similar briefs. No blanket exclusion applies to a cultural tradition, palette, craft, individual motif or soundtrack."
+}

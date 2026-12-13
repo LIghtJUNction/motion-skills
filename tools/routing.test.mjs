@@ -15,6 +15,25 @@ const available = catalog.skills.map(item => ({ id: item.id, installed: true, st
 const asset = (type, status = 'available') => ({ id: type, type, status });
 const route = brief => routeBrief(brief, catalog, available);
 
+test('style fatigue changes staging advice while keeping explicit direction and workflow', () => {
+  assert.match(route({prompt: 'Make a striking opener'}).note, /gold silhouettes/);
+  for (const prompt of ['这套画风我已经看腻了', '看腻了这种拍法', 'I am tired of the same look']) {
+    const art_direction = 'hand-cut paper in side light';
+    const result = route({prompt, art_direction});
+    assert.equal(result.mode, 'produce');
+    assert.equal(result.art_direction, art_direction);
+    assert.match(result.note, /viewpoint.*#style-fatigue/);
+    assert.doesNotMatch(result.note, /gold silhouettes/);
+  }
+  for (const prompt of ['这个画风还没看腻，沿用', 'I am not tired of this style']) {
+    assert.doesNotMatch(route({prompt}).note, /#style-fatigue/);
+  }
+  assert.doesNotMatch(route({prompt: '看腻了这种画风', mode: 'score-existing'}).note, /#style-fatigue/);
+  const author = route({prompt: '改进动画技能，这个套路看腻了'});
+  assert.equal(author.mode, 'create-skill');
+  assert.doesNotMatch(author.note, /#style-fatigue/);
+});
+
 test('reveals and feature annotations require inspected geometry or tracks', () => {
   const goals = ['layer-reveal', 'feature-annotation'];
   assert.deepEqual(route({ goals, assets: [] }).proposals, []);

@@ -41,9 +41,19 @@ The [UNFINISHED UNITY negative example](feedback/grand-unification.json) records
 
 The [RESONANCE negative example](feedback/resonance.json) records the owner's explicit findings of stiff movement, lack of liveliness, an unreadable music theme and intersecting geometry. Its earlier frame reviewers recognized instruments and matched circles but missed the absence of musical development and actual solid collisions. Instrument recognition, aligned cut contours and repaired visibility cannot close theme, expressive motion or spatial-interaction review. Keep those narrow observations historical; they do not support a whole-film recommendation without the relevant dynamic evidence.
 
+## Style fatigue
+
+The [negative example](feedback/style-fatigue.json) concerns a familiar treatment as a whole. For open briefs, retire the combination of flat, gold-edged figures taking turns on a frontal stage, a bright disc framing each entrance, and metallic lettering over billowing fabric. A request for spectacle gives no reason to revive that combination. Keep any motif the viewer explicitly wants.
+
+When the viewer has tired of a look, preserve the brief and rebuild the action from a different point of view. For example, follow a vibration from inside an instrument until it rattles an object across the room. The physical consequence supplies the cut and the ending. Choose a cause specific to the new subject.
+
+Before rendering the full revision, compare short moving passages from the opening, decisive action and ending at viewing size. Mute both cuts and hide titles and optional effects. If the same entrances, silhouettes and payoff remain interchangeable, rework the staging. When the earlier cut is unavailable, use the recorded pattern and say which comparison was possible. Restore sound and review the complete result separately.
+
 ## Act on explicit rejection
 
 Bind explicit owner feedback to the exact encoded artifact and preserve the original wording separately from reviewer explanations. Remove a rejected complete film from recommended and promotional placements; keep an authorized archive clearly labeled as a negative example when useful. Do not relabel the unchanged artifact as accepted because its rendering, geometry, encoding or delivery checks pass. A replacement needs new rendered evidence and a new review. Publication authorization and aesthetic judgment remain separate. Rejection of one film does not invalidate every tool, medium, palette or composition it uses.
+
+For private films, the repository gallery check reads local JSON records from `$XDG_STATE_HOME/motion-skills/rejections/` (default `~/.local/state/motion-skills/rejections/`). Use `status: "rejected"` and an `artifacts` array with `role: "rejected-film"` and `sha256` for each rejected encode. This catches renames on that machine. Review new encodes and related cuts separately. Keep these records outside the repository.
 
 For a rejected gallery range, identify its inclusive starting image against the displayed order and enumerate every affected asset. Bind each file to its version and hash; do not silently extend the feedback to preceding works or the techniques behind it. Rebuild the composition as a whole. Deleting headlines, enlarging a small diagram or recoloring the same layout is not evidence that the visual problem is resolved. Review both each replacement and the sequence at the intended mobile width; repeated staging, weak contrast or decorative motion may survive a reduction in copy.
 

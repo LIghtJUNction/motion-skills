@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Motion Skills
 
+Before reusing a look, [check for style fatigue](references/taste-curation.md#style-fatigue). Avoid defaulting to a parade of gold outlines against a glowing disc. If the viewer is tired of the treatment, change what happens and where we see it from before adding effects.
+
 Start from the brief. Use any files below independently. Run commands from this folder with Node 20+ and write outputs outside the installation.
 
 ```bash
