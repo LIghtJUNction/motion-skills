@@ -48,6 +48,8 @@ The callback receives these context fields:
 | `shot_index` | Zero-based shot number |
 | `shot_start`, `shot_time` | Output-local shot start and elapsed seconds within this shot |
 | `requested_cut` | Requested cut time; it can precede the sampled shot start by less than one frame |
+| `insert` | Optional RGB24 bytes for the current frame of `--insert`, center-cropped to fill the output |
+| `visibility` | Optional 8-bit gray bytes for `--visibility`, one per output pixel, black protects and white permits the effect |
 | `source`, `recipe_root` | Absolute source path and recipe directory for explicitly referenced local assets |
 
 Treat runtime metadata as read-only. Store derived data in `state` or `shared`. An optional `prepare(context)` runs once before decoding; `on_shot(context)` runs after each shot reset, including frame zero; `finish(context)` runs once after successful processing and encoding. All three names must be callable if present. Record any external model, cache, font or data dependency in the production materials. The local Python recipe is trusted executable code, not a sandboxed configuration format.
@@ -68,6 +70,10 @@ python3 scripts/render-video.py /absolute/input.mp4 \
 `--duration` rounds down to complete output frames. The report records both requested and actual duration; requesting fewer than one complete frame fails. `--start` must be nonnegative and the actual source interval must fit within the video's reported duration. The runtime explicitly converts the source to CFR, so a recipe needing true source-frame PTS or exact VFR timing must use another decoder and document its mapping.
 
 Geometry normalization happens before the callback. FFmpeg applies display rotation, the helper normalizes sample aspect ratio, then `--fit contain` preserves the full image with centered black padding. `cover` crops centrally to fill the canvas; `stretch` changes proportions explicitly. Choose the operation from the subject and delivery requirements; default padding is preprocessing, not an artistic design. Width and height must be positive even integers, at most 8192 per side and at most 32 megapixels together. Output rate must be 0.1–240 fps. Processing is RGB24 and delivery is H.264/yuv420p MP4; this is not an HDR, alpha or high-bit-depth preservation pipeline.
+
+For [tracked reflections](tracked-reflections.md) or another aligned composite, add `--insert FILE`, `--visibility FILE` or both. Use local video clips starting on the same clock as the plate. Each decoder applies the same `--start`, frame rate and frame count. The mask uses the plate's `--fit` mode and needs matching framing. Neither layer supplies audio. A short input aborts the render.
+
+Layer keys are present only for supplied files and their bytes are available from `on_shot` and `process_frame`. The recipe controls how to use them. Cuts reset shot state while the layers keep advancing. The local report records each extra path, fit, pixel format and decoded digest under `layers`. Keep this report private.
 
 Audio is explicit. `--audio omit` writes a silent film. `--audio source` takes the source's first audio stream from the same start, resets its timestamps, encodes AAC and trims or pads it to the output duration. It fails when no audio exists. This mode performs no retiming, beat matching, sound design or source separation. Use a separate audio workflow for a changed edit or authored score.
 

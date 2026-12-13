@@ -1,6 +1,6 @@
 """Composite registered sRGB plates with a soft key and a protected foreground.
 
-Optional dependency: NumPy. Coordinate tracking and cut decisions belong to the edit.
+Optional dependency: NumPy. For local rim tracking see reflection.py.
 """
 import numpy as np
 
@@ -68,8 +68,13 @@ def expose(base, insert, matte, *, amount=1.0, protect=None, color=1.0):
     alpha = _unit(matte, shape) * _unit(amount)
     if protect is not None:
         alpha *= 1 - _unit(protect, shape)
+    return _blend(base, _LINEAR[insert], alpha, color)
+
+
+def _blend(base, b, alpha, color):
+    """Mix a linear RGB sample with an sRGB plate, then quantize once."""
     color = _unit(color)
-    a, b = _LINEAR[base], _LINEAR[insert]
+    a = _LINEAR[base]
     if color < 1:
         grey = (b @ _WEIGHTS)[..., None]
         b = grey + color * (b - grey)

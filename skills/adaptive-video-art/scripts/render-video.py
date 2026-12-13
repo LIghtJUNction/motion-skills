@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Stream video through an explicitly authored local Python recipe; no default look."""
 import argparse
+from contextlib import ExitStack, contextmanager
 from fractions import Fraction
 import hashlib
 import importlib.util
@@ -103,6 +104,36 @@ def stop(process):
             process.wait(timeout=5)
 
 
+@contextmanager
+def decoder(label, source, *, start, rate, count, width, height, fit, pixel_format):
+    """Own a single bounded pipe, including when a sibling or the recipe fails."""
+    size = width * height * (1 if pixel_format == "gray" else 3)
+    filters = (f"fps={rate}:start_time=0:round=near," +
+               geometry_filter(width, height, fit) + f",format={pixel_format}")
+    command = [executable("ffmpeg"), "-hide_banner", "-loglevel", "error", "-nostdin",
+               "-threads", "1", "-ss", str(start), "-i", str(source), "-map", "0:v:0",
+               "-an", "-sn", "-dn", "-vf", filters, "-frames:v", str(count),
+               "-threads", "1", "-f", "rawvideo", "-pix_fmt", pixel_format, "pipe:1"]
+    with tempfile.TemporaryFile() as log:
+        process = subprocess.Popen(command, stdout=subprocess.PIPE, stderr=log)
+
+        def read(index):
+            data = read_frame(process.stdout, size)
+            if data is None:
+                raise ValueError(f"{label} ended after {index} frames, expected {count}. " + log_tail(log))
+            return data
+
+        try:
+            yield read
+            if process.stdout.read(1):
+                raise ValueError(f"{label} produced more frames than requested")
+            if process.wait(timeout=30):
+                raise ValueError(f"{label} decoder failed. " + log_tail(log))
+        finally:
+            process.stdout.close()
+            stop(process)
+
+
 def render(args):
     dimensions(args.width, args.height)
     fps = finite(args.fps, "fps", 0.1)
@@ -139,10 +170,15 @@ def render(args):
     ffmpeg = executable("ffmpeg")
     rate = str(Fraction(str(fps)).limit_denominator(1000000))
     size = args.width * args.height * 3
-    filters = f"fps={rate}:start_time=0:round=near," + geometry_filter(args.width, args.height, args.fit) + ",format=rgb24"
-    decode = [ffmpeg, "-hide_banner", "-loglevel", "error", "-nostdin", "-threads", "1", "-ss", str(start),
-              "-i", str(source), "-map", "0:v:0", "-an", "-sn", "-dn", "-vf", filters,
-              "-frames:v", str(frame_count), "-threads", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "pipe:1"]
+    layers = {}
+    for name, fmt, fit in (("insert", "rgb24", "cover"), ("visibility", "gray", args.fit)):
+        path = getattr(args, name, None)
+        if path is not None:
+            resolved, _, _, duration = probe_video(path)
+            if start + actual_duration > duration + 1e-6:
+                raise ValueError(f"Requested interval exceeds {name} duration")
+            layers[name] = {"path": str(resolved), "pixel_format": fmt, "fit": fit}
+    layer_hashes = {name: hashlib.sha256() for name in layers}
     descriptor, temporary = tempfile.mkstemp(prefix="." + output.stem + "-", suffix=".mp4", dir=output.parent)
     os.close(descriptor)
     temp_path = Path(temporary)
@@ -160,20 +196,27 @@ def render(args):
                "recipe_root": str(recipe_path.parent), "shared": {}, "time": 0.0, "source_time": start,
                "shot_time": 0.0, "cut": True}
     new_shot(context, 0, 0, 0.0)
-    decoder = encoder = None
+    encoder = None
     rendered = 0
     decoded_hash, processed_hash = hashlib.sha256(), hashlib.sha256()
     try:
-        with tempfile.TemporaryFile() as decode_log, tempfile.TemporaryFile() as encode_log:
+        with ExitStack() as streams, tempfile.TemporaryFile() as encode_log:
             if hasattr(recipe, "prepare"):
                 recipe.prepare(context)
-            decoder = subprocess.Popen(decode, stdout=subprocess.PIPE, stderr=decode_log)
+            clock = dict(start=start, rate=rate, count=frame_count, width=args.width, height=args.height)
+            read_plate = streams.enter_context(decoder("plate", source, **clock, fit=args.fit, pixel_format="rgb24"))
+            readers = {
+                name: streams.enter_context(decoder(name, layer["path"], **clock, fit=layer["fit"],
+                                                    pixel_format=layer["pixel_format"]))
+                for name, layer in layers.items()
+            }
             encoder = subprocess.Popen(encode, stdin=subprocess.PIPE, stderr=encode_log)
             try:
                 for index in range(frame_count):
-                    frame = read_frame(decoder.stdout, size)
-                    if frame is None:
-                        raise ValueError(f"Decoder ended after {index} frames; expected {frame_count}. " + log_tail(decode_log))
+                    frame = read_plate(index)
+                    for name, read in readers.items():
+                        context[name] = read(index)
+                        layer_hashes[name].update(context[name])
                     local_time = index / fps
                     context.update(time=local_time, source_time=start + local_time, cut=index == 0 or index in cuts)
                     if index in cuts:
@@ -186,11 +229,7 @@ def render(args):
                     processed_hash.update(result)
                     encoder.stdin.write(result)
                     rendered += 1
-                if decoder.stdout.read(1):
-                    raise ValueError("Decoder produced more frames than requested")
-                decoder.stdout.close()
-                if decoder.wait(timeout=30):
-                    raise ValueError("Decoder failed: " + log_tail(decode_log))
+                streams.close()
                 encoder.stdin.close()
                 if encoder.wait(timeout=60):
                     raise ValueError("Encoder failed: " + log_tail(encode_log))
@@ -212,17 +251,17 @@ def render(args):
                   "decoded_rgb_sha256": decoded_hash.hexdigest(), "processed_rgb_sha256": processed_hash.hexdigest(),
                   "recipe_sha256": hashlib.sha256(recipe_path.read_bytes()).hexdigest(),
                   "review": {"encoded_frame_inspection": "pending", "normal_speed_playback": "pending", "listening": "pending" if args.audio == "source" else "not_applicable"}}
+        if layers:
+            report["layers"] = {name: {**info, "decoded_sha256": layer_hashes[name].hexdigest()}
+                                for name, info in layers.items()}
         write_json_new(report_path, report)
         return report
     finally:
-        if decoder is not None and decoder.stdout is not None:
-            decoder.stdout.close()
         if encoder is not None and encoder.stdin is not None and not encoder.stdin.closed:
             try:
                 encoder.stdin.close()
             except BrokenPipeError:
                 pass
-        stop(decoder)
         stop(encoder)
         temp_path.unlink(missing_ok=True)
 
@@ -231,6 +270,8 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("input", type=Path)
     parser.add_argument("--recipe", type=Path, required=True)
+    parser.add_argument("--insert", type=Path, help="Aligned second video, center-filled RGB24")
+    parser.add_argument("--visibility", type=Path, help="Aligned grayscale video, white permits the effect")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--fps", type=float, required=True)
     parser.add_argument("--width", type=int, required=True)

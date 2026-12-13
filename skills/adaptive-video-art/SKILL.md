@@ -30,7 +30,7 @@ Choose one dominant mechanism and add supporting operations only when they stren
 
 Borrow focused mechanisms from other installed or bundled skills where useful: subject registration, sampled fields, masking, palette-led montage, typography and sound. This skill owns the source analysis and custom processing design; those packages supply particular operations. Read their returned instruction paths instead of assuming sibling installation.
 
-For a [live-action music video](references/live-action-mv.md), mark performed phrases, compare a clean cut with registered moving exposures and time color or type to the action. The guide includes an optional NumPy compositor and an AAC stream-copy check for a locked recording.
+For a [live-action music video](references/live-action-mv.md), mark performed phrases, compare a clean cut with registered moving exposures and time color or type to the action. For a dark oval with a lighter rim, [tracked reflections](references/tracked-reflections.md) can align an insert from sparse keys and a visibility mask. The MV guide also includes an AAC stream-copy check for a locked recording.
 
 ## Implement and render
 
@@ -43,7 +43,7 @@ python3 scripts/render-video.py INPUT \
   --seed 17 --audio omit
 ```
 
-The recipe must implement `process_frame(frame, index, time, context)` and return RGB bytes. The harness provides decoding, timing and encoding; it supplies no artistic effect. Read [runtime](references/runtime.md) before authoring the recipe, especially normalization, cut resets, audio and state. Use another renderer when the concept requires multiple sources, reverse time, tracked 3D, offline optimization or generative synthesis; keep its commands and dependencies explicit.
+The recipe must implement `process_frame(frame, index, time, context)` and return RGB bytes. The harness provides decoding, timing and encoding; it supplies no artistic effect. Read [runtime](references/runtime.md) before authoring the recipe, especially normalization, cut resets, audio and state. The harness can stream an aligned insert and visibility mask alongside the plate. Use another renderer for independent clocks, reverse time, tracked 3D, offline optimization or generative synthesis. Keep its commands and dependencies explicit.
 
 Make pixels and time from the actual input drive the defining visible behavior. If geometry or motion is authored rather than extracted, label it as artistic construction. Do not call frame differences optical flow, luminance depth, or invented connectors measured relationships.
 

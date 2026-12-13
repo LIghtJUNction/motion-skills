@@ -127,7 +127,8 @@ test('video art requires inspected footage and preserves production-stage bounda
     assert.deepEqual(ids(route({ goals: ['video-art'], assets: [asset(type, 'planned')] })), []);
   }
   for (const style of ['视频艺术化', '普通视频艺术加工', 'adaptive video art',
-    '实拍 MV', '实拍MV', '胶片感 MV', '双重曝光 MV', 'live-action music video']) {
+    '实拍 MV', '实拍MV', '胶片感 MV', '双重曝光 MV', 'live-action music video',
+    '倒影跟踪', '瞳孔倒影', 'tracked reflections']) {
     assert.deepEqual(ids(route({ style, assets: [] })), []);
     assert.deepEqual(ids(route({ style, assets: [asset('source-video', 'planned')] })), []);
     const result = route({ style, assets: [asset('source-video')] });
@@ -446,6 +447,9 @@ test('a term finds a portable reference without an asset brief or a style decisi
     const path = join(resourcesRoot, 'techniques', id, 'REFERENCE.md');
     for (const words of [['角色表演'], ['脚滑'], ['MOVING_support'], ['character', 'performance'], [id]]) {
       assert.deepEqual(find(...words), [{ id, status: 'bundled', path }]);
+    }
+    for (const term of ['倒影', '瞳孔倒影', 'tracked-reflections']) {
+      assert.deepEqual(find(term).map(row => [row.id, row.status]), [['adaptive-video-art', 'bundled']]);
     }
     assert.deepEqual(find('no-such-method'), []);
     assert.deepEqual(find('拟声对话').map(row => row.id), ['motion-sound-design']);

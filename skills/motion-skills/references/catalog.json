@@ -44,7 +44,7 @@
     {
       "id": "adaptive-video-art",
       "name": "Adaptive Video Art",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "path": "skills/adaptive-video-art",
       "description": "Inspect ordinary footage, design and implement a footage-specific artistic transformation, and curate the encoded result with explicit temporal and review decisions.",
       "tags": [
@@ -77,7 +77,10 @@
         "实拍MV",
         "胶片感 MV",
         "双重曝光 MV",
-        "live-action music video"
+        "live-action music video",
+        "倒影跟踪",
+        "瞳孔倒影",
+        "tracked reflections"
       ]
     },
     {

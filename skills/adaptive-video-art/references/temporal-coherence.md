@@ -6,7 +6,7 @@ Make the chosen representation behave as one continuous object through time. Def
 
 Use output frame index `n` and frame rate `f` to define local time `t = n/f`. Record its mapping to source presentation time. Keep source offsets, time remapping and audio alignment explicit. Normalize variable-frame-rate input once for a sequential harness; retain a timestamp-aware path when exact source timing matters. Do not silently stretch a short source to satisfy a requested duration.
 
-For reordering, reversal, multiple sources or nonlocal sampling, author a renderer with the required source cache and time mapping. The bundled harness reads one input sequentially; it does not infer a montage or retrieve future frames for a recipe.
+The [runtime](runtime.md) can read a plate, an insert and a visibility mask sequentially on the same output clock. For reordering, reversal, independent source timing or nonlocal sampling, author a renderer with the required source cache and time mapping.
 
 ## Coordinates and registration
 

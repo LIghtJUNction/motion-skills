@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "41a69f82279b470d377fcacaab87216ade36614a1afaf588d9858bb7e09bbe81",
+  "catalogDigest": "b242294efcb7fc6910f994b17c2cb3d8229b5b218821681d8507c0dcabe738c1",
   "techniques": [
     {
       "id": "adaptive-video-art",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "entry": "techniques/adaptive-video-art/REFERENCE.md",
       "files": [
         {
@@ -33,21 +33,27 @@
         },
         {
           "path": "references/live-action-mv.md",
-          "sha256": "e8bf7282bc8f1496b376893be0d36f6ceac6539556e9575893ba4eff9dfb503d",
+          "sha256": "8c4e1fbbd116fec07d963434be16fc5ae56b0cd6f434be393d48e17755f7e482",
           "source": "references/live-action-mv.md",
-          "sourceSha256": "e8bf7282bc8f1496b376893be0d36f6ceac6539556e9575893ba4eff9dfb503d"
+          "sourceSha256": "8c4e1fbbd116fec07d963434be16fc5ae56b0cd6f434be393d48e17755f7e482"
         },
         {
           "path": "references/runtime.md",
-          "sha256": "85a0fc9c274eb60c43df841153cccf41d7ff1959bba16a3cc2d7b80aa4bbbb47",
+          "sha256": "ec83d023afaa3b66f50231f94ef56679baee576b0fed8d202626381ba2b569a6",
           "source": "references/runtime.md",
-          "sourceSha256": "85a0fc9c274eb60c43df841153cccf41d7ff1959bba16a3cc2d7b80aa4bbbb47"
+          "sourceSha256": "ec83d023afaa3b66f50231f94ef56679baee576b0fed8d202626381ba2b569a6"
         },
         {
           "path": "references/temporal-coherence.md",
-          "sha256": "61aa44d47006ecf9a7c6e99f127be83e384e84af6ec79e3354980937c7cdeceb",
+          "sha256": "aab05ab970a6052874f1f40cf5b20ec6965fe873f68492d33f7d0b098430dd55",
           "source": "references/temporal-coherence.md",
-          "sourceSha256": "61aa44d47006ecf9a7c6e99f127be83e384e84af6ec79e3354980937c7cdeceb"
+          "sourceSha256": "aab05ab970a6052874f1f40cf5b20ec6965fe873f68492d33f7d0b098430dd55"
+        },
+        {
+          "path": "references/tracked-reflections.md",
+          "sha256": "2209f8750cf91cb63db82c067c5fce0b59fb7b2f5e40491b4382f0e506387f3e",
+          "source": "references/tracked-reflections.md",
+          "sourceSha256": "2209f8750cf91cb63db82c067c5fce0b59fb7b2f5e40491b4382f0e506387f3e"
         },
         {
           "path": "scripts/check_audio_copy.py",
@@ -57,9 +63,9 @@
         },
         {
           "path": "scripts/exposure.py",
-          "sha256": "9ae4ab96c9727496aadb8bb9468c91f63ef40726c778e57bf42b301c51af1f3b",
+          "sha256": "e49b3ca54e1cafc55b692bac0aff87e93157fdc710f34feaa94604b5fad328f5",
           "source": "scripts/exposure.py",
-          "sourceSha256": "9ae4ab96c9727496aadb8bb9468c91f63ef40726c778e57bf42b301c51af1f3b"
+          "sourceSha256": "e49b3ca54e1cafc55b692bac0aff87e93157fdc710f34feaa94604b5fad328f5"
         },
         {
           "path": "scripts/inspect-video.py",
@@ -68,16 +74,28 @@
           "sourceSha256": "b222ca4a79b18aca8b1d4362fed0c5e87285228c6296a441041aa5b51c233845"
         },
         {
+          "path": "scripts/reflection.py",
+          "sha256": "a03364b87b8bf2980ce2fb69f862be9333b7e8076c1fd6702a7d994a8e547914",
+          "source": "scripts/reflection.py",
+          "sourceSha256": "a03364b87b8bf2980ce2fb69f862be9333b7e8076c1fd6702a7d994a8e547914"
+        },
+        {
           "path": "scripts/render-video.py",
-          "sha256": "3d7d96eede70ac4d26bb534df923ce10db6da8480d4ca1095b593f66a127b81a",
+          "sha256": "bcb6397e9ccaf2a5242ab5f43d0913f5aa15d4b89e45f0efbd7bc906191563ed",
           "source": "scripts/render-video.py",
-          "sourceSha256": "3d7d96eede70ac4d26bb534df923ce10db6da8480d4ca1095b593f66a127b81a"
+          "sourceSha256": "bcb6397e9ccaf2a5242ab5f43d0913f5aa15d4b89e45f0efbd7bc906191563ed"
         },
         {
           "path": "scripts/test_live_action.py",
           "sha256": "5b123e5691f8988c8de8c89b89cae112f25e74b5ca7f091817ec2108e71d3bd3",
           "source": "scripts/test_live_action.py",
           "sourceSha256": "5b123e5691f8988c8de8c89b89cae112f25e74b5ca7f091817ec2108e71d3bd3"
+        },
+        {
+          "path": "scripts/test_reflection.py",
+          "sha256": "06cd819d551ecd702a9223bcb13e12d455f1bcc0beb09dd60cabf48261ba2f45",
+          "source": "scripts/test_reflection.py",
+          "sourceSha256": "06cd819d551ecd702a9223bcb13e12d455f1bcc0beb09dd60cabf48261ba2f45"
         },
         {
           "path": "scripts/test_runtime.py",
@@ -93,9 +111,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "d4aea8cec5a51cfdf4296deaf9e7c1b714f103b970390c6c7bed17d4b3131cc7",
+          "sha256": "6ec730125143631bcb56205ff33b3ec0d3516fc0761e754bcabe406aa88d5850",
           "source": "SKILL.md",
-          "sourceSha256": "373a4b48c2dd390e36300e0b952ec050c38be78370c2d23affc4e308257ae16f"
+          "sourceSha256": "317a1c5b640588b59aa9f1210cdae0f008509e19bf2e4bf25126d109c0d827ed"
         }
       ]
     },

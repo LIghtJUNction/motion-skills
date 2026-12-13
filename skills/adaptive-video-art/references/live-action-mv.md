@@ -19,7 +19,7 @@ Try a plain cut first. Keep the simplest treatment that carries the idea.
 
 ## Build a moving exposure
 
-Decode each shot by its own timestamps. Normalize rotation, crop and color into a common display space. A multi-plate edit needs a renderer with access to both streams. Track in final canvas coordinates. Warp the insert with the surface while preserving its internal movement. Reset tracking and temporal masks at every cut.
+Decode each shot by its own timestamps. Normalize rotation, crop and color into a common display space. For synchronized clips, the [runtime](runtime.md) accepts a second video and a visibility mask. Use separate decoding for independent timelines. Track in final canvas coordinates. Warp the insert with the surface while preserving its internal movement. Reset tracking and temporal masks at every cut.
 
 For an eye reflection, check the pupil or iris ellipse on open frames, intersect it with the visible lid opening and protect lashes and catchlights. For a silhouette, intersect the soft luminance key with a tracked subject region. Use a hand-shaped or segmented mask where tones overlap. Inspect the matte alone. Feather inside the boundary, smooth in subject coordinates and fade out on lost confidence. Reacquire locally before bringing it back.
 
@@ -34,7 +34,7 @@ def composite(plate, scene, region, foreground, low, high, mix, confidence, reve
                   amount=mix * confidence, color=reveal)
 ```
 
-For a tracked oval, use the measured center and semiaxes in final pixels and a clockwise angle in radians. The helper draws an inward feather. Supply fresh tracking and occlusion data on each frame.
+For a dark oval with a lighter rim, try [tracked reflections](tracked-reflections.md) to align the insert from sparse keys, estimate the moving boundary and hide the reflection on lost tracking. With an existing per-frame track and a registered insert, use the measured center and semiaxes in final pixels and a clockwise angle in radians. The helper draws an inward feather.
 
 ```python
 from exposure import aperture
