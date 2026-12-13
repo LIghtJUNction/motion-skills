@@ -98,11 +98,46 @@ test('audio policies include coverage, start offset and an explicit silent-film 
   assert.equal(evaluateProbe(probe({}, [audio]), compilePlan(plan({ audio: 'optional' }))).status, 'passed');
 });
 
-function encode(file, { fps = '12', duration = '1', audioDuration, width = 64, height = 64 } = {}) {
+test('Lavf Matroska tag correction respects explicit durations, other muxers and missing picture timestamps', () => {
+  const input = probe({ duration: 'N/A', start_time: '-0.25', tags: { DURATION: '00:00:00.750' } });
+  const compiled = compilePlan(plan());
+  const actual = () => evaluateProbe(input, compiled).actual.duration;
+  input.format = { format_name: 'matroska,webm', tags: { ENCODER: 'Lavf61.7.103' } };
+  assert.equal(actual(), 1);
+  input.format.tags.ENCODER = 'another muxer';
+  assert.equal(actual(), 0.75);
+  input.format.tags.ENCODER = 'Lavf61.7.103';
+  input.streams[0].start_time = '0.083';
+  // A missing leading PTS or a later B-frame at zero contradicts the reported start.
+  input.packets = [{ stream_index: 0 }, { stream_index: 0, pts_time: '0.083' }];
+  assert.equal(actual(), null);
+  input.packets[0].pts_time = '0.167';
+  input.packets.push({ stream_index: 0, pts_time: '0' });
+  assert.equal(actual(), null);
+  Object.assign(input.streams[0], { duration_ts: 900, time_base: '1/1000' });
+  assert.equal(actual(), 0.9);
+  input.streams[0].duration = '0.8';
+  assert.equal(actual(), 0.8);
+});
+
+test('Matroska audio coverage accounts for encoder padding when converting an end tag', () => {
+  const input = probe({ start_time: '0.5' }, [{ index: 1, codec_type: 'audio', codec_name: 'aac',
+    start_time: '0.479', initial_padding: 1024, sample_rate: '48000', tags: { DURATION: '00:00:01.411' } }]);
+  input.format = { format_name: 'matroska,webm', tags: { ENCODER: 'Lavf61.7.103' } };
+  const compiled = compilePlan(plan({ audio: 'required' }));
+  const result = evaluateProbe(input, compiled);
+  assert.equal(result.checks.find(item => item.name === 'audio-coverage').passed, false);
+  // Exactly at the 100 ms tolerance after rounding codec delay to the muxer's clock.
+  input.streams[1].tags.DURATION = '00:00:01.421';
+  assert.equal(evaluateProbe(input, compiled).status, 'passed');
+});
+
+function encode(file, { fps = '12', duration = '1', audioDuration, width = 64, height = 64, offset } = {}) {
   const args = ['-hide_banner', '-loglevel', 'error', '-nostdin', '-y', '-f', 'lavfi', '-i', `color=c=0x2f735b:s=${width}x${height}:r=${fps}:d=${duration}`];
   if (audioDuration) args.push('-f', 'lavfi', '-i', `sine=frequency=440:sample_rate=48000:duration=${audioDuration}`);
   args.push('-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-threads', '1');
   if (audioDuration) args.push('-c:a', 'aac');
+  if (offset) args.push('-output_ts_offset', offset);
   args.push(file);
   const output = spawnSync('ffmpeg', args, { encoding: 'utf8' });
   assert.equal(output.status, 0, output.stderr);
@@ -116,6 +151,50 @@ function runCLI(directory, name, video, inputPlan, { probeOnly = true, env = {} 
   const reportPath = join(out, 'report.json');
   return { ...result, out, report: existsSync(reportPath) ? JSON.parse(readFileSync(reportPath, 'utf8')) : null };
 }
+
+test('an offset Matroska clip uses elapsed picture time, not its end timestamp', { skip: !hasFFmpeg }, () => {
+  const dir = mkdtempSync(join(tmpdir(), 'motion offset '));
+  try {
+    const video = join(dir, 'shifted.mkv');
+    encode(video, { offset: '0.5' });
+    const correct = runCLI(dir, 'elapsed', video, plan());
+    assert.equal(correct.status, 0, correct.stderr);
+    assert.equal(correct.report.technical.actual.start, 0.5);
+    assert.equal(correct.report.technical.actual.duration, 1);
+    const wrong = runCLI(dir, 'end', video, plan({ duration: 1.5 }));
+    assert.equal(wrong.status, 1);
+    assert.equal(wrong.report.technical.checks.find(item => item.name === 'duration').passed, false);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('negative WebM picture timestamps survive a longer timed subtitle track', { skip: !hasFFmpeg }, t => {
+  const encoders = spawnSync('ffmpeg', ['-hide_banner', '-encoders'], { encoding: 'utf8' });
+  if (!encoders.stdout.includes('libvpx-vp9')) return t.skip('libvpx-vp9 unavailable');
+  const dir = mkdtempSync(join(tmpdir(), 'motion signed webm '));
+  try {
+    const video = join(dir, 'negative.webm'), cues = join(dir, 'cues.vtt');
+    writeFileSync(cues, 'WEBVTT\n\n00:00:00.300 --> 00:00:01.800\nTest cue\n');
+    const encoded = spawnSync('ffmpeg', ['-v', 'error', '-nostdin', '-f', 'lavfi', '-i', 'color=s=64x64:r=20:d=1',
+      '-i', cues, '-c:v', 'libvpx-vp9', '-threads', '1', '-c:s', 'webvtt',
+      '-avoid_negative_ts', 'disabled', '-output_ts_offset', '-0.25', video], { encoding: 'utf8' });
+    assert.equal(encoded.status, 0, encoded.stderr);
+    const native = spawnSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=start_time',
+      '-of', 'json', video], { encoding: 'utf8' });
+    assert.equal(native.status, 0, native.stderr);
+    if (!(Number(JSON.parse(native.stdout).streams[0].start_time) < 0)) {
+      return t.skip('This FFmpeg build does not retain negative VP9 timestamps');
+    }
+    const contract = { fps: 20, codec: 'vp9' };
+    const correct = runCLI(dir, 'elapsed', video, plan(contract));
+    assert.equal(correct.status, 0, correct.stderr);
+    const actual = correct.report.technical.actual;
+    assert.equal(actual.start, -0.25);
+    assert.equal(actual.duration, 1);
+    assert.equal(actual.container_duration, 1.55);
+    const wrong = runCLI(dir, 'end', video, plan({ ...contract, duration: 0.75 }));
+    assert.equal(wrong.report.technical.checks.find(item => item.name === 'duration').passed, false);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
 
 test('the real CLI probes encoded silent, voiced and fractional-fps clips and rejects mismatches', { skip: !hasFFmpeg }, () => {
   const dir = mkdtempSync(join(tmpdir(), 'motion delivery metadata '));
