@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "lyric-motion-2026-12-14",
+  "classification": "positive-example",
+  "status": "approved",
+  "recommendation_eligible": true,
+  "feedback_date": "2026-12-14",
+  "timezone": "Asia/Taipei",
+  "artifact_scope": "One privately reviewed animated music video with a brief for distinctive subtitles.",
+  "owner_feedback": {
+    "creative_decision": "approved",
+    "scope": "The owner rated the finished work excellent. No individual device or style received a separate rating.",
+    "numeric_rating": null
+  },
+  "assistant_diagnosis": [
+    "Let the vocal phrasing set the line breaks. A stable reading line leaves room for one stressed word to move.",
+    "Let an action cross a letter. On the next refrain, change the outcome of the action.",
+    "Check line breaks and occlusion on a phone-sized playback."
+  ],
+  "review_boundary": "Recommend the approach for similar lyric-led briefs. Choose imagery, typefaces and colors afresh. The timing checks do not establish visual legibility."
+}

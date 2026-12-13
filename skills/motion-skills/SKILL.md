@@ -20,6 +20,8 @@ node scripts/motion.mjs demo score /tmp/stems
 
 [Tools and examples](references/installation.md) · [Reference index](references/index.md) · [Timing](scripts/motion-track.mjs) · [Motion checks](scripts/measure-motion.mjs) · [Delivery](scripts/inspect-delivery.mjs)
 
+For lyric-led MVs, [time the lyrics by phrase](references/kinetic-lyrics.md). Keep the line legible while an accented word interacts with the action.
+
 Give showcase films room for the picture and sound. Omit recurring labels and narration unless requested. Replace lifeless reads or interchangeable effects at the source. [Sound examples](references/sound-direction.md)
 
 Keep [private references](references/private-reference-boundary.md) and derivatives local. Publish only authorized work. Distinguish measurements from playback and listening.

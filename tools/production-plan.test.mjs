@@ -7,6 +7,8 @@ import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import { parseFps, validatePlan, compilePlan } from '../skills/motion-skills/scripts/production-plan.mjs';
 
+import { captionCue } from '../skills/motion-skills/scripts/caption-cue.mjs';
+
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const cli = join(root, 'skills/motion-skills/scripts/production-plan.mjs');
 const example = JSON.parse(readFileSync(join(root, 'skills/motion-skills/references/production-plan.example.json'), 'utf8'));
@@ -420,4 +422,39 @@ test('frame selection preserves cuts, story holds, readable text and sound ancho
     .map(sample => ({ ...sample, reasons: sample.reasons.filter(reason => !reason.startsWith('event:rest:')) }))
     .filter(sample => sample.reasons.length);
   assert.deepEqual(compilePlan({ ...plan, inspection_events: ['hit'] }).samples, expected);
+});
+
+const card = {
+  id: 'departures', bounds: { x: 10, y: 20, width: 60, height: 40 },
+  lineHeight: 20, exit: 3, fade: 0.25, min_hold: 1,
+  phrases: [
+    { text: '西行', at: 1, settle: 0.75 },
+    { text: '列车', at: 1.1, settle: 0.2 },
+    { text: '即将出发', at: 1.25, settle: 0.25, accent: true },
+  ],
+};
+const measure = row => row.reduce((w, p) => w + p.text.length * (p.accent ? 15 : 10), 0);
+
+test('wrap whole phrases and reserve the shortest common clear interval', () => {
+  const { rows, cue } = captionCue(card, measure);
+  assert.equal(cue.text, '西行列车\n即将出发');
+  assert.deepEqual(rows[1], [card.phrases[2]]);
+  assert.deepEqual([cue.enter, cue.readable_from, cue.readable_until, cue.exit], [1, 1.75, 2.75, 3]);
+});
+test('reject overflow, missing measurements and truncated holds', () => {
+  assert.throws(() => captionCue(card, () => 61), /width/);
+  assert.throws(() => captionCue({ ...card, lineHeight: 21 }, measure), /rows/);
+  assert.throws(() => captionCue(card, () => NaN), /measurement/);
+  assert.throws(() => captionCue({ ...card, exit: 2.99 }, measure), /hold/);
+});
+
+test('include complete caption holds in the production inspection frames', () => {
+  const plan = basic();
+  const { cue } = captionCue(card, measure);
+  plan.text.push(cue);
+  const { samples } = compilePlan(plan);
+  assert.deepEqual(samples.filter(sample => sample.reasons.some(r => r.startsWith('text:departures:')))
+    .map(s => s.frame), [53, 68, 82]);
+  assert.throws(() => captionCue({ ...card, id: '' }, measure), /ID/);
+  assert.throws(() => captionCue({ ...card, phrases: [] }, measure), /timed phrases/);
 });
