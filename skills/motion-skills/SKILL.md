@@ -20,7 +20,9 @@ node scripts/motion.mjs demo score /tmp/stems
 
 [Tools and examples](references/installation.md) · [Reference index](references/index.md) · [Timing](scripts/motion-track.mjs) · [Motion checks](scripts/measure-motion.mjs) · [Delivery](scripts/inspect-delivery.mjs)
 
-For lyric-led MVs, [time the lyrics by phrase](references/kinetic-lyrics.md). Keep the line legible while an accented word interacts with the action. When a gesture can carry a cut to its result, try [stepped montage · 抽帧蒙太奇](resources/techniques/adaptive-video-art/references/stepped-montage.md).
+For a punchy lyric-led MV with an open look, try [歌词海报 · lyric posters](references/kinetic-lyrics.md#lyric-posters) first. Give a word the main action and vary its payoff on the refrain. [Time the reading line by phrase](references/kinetic-lyrics.md#plan-a-phrase).
+
+When a gesture can carry a cut to its result, try [stepped montage · 抽帧蒙太奇](resources/techniques/adaptive-video-art/references/stepped-montage.md).
 
 Give showcase films room for the picture and sound. Omit recurring labels and narration unless requested. Replace lifeless reads or interchangeable effects at the source. [Sound examples](references/sound-direction.md)
 

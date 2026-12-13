@@ -208,9 +208,9 @@
     {
       "id": "soft-type-reveals",
       "name": "Soft Type Reveals",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "path": "skills/soft-type-reveals",
-      "description": "Direct expressive typography, local pixel resolves, subtitle collages and interview trailers.",
+      "description": "Direct expressive typography, lyric posters, local pixel resolves, subtitle collages and interview trailers.",
       "tags": [
         "typography",
         "blur",
@@ -223,19 +223,24 @@
         "subtitle-collage",
         "semantic-segments",
         "bilingual-alignment",
-        "interview-trailers"
+        "interview-trailers",
+        "歌词海报",
+        "动态歌词",
+        "kinetic lyrics"
       ],
       "preview": "skills/soft-type-reveals/assets/templates/reference.svg",
       "kind": "visual",
       "routing": {
         "goals": [
           "typography",
-          "subtitle-collage"
+          "subtitle-collage",
+          "lyric-poster"
         ],
         "requires_any": [],
         "role": "support",
         "primary_goals": [
-          "subtitle-collage"
+          "subtitle-collage",
+          "lyric-poster"
         ]
       },
       "style_aliases": [

@@ -16,6 +16,12 @@ Record the user's accepted and rejected examples with the scope of their feedbac
 
 Write the experience the audience should have in one sentence. Use the project’s [visual direction](art-direction.md) to judge framing, material, typography, motion and sound together. Give each proposed shot a job in that change: introduce, demonstrate, complicate, compare, resolve or deliberately pause. A purely sensory film can use tension, contrast and release as its jobs. Do not substitute an effect count for an editorial purpose.
 
+## Compare lyric posters
+
+The [positive style preference](feedback/lyric-poster.json) gives [lyric posters](kinetic-lyrics.md#lyric-posters) first consideration for energetic, word-led music videos. Compare the same sung passage and its return with a simpler cut at the same size and volume. If both serve the brief and read equally well, favor the cut where a word changes the scene and the refrain develops that change.
+
+Mute the passage and follow the action through the busiest cut. Then listen with the picture and check where the voice lands and where the eye can rest. If a swap to an unrelated word works just as well, or the motion costs a syllable, revise the action or keep the simpler cut. A familiar palette, a faster spin or more cuts earn no preference on their own.
+
 ## Calibrate continuous sensory work
 
 For a positively judged continuous study, separate the owner's preference from the proposed explanation of it. Compare the visible relationships: focal stability, changes in negative space, persistent object motion, depth and light response, and the development of the complete passage. Preserve the exact feedback and reference-specific evidence in private working records. Publish transferable direction without the source identity or time map.

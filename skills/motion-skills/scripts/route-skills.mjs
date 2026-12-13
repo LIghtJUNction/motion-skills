@@ -41,6 +41,15 @@ function requestsFableStyle(brief) {
     /\bfable\b\s*(?:promo(?:tional)?(?:\s+(?:film|video))?|launch[- ]film)\s*(?:style|风格)/i.test(prompt);
 }
 
+// Suggest a trial for an open music video. Only a resolved goal can select it.
+function allowsLyricPoster(prompt = '') {
+  const text = prompt.normalize('NFKC');
+  const mv = /\b(?:mv|(?:music|lyrics?)[ -]video|kinetic lyrics)\b|音乐视频|音乐短片|歌词动画|动态歌词|歌词海报/i;
+  const restrained = /纯音乐|纯器乐|纯实拍|清淡|舒缓|安静|低动态|\b(?:instrumental|quiet|gentle|calm|text[- ]free|wordless|reduced motion)\b/i;
+  const noType = /(?:不要|不加|别用|不用|无需|无)[^，。！？,.;!?\n]{0,8}(?:字|歌词|海报)|\b(?:no|without|avoid|omit|skip)\b[^,.;!?\n]{0,18}\b(?:text|words|lyrics?|captions?|subtitles?|type|typography|posters?)\b/i;
+  return mv.test(text) && !restrained.test(text) && !noType.test(text);
+}
+
 function reportsStyleFatigue(prompt = '') {
   const text = prompt.normalize('NFKC')
     .replace(/(?:没有?|不[曾会]?|未)(?:觉得)?看腻/g, '')
@@ -200,10 +209,12 @@ export function routeBrief(brief, catalog, availability) {
   // A technique ID alone loses the distinction between different style aliases.
   if (styleMatches.length === 1) result.style = brief.style.trim();
   if (artDirection) result.art_direction = artDirection;
-  if (!hasStyle && !artDirection && !namedStyle) {
+  const openLook = !hasStyle && !artDirection && !namedStyle;
+  const tired = reportsStyleFatigue(brief.prompt);
+  if (openLook) {
     result.note += ' Where the look is open, start with the subject’s motion, materials or graphics. Keep any anime or cartoon accent brief and optional. Avoid the recurring gold silhouettes and halo stage. Skip electric tech-blue cityscapes unless explicitly requested. For a remake, change the setting, action and camera path.';
   }
-  if (reportsStyleFatigue(brief.prompt)) {
+  if (tired) {
     result.note += ' Preserve explicit requests. Rebuild the action, viewpoint and ending before adding effects. Compare moving passages without titles or sound using references/taste-curation.md#style-fatigue.';
   }
   for (const id of requested) {
@@ -225,6 +236,10 @@ export function routeBrief(brief, catalog, availability) {
   if (!goals.length && !requested.length && !artDirection) result.requirements.push('Derive editorial goals from the product brief.');
   const hasPrimary = [...result.proposals.flatMap(item => item.candidates), ...result.explicit_requests]
     .some(item => item.eligible && item.role === 'primary');
+  if (openLook && !hasPrimary && !tired && !result.reduced_motion && allowsLyricPoster(brief.prompt) &&
+      candidates.some(item => item.id === 'soft-type-reveals' && item.eligible)) {
+    result.note += ' If the lyrics lead an energetic track, try lyric-poster first. Hold a bold word, carry its action into the scene and change the payoff on the refrain. See references/kinetic-lyrics.md#lyric-posters.';
+  }
   if (!hasPrimary && !artDirection) result.requirements.push('Choose a product-specific primary scene; no generic hero fallback is selected.');
   return result;
 }

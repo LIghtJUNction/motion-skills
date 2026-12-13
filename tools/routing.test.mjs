@@ -26,6 +26,37 @@ test('open briefs avoid electric tech-blue cityscapes and retain explicit art di
   assert.doesNotMatch(route({prompt: 'MV', mode: 'score-existing'}).note, /tech-blue cityscapes/);
 });
 
+test('open music videos favor a lyric poster trial without claiming a primary scene', () => {
+  for (const prompt of ['做一个酷炫的ＭＶ', '给这首歌做动态歌词', 'Make a punchy lyric video', 'Make a music video']) {
+    const result = route({ prompt });
+    assert.match(result.note, /lyric-poster first/);
+    assert.deepEqual(result.proposals, []);
+    assert(result.requirements.some(item => item.includes('primary scene')));
+  }
+  const mv = { prompt: '做一个MV' };
+  for (const change of [
+    { style: '折纸' }, { art_direction: 'one continuous take' }, { reduced_motion: true },
+    { avoid_skills: ['soft-type-reveals'] }, { goals: ['subtitle-collage'] },
+    { mode: 'score-existing' }, { mode: 'preview-existing' }, { mode: 'publish-existing' },
+    { prompt: '做无字幕MV' }, { prompt: 'MV，别用大字' }, { prompt: '清淡的音乐短片' },
+    { prompt: 'Music video without lyrics' }, { prompt: 'instrumental music video' },
+    { prompt: '这个画风看腻了，重做MV' }, { prompt: '更新motion skills，奖励这种MV风格' },
+    { prompt: 'A typographic logo' },
+  ]) assert.doesNotMatch(route({ ...mv, ...change }).note, /lyric-poster/, JSON.stringify(change));
+  assert.doesNotMatch(routeBrief(mv, catalog, []).note, /lyric-poster/);
+});
+
+test('the lyric-poster goal can lead a film while preserving audio checks and exclusions', () => {
+  const brief = { goals: ['lyric-poster', 'soundtrack'] };
+  const result = route(brief);
+  assert.deepEqual(ids(result), ['soft-type-reveals']);
+  assert.equal(result.proposals[0].candidates[0].role, 'primary');
+  assert.deepEqual(result.requirements, []);
+  assert.deepEqual(result.blocked_goals.map(item => item.goal), ['soundtrack']);
+  assert.deepEqual(ids(route({ ...brief, avoid_skills: ['soft-type-reveals'] })), []);
+  assert.deepEqual(ids(route({ ...brief, mode: 'score-existing', assets: [asset('finished-video')] })), ['motion-soundtrack']);
+});
+
 test('style fatigue changes staging advice while keeping explicit direction and workflow', () => {
   assert.match(route({prompt: 'Make a striking opener'}).note, /gold silhouettes/);
   for (const prompt of ['这套画风我已经看腻了', '看腻了这种拍法', 'I am tired of the same look']) {

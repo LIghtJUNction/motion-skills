@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "lyric-poster-2026-12-14",
+  "classification": "positive-example",
+  "status": "approved",
+  "recommendation_eligible": true,
+  "feedback_date": "2026-12-14",
+  "timezone": "Asia/Taipei",
+  "artifact_scope": "One privately reviewed music video. Keep its identity and material private.",
+  "owner_feedback": {
+    "creative_decision": "approved",
+    "scope": "The viewer singled out the overall style as excellent and asked to favor it in future work. Individual devices were not rated.",
+    "numeric_rating": null
+  },
+  "assistant_diagnosis": [
+    "Try a bold word and a graphic action that express the same verb. Give the eye one place to land as the surrounding space changes.",
+    "Use a small set of contrasting inks to separate figure, ground and emphasis. Let a held image punctuate a rush of movement.",
+    "Bring a recognizable shape back with a different consequence when the vocal phrase returns."
+  ],
+  "review_boundary": "Give this direction first consideration on compatible lyric-led briefs. Compare legibility and musical phrasing in the new cut. Palette, speed and repetition alone earn no preference."
+}

@@ -10,6 +10,16 @@ Keep a readable line through the sung phrase. Give one stressed word a physical 
 
 **画面停格时**　[抽帧蒙太奇](../resources/techniques/adaptive-video-art/references/stepped-montage.md)可以在一句歌词中途换镜。让字幕跟着歌声走，在停格和转场之后再叠字。画面切黑时，仍按原来的位置和时间读完这一句。
 
+## Lyric posters
+
+**歌词海报**　歌词主导、需要冲击力、画风开放时，优先试这一版。先试黑墨、暖白纸色和一抹朱红。用大块明暗分开主体和背景，把最醒目的颜色留给重音。换题材时可以换色，保留明暗层次。
+
+**让字接住镜头**　让一个粗体动词占满画面，沿着笔画或字腔把动作传下去。画面往深处冲时，留一个稳定的消失点，别让整行歌词也跟着打转。间奏可以撤字，让画面自己走。
+
+**副歌再来时**　留住第一次的轮廓，换掉结果。比如唱到「合」时，让两扇船闸合拢。再唱到它时，闸门的竖缝变成水里摇晃的灯影，带出闸后的整排船灯。把最快的运动放在两次读字之间，给灯亮的瞬间留一拍。译文单独排在稳定的阅读区。
+
+Use the `lyric-poster` goal for this direction. See the [lettering and camera example](../resources/techniques/soft-type-reveals/references/lyric-poster.md) and [compare the refrain](taste-curation.md#compare-lyric-posters). Keep quiet, text-free and performance-led treatments when requested.
+
 ## Plan a phrase
 
 Use [captionCue](../scripts/caption-cue.mjs) to wrap **between** groups and add the resulting reading interval to [the production plan](production-plan.md). The renderer and the measurement callback must agree on font, size, letter spacing and line width. The example uses a Canvas 2D context with no added spacing. Load the actual fonts before measuring.

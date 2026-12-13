@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { counterPush } from '../skills/soft-type-reveals/scripts/type-motion.mjs';
 import { sharedEvidenceTime, sampleStep, completionVisual } from '../skills/synchronized-comparison/scripts/comparison.mjs';
 import { planActionEdit } from '../skills/palette-led-montage/scripts/action-edit.mjs';
 import { compilePlan } from '../skills/motion-skills/scripts/production-plan.mjs';
@@ -16,6 +17,26 @@ import { createCellField, lightCell, planeShadow } from '../skills/abstract-fiel
 import { axialDeform, localControlDeform } from '../skills/cinematic-point-cloud/scripts/rest-deformation.mjs';
 
 const near = (a, b, tolerance = 1e-10) => assert(Math.abs(a - b) <= tolerance, `${a} differs from ${b}`);
+
+test('a lyric counter holds its reading pose, pins the opening and clears every corner', () => {
+  const shot = { width: 360, height: 640, x: 91, y: 460, radius: 38, start: 2, end: 3 };
+  const hold = { scale: 1, dx: 0, dy: 0, visible: true };
+  assert.deepEqual(counterPush(2, shot), hold);
+  assert.deepEqual(counterPush(2.9, { ...shot, reducedMotion: true }), hold);
+  assert.deepEqual(counterPush(3, { ...shot, reducedMotion: true }), { ...hold, visible: false });
+  const mid = counterPush(2.5, shot);
+  const last = counterPush(3, shot);
+  assert(mid.visible && !last.visible && mid.scale > 1 && mid.scale < last.scale);
+  near(shot.x * mid.scale + mid.dx, shot.x);
+  near(shot.y * mid.scale + mid.dy, shot.y);
+  for (const x of [0, shot.width]) for (const y of [0, shot.height]) {
+    assert(Math.hypot(x - shot.x, y - shot.y) <= last.scale * shot.radius + 1e-9);
+  }
+  assert.deepEqual(counterPush(2.5, shot), mid);
+  for (const change of [{ radius: 0 }, { x: -1 }, { y: NaN }, { end: 2 }]) {
+    assert.throws(() => counterPush(2, { ...shot, ...change }));
+  }
+});
 
 test('a drawing tip and its visible stroke agree by length through corners and pen stops', () => {
   const points = [[0, 0], [0, 0], [0, 6], [8, 6], [8, 6]];

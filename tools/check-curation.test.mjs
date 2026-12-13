@@ -41,6 +41,13 @@ test('gallery checks identify rejected films by content and keep other cuts inde
   assert.equal(city.artifacts, undefined);
   assert.equal(city.owner_feedback.quote, undefined);
   assert.equal(read('lyric-motion').status, 'approved');
+  const poster = read('lyric-poster');
+  assert.equal(poster.classification, 'positive-example');
+  assert.equal(poster.status, 'approved');
+  assert.equal(poster.recommendation_eligible, true);
+  assert.equal(poster.owner_feedback.numeric_rating, null);
+  assert.equal(poster.artifacts, undefined);
+  assert.equal(poster.owner_feedback.quote, undefined);
   const fatigue = read('style-fatigue');
   assert.equal(fatigue.status, 'rejected');
   assert.equal(fatigue.recommendation_eligible, false);

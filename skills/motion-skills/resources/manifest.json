@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "fffcb38bd7e3cf02efadea6314637f012d3a00d36ea14a6bff2b81e77c6dd83b",
+  "catalogDigest": "6310f8d7e2b5b7ab9fe0cae15a50a97d41ce89b1095dcaf41dccb8466726e798",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -338,7 +338,7 @@
     },
     {
       "id": "soft-type-reveals",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "entry": "techniques/soft-type-reveals/REFERENCE.md",
       "files": [
         {
@@ -394,6 +394,12 @@
           "sha256": "5f19c7f1dd20cf87e254f45127ebc3121832a4d86e3a83216a0b39ca809538c8",
           "source": "references/localized-warp.md",
           "sourceSha256": "5f19c7f1dd20cf87e254f45127ebc3121832a4d86e3a83216a0b39ca809538c8"
+        },
+        {
+          "path": "references/lyric-poster.md",
+          "sha256": "dc5a747eb0141c2451d59457bc140cc8ecee4c45511ac2b0571a563d38e38a68",
+          "source": "references/lyric-poster.md",
+          "sourceSha256": "dc5a747eb0141c2451d59457bc140cc8ecee4c45511ac2b0571a563d38e38a68"
         },
         {
           "path": "references/polyglot-output.md",
@@ -457,15 +463,15 @@
         },
         {
           "path": "scripts/type-motion.mjs",
-          "sha256": "310c1132ce8152821fa5add1d0a94b7c8cefa7111c1cff2cc14b6b7e0c37ba9e",
+          "sha256": "07a78e9ac34041230e23a2335d7a8834e629257944cab7375c001f0c951d3b39",
           "source": "scripts/type-motion.mjs",
-          "sourceSha256": "310c1132ce8152821fa5add1d0a94b7c8cefa7111c1cff2cc14b6b7e0c37ba9e"
+          "sourceSha256": "07a78e9ac34041230e23a2335d7a8834e629257944cab7375c001f0c951d3b39"
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "06ef1fbb76242c36a8af6de58fbe4697bf97e76520969265be2081bc14374adc",
+          "sha256": "8f7f570626c6b05cc65f13f183145cbfe46167ea5b4bc91fe31439925de070c2",
           "source": "SKILL.md",
-          "sourceSha256": "abf0bd8936d0ccd2ad7e6e22d6e453eba472464ad7cd18bf42a03a9834bf2f35"
+          "sourceSha256": "4a31413b8f3a80dcb794db4018e5856db72c531474856e8d767376fbc9c40822"
         }
       ]
     },

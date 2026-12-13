@@ -28,3 +28,17 @@ export function drawWords(ctx, text, x, y, time, options={}) {
     left+=widths[i]+space;
   });ctx.restore();
 }
+
+// A clear circle inside a glyph stays registered over the next shot.
+// All coordinates are frame pixels. Times are absolute seconds.
+export function counterPush(time, { width, height, x, y, radius, start, end, reducedMotion = false }) {
+  if (![time, width, height, x, y, radius, start, end].every(Number.isFinite) ||
+      width <= 0 || height <= 0 || x < 0 || x > width || y < 0 || y > height ||
+      radius <= 0 || start < 0 || end <= start) {
+    throw new Error('Supply frame dimensions, an on-screen counter, a positive radius and an ordered time window.');
+  }
+  const farthest = Math.hypot(Math.max(x, width - x), Math.max(y, height - y));
+  const u = reducedMotion ? 0 : clamp((time - start) / (end - start));
+  const scale = Math.max(1, farthest / radius) ** (u * u * (3 - 2 * u));
+  return { scale, dx: x * (1 - scale), dy: y * (1 - scale), visible: time < end };
+}
