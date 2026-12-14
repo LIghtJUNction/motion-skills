@@ -2,6 +2,8 @@
 
 # Miniature Diorama · 微缩景观
 
+**License / 许可:** [Current terms](../../LICENSE) · [Prior MIT grants](../../LICENSE-MIT). Read the current terms before downstream modification or redistribution.
+
 Lower a street into a matchbox. Keep doors, steps and wheels at the same scale. Focus first on a passing bicycle, then on the raised matchbox lip.
 
 **Assets**　[Vector](assets/templates/reference.svg)

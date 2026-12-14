@@ -2,6 +2,8 @@
 
 # Palette-led Montage · 拼贴与标志动画
 
+**License / 许可:** [Current terms](../../LICENSE) · [Prior MIT grants](../../LICENSE-MIT). Read the current terms before downstream modification or redistribution.
+
 Carry a diagonal stripe from a ticket to a train window. Use sliceRelayPlan for the cut or traceStroke to pass the stripe into a drawn mark. Use licensed artwork.
 
 **Assets**　[Vector](assets/templates/reference.svg) · [Scale relay](assets/templates/scale-relay.svg) · [Slice relay](assets/templates/slice-relay.svg)

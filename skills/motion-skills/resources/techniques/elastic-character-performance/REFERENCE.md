@@ -2,6 +2,8 @@
 
 # Character Performance · 角色表演与群舞
 
+**License / 许可:** [Current terms](../../LICENSE) · [Prior MIT grants](../../LICENSE-MIT). Read the current terms before downstream modification or redistribution.
+
 Keep a dancer’s planted foot on a rotating stage with supportTarget and twoBoneIK. Let the trailing heel lift only after the hips pass over the lead foot. Keep reference performances private.
 
 **Assets**　[Character contact](assets/templates/character-contact.svg) · [Vector](assets/templates/reference.svg)

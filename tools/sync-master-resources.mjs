@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { readFile, readdir, mkdir, rm, writeFile } from 'node:fs/promises';
+import { readFile, readdir, lstat, mkdir, rm, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { dirname, join, resolve, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,12 +8,15 @@ const repository = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const hash = value => createHash('sha256').update(value).digest('hex');
 const posix = path => path.split(sep).join('/');
 const inside = (root, path) => path === root || path.startsWith(root + sep);
+const licenseNames = ['LICENSE', 'LICENSE-MIT'];
+const standaloneName = name => `MOTION-SKILLS-${name}`;
+const licenseNotice = '**License / 许可:** [Current terms](MOTION-SKILLS-LICENSE) · [Prior MIT grants](MOTION-SKILLS-LICENSE-MIT). Read the current terms before downstream modification or redistribution.';
 const ignored = name => name.startsWith('.') || ['agents', '__pycache__', 'node_modules', 'dist', 'renders', 'coverage'].includes(name);
 
 async function filesAt(root, prefix = '', source = true) {
   const result = [];
   for (const entry of (await readdir(join(root, prefix), { withFileTypes: true })).sort((a, b) => a.name.localeCompare(b.name, 'en'))) {
-    if (source && ignored(entry.name)) continue;
+    if (source && (ignored(entry.name) || (!prefix && licenseNames.some(name => standaloneName(name) === entry.name)))) continue;
     const name = prefix ? `${prefix}/${entry.name}` : entry.name;
     if (entry.isSymbolicLink()) throw new Error(`Technique resources must be ordinary files, not symlinks: ${join(root, name)}`);
     if (entry.isDirectory()) result.push(...await filesAt(root, name, source));
@@ -30,6 +33,7 @@ export async function buildMasterResources(root = repository) {
   const resources = join(master, 'resources');
   const catalog = JSON.parse(await readFile(join(root, 'catalog.json'), 'utf8'));
   const children = catalog.skills.filter(item => item.kind !== 'orchestrator');
+  const licenses = new Map(await Promise.all(licenseNames.map(async name => [name, await readFile(join(root, name))])));
   const locations = new Map();
   for (const child of children) {
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(child.id) || child.path !== `skills/${child.id}` || locations.has(child.id)) {
@@ -47,6 +51,8 @@ export async function buildMasterResources(root = repository) {
     for (const { source, destination } of locations.values()) {
       if (inside(source, path)) {
         const suffix = relative(source, path);
+        const license = licenseNames.find(name => standaloneName(name) === suffix);
+        if (license) return join(resources, license);
         return join(destination, suffix === 'SKILL.md' ? 'REFERENCE.md' : suffix);
       }
     }
@@ -81,6 +87,7 @@ export async function buildMasterResources(root = repository) {
         let body = original.toString('utf8');
         if (name === 'SKILL.md') {
           if (!/^---\r?\n[\s\S]*?\r?\n---(?:\r?\n|$)/.test(body)) throw new Error(`${child.id}: missing instruction frontmatter.`);
+          if (!body.split(/\r?\n/).includes(licenseNotice)) throw new Error(`${child.id}: missing standalone license links.`);
           body = body.replace(/^---\r?\n[\s\S]*?\r?\n---(?:\r?\n|$)/, '');
           body = `<!-- Generated technique reference. Edit ${child.path}/SKILL.md and run npm run bundle:sync. -->\n\n${body.trimStart()}`;
         }
@@ -93,16 +100,35 @@ export async function buildMasterResources(root = repository) {
     if (!files.some(file => file.path === 'REFERENCE.md')) throw new Error(`${child.id}: SKILL.md is required.`);
     techniques.push({ id: child.id, version: child.version, entry: `techniques/${child.id}/REFERENCE.md`, files });
   }
-  output.set('LICENSE', await readFile(join(root, 'LICENSE')));
-  output.set('LICENSE-MIT', await readFile(join(root, 'LICENSE-MIT')));
+  for (const [name, content] of licenses) output.set(name, content);
   output.set('manifest.json', Buffer.from(JSON.stringify({ schemaVersion: 1, catalogDigest: hash(JSON.stringify(catalog)), techniques }, null, 2) + '\n'));
-  return { resources, output };
+  return { resources, output, standalone: [...locations.values()].map(({ source }) => source), licenses };
 }
 
 export async function syncMasterResources({ root = repository, check = false } = {}) {
-  const { resources, output } = await buildMasterResources(root);
+  const { resources, output, standalone, licenses } = await buildMasterResources(root);
+  const differences = [];
+  for (const directory of standalone) {
+    for (const [name, expected] of licenses) {
+      const path = join(directory, standaloneName(name));
+      if (!check) {
+        const existing = await lstat(path).catch(error => {
+          if (error.code !== 'ENOENT') throw error;
+        });
+        if (existing && !existing.isFile()) throw new Error(`Not an ordinary license file: ${path}`);
+        await writeFile(path, expected);
+        continue;
+      }
+      const label = posix(relative(root, path));
+      try {
+        if (!(await lstat(path)).isFile() || !(await readFile(path)).equals(expected)) differences.push(`stale: ${label}`);
+      } catch (error) {
+        if (error.code === 'ENOENT') differences.push(`missing: ${label}`);
+        else throw error;
+      }
+    }
+  }
   if (check) {
-    const differences = [];
     for (const [name, expected] of output) {
       try {
         if (!(await readFile(join(resources, name))).equals(expected)) differences.push(`stale: ${name}`);

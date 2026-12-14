@@ -2,6 +2,8 @@
 
 # Abstract Field Sculpture · 光场与音乐可视化
 
+**License / 许可:** [Current terms](../../LICENSE) · [Prior MIT grants](../../LICENSE-MIT). Read the current terms before downstream modification or redistribution.
+
 Let a sustained bass note stretch the lines of a net. Extract four lanes with music_lanes.py and sample musicClock in seconds. Use onsets for local glints and integrated bass for travel.
 
 **Assets**　[Correlated bands](assets/templates/correlated-bands.svg) · [Gesture response](assets/templates/gesture-response.svg) · [Vector](assets/templates/reference.svg)

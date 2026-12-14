@@ -2,6 +2,8 @@
 
 # Layered Mask Reveal · 遮罩与扫光
 
+**License / 许可:** [Current terms](../../LICENSE) · [Prior MIT grants](../../LICENSE-MIT). Read the current terms before downstream modification or redistribution.
+
 Sweep a light across a folded poster. Map the beam to poster space with unprojectPoint, then measure the unobscured interval with longestClearHold.
 
 For [控件与实景联动 · scene control](references/scene-control.md), use one drag to change the light and move an insert behind separate cutouts. Hold at the stop while the surrounding footage keeps moving.

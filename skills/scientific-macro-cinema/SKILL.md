@@ -5,6 +5,8 @@ description: Direct close views of material interactions, photoreal water, coile
 
 # Scientific Macro Cinema · 微距水面与雨滴
 
+**License / 许可:** [Current terms](MOTION-SKILLS-LICENSE) · [Prior MIT grants](MOTION-SKILLS-LICENSE-MIT). Read the current terms before downstream modification or redistribution.
+
 Focus through a bead of water on glass. Compare the bundled rain renderer with the open-water study. Run `bash scripts/render-water.sh silver out.mp4 --proof` for a short test. These scenes are illustrations.
 
 **Assets**　[Coiled microcrystal surfaces](assets/templates/coiled-microcrystal-surfaces.svg) · [Vector](assets/templates/reference.svg)

@@ -5,6 +5,8 @@ description: Zoom between regions on maps and diagrams. Register labels and reli
 
 # Semantic Atlas Camera · 地图与镜头
 
+**License / 许可:** [Current terms](MOTION-SKILLS-LICENSE) · [Prior MIT grants](MOTION-SKILLS-LICENSE-MIT). Read the current terms before downstream modification or redistribution.
+
 Fly from a city block to one rooftop. Fit both extents with fitBounds and send the labels through the same projectPoint transform as the map.
 
 **Assets**　[Vector](assets/templates/reference.svg)

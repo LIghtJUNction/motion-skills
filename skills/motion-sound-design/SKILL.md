@@ -5,6 +5,8 @@ description: Optional sound references and tools for film, dialogue, narration, 
 
 # Motion Sound Design · 配音与拟音
 
+**License / 许可:** [Current terms](MOTION-SKILLS-LICENSE) · [Prior MIT grants](MOTION-SKILLS-LICENSE-MIT). Read the current terms before downstream modification or redistribution.
+
 Slide a drawer, catch it on a stop and let the contents rattle. Run `node scripts/sound-smoke.cjs mix` for editable cues and stems. Replace flat reads and weak effects at the source. Use authorized voices, keep samples private and distinguish listening from signal checks.
 
 **Assets**　[ensemble.strudel](assets/ensemble.strudel) · [narration-captions.example.json](assets/narration-captions.example.json) · [receiver.strudel](assets/receiver.strudel) · [Vector](assets/templates/reference.svg) · [voice-audition.example.json](assets/voice-audition.example.json) · [voice-catalog.json](assets/voice-catalog.json)

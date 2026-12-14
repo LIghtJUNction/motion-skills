@@ -2,6 +2,8 @@
 
 # Adaptive Video Art · 实拍、倒影与抽帧
 
+**License / 许可:** [Current terms](../../LICENSE) · [Prior MIT grants](../../LICENSE-MIT). Read the current terms before downstream modification or redistribution.
+
 [Screen the footage](references/footage-analysis.md#choose-originals) before cutting. For new films, default to art captions and a programmed effect tied to the action. Keep text and effects separately optional when the brief excludes them.
 
 For a portrait of a place or craft, try [声画蒙太奇 · sound-led montage](references/sound-led-montage.md) first. Find real footage and field recordings before drawing the boards. Match one action across a change of scale.
