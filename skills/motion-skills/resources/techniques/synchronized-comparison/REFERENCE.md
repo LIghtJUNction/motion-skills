@@ -2,6 +2,8 @@
 
 # Synchronized Comparison · 同步对比
 
+**License / 许可:** [Current terms](../../LICENSE) · [Prior MIT grants](../../LICENSE-MIT). Read the current terms before downstream modification or redistribution.
+
 Change only the shutter time on three views of one spinning wheel. Sample all panels at sharedEvidenceTime. Keep equal scales and mark missing observations.
 
 **Assets**　[Parameter grid](assets/templates/parameter-grid.svg) · [Vector](assets/templates/reference.svg)

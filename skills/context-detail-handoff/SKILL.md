@@ -5,6 +5,8 @@ description: Promote one meaningful fragment from its exact location in a larger
 
 # Context Detail Handoff · 局部放大
 
+**License / 许可:** [Current terms](MOTION-SKILLS-LICENSE) · [Prior MIT grants](MOTION-SKILLS-LICENSE-MIT). Read the current terms before downstream modification or redistribution.
+
 Pull one stamp out of a letter and enlarge it. Carry its corner through mapAnchor, then use handoffState to return it to the original rectangle.
 
 **Assets**　[Vector](assets/templates/reference.svg)

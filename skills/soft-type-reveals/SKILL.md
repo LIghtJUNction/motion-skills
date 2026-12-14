@@ -5,6 +5,8 @@ description: Direct expressive typography, lyric posters, local pixel resolves, 
 
 # Soft Type Reveals · 文字与字幕
 
+**License / 许可:** [Current terms](MOTION-SKILLS-LICENSE) · [Prior MIT grants](MOTION-SKILLS-LICENSE-MIT). Read the current terms before downstream modification or redistribution.
+
 Pass a lens over one word. Keep the line breaks fixed and let each letter recover as the lens passes. Open the HTML study or sample the field with sampleTextField. Skip recurring labels in spectacle films.
 
 For a word-led music video, try [歌词海报 · Lyric posters](references/lyric-poster.md). Hold the word long enough to read before moving through an opening with [counterPush](scripts/type-motion.mjs).

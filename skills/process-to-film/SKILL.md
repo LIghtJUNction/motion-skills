@@ -5,6 +5,8 @@ description: Show construction, assembly and lighting in a making-of passage tha
 
 # Process to Film · 制作过程
 
+**License / 许可:** [Current terms](MOTION-SKILLS-LICENSE) · [Prior MIT grants](MOTION-SKILLS-LICENSE-MIT). Read the current terms before downstream modification or redistribution.
+
 Orbit the unfinished ribs of a pavilion. Fit the skin one bay at a time and let daylight reach the floor as the camera enters. Sample stages with sampleConstruction. Distinguish original checkpoints from a reconstructed breakdown and keep reference material private.
 
 **Assets**　[Layer handoff](assets/templates/layer-handoff.svg) · [Vector](assets/templates/reference.svg)

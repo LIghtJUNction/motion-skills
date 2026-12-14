@@ -2,6 +2,8 @@
 
 # Material Event Cinema · 材质与破壳
 
+**License / 许可:** [Current terms](../../LICENSE) · [Prior MIT grants](../../LICENSE-MIT). Read the current terms before downstream modification or redistribution.
+
 Peel a ceramic shell from a glowing core. Use sampleMaterialRemoval for both the exposed area and the departing fragments. Trigger the first crack from removalEvents.
 
 **Assets**　[Vector](assets/templates/reference.svg) · [Shell reveal](assets/templates/shell-reveal.svg)
