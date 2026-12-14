@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "3ea24031071efc516a765c6c8ad7e8b6eaf68436a7119d59d52f186ed4932749",
+  "catalogDigest": "62360168f684e6da746b4479cc7fd902bdb81f96bd1bd733bd1afd5bd0af66c5",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -33,9 +33,9 @@
         },
         {
           "path": "references/live-action-mv.md",
-          "sha256": "0a060d7adf332f964ba96f80d45768799fc152343d2577b1450510d283b9d603",
+          "sha256": "b2c6a671f52ec10ed310fd2b814eac20efec8f98f1e34c228a94eaf44c00b119",
           "source": "references/live-action-mv.md",
-          "sourceSha256": "0a060d7adf332f964ba96f80d45768799fc152343d2577b1450510d283b9d603"
+          "sourceSha256": "b2c6a671f52ec10ed310fd2b814eac20efec8f98f1e34c228a94eaf44c00b119"
         },
         {
           "path": "references/runtime.md",

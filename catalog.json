@@ -58,6 +58,9 @@
         "source-driven",
         "真实素材",
         "实拍素材",
+        "真实风",
+        "实拍与代码合成",
+        "hybrid MV",
         "现场声",
         "文旅宣传片",
         "field recording",
@@ -238,6 +241,8 @@
         "interview-trailers",
         "歌词海报",
         "动态歌词",
+        "歌词字幕特效",
+        "animated lyric captions",
         "kinetic lyrics"
       ],
       "preview": "skills/soft-type-reveals/assets/templates/reference.svg",

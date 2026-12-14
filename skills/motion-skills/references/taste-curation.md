@@ -20,6 +20,10 @@ Write the experience the audience should have in one sentence. Use the projectâ€
 
 The [strong preference for real material](feedback/sound-led-montage.json) gives [sound-led montage](../resources/techniques/adaptive-video-art/references/sound-led-montage.md) first consideration for compatible briefs. Favor a cut where a small, audible action opens up a larger scene. If a stock view could replace that scene without changing what the audience learns or feels, look for an action specific to the place. Compare the edit with and without the effect, at matched volume. Keep the version where the connection reads most clearly.
 
+## Review a vocal MV
+
+The [low rating for one vocal MV](feedback/hybrid-lyric-mv.json) included two suggestions. Test [animated lyric captions over a realistic scene with coded motion](kinetic-lyrics.md#hybrid-vocal-mv) on a sung phrase. Check the timing against the actual voice and the composite against the moving subject. The proposed treatment still needs a viewer verdict. Keep the graphic approach below for word-led cuts.
+
 ## Compare lyric posters
 
 The [positive style preference](feedback/lyric-poster.json) gives [lyric posters](kinetic-lyrics.md#lyric-posters) first consideration for energetic, word-led music videos. Compare the same sung passage and its return with a simpler cut at the same size and volume. If both serve the brief and read equally well, favor the cut where a word changes the scene and the refrain develops that change.

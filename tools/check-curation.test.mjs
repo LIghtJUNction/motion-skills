@@ -35,6 +35,13 @@ test('the README meter is separate from gallery media and cannot hide extra imag
 test('gallery checks identify rejected films by content and keep other cuts independent', () => {
   const read = name => JSON.parse(readFileSync(new URL(
     '../skills/motion-skills/references/feedback/' + name + '.json', import.meta.url)));
+  const hybrid = read('hybrid-lyric-mv');
+  assert.equal(hybrid.status, 'rejected');
+  assert.equal(hybrid.classification, 'negative-example');
+  assert.equal(hybrid.recommendation_eligible, false);
+  assert.equal(hybrid.owner_feedback.numeric_rating, null);
+  assert.equal(hybrid.artifacts, undefined);
+  assert.equal(hybrid.owner_feedback.quote, undefined);
   const city = read('blue-city');
   assert.equal(city.status, 'rejected');
   assert.equal(city.recommendation_eligible, false);

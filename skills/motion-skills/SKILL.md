@@ -22,7 +22,9 @@ node scripts/motion.mjs demo score /tmp/stems
 
 For travel, craft and place portraits, strongly favor [声画蒙太奇 · sound-led montage](resources/techniques/adaptive-video-art/references/sound-led-montage.md). [Find real footage and field recordings](references/installation.md#source-real-material) before storyboarding. Let a sound lead across a cut, keep one shape or motion in view and reveal a new scale. Follow explicit style and source limits.
 
-For a punchy lyric-led MV with an open look, try [歌词海报 · lyric posters](references/kinetic-lyrics.md#lyric-posters) first. Give a word the main action and vary its payoff on the refrain. [Time the reading line by phrase](references/kinetic-lyrics.md#plan-a-phrase).
+For an open vocal MV, first try [真实风与代码合成 · animated lyric captions](references/kinetic-lyrics.md#hybrid-vocal-mv). Ground a coded change in a filmed or photoreal action. Accent a cleared word on the sung syllable and keep the line readable. Honor requests for no text or a specific medium.
+
+For a graphic MV led by the words, try [歌词海报 · lyric posters](references/kinetic-lyrics.md#lyric-posters) first. Give a word the main action and vary its payoff on the refrain. [Time the reading line by phrase](references/kinetic-lyrics.md#plan-a-phrase).
 
 When a gesture can carry a cut to its result, try [stepped montage · 抽帧蒙太奇](resources/techniques/adaptive-video-art/references/stepped-montage.md).
 

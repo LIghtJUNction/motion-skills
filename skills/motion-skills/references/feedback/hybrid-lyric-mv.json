@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "hybrid-lyric-mv-2026-12-14",
+  "classification": "negative-example",
+  "status": "rejected",
+  "recommendation_eligible": false,
+  "feedback_date": "2026-12-14",
+  "timezone": "Asia/Taipei",
+  "artifact_scope": "One privately delivered vocal music video. Keep the render and source details private.",
+  "owner_feedback": {
+    "creative_decision": "rejected",
+    "numeric_rating": null,
+    "scope": "The viewer rated the cut low and found the effects ordinary. They suggested animated lyric captions and mixing realistic imagery with code-generated motion."
+  },
+  "assistant_diagnosis": [
+    "A striking visual change can still feel disconnected from what the singer is expressing. Test whether the action and accent belong to this particular phrase."
+  ],
+  "correction": [
+    "Start with a believable action. Track a programmed effect to it and time one readable lyric accent to the sung performance.",
+    "Compare the same refrain with and without the accent at phone size. Check the composite with the words hidden."
+  ],
+  "review_boundary": "The low rating applies to this cut. The proposed changes are untested directions. Explicit graphic, instrumental and text-free briefs still stand."
+}

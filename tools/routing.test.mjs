@@ -52,8 +52,33 @@ test('suggest sourcing before the edit without authorizing media or overriding a
   assert.doesNotMatch(routeBrief(wish, catalog, []).note, /sound-led montage/);
 });
 
-test('open music videos favor a lyric poster trial without claiming a primary scene', () => {
-  for (const prompt of ['做一个酷炫的ＭＶ', '给这首歌做动态歌词', 'Make a punchy lyric video', 'Make a music video']) {
+test('open MVs suggest a composite and timed captions without assuming footage or words', () => {
+  for (const prompt of ['做一个酷炫的ＭＶ', '给这首日语歌做MV，要酷', 'Make a music video', '用真实素材剪个 MV']) {
+    const result = route({ prompt });
+    assert.match(result.note, /animated lyric captions.*photoreal.*coded effect.*sung syllable.*#hybrid-vocal-mv/);
+    assert.doesNotMatch(result.note, /lyric-poster first/);
+    assert.deepEqual(result.proposals, []);
+    assert(result.requirements.some(item => item.includes('primary scene')));
+  }
+  const mv = {prompt: '只用本地素材做MV'};
+  assert.match(route(mv).note, /Stay offline/);
+  const planned = route({...mv, goals: ['video-art'], assets: [asset('source-video', 'planned')]});
+  assert.match(planned.note, /#hybrid-vocal-mv/);
+  assert.equal(planned.blocked_goals[0].goal, 'video-art');
+  for (const change of [
+    {prompt: '给纯音乐做MV'}, {prompt: '纯实拍 MV'}, {prompt: '纯代码 MV'}, {prompt: '纯动画MV'},
+    {prompt: '音乐视频，无字幕'}, {prompt: 'MV，不要实拍'}, {prompt: 'MV，不加特效'},
+    {prompt: 'instrumental music video'}, {prompt: 'Make an animation-only music video'},
+    {prompt: 'music video without subtitles'}, {prompt: '做歌词海报MV'}, {prompt: '做文旅宣传片'},
+    {avoid_skills: ['adaptive-video-art']}, {avoid_skills: ['soft-type-reveals']},
+    {style: '折纸'}, {art_direction: 'ink'}, {reduced_motion: true}, {mode: 'score-existing'},
+    {goals: ['lyric-poster']}, {mode: 'preview-existing'}, {mode: 'publish-existing'},
+  ]) assert.doesNotMatch(route({...mv, ...change}).note, /#hybrid-vocal-mv/, JSON.stringify(change));
+  assert.doesNotMatch(routeBrief(mv, catalog, []).note, /#hybrid-vocal-mv/);
+});
+
+test('graphic and type-led briefs retain the lyric poster trial', () => {
+  for (const prompt of ['做一个歌词海报ＭＶ', '给这首歌做动态歌词', 'Make a punchy lyric video', '做歌词字幕特效']) {
     const result = route({ prompt });
     assert.match(result.note, /lyric-poster first/);
     assert.deepEqual(result.proposals, []);
@@ -64,11 +89,12 @@ test('open music videos favor a lyric poster trial without claiming a primary sc
     { style: '折纸' }, { art_direction: 'one continuous take' }, { reduced_motion: true },
     { avoid_skills: ['soft-type-reveals'] }, { goals: ['subtitle-collage'] },
     { mode: 'score-existing' }, { mode: 'preview-existing' }, { mode: 'publish-existing' },
-    { prompt: '做无字幕MV' }, { prompt: 'MV，别用大字' }, { prompt: '清淡的音乐短片' },
+    { prompt: '做无字幕MV' }, { prompt: 'MV不需要歌词' }, { prompt: '无人声MV' },
+    { prompt: '给这首歌做MV，不加特效' }, { prompt: 'live-action only music video' }, { prompt: 'MV，别用大字' }, { prompt: '清淡的音乐短片' },
     { prompt: 'Music video without lyrics' }, { prompt: 'instrumental music video' },
     { prompt: '这个画风看腻了，重做MV' }, { prompt: '更新motion skills，奖励这种MV风格' },
     { prompt: 'A typographic logo' },
-  ]) assert.doesNotMatch(route({ ...mv, ...change }).note, /lyric-poster/, JSON.stringify(change));
+  ]) assert.doesNotMatch(route({ ...mv, ...change }).note, /lyric-poster|#hybrid-vocal-mv/, JSON.stringify(change));
   assert.doesNotMatch(routeBrief(mv, catalog, []).note, /lyric-poster/);
 });
 

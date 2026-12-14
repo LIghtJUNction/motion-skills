@@ -42,12 +42,21 @@ function requestsFableStyle(brief) {
 }
 
 // Suggest a trial for an open music video. Only a resolved goal can select it.
-function allowsLyricPoster(prompt = '') {
+function allowsLyricMotion(prompt = '') {
   const text = prompt.normalize('NFKC');
-  const mv = /\b(?:mv|(?:music|lyrics?)[ -]video|kinetic lyrics)\b|音乐视频|音乐短片|歌词动画|动态歌词|歌词海报/i;
-  const restrained = /纯音乐|纯器乐|纯实拍|清淡|舒缓|安静|低动态|\b(?:instrumental|quiet|gentle|calm|text[- ]free|wordless|reduced motion)\b/i;
-  const noType = /(?:不要|不加|别用|不用|无需|无)[^，。！？,.;!?\n]{0,8}(?:字|歌词|海报)|\b(?:no|without|avoid|omit|skip)\b[^,.;!?\n]{0,18}\b(?:text|words|lyrics?|captions?|subtitles?|type|typography|posters?)\b/i;
+  const mv = /\b(?:mv|(?:music|lyrics?)[ -]video|kinetic lyrics)\b|音乐视频|音乐短片|歌词动画|动态歌词|歌词字幕特效|歌词海报/i;
+  const restrained = /纯音乐|纯器乐|纯实拍|无人声|清淡|舒缓|安静|低动态|\b(?:instrumental|quiet|gentle|calm|text[- ]free|wordless|live[- ]action[- ]only|no vocals|reduced motion)\b/i;
+  const noType = /(?:不要|不加|别用|不用|不需要|禁止|别加|无需|无)[^，。！？,.;!?\n]{0,8}(?:字|歌词|海报|特效)|\b(?:no|without|avoid|omit|skip)\b[^,.;!?\n]{0,18}\b(?:text|words|lyrics?|captions?|subtitles?|type|typography|posters?|effects)\b/i;
   return mv.test(text) && !restrained.test(text) && !noType.test(text);
+}
+
+// Keep graphic lettering and single-medium requests independent of the composite trial.
+function allowsHybridMV(prompt = '') {
+  const text = prompt.normalize('NFKC');
+  const mv = /\b(?:mv|music[ -]video)\b|音乐视频|音乐短片/i;
+  const graphic = /歌词海报|纯文字|纯排版|\b(?:lyric[- ]poster|typography[- ]only|text[- ]only)\b/i;
+  const singleMedium = /纯(?:代码|动画|图形|CG)|只用代码|(?:不要|不用|不加|别用|禁止|无需)[^，。！？,.;!?\n]{0,8}(?:实拍|代码|合成|写实)|\b(?:(?:animation|live[- ]action|footage|code)[- ]only|fully animated|pure animation|(?:no|without|avoid|skip) (?:real |live[- ]action )?(?:footage|code|effects|compositing|live[- ]action))\b/i;
+  return mv.test(text) && !graphic.test(text) && !singleMedium.test(text);
 }
 
 // A sourcing suggestion may help before a clip exists. Never declare an asset ready here.
@@ -256,8 +265,15 @@ export function routeBrief(brief, catalog, availability) {
       ? ' Use permitted local recordings only. Stay offline.'
       : ' Find real footage and field recordings within the brief’s source limits. See references/installation.md#source-real-material.';
     result.note += ' Check provenance and rights. Match an action across a change of scale. See resources/techniques/adaptive-video-art/references/sound-led-montage.md.';
-  } else if (openLook && !hasPrimary && !tired && !result.reduced_motion && allowsLyricPoster(brief.prompt) &&
-      candidates.some(item => item.id === 'soft-type-reveals' && item.eligible)) {
+  }
+  const lyricTrial = openLook && !tired && !result.reduced_motion && allowsLyricMotion(brief.prompt) &&
+    candidates.some(item => item.id === 'soft-type-reveals' && item.eligible);
+  const hybrid = lyricTrial && (!hasPrimary || goals.includes('video-art') || requested.includes('adaptive-video-art')) &&
+    footage?.installed && !avoided.includes('adaptive-video-art') && allowsHybridMV(brief.prompt);
+  if (hybrid) {
+    result.note += ' For vocals, try animated lyric captions over filmed or photoreal action. Track a coded effect to the action. Accent one cleared word on the sung syllable and keep the line readable. See references/kinetic-lyrics.md#hybrid-vocal-mv.';
+    if (localOnly && !footageBrief) result.note += ' Use only permitted local material. Stay offline.';
+  } else if (lyricTrial && !hasPrimary && !footageBrief) {
     result.note += ' If the lyrics lead an energetic track, try lyric-poster first. Hold a bold word, carry its action into the scene and change the payoff on the refrain. See references/kinetic-lyrics.md#lyric-posters.';
   }
   if (!hasPrimary && !artDirection) result.requirements.push('Choose a product-specific primary scene; no generic hero fallback is selected.');

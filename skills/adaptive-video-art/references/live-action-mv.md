@@ -49,7 +49,7 @@ Mask weights, mix, confidence and reveal range from zero to one. The mix sets tr
 
 ## Direct the words and texture
 
-Use text only when the brief calls for it and the words are cleared. Set a line against the union of moving subject masks over its whole hold. Test the actual glyph bounds at phone size. For expressive lettering, shape the whole line once and reveal ink within those bounds so the line never recenters as words arrive. Map performed syllables to grapheme clusters, keep the phrase readable through a hold, and clear it on a breath. Check the silent cut for distracting motion.
+For an open vocal MV, try cleared lyric captions. Track one coded change to a visible action and accent a word when it is sung. Respect text-free directions and leave instrumental breaks clear. Set a line against the union of moving subject masks over its whole hold. Test the actual glyph bounds at phone size. For expressive lettering, shape the whole line once and reveal ink within those bounds so the line never recenters as words arrive. Map performed syllables to grapheme clusters, keep the phrase readable through a hold, and clear it on a breath. Check the silent cut for distracting motion.
 
 Grade before adding grain. Trial a difficult passage with and without restrained, temporally changing grain under the same delivery budget. Inspect gradients, thin strokes and shadow motion on the encoded copy. Reduce grain before sacrificing contour detail. Keep a clean version where texture adds no meaning.
 
