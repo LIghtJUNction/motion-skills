@@ -158,4 +158,4 @@ npm run validate
 
 The [reference pipeline](reference-pipeline.md) supports resumable processing of a reference inbox. The [Android probe](../tools/android/README.md) extracts lightweight previews on an authorized device. Private footage and analysis stay outside Git.
 
-Code, skill instructions and original vector studies use the [MIT license](../LICENSE). External media and fonts retain their own licenses.
+The [repository license](../LICENSE) covers authorized original code, skill instructions, and vector studies; [prior MIT grants](../LICENSE-MIT) and separate notices remain in effect. External media and fonts retain their own licenses.

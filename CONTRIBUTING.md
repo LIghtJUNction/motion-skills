@@ -79,4 +79,4 @@ For audio helpers, run `npm run check:audio` and the affected production/routing
 
 Commit text, code, and editable SVG assets. Keep generated PNG, audio, video, frame dumps, dependencies, and build output outside Git. Publish finished renders as release assets or authorized GitHub user attachments; neither needs a tracked media blob.
 
-Contributions are provided under the repository's MIT License. Use only assets that you can redistribute under compatible terms, and preserve any required notices for dependencies.
+New contributions are provided under the [repository license](LICENSE), to the extent you have the rights to license them. Prior MIT grants are preserved in [LICENSE-MIT](LICENSE-MIT). Use only assets that you can redistribute under compatible terms, and preserve any required notices for dependencies.

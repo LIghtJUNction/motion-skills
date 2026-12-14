@@ -94,6 +94,7 @@ export async function buildMasterResources(root = repository) {
     techniques.push({ id: child.id, version: child.version, entry: `techniques/${child.id}/REFERENCE.md`, files });
   }
   output.set('LICENSE', await readFile(join(root, 'LICENSE')));
+  output.set('LICENSE-MIT', await readFile(join(root, 'LICENSE-MIT')));
   output.set('manifest.json', Buffer.from(JSON.stringify({ schemaVersion: 1, catalogDigest: hash(JSON.stringify(catalog)), techniques }, null, 2) + '\n'));
   return { resources, output };
 }

@@ -32,4 +32,4 @@ The [reproducible integration study](production.md#reproduce-the-neutral-integra
 
 [iart.ai's inspected repository](https://github.com/iart-ai/motion-skills/blob/e8ba1f4eb2bcca3d1639d7545b9cd2bcfe4a3c6f/LICENSE) and the inspected iart.ai skill packages use MIT. Their verification workflow informed this implementation; their scripts and skill text are not vendored. Preserve the upstream copyright and license if later contributions copy substantial upstream material.
 
-Motion Skills retains its [MIT license](../LICENSE) for its own implementation. Research does not impose a shared visual template: each film still derives its subjects, story, composition, timing and sound from its brief.
+Motion Skills licenses its own implementation under the [repository license](../LICENSE), without changing [prior MIT grants](../LICENSE-MIT). Research does not impose a shared visual template: each film still derives its subjects, story, composition, timing and sound from its brief.
