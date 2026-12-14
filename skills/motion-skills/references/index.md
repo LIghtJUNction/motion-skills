@@ -4,7 +4,7 @@
 
 | Topic | Notes |
 | --- | --- |
-| Story | [Pacing](short-film.md) · [Surprise](surprise-design.md) · [Originality](originality.md) · [Action montages](scene-direction.md#direct-large-machines-and-action-montages) |
+| Story | [表达与情绪 · Emotion](expression-review.md#emotion) · [Pacing](short-film.md) · [Surprise](surprise-design.md) · [Originality](originality.md) · [Action montages](scene-direction.md#direct-large-machines-and-action-montages) |
 | Acting | [眼神戏 · Wordless close-up](../resources/techniques/elastic-character-performance/references/quiet-look.md) · [Weight and foot slip](character-direction.md) · [Performance](../resources/techniques/elastic-character-performance/REFERENCE.md) · [Acting with live footage](../resources/techniques/elastic-character-performance/references/live-action-comedy.md) |
 | Picture | [Art direction](art-direction.md) · [Styles](style-directions.md) · [Combinations](style-combinations.md) · [Camera and staging](scene-direction.md) · [Match cuts](match-joins.md) |
 | Promos | [Showreels](spectacle-promos.md) · [Software](scene-direction.md#direct-a-software-feature-tour) · [Explainers](explainer-production.md) · [Making-of](../resources/techniques/process-to-film/REFERENCE.md) |

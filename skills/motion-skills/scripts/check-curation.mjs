@@ -76,6 +76,24 @@ export function validateCuration(plan, record) {
     }
   }
   need(record.reviews?.visual?.status === 'complete', 'Included shots require completed encoded-frame visual review.');
+
+  // A collection of good shots can still lose the thought between them.
+  // Keep older records readable as drafts without inventing a viewing.
+  const expression = record.reviews?.expression;
+  if (expression === undefined || expression?.status === 'pending') {
+    pending.push('expression');
+    if (expression) need(text(expression.reason), 'Pending expression review needs its reason.');
+  } else if (expression?.status === 'complete') {
+    need(record.reviews?.playback?.status === 'complete', 'Expression review requires complete normal-speed playback.');
+    need(!pending.includes('audio'), 'Listen to the full mix before completing expression review.');
+    need(text(expression.retelling), 'Retell the film in everyday words after watching it.');
+    need(text(expression.shot) && ids.has(expression.shot), 'Expression review must identify a shot in the final plan.');
+    need(text(expression.connection), 'Describe which detail in that shot changed your understanding or feeling and why.');
+    need(text(expression.wording), 'Describe how the lines read or sounded, or what carried the thought without words.');
+  } else {
+    errors.push('Expression review must be complete or pending. Rework a failed cut and review the new render.');
+  }
+
   for (const removed of list(record.discarded)) {
     need(text(removed?.id) && !ids.has(removed.id), 'A discarded candidate must be identified and absent from the final plan.');
     need(text(removed?.reason) && text(removed?.evidence), 'A discarded candidate needs its observed reason and evidence.');
@@ -97,8 +115,10 @@ export function main(args = process.argv.slice(2)) {
       result.valid = false;
     }
   }
+  // A draft can be well formed while the film is still awaiting review.
   console.log(JSON.stringify({check: 'curation-record', ...result}, null, 2));
   if (!result.valid) process.exitCode = 1;
+  else if (videoPath && result.pending.length) process.exitCode = 2;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

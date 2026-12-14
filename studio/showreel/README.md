@@ -49,6 +49,6 @@ node tools/check-curation.mjs --plan studio/showreel/plan.json \
 python3 tools/publish-showreel.py --publish --assets dist/showreel
 ```
 
-The publisher verifies the reviewed file, encoded streams, GIF timing, complete decoding, clean source commit and uploaded asset digests before exposing the versioned Release. It accepts accurately recorded pending playback or listening scopes. It does not overwrite an asset with different bytes at an existing version.
+The publisher verifies the reviewed file, encoded streams, GIF timing, complete decoding, clean source commit and uploaded asset digests before exposing the versioned Release. Pending playback, listening or expression review stops publication. The historical record remains a draft under these checks. The publisher does not overwrite an asset with different bytes at an existing version.
 
 The [build workflow](../../.github/workflows/showreel-release.yml) retains its encoded output for review. An independently re-encoded file receives its own review record before publication. The public [v3 Release](https://github.com/LIghtJUNction/motion-skills/releases/tag/showreel-2026-12-08-v3) hosts the binary media and manifest; this directory contains editable source.

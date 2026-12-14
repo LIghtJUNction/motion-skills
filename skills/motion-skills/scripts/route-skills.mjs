@@ -41,45 +41,42 @@ function requestsFableStyle(brief) {
     /\bfable\b\s*(?:promo(?:tional)?(?:\s+(?:film|video))?|launch[- ]film)\s*(?:style|风格)/i.test(prompt);
 }
 
-// The two layers can be declined separately. Neither selects a primary technique.
-function pictureDefaults(brief, avoided) {
+// A named treatment can add advice, never a primary technique or an asset.
+function pictureAdvice(brief, avoided) {
   const text = [brief.prompt, brief.art_direction].join('\n').normalize('NFKC');
-  const omissions = [...text.matchAll(/(?:不要|不加|别用|别加|不用|不需要|禁止|无需|去掉|无(?=字|文字|特效|动效|代码|合成)|\b(?:no|without|avoid|omit|skip|don't|do not)\b)([^，。！？,.;!?\n]{0,42})/gi)]
+  const omissions = [...text.matchAll(/(?:不要|不加|别用|别加|别做|不用|不需要|禁止|无需|去掉|避免|无(?=字|文字|歌词|特效|动效|代码|合成)|\b(?:no|without|avoid|omit|skip|don't|do not)\b)([^，。！？,.;!?\n]{0,42})/gi)]
     .map(match => match[1].split(/但|只要|保留|需要|\b(?:but|keep|with)\b/i)[0]).join('\n');
-  const captions = !avoided.includes('soft-type-reveals') &&
-    !/纯画面|\b(?:(?:text|caption|subtitle)[- ]free|wordless)\b/i.test(text) &&
-    !/字幕|文字|字卡|^字|\b(?:text|words|captions?|subtitles?|typography)\b/im.test(omissions);
-  const effects = !/纯实拍|原片直出|\b(?:(?:live[- ]action|footage)[- ]only|(?:vfx|effects?)[- ]free)\b/i.test(text) &&
-    !/特效|动效|合成|代码|\b(?:vfx|effects|code|compositing)\b/i.test(omissions.replace(/(?:太多|过多|太强)的?(?:特效|动效)/g, ''));
-  const still = brief.reduced_motion || !effects || /低动态|少动效|减少动态|\breduced motion\b/i.test(text);
+  // Declining decorative type must not remove requested accessibility captions.
+  const artCaptions = /艺术字(?:幕)?|\bart captions?\b/i;
+  const allowText = !/纯画面|\b(?:(?:text|caption|subtitle)[- ]free|wordless)\b/i.test(text) &&
+    !/字幕|文字|字卡|^字|\b(?:text|words|captions?|subtitles?|typography)\b/im.test(omissions.replace(artCaptions, ''));
+  const allowType = allowText && !avoided.includes('soft-type-reveals');
+  const allowEffects = !/纯实拍|原片直出|\b(?:(?:live[- ]action|footage)[- ]only|(?:vfx|effects?)[- ]free)\b/i.test(text) &&
+    !/特效|动效|合成|代码|\b(?:vfx|effects?|code|compositing)\b/i.test(omissions);
+  const still = brief.reduced_motion || !allowEffects || /低动态|少[点用]?[特动]效|减少动态|\breduced motion\b/i.test(text);
+  const art = allowType && artCaptions.test(text) && !artCaptions.test(omissions);
+  const composite = allowEffects && /代码合成|代码特效|\b(?:coded compositing|programmed effects?|vfx)\b/i.test(text);
   let note = '';
-  if (captions) note += still
+  if (allowText && /无障碍字幕|\b(?:accessible|closed) captions?\b/i.test(text)) {
+    note += ' Preserve accessibility captions and leave time to read each line.';
+  }
+  if (art) note += still
     ? ' Use still art captions with a clear reading hold.'
     : ' Design art captions around the action and hold each line still for reading.';
-  if (effects) note += still
+  if (composite) note += still
     ? ' Use subtle coded compositing without extra motion.'
     : ' Tie coded compositing to a visible event, preserving foreground edges.';
-  if (captions) note += ' See references/kinetic-lyrics.md#art-captions.';
-  else if (effects) note += ' See references/vfx-compositing/production.md.';
-  return { captions, effects, note };
-}
+  if (art) note += ' See references/kinetic-lyrics.md#art-captions.';
+  else if (composite) note += ' See references/vfx-compositing/production.md.';
 
-// Suggest a trial for an open music video. Only a resolved goal can select it.
-function allowsLyricMotion(prompt = '') {
-  const text = prompt.normalize('NFKC');
-  const mv = /\b(?:mv|(?:music|lyrics?)[ -]video|kinetic lyrics)\b|音乐视频|音乐短片|歌词动画|动态歌词|歌词字幕特效|歌词海报/i;
-  const restrained = /纯音乐|纯器乐|纯实拍|无人声|清淡|舒缓|安静|低动态|\b(?:instrumental|quiet|gentle|calm|text[- ]free|wordless|live[- ]action[- ]only|no vocals|reduced motion)\b/i;
-  const noType = /(?:不要|不加|别用|不用|不需要|禁止|别加|无需|无)[^，。！？,.;!?\n]{0,8}(?:字|歌词|海报|特效)|\b(?:no|without|avoid|omit|skip)\b[^,.;!?\n]{0,18}\b(?:text|words|lyrics?|captions?|subtitles?|type|typography|posters?|effects)\b/i;
-  return mv.test(text) && !restrained.test(text) && !noType.test(text);
-}
-
-// Keep graphic lettering and single-medium requests independent of the composite trial.
-function allowsHybridMV(prompt = '') {
-  const text = prompt.normalize('NFKC');
-  const mv = /\b(?:mv|music[ -]video)\b|音乐视频|音乐短片/i;
-  const graphic = /歌词海报|纯文字|纯排版|\b(?:lyric[- ]poster|typography[- ]only|text[- ]only)\b/i;
-  const singleMedium = /纯(?:代码|动画|图形|CG)|只用代码|(?:不要|不用|不加|别用|禁止|无需)[^，。！？,.;!?\n]{0,8}(?:实拍|代码|合成|写实)|\b(?:(?:animation|live[- ]action|footage|code)[- ]only|fully animated|pure animation|(?:no|without|avoid|skip) (?:real |live[- ]action )?(?:footage|code|effects|compositing|live[- ]action))\b/i;
-  return mv.test(text) && !graphic.test(text) && !singleMedium.test(text);
+  const poster = /歌词海报|\blyric[- ]posters?\b/i.test(text);
+  const lyrics = allowType && !still && !/歌词|海报|\b(?:lyrics?|posters?)\b/i.test(omissions) &&
+    !/纯音乐|纯器乐|无人声|\b(?:instrumental|no vocals)\b/i.test(text) &&
+    (poster || /歌词动画|动态歌词|歌词字幕特效|\b(?:lyrics?[- ]video|kinetic lyrics|animated lyrics?(?: captions?)?)\b/i.test(text));
+  const hybrid = !poster && /实拍|真实风|写实|\b(?:filmed|photoreal|live[- ]action|real footage)\b/i.test(text) &&
+    !/纯(?:代码|动画|图形|CG|文字|排版)|只用代码|\b(?:(?:animation|code|text|typography)[- ]only|fully animated|pure animation)\b/i.test(text) &&
+    !/实拍|写实|\b(?:footage|live[- ]action)\b/i.test(omissions);
+  return { note, lyrics, poster, hybrid };
 }
 
 // A sourcing suggestion may help before a clip exists. Never declare an asset ready here.
@@ -241,7 +238,8 @@ export function routeBrief(brief, catalog, availability) {
     }
     return result;
   }
-  const finish = pictureDefaults(brief, avoided);
+  result.note += ' First, say in one conversational sentence what changes in the viewer’s understanding or feelings and which detail causes it. Rework any cut that loses the thought or the emotional thread. Make spoken lines clear on first hearing. Drop effects that add nothing. See references/expression-review.md#emotion.';
+  const finish = pictureAdvice(brief, avoided);
   result.note += finish.note;
   if (hasStyle && styleMatches.length !== 1) {
     result.requirements.push(styleMatches.length
@@ -254,7 +252,7 @@ export function routeBrief(brief, catalog, availability) {
   const openLook = !hasStyle && !artDirection && !namedStyle;
   const tired = reportsStyleFatigue(brief.prompt);
   if (openLook) {
-    result.note += ' Where the look is open, start with the subject’s motion, materials or graphics. Keep any anime or cartoon accent brief and optional. Avoid the recurring gold silhouettes and halo stage. Skip electric tech-blue cityscapes unless explicitly requested. For a remake, change the setting, action and camera path.';
+    result.note += ' Where the look is open, choose the action and setting that make that change clear. Keep any anime or cartoon accent brief and optional. Avoid the recurring gold silhouettes and halo stage. Skip electric tech-blue cityscapes unless explicitly requested. For a remake, change the setting, action and camera path.';
   }
   if (tired) {
     result.note += ' Preserve explicit requests. Rebuild the action, viewpoint and ending before adding effects. Compare moving passages without titles or sound using references/taste-curation.md#style-fatigue.';
@@ -290,16 +288,19 @@ export function routeBrief(brief, catalog, availability) {
       ? ' Use permitted local recordings only. Stay offline.'
       : ' Find real footage and field recordings within the brief’s source limits. See references/installation.md#source-real-material.';
     result.note += ' Check provenance and rights. Match an action across a change of scale. See resources/techniques/adaptive-video-art/references/sound-led-montage.md.';
+  } else if (localOnly) {
+    result.note += ' Use only permitted local material. Stay offline.';
   }
-  const lyricTrial = finish.captions && finish.effects && openLook && !tired && !result.reduced_motion && allowsLyricMotion(brief.prompt) &&
+  const lyricTrial = finish.lyrics && openLook && !tired &&
     candidates.some(item => item.id === 'soft-type-reveals' && item.eligible);
-  const hybrid = lyricTrial && (!hasPrimary || goals.includes('video-art') || requested.includes('adaptive-video-art')) &&
-    footage?.installed && !avoided.includes('adaptive-video-art') && allowsHybridMV(brief.prompt);
+  const hybrid = lyricTrial && finish.hybrid && (!hasPrimary || goals.includes('video-art') || requested.includes('adaptive-video-art')) &&
+    footage?.installed && !avoided.includes('adaptive-video-art');
   if (hybrid) {
-    result.note += ' For vocals, try animated lyric captions over filmed or photoreal action. Track a coded effect to the action. Accent one cleared word on the sung syllable and keep the line readable. See references/kinetic-lyrics.md#hybrid-vocal-mv.';
-    if (localOnly && !footageBrief) result.note += ' Use only permitted local material. Stay offline.';
+    result.note += ' Anchor animated lyric captions to the filmed or photoreal action. Accent one cleared word on the sung syllable and keep the line readable. See references/kinetic-lyrics.md#hybrid-vocal-mv.';
   } else if (lyricTrial && !hasPrimary && !footageBrief) {
-    result.note += ' If the lyrics lead an energetic track, try lyric-poster first. Hold a bold word, carry its action into the scene and change the payoff on the refrain. See references/kinetic-lyrics.md#lyric-posters.';
+    result.note += finish.poster
+      ? ' For the lyric-poster, let a word carry the action and change its payoff on the refrain. See references/kinetic-lyrics.md#lyric-posters.'
+      : ' Time cleared lyrics to the sung phrase and keep the line readable. See references/kinetic-lyrics.md#plan-a-phrase.';
   }
   if (wantsMontage || footageBrief || hybrid || goals.includes('video-art') ||
       requested.includes('adaptive-video-art') || assets.some(a => ['source-video', 'material-footage', 'tracked-footage'].includes(a.type)) ||

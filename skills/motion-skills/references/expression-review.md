@@ -2,6 +2,32 @@
 
 Read this before choosing a storyboard and again when curating the encoded result. Apply it to product films, abstract showcases and new technique demonstrations. For a sensory film, a perceptible change, tension or visual joke can be the purpose. For an explanation, preserve the facts and labels needed to understand the mechanism.
 
+## Emotion
+
+**把片子讲给一个没看过的人听。** 先说出你在意的事，再找一个会让人改变看法的细节。删掉“电影感”“治愈”“燃”这些词，剩下的话还能说到人心里吗？把这句话留在创作笔记里。允许观众有自己的理解，别在片尾公布答案。
+
+再往下问一句。说“大家都很忙”，谁为此错过了什么？说“这个工具省了半小时”，这半小时后来拿来做什么了？说“他终于赢了”，他在台下找谁？挑一个与题材有关、能拍出来的答案。换个主题也照样能用的漂亮话，删掉。
+
+### 同样拍一个人下楼
+
+只拍长廊、雨夜、背影，镜头穿过几层楼，灯光随鼓点炸开，最后写上“总有人默默爱你”。遮住这行字，连谁在惦记谁都看不出来。这版退回分镜。
+
+换个拍法。爸爸说“我就不送了啊”，关上门。女儿轻轻一跺脚，楼道灯亮了。她蹲下系鞋带，灯又灭了。手还没腾出来，门里传来爸爸夸张的一声咳嗽。灯亮了。她扭头看了眼那扇关着的门。
+
+第一次亮灯，大家知道这灯靠声音开。第二次，才听得出爸爸一直没走。咳嗽声隔着门，灯光落在还没系完的鞋带上。试着删掉第一次亮灯，再试着让音乐盖住咳嗽，看看哪里开始读不懂。留住有用的声音，省掉扫光和片尾那句话。
+
+### 换一种片子，换一种问法
+
+- **解说和产品演示**　观众卡在哪一步？假设画面里有人错过末班车，试着把“优化夜间出行体验”说成“以前我九点下班，末班车八点五十就走了。现在还有一趟九点半的。”把两版时刻表的同一行对齐，让人自己看出这四十分钟值在哪儿。例子是虚构的，实片用核实过的时间和说话人，别编采访。
+- **无字片、抽象片和 MV**　哪一处变化让先前的画面有了另一层意思？两串光点一直错拍，快碰上时，一串第一次停下来等了等。留出那一拍，试试观众能否读出“等”。不必加人物、旁白或反转。特效本身承担表达时，比较强弱两版，保住关键动作。
+
+### 从观众这边再剪一遍
+
+1. **顺着看。** 每段结束时，说说自己正在等什么。下一段可以回答、追问或故意让人等一会儿。只有形状对上、意思没接上，就回到最早跳掉的地方。调换两段也毫无损失时，检查是否在重复同一个意思。单镜头看动作前后，安静的停留也可以有分量。
+2. **说着听。** 对一个具体的人把整段话讲一遍。先说谁做了什么，再解释必要的词。遇到一口气说不完、听不出“它”指谁、得倒回去读字幕才懂的地方，拆句或换说法。保留限定条件和引用原意。对白可以有潜台词，画面已经给的答案别再念一遍。
+3. **做减法。** 在同样的大小和音量下看最满的一段，拿掉可选的光效、转场或煽情配乐，逐项比较。精细度用在光落在哪儿、声音从哪儿来、反应晚多久。越做越抢眼却没多看懂、没多感到什么，就用轻的那版。保留必要的字幕、单位和声音线索。
+4. **先复述，再对照。** 正常速度完整看完，先用自己的话记下发生了什么、哪一刻改了想法或感受，再对照原意。只说得出画面漂亮、靠作者补讲才明白、情绪突然被音乐推走，任何一项都要返工。回到最早缺失的动作、依据或停顿，重剪后连着前后再看。自己复看就写自己的观察，没做观众测试就别替观众下结论。
+
 ## Start with the viewer's experience
 
 Write one internal sentence per passage about what the viewer should notice or feel. A contribution can accumulate across shots or emerge through the relationship between image and words. Use the production plan's existing purpose, evidence and focal-subject notes. Keep this direction off screen. A skill name, a rendering method or words such as “innovation,” “energy” and “possibility” do not describe an event.
@@ -26,7 +52,7 @@ Treat the layers independently. Polished letters cannot repair empty copy; remov
 
 ## Decide what wording earns space
 
-Use [art captions](kinetic-lyrics.md#art-captions) as part of the action in visual promos. Omit explanatory narration, running commentary and recurring corner labels by default. Keep technique names, method coverage, shot numbers and production commentary in off-screen records.
+Try [art captions](kinetic-lyrics.md#art-captions) if the words participate in the action. Omit explanatory narration, running commentary and recurring corner labels by default. Keep technique names, method coverage, shot numbers and production commentary in off-screen records.
 
 Retain text when the brief needs it: real UI, a necessary fact or unit, requested accessibility captions, identity, a useful action, or letters whose form and transformation are themselves the subject. Do not invent a tutorial purpose to keep an unwanted explanation layer. A moving paragraph still creates a reading task.
 

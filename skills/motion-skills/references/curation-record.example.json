@@ -22,6 +22,10 @@
     "audio": {
       "status": "pending",
       "reason": "No listening review is recorded in this example."
+    },
+    "expression": {
+      "status": "pending",
+      "reason": "The sampled fold shows the hinge. Its timing and the feeling of the whole passage still need playback."
     }
   },
   "shots": [

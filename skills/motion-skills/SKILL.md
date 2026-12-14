@@ -8,7 +8,19 @@ disable-model-invocation: true
 
 When copying, modifying, or redistributing the skill itself, read the [bundled license](resources/LICENSE) and [upstream feedback rules](https://github.com/LIghtJUNction/motion-skills/blob/main/AGENTS.md). Ordinary use to create a film does not require a notice.
 
-For quiet landscape films and reflective travel MVs (风景抒情、黑沙滩、旷野孤独感), use the landscape edit below before the general caption and vocal MV defaults. Follow explicit framing, text and sound requests.
+## 先想清楚，再动起来 · Emotion
+
+**新片和重剪都要过这一关。** 动作再流畅、空间再深、特效再漂亮，如果看完只记得效果，整段返工。先读[表达与复看](references/expression-review.md#emotion)。
+
+- **开拍前**，用一句家常话说清观众会从哪个细节看懂什么，为什么会在意。写给自己看。只说“孤独、震撼、高级”就先重想。解说可以让人恍然大悟，无字片也能让人会心一笑。
+- **粗剪时**，顺着观众的念头剪。上一刻让人在意什么，下一刻拿什么回应？先让人看清原因，再给反应留时间。刻意留白也要有线索。意思跳了就改顺序、补细节或删镜头，别拿转场和配乐硬接。
+- **写台词和字幕时**，想象你在跟一个人说话。念起来拗口就重写，保留事实、必要术语和引用原意。无字片别补金句。
+- **做特效时**，把功夫花在观众需要看清的细节上。拿掉装饰再看一遍，意思和感受没损失就删掉。效果本身承担表达时，试到刚好能看懂的力度。
+- **交付前**，按正常速度从头看一遍，有声就听完整混音。先不看创作说明，试着复述，再指出哪个瞬间改变了感受。讲不清就返工，没看完就标待审。用[成片检查](references/taste-curation.md#bind-the-decision-to-the-deliverable)核对记录。
+
+## Choose the treatment
+
+For quiet landscape films and reflective travel MVs (风景抒情、黑沙滩、旷野孤独感), use the landscape edit below. Follow explicit framing, text and sound requests.
 
 **风景抒情 · Landscape edit**
 
@@ -18,7 +30,7 @@ For quiet landscape films and reflective travel MVs (风景抒情、黑沙滩、
 - If lyrics belong, set a quiet line low inside the picture, with a smaller translation only when needed. Change by phrase. Keep the horizon clear and ignore player overlays. Carry a little of the outgoing surf across the cut when the mix permits.
 - Preview at phone size with sound and type off. Can you follow the line across the cut and feel what disappeared on the return? If the walker vanishes into the ground, change the take or local contrast. Restore type and check readability over moving highlights.
 
-For other new videos, default to [艺术字幕与代码合成 · art captions and coded effects](references/kinetic-lyrics.md#art-captions). Time the lettering and a scene change to the same action. Respect explicit text, effects and picture limits.
+Try [艺术字幕与代码合成 · art captions and coded effects](references/kinetic-lyrics.md#art-captions) individually when requested or when a specific detail gains meaning. Preserve accessibility captions and explicit limits.
 
 For real footage and photos, [screen the originals](references/installation.md#screen-footage). Reject clichés and previously used material. Prefer recent captures from places familiar to the audience in the film’s language. Use older material only when the story requires it. Record only the final selections.
 
@@ -38,7 +50,7 @@ node scripts/motion.mjs demo score /tmp/stems
 
 For travel, craft and place portraits, strongly favor [声画蒙太奇 · sound-led montage](resources/techniques/adaptive-video-art/references/sound-led-montage.md). [Find real footage and field recordings](references/installation.md#source-real-material) before storyboarding. Let a sound lead across a cut, keep one shape or motion in view and reveal a new scale. Follow explicit style and source limits.
 
-For an open vocal MV, use [真实风与代码合成 · animated lyric captions](references/kinetic-lyrics.md#hybrid-vocal-mv). Ground a coded change in a filmed or photoreal action. Accent a cleared word on the sung syllable and keep the line readable. Honor requests for no text or a specific medium.
+For a vocal MV, listen for where a repeated line changes meaning. Let the picture answer it. For a brief that pairs realistic action with animated lyrics, see [真实风与代码合成](references/kinetic-lyrics.md#hybrid-vocal-mv).
 
 For a graphic MV led by the words, try [歌词海报 · lyric posters](references/kinetic-lyrics.md#lyric-posters) first. Give a word the main action and vary its payoff on the refrain. [Time the reading line by phrase](references/kinetic-lyrics.md#plan-a-phrase).
 

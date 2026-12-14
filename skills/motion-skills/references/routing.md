@@ -2,7 +2,7 @@
 
 The model reads the brief, inspects assets and chooses the argument before locking a technique for an open production brief. Subject matches are recommendations, not implicit style requests. For an original or mixed premise, pass `art_direction` without inventing an explicit `style`; include only goals that serve the chosen treatment. An explicitly requested style, exclusions and asset prerequisites retain their existing behavior. The local helper makes missing prerequisites and unavailable packages visible. It uses semantic goals supplied by the model. Resolve named visual directions through catalog IDs, display names and `style_aliases`; the Fable production prompt also retains its explicit-language trigger. Product names alone do not choose a visual treatment.
 
-For new pictures, the router suggests [art captions and coded compositing](kinetic-lyrics.md#art-captions) independently. Honor a request to omit either layer. Check [recent, unused footage](installation.md#screen-footage) against the audience and story location before declaring it available. These suggestions add no primary technique or asset declaration.
+For a new cut, the router starts with [what changes for the viewer](expression-review.md#emotion). Requests for [art captions and coded compositing](kinetic-lyrics.md#art-captions) can add separate suggestions. Keep accessible captions readable even when decorative type is excluded. Check [recent, unused footage](installation.md#screen-footage) against the audience and story location before declaring it available. These suggestions add no primary technique or asset declaration.
 
 ## Brief input
 
@@ -70,7 +70,7 @@ The authoring child decides what reference material and validations the new tech
 | `character-dance` | `character-plan`, `character-rig` or `performance-contract` | Stage entrances, weight shifts, shared accents and recovery. Choose the look separately and inspect the actual animation controls. |
 | `character-dialogue` | `character-plan`, `character-rig` or `performance-contract` | Direct the speaker and listener through an original comic exchange; use with `dialogue-voice` and actual selected-take timing |
 | `dialogue-voice` | `production-plan`, `edited-video`, `finished-video` or `animatic` | Cast and direct audible character dialogue, preserve reply gaps and align reactions, mouth activity and captions; use with `character-dialogue` during new-film production |
-| `lyric-poster` | Approved lyric text and phrasing from the selected vocal take | Let a word carry the action in a [graphic MV](kinetic-lyrics.md#lyric-posters). On open MV briefs the note suggests this trial without selecting a primary scene. Supply the goal once the words lead the film. |
+| `lyric-poster` | Approved lyric text and phrasing from the selected vocal take | Let a word carry the action in a [graphic MV](kinetic-lyrics.md#lyric-posters). The note suggests a poster for explicit poster requests. Supply the goal once the words lead the film. |
 | `subtitle-collage` | Inspected wording, attribution and selected takes for spoken interviews | Make the words primary across a text-led essay or interview. Use supporting captions for a picture-led scene. |
 | `typography` | Final copy in the brief | Support a message without becoming the film's universal main effect |
 | `voiceover`, `sound-design` or `captions` | `production-plan`, `edited-video`, `finished-video` or `animatic` | Design spoken phrasing, action-linked sounds, music and deliberate quiet from semantic events; choose only the layers the brief needs |
@@ -159,7 +159,7 @@ Use the production track to drive the pictures. Choose `soundtrack` separately w
 
 For 文旅宣传片, 真实素材 or a portrait of a craft, first try [sound-led montage](../resources/techniques/adaptive-video-art/references/sound-led-montage.md). [Source the missing material](installation.md#source-real-material) before declaring `source-video` available. Use `style: "声画蒙太奇"` or `style: "sound-led montage"` with `video-art` for this edit. Honor local-only and no-footage briefs. Routing is offline.
 
-For an open vocal MV, try [真实风与代码合成 and animated lyric captions](kinetic-lyrics.md#hybrid-vocal-mv). Use `video-art` for inspected footage and `typography` for supporting lyrics. A photoreal scene built in code can remain an original direction. Keep source limits and check the lyric text against the chosen vocal edit.
+For a vocal MV, listen to what changes when a line returns. Use [phrase timing](kinetic-lyrics.md#plan-a-phrase) for animated lyrics and [真实风与代码合成](kinetic-lyrics.md#hybrid-vocal-mv) when the request pairs them with filmed or realistic action. Use `video-art` for inspected footage and `typography` for supporting lyrics. A photoreal scene built in code can remain an original direction. Keep source limits and check the lyric text against the chosen vocal edit.
 
 For `实拍 MV`, `实拍MV`, `胶片感 MV`, `双重曝光 MV` or `live-action music video`, use [live-action music videos](../resources/techniques/adaptive-video-art/references/live-action-mv.md) with `video-art` and inspected production footage. A locked song constrains the picture edit. Use `score-existing` only when changing sound on fixed picture. A song alone cannot satisfy the visual prerequisite.
 

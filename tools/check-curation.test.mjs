@@ -128,10 +128,51 @@ const checkFailure = (record, pattern) => {
   assert.match(result.errors.join('\n'), pattern);
 };
 
-test('honest pending playback and listening remain explicit', () => {
+const reviewed = () => {
+  const record = fresh();
+  record.reviews.playback = {status: 'complete', method: 'complete-normal-speed', evidence: 'The hinge holds through the turn.'};
+  record.reviews.audio = {status: 'complete', method: 'heard-full-mix', evidence: 'The rustling stops just before the fold.'};
+  record.reviews.expression = {
+    status: 'complete', shot: 'fold',
+    retelling: 'I thought the paper had torn. The two halves still move together.',
+    connection: 'The lifted corner tugs the other half along the crease, so I can see they are still attached.',
+    wording: 'The tug answers the question without speech or labels.',
+  };
+  return record;
+};
+
+test('earlier records remain readable with expression review pending', () => {
   const result = validateCuration(plan, fresh());
   assert.equal(result.valid, true);
-  assert.deepEqual(result.pending, ['playback', 'audio']);
+  assert.deepEqual(result.pending, ['playback', 'audio', 'expression']);
+});
+test('a whole-film finding needs playback, the mix, a real shot and a plain retelling', () => {
+  assert.deepEqual(validateCuration(plan, reviewed()), {valid: true, errors: [], pending: []});
+  for (const scope of ['playback', 'audio']) {
+    const record = reviewed();
+    record.reviews[scope] = fresh().reviews[scope];
+    checkFailure(record, /normal-speed playback|full mix/);
+  }
+  for (const key of ['retelling', 'connection', 'wording', 'shot']) {
+    const record = reviewed();
+    record.reviews.expression[key] = key === 'shot' ? 'deleted' : '  ';
+    checkFailure(record, /Retell|detail|lines|final plan/);
+  }
+});
+test('polished individual shots cannot override a failed or unperformed expression review', () => {
+  const record = reviewed();
+  record.reviews.expression = {status: 'rework', reason: 'Only the glow registered. The fold got lost.'};
+  checkFailure(record, /Rework/);
+  record.reviews.expression = {status: 'pending'};
+  checkFailure(record, /needs its reason/);
+  record.reviews.expression.reason = 'The new cut awaits review.';
+  assert.deepEqual(validateCuration(plan, record).pending, ['expression']);
+});
+test('a silent single shot can carry a complete thought without copy or music', () => {
+  const record = reviewed();
+  record.reviews.audio = {status: 'not-applicable', reason: 'Silent study.'};
+  assert.deepEqual(validateCuration({...plan, video: {audio: 'forbidden'}}, record),
+    {valid: true, errors: [], pending: []});
 });
 test('every included shot needs review coverage', () => {
   const record = fresh(); record.shots = [];
@@ -172,12 +213,19 @@ test('CLI binds the review to the supplied file and rejects changed bytes', () =
   try {
     const media = join(directory, 'encoded-fixture.txt');
     const planPath = join(directory, 'plan.json'), reviewPath = join(directory, 'review.json');
-    const record = fresh(), bytes = Buffer.from('fixture for file identity, not media decoding');
+    const record = reviewed(), bytes = Buffer.from('fixture for file identity, not media decoding');
+    const expression = record.reviews.expression;
+    delete record.reviews.expression;
     record.artifact.sha256 = createHash('sha256').update(bytes).digest('hex');
     writeFileSync(media, bytes);
     writeFileSync(planPath, JSON.stringify(plan)); writeFileSync(reviewPath, JSON.stringify(record));
     const run = () => spawnSync(process.execPath, [fileURLToPath(new URL('./check-curation.mjs', import.meta.url)),
       '--plan', planPath, '--review', reviewPath, '--video', media], {encoding: 'utf8'});
+    const pending = run();
+    assert.equal(pending.status, 2);
+    assert.deepEqual(JSON.parse(pending.stdout).pending, ['expression']);
+    record.reviews.expression = expression;
+    writeFileSync(reviewPath, JSON.stringify(record));
     assert.equal(run().status, 0);
     writeFileSync(media, 'changed render bytes');
     const changed = run();

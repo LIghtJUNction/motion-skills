@@ -26,33 +26,46 @@ test('open briefs avoid electric tech-blue cityscapes and retain explicit art di
   assert.doesNotMatch(route({prompt: 'MV', mode: 'score-existing'}).note, /tech-blue cityscapes/);
 });
 
-test('new pictures default to art captions and compositing independently of style and sourcing', () => {
-  for (const brief of [{prompt:'做一支安静的微电影'}, {style:'折纸'}, {art_direction:'a tactile close-up'}]) {
-    assert.match(route(brief).note, /art captions.*coded compositing/);
+const decoration = /art captions|coded compositing|kinetic-lyrics|lyric-poster|animated lyric captions|coded effect/;
+
+test('production starts with a change the viewer can follow, including styled and quiet films', () => {
+  for (const brief of [
+    {prompt: '做一支安静的微电影'}, {prompt: '做一支好看的解说视频'}, {style: '折纸'},
+    {art_direction: 'a tactile close-up'}, {reduced_motion: true}, {goals: ['video-art']},
+  ]) {
+    const {note} = route(brief);
+    assert.match(note, /one conversational sentence.*understanding or feelings.*detail/);
+    assert.match(note, /Rework.*emotional thread.*first hearing.*Drop effects.*expression-review\.md#emotion/);
+    assert.doesNotMatch(note, decoration);
   }
-  const shots = route({goals:['video-art'], prompt:'只用本地素材做文旅片'});
-  assert.match(shots.note,/stock clichés.*prior use.*recent captures.*language region.*archives/);
-  assert.match(shots.note,/Stay offline/);
-  assert.equal(shots.blocked_goals[0].goal,'video-art');
-  for (const prompt of ['不要字幕', '无字版 MV', 'a film without any on-screen text', 'caption-free film']) {
-    assert.doesNotMatch(route({prompt}).note, /art captions|hybrid-vocal-mv/);
-    assert.match(route({prompt}).note, /coded compositing/);
+  for (const mode of ['score-existing', 'publish-existing', 'preview-existing', 'list', 'create-skill']) {
+    const {note} = route({mode, prompt: '实拍宣传片，加艺术字幕和代码合成'});
+    assert.doesNotMatch(note, /#emotion|screen-footage/);
+    assert.doesNotMatch(note, decoration);
   }
-  for (const prompt of ['做个视频，不加特效', '只要纯实拍', 'Make a film without VFX']) {
-    assert.doesNotMatch(route({prompt}).note, /coded compositing/);
-    assert.match(route({prompt}).note, /still art captions/);
+});
+
+test('accessibility, art captions and compositing are independent requests', () => {
+  for (const prompt of ['保留无障碍字幕，不要太多特效', '不要艺术字幕，保留无障碍字幕', 'No art captions, keep closed captions']) {
+    const {note} = route({prompt});
+    assert.match(note, /accessibility captions/);
+    assert.doesNotMatch(note, decoration);
   }
-  for (const prompt of ['不要字幕和特效', 'MV without text or effects']) {
-    assert.doesNotMatch(route({prompt}).note,/art captions|coded compositing|hybrid-vocal-mv/);
+  for (const prompt of ['不要字幕和特效', '只要纯实拍', '少特效', 'MV without text or effects',
+    '不要艺术字幕和代码合成', 'Make a film without VFX', 'caption-free film', '做一个视频，保留对白字幕']) {
+    assert.doesNotMatch(route({prompt}).note, decoration, prompt);
   }
-  assert.match(route({prompt:'保留无障碍字幕，不要太多特效'}).note, /art captions.*coded compositing/);
-  assert.doesNotMatch(route({art_direction:'text-free'}).note, /art captions/);
-  assert.match(route({prompt:'做一支实拍短片'}).note, /screen-footage/);
-  assert.match(route({reduced_motion:true}).note,/still art captions.*without extra motion/);
-  assert.doesNotMatch(route({avoid_skills:['soft-type-reveals']}).note, /art captions/);
-  for (const mode of ['score-existing','publish-existing','preview-existing','list','create-skill']) {
-    assert.doesNotMatch(route({mode,prompt:'实拍宣传片'}).note, /art captions|coded compositing|screen-footage/);
-  }
+  const type = route({prompt: '艺术字幕，不加特效'}).note;
+  assert.match(type, /still art captions/);
+  assert.doesNotMatch(type, /coded compositing/);
+  const effect = route({prompt: '无字幕，用代码合成'}).note;
+  assert.match(effect, /coded compositing/);
+  assert.doesNotMatch(effect, /art captions/);
+  assert.match(route({art_direction: 'art captions and coded compositing', reduced_motion: true}).note,
+    /still art captions.*without extra motion/);
+  assert.match(route({prompt: '加艺术字幕，少用特效'}).note, /still art captions/);
+  assert.doesNotMatch(route({prompt: '艺术字幕', art_direction: 'text-free'}).note, decoration);
+  assert.doesNotMatch(route({prompt: '艺术字幕', avoid_skills: ['soft-type-reveals']}).note, decoration);
 });
 
 test('suggest sourcing before the edit without authorizing media or overriding a brief', () => {
@@ -70,6 +83,8 @@ test('suggest sourcing before the edit without authorizing media or overriding a
   const wish = { prompt: '城市形象片', goals: ['video-art'], assets: [asset('source-video', 'planned')] };
   assert.equal(route(wish).blocked_goals[0].goal, 'video-art');
   assert.match(route(wish).note, /Find real footage/);
+  assert.match(route({prompt: '做一支实拍短片'}).note, /screen-footage/);
+  assert.match(route(wish).note, /stock clichés.*prior use.*recent captures.*language region.*archives/);
   assert.match(route({style: 'sound-led montage'}).note, /#source-real-material/);
   for (const change of [
     { style: '折纸' }, { art_direction: 'one continuous take' }, { avoid_skills: ['adaptive-video-art'] },
@@ -81,24 +96,34 @@ test('suggest sourcing before the edit without authorizing media or overriding a
   assert.doesNotMatch(routeBrief(wish, catalog, []).note, /sound-led montage/);
 });
 
-test('open MVs suggest a composite and timed captions without assuming footage or words', () => {
-  for (const prompt of ['做一个酷炫的ＭＶ', '给这首日语歌做MV，要酷', 'Make a music video', '用真实素材剪个 MV']) {
+test('open MVs keep source constraints without assuming lyrics or effects', () => {
+  for (const prompt of ['做一个酷炫的ＭＶ', '给这首日语歌做MV，要酷', 'Make a music video', '用真实素材剪个 MV',
+    '无字版 MV', 'a film without any on-screen text', '实拍 MV', '给纯音乐做MV', '唱得很轻，做一支好看的MV']) {
     const result = route({ prompt });
-    assert.match(result.note, /animated lyric captions.*photoreal.*coded effect.*sung syllable.*#hybrid-vocal-mv/);
-    assert.doesNotMatch(result.note, /lyric-poster first/);
+    assert.doesNotMatch(result.note, decoration, prompt);
     assert.deepEqual(result.proposals, []);
     assert(result.requirements.some(item => item.includes('primary scene')));
   }
   const mv = {prompt: '只用本地素材做MV'};
   assert.match(route(mv).note, /Stay offline/);
   const planned = route({...mv, goals: ['video-art'], assets: [asset('source-video', 'planned')]});
-  assert.match(planned.note, /#hybrid-vocal-mv/);
+  assert.match(planned.note, /Stay offline/);
+  assert.doesNotMatch(planned.note, decoration);
   assert.equal(planned.blocked_goals[0].goal, 'video-art');
+});
+
+test('pair animated lyrics with real imagery only when both are requested', () => {
+  const mv = {prompt: '只用本地素材做实拍 MV，配动态歌词'};
+  const result = route(mv);
+  assert.match(result.note, /Stay offline.*animated lyric captions.*photoreal.*sung syllable.*#hybrid-vocal-mv/);
+  assert.doesNotMatch(result.note, /coded compositing|lyric-poster/);
+  assert.deepEqual(result.proposals, []);
+  assert.match(route({prompt: 'Live-action music video with animated lyrics and coded compositing'}).note,
+    /coded compositing.*#hybrid-vocal-mv/);
   for (const change of [
-    {prompt: '给纯音乐做MV'}, {prompt: '纯实拍 MV'}, {prompt: '纯代码 MV'}, {prompt: '纯动画MV'},
-    {prompt: '音乐视频，无字幕'}, {prompt: 'MV，不要实拍'}, {prompt: 'MV，不加特效'},
-    {prompt: 'instrumental music video'}, {prompt: 'Make an animation-only music video'},
-    {prompt: 'music video without subtitles'}, {prompt: '做歌词海报MV'}, {prompt: '做文旅宣传片'},
+    {prompt: '给纯音乐做实拍MV，配动态歌词'}, {prompt: '纯实拍 MV，动态歌词'}, {prompt: '动态歌词 MV，不要实拍'},
+    {prompt: '写实 MV，动态歌词，无字幕'}, {prompt: '写实 MV，动态歌词，不加特效'}, {prompt: '实拍 MV，低动态，动态歌词'},
+    {prompt: 'instrumental live-action music video with animated lyrics'}, {prompt: '做实拍歌词海报MV'},
     {avoid_skills: ['adaptive-video-art']}, {avoid_skills: ['soft-type-reveals']},
     {style: '折纸'}, {art_direction: 'ink'}, {reduced_motion: true}, {mode: 'score-existing'},
     {goals: ['lyric-poster']}, {mode: 'preview-existing'}, {mode: 'publish-existing'},
@@ -106,25 +131,28 @@ test('open MVs suggest a composite and timed captions without assuming footage o
   assert.doesNotMatch(routeBrief(mv, catalog, []).note, /#hybrid-vocal-mv/);
 });
 
-test('graphic and type-led briefs retain the lyric poster trial', () => {
-  for (const prompt of ['做一个歌词海报ＭＶ', '给这首歌做动态歌词', 'Make a punchy lyric video', '做歌词字幕特效']) {
+test('timed lyrics and lyric posters follow distinct requests and respect exclusions', () => {
+  for (const prompt of ['给这首歌做动态歌词', 'Make a punchy lyric video', '做歌词字幕特效', '做 MV 配歌词动画']) {
     const result = route({ prompt });
-    assert.match(result.note, /lyric-poster first/);
+    assert.match(result.note, /#plan-a-phrase/);
+    assert.doesNotMatch(result.note, /lyric-poster|#hybrid-vocal-mv|coded compositing/);
     assert.deepEqual(result.proposals, []);
     assert(result.requirements.some(item => item.includes('primary scene')));
   }
-  const mv = { prompt: '做一个MV' };
+  const mv = { prompt: '做一个歌词海报ＭＶ' };
+  assert.match(route(mv).note, /#lyric-posters/);
+  assert.match(route({prompt: 'Make a lyric poster'}).note, /#lyric-posters/);
   for (const change of [
     { style: '折纸' }, { art_direction: 'one continuous take' }, { reduced_motion: true },
     { avoid_skills: ['soft-type-reveals'] }, { goals: ['subtitle-collage'] },
     { mode: 'score-existing' }, { mode: 'preview-existing' }, { mode: 'publish-existing' },
     { prompt: '做无字幕MV' }, { prompt: 'MV不需要歌词' }, { prompt: '无人声MV' },
-    { prompt: '给这首歌做MV，不加特效' }, { prompt: 'live-action only music video' }, { prompt: 'MV，别用大字' }, { prompt: '清淡的音乐短片' },
-    { prompt: 'Music video without lyrics' }, { prompt: 'instrumental music video' },
+    { prompt: '给这首歌做MV，不加特效' }, { prompt: 'live-action only music video' }, { prompt: 'MV，别用大字' },
+    { prompt: '不要歌词海报' }, { prompt: 'Music video without animated lyrics' }, { prompt: 'instrumental music video' },
     { prompt: '这个画风看腻了，重做MV' }, { prompt: '更新motion skills，奖励这种MV风格' },
     { prompt: 'A typographic logo' },
-  ]) assert.doesNotMatch(route({ ...mv, ...change }).note, /lyric-poster|#hybrid-vocal-mv/, JSON.stringify(change));
-  assert.doesNotMatch(routeBrief(mv, catalog, []).note, /lyric-poster/);
+  ]) assert.doesNotMatch(route({ ...mv, ...change }).note, decoration, JSON.stringify(change));
+  assert.doesNotMatch(routeBrief(mv, catalog, []).note, decoration);
 });
 
 test('the lyric-poster goal can lead a film while preserving audio checks and exclusions', () => {

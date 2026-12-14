@@ -12,6 +12,8 @@ For a style-extraction request, describe transferable motion and composition pri
 
 ## Creative direction
 
+For every new cut, start with the [viewer’s experience](expression-review.md#emotion). Say in plain words what someone might think or feel differently by the end, why it matters and which detail earns it. If the pitch only describes a look, revise it before storyboarding.
+
 [Screen real footage](installation.md#screen-footage) before storyboarding. Check recent work by eye as well as by file. After locking the edit, record the originals that made the cut once per film.
 
 Compare distinct ways to explain this product before selecting skills. Write a short direction note for each candidate: its narrative entry, main subject or action, scene organization, and product reason. Recoloring or relabeling the same sequence fails this comparison. Do not turn the comparison into a fixed menu, fixed number of shots, or an obligatory sequence of effects.
@@ -30,7 +32,7 @@ For a visually driven showreel, apply [spectacle promo standards](spectacle-prom
 
 ## Meaning, picture and type
 
-Read [expression-review.md](expression-review.md) before the storyboard. Write each passage’s contribution in its existing purpose notes, then decide how image, motion, sound and words work together. Keep technique coverage and direction notes off screen. At rough-cut review, record separate observations for meaning/copy, picture and type in the existing curation evidence; recompose after removing redundant wording. Default to [art captions and coded compositing](kinetic-lyrics.md#art-captions) for new films. Verify the reading hold and the effect in the pilot. Keep explicit opt-outs and locked pictures intact.
+Read [expression-review.md](expression-review.md) before the storyboard. Write each passage’s contribution in its existing purpose notes, then decide how image, motion, sound and words work together. Keep technique coverage and direction notes off screen. At rough-cut review, record separate observations for meaning/copy, picture and type in the existing curation evidence; recompose after removing redundant wording. Start with a plain cut. Try [lettering and effects](kinetic-lyrics.md#art-captions) separately when they serve the idea or the brief. Keep necessary captions and locked pictures intact.
 
 Audit the current runtime, generated standalone output, persisted generated defaults and recorded timeline with the [delivered-copy procedure](expression-review.md#inspect-the-actual-delivered-copy). Collect the visible and spoken inventory, run `node scripts/check-copy.mjs /absolute/copy-inventory.json`, and inspect the final encoded text. Keep the literal scan and semantic judgment separate. Refresh every affected derivative before reporting a wording correction.
 
@@ -62,6 +64,7 @@ Review the storyboard, then the lightweight preview, against these questions:
 
 | Check | Passing evidence | Rework trigger |
 | --- | --- | --- |
+| Thought and feeling | A viewer can follow what changes and point to the detail that made it matter | A smooth cut skips the reason for a reaction, a slogan supplies the entire idea, or the score dictates an unearned feeling |
 | Product substitution | Main scenes express the actual task, objects, or mechanism | An unrelated product fits after replacing branding and captions |
 | Visual causality | Major motion explains a real action, relationship, or result | Generic spectacle replaces the central demonstration |
 | Structural difference | Narrative, subjects, composition, pacing, or transitions change for product reasons | Changes are limited to copy, color, logo, seed, or effect quantity |
@@ -71,7 +74,7 @@ Review the storyboard, then the lightweight preview, against these questions:
 
 Revise failed scenes before a full export. Compare available references even when no production history is accessible; report the comparison's actual scope. Preserve legitimate brand consistency and low-level motion primitives. Do not claim global uniqueness or treat arbitrary variation as evidence of good design.
 
-Apply [taste curation](taste-curation.md) to the actual rough cut. Compare alternatives for disputed choices and compare a passage with its weakest element removed. Remove deleted shots from the final plan and review corrections before keeping them. In a full repository checkout, run `node tools/check-curation.mjs --plan <plan.json> --review <curation.json> --video <film.mp4>` before delivery. This checks review coverage and the reviewed file's identity; aesthetic judgment comes from the recorded observations. Preserve the user's existing publication authorization.
+Apply [taste curation](taste-curation.md) to the actual rough cut. Compare alternatives for disputed choices and compare a passage with its weakest element removed. Remove deleted shots from the final plan and review corrections before keeping them. Before final delivery, [record the whole-film review](taste-curation.md#bind-the-decision-to-the-deliverable) and run `node scripts/check-curation.mjs --plan <plan.json> --review <curation.json> --video <film.mp4>` from the installed skill. Rework a failed passage. Keep an incomplete review in draft. Preserve the user's existing publication authorization.
 
 ## Technical verification
 

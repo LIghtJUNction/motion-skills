@@ -22,7 +22,7 @@ The [strong preference for real material](feedback/sound-led-montage.json) gives
 
 ## Review a vocal MV
 
-The [low rating for one vocal MV](feedback/hybrid-lyric-mv.json) included two suggestions. Test [animated lyric captions over a realistic scene with coded motion](kinetic-lyrics.md#hybrid-vocal-mv) on a sung phrase. Check the timing against the actual voice and the composite against the moving subject. The proposed treatment still needs a viewer verdict. Keep the graphic approach below for word-led cuts.
+The [low rating for one vocal MV](feedback/hybrid-lyric-mv.json) included two suggestions. If the brief calls for this combination, test [animated lyric captions over a realistic scene with coded motion](kinetic-lyrics.md#hybrid-vocal-mv) on a sung phrase. Check the timing against the actual voice and the composite against the moving subject. The proposed treatment still needs a viewer verdict. Keep the graphic approach below for word-led cuts.
 
 ## Compare lyric posters
 
@@ -138,7 +138,21 @@ Record the encoded artifact, reviewer, brief, calibration, comparison and subtra
 
 Keep three review scopes separate: selected encoded frames, complete normal-speed playback, and listening to the full sound mix. Frame inspection can finish while playback or listening remains pending. Report that scope accurately. A contact sheet does not complete a playback review; audio metadata and waveform inspection do not complete a listening review.
 
-The checker ships with the single-entry director package. From that package's root, run:
+Add `reviews.expression` to the record. While waiting to watch or listen, use `pending` and give the reason. Mark a failed cut `rework` and identify the first break in the relevant shot's issues. Correct it and review the new encode. Only use `complete` if the [whole-film review](expression-review.md#emotion) passes. Here is an illustrative entry for the stairwell scene.
+
+```json
+{
+  "status": "complete",
+  "retelling": "Dad said he wouldn't walk her down. He stayed by the door to keep the stair light on for her.",
+  "shot": "shoelace",
+  "connection": "Her stomp turned the light on earlier. When his cough brings it back as she ties her shoe, I realize he was listening.",
+  "wording": "His one casual goodbye was clear on first hearing. The pause and her glance back left room to understand what he meant."
+}
+```
+
+Use the actual shot ID and its timestamped evidence. In `wording`, note how speech or text landed, or what carried the thought without words. In the existing `subtraction` field, explain what changed when you removed or softened a distraction. Record your own viewing separately from any audience feedback.
+
+Run the checker from the installed director package.
 
 ```bash
 node scripts/check-curation.mjs --plan /absolute/project/plan.json \
@@ -147,4 +161,4 @@ node scripts/check-curation.mjs --plan /absolute/project/plan.json \
 
 In the full repository, `node tools/check-curation.mjs` calls the same implementation; pass the same `--plan`, `--review` and `--video` arguments.
 
-Use [the record example](curation-record.example.json) for the data shape. Replace its illustrative observations with actual findings. The checker verifies coverage, explicit decisions, resolved issues and truthful review-method declarations. When `--video` is supplied it also binds the record to the file's SHA-256. It does not inspect visual quality, establish that a reviewer acted honestly, or authorize publication. Continue an already authorized delivery after the applicable checks; no additional approval ceremony is introduced.
+Without `--video`, a well-formed [draft record](curation-record.example.json) can pass with pending scopes. A missing expression review in an older record stays pending. With `--video`, the checker also verifies the film's SHA-256. Exit 2 means review is pending. Exit 1 means rework, invalid evidence or a file mismatch. Require exit 0 with the actual file for final delivery. The checker validates the record. The person or agent reviewing the film judges meaning and cannot claim an audience response without evidence.

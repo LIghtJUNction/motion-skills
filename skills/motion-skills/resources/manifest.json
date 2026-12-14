@@ -33,9 +33,9 @@
         },
         {
           "path": "references/live-action-mv.md",
-          "sha256": "fbbb93257075f03a0a31588b2672776f1d5994c23a2a580c3996b5c9d14a06c7",
+          "sha256": "44e0401f196304b107449338516d89deba4d42213c19b12a0f51b01341d514d7",
           "source": "references/live-action-mv.md",
-          "sourceSha256": "fbbb93257075f03a0a31588b2672776f1d5994c23a2a580c3996b5c9d14a06c7"
+          "sourceSha256": "44e0401f196304b107449338516d89deba4d42213c19b12a0f51b01341d514d7"
         },
         {
           "path": "references/runtime.md",
@@ -45,9 +45,9 @@
         },
         {
           "path": "references/sound-led-montage.md",
-          "sha256": "fb2515b4d296360f3aae99aa4482ad4c20f4d17d41f7555100a2bcd9b51070b9",
+          "sha256": "74bf133c45caac2f94c0fccb87ae88fe8fadf7fcd17bc05787041b98713a2d9a",
           "source": "references/sound-led-montage.md",
-          "sourceSha256": "fb2515b4d296360f3aae99aa4482ad4c20f4d17d41f7555100a2bcd9b51070b9"
+          "sourceSha256": "74bf133c45caac2f94c0fccb87ae88fe8fadf7fcd17bc05787041b98713a2d9a"
         },
         {
           "path": "references/stepped-montage.md",
@@ -135,9 +135,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "cd1089e5162e167c8c5aa3f15bbee1780cada015c72a85dc511a43ce6caa4ab8",
+          "sha256": "6b626495660fd7e7f2cf91b1ff0703625efd566e3f3912a47ab90e5b8da67bd6",
           "source": "SKILL.md",
-          "sourceSha256": "a1e0af89269124aa77b86fefc5af50978eb776a9191fb98b06e49bab7db89fb4"
+          "sourceSha256": "d10f4e92926172f827d782d0093b08fb0840ff93d985d5e5e3f81f13f02215dd"
         }
       ]
     },
