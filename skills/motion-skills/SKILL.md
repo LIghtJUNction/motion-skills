@@ -48,6 +48,8 @@ When a control changes the world in the shot, try [控件与实景联动 · scen
 
 When a gesture can carry a cut to its result, try [stepped montage · 抽帧蒙太奇](resources/techniques/adaptive-video-art/references/stepped-montage.md).
 
+For short showcases and live-action edits, [start with recorded sound](references/sound-direction.md#先试听实录不要自动铺歌). Do not add a purely code-synthesized music bed by default; that is a separate choice for an explicit sound experiment.
+
 Give showcase films room for the picture and sound. Omit recurring labels and narration unless requested. Replace lifeless reads or interchangeable effects at the source. [Sound examples](references/sound-direction.md)
 
 Keep [private references](references/private-reference-boundary.md) and derivatives local. Publish only authorized work. Distinguish measurements from playback and listening.
