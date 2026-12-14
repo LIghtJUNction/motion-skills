@@ -19,15 +19,45 @@ Open the HTML locally. Its previews use sample copy. The links point to local or
 
 ## Source real material
 
-Start with permitted local recordings. For local-only briefs, stay offline. Otherwise, search by place and action for missing shots. The optional `source` command sends only your search terms and media filters to Wikimedia Commons. Use fresh public terms. Keep private references, filenames, quotes and links out of searches.
+Start with fresh, permitted local recordings. [Screen each visual source](#screen-footage), including supplied production footage. For local-only briefs, stay offline. Otherwise, search by place and action for missing shots. The optional `source` command sends only your search terms and media filters to Wikimedia Commons. Use fresh public terms. Keep private references, filenames, quotes and links out of searches.
 
 ```bash
-node scripts/motion.mjs source video "fishing nets"
+node scripts/motion.mjs source video "高雄 渡輪 牽車"
 node scripts/motion.mjs source audio "sea waves"
 node scripts/motion.mjs source image "net mending"
 ```
 
-Each call returns up to five JSON candidates with source pages, original file links and available credit and license details. It downloads no media. Check the original page for capture method, author, attribution and reuse conditions. Inspect the actual picture and sound before promoting a `planned` candidate to a production asset. Empty results or unsuitable material call for new terms, a local archive or an original recording. [Cut to the recorded action](../resources/techniques/adaptive-video-art/references/sound-led-montage.md).
+Each call returns up to five JSON candidates with source pages, original file links and available credit and license details. Visual searches skip recorded source pages and prioritize recent capture hints when provided. It downloads no media. Check the original page for capture method, author, attribution and reuse conditions. Inspect the actual picture and sound before promoting a `planned` candidate to a production asset. If the results are weak, try local-language terms, a different viewpoint or an original recording. [Cut to the recorded action](../resources/techniques/adaptive-video-art/references/sound-led-montage.md).
+
+## Screen footage
+
+**先定观众，再找地点。** 用户指定的故事地点优先。其余镜头按目标观众和成片主语言选拍摄地，双语片看主要发行地区。别用提问语言、上传者国籍或人物长相猜地点。同一种语言跨地区时，先查当地招牌、交通、建筑和生活动作。地区不明就选语言相通或地域特征弱的细节。日语旁白讲广州，仍拍广州。面向台湾的中文通勤片，可以从「高雄 渡輪 牽車」找动作，核对原页和现场标志。
+
+**淘汰套图和旧镜头。** 对照过往工程、已用清单和候选片的动作前后帧。多家素材库反复推荐的同一镜头、随便换座城市仍成立的航拍、旧作用过的原片都淘汰。镜像、变速、调色、裁切或换下载站也算复用。换到具体的人、动作和观察角度再搜。把“清晨的街”换成卷帘门刚离地，第一捆报纸被推进门缝。比较同一条街的不同拍法。
+
+**按实拍日期挑新片。** 根据题材确定时限，例如新线路开通之后。核对拍摄记录和现场变化，忽略上传、下载和转码日期。只有旧画面能交代的事件、已消失的场所或指定年代，才用未用过的旧素材。注明它提供的独有证据，别把旧景当现状。查不到日期就继续核实或换镜头。
+
+Keep a private JSON list of production originals outside Git. Use paths relative to that list. Run the offline check before cutting. A shorter list containing **only originals used in the approved edit** goes to `record` once. Exclude auditions, alternate exports, audio and learning references.
+
+```json
+{
+  "audience": "zh-TW",
+  "since": "2025-01",
+  "assets": [
+    { "path": "plates/crossing.mov", "origin": "zh-TW", "captured": "2025-08-17", "overused": false }
+  ]
+}
+```
+
+```bash
+node scripts/motion.mjs footage check /project/shortlist.json
+node scripts/motion.mjs footage record /project/final-sources.json
+```
+
+- Set `audience` to the primary viewing locale. Set optional `setting` for a specific story location. Use a language tag for each verified `origin` and `und` for a neutral detail. Use `YYYY`, `YYYY-MM` or `YYYY-MM-DD` at the known precision. The example cutoff belongs to this project only.
+- Set `overused: false` only after checking clichés and visual reuse. Add the canonical `page` URL for online footage. An older clip requires its own `archiveReason`. It still has to pass the reuse and overexposure checks.
+- Results use zero-based asset indices. Recent shots come first, then fit (2 for matching region, 1 for language, 0 otherwise), then newest capture. An explicit `setting` moves fit to the front. Confirm the exact place, signs and action before choosing. The tool ranks your declarations and leaves rights review to you.
+- A blocked entry stops the whole recording. The private history stores SHA-256 keys for file contents and source pages in `$XDG_STATE_HOME/motion-skills/footage.keys` (default `~/.local/state` base). Keep it outside shared outputs. A new installation on another device may have no history. Check older project records separately and compare recuts by eye.
 
 ## Render an example
 

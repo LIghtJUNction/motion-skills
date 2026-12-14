@@ -6,6 +6,10 @@ disable-model-invocation: true
 
 # Motion Skills
 
+For new videos, default to [艺术字幕与代码合成 · art captions and coded effects](references/kinetic-lyrics.md#art-captions). Time the lettering and a scene change to the same action. Respect explicit text, effects and picture limits.
+
+For real footage and photos, [screen the originals](references/installation.md#screen-footage). Reject clichés and previously used material. Prefer recent captures from places familiar to the audience in the film’s language. Use older material only when the story requires it. Record only the final selections.
+
 For open briefs, avoid electric tech-blue cityscapes. Choose the setting from the action. Before reusing a look, [check for style fatigue](references/taste-curation.md#style-fatigue). Avoid defaulting to a parade of gold outlines against a glowing disc. If the viewer is tired of the treatment, change what happens and where we see it from before adding effects.
 
 Start from the brief. Use any files below independently. Run commands from this folder with Node 20+ and write outputs outside the installation.
@@ -22,7 +26,7 @@ node scripts/motion.mjs demo score /tmp/stems
 
 For travel, craft and place portraits, strongly favor [声画蒙太奇 · sound-led montage](resources/techniques/adaptive-video-art/references/sound-led-montage.md). [Find real footage and field recordings](references/installation.md#source-real-material) before storyboarding. Let a sound lead across a cut, keep one shape or motion in view and reveal a new scale. Follow explicit style and source limits.
 
-For an open vocal MV, first try [真实风与代码合成 · animated lyric captions](references/kinetic-lyrics.md#hybrid-vocal-mv). Ground a coded change in a filmed or photoreal action. Accent a cleared word on the sung syllable and keep the line readable. Honor requests for no text or a specific medium.
+For an open vocal MV, use [真实风与代码合成 · animated lyric captions](references/kinetic-lyrics.md#hybrid-vocal-mv). Ground a coded change in a filmed or photoreal action. Accent a cleared word on the sung syllable and keep the line readable. Honor requests for no text or a specific medium.
 
 For a graphic MV led by the words, try [歌词海报 · lyric posters](references/kinetic-lyrics.md#lyric-posters) first. Give a word the main action and vary its payoff on the refrain. [Time the reading line by phrase](references/kinetic-lyrics.md#plan-a-phrase).
 

@@ -2,6 +2,8 @@
 
 The model reads the brief, inspects assets and chooses the argument before locking a technique for an open production brief. Subject matches are recommendations, not implicit style requests. For an original or mixed premise, pass `art_direction` without inventing an explicit `style`; include only goals that serve the chosen treatment. An explicitly requested style, exclusions and asset prerequisites retain their existing behavior. The local helper makes missing prerequisites and unavailable packages visible. It uses semantic goals supplied by the model. Resolve named visual directions through catalog IDs, display names and `style_aliases`; the Fable production prompt also retains its explicit-language trigger. Product names alone do not choose a visual treatment.
 
+For new pictures, the router suggests [art captions and coded compositing](kinetic-lyrics.md#art-captions) independently. Honor a request to omit either layer. Check [recent, unused footage](installation.md#screen-footage) against the audience and story location before declaring it available. These suggestions add no primary technique or asset declaration.
+
 ## Brief input
 
 Pass a JSON object to `node scripts/route-skills.mjs /absolute/brief.json`.
@@ -125,7 +127,7 @@ For a local accent such as “只在落地时加一笔漫画线”, describe the
 
 Declare a character plan, rig or performance contract available only after inspecting it. A reference video or an unprepared flat illustration alone does not satisfy that prerequisite. A plan can make the method eligible while rigging or generation remains production work; route eligibility does not certify those assets or a completed performance.
 
-Add `sound-design` with an inspected production plan or picture when music or action sound belongs to the brief; use `soundtrack` for original composition. Keep voice and captions optional. A capability update remains `create-skill`, and `publish-existing` retains its separate publication requirement. Honor exclusions and missing assets without substituting an unrelated visual style.
+Add `sound-design` with an inspected production plan or picture when music or action sound belongs to the brief; use `soundtrack` for original composition. Keep voice optional. Place art captions clear of the dancers’ silhouettes. A capability update remains `create-skill`, and `publish-existing` retains its separate publication requirement. Honor exclusions and missing assets without substituting an unrelated visual style.
 
 ## Voiced character comedy
 

@@ -5,6 +5,8 @@ description: Source and edit real footage for sound-led montages, live-action mu
 
 # Adaptive Video Art · 实拍、倒影与抽帧
 
+[Screen the footage](references/footage-analysis.md#choose-originals) before cutting. For new films, default to art captions and a programmed effect tied to the action. Keep text and effects separately optional when the brief excludes them.
+
 For a portrait of a place or craft, try [声画蒙太奇 · sound-led montage](references/sound-led-montage.md) first. Find real footage and field recordings before drawing the boards. Match one action across a change of scale.
 
 Track a shop window across a passing bus. Let the reflection disappear behind its frame and return on the same pane. Use reflection.py for sparse oval guides and exposure.py for layered footage. Keep source footage and derivatives private.

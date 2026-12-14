@@ -38,3 +38,28 @@ export function captionCue({ id, phrases, bounds, lineHeight, exit, fade, min_ho
   const text = rows.map(r => r.map(p => p.text).join('')).join('\n');
   return { rows, cue: { id, text, bounds, enter, readable_from: ready, readable_until: until, exit, min_hold } };
 }
+
+// Draw a whole line on a dedicated transparent canvas. Scene light can tint only its ink.
+export function compositeCaption(frame, layer, cue, time, paintType, paintLight) {
+  if (frame.canvas === layer.canvas || frame.canvas.width !== layer.canvas.width ||
+      frame.canvas.height !== layer.canvas.height) throw new Error('Use a separate frame-sized caption layer.');
+  if (!Number.isFinite(time)) throw new Error('Supply a finite caption time.');
+  if (time < cue.enter || time >= cue.exit) return;
+  const alpha = time < cue.readable_from ? (time - cue.enter) / (cue.readable_from - cue.enter)
+    : time > cue.readable_until ? (cue.exit - time) / (cue.exit - cue.readable_until) : 1;
+  layer.clearRect(0, 0, layer.canvas.width, layer.canvas.height);
+  layer.save();
+  try { paintType(layer, cue, time); } finally { layer.restore(); }
+  if (paintLight) {
+    layer.save();
+    try {
+      layer.globalCompositeOperation = 'source-atop';
+      paintLight(layer, cue, time);
+    } finally { layer.restore(); }
+  }
+  frame.save();
+  try {
+    frame.globalAlpha *= alpha;
+    frame.drawImage(layer.canvas, 0, 0);
+  } finally { frame.restore(); }
+}

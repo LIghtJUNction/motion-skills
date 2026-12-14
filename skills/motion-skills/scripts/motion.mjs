@@ -3,12 +3,15 @@ import { copyFileSync, constants, mkdirSync, readFileSync, writeFileSync } from 
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import { reviewFootage } from './footage.mjs';
 import { searchCommons } from './source.mjs';
 import { normalize, records, root } from './collection.mjs';
 
 const help = `Motion Skills · Node 20+
   find [words] [--json]      Match names, aliases, examples and filenames
   source TYPE words          Search Commons for video, audio or image metadata (online, JSON)
+  footage check FILE.json    Screen and rank local footage without recording it
+  footage record FILE.json   Remember only the originals in a locked cut
   show ID [--json]           List editable assets, scripts and notes
   board NEW.html             Browse local files without a server
   get ID NEW.svg             Copy the main vector
@@ -71,6 +74,9 @@ function demo(name, dir, draft) {
 
 async function main([command, ...args]) {
   if (!command || ['-h', '--help'].includes(command)) return console.log(help);
+  if (command === 'footage' && args.length === 2) {
+    return console.log(JSON.stringify(await reviewFootage(...args), null, 2));
+  }
   if (command === 'source') {
     const result = await searchCommons(args[0], args.slice(1));
     return console.log(JSON.stringify(result, null, 2));

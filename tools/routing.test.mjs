@@ -26,6 +26,35 @@ test('open briefs avoid electric tech-blue cityscapes and retain explicit art di
   assert.doesNotMatch(route({prompt: 'MV', mode: 'score-existing'}).note, /tech-blue cityscapes/);
 });
 
+test('new pictures default to art captions and compositing independently of style and sourcing', () => {
+  for (const brief of [{prompt:'做一支安静的微电影'}, {style:'折纸'}, {art_direction:'a tactile close-up'}]) {
+    assert.match(route(brief).note, /art captions.*coded compositing/);
+  }
+  const shots = route({goals:['video-art'], prompt:'只用本地素材做文旅片'});
+  assert.match(shots.note,/stock clichés.*prior use.*recent captures.*language region.*archives/);
+  assert.match(shots.note,/Stay offline/);
+  assert.equal(shots.blocked_goals[0].goal,'video-art');
+  for (const prompt of ['不要字幕', '无字版 MV', 'a film without any on-screen text', 'caption-free film']) {
+    assert.doesNotMatch(route({prompt}).note, /art captions|hybrid-vocal-mv/);
+    assert.match(route({prompt}).note, /coded compositing/);
+  }
+  for (const prompt of ['做个视频，不加特效', '只要纯实拍', 'Make a film without VFX']) {
+    assert.doesNotMatch(route({prompt}).note, /coded compositing/);
+    assert.match(route({prompt}).note, /still art captions/);
+  }
+  for (const prompt of ['不要字幕和特效', 'MV without text or effects']) {
+    assert.doesNotMatch(route({prompt}).note,/art captions|coded compositing|hybrid-vocal-mv/);
+  }
+  assert.match(route({prompt:'保留无障碍字幕，不要太多特效'}).note, /art captions.*coded compositing/);
+  assert.doesNotMatch(route({art_direction:'text-free'}).note, /art captions/);
+  assert.match(route({prompt:'做一支实拍短片'}).note, /screen-footage/);
+  assert.match(route({reduced_motion:true}).note,/still art captions.*without extra motion/);
+  assert.doesNotMatch(route({avoid_skills:['soft-type-reveals']}).note, /art captions/);
+  for (const mode of ['score-existing','publish-existing','preview-existing','list','create-skill']) {
+    assert.doesNotMatch(route({mode,prompt:'实拍宣传片'}).note, /art captions|coded compositing|screen-footage/);
+  }
+});
+
 test('suggest sourcing before the edit without authorizing media or overriding a brief', () => {
   for (const prompt of ['做支文旅宣传片', '用真实素材剪个 MV', '用现场声拍手艺人', 'Make a travel film']) {
     const result = route({ prompt });

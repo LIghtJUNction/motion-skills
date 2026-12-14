@@ -15,7 +15,7 @@ function isolated(t) {
   const root = join(dir, 'renamed');
   cpSync(fileURLToPath(new URL('../skills/motion-skills',import.meta.url)),root,{recursive:true});
   const cli = join(root, 'scripts/motion.mjs');
-  const opts = {cwd:dir, encoding:'utf8'};
+  const opts = {cwd:dir, encoding:'utf8', env:{...process.env, XDG_STATE_HOME:join(dir,'state')}};
   const run = (...args) => execFileSync(process.execPath,[cli,...args],opts);
   const fail = (...args) => {
     const result = spawnSync(process.execPath,[cli,...args],opts);
@@ -33,6 +33,8 @@ test('offline search finds Chinese terms, combinations, script names and misses'
   assert.deepEqual(ids('倒影'),['adaptive-video-art']);
   assert.deepEqual(ids('歌词海报'),['soft-type-reveals']);
   assert.deepEqual(ids('歌词字幕特效'),['soft-type-reveals']);
+  assert.deepEqual(ids('艺术字幕'),['soft-type-reveals']);
+  assert.deepEqual(ids('素材查重'),['adaptive-video-art']);
   assert.deepEqual(ids('真实风'),['adaptive-video-art']);
   assert.deepEqual(ids('lyric poster','type-motion.mjs'),['soft-type-reveals']);
   assert.deepEqual(ids('抽帧MV'),['adaptive-video-art']);
@@ -79,6 +81,72 @@ test('online source lookup keeps page order, provenance and planned status separ
     assert.equal(first.attributionRequired,null);
     assert.equal(second.attributionRequired,false);
     assert.ok(result.candidates.every(p=>p.status==='planned'));
+  }
+});
+
+test('footage shortlist favors fresh local shots and only records final originals', async t => {
+  const {run, fail, dir} = isolated(t);
+  const page = 'https://example.org/works/crossing';
+  const defaults = {origin:'zh-TW', captured:'2024-02', overused:false};
+  const assets = [
+    {origin:'ja-JP', captured:'2024-12'},
+    {origin:'zh-SG', captured:'2024-11'},
+    {page}, {captured:'2024-02-15'},
+    {captured:'2010', archiveReason:'Only record of the previous bridge.'},
+    {overused:true, archiveReason:'Required date'},
+    {captured:'1998', archiveReason:' '},
+    {captured:'2024-02-30'}, {captured:null}, {overused:null},
+    {page:page+'#detail'},
+  ].map((fields,index) => {
+    const path = 'clip-'+index;
+    writeFileSync(join(dir,path),'source '+index);
+    return {...defaults,path,...fields};
+  });
+  const manifest = (assets, options={}) => writeFileSync(join(dir,'cut.json'),
+    JSON.stringify({audience:'zh-TW', since:'2024', assets, ...options}));
+  const review = (mode='check') => JSON.parse(run('footage',mode,'cut.json'));
+  manifest(assets);
+  assert.match(fail('footage','record','cut.json'), /Nothing recorded/);
+  const {candidates,blocked,recorded} = review();
+  assert.equal(recorded,0);
+  assert.deepEqual(candidates.map(c=>c.index), [3,2,1,0,4]);
+  assert.deepEqual(blocked.map(c=>c.reasons), [
+    ['overused'], ['archive-reason-required'], ['verify-capture-date'], ['verify-capture-date'],
+    ['review-required'], ['duplicate'],
+  ]);
+  manifest(assets,{setting:'ja-JP'});
+  assert.equal(review().candidates[0].index,0);
+  manifest([assets[0],assets[4]],{setting:'zh-TW'});
+  assert.equal(review().candidates[0].index,1);
+  manifest(assets,{audience:'zh'});
+  assert.equal(review().candidates[0].index,1);
+  manifest([assets[2]]);
+  assert.equal(review('record').recorded,1);
+  writeFileSync(join(dir,'renamed.mov'),'source 2');
+  manifest([{...defaults,path:'renamed.mov'},assets[10],assets[1]]);
+  assert.deepEqual(review().blocked.map(c=>c.reasons), [['used'],['used']]);
+  const keys = readFileSync(join(dir,'state/motion-skills/footage.keys'),'utf8');
+  assert.match(keys,/^file:[a-f0-9]{64}\npage:[a-f0-9]{64}\n$/);
+  writeFileSync(join(dir,'renamed','escape.json'),JSON.stringify({audience:'en',since:'2020',
+    assets:[{...defaults,path:'../renamed.mov'}]}));
+  assert.match(fail('footage','check','renamed/escape.json'), /inside the project/);
+
+  const original = process.env.XDG_STATE_HOME;
+  process.env.XDG_STATE_HOME = join(dir,'state');
+  try {
+    const found = await searchCommons('video',['ferry'],async url=>{
+      assert.match(url.searchParams.get('iiextmetadatafilter'), /DateTimeOriginal/);
+      const pages = [page, 'archive', 'undated', 'new'].map((descriptionurl,index)=>({
+        index, imageinfo:[{descriptionurl,mediatype:'VIDEO',url:'file'+index,
+          extmetadata:{DateTimeOriginal:{value:['2024-01-01','2002-03-19',null,'2023-08-19 12:44:00'][index]}}}],
+      }));
+      return Response.json({query:{pages}});
+    });
+    assert.deepEqual(found.candidates.map(c=>c.page), ['new','archive','undated']);
+    assert.ok(found.candidates.every(c=>c.status==='planned'));
+  } finally {
+    if (original === undefined) delete process.env.XDG_STATE_HOME;
+    else process.env.XDG_STATE_HOME = original;
   }
 });
 

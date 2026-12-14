@@ -26,7 +26,7 @@ Treat the layers independently. Polished letters cannot repair empty copy; remov
 
 ## Decide what wording earns space
 
-Default visually driven promos to no explanatory narration, no explanatory subtitle layer and no recurring editorial corner labels. Keep technique names, method coverage, shot numbers and production commentary in off-screen records.
+Use [art captions](kinetic-lyrics.md#art-captions) as part of the action in visual promos. Omit explanatory narration, running commentary and recurring corner labels by default. Keep technique names, method coverage, shot numbers and production commentary in off-screen records.
 
 Retain text when the brief needs it: real UI, a necessary fact or unit, requested accessibility captions, identity, a useful action, or letters whose form and transformation are themselves the subject. Do not invent a tutorial purpose to keep an unwanted explanation layer. A moving paragraph still creates a reading task.
 

@@ -12,7 +12,7 @@
 
 1. **OTIO 的源时钟与轨道时钟分离。** [Time Ranges](https://opentimelineio.readthedocs.io/en/latest/tutorials/time-ranges.html) 明确区分素材可用范围、裁剪范围与父轨道位置。适合有剪裁/变速/交叉淡化的 animatic；一段自绘连续镜头不必引入它。操作时保留 `source_in_frames`、`duration_frames`、`timeline_in_frames` 和明确的有理数 fps，区间一律 `[in, out)`；例如原创纸环素材从第 12 帧取 48 帧，24fps，放在轨道第 72 帧，源区间是 `[12,60)`、轨道区间是 `[72,120)`，不是 12 秒后入场。验收：首尾差均为 48 帧，轨道占 2 秒，切换 fps 不改变素材选择语义。仅用仓库计划即可手工复现；需要往返 NLE 才启用 OTIO，不手写其内部 JSON，[官方格式文档](https://opentimelineio.readthedocs.io/en/latest/tutorials/otio-file-format-specification.html)建议使用库。
 
-2. **Kdenlive 字幕作为独立轨。** [中文官方字幕手册](https://docs.kdenlive.org/zh_TW/effects_and_filters/subtitles.html)支持字幕导入/导出与时间线编辑。适合已经确定台词的原创短片；纯感官片不强加旁白或字幕。原创小例：一个纸环从展开到闭合，2 秒中仅在 0.100–1.900 秒显示“纸环合拢”；先导入下方 SRT，在实际输出尺寸观看，避免字幕遮挡接合点；若 1.8 秒不够读，简化文字或延长镜头。验收：UTF-8 往返文本一致、首尾在片内、不重叠、实际可读。多人同时说话的重叠字幕不适用本目录的严格单轨预检，改用 NLE 与人工检查，不能删掉必要对白来让检查通过。
+2. **Kdenlive 字幕作为独立轨。** [中文官方字幕手册](https://docs.kdenlive.org/zh_TW/effects_and_filters/subtitles.html)支持字幕导入/导出与时间线编辑。适合已经确定台词的原创短片；纯感官片默认用[艺术题字](../kinetic-lyrics.md#art-captions)呼应一次动作，其余段落留白。原创小例：一个纸环从展开到闭合，2 秒中仅在 0.100–1.900 秒显示“纸环合拢”；先导入下方 SRT，在实际输出尺寸观看，避免字幕遮挡接合点；若 1.8 秒不够读，简化文字或延长镜头。验收：UTF-8 往返文本一致、首尾在片内、不重叠、实际可读。多人同时说话的重叠字幕不适用本目录的严格单轨预检，改用 NLE 与人工检查，不能删掉必要对白来让检查通过。
 
 3. **FFprobe 机器可读预检与 FFmpeg 画面检查分层。** [官方 ffprobe 文档](https://ffmpeg.org/ffprobe.html)支持 JSON 和定向 `show_entries`。适合批量交付；数值过关不能证明美术、音画对齐或真正恒定帧率。原创小例：声明 24fps、2 秒的纸环 animatic，应有 48 帧；使用现有 `inspect-delivery.mjs --probe-only` 先检查计划，再去掉该选项抽帧。故意把计划宽度改错应失败；恢复后应通过技术检查，视觉/播放/听审仍为未审。验收分别记录技术状态、完整播放、接合点连续性和听审，不能用容器时长替代轨道时长。需要完整解码的交付，可在项目目录运行 `ffmpeg -v error -nostdin -i /absolute/project/final.mp4 -map 0:v:0 -an -f null -`；这是可选本地解码检查，不写媒体，失败需阻断交付。
 

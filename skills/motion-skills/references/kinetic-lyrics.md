@@ -1,4 +1,38 @@
-# Kinetic lyrics · 动态歌词
+# Art captions and kinetic lyrics · 艺术字幕与动态歌词
+
+## Art captions
+
+**新片默认有艺术字幕和代码合成。** 先选一个能听见或看见的变化，让它同时决定字何时出现、画面哪里发生变化。对白跟语气，获准使用的歌词跟乐句。没有人声时，用片名或一句原创短题字接住转折，给其余画面留白。别补假歌词、常驻角标或解说词。用户要求无字、无特效或锁定原画时分别遵守。
+
+**让镜头带动字。** 例如印刷机吐出纸张，沿纸边写一道移动遮罩，先露出纸上的墨色，再用同一条边让题字的笔画短暂吃到反光。字的位置保持稳定。让前景挡住纸面上的光，别让它挡住读字的时间。低动态版用静止字形和局部明暗。参照[合成与遮挡](vfx-compositing/production.md)。
+
+**用同一时钟合成。** 用下方 [captionCue](#plan-a-phrase) 测量排版，记录到 `plan.text`。下面是一行题字的 Canvas 示例。`frame` 是画面，`layer` 是同尺寸独立透明画布的 2D 上下文，二者都使用输出像素坐标。`edgeX` 来自纸边跟踪，丢失时传 `null`。用排版实测的字体和边界。每帧先画场景，再画字幕。
+
+```js
+import { compositeCaption } from './scripts/caption-cue.mjs';
+
+function printTitle(frame, layer, cue, time, font, edgeX) {
+  compositeCaption(frame, layer, cue, time, (ctx, { bounds, text }) => {
+    ctx.font = font;
+    ctx.textBaseline = 'middle';
+    ctx.fillStyle = '#eee6d6';
+    ctx.fillText(text, bounds.x, bounds.y + bounds.height / 2);
+  }, (ctx, { bounds }) => {
+    if (!Number.isFinite(edgeX)) return;
+    const r = bounds.height / 2;
+    const light = ctx.createLinearGradient(edgeX - r, 0, edgeX + r, 0);
+    light.addColorStop(0, 'rgba(255,255,255,0)');
+    light.addColorStop(0.5, '#fff');
+    light.addColorStop(1, 'rgba(255,255,255,0)');
+    ctx.fillStyle = light;
+    ctx.fillRect(bounds.x, bounds.y, bounds.width, bounds.height);
+  });
+}
+```
+
+`compositeCaption` fades the layer only outside the reading hold. Omit the light callback for still ink. For multiline captions, draw the measured rows separately inside the type callback. At phone size, check the densest word, the brightest background and the whole reading hold. Hide the type and check the effect for slipping or spill.
+
+## Kinetic lyrics
 
 **选景**　先找出人物在副歌前后做了什么。开放命题避开[科技蓝与城市夜景的组合](feedback/blue-city.json)。重做时遮住字幕、褪去颜色，检查开场、副歌和结尾是否仍在重复旧场面。
 

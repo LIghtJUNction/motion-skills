@@ -11,6 +11,7 @@ import { normalizeFieldValue, seedParticles, advectParticles, buildFlowCache } f
 import { fitBounds, cameraAt, projectPoint as atlasPoint } from '../skills/semantic-atlas-camera/scripts/atlas-camera.mjs';
 import { selectionAt, waveAt, fieldAt } from '../skills/reactive-icon-field/scripts/reactive-field.mjs';
 import { createCanvas } from '@napi-rs/canvas';
+import { compositeCaption } from '../skills/motion-skills/scripts/caption-cue.mjs';
 import { motionTrack } from '../skills/motion-skills/scripts/motion-track.mjs';
 import { readControl, drawControlledScene } from '../skills/layered-mask-reveal/scripts/scene-control.mjs';
 import { revealAlpha, halfPlaneCoverage, rotatingSweep, longestClearHold, projectPoint as maskPoint, unprojectPoint } from '../skills/layered-mask-reveal/scripts/coverage.mjs';
@@ -595,4 +596,26 @@ test('a sliding convex shadow crosses a cell continuously and moves away from th
   near(planeShadow([[0, 0, 0], [1, 0, 0], [1, 0, 2]], [0, 0, 1])(cell), 1);
   assert.throws(() => planeShadow(panel, [1, 0, 0]));
   assert.throws(() => planeShadow([...panel, [1, 2, -1]], [0, 0, 1]));
+});
+
+test('caption light stays inside the ink and the timed hold survives random seeks', () => {
+  const frame = createCanvas(4, 2).getContext('2d');
+  const layer = createCanvas(4, 2).getContext('2d');
+  const cue = {enter:1,readable_from:2,readable_until:4,exit:5};
+  const paintType = ctx => {ctx.fillStyle = '#ff0000'; ctx.fillRect(1,0,2,1);};
+  const paintLight = ctx => {ctx.fillStyle = '#00ff00'; ctx.fillRect(2,0,2,2);};
+  function sample(t) {
+    frame.clearRect(0,0,4,2);
+    compositeCaption(frame,layer,cue,t,paintType,paintLight);
+    return Array.from(frame.getImageData(0,0,4,1).data);
+  }
+  const full = [0,0,0,0, 255,0,0,255, 0,255,0,255, 0,0,0,0];
+  assert.deepEqual(sample(2),full);
+  assert.deepEqual(sample(5),Array(16).fill(0));
+  for (const t of [4.5,1.5]) assert.ok(Math.abs(sample(t)[7]-128)<=1);
+  assert.deepEqual(sample(4),full);
+  assert.deepEqual(sample(0),Array(16).fill(0));
+  assert.equal(layer.globalCompositeOperation,'source-over');
+  assert.equal(frame.globalAlpha,1);
+  assert.throws(()=>compositeCaption(frame,frame,cue,3,paintType), /separate/);
 });

@@ -2,6 +2,12 @@
 
 Inspect what the material offers before choosing how to transform it. Keep the original file and work from disposable proxies. The bundled inspector gives technical evidence; the maker supplies semantic and visual judgment.
 
+## Choose originals
+
+- Follow the story location first. Otherwise search for a concrete action in the audience’s language and region. Check the filming location against visible signs, transit and daily routines. A shared language can span several regions.
+- Reject ubiquitous stock shots and prior selections, including reframed or retimed copies. Compare handles, motion and backgrounds with earlier edits. In Motion Skills, run `node scripts/motion.mjs footage check` with the shortlist and `footage record` with the final selections. For standalone work, consult and update the private production log.
+- Favor recent captures. Verify when the action was filmed, independent of the upload date. Reserve older footage for evidence the story cannot get from a new shot. Record why the original matters and keep the time period clear.
+
 ## Establish a usable source
 
 Read the encoded dimensions, display rotation, sample aspect ratio, duration, nominal/average frame rates, transfer characteristics and audio streams. Decode a small proxy before committing to the pipeline. Use presentation timestamps for variable-frame-rate sources; record any conversion to constant frame rate and its timing consequences. Decide how HDR, alpha and interlacing are handled rather than silently assuming ordinary SDR RGB.

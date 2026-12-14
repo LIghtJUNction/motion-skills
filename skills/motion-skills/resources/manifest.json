@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "36e79858d3a9a152f2e2912ca494a5e7d4ff6387dade4719396063db5d798fb6",
+  "catalogDigest": "554c52c4d23c09ccb45053fdd41c217c56c92f6266c4068a4a78099acc0b2b58",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -27,15 +27,15 @@
         },
         {
           "path": "references/footage-analysis.md",
-          "sha256": "c9c0514d61f01f59889a46d849d9b0314a1bee365ae0338bd866a7d6822816c1",
+          "sha256": "ce11aba371c1c2bf7d2913721cb9bf7f404c2d001bf82e12afdd7745c39d3129",
           "source": "references/footage-analysis.md",
-          "sourceSha256": "c9c0514d61f01f59889a46d849d9b0314a1bee365ae0338bd866a7d6822816c1"
+          "sourceSha256": "ce11aba371c1c2bf7d2913721cb9bf7f404c2d001bf82e12afdd7745c39d3129"
         },
         {
           "path": "references/live-action-mv.md",
-          "sha256": "b2c6a671f52ec10ed310fd2b814eac20efec8f98f1e34c228a94eaf44c00b119",
+          "sha256": "fbbb93257075f03a0a31588b2672776f1d5994c23a2a580c3996b5c9d14a06c7",
           "source": "references/live-action-mv.md",
-          "sourceSha256": "b2c6a671f52ec10ed310fd2b814eac20efec8f98f1e34c228a94eaf44c00b119"
+          "sourceSha256": "fbbb93257075f03a0a31588b2672776f1d5994c23a2a580c3996b5c9d14a06c7"
         },
         {
           "path": "references/runtime.md",
@@ -45,9 +45,9 @@
         },
         {
           "path": "references/sound-led-montage.md",
-          "sha256": "b52687150b4ff484f0e3a793eb967cf386ef72dcb9446b5c060a19ef08a8080b",
+          "sha256": "fb2515b4d296360f3aae99aa4482ad4c20f4d17d41f7555100a2bcd9b51070b9",
           "source": "references/sound-led-montage.md",
-          "sourceSha256": "b52687150b4ff484f0e3a793eb967cf386ef72dcb9446b5c060a19ef08a8080b"
+          "sourceSha256": "fb2515b4d296360f3aae99aa4482ad4c20f4d17d41f7555100a2bcd9b51070b9"
         },
         {
           "path": "references/stepped-montage.md",
@@ -135,9 +135,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "962eeb12aeae056dd7926b3425b9ceaa4683cd29e846486c6843fde2d206020d",
+          "sha256": "4a36a17f02c33d52a5433f8c37024f6e08f4f6291e462eee327d10b480128977",
           "source": "SKILL.md",
-          "sourceSha256": "0f20f54511a02fc73a3781f2a76864d2a1a2772947b6cfa9f6a21a924fa22fbd"
+          "sourceSha256": "4a5aaa285b11743b530cd624bde68a330b9c572040d72990a91855480bd132a2"
         }
       ]
     },

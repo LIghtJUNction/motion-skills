@@ -41,6 +41,29 @@ function requestsFableStyle(brief) {
     /\bfable\b\s*(?:promo(?:tional)?(?:\s+(?:film|video))?|launch[- ]film)\s*(?:style|风格)/i.test(prompt);
 }
 
+// The two layers can be declined separately. Neither selects a primary technique.
+function pictureDefaults(brief, avoided) {
+  const text = [brief.prompt, brief.art_direction].join('\n').normalize('NFKC');
+  const omissions = [...text.matchAll(/(?:不要|不加|别用|别加|不用|不需要|禁止|无需|去掉|无(?=字|文字|特效|动效|代码|合成)|\b(?:no|without|avoid|omit|skip|don't|do not)\b)([^，。！？,.;!?\n]{0,42})/gi)]
+    .map(match => match[1].split(/但|只要|保留|需要|\b(?:but|keep|with)\b/i)[0]).join('\n');
+  const captions = !avoided.includes('soft-type-reveals') &&
+    !/纯画面|\b(?:(?:text|caption|subtitle)[- ]free|wordless)\b/i.test(text) &&
+    !/字幕|文字|字卡|^字|\b(?:text|words|captions?|subtitles?|typography)\b/im.test(omissions);
+  const effects = !/纯实拍|原片直出|\b(?:(?:live[- ]action|footage)[- ]only|(?:vfx|effects?)[- ]free)\b/i.test(text) &&
+    !/特效|动效|合成|代码|\b(?:vfx|effects|code|compositing)\b/i.test(omissions.replace(/(?:太多|过多|太强)的?(?:特效|动效)/g, ''));
+  const still = brief.reduced_motion || !effects || /低动态|少动效|减少动态|\breduced motion\b/i.test(text);
+  let note = '';
+  if (captions) note += still
+    ? ' Use still art captions with a clear reading hold.'
+    : ' Design art captions around the action and hold each line still for reading.';
+  if (effects) note += still
+    ? ' Use subtle coded compositing without extra motion.'
+    : ' Tie coded compositing to a visible event, preserving foreground edges.';
+  if (captions) note += ' See references/kinetic-lyrics.md#art-captions.';
+  else if (effects) note += ' See references/vfx-compositing/production.md.';
+  return { captions, effects, note };
+}
+
 // Suggest a trial for an open music video. Only a resolved goal can select it.
 function allowsLyricMotion(prompt = '') {
   const text = prompt.normalize('NFKC');
@@ -218,6 +241,8 @@ export function routeBrief(brief, catalog, availability) {
     }
     return result;
   }
+  const finish = pictureDefaults(brief, avoided);
+  result.note += finish.note;
   if (hasStyle && styleMatches.length !== 1) {
     result.requirements.push(styleMatches.length
       ? `Ambiguous explicit style: ${brief.style}. Use a unique skill id.`
@@ -266,7 +291,7 @@ export function routeBrief(brief, catalog, availability) {
       : ' Find real footage and field recordings within the brief’s source limits. See references/installation.md#source-real-material.';
     result.note += ' Check provenance and rights. Match an action across a change of scale. See resources/techniques/adaptive-video-art/references/sound-led-montage.md.';
   }
-  const lyricTrial = openLook && !tired && !result.reduced_motion && allowsLyricMotion(brief.prompt) &&
+  const lyricTrial = finish.captions && finish.effects && openLook && !tired && !result.reduced_motion && allowsLyricMotion(brief.prompt) &&
     candidates.some(item => item.id === 'soft-type-reveals' && item.eligible);
   const hybrid = lyricTrial && (!hasPrimary || goals.includes('video-art') || requested.includes('adaptive-video-art')) &&
     footage?.installed && !avoided.includes('adaptive-video-art') && allowsHybridMV(brief.prompt);
@@ -275,6 +300,11 @@ export function routeBrief(brief, catalog, availability) {
     if (localOnly && !footageBrief) result.note += ' Use only permitted local material. Stay offline.';
   } else if (lyricTrial && !hasPrimary && !footageBrief) {
     result.note += ' If the lyrics lead an energetic track, try lyric-poster first. Hold a bold word, carry its action into the scene and change the payoff on the refrain. See references/kinetic-lyrics.md#lyric-posters.';
+  }
+  if (wantsMontage || footageBrief || hybrid || goals.includes('video-art') ||
+      requested.includes('adaptive-video-art') || assets.some(a => ['source-video', 'material-footage', 'tracked-footage'].includes(a.type)) ||
+      /实拍|真实画面|纪实|live[- ]action|real footage/i.test(brief.prompt ?? '')) {
+    result.note += ' For real images, reject stock clichés and prior use. Prefer recent captures from the audience’s language region. Reserve archives for irreplaceable events. See references/installation.md#screen-footage.';
   }
   if (!hasPrimary && !artDirection) result.requirements.push('Choose a product-specific primary scene; no generic hero fallback is selected.');
   return result;

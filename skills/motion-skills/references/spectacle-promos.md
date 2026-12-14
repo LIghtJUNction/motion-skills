@@ -62,7 +62,7 @@ Describe impact through the visible result: an edge opens into volume, a close d
 
 ## Use speech only for a real purpose
 
-The preferred starting point is no explanatory narration and no explanatory subtitle layer. Let action sound, music, material texture and deliberate quiet carry the film.
+Use [art captions](kinetic-lyrics.md#art-captions) at a visual turn. Omit explanatory narration and running commentary by default. Let action sound, music, material texture and deliberate quiet carry the film.
 
 When a line is explicitly needed, use short, concrete, situational language and a natural performance. For example, a spoken choice such as “等等，换个方向。” may belong before a meaningful change of direction. It is not a line to paste into every film. Generic copy such as “每一次变化，都留下一条可以追随的线索。” usually adds explanation or atmosphere without a necessary conversational job.
 
