@@ -56,6 +56,35 @@ test('fractional fps and one-frame duration tolerance are handled without roundi
   assert.equal(evaluateProbe(probe({ duration: String(1 + 2 / 12) }), regular).status, 'failed');
 });
 
+test('strict timing checks 300 frames against an independent 30 fps track clock', () => {
+  const compiled = compilePlan(plan({ fps: 30, duration: 10, audio: 'required' }));
+  const audio = { index: 1, codec_type: 'audio', duration: '10', start_time: '0' };
+  const makeProbe = (overrides = {}) => {
+    const input = probe({ avg_frame_rate: '30/1', r_frame_rate: '30/1', nb_frames: '300',
+      duration: '10', duration_ts: '153600', time_base: '1/15360', ...overrides }, [audio]);
+    input.format.duration = '10';
+    return input;
+  };
+  const strict = overrides => evaluateProbe(makeProbe(overrides), compiled, { strictTiming: true });
+  assert.equal(strict().status, 'passed');
+  assert.equal(strict({ duration_ts: '153599' }).status, 'passed', 'Allow quantization by one native tick.');
+  const short = { duration: '9.966667', duration_ts: '153088' };
+  assert.equal(evaluateProbe(makeProbe(short), compiled).status, 'passed', 'Non-strict duration still allows one frame.');
+  for (const [overrides, check] of [
+    [short, 'exact-video-duration'],
+    [{ duration_ts: '153598' }, 'exact-video-duration'],
+    [{ duration_ts: 'N/A', duration: 'N/A' }, 'exact-video-duration'],
+    [{ duration_ts: '100', time_base: '1/10' }, 'exact-video-duration'],
+    [{ nb_frames: '299' }, 'exact-frame-count'],
+    [{ nb_frames: '301' }, 'exact-frame-count'],
+    [{ nb_frames: 'N/A' }, 'exact-frame-count'],
+  ]) {
+    const result = strict(overrides);
+    assert.equal(result.status, 'failed');
+    assert.equal(result.checks.find(item => item.name === check).passed, false, JSON.stringify(overrides));
+  }
+});
+
 test('a long audio track or container cannot conceal truncated or unknown video duration', () => {
   const input = probe({ duration: '0.4' }, [{ index: 1, codec_type: 'audio', duration: '2', start_time: '0' }]);
   input.format.duration = '2';
@@ -143,11 +172,11 @@ function encode(file, { fps = '12', duration = '1', audioDuration, width = 64, h
   assert.equal(output.status, 0, output.stderr);
 }
 
-function runCLI(directory, name, video, inputPlan, { probeOnly = true, env = {} } = {}) {
+function runCLI(directory, name, video, inputPlan, { probeOnly = true, strictTiming = false, env = {} } = {}) {
   const planPath = join(directory, `${name}.json`), out = join(directory, name);
   writeFileSync(planPath, JSON.stringify(inputPlan));
   const result = spawnSync(process.execPath, [inspector, '--video', video, '--plan', planPath, '--out', out,
-    ...(probeOnly ? ['--probe-only'] : [])], { encoding: 'utf8', env: { ...process.env, ...env } });
+    ...(probeOnly ? ['--probe-only'] : []), ...(strictTiming ? ['--strict-timing'] : [])], { encoding: 'utf8', env: { ...process.env, ...env } });
   const reportPath = join(out, 'report.json');
   return { ...result, out, report: existsSync(reportPath) ? JSON.parse(readFileSync(reportPath, 'utf8')) : null };
 }
@@ -229,9 +258,29 @@ test('the real CLI probes encoded silent, voiced and fractional-fps clips and re
     assert.equal(truncated.report.technical.checks.find(item => item.name === 'audio-coverage').passed, false);
     const fractional = join(dir, 'fractional.mp4');
     encode(fractional, { fps: '30000/1001', duration: '1.001' });
-    const rational = runCLI(dir, 'fractional-pass', fractional, plan({ fps: '30000/1001', duration: 1.001 }));
+    const rational = runCLI(dir, 'fractional-pass', fractional, plan({ fps: '30000/1001', duration: 1.001 }), { strictTiming: true });
     assert.equal(rational.status, 0, rational.stderr);
     assert.equal(rational.report.technical.actual.fps, 30000 / 1001);
+    assert.equal(rational.report.technical.checks.find(item => item.name === 'exact-video-duration').passed, true);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('strict timing rejects a real one-frame picture underrun even with full-length audio', { skip: !hasFFmpeg }, () => {
+  const dir = mkdtempSync(join(tmpdir(), 'motion strict timing '));
+  try {
+    const video = join(dir, 'picture underrun.mp4');
+    encode(video, { duration: '0.91', audioDuration: '1' });
+    const contract = plan({ audio: 'required' });
+    const legacy = runCLI(dir, 'tolerant', video, contract);
+    assert.equal(legacy.status, 0, legacy.stderr);
+    assert.equal(legacy.report.technical.actual.frame_count, 11);
+    assert.equal(legacy.report.technical.actual.container_duration, 1);
+    const strict = runCLI(dir, 'strict', video, contract, { strictTiming: true });
+    assert.equal(strict.status, 1);
+    for (const name of ['exact-frame-count', 'exact-video-duration']) {
+      assert.equal(strict.report.technical.checks.find(item => item.name === name).passed, false);
+    }
+    assert.equal(strict.report.sampling.status, 'not-requested');
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 

@@ -113,6 +113,8 @@ Full inspection also decodes the primary video at its native timestamps. The con
 
 Use `--probe-only` for metadata alone. This skips frame extraction and motion measurement. A failed contract, missing tool, failed extraction or mismatched required output exits nonzero. Keep outputs in the product project or an ignored `dist/` directory, outside Git.
 
+For fixed-length A/B edits, add `--strict-timing` (it also works with `--probe-only`) to both runs against the shared timing contract. Use a separate output directory for each export. The strict check requires the reported video frame count and an independent video-track duration within one native clock tick, on a clock finer than half a frame. A full-length soundtrack cannot cover for a short picture track. If the container does not expose the required timing metadata, export a constant-frame-rate MP4 with a new timestamp grid and check again. This check does not prove uniform frame spacing, identical sound, or viewer preference. For an unchanged soundtrack, run the [audio copy verifier](../resources/techniques/adaptive-video-art/scripts/check_audio_copy.py) separately.
+
 For a moving background, isolate the subject with `scripts/measure-motion.mjs --region`. Use its detailed report to check individual differences, repeated frames and native timestamp gaps. Measurements leave playback, semantic motion, source seek determinism and sound quality unreviewed.
 
 ## Inspect a dense score
