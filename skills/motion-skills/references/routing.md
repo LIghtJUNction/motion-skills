@@ -101,6 +101,8 @@ A learning reference alone supplies none of these production assets. A request t
 
 ## Light sweep posters
 
+For 控件与实景联动、实景交互、滑杆变景、昼夜切换、日夜切换, `scene control` or `day-night slider`, use [scene control](../resources/techniques/layered-mask-reveal/references/scene-control.md) with `layer-reveal`. Inspect the registered states, depth cutouts and control path before marking `layered-content` ready. Keep feature demonstrations tied to verified UI behavior.
+
 Map 扫光海报、光束显影、扫光显影, `light sweep poster` and `rotating light reveal` to `layer-reveal`. Read `references/light-sweep.md` in the resolved `layered-mask-reveal` package. Inspect the aligned layers, alternate treatments and intended path before marking `layered-content` available. A flat reference alone leaves that work planned.
 
 Use `typography` if a word needs its own treatment. A graphic sweep can reveal an illustration without implying a successful scan or a change in system state. Use `mechanism` for an actual process trace or `continuous-form` for light emerging between moving solids when that relationship drives the scene.

@@ -10,6 +10,9 @@ import { scanState, probeX, traceUntil, integrateWindow } from '../skills/causal
 import { normalizeFieldValue, seedParticles, advectParticles, buildFlowCache } from '../skills/field-flow-overlay/scripts/field-flow.mjs';
 import { fitBounds, cameraAt, projectPoint as atlasPoint } from '../skills/semantic-atlas-camera/scripts/atlas-camera.mjs';
 import { selectionAt, waveAt, fieldAt } from '../skills/reactive-icon-field/scripts/reactive-field.mjs';
+import { createCanvas } from '@napi-rs/canvas';
+import { motionTrack } from '../skills/motion-skills/scripts/motion-track.mjs';
+import { readControl, drawControlledScene } from '../skills/layered-mask-reveal/scripts/scene-control.mjs';
 import { revealAlpha, halfPlaneCoverage, rotatingSweep, longestClearHold, projectPoint as maskPoint, unprojectPoint } from '../skills/layered-mask-reveal/scripts/coverage.mjs';
 import { polarityCoverage } from '../skills/figure-ground-inversion/scripts/polarity.mjs';
 
@@ -119,6 +122,70 @@ test('reveal coverage stays on the same subject points under camera changes', ()
     }
     near(halfPlaneCoverage(local, { ...boundary, normal: [30, 40] }), expected);
   }
+});
+
+test('calibrate a filmed drag against its stops and ignore cross-axis jitter', () => {
+  const sample = p => readControl(p, [80, 120], [80, 20]);
+  assert.equal(sample([78, 70]), 0.5);
+  assert.equal(sample([82, 70]), 0.5);
+  assert.equal(sample([80, 145]), 0);
+  assert.equal(sample([80, 18]), 1);
+  assert.equal(readControl([5, 3], [0, 0], [8, 8]), 0.5);
+  assert.throws(() => readControl([0, 0], [2, 2], [2, 2]), /distinct/);
+  assert.throws(() => sample([0, NaN]), /finite/);
+});
+
+test('the moving insert passes behind two cutouts while the hand covers the control', () => {
+  const canvas = () => createCanvas(8, 2);
+  function paint(color, x = 0, w = 8) {
+    const layer = canvas(), c = layer.getContext('2d');
+    c.fillStyle = color;
+    c.fillRect(x, 0, w, 2);
+    return layer;
+  }
+  const shot = {
+    base: paint('#000'), alternate: paint('#fff'),
+    insert: paint('#f00', 0, 3), from: [0, 0], to: [4, 0],
+    foreground: [paint('#0f0', 2, 1), paint('#00f', 4, 1)],
+    hand: paint('#ff0', 7, 1),
+    control(c, u) {
+      c.fillStyle = '#0ff';
+      c.fillRect(6, 0, u * 4, 1);
+      c.translate(11, 0);
+    }
+  };
+  const c = canvas().getContext('2d');
+  const pixel = x => [...c.getImageData(x, 0, 1, 1).data].slice(0, 3);
+  const drive = motionTrack([[0, 0], [1, 1], [1.3, 1], [2.3, 0]]);
+  const draw = (t, overrides) => drawControlledScene(c, { ...shot, value: drive(t).value, ...overrides });
+  draw(0.5, { opacity: 1 });
+  near(pixel(0)[0], 128, 1);
+  assert.deepEqual(pixel(2), [0, 255, 0]);
+  assert.deepEqual(pixel(3), [255, 0, 0]);
+  assert.deepEqual(pixel(4), [0, 0, 255]);
+  assert.deepEqual(pixel(6), [0, 255, 255]);
+  assert.deepEqual(pixel(7), [255, 255, 0]);
+  for (const t of [1, 1.3, 1.1]) {
+    draw(t);
+    assert.deepEqual(pixel(3), [255, 255, 255]);
+    assert.deepEqual(pixel(5), [255, 0, 0]);
+  }
+  const bars = [paint('#0f0', 6, 1), paint('#00f', 7, 1)];
+  draw(1, { foreground: bars, controlAfter: 1, hand: null });
+  assert.deepEqual(pixel(6), [0, 255, 255]);
+  assert.deepEqual(pixel(7), [0, 0, 255]);
+  draw(1, { travel: [0, 1], to: [4, 1] });
+  assert.deepEqual(pixel(0), [255, 255, 255]);
+  assert.deepEqual([...c.getImageData(0, 1, 1, 1).data], [255, 0, 0, 255]);
+  assert.throws(() => draw(0, { controlAfter: 3 }), /controlAfter/);
+  assert.throws(() => draw(0, { travel: [0, 1.2] }), /travel/);
+  draw(1.1, { reducedMotion: true });
+  assert.deepEqual(pixel(5), [255, 255, 255]);
+  draw(2.3);
+  assert.deepEqual(pixel(0), [0, 0, 0]);
+  assert.deepEqual(pixel(5), [0, 0, 0]);
+  assert.throws(() => draw(0, { foreground: [createCanvas(4, 2)] }), /same size/);
+  assert.throws(() => draw(0, { value: -0.1 }), /value/);
 });
 
 test('closed coverage cannot leak content and softened boundaries preserve alpha', () => {

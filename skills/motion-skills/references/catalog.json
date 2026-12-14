@@ -553,7 +553,7 @@
     {
       "id": "layered-mask-reveal",
       "name": "Layered Mask Reveal",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "path": "skills/layered-mask-reveal",
       "description": "Expose hidden layers through apertures, moving covers or a shared light sweep.",
       "tags": [
@@ -561,14 +561,25 @@
         "reveal",
         "layers",
         "coverage",
-        "light-sweep"
+        "light-sweep",
+        "控件联动",
+        "分层抠像",
+        "遮挡合成",
+        "slider"
       ],
       "style_aliases": [
         "扫光海报",
         "光束显影",
         "扫光显影",
         "light sweep poster",
-        "rotating light reveal"
+        "rotating light reveal",
+        "控件与实景联动",
+        "实景交互",
+        "滑杆变景",
+        "昼夜切换",
+        "日夜切换",
+        "scene control",
+        "day-night slider"
       ],
       "preview": "skills/layered-mask-reveal/assets/templates/reference.svg",
       "kind": "visual",
@@ -584,7 +595,7 @@
         "role": "primary"
       },
       "zh": "遮罩与扫光",
-      "example": "Sweep a light across a folded poster."
+      "example": "Sweep light across a poster or drag a slider to change the light behind a cutout."
     },
     {
       "id": "subject-registered-overlays",

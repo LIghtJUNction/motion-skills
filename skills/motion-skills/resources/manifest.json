@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "62360168f684e6da746b4479cc7fd902bdb81f96bd1bd733bd1afd5bd0af66c5",
+  "catalogDigest": "36e79858d3a9a152f2e2912ca494a5e7d4ff6387dade4719396063db5d798fb6",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -910,7 +910,7 @@
     },
     {
       "id": "layered-mask-reveal",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "entry": "techniques/layered-mask-reveal/REFERENCE.md",
       "files": [
         {
@@ -944,6 +944,12 @@
           "sourceSha256": "e1dc681ad21be28e46791c13d2f8fa2e4a83fff82df080c64efa51cc35a175b6"
         },
         {
+          "path": "references/scene-control.md",
+          "sha256": "3856ae3d9502df73a26b85a68946b3a74f7a3048e824e4fadd5ba16a1bf8c1a5",
+          "source": "references/scene-control.md",
+          "sourceSha256": "917b45ad639c9f2b1fe5db9e7dbc345e15ec332b3d7db1c2644879405fbb4d6c"
+        },
+        {
           "path": "references/structured-coverage.md",
           "sha256": "72c39cb950ba298d198625bc9e46f921fcdf76974ce02f87e2c35e433625c113",
           "source": "references/structured-coverage.md",
@@ -956,10 +962,16 @@
           "sourceSha256": "49047173d562815711243e833a47db85e4a8d11f718eabce7121a8a7147c5bc8"
         },
         {
+          "path": "scripts/scene-control.mjs",
+          "sha256": "810b25fcd9cfca313998162282f10fa3dc2fb4fb99301ff15a5b9a95cd2d8d6e",
+          "source": "scripts/scene-control.mjs",
+          "sourceSha256": "810b25fcd9cfca313998162282f10fa3dc2fb4fb99301ff15a5b9a95cd2d8d6e"
+        },
+        {
           "path": "REFERENCE.md",
-          "sha256": "374985e87234e11603570c046043c93646c51f406db25f33e770d7dbcad16e97",
+          "sha256": "4cc9bb595818ccd4487807721b0e343f0f056b6d326bb990e69b75f266968ef5",
           "source": "SKILL.md",
-          "sourceSha256": "ff98e573d78b6f123082560910f8659d0a2a5131cc3f0c7069f1a79dabfb063b"
+          "sourceSha256": "86599e8532c3b396863d87f24b3ce5295f333c6f8b84424557175e55fe8ebffc"
         }
       ]
     },

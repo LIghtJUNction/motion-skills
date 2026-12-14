@@ -28,6 +28,8 @@ function isolated(t) {
 test('offline search finds Chinese terms, combinations, script names and misses', t => {
   const {run} = isolated(t);
   const ids = (...args) => JSON.parse(run('find',...args,'--json')).map(row=>row.id);
+  assert.deepEqual(ids('滑杆变景', 'scene-control.mjs'), ['layered-mask-reveal']);
+  assert.deepEqual(ids('昼夜切换', '分层抠像'), ['layered-mask-reveal']);
   assert.deepEqual(ids('倒影'),['adaptive-video-art']);
   assert.deepEqual(ids('歌词海报'),['soft-type-reveals']);
   assert.deepEqual(ids('歌词字幕特效'),['soft-type-reveals']);

@@ -191,9 +191,10 @@ test('photoreal water uses inspected surface geometry and keeps method updates s
   }
 });
 
-test('light sweep posters require inspected layers and keep style separate from authoring', () => {
+test('light sweeps and scene controls require inspected layers and keep style separate from authoring', () => {
   const assets = [asset('layered-content')];
-  for (const style of ['光束显影', '扫光海报', '扫光显影', 'Light_Sweep_Poster', 'rotating light reveal']) {
+  for (const style of ['光束显影', '扫光海报', '扫光显影', 'Light_Sweep_Poster', 'rotating light reveal',
+    '控件与实景联动', '实景交互', '滑杆变景', '昼夜切换', '日夜切换', 'scene control', 'day-night slider']) {
     const result = route({ style, assets, reduced_motion: true });
     assert.deepEqual(ids(result), ['layered-mask-reveal']);
     assert.equal(result.proposals[0].goal, 'layer-reveal');

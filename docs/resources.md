@@ -20,7 +20,7 @@
 | [地图与镜头 · Semantic Atlas Camera](../skills/semantic-atlas-camera/SKILL.md) | [SVG](../skills/semantic-atlas-camera/assets/templates/reference.svg) | [atlas-camera.mjs](../skills/semantic-atlas-camera/scripts/atlas-camera.mjs) |
 | [循环与加载 · Reactive Icon Field](../skills/reactive-icon-field/SKILL.md) | [SVG](../skills/reactive-icon-field/assets/templates/reference.svg) | [2 files](../skills/reactive-icon-field/scripts/) |
 | [拼贴与标志动画 · Palette-led Montage](../skills/palette-led-montage/SKILL.md) | [SVG](../skills/palette-led-montage/assets/templates/reference.svg) · [All](../skills/palette-led-montage/assets/) | [4 files](../skills/palette-led-montage/scripts/) |
-| [遮罩与扫光 · Layered Mask Reveal](../skills/layered-mask-reveal/SKILL.md) | [SVG](../skills/layered-mask-reveal/assets/templates/reference.svg) | [coverage.mjs](../skills/layered-mask-reveal/scripts/coverage.mjs) |
+| [遮罩与扫光 · Layered Mask Reveal](../skills/layered-mask-reveal/SKILL.md) | [SVG](../skills/layered-mask-reveal/assets/templates/reference.svg) | [2 files](../skills/layered-mask-reveal/scripts/) |
 | [跟踪与标注 · Subject Registered Overlays](../skills/subject-registered-overlays/SKILL.md) | [SVG](../skills/subject-registered-overlays/assets/templates/reference.svg) | — |
 | [图底反转 · Figure-ground Inversion](../skills/figure-ground-inversion/SKILL.md) | [SVG](../skills/figure-ground-inversion/assets/templates/reference.svg) | [polarity.mjs](../skills/figure-ground-inversion/scripts/polarity.mjs) |
 | [折纸与铰链 · Paper Fold Engineering](../skills/paper-fold-engineering/SKILL.md) | [SVG](../skills/paper-fold-engineering/assets/templates/reference.svg) | — |

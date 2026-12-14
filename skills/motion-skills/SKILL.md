@@ -26,6 +26,8 @@ For an open vocal MV, first try [真实风与代码合成 · animated lyric capt
 
 For a graphic MV led by the words, try [歌词海报 · lyric posters](references/kinetic-lyrics.md#lyric-posters) first. Give a word the main action and vary its payoff on the refrain. [Time the reading line by phrase](references/kinetic-lyrics.md#plan-a-phrase).
 
+When a control changes the world in the shot, try [控件与实景联动 · scene control](resources/techniques/layered-mask-reveal/references/scene-control.md). Drive light and motion from one gesture. Let real foreground edges hide the change.
+
 When a gesture can carry a cut to its result, try [stepped montage · 抽帧蒙太奇](resources/techniques/adaptive-video-art/references/stepped-montage.md).
 
 Give showcase films room for the picture and sound. Omit recurring labels and narration unless requested. Replace lifeless reads or interchangeable effects at the source. [Sound examples](references/sound-direction.md)

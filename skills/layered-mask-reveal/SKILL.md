@@ -7,8 +7,10 @@ description: Expose hidden layers through apertures, moving covers or a shared l
 
 Sweep a light across a folded poster. Map the beam to poster space with unprojectPoint, then measure the unobscured interval with longestClearHold.
 
+For [控件与实景联动 · scene control](references/scene-control.md), use one drag to change the light and move an insert behind separate cutouts. Hold at the stop while the surrounding footage keeps moving.
+
 **Assets**　[Vector](assets/templates/reference.svg)
 
-**Code**　[coverage.mjs](scripts/coverage.mjs)
+**Code**　[coverage.mjs](scripts/coverage.mjs) · [scene-control.mjs](scripts/scene-control.mjs)
 
 **Notes**　[Aperture](references/aperture.md) · [Helper API](references/helper-api.md) · [Light sweep](references/light-sweep.md) · [Material peel](references/material-peel.md) · [Structured coverage](references/structured-coverage.md)
