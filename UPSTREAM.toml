@@ -1,0 +1,5 @@
+schema_version = 1
+license = "LicenseRef-MotionSkills-Upstream-Notice-1.0-draft.1"
+repository = "https://github.com/LIghtJUNction/motion-skills"
+upstream = "https://github.com/LIghtJUNction/motion-skills"
+# This is the designated recipient; downstream forks cannot redirect these duties.

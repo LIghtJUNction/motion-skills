@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Motion Skills
 
+When copying, modifying, or redistributing the skill itself, read the [bundled license](resources/LICENSE) and [upstream feedback rules](https://github.com/LIghtJUNction/motion-skills/blob/main/AGENTS.md). Ordinary use to create a film does not require a notice.
+
 For new videos, default to [艺术字幕与代码合成 · art captions and coded effects](references/kinetic-lyrics.md#art-captions). Time the lettering and a scene change to the same action. Respect explicit text, effects and picture limits.
 
 For real footage and photos, [screen the originals](references/installation.md#screen-footage). Reject clichés and previously used material. Prefer recent captures from places familiar to the audience in the film’s language. Use older material only when the story requires it. Record only the final selections.

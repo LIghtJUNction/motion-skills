@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Reusable motion design skills with deterministic Canvas and Three.js film production.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=20"
   },

@@ -39,4 +39,4 @@ The soundtrack follows the plan's semantic landmarks and uses a separately autho
 
 The dense passage uses closer crops and new constructions. It removes supporting labels, groups related brightness levels and reserves the final interval for a stable title and repository address. The GIF is an editorial preview; it has no audio and does not replace the complete film.
 
-All film code and original vector constructions use the repository's MIT license. The small destination address uses the system DejaVu Sans Mono at render time; no font binary is included.
+All film code and original vector constructions follow the [repository license](../../LICENSE), without changing [prior MIT grants](../../LICENSE-MIT). The small destination address uses the system DejaVu Sans Mono at render time; no font binary is included.

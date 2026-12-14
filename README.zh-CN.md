@@ -35,6 +35,15 @@ npm run motion -- demo umbra film --draft
 
 想把搭建、装配和布光拍进成片，可用 [Process to Film](skills/process-to-film/SKILL.md) 跟随镜头从骨架走到成品。[两个可运行示例](studio/process-study/README.md) · [中文说明](docs/process-to-film.zh-CN.md)
 
+## 许可证与上游回馈
+
+此版本由权利人授权的 Motion Skills 原创内容采用 [Motion Skills Upstream and Notice License 1.0-draft.1](LICENSE)。这是基于 AUL 的定制许可草案，不是原版 AUL，未经 OSI 批准。此前授予的 [MIT 许可](LICENSE-MIT) 以及第三方依赖、媒体、字体等各自的授权不变。
+
+- **Fork 后有改进：**如果依赖此许可，即便是独立 fork 或间接 fork，也必须通过[可审查的 PR](https://github.com/LIghtJUNction/motion-skills/pulls)或上游接受的等效补丁，把保留下来的修复、功能、性能改进、测试和文档回馈给 Motion Skills，一般应在 30 天内提交，不要求合并。保留许可证、署名和来源。涉及保密或缺少授权时按许可证正文的例外处理。
+- **原样搬运或再分发：**如果把全部或实质部分搬入另一个维护中的项目，或打成下游包再分发，必须在 30 天内[开一个 Issue](https://github.com/LIghtJUNction/motion-skills/issues/new)或[发邮件](mailto:lightjunction.me@gmail.com)告知维护者。写清下游链接或非敏感标识、来源版本和搬运范围即可。每个下游项目告知一次，未修改也要告知，且不能替代改进回馈。普通安装和使用不用通知。
+
+Agent 在做下游工作前请读 [AGENTS.md](AGENTS.md)。说明与许可证正文不一致时，以正文为准。
+
 <!-- readmeter:views -->
 ![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1487723265.gif)![README views (estimated)](https://img.shields.io/github/downloads/LIghtJUNction/gh-readmeter/portfolio-readmeters/repo-1487723265.gif.svg?label=README+%E6%9F%A5%E7%9C%8B%E6%AC%A1%E6%95%B0%EF%BC%88%E4%BC%B0%E7%AE%97%EF%BC%89&style=flat-square&labelColor=24292f&color=087f70&displayAssetName=false)
 <!-- /readmeter:views -->

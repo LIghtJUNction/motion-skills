@@ -193,7 +193,7 @@ def main():
     score += [f"f 0 {duration}", "e"]
     (out / "score.sco").write_text("\n".join(score) + "\n")
     (out / "score.json").write_text(json.dumps({"duration": duration, "events": events,
-        "notes": notes, "license": "Original composition; repository MIT license"}, indent=2) + "\n")
+        "notes": notes, "license": "Original composition; see the repository LICENSE and applicable prior grants"}, indent=2) + "\n")
     csd = "\n".join(["<CsoundSynthesizer>", "<CsOptions>", "-d -m0 -W -f", "</CsOptions>",
         "<CsInstruments>", (HERE / "soundtrack.orc").read_text(), "</CsInstruments>",
         "<CsScore>", "\n".join(score), "</CsScore>", "</CsoundSynthesizer>"])

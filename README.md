@@ -35,6 +35,15 @@ npm run motion -- demo umbra film --draft
 
 For a making-of sequence, use [Process to Film](skills/process-to-film/SKILL.md) to follow a structure through assembly and lighting into the final shot. [Two runnable examples](studio/process-study/README.md) · [中文说明](docs/process-to-film.zh-CN.md)
 
+## License and upstream feedback
+
+Rights-holder-owned Motion Skills materials in this version are made available under the [Motion Skills Upstream and Notice License 1.0-draft.1](LICENSE), a custom license based on AUL, not the original AUL and not OSI-approved. Prior [MIT grants](LICENSE-MIT) and separately licensed dependencies, media, fonts, and other third-party material are unaffected.
+
+- **Fork and improve:** If you rely on this license, you must offer retained fixes, features, performance changes, tests and documentation to Motion Skills, even if your fork is independent or indirect, as a [reviewable PR](https://github.com/LIghtJUNction/motion-skills/pulls) or an accepted equivalent patch, generally within 30 days. Merge is not required. Keep license, attribution and source notices. The license defines protected-disclosure and authorization exceptions.
+- **Copy or redistribute without changes:** If you incorporate all or a substantial part into a separate maintained project or redistribute it as a downstream package, you must notify the maintainer once per project, within 30 days, via [an issue](https://github.com/LIghtJUNction/motion-skills/issues/new) or [email](mailto:lightjunction.me@gmail.com). A link or non-sensitive project identifier, source version and what you copied are enough. This is required even without changes and does not replace an improvement submission. Ordinary installation and use need no notice.
+
+Agents should read [AGENTS.md](AGENTS.md) before downstream work. The license text controls if a summary differs.
+
 <!-- readmeter:views -->
 ![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1487723265.gif)![README views (estimated)](https://img.shields.io/github/downloads/LIghtJUNction/gh-readmeter/portfolio-readmeters/repo-1487723265.gif.svg?label=README+%E6%9F%A5%E7%9C%8B%E6%AC%A1%E6%95%B0%EF%BC%88%E4%BC%B0%E7%AE%97%EF%BC%89&style=flat-square&labelColor=24292f&color=087f70&displayAssetName=false)
 <!-- /readmeter:views -->

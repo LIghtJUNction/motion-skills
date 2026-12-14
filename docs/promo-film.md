@@ -72,6 +72,6 @@ Visual review still checks the complete preview, dense motion, readable captions
 
 ## Source and delivery
 
-Scene code, authored geometry instructions and the synthesized score source use the repository’s MIT License. System fonts retain their own licenses. The named style is an invocation alias and does not imply affiliation.
+Scene code, authored geometry instructions and the synthesized score source follow the [repository license](../LICENSE), without changing [prior MIT grants](../LICENSE-MIT). System fonts retain their own licenses. The named style is an invocation alias and does not imply affiliation.
 
 Keep geometry output, frame captures, posters, WAV files and MP4s in ignored output directories. Publish the final video as an authorized release attachment and use a GitHub video attachment for the README player. The production pipeline does not require Git LFS or binary Git history.
