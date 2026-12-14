@@ -32,6 +32,8 @@ For an open vocal MV, use [真实风与代码合成 · animated lyric captions](
 
 For a graphic MV led by the words, try [歌词海报 · lyric posters](references/kinetic-lyrics.md#lyric-posters) first. Give a word the main action and vary its payoff on the refrain. [Time the reading line by phrase](references/kinetic-lyrics.md#plan-a-phrase).
 
+For a [沉默特写 · wordless close-up](resources/techniques/elastic-character-performance/references/quiet-look.md), let the eyes move before the head. Keep captions and effects clear of the gaze and the space it reveals.
+
 When a control changes the world in the shot, try [控件与实景联动 · scene control](resources/techniques/layered-mask-reveal/references/scene-control.md). Drive light and motion from one gesture. Let real foreground edges hide the change.
 
 When a gesture can carry a cut to its result, try [stepped montage · 抽帧蒙太奇](resources/techniques/adaptive-video-art/references/stepped-montage.md).

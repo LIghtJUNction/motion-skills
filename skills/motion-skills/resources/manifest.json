@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "554c52c4d23c09ccb45053fdd41c217c56c92f6266c4068a4a78099acc0b2b58",
+  "catalogDigest": "26247c68f6d800e6a2e483dcf1e6193295f256f79232388dd8fcf219c07c151a",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -1306,7 +1306,7 @@
     },
     {
       "id": "elastic-character-performance",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "entry": "techniques/elastic-character-performance/REFERENCE.md",
       "files": [
         {
@@ -1394,6 +1394,12 @@
           "sourceSha256": "d479f125315c5b74dd2f4e17c5db9e70abc685e316c34cfba8d07033051e6213"
         },
         {
+          "path": "references/quiet-look.md",
+          "sha256": "9eab4a4ee0ead47b8f77907457d8d3233b29c2a8f1c86ea069f91a2832fac80b",
+          "source": "references/quiet-look.md",
+          "sourceSha256": "9eab4a4ee0ead47b8f77907457d8d3233b29c2a8f1c86ea069f91a2832fac80b"
+        },
+        {
           "path": "references/rigged-acting-workflow.md",
           "sha256": "7a12f58aff95bd5625a2b9ab2809bea529cf562c70a6c3a266d9e2e71650cc4d",
           "source": "references/rigged-acting-workflow.md",
@@ -1412,6 +1418,18 @@
           "sourceSha256": "b6297deda677e2e5f555440e9755140dbc45afc31b3b2e10db1dbf65c9d636ac"
         },
         {
+          "path": "scripts/quiet-look.mjs",
+          "sha256": "0ca73d14226742b4b8f1af717d13e31261445bf4063f70c34e01bcfe8be7ac73",
+          "source": "scripts/quiet-look.mjs",
+          "sourceSha256": "0ca73d14226742b4b8f1af717d13e31261445bf4063f70c34e01bcfe8be7ac73"
+        },
+        {
+          "path": "scripts/quiet-look.test.mjs",
+          "sha256": "e61a7205e10270361c63a1d7581bffb873fc12e0dca01cee70a06d01df49dd18",
+          "source": "scripts/quiet-look.test.mjs",
+          "sourceSha256": "e61a7205e10270361c63a1d7581bffb873fc12e0dca01cee70a06d01df49dd18"
+        },
+        {
           "path": "scripts/spring.mjs",
           "sha256": "2e2ea2a998db3ec3f058ffe60c39f630a1e2e2b913c18765d9ad08e91272c8f5",
           "source": "scripts/spring.mjs",
@@ -1425,9 +1443,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "0f40ba7302fb6ad7137755629fe2454d20d4a534ffd89efc7ba6e3329fe82a24",
+          "sha256": "04efae2f0b2d06f7c8c45cd40ad86aeb3361608749dcce7523f6e810bbe013dc",
           "source": "SKILL.md",
-          "sourceSha256": "027adbc9e2ca3d43da3ca2b15113c4c195260391c6d0dafa169ec28bc13ec1de"
+          "sourceSha256": "499aa0abbfe8bd9bcc170cb4648de8640f5dcc0922d99b774bcf95adfa15a66a"
         }
       ]
     },

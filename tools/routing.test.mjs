@@ -968,9 +968,10 @@ test('learning cyclic feedback stays in method authoring without producing media
   assert.deepEqual(ids(result), ['create-motion-skill']);
 });
 
-test('live-action comedy needs a performance input and keeps sound and learning distinct', () => {
+test('character comedy and quiet acting require a performance input and keep sound and learning distinct', () => {
   const styles = ['实景角色喜剧', '实景卡通互动', '真人与动画互动', '第一人称角色喜剧',
-    'live-action character comedy', 'POV cartoon comedy'];
+    'live-action character comedy', 'POV cartoon comedy', '眼神戏', '沉默特写', '情绪特写',
+    '忧郁角色短片', 'quiet reaction', 'wordless close-up'];
   const actor = 'elastic-character-performance';
   for (const style of styles) {
     const brief = { style, assets: [asset('character-plan')] };

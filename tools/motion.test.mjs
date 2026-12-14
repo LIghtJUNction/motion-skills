@@ -30,6 +30,11 @@ test('offline search finds Chinese terms, combinations, script names and misses'
   const ids = (...args) => JSON.parse(run('find',...args,'--json')).map(row=>row.id);
   assert.deepEqual(ids('滑杆变景', 'scene-control.mjs'), ['layered-mask-reveal']);
   assert.deepEqual(ids('昼夜切换', '分层抠像'), ['layered-mask-reveal']);
+  assert.deepEqual(ids('眼神戏', 'quiet-look.mjs'), ['elastic-character-performance']);
+  assert.deepEqual(ids('沉默特写'), ['elastic-character-performance']);
+  const actor = JSON.parse(run('show', 'elastic-character-performance', '--json'));
+  assert.ok(actor.notes.includes('references/quiet-look.md'));
+  assert.ok(actor.scripts.includes('scripts/quiet-look.mjs'));
   assert.deepEqual(ids('倒影'),['adaptive-video-art']);
   assert.deepEqual(ids('歌词海报'),['soft-type-reveals']);
   assert.deepEqual(ids('歌词字幕特效'),['soft-type-reveals']);

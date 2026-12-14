@@ -32,7 +32,7 @@
 | [工程手稿 · Archival Schematic](../skills/archival-schematic/SKILL.md) | [SVG](../skills/archival-schematic/assets/templates/reference.svg) · [All](../skills/archival-schematic/assets/) | — |
 | [复古电视 · Retro Broadcast Design](../skills/retro-broadcast-design/SKILL.md) | [SVG](../skills/retro-broadcast-design/assets/templates/reference.svg) | — |
 | [微缩景观 · Miniature Diorama](../skills/miniature-diorama/SKILL.md) | [SVG](../skills/miniature-diorama/assets/templates/reference.svg) | — |
-| [角色表演与群舞 · Character Performance](../skills/elastic-character-performance/SKILL.md) | [SVG](../skills/elastic-character-performance/assets/templates/reference.svg) · [All](../skills/elastic-character-performance/assets/) | [2 files](../skills/elastic-character-performance/scripts/) |
+| [角色表演与群舞 · Character Performance](../skills/elastic-character-performance/SKILL.md) | [SVG](../skills/elastic-character-performance/assets/templates/reference.svg) · [All](../skills/elastic-character-performance/assets/) | [3 files](../skills/elastic-character-performance/scripts/) |
 | [机械装配与拆解 · Mechanical Assembly Choreography](../skills/mechanical-assembly-choreography/SKILL.md) | [SVG](../skills/mechanical-assembly-choreography/assets/templates/reference.svg) | — |
 | [地形穿行 · Continuous Terrain Flight](../skills/continuous-terrain-flight/SKILL.md) | [SVG](../skills/continuous-terrain-flight/assets/templates/reference.svg) | — |
 | [笔触与绘画 · Painterly Scene Motion](../skills/painterly-scene-motion/SKILL.md) | [SVG](../skills/painterly-scene-motion/assets/templates/reference.svg) | — |

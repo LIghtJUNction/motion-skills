@@ -87,6 +87,8 @@ Use the character method for a recognizable actor completing a task, including t
 
 The same method handles rigid robots, articulated actors and drawn characters. A nonhuman design needs its own support and manipulation surfaces. The catalog retains the original `elastic-character-performance` ID; aliases include `虚拟角色`, `角色替换`, `virtual character` and `character performance`. Existing elastic styles and springs remain available.
 
+For `眼神戏`, `沉默特写` or `wordless close-up`, use [quiet acting](../resources/techniques/elastic-character-performance/references/quiet-look.md) with a character plan, rig or performance contract. Stage the gaze targets and the held contact before adding a camera move. A sad song alone leaves the visual direction open.
+
 For group dance or `依次入场群舞`, derive `character-dance` and follow [ensemble movement](character-direction.md#direct-ensemble-movement). Use style aliases such as `可爱动漫`, `可爱卡通`, `Q版群舞`, `动漫群舞` or `卡通群舞` only when requested. Preserve the brief's art direction, stage distinct arrivals and continuous local performance, and share musical accents without cloning the whole cast's motion. Choose full-body or closer framing for the actual action, with contact diagnosis separately when necessary.
 
 ## Making-of passages

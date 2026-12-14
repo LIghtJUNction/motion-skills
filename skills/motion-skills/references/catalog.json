@@ -987,7 +987,7 @@
     {
       "id": "elastic-character-performance",
       "name": "Character Performance",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "path": "skills/elastic-character-performance",
       "description": "Acting examples and tools for character animation, weight shifts, prop handoffs, dialogue, dance and performance transfer.",
       "tags": [
@@ -1061,10 +1061,16 @@
         "真人与动画互动",
         "第一人称角色喜剧",
         "live-action character comedy",
-        "POV cartoon comedy"
+        "POV cartoon comedy",
+        "眼神戏",
+        "沉默特写",
+        "情绪特写",
+        "忧郁角色短片",
+        "quiet reaction",
+        "wordless close-up"
       ],
       "zh": "角色表演与群舞",
-      "example": "Keep a dancer’s planted foot on a rotating stage with supportTarget and twoBoneIK."
+      "example": "用 quiet-look.mjs 让眼神先于头部转动，见 references/quiet-look.md。Plant feet on a moving stage with supportTarget and twoBoneIK."
     },
     {
       "id": "mechanical-assembly-choreography",
