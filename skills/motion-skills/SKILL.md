@@ -10,7 +10,7 @@ When copying, modifying, or redistributing the skill itself, read the [bundled l
 
 For songwriting, lyrics, melody or a listening round, start with [作词作曲与试听 · Songwriting](references/songwriting.md). 默认用乐器演奏主旋律，需要的歌词另附。仅在用户明确要求合成演唱时才启用歌声合成。逐字硬拼、重音生硬或断气突兀的版本不得交付。 Use `node scripts/motion.mjs songs book.json /tmp/listen` to check the melody and build a private listening page.
 
-给现成旋律填词时，按乐句和换气落字，保留有意义的停顿。用[问答示例与同步歌词](references/songwriting.md#lyric-cues)试唱和导出字幕。
+写词先找一句人物非说不可、听众愿意跟唱的话。避开流水账、硬凑的年轻梗和靠末尾揭谜撑起的深意。按[作词与改稿](references/songwriting.md#lyric-writing)复核。给现成旋律填词时，按乐句和换气落字，保留有意义的停顿。用[问答示例与同步歌词](references/songwriting.md#lyric-cues)试唱和导出字幕。
 
 选乐器、设计音色或做盲听时，先看[乐器音色与盲听](references/instruments.md)。用 `node scripts/motion.mjs instruments list` 选音色，可以直接换掉歌曲示范谱的乐器，或导出双力度 SFZ。
 
