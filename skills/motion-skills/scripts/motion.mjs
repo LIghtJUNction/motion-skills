@@ -4,6 +4,7 @@ import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { buildSongbook } from './songbook.mjs';
+import { review } from './audience-review.mjs';
 import { reviewFootage } from './footage.mjs';
 import { searchCommons } from './source.mjs';
 import { normalize, records, root } from './collection.mjs';
@@ -11,6 +12,10 @@ import { normalize, records, root } from './collection.mjs';
 const help = `Motion Skills · Node 20+
   find [words] [--json]      Match names, aliases, examples and filenames
   source TYPE words          Search Commons for video, audio or image metadata (online, JSON)
+  review new                 Print a private audience review template
+  review card FILE.json      Check timestamped observations and viewing scope
+  review pairs PAIRS.json    Compare hidden-count predictions with public counts
+  review fit BALLOT.json ... Compare human preferences across held-out films
   footage check FILE.json    Screen and rank local footage without recording it
   footage record FILE.json   Remember only the originals in a locked cut
   show ID [--json]           List editable assets, scripts and notes
@@ -77,6 +82,9 @@ function demo(name, dir, draft) {
 
 async function main([command, ...args]) {
   if (!command || ['-h', '--help'].includes(command)) return console.log(help);
+  if (command === 'review') {
+    return console.log(JSON.stringify(review(args), null, 2));
+  }
   if (command === 'instruments') {
     execFileSync('python3', ['-B', join(root, 'scripts/instruments.py'), ...args], { stdio: 'inherit' });
     return;

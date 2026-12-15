@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Use Motion Skills to create or revise animation, films, original songs, music videos, motion graphics and sound. Find real footage and field recordings, offline visual references, editable assets and export tools.
+description: Use Motion Skills to create or revise animation, films, original songs, music videos, motion graphics and sound. Find real footage and field recordings, offline visual references, editable assets and export tools. Review cuts for audience response, compare versions and calibrate with human ballots.
 disable-model-invocation: true
 ---
 
@@ -32,6 +32,12 @@ When copying, modifying, or redistributing the skill itself, read the [bundled l
 - **先让变化发生。** 这道题的关键是同一份手艺以前能换来什么，机器接手后，谁不再需要它，当事人接下来怎么办。先拍出能看出这个转折的一小段。遮住标题和创作说明，静音看。如果只看出有人在等电梯，就回去补动作和后果。别靠片外解读、拒信字幕或机房空镜补故事。
 - **试着调换镜头。** 把人潮换成车流，把门换成雨窗。如果仍然只剩同样的压抑感，找出缺失的联系。让上一镜的动作改变下一镜里的人或物。删去不影响理解和感受的镜头。
 - **按动作验声。** 这版首尾每隔 0.22 秒触发一次合成摩擦声，笔尖何时接触纸面并未参与触发。逐层关掉拟音、底噪和配乐，对比有声与留白。声音若既无可辨的来源，也没让人听出画外发生了什么，就删掉。两支短样都要包含转折前后和实际混音，临时噪声不能代替试听。
+
+## 观众审片 · Audience review
+
+用户要求审片、分析高赞高收藏、预测观众偏好或比较剪法时，直接用[观众审片](references/audience-review.md)。新片在两支带声短样之间选片、粗剪和最终回看时也用。先遮热度和创作说明，标出想留下、可能划走、期待兑现的时刻。分别说清点赞、收藏和当场重播的理由，给一处值得保留的细节和一个能被验证的改法。
+
+用 `node scripts/motion.mjs review new` 取记录格式。真人可在[离线盲看页](references/blind-screen.html)比较两版。审片人猜测、公开计数和真人选择分开保存。没有真人反馈就标未验证，不代投。抽帧或只听片段仍是待审预览，按[成片检查](references/taste-curation.md#bind-the-decision-to-the-deliverable)完成交付核验。
 
 ## 先用制作工具试最难的一镜 · Production tools
 

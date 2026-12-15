@@ -4,6 +4,8 @@ Use this review when choosing a direction, reducing a rough cut, or replacing wo
 
 ## Calibrate before judging
 
+For cut selection and rough or final review, use [Audience review](audience-review.md) to separate immediate approval, future use and replay. Record the first weak moment before seeing popularity. Keep [blind ballots](blind-screen.html) private and separate from the export decision.
+
 For an open brief, apply the [whole-film check](art-direction.md#keep-accents-in-proportion) before borrowing from earlier character films. Record where an optional flourish changes the reading of the scene. Cut it when it simply repeats a familiar cartoon reaction.
 
 The [LOSS positive feedback record](feedback/loss-film.json) binds the owner's explicit praise of the complete film to the original MP4 hash. The derived preview and the assistant's observations have separate scopes. For analogous mathematical showcases, use [mathematical spectacle](mathematical-spectacle.md) to reproduce the underlying relationships, not the sample's specific glyphs, colors or shot sequence.
