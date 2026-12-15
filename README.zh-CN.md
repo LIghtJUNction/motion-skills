@@ -1,6 +1,6 @@
 # Motion Skills
 
-[English](README.md) · [资源索引](docs/resources.md) · [作品集](docs/gallery-index.zh-CN.md) · [使用指南](docs/guide.zh-CN.md)
+[English](README.md) · [资源索引](docs/resources.md) · [作品集](docs/gallery-index.zh-CN.md) · [使用指南](docs/guide.zh-CN.md) · [本地视频模型](skills/motion-skills/references/local-video-models.md)
 
 给编程助手用的动效工具。44 张参考卡，61 份可编辑 SVG，画面和声音都能用代码重做。
 

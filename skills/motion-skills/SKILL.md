@@ -49,6 +49,10 @@ For songwriting, lyrics, melody or a listening round, start with [作词作曲�
 
 **用连续片段验收。** 在手机尺寸按原速看主歌、副歌和间奏，尤其看切点之间。关掉字幕，确认场景仍有进展。再打开字幕跟唱，检查重音和断句。重复副歌应有新的动作结果。抽帧能检查构图，帧差能发现冻结，两者都不能证明动作自然或字幕合拍。
 
+## Local video enhancement · 本地后期
+
+When a shot has a specific defect or needs a mask, use the [local video model reference](references/local-video-models.md). 按镜头选一个工具，先同条件对照；原片够好就不处理。不装默认模型、不对整片套模板、不对已有可重渲染的字幕或动效做超分。
+
 ## Choose the treatment
 
 For quiet landscape films and reflective travel MVs (风景抒情、黑沙滩、旷野孤独感), use the landscape edit below. Follow explicit framing, text and sound requests.

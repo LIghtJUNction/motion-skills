@@ -1,6 +1,6 @@
 # Motion Skills
 
-[中文](README.zh-CN.md) · [Resources](docs/resources.md) · [Films](docs/gallery-index.md) · [Guide](docs/guide.md)
+[中文](README.zh-CN.md) · [Resources](docs/resources.md) · [Films](docs/gallery-index.md) · [Guide](docs/guide.md) · [Local video models](skills/motion-skills/references/local-video-models.md)
 
 Motion tools for coding agents. Browse 44 reference cards, edit 61 SVGs, or render a film and its score from source.
 
