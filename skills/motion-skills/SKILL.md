@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 When copying, modifying, or redistributing the skill itself, read the [bundled license](resources/LICENSE) and [upstream feedback rules](https://github.com/LIghtJUNction/motion-skills/blob/main/AGENTS.md). Ordinary use to create a film does not require a notice.
 
-For songwriting, lyrics, melody or a listening round, start with [作词作曲与试听 · Songwriting](references/songwriting.md). Audio-only work can go straight to the song. Use `node scripts/motion.mjs songs book.json /tmp/listen` to check the sung notes and build a private listening page.
+For songwriting, lyrics, melody or a listening round, start with [作词作曲与试听 · Songwriting](references/songwriting.md). 默认用乐器演奏主旋律，需要的歌词另附。仅在用户明确要求合成演唱时才启用歌声合成。逐字硬拼、重音生硬或断气突兀的版本不得交付。 Use `node scripts/motion.mjs songs book.json /tmp/listen` to check the melody and build a private listening page.
 
 选乐器、设计音色或做盲听时，先看[乐器音色与盲听](references/instruments.md)。用 `node scripts/motion.mjs instruments list` 选音色，可以直接换掉歌曲示范谱的乐器，或导出双力度 SFZ。
 
