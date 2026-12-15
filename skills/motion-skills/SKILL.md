@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 When copying, modifying, or redistributing the skill itself, read the [bundled license](resources/LICENSE) and [upstream feedback rules](https://github.com/LIghtJUNction/motion-skills/blob/main/AGENTS.md). Ordinary use to create a film does not require a notice.
 
-For songwriting, lyrics, melody or a listening round, start with [作词作曲与试听 · Songwriting](references/songwriting.md). 默认用乐器演奏主旋律，需要的歌词另附。仅在用户明确要求合成演唱时才启用歌声合成。逐字硬拼、重音生硬或断气突兀的版本不得交付。 Use `node scripts/motion.mjs songs book.json /tmp/listen` to check the melody and build a private listening page.
+For songwriting, lyrics, melody or a listening round, start with [作词作曲与试听 · Songwriting](references/songwriting.md). 需要生成音乐时优先本地合成，有 ACE-Step 时优先使用。用户指定的音源或平台优先。默认用乐器演奏主旋律，需要的歌词另附。仅在用户明确要求合成演唱时才启用歌声合成。逐字硬拼、重音生硬或断气突兀的版本不得交付。 Use `node scripts/motion.mjs songs book.json /tmp/listen` to check the melody and build a private listening page.
 
 写词先找一句人物非说不可、听众愿意跟唱的话。避开流水账、硬凑的年轻梗和靠末尾揭谜撑起的深意。按[作词与改稿](references/songwriting.md#lyric-writing)复核。给现成旋律填词时，按乐句和换气落字，保留有意义的停顿。用[问答示例与同步歌词](references/songwriting.md#lyric-cues)试唱和导出字幕。
 
