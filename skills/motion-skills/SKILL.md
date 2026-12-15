@@ -65,6 +65,8 @@ When a shot has a specific defect or needs a mask, use the [local video model re
 
 做励志短片、演讲混剪、人生感悟或 motivational speech edits 时，先读[励志演讲剪辑](references/motivational-speech.md)。先听问句前后的语气变化，再决定何时从讲者切到生活现场。用具体动作检验结尾。
 
+游戏资讯、AI 做游戏或可玩原型解说，见[游戏原型快报](references/game-prototype-brief.md)。用一个动作提出疑问，给出处，留出连续实机画面让观众判断。
+
 正面居中、对称构图、冷面喜剧或分区换景，见[正面调度与分区换景](references/axis-montage.md)。先对齐两镜中的实物，再决定由哪条边揭开变化。
 
 深蓝风景、音乐切片、局部先露再切全景或节拍画中画，见[风景切片与音乐休止](references/landscape-windows.md)。短音露出局部，落点打开全景，休止留给景物运动。

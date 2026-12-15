@@ -8,6 +8,7 @@
 | Acting | [眼神戏 · Wordless close-up](../resources/techniques/elastic-character-performance/references/quiet-look.md) · [Weight and foot slip](character-direction.md) · [Performance](../resources/techniques/elastic-character-performance/REFERENCE.md) · [Acting with live footage](../resources/techniques/elastic-character-performance/references/live-action-comedy.md) |
 | Picture | [Art direction](art-direction.md) · [Styles](style-directions.md) · [Combinations](style-combinations.md) · [Camera and staging](scene-direction.md) · [Match cuts](match-joins.md) |
 | Promos | [Showreels](spectacle-promos.md) · [Software](scene-direction.md#direct-a-software-feature-tour) · [Explainers](explainer-production.md) · [Making-of](../resources/techniques/process-to-film/REFERENCE.md) |
+| Game prototype news and commentary | [游戏原型快报](game-prototype-brief.md) |
 | Frontal staging and match cuts | [正面调度与分区换景](axis-montage.md) |
 | Landscape montage | [风景切片与音乐休止 · Landscape windows](landscape-windows.md) |
 | Instrumental performance | [独奏的优雅感 · Solo performance](solo-performance.md) |
