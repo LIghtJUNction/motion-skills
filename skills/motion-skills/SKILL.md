@@ -35,6 +35,8 @@ When copying, modifying, or redistributing the skill itself, read the [bundled l
 
 ## 观众审片 · Audience review
 
+做观众偏好研究、扩样或复盘上一版时，用[分题材校准](references/audience-calibration.md)。分开判断谁愿意点赞、谁会收藏、谁想重播、谁会转给朋友。每次审片选一个主要目标，按题材找反例。教学看能否跟做，喜剧看反应，表演听完整乐句。标题只提供待核实的承诺。跨作者复测没有增益的特征，不用来给新片打分。
+
 用户要求审片、分析高赞高收藏、预测观众偏好或比较剪法时，直接用[观众审片](references/audience-review.md)。新片在两支带声短样之间选片、粗剪和最终回看时也用。先遮热度和创作说明，标出想留下、可能划走、期待兑现的时刻。分别说清点赞、收藏和当场重播的理由，给一处值得保留的细节和一个能被验证的改法。
 
 用 `node scripts/motion.mjs review new` 取记录格式。真人可在[离线盲看页](references/blind-screen.html)比较两版。审片人猜测、公开计数和真人选择分开保存。没有真人反馈就标未验证，不代投。抽帧或只听片段仍是待审预览，按[成片检查](references/taste-curation.md#bind-the-decision-to-the-deliverable)完成交付核验。

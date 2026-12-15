@@ -15,6 +15,7 @@ const help = `Motion Skills · Node 20+
   review new                 Print a private audience review template
   review card FILE.json      Check timestamped observations and viewing scope
   review pairs PAIRS.json    Compare hidden-count predictions with public counts
+  review study FILE [MIN]    Check public signals across unseen authors (JSON or -)
   review fit BALLOT.json ... Compare human preferences across held-out films
   footage check FILE.json    Screen and rank local footage without recording it
   footage record FILE.json   Remember only the originals in a locked cut
