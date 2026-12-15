@@ -59,6 +59,10 @@ node scripts/motion.mjs footage record /project/final-sources.json
 - Results use zero-based asset indices. Recent shots come first, then fit (2 for matching region, 1 for language, 0 otherwise), then newest capture. An explicit `setting` moves fit to the front. Confirm the exact place, signs and action before choosing. The tool ranks your declarations and leaves rights review to you.
 - A blocked entry stops the whole recording. The private history stores SHA-256 keys for file contents and source pages in `$XDG_STATE_HOME/motion-skills/footage.keys` (default `~/.local/state` base). Keep it outside shared outputs. A new installation on another device may have no history. Check older project records separately and compare recuts by eye.
 
+## Optional local video enhancement
+
+For cut detection, mattes, denoising, upscaling, interpolation or speech cleanup, see [Local video models / 本地视频模型](local-video-models.md). These are external options, not bundled weights or required dependencies.
+
 ## Render an example
 
 | Command after `node scripts/motion.mjs` | Result |

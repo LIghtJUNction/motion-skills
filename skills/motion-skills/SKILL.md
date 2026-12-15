@@ -8,6 +8,23 @@ disable-model-invocation: true
 
 When copying, modifying, or redistributing the skill itself, read the [bundled license](resources/LICENSE) and [upstream feedback rules](https://github.com/LIghtJUNction/motion-skills/blob/main/AGENTS.md). Ordinary use to create a film does not require a notice.
 
+## 创作前必须发散，禁止默认风格 · Creative divergence
+
+新片、重做、开放式改编先过本节，再选技法、素材、声线和模板。只转码、修错或执行已完全指定的镜头不强加创意流程。用户明确指定的元素保留。下文的类型建议、示例、历史好评、现成工程都不能充当默认风格。
+
+1. **先排查惯性。** 记录近期可见作品和被否定版本的叙事机制、画面材料、主体动作、说话方式、声音来源、剪辑节奏。重做时第一条放被否定版。缺少历史就注明范围，禁止编造。听感重复要改说话关系、语气、声场与节奏，仅换音色不算。
+2. **每轮至少六个方向。** 每案说清谁做了什么、观众在哪一刻改观、声音如何参与。逐对比较，和近期作品也比较。至少三个可变维度有实质变化，可变维度不足三个时全部改变。改配色、换名词、换滤镜、同一分镜套不同题材都算同案。重做选案须改变被否定版的所有未锁定维度。失败就补新案，不能只改描述。
+3. **开工前运行** `node scripts/check-divergence.mjs /tmp/ideas.json`。私有 JSON 包含 `ideas`（每项有唯一字符串 id）、`recent`（没有时写空数组和 historyGap 原因）、布尔值 `remaking`、选中 id `pick`、取舍理由 `why`。两组每项均填六个短字符串 `premise,image,motion,voice,sound,edit`，同一手法用同一名称。可选 `fixed` 对象仅记录用户明确锁定的维度及原话。脚本只查结构和重复标签，仍要人工判断语义。自测用 `--self-test`。
+4. **先试再定。** 至少两案各做一段能判断关键动作和听感的短样，静音看、闭眼听、再合看。记录入选理由和落选案的具体缺陷。画面或声音仍有熟悉的套路就重做。交付前用成片复查，不能用提案替代。过程留在工作区，无需用户先选。
+
+## 先用制作工具试最难的一镜 · Production tools
+
+新片、重做和镜头精修都先读[工具选择与试片](references/tool-selection.md)。在上面第 4 步做短样时就用拟投入成片的工具。可以沿用这段短样，无需另做一轮。单纯转码或修正时间码直接用对应工具。
+
+1. **按难点选工具。** 先说清观众要看见或听见什么，再查[现有工程与脚本](references/installation.md)、本机软件和插件。优先实际调用能解决该问题的成熟工具。材质和光影可用 Blender/Cycles，流体可用 Houdini，跟踪遮罩可用 Fusion、Nuke 或 After Effects，剪辑和混音分别用剪辑时间线和音频工作站。程序化画面可直接用着色器或矢量引擎。按需组合，保留可编辑工程和分轨。
+2. **先过难镜，再铺全片。** 用真实素材和目标画幅，按交付尺寸原速回看动作前后及相邻切点。有声就听实际混音。例如手从发光招牌前掠过，逐帧查指缝漏光，再连看边缘是否抖动。漏光就修遮罩，漂移就重做跟踪，复渲同一段确认。不能靠快切、叠光或提高码率掩盖缺陷。
+3. **核对实际输出。** 在私有工程中记下工具入口、工程文件、试片时间段和验收结果。工具不可用先试等效方案，仍缺关键效果就标明缺口，只交预览。导出后用[交付检查](scripts/inspect-delivery.mjs)核对文件，再按下文完整回看回听。只完成编码或自动检测时标待审。
+
 For songwriting, lyrics, melody or a listening round, start with [作词作曲与试听 · Songwriting](references/songwriting.md). 需要生成音乐时优先本地合成，有 ACE-Step 时优先使用。用户指定的音源或平台优先。默认用乐器演奏主旋律，需要的歌词另附。仅在用户明确要求合成演唱时才启用歌声合成。逐字硬拼、重音生硬或断气突兀的版本不得交付。 Use `node scripts/motion.mjs songs book.json /tmp/listen` to check the melody and build a private listening page.
 
 写词先找一句人物非说不可、听众愿意跟唱的话。避开流水账、硬凑的年轻梗和靠末尾揭谜撑起的深意。按[作词与改稿](references/songwriting.md#lyric-writing)复核。给现成旋律填词时，按乐句和换气落字，保留有意义的停顿。用[问答示例与同步歌词](references/songwriting.md#lyric-cues)试唱和导出字幕。
@@ -39,6 +56,10 @@ For songwriting, lyrics, melody or a listening round, start with [作词作曲�
 **让人看见歌声怎样改变画面。** 有歌词且允许加字时，按语义与换气断句，把[艺术字幕](references/kinetic-lyrics.md#art-captions)直接合进画面。重音字可以随风绷紧，余下的字给观众留稳。保留完整词组，检查字色、字距、遮挡和停读时间。单独交付的字幕轨可供辅助阅读，不能代替画面里的字形设计。明确要求无字、实拍或照片蒙太奇时，按指定形式制作。
 
 **用连续片段验收。** 在手机尺寸按原速看主歌、副歌和间奏，尤其看切点之间。关掉字幕，确认场景仍有进展。再打开字幕跟唱，检查重音和断句。重复副歌应有新的动作结果。抽帧能检查构图，帧差能发现冻结，两者都不能证明动作自然或字幕合拍。
+
+## Local video enhancement · 本地后期
+
+When a shot has a specific defect or needs a mask, use the [local video model reference](references/local-video-models.md). 按镜头选一个工具，先同条件对照；原片够好就不处理。不装默认模型、不对整片套模板、不对已有可重渲染的字幕或动效做超分。
 
 ## Choose the treatment
 
