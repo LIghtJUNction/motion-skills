@@ -95,6 +95,8 @@ node scripts/motion.mjs demo score /tmp/stems
 
 For travel, craft and place portraits, strongly favor [声画蒙太奇 · sound-led montage](resources/techniques/adaptive-video-art/references/sound-led-montage.md). [Find real footage and field recordings](references/installation.md#source-real-material) before storyboarding. Let a sound lead across a cut, keep one shape or motion in view and reveal a new scale. Follow explicit style and source limits.
 
+器乐独奏、优雅的演奏短片或以手势带动镜头的实拍 MV，见[独奏的优雅感 · Solo performance](references/solo-performance.md)。先对齐发声动作和乐句，再决定运镜与切点。
+
 For a vocal MV, listen for where a repeated line changes meaning. Let the picture answer it. For a brief that pairs realistic action with animated lyrics, see [真实风与代码合成](references/kinetic-lyrics.md#hybrid-vocal-mv).
 
 For a graphic MV led by the words, try [歌词海报 · lyric posters](references/kinetic-lyrics.md#lyric-posters) first. Give a word the main action and vary its payoff on the refrain. [Time the reading line by phrase](references/kinetic-lyrics.md#plan-a-phrase).
