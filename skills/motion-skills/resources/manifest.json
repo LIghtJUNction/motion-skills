@@ -2233,9 +2233,9 @@
         },
         {
           "path": "references/natural-mandarin-direction.md",
-          "sha256": "7d24bc172fdbbe6fe92b0ed454161c853d43640076adc09c1ef16fb86db7bc64",
+          "sha256": "e07f676b025566a823fea32a430a7f6ee6724eddbd9ae729d2c7e4afb3c9452a",
           "source": "references/natural-mandarin-direction.md",
-          "sourceSha256": "7d24bc172fdbbe6fe92b0ed454161c853d43640076adc09c1ef16fb86db7bc64"
+          "sourceSha256": "e07f676b025566a823fea32a430a7f6ee6724eddbd9ae729d2c7e4afb3c9452a"
         },
         {
           "path": "references/reference-analysis.md",
@@ -2263,9 +2263,9 @@
         },
         {
           "path": "references/rhythmic-voice.md",
-          "sha256": "e98df77f2ed755174405e0037649935174558fb99f2b26956eed923dcaa1d74c",
+          "sha256": "e29a1d46545d56f0b28a3a8ffbc9a4fa15500437cc35e191bcae4d86f1074200",
           "source": "references/rhythmic-voice.md",
-          "sourceSha256": "b7f6c103ff186258087d7e01823848ea446fd60b3b5de088265f6a3d89b55641"
+          "sourceSha256": "bb0987fa60755fc30f0aa5b237340c90ff7fb4bbdc3c9c81e3e8b206d168f345"
         },
         {
           "path": "references/sound-design.md",

@@ -135,6 +135,8 @@ When a control changes the world in the shot, try [控件与实景联动 · scen
 
 When a gesture can carry a cut to its result, try [stepped montage · 抽帧蒙太奇](resources/techniques/adaptive-video-art/references/stepped-montage.md).
 
+做中文视频配音，先听人声怎样跟画面和音乐接话。轻喜剧、角色短句和音乐卡点优先试[带拍子的配音](references/sound-direction.md#voice-on-beat)。讲解保留自然语气，已有主唱时给原唱留位置。
+
 Give showcase films room for the picture and sound. Omit recurring labels and narration unless requested. Replace lifeless reads or interchangeable effects at the source. [Sound examples](references/sound-direction.md)
 
 Keep [private references](references/private-reference-boundary.md) and derivatives local. Publish only authorized work. Distinguish measurements from playback and listening.
