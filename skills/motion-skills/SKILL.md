@@ -12,7 +12,7 @@ For songwriting, lyrics, melody or a listening round, start with [作词作曲�
 
 选乐器、设计音色或做盲听时，先看[乐器音色与盲听](references/instruments.md)。用 `node scripts/motion.mjs instruments list` 选音色，可以直接换掉歌曲示范谱的乐器，或导出双力度 SFZ。
 
-**避开连续的“咚咚咚”和“叮叮叮”。** 歌曲、器乐导唱、配乐、拟音和转场都适用。去掉提示铃、钟琴、金属或玻璃连击，也检查高音拨弦和合成器是否听起来像连续提醒。默认先写一口气能唱完的乐句。用连奏、气息、和声变化和留白推进，别让底鼓、低音或短促拨弦反复报拍。检查[分轨与成品](references/sound-direction.md#no-dings)。
+**节奏要有快有慢，打击乐要有律动。** 保留能让人跟拍的重音，用切分、轻重、加花和停顿改变疏密。避免连续等强的“咚咚咚”和“叮叮叮”，也别让整段连奏拖成一片。听[变速鼓组与乐句示例](references/songwriting.md#groove)，再检查[分轨与成品](references/sound-direction.md#no-dings)。
 
 ## 先想清楚，再动起来 · Emotion
 
