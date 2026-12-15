@@ -9,6 +9,8 @@ description: Optional sound references and tools for film, dialogue, narration, 
 
 Slide a drawer, catch it on a stop and let the contents rattle. Run `node scripts/sound-smoke.cjs mix` for editable cues and stems. Replace flat reads and weak effects at the source. Use authorized voices, keep samples private and distinguish listening from signal checks.
 
+禁止使用连续的“叮叮叮”。逐层排除提示铃、金属或玻璃连击、重复电子短音和延迟回声，检查与音乐叠加后的节奏。用动作本身的摩擦、重量和停顿定位。
+
 **Assets**　[ensemble.strudel](assets/ensemble.strudel) · [narration-captions.example.json](assets/narration-captions.example.json) · [receiver.strudel](assets/receiver.strudel) · [Vector](assets/templates/reference.svg) · [voice-audition.example.json](assets/voice-audition.example.json) · [voice-catalog.json](assets/voice-catalog.json)
 
 **Code**　[audio-plan.py](scripts/audio-plan.py) · [chatter.py](scripts/chatter.py) · [narration-captions.py](scripts/narration-captions.py) · [reference-audio.py](scripts/reference-audio.py) · [sound-smoke.cjs](scripts/sound-smoke.cjs) · [strudel_render.py](scripts/strudel_render.py) · [voice-audition-review.py](scripts/voice-audition-review.py) · [voice_cast.py](scripts/voice_cast.py) · [voicebox.py](scripts/voicebox.py)

@@ -62,7 +62,7 @@ test('voice windows duck music only and overlapping windows do not stack', () =>
 });
 
 test('all pitched voices produce finite nonzero audio below Nyquist', () => {
-  for (const voice of ['sine', 'triangle', 'pluck', 'bell', 'kick']) {
+  for (const voice of ['sine', 'triangle', 'pluck', 'bowed', 'kick']) {
     const output = renderScore(score({ cues: [{ ...cue, voice, notes: [60, 67] }] }));
     assert.ok(output.mix[0].every(Number.isFinite)); assert.notEqual(output.report.mix.samplePeakDb, null);
   }
@@ -107,22 +107,31 @@ test('brush and thud are seeded, unpitched and have different envelopes', () => 
   }
 });
 
-test('report groups close pitched attacks by resolved time, preserving layers, rests and order', () => {
+test('reject bell cues and stop repeated dings across stems before writing audio', () => {
+  for (const stem of ['music', 'sfx']) {
+    assert.throws(() => compileScore(score({ cues: [{ ...cue, stem, voice: 'bell' }] })), /note: bell is disabled/);
+  }
   const cues = [
     { ...cue, id: 'third', at: undefined, beat: 1, duration: .15, notes: [81] },
-    { ...cue, id: 'first', voice: 'bell' },
+    { ...cue, id: 'first', voice: 'triangle' },
     { ...cue, id: 'layer', at: .105, voice: 'pluck' },
     { ...cue, id: 'middle', stem: 'sfx', at: undefined, event: 'mark', offset: -.1, voice: 'pluck' },
-    { ...cue, id: 'next', at: 1.75, voice: 'bell' },
+    { ...cue, id: 'next', at: 1.75, voice: 'pluck' },
   ];
   const input = score({ duration: 3, tempoBpm: 120, cues, events: [{ id: 'mark', at: .4 }] });
-  const { report } = renderScore(input);
-  assert.deepEqual(report.repeatedAccents, [[
-    { at: .1, ids: ['first', 'layer'] }, { at: .4 - .1, ids: ['middle'] }, { at: .5, ids: ['third'] },
-  ]]);
-  assert.deepEqual(report.cues.map(c => c.id), cues.map(c => c.id));
+  assert.throws(() => renderScore(input), /Repeated dings.*0\.100s.*first, layer.*0\.300s.*middle.*0\.500s.*third/);
   assert.deepEqual(renderScore({ ...input, cues: cues.slice(1) }).report.repeatedAccents, []);
-  assert.deepEqual(renderScore({ ...input, cues: cues.map(c => ({ ...c, voice: 'triangle', attack: .1 })) }).report.repeatedAccents, []);
+  for (const patch of [{ voice: 'triangle', attack: .1 }, { voice: 'pluck', notes: [41] }, { voice: 'bowed' }]) {
+    const result = renderScore({ ...input, cues: cues.map(c => ({ ...c, ...patch })) });
+    assert.deepEqual(result.report.cues.map(c => c.id), cues.map(c => c.id));
+    assert.deepEqual(result.report.repeatedAccents, []);
+  }
+});
+
+test('a bowed guide holds its energy instead of ringing down after the attack', () => {
+  const { mix } = renderScore(score({ cues: [{ ...cue, voice: 'bowed' }] }));
+  const energy = start => mix[0].slice(start, start + 480).reduce((v, x) => v + x * x, 0);
+  assert.ok(energy(3200) > .8 * energy(1500));
 });
 
 test('starter score ends the slide with one unpitched contact and lets the music decay', () => {

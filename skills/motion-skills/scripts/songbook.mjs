@@ -43,7 +43,8 @@ export function compileSong(song) {
     check(Number.isInteger(pitch) && pitch >= 0 && pitch <= 127, label + ' has invalid MIDI pitch.');
     check(text(word) || (word === '' && i > 0 && at - end <= .14), label + ' has invalid text.');
     end = stop;
-    return { id: 'lead-' + (i + 1), stem: 'music', voice: 'triangle', at, duration: stop - at,
+    return { id: 'lead-' + (i + 1), stem: 'music', voice: 'bowed', at, duration: stop - at,
+      attack: Math.min(.075, (stop - at) * .34), release: Math.min(.11, (stop - at) * .40),
       notes: [pitch], gainDb: -12, syllable: word };
   });
   const written = words(lines.map(row => row[1]).join(''));

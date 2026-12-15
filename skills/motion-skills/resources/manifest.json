@@ -1995,27 +1995,27 @@
         },
         {
           "path": "references/score-contract.md",
-          "sha256": "e0dd86d9afef4e5ca0136bb8c8942f611a838ef2d145c81e3ff67de6b1bcbbf5",
+          "sha256": "1bbe8ee61eec2391181c2d7f51bdf836862c9cf19b760197b19f39c83bb90655",
           "source": "references/score-contract.md",
-          "sourceSha256": "e0dd86d9afef4e5ca0136bb8c8942f611a838ef2d145c81e3ff67de6b1bcbbf5"
+          "sourceSha256": "1bbe8ee61eec2391181c2d7f51bdf836862c9cf19b760197b19f39c83bb90655"
         },
         {
           "path": "scripts/render-score.mjs",
-          "sha256": "d7f9d2659ea0e358e51a4461f433edaf3ae2b6464a6f5e6ee24b1a98f82e8d2f",
+          "sha256": "7bdbc57b7e46d7245bb3efc2a4cb14c5a62073e52e8420a2188e38c915fe8e2a",
           "source": "scripts/render-score.mjs",
-          "sourceSha256": "d7f9d2659ea0e358e51a4461f433edaf3ae2b6464a6f5e6ee24b1a98f82e8d2f"
+          "sourceSha256": "7bdbc57b7e46d7245bb3efc2a4cb14c5a62073e52e8420a2188e38c915fe8e2a"
         },
         {
           "path": "scripts/render-score.test.mjs",
-          "sha256": "1b6fbe2c79717546fcc1387b1e0b8606d34121f8ecc699b3238c9e8753575f87",
+          "sha256": "712ab5c98c31ca66d2ce1969f711d8140525aa05b5910076e2eadb92ff74f3ac",
           "source": "scripts/render-score.test.mjs",
-          "sourceSha256": "1b6fbe2c79717546fcc1387b1e0b8606d34121f8ecc699b3238c9e8753575f87"
+          "sourceSha256": "712ab5c98c31ca66d2ce1969f711d8140525aa05b5910076e2eadb92ff74f3ac"
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "ec855f8df38ba7bb73e7681e2d6c22ef67f9681ff39f4eae9941730f9497ca4f",
+          "sha256": "e7e807a0ddec70db97d84e050b541bd4ad857e0f44d8aededc938cd5dd570c49",
           "source": "SKILL.md",
-          "sourceSha256": "dbdd5efacd3b0cfe7a64e50e10c66ea94d3dadf2ceda36e228c9ace03ed5e921"
+          "sourceSha256": "d4b6b6c34c2475b833c96281f5a2e94df5b9045892b13612a5ec7d5287d1f5d6"
         }
       ]
     },
@@ -2185,9 +2185,9 @@
         },
         {
           "path": "references/action-sound-lab.zh-CN.md",
-          "sha256": "19175b78a47b7134a804048b56cefed5d26e0577789ad8774f4a1697326ad411",
+          "sha256": "5dcc67a66a2df03733264c661b280865e558687132c9272624d9eabbd9549fcc",
           "source": "references/action-sound-lab.zh-CN.md",
-          "sourceSha256": "4ae5e622d34bee573f354449fa6eebe8ad97da960138c2abbfca6b99ddc60630"
+          "sourceSha256": "e3acce712fb4dc28649b41be582fed1c80d384e9aded7fd54ace705eaf337005"
         },
         {
           "path": "references/audio-plan.md",
@@ -2401,9 +2401,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "6526dafd09830db3aa3cf081922e8c72f3297e6c617a97a2f41a4af1c9a56e86",
+          "sha256": "adc4e0e34d0776ce23a5f720bb03ed910f7dc39a8c48e3e78f676f56b2d13fef",
           "source": "SKILL.md",
-          "sourceSha256": "ef5b9eeb072695acb2a7f3f1f48931d2a615460e2ad73f0c92aa84e4ae2a664b"
+          "sourceSha256": "dcc851e4a3bdb53e19de13ce666bd95215960602c5d4ad8bb3ac4e0cea20916a"
         }
       ]
     },

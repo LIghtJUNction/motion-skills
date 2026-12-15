@@ -11,6 +11,13 @@
 3. 先关掉配乐，听关键动作是否有可辨的材质、力度和后果。比如抽屉空滑时轻，卡住时突然收声，脱开后才响起里面零件的碰撞。重做失效的音效，给关键一击腾出空间。
 4. 用相近响度对比干声和最终混音。遮住字幕，在小音量、单声道下复听转折和结尾。记录具体时刻与取舍。可选旁白两版都失败就删掉，要求配音的片子继续换稿重录。无法试听时明示待听，转写、波形和响度都不能证明表演合格。
 
+<a id="no-dings"></a>
+## 禁用连续叮声
+
+音乐和音效分开检查，再合起来听。去掉提示铃、钟琴、敲碗、亮拨弦、重复的纯音短响，以及延迟器复制出的连击。音高或声像在变，听起来仍像“叮叮叮”，就换掉发声方式。不要只压低音量或把每个标记改成一声闷响。
+
+用连奏和换气带出旋律，用鼓皮、低音或环境声的起伏带出运动。剪辑点和字幕不必配声。检查开头、反复段和结尾，复听最终编码的正片、预告和独立音轨。脚本只能识别部分音型，无法试听时标明待听。
+
 ## Cues against picture
 
 A runner rounds a corner. Hearing the next surface before seeing it can pull the cut forward. Leaving the footsteps behind as the camera rises can open up the space. Silence can hold the turn.

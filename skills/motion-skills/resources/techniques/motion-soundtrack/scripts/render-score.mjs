@@ -4,7 +4,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const textures = new Set(['noise', 'brush', 'thud']);
-const voices = new Set(['sine', 'triangle', 'pluck', 'bell', 'kick', ...textures]);
+const voices = new Set(['sine', 'triangle', 'pluck', 'bowed', 'kick', ...textures]);
 const clamp = value => Math.max(0, Math.min(1, value));
 const smooth = value => { const x = clamp(value); return x * x * (3 - 2 * x); };
 const amplitude = db => 10 ** (db / 20);
@@ -61,6 +61,7 @@ export function compileScore(input, plan) {
     if (ids.has(cue.id)) throw new Error(`Duplicate cue: ${cue.id}`);
     ids.add(cue.id);
     if (!['music', 'sfx'].includes(cue.stem)) throw new Error(`${cue.id}: stem must be music or sfx.`);
+    if (cue.voice === 'bell') throw new Error(`${cue.id}: bell is disabled. Use a bowed phrase, friction or silence.`);
     if (!voices.has(cue.voice)) throw new Error(`${cue.id}: unknown voice.`);
     if (['at', 'beat', 'event'].filter(key => cue[key] !== undefined).length !== 1) throw new Error(`${cue.id}: choose exactly one onset.`);
     if (cue.offset !== undefined && cue.event === undefined) throw new Error(`${cue.id}: offset needs an event.`);
@@ -75,7 +76,7 @@ export function compileScore(input, plan) {
     finite(at, `${cue.id} onset`, 0, duration);
     const span = finite(cue.duration, `${cue.id} duration`, 1 / sampleRate, duration);
     if (at + span > duration + 1e-8) throw new Error(`${cue.id}: tail exceeds score duration.`);
-    const onset = cue.voice === 'thud' ? .003 : cue.voice === 'brush' ? .08 : .01;
+    const onset = cue.voice === 'thud' ? .003 : cue.voice === 'brush' ? .08 : cue.voice === 'bowed' ? .075 : .01;
     const attack = finite(cue.attack ?? Math.min(onset, span / 4), `${cue.id} attack`, 0, span);
     const release = finite(cue.release ?? Math.min(.12, span / 4), `${cue.id} release`, 0, span);
     if (attack + release > span + 1e-8) throw new Error(`${cue.id}: attack and release exceed duration.`);
@@ -108,7 +109,12 @@ export function compileScore(input, plan) {
       attack: finite(window.attack ?? .08, 'duck attack', 0, duration),
       release: finite(window.release ?? .2, 'duck release', 0, duration) };
   });
-  return { duration, sampleRate, length, peakDb, seed, fadeIn, fadeOut, tempoBpm, beatOffset, cues, voiceWindows };
+  const runs = repeatedAccents(cues);
+  if (runs.length) {
+    const location = runs[0].map(({ at, ids }) => `${at.toFixed(3)}s [${ids.join(', ')}]`).join(' / ');
+    throw new Error(`Repeated dings at ${location}. Rephrase with bowed sustain, bass or space.`);
+  }
+  return { duration, sampleRate, length, peakDb, seed, fadeIn, fadeOut, tempoBpm, beatOffset, cues, voiceWindows, repeatedAccents: runs };
 }
 
 export function duckGainAt(time, windows) {
@@ -139,10 +145,11 @@ function oscillator(voice, frequency, t, decay, nyquist) {
     const tau = .045;
     return Math.sin(2 * Math.PI * frequency * (.35 * t + .65 * tau * (1 - Math.exp(-t / tau)))) * Math.exp(-t / decay);
   }
-  let value = 0;
-  for (const [ratio, gain, speed] of [[1, .7, 1], [2.71, .22, 2], [4.13, .08, 3]]) {
-    if (ratio * frequency < nyquist) value += gain * Math.sin(phase * ratio) * Math.exp(-t * speed / decay);
-  }
+  // Bowed guide. Keep the body of the tone through the syllable.
+  const bow = phase + .065 * smooth(t / .17) * Math.sin(2 * Math.PI * 5.1 * t);
+  let value = .72 * Math.sin(bow);
+  if (2 * frequency < nyquist) value += .18 * Math.sin(2 * bow);
+  if (3 * frequency < nyquist) value += .10 * Math.sin(3 * bow);
   return value;
 }
 
@@ -169,9 +176,10 @@ function textureSource(cue, rate, random) {
   };
 }
 
-// Flag repeated attacks for audition across both stems. Never rewrite a score.
+// Check resolved time across stems. A chord is one attack, even across layers.
 function repeatedAccents(cues) {
-  const candidates = cues.filter(c => c.voice === 'bell' || c.voice === 'pluck' ||
+  const candidates = cues.filter(c =>
+    (c.voice === 'pluck' && c.notes.some(n => n >= 60)) ||
     (['sine', 'triangle'].includes(c.voice) && c.attack <= .04 && c.duration <= .5 &&
       c.notes.some(n => n >= 69))).sort((a, b) => a.at - b.at);
   const runs = [];
@@ -243,7 +251,7 @@ export function renderScore(input, plan) {
     duration: score.length / score.sampleRate, sampleRate: score.sampleRate, channels: 2, attenuationDb: level(gain),
     peakBasis: 'unducked-mix-and-stems', metricDomain: 'decoded-pcm16', mix: stats(mix), stems: Object.fromEntries(Object.entries(stems).map(([key, channels]) => [key, stats(channels)])),
     cues: score.cues.map(c => ({ id: c.id, stem: c.stem, at: c.at, duration: c.duration, event: c.event ?? null })),
-    repeatedAccents: repeatedAccents(score.cues),
+    repeatedAccents: score.repeatedAccents,
     listeningReview: 'pending', loudnessReview: 'measure the encoded complete mix with an R128/true-peak meter',
   } };
 }

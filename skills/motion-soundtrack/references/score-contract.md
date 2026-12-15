@@ -34,23 +34,25 @@ Each cue requires a unique `id`, `stem` (`music` or `sfx`), `voice`, positive `d
 | `sine` | Pure sustained tone; restrained bass or harmonic bed |
 | `triangle` | Soft harmonic tone with a finite band-limited partial sum |
 | `pluck` | Decaying pitched articulation |
-| `bell` | Decaying inharmonic partials for an intentional ringing source |
+| `bowed` | Sustained harmonic guide with gentle vibrato and a soft onset |
 | `noise` | Filtered noise texture or short material accent |
 | `brush` | Sustained filtered friction with slowly changing pressure. Shape its envelope to follow the gesture. Default cutoff 1400 Hz. |
 | `thud` | A brief surface contact over a low, damped noise band. Default cutoff 320 Hz and decay up to 55 ms. |
 | `kick` | Descending sinusoidal contact; supply its initial pitch |
 
-All pitched voices require an explicit nonempty `notes` array of MIDI values (0–127, fractional values permitted). Omit `notes` for `noise`, `brush` and `thud`. The two material voices reject pitched notes. Their noise is repeatable for a given score seed and cue ID. Pitches must remain below Nyquist; high bell partials and triangle harmonics above Nyquist are omitted. This is basic additive synthesis, not a claim to reproduce an acoustic instrument.
+All pitched voices require an explicit nonempty `notes` array of MIDI values (0–127, fractional values permitted). Omit `notes` for `noise`, `brush` and `thud`. The two material voices reject pitched notes. Their noise is repeatable for a given score seed and cue ID. Pitches must remain below Nyquist; high bowed and triangle harmonics above Nyquist are omitted. This is basic additive synthesis, not a claim to reproduce an acoustic instrument.
 
 Optional fields are `pan` (−1 left to +1 right), `attack` and `release` (seconds, sum no longer than duration), `decay` (positive seconds for decaying voices), and `cutoffHz` (noise low-pass cutoff below Nyquist). Equal-power panning changes gain across channels; it does not change event time or the evidence represented on screen.
 
 Voice windows attenuate the music before narration starts and restore it after narration ends. Overlapping windows use the strongest attenuation, not additive ducking. The helper does not load or mix narration itself; measure the complete mix after adding the actual speech file.
 
-## Review recurring accents
+## Reject repeated dings
 
-The report's `repeatedAccents` lists runs of three or more attacks across both stems, with resolved times and cue IDs. Review those passages with the accents muted first. A rising series of different notes can still sound like repeated alerts. Preserve intentional musical figures and necessary signals.
+The renderer rejects the former `bell` voice. Rewrite ringing cues with `bowed`, a low bass line, friction or silence. The songbook uses `bowed` for its guide and preserves lyric timing.
 
-The helper groups `bell` and `pluck` cues plus short high `sine` or `triangle` cues (MIDI 69 or above, attack up to 40 ms, duration up to 0.5 s). Onsets less than 40 ms from the start of an attack count as layers. A gap over one second between attacks begins a new run. These are review heuristics on the score. They do not inspect recordings, alter the rendered sound or certify a mix free of repetition.
+Compilation stops before writing audio when three or more bright attacks form a run across music and effects. The error lists resolved times and cue IDs. This check includes `pluck` from MIDI 60 and short `sine` or `triangle` notes from MIDI 69 with attacks up to 40 ms and durations up to 0.5 s. Onsets less than 40 ms from the first layer count once. A gap over one second starts a new run. Successful reports retain an empty `repeatedAccents` list.
+
+Listen for the same pattern in external recordings, layered effects, delay repeats and the encoded mix. A clean score check cannot certify those sources.
 
 ## Output interpretation
 

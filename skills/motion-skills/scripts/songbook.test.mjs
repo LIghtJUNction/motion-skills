@@ -12,6 +12,14 @@ const fixture = {
     [i / 2, (i + 1) / 2, 60 + i, s === '_' ? '' : s]),
 };
 
+test('rapid high syllables use a sustained guide and preserve the lyric clock', () => {
+  const syllables = fixture.syllables.map(([a, b, pitch, word]) => [a / 4, b / 4, pitch + 12, word]);
+  const { score } = compileSong({ ...fixture, lines: [[0, '一二三'], [.5, '四五六七']], syllables });
+  assert.deepEqual(score.cues.map(c => [c.at, c.at + c.duration, c.notes[0]]),
+    syllables.map(row => row.slice(0, 3)));
+  assert.ok(score.cues.every(c => c.voice === 'bowed' && c.attack > .04 && c.release > .04));
+});
+
 test('one sung syllable can span notes and LRC rolls over the minute', () => {
   const song = compileSong(fixture);
   assert.equal(song.score.cues[3].syllable, '');
