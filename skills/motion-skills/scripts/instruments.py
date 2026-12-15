@@ -130,12 +130,15 @@ def main():
     one.add_argument('midi', type=float)
     one.add_argument('--seconds', type=float, default=1.)
     one.add_argument('--velocity', type=float, default=.75)
+    line = commands.add_parser('line', help='Render a continuous phrase with a single attack')
+    line.add_argument('voice', choices=['silk', 'haze', 'throat'])
+    line.add_argument('file', type=Path)
     song = commands.add_parser('score')
     song.add_argument('file', type=Path)
     song.add_argument('--voice', choices=BANK)
     listening = commands.add_parser('audition')
     samples = commands.add_parser('sfz')
-    for sub in (one, song, listening, samples):
+    for sub in (one, song, listening, samples, line):
         sub.add_argument('output', type=Path)
         sub.add_argument('--seed', type=int, default=17)
     args = parser.parse_args()
@@ -153,7 +156,13 @@ def main():
             return
         if args.cmd == 'audition':
             return audition(args.output, args.seed)
-        if args.cmd == 'note':
+        if args.cmd == 'line':
+            from timbres.legato import phrase
+            data = json.loads(args.file.read_text(encoding='utf8'))
+            if not isinstance(data, dict):
+                raise ValueError('Expected a phrase with duration and points')
+            y = phrase(args.voice, data.get('points'), data.get('duration'), args.seed)
+        elif args.cmd == 'note':
             y = note(args.voice, args.midi, args.seconds, args.velocity, SR, args.seed)
         else:
             y = score(json.loads(args.file.read_text(encoding='utf8')), args.voice, args.seed)
@@ -161,7 +170,7 @@ def main():
         print(args.output)
     except subprocess.CalledProcessError as exc:
         parser.error(exc.stderr.decode(errors='replace')[-500:])
-    except (ValueError, OSError) as exc:
+    except (ValueError, TypeError, OSError) as exc:
         parser.error(str(exc))
 
 

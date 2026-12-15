@@ -9,6 +9,22 @@ node scripts/motion.mjs instruments audition /tmp/listen-01
 node scripts/motion.mjs instruments sfz /tmp/keys-01
 ```
 
+## 一口气演奏一整句
+
+默认先试连奏。用 `silk` 拉一弓、`haze` 吹一口气、`throat` 改变共鸣腔。三种都是合成器音色。每句只起音一次，音高平滑移动，压力单独变化。需要停顿时分句渲染。
+
+将下例保存为 `line.json`。每个点依次是到达时间（秒）、MIDI 音高、压力（0–1）。第一点从零开始，点间至少 0.05 秒，音高 28–88，整句 0.4–60 秒。末尾留出约 0.65 秒收音。
+
+```json
+{"duration": 5, "points": [[0,57,0.3],[1.5,64,0.7],[2.7,62,0.6],[4,60,0.32]]}
+```
+
+```sh
+node scripts/motion.mjs instruments line silk line.json /tmp/silk.wav
+```
+
+## 逐音比较
+
 **先听再选。** 盲听目录的 `index.html` 内含音频，可离线打开。点另一个编号在同一拍切换，点当前编号从头听。选一到五分，写下想保留或删掉的细节，再揭晓名称与调用 ID。关页前复制评分。文件旁有编号 WAV 和顺序播放的 `blind.wav`。
 
 每段八秒，共用七个音的起点、音高、时值和力度。按整段测量的响度调节固定增益，给最响的瞬态留出余量。没有混响或伴奏。统一音区会让贝斯偏高，选定后在目标音区复听。`list` 列出每件乐器的推荐 MIDI 音域。
