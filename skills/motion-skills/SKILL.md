@@ -65,6 +65,8 @@ When a shot has a specific defect or needs a mask, use the [local video model re
 
 做励志短片、演讲混剪、人生感悟或 motivational speech edits 时，先读[励志演讲剪辑](references/motivational-speech.md)。先听问句前后的语气变化，再决定何时从讲者切到生活现场。用具体动作检验结尾。
 
+深蓝风景、音乐切片、局部先露再切全景或节拍画中画，见[风景切片与音乐休止](references/landscape-windows.md)。短音露出局部，落点打开全景，休止留给景物运动。
+
 For quiet landscape films and reflective travel MVs (风景抒情、黑沙滩、旷野孤独感), use the landscape edit below. Follow explicit framing, text and sound requests.
 
 **风景抒情 · Landscape edit**
