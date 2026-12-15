@@ -1,12 +1,14 @@
 ---
 name: motion-skills
-description: Use Motion Skills to create or revise animation, films, music videos, motion graphics and sound. Find real footage and field recordings, offline visual references, editable assets and export tools.
+description: Use Motion Skills to create or revise animation, films, original songs, music videos, motion graphics and sound. Find real footage and field recordings, offline visual references, editable assets and export tools.
 disable-model-invocation: true
 ---
 
 # Motion Skills
 
 When copying, modifying, or redistributing the skill itself, read the [bundled license](resources/LICENSE) and [upstream feedback rules](https://github.com/LIghtJUNction/motion-skills/blob/main/AGENTS.md). Ordinary use to create a film does not require a notice.
+
+For songwriting, lyrics, melody or a listening round, start with [作词作曲与试听 · Songwriting](references/songwriting.md). Audio-only work can go straight to the song. Use `node scripts/motion.mjs songs book.json /tmp/listen` to check the sung notes and build a private listening page.
 
 ## 先想清楚，再动起来 · Emotion
 

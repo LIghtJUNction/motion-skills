@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>试听</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101012;color:#f4f3ee;font:15px/1.5 system-ui,sans-serif;--ink:#ffae80;--dim:#a3a3ae;--edge:#2b2b31}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:none;padding:0;touch-action:manipulation}
+button:hover,button:focus-visible{color:var(--ink)}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+main{max-width:1040px;margin:auto;padding:0 clamp(18px,4vw,44px) 48px}
+header,footer,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{height:70px;border-bottom:1px solid var(--edge)}
+header b{font-size:16px;letter-spacing:.08em}
+small,.mono,time{font:12px/1.5 ui-monospace,monospace;font-variant-numeric:tabular-nums;color:var(--dim)}
+header button,.chip{padding:7px 13px;border-radius:30px;background:#252529;font-size:13px}
+section{padding:29px 0}
+h1{font-size:clamp(27px,6.6vw,41px);margin:8px 0 5px;line-height:1.22;letter-spacing:-.025em}
+#style{color:var(--dim);font-size:13px}
+#number,#count,#now{color:var(--ink)}
+#disc{width:clamp(90px,22vw,126px);height:auto;flex-shrink:0}
+#lyrics{height:148px;overflow:auto;scrollbar-width:none;mask-image:linear-gradient(transparent,black 24%,black 76%,transparent);padding:54px 0;margin:15px 0}
+#lyrics button{display:block;color:#929298;padding:6px 2px;min-height:40px;text-align:left;line-height:1.4;transition:color .22s}
+#lyrics button.active{color:#fff;font-size:clamp(18px,4.8vw,22px);font-weight:650}
+#lyrics.rest button.active{color:var(--dim)}
+#bar{position:relative;height:26px;display:flex;align-items:center}
+#seek{width:100%;margin:0;accent-color:var(--ink);cursor:pointer;position:relative}
+nav{margin:10px auto 20px;justify-content:center;gap:clamp(14px,4vw,32px)}
+nav button{min-width:34px;min-height:42px}
+nav svg{display:block;margin:auto;width:22px;height:22px;fill:currentColor}
+#play{background:var(--ink);color:#111;border-radius:100%;height:58px;width:58px}
+#vote{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;margin:10px 0}
+#vote button{border-radius:8px;min-height:42px;background:#222225;font:15px ui-monospace,monospace}
+#vote button[aria-pressed=true]{background:var(--ink);color:#111;font-weight:800}
+#note,textarea{padding:10px 0;border:none;border-bottom:1px solid #35353a;background:transparent;width:100%}
+#list button{width:100%;display:grid;grid-template-columns:28px 1fr 46px 36px;align-items:center;text-align:left;padding:13px 0;border-bottom:1px solid var(--edge);gap:6px}
+#list b{text-align:right;font:14px monospace;color:var(--ink)}
+#list button[aria-current=true],#list button[aria-current=true] small{color:var(--ink)}
+#list span{overflow-wrap:anywhere}
+#credit{font-size:12px;color:var(--dim);overflow-wrap:anywhere;margin-top:24px}
+dialog{border:1px solid #333;background:#1a1a1e;color:inherit;border-radius:18px;width:min(430px,91vw);padding:24px}
+dialog::backdrop{background:#000a}
+textarea{margin:13px 0;resize:vertical;height:245px}
+#err{color:#ffa792;font-size:14px}
+@media(min-width:800px){article{display:grid;grid-template-columns:1.23fr 1fr;gap:7vw}section{padding:48px 0}#list button{padding:15px 0}#lyrics{margin:27px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<main>
+<header><b id="book"></b><button id="result">查看评分 <span id="count"></span></button></header>
+<article>
+<section>
+<div class="row"><div><small id="number"></small><h1></h1><div id="style"></div></div><canvas id="disc" width="300" height="300" aria-label="副歌旋律图"></canvas></div>
+<audio id="take" preload="metadata"></audio>
+<div id="lyrics" aria-label="点歌词跳转"></div>
+<div id="bar"><input id="seek" aria-label="播放进度" type="range" min="0" step="0.01" value="0"></div>
+<div class="row"><time id="clock"></time><button id="hook" class="chip">听副歌</button><time id="end"></time></div>
+<nav>
+<button id="prev" aria-label="上一首"><svg viewBox="0 0 24 24"><path d="M4 4h3v16H4zM20 4 8 12l12 8z"/></svg></button>
+<button id="play" aria-label="播放"><svg viewBox="0 0 24 24"><path id="icon" d="M6 3v18l15-9z"/></svg></button>
+<button id="next" aria-label="下一首"><svg viewBox="0 0 24 24"><path d="M17 4h3v16h-3zM4 4l12 8-12 8z"/></svg></button>
+</nav>
+<div id="err" role="status"></div>
+<footer><b>这首打几分？</b><small id="now"></small></footer>
+<div id="vote"></div>
+<input id="note" maxlength="140" aria-label="备注" placeholder="想留下哪一句，或改掉哪里？">
+</section>
+<section><div id="list"></div><div id="credit"></div></section>
+</article>
+</main>
+<dialog><footer><b>我的评分</b><button id="close">关闭</button></footer>
+<textarea readonly aria-label="评分结果"></textarea>
+<footer><small id="hint">复制后发回对话</small><button id="copy" class="chip">复制评分</button></footer></dialog>
+<script type="application/json" id="data"><!--SONGS--></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {title,list,key}=JSON.parse($('data').textContent);
+$('data').remove();
+const audio=$('take'), modal=document.querySelector('dialog'), answer=document.querySelector('textarea');
+const colors=['#ffac74','#8ee5c8','#fcd273','#ff8b80','#c2acff','#c6dbea','#daef75','#f1b596','#a6baff','#efaacc'];
+let index=0, active=-2, saved=[], manual=0;
+try { saved=JSON.parse(localStorage.getItem(key)||'[]') } catch {}
+const ratings=list.map((_,i)=>saved?.[i]||{score:null,note:''});
+const time=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+const put=(tag,el,value)=>{const node=document.createElement(tag);el.append(node);node.textContent=value;return node};
+document.title=$('book').textContent=title;
+function votes(save=false){
+  if(save){try{localStorage.setItem(key,JSON.stringify(ratings))}catch{$('err').textContent='此窗口无法保存，关闭前请复制评分。'}}
+  $('count').textContent=ratings.filter(x=>x.score).length+'/'+list.length;
+  $('now').textContent=ratings[index].score?ratings[index].score+' / 10':'未评分';
+  Array.from($('vote').children).forEach((b,i)=>b.setAttribute('aria-pressed',i+1===ratings[index].score));
+  Array.from($('list').children).forEach((b,i)=>{
+    b.setAttribute('aria-current',index===i);
+    b.lastChild.textContent=ratings[i].score||'·';
+  });
+}
+for(let i=1;i<=10;i++)put('button',$('vote'),i).onclick=()=>{
+  ratings[index].score=ratings[index].score===i?null:i;votes(true);
+};
+$('note').oninput=()=>{ratings[index].note=$('note').value;votes(true)};
+list.forEach((row,i)=>{
+  const b=put('button',$('list'),'');
+  put('small',b,row.id);put('span',b,row.title);put('time',b,time(row.duration));put('b',b,'');
+  b.onclick=()=>{
+    load(i,true);
+    if(matchMedia('(max-width:799px)').matches)scrollTo(0,0);
+  };
+});
+function disc(notes,color){
+  const ctx=$('disc').getContext('2d');
+  ctx.clearRect(0,0,300,300);
+  ctx.lineWidth=3;ctx.lineCap='round';
+  for(let i=0;i<100;i++){
+    const a=i*Math.PI/50, pitch=notes[Math.floor(i*notes.length/100)]||60;
+    const r=98+Math.min(48,Math.max(-25,(pitch-58)*2.4));
+    ctx.strokeStyle=i%4===0?'#f5f4ee':color;
+    ctx.beginPath();ctx.moveTo(150+53*Math.cos(a),150+53*Math.sin(a));
+    ctx.lineTo(150+r*Math.cos(a),150+r*Math.sin(a));ctx.stroke();
+  }
+  ctx.fillStyle=color;ctx.beginPath();ctx.arc(150,150,22,0,Math.PI*2);ctx.fill();
+  ctx.clearRect(146,146,8,8);
+}
+function start(){
+  $('err').textContent='';
+  audio.play().catch(e=>{if(e.name!=='AbortError')$('err').textContent='无法播放，请用浏览器打开下载的文件。'});
+}
+function jump(t){manual=0;active=-2;audio.currentTime=t;sync();start()}
+function load(i,run){
+  index=(i+list.length)%list.length;active=-2;manual=0;
+  const row=list[index],color=colors[index%colors.length];
+  document.body.style.setProperty('--ink',color);
+  audio.src=row.src;
+  $('number').textContent=row.id+'  /  '+list.length;
+  document.querySelector('h1').textContent=row.title;
+  $('style').textContent=row.style||'';
+  $('credit').textContent=row.credit||'';
+  $('note').value=ratings[index].note;
+  $('end').textContent=time(row.duration);
+  $('seek').max=row.duration;
+  $('lyrics').replaceChildren();
+  for(const [at,line] of row.lines)put('button',$('lyrics'),line).onclick=()=>jump(at);
+  disc(row.notes,color);votes();sync();if(run)start();
+}
+function sync(){
+  const t=audio.currentTime;
+  $('seek').value=t;$('clock').textContent=time(t);
+  const next=list[index].lines.findLastIndex(([at])=>at<=t+.08);
+  $('lyrics').classList.toggle('rest',next>=0 && t>list[index].ends[next]+.7);
+  if(next===active)return;
+  const lyrics=$('lyrics'),rows=lyrics.children;
+  if(active>=0)rows[active].classList.remove('active');
+  active=next;
+  if(active>=0)rows[active].classList.add('active');
+  const row=rows[Math.max(0,active)];
+  if(performance.now()>=manual)lyrics.scrollTop+=row.getBoundingClientRect().top-lyrics.getBoundingClientRect().top+(row.offsetHeight-lyrics.clientHeight)/2;
+}
+for(const e of ['touchstart','wheel'])$('lyrics').addEventListener(e,()=>{manual=performance.now()+3500},{passive:true});
+$('seek').oninput=()=>{audio.currentTime=+$('seek').value;sync()};
+$('hook').onclick=()=>jump(list[index].hook);
+$('prev').onclick=()=>load(index-1,true);
+$('next').onclick=()=>load(index+1,true);
+$('play').onclick=()=>audio.paused?start():audio.pause();
+audio.ontimeupdate=sync;
+audio.onplay=audio.onpause=()=>{
+  $('play').setAttribute('aria-label',audio.paused?'播放':'暂停');
+  $('icon').setAttribute('d',audio.paused?'M6 3v18l15-9z':'M5 4h5v16H5zM14 4h5v16h-5z');
+};
+audio.onended=()=>{if(index+1<list.length)load(index+1,true)};
+$('result').onclick=()=>{
+  answer.value=[title,...list.map((song,i)=>[song.id,song.title,ratings[i].score?ratings[i].score+'/10':'未评',ratings[i].note].join(' ').trim())].join('\n');
+  $('hint').textContent='复制后发回对话';modal.showModal();
+};
+$('close').onclick=()=>modal.close();
+$('copy').onclick=async()=>{
+  answer.select();
+  try{await navigator.clipboard.writeText(answer.value);$('hint').textContent='已复制'}
+  catch{
+    answer.focus();answer.select();
+    $('hint').textContent=document.execCommand('copy')?'已复制':'已选中，长按文字复制';
+  }
+};
+load(0,false);
+</script>
+</html>

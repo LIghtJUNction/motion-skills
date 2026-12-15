@@ -3,6 +3,7 @@ import { copyFileSync, constants, mkdirSync, readFileSync, writeFileSync } from 
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import { buildSongbook } from './songbook.mjs';
 import { reviewFootage } from './footage.mjs';
 import { searchCommons } from './source.mjs';
 import { normalize, records, root } from './collection.mjs';
@@ -13,6 +14,7 @@ const help = `Motion Skills · Node 20+
   footage check FILE.json    Screen and rank local footage without recording it
   footage record FILE.json   Remember only the originals in a locked cut
   show ID [--json]           List editable assets, scripts and notes
+  songs BOOK.json NEW_DIR    Check toplines, export guide scores, LRC and a listening ballot
   board NEW.html             Browse local files without a server
   get ID NEW.svg             Copy the main vector
   get ID FILE NEW_FILE       Copy an asset or script listed by show
@@ -74,6 +76,12 @@ function demo(name, dir, draft) {
 
 async function main([command, ...args]) {
   if (!command || ['-h', '--help'].includes(command)) return console.log(help);
+  if (command === 'songs' && args.length === 2) {
+    const review = buildSongbook(...args);
+    console.log(join(resolve(args[1]), 'index.html'));
+    if (review.compare.length) console.log('Compare these hooks (track, seconds):', JSON.stringify(review.compare));
+    return;
+  }
   if (command === 'footage' && args.length === 2) {
     return console.log(JSON.stringify(await reviewFootage(...args), null, 2));
   }
