@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src blob:; form-action 'none'; base-uri 'none'">
+<title>两版盲看 · Motion Skills</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:5vh 18px 24px;max-width:560px;background:#171619;color:#f6f4ee;font:16px/1.55 system-ui,sans-serif;color-scheme:dark}
+header{font:12px monospace;letter-spacing:2px;color:#dfbc88}
+h1{font-size:28px;margin:22px 0 6px}
+p,form>label{color:#c6c4ca;font-size:14px}
+form>label{display:block;margin:12px 0}
+input,button,span{display:block;border:1px solid #454448;border-radius:10px;padding:12px;width:100%;background:#232226;color:#f6f4ee;font:inherit}
+input{font-size:16px;margin-top:4px}
+button,span{cursor:pointer;text-align:center}
+button{margin-top:14px}
+button:not([type=button]),input:checked+span{background:#f1d6af;color:#191817;border-color:transparent;font-weight:600}
+button:disabled{opacity:.4;cursor:default}
+fieldset{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;border:0;margin:25px 0;padding:0;min-width:0}
+legend{margin-bottom:9px}
+span{font-size:14px;padding:12px 0}
+input[type=radio]{position:absolute;opacity:0;width:1px}
+input:focus-visible+span,:focus-visible{outline:2px solid white;outline-offset:3px}
+video{display:block;background:black;width:100%;height:54vh;height:54dvh;border-radius:10px}
+</style>
+<header>MOTION SKILLS　/　盲看</header>
+<form id="setup">
+<h1>准备两个版本</h1>
+<p>仅在本机播放。请由组织者设置，开始后再把屏幕交给观众。画面里也要去掉版本标记。</p>
+<label>原版<input type="file" required accept="video/*"></label>
+<label>只改一处的版本<input type="file" required accept="video/*"></label>
+<label>片子代号<input name="project" required maxlength="64" pattern=".*\S.*"></label>
+<label>受众与类型<input name="context" required maxlength="64" pattern=".*\S.*"></label>
+<label>改了什么<input name="feature" required maxlength="64" pattern=".*\S.*"></label>
+<label>观众代号（请勿填姓名）<input name="viewer" required maxlength="64" pattern=".*\S.*" autocomplete="off"></label>
+<button>随机排序并开始</button>
+</form>
+<section id="watch" hidden>
+<h1 id="title"></h1>
+<p>点播放开始。想划走时直接继续，随时可以停。</p>
+<video controls playsinline controlslist="nodownload noremoteplayback"></video>
+<p role="alert" id="issue"></p>
+<button id="advance" disabled></button>
+<button id="exit" type="button">放弃本轮</button>
+</section>
+<form id="vote" hidden>
+<h1>凭第一感觉选</h1>
+<p>每项单独选，选完请把设备交还给组织者。</p>
+<button>确认选择</button>
+</form>
+<section id="finish" hidden>
+<h1>谢谢，请交还设备</h1>
+<p>组织者请先下载本轮选票并确认保存。下一轮会清空本轮选择，重新随机排序。</p>
+<button id="save">下载本轮 JSON</button>
+<button id="again" type="button" disabled>下一位</button>
+</section>
+<script>
+const $ = id => document.getElementById(id);
+const setup = $('setup'), vote = $('vote'), video = document.querySelector('video');
+const goals = {like:'会给哪条点赞？',save:'会把哪条收藏起来？',replay:'现在想再看哪条？'};
+const keys = ['baseline','change'];
+let order, index, rows, urls;
+for (const [key,label] of Object.entries(goals)) {
+  const options = ['第 1 条','第 2 条','无差别','都不要'].map((text,i) =>
+    '<label><input type="radio" required name="'+key+'" value="'+i+'"><span>'+text+'</span></label>');
+  vote.lastElementChild.insertAdjacentHTML('beforebegin','<fieldset><legend>'+label+'</legend>'+options.join('')+'</fieldset>');
+}
+function show(id) {
+  for (const page of ['setup','watch','vote','finish']) $(page).hidden = page !== id;
+  window.scrollTo(0,0);
+}
+function clearMedia() {
+  video.pause();
+  video.removeAttribute('src');
+  video.load();
+  urls.forEach(url => URL.revokeObjectURL(url));
+}
+function next() {
+  $('title').textContent = '第 '+(index+1)+' 条 / 2';
+  $('advance').textContent = index ? '去投票' : '看下一条';
+  $('advance').disabled = true;
+  $('issue').textContent = '';
+  video.src = urls[order[index]];
+  video.load();
+}
+video.onplaying = () => { if (!video.error && !video.paused) $('advance').disabled = false };
+video.onerror = () => {
+  $('advance').disabled = true;
+  $('issue').textContent = '无法播放，请交还设备并检查视频格式。';
+};
+setup.onsubmit = e => {
+  e.preventDefault();
+  const files = [...setup.querySelectorAll('[type=file]')].map(el => el.files[0]);
+  if (files[0].name === files[1].name && files[0].size === files[1].size && files[0].lastModified === files[1].lastModified) return alert('请检查是否选了同一文件。');
+  urls = files.map(file => URL.createObjectURL(file));
+  order = crypto.getRandomValues(new Uint8Array(1))[0] % 2 ? [0,1] : [1,0];
+  index = 0;
+  show('watch');
+  next();
+};
+$('advance').onclick = () => {
+  if (++index === 1) return next();
+  clearMedia();
+  show('vote');
+};
+vote.onsubmit = e => {
+  e.preventDefault();
+  const meta = Object.fromEntries([...new FormData(setup)].map(([k,v]) => [k,v.trim()]));
+  const choices = new FormData(vote);
+  const picks = [keys[order[0]],keys[order[1]],'tie','neither'];
+  rows = Object.keys(goals).map(goal => ({source:'human',...meta,goal,first:picks[0],pick:picks[choices.get(goal)]}));
+  show('finish');
+};
+$('save').onclick = () => {
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(new Blob([JSON.stringify(rows,null,2)],{type:'application/json'}));
+  link.download = 'ballot-'+Date.now()+'.json';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href),30000);
+  $('again').disabled = false;
+};
+$('again').onclick = $('exit').onclick = () => {
+  if (!$('watch').hidden) clearMedia();
+  vote.reset();
+  rows = null;
+  $('again').disabled = true;
+  setup.elements.viewer.value = '';
+  show('setup');
+  setup.elements.viewer.focus();
+};
+</script>
+</html>

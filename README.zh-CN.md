@@ -20,6 +20,8 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 
 > 用 $motion-skills 拍一次日食。先让人以为眼前是太阳，等镜头拉远，才看出那是蝶翼上的一圈金斑。
 
+用[观众审片](skills/motion-skills/references/audience-review.md)找出最想划走和最值得回看的时刻。用浏览器在本地打开[两版盲看页](skills/motion-skills/references/blind-screen.html)，分别收集点赞、收藏和重播意愿。
+
 ## 从仓库运行
 
 搜索、离线看图和配乐示例只需 Node.js 20+。渲染《蝶蚀》还需 Python 3、NumPy、SciPy、支持 OpenMP 的 g++ 和 FFmpeg。

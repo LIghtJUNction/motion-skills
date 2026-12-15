@@ -20,6 +20,8 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 
 > Use $motion-skills to film an eclipse. Let us mistake a gold ring for the sun until the camera pulls back and we see the wing it belongs to.
 
+For a rough cut, use [Audience review](skills/motion-skills/references/audience-review.md) to compare two edits and check what viewers would revisit. Open the [blind screening page](skills/motion-skills/references/blind-screen.html) locally.
+
 ## Run from the repository
 
 Search, the offline gallery and the score example need Node.js 20+. Umbra also uses Python 3, NumPy, SciPy, g++ with OpenMP and FFmpeg.

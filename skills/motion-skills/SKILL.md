@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Use Motion Skills to create or revise animation, films, original songs, music videos, motion graphics and sound. Find real footage and field recordings, offline visual references, editable assets and export tools.
+description: Use Motion Skills to create or revise animation, films, original songs, music videos, motion graphics and sound. Find real footage and field recordings, offline visual references, editable assets and export tools. Review cuts for audience response, compare versions and calibrate with human ballots.
 disable-model-invocation: true
 ---
 
@@ -16,6 +16,12 @@ When copying, modifying, or redistributing the skill itself, read the [bundled l
 2. **每轮至少六个方向。** 每案说清谁做了什么、观众在哪一刻改观、声音如何参与。逐对比较，和近期作品也比较。至少三个可变维度有实质变化，可变维度不足三个时全部改变。改配色、换名词、换滤镜、同一分镜套不同题材都算同案。重做选案须改变被否定版的所有未锁定维度。失败就补新案，不能只改描述。
 3. **开工前运行** `node scripts/check-divergence.mjs /tmp/ideas.json`。私有 JSON 包含 `ideas`（每项有唯一字符串 id）、`recent`（没有时写空数组和 historyGap 原因）、布尔值 `remaking`、选中 id `pick`、取舍理由 `why`。两组每项均填六个短字符串 `premise,image,motion,voice,sound,edit`，同一手法用同一名称。可选 `fixed` 对象仅记录用户明确锁定的维度及原话。脚本只查结构和重复标签，仍要人工判断语义。自测用 `--self-test`。
 4. **先试再定。** 至少两案各做一段能判断关键动作和听感的短样，静音看、闭眼听、再合看。记录入选理由和落选案的具体缺陷。画面或声音仍有熟悉的套路就重做。交付前用成片复查，不能用提案替代。过程留在工作区，无需用户先选。
+
+## 观众审片 · Audience review
+
+用户要求审片、分析高赞高收藏、预测观众偏好或比较剪法时，直接用[观众审片](references/audience-review.md)。新片在两支带声短样之间选片、粗剪和最终回看时也用。先遮热度和创作说明，标出想留下、可能划走、期待兑现的时刻。分别说清点赞、收藏和当场重播的理由，给一处值得保留的细节和一个能被验证的改法。
+
+用 `node scripts/motion.mjs review new` 取记录格式。真人可在[离线盲看页](references/blind-screen.html)比较两版。审片人猜测、公开计数和真人选择分开保存。没有真人反馈就标未验证，不代投。抽帧或只听片段仍是待审预览，按[成片检查](references/taste-curation.md#bind-the-decision-to-the-deliverable)完成交付核验。
 
 ## 先用制作工具试最难的一镜 · Production tools
 
