@@ -17,6 +17,14 @@ When copying, modifying, or redistributing the skill itself, read the [bundled l
 3. **开工前运行** `node scripts/check-divergence.mjs /tmp/ideas.json`。私有 JSON 包含 `ideas`（每项有唯一字符串 id）、`recent`（没有时写空数组和 historyGap 原因）、布尔值 `remaking`、选中 id `pick`、取舍理由 `why`。两组每项均填六个短字符串 `premise,image,motion,voice,sound,edit`，同一手法用同一名称。可选 `fixed` 对象仅记录用户明确锁定的维度及原话。脚本只查结构和重复标签，仍要人工判断语义。自测用 `--self-test`。
 4. **先试再定。** 至少两案各做一段能判断关键动作和听感的短样，静音看、闭眼听、再合看。记录入选理由和落选案的具体缺陷。画面或声音仍有熟悉的套路就重做。交付前用成片复查，不能用提案替代。过程留在工作区，无需用户先选。
 
+## 先用制作工具试最难的一镜 · Production tools
+
+新片、重做和镜头精修都先读[工具选择与试片](references/tool-selection.md)。在上面第 4 步做短样时就用拟投入成片的工具。可以沿用这段短样，无需另做一轮。单纯转码或修正时间码直接用对应工具。
+
+1. **按难点选工具。** 先说清观众要看见或听见什么，再查[现有工程与脚本](references/installation.md)、本机软件和插件。优先实际调用能解决该问题的成熟工具。材质和光影可用 Blender/Cycles，流体可用 Houdini，跟踪遮罩可用 Fusion、Nuke 或 After Effects，剪辑和混音分别用剪辑时间线和音频工作站。程序化画面可直接用着色器或矢量引擎。按需组合，保留可编辑工程和分轨。
+2. **先过难镜，再铺全片。** 用真实素材和目标画幅，按交付尺寸原速回看动作前后及相邻切点。有声就听实际混音。例如手从发光招牌前掠过，逐帧查指缝漏光，再连看边缘是否抖动。漏光就修遮罩，漂移就重做跟踪，复渲同一段确认。不能靠快切、叠光或提高码率掩盖缺陷。
+3. **核对实际输出。** 在私有工程中记下工具入口、工程文件、试片时间段和验收结果。工具不可用先试等效方案，仍缺关键效果就标明缺口，只交预览。导出后用[交付检查](scripts/inspect-delivery.mjs)核对文件，再按下文完整回看回听。只完成编码或自动检测时标待审。
+
 For songwriting, lyrics, melody or a listening round, start with [作词作曲与试听 · Songwriting](references/songwriting.md). 默认用乐器演奏主旋律，需要的歌词另附。仅在用户明确要求合成演唱时才启用歌声合成。逐字硬拼、重音生硬或断气突兀的版本不得交付。 Use `node scripts/motion.mjs songs book.json /tmp/listen` to check the melody and build a private listening page.
 
 写词先找一句人物非说不可、听众愿意跟唱的话。避开流水账、硬凑的年轻梗和靠末尾揭谜撑起的深意。按[作词与改稿](references/songwriting.md#lyric-writing)复核。给现成旋律填词时，按乐句和换气落字，保留有意义的停顿。用[问答示例与同步歌词](references/songwriting.md#lyric-cues)试唱和导出字幕。
