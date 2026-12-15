@@ -65,6 +65,8 @@ python3 scripts/beat_loop.py mix.wav loop.wav --start 2 --bpm 120 --beats 16
 
 ## 试听与下一轮
 
+比较乐器时，用[音色库](instruments.md)按同一份 `01.score.json` 渲染不同音色。先听干声，选定后再加伴奏。
+
 把单曲对象放入 `book.json` 的 `tracks` 数组，另加本轮的 `title`。每首的 `audio` 指向清单旁的本地 MP3，`duration` 写混音长度，`hook` 写想比较的段落起点。导出前先在小音量、单声道下比较人声和低频，并把各首响度调到接近。
 
 ```sh

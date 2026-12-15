@@ -14,6 +14,7 @@ const help = `Motion Skills · Node 20+
   footage check FILE.json    Screen and rank local footage without recording it
   footage record FILE.json   Remember only the originals in a locked cut
   show ID [--json]           List editable assets, scripts and notes
+  instruments COMMAND        List, play, compare or export instruments (Python, NumPy, SciPy)
   songs BOOK.json NEW_DIR    Check toplines, export guide scores, LRC and a listening ballot
   board NEW.html             Browse local files without a server
   get ID NEW.svg             Copy the main vector
@@ -76,6 +77,10 @@ function demo(name, dir, draft) {
 
 async function main([command, ...args]) {
   if (!command || ['-h', '--help'].includes(command)) return console.log(help);
+  if (command === 'instruments') {
+    execFileSync('python3', ['-B', join(root, 'scripts/instruments.py'), ...args], { stdio: 'inherit' });
+    return;
+  }
   if (command === 'songs' && args.length === 2) {
     const review = buildSongbook(...args);
     console.log(join(resolve(args[1]), 'index.html'));

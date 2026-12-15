@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101112">
+<title>音色盲听 · Motion Skills</title>
+<style>
+:root{color-scheme:dark;--ink:#f0f1ed;--muted:#a0a4a4;--accent:#bdf779;--line:#2c2f30;--dark:#101112}
+*{box-sizing:border-box}
+body{margin:0;background:var(--dark);color:var(--ink);font:15px/1.5 system-ui,"Noto Sans CJK SC",sans-serif;-webkit-tap-highlight-color:transparent;font-variant-numeric:tabular-nums}
+main{max-width:570px;margin:auto;padding:calc(env(safe-area-inset-top) + 14px) clamp(16px,5vw,30px) calc(20px + env(safe-area-inset-bottom))}
+button,input,textarea{font:inherit;color:inherit}
+button{border:0;background:none;cursor:pointer;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;padding:0;min-height:44px;gap:7px;touch-action:manipulation;transition:background .14s,color .14s,transform .13s}
+button:active{transform:scale(.94)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;width:22px;height:22px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{height:49px}
+h1{display:flex;align-items:center;gap:11px;letter-spacing:.05em;font-size:17px;margin:0;font-weight:600}
+h1 svg{color:var(--accent);width:26px;height:26px;stroke-width:2.3}
+small,#save,#counter,#key{color:var(--muted);font-size:12px}
+#reveal{font-size:13px;color:#c5c9c8;padding-left:6px}
+#reveal svg,#copy svg{width:17px;height:17px}
+.hero{display:flex;align-items:center;gap:22px;margin:clamp(18px,4.6vh,54px) 0 12px;min-height:90px}
+#num{font:400 clamp(68px,20vw,96px)/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:-.058em;font-variant-numeric:tabular-nums}
+#title{font-size:17px;line-height:1.35;margin:0 0 5px;font-weight:550;overflow-wrap:anywhere}
+#key{margin-left:6px;font-weight:400;letter-spacing:.02em}
+#desc{font-size:13px;color:#abaeaf;line-height:1.65;overflow-wrap:anywhere;text-wrap:pretty}
+#wave{position:relative;height:clamp(74px,12vh,124px)}
+canvas,#seek{position:absolute;inset:0;width:100%;height:100%}
+#seek{margin:0;opacity:0;cursor:pointer;touch-action:pan-y}
+#wave:focus-within{outline:1px dashed #545751;outline-offset:3px}
+.time{font-size:12px;color:var(--muted);user-select:none}
+#clock{color:var(--accent)}
+.controls{display:flex;align-items:center;justify-content:center;gap:clamp(32px,10vw,65px);margin:4px 0 clamp(25px,4vh,48px)}
+.controls button{width:48px;height:48px;color:#dcdfdb}
+#play{background:var(--ink);color:var(--dark);width:68px;height:68px;border-radius:50%}
+#play svg{fill:currentColor;stroke:none;width:28px;height:28px}
+#loop[aria-pressed=true]{color:var(--accent);background:#28321e;border-radius:50%}
+#grid,#stars{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;margin:12px 0 0}
+#grid button,#stars button{background:#1e2021;position:relative;color:#d8dada;font-size:14px}
+#grid button::after{content:"";position:absolute;width:4px;height:4px;border-radius:50%;bottom:5px}
+#grid button.done::after{background:var(--accent)}
+#grid button[aria-pressed=true],#stars button[aria-pressed=true]{background:var(--accent);color:#142007;font-weight:650}
+#grid button.done[aria-pressed=true]::after{background:#152007}
+#stars{grid-template-columns:repeat(5,1fr);gap:8px}
+#stars button{font-size:16px}
+section+section{margin-top:clamp(22px,3.5vh,36px);border-top:1px solid var(--line);padding-top:clamp(19px,3.1vh,34px)}
+#note{display:block;width:100%;margin-top:10px;background:none;outline-offset:1px;border:1px solid #343638;border-radius:10px;padding:11px 13px;font-size:16px}
+#note::placeholder{color:#939898;font-size:14px}
+footer{margin:13px 0 0}
+#copy{font-size:14px;color:var(--accent);white-space:nowrap}
+#save.warn,#error{color:#ffb695;font-size:13px}
+dialog{width:min(90%,470px);background:#1b1d1f;color:var(--ink);border:1px solid #393d3e;border-radius:20px;padding:20px}
+dialog::backdrop{background:#000b}
+dialog textarea{width:100%;height:45vh;resize:vertical;border:0;background:#111214;border-radius:8px;padding:12px;font-size:16px;margin-top:15px}
+dialog button{color:var(--accent);padding:0 6px}
+@media (max-height:790px){
+main{padding-top:calc(8px + env(safe-area-inset-top))}
+.hero{margin:12px 0 7px;gap:17px;min-height:72px}
+#num{font-size:65px}
+#wave{height:68px}
+.controls{margin:0 0 18px}
+#play{width:57px;height:57px}
+section+section{padding-top:15px;margin-top:17px}
+footer{margin-top:5px}
+}
+@media (max-width:355px){#grid{gap:3px}#grid button{font-size:13px}.hero{gap:13px}#desc{font-size:12px}}
+@media (prefers-reduced-motion:reduce){button{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header class="row">
+<h1><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10v4m5-9v14M12 2v20M17 7v10m5-7v4"/></svg>音色盲听</h1>
+<button id="reveal" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12-4 22 12Q12 28 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><span>揭晓音色</span></button>
+</header>
+<noscript>请在支持 JavaScript 的浏览器打开这个文件。</noscript>
+<div class="hero" aria-live="polite"><div id="num">01</div><div><h2 id="title"><span id="name"></span><span id="key"></span></h2><div id="desc"></div></div></div>
+<div id="wave"><canvas aria-hidden="true"></canvas><input id="seek" type="range" min="0" max="8" step="0.01" value="0" aria-label="播放进度"></div>
+<div class="row time"><span id="clock">0.0 s</span><span id="duration">8.0 s</span></div>
+<div class="controls">
+<button id="restart" aria-label="从头播放" title="从头播放"><svg viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8.5 8.5 0 1 1 1.2 7.2"/></svg></button>
+<button id="play" aria-label="播放"><svg viewBox="0 0 24 24"><path id="transport" d="M6 3L21 12 6 21Z"/></svg></button>
+<button id="loop" aria-label="单曲循环" title="单曲循环" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 11v-1a4 4 0 0 1 4-4h13l-3.5-3.5M20 6l-3.5 3.5M21 13v1a4 4 0 0 1-4 4H4l3.5 3.5M4 18l3.5-3.5"/></svg></button>
+</div>
+<p id="error" role="alert" hidden></p>
+<section>
+<div class="row"><span>切换音色</span><span id="counter"></span></div>
+<div id="grid" role="group" aria-label="选择音色"></div>
+</section>
+<section>
+<div class="row"><span id="rateTitle">给 01 打分</span><small>1 不喜欢　5 想再听</small></div>
+<div id="stars" role="group" aria-labelledby="rateTitle"></div>
+<input type="text" id="note" maxlength="160" aria-label="短评" placeholder="写下听感（选填）" autocomplete="off">
+<footer class="row"><span id="save" role="status"></span><button id="copy"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></svg>复制全部评分</button></footer>
+</section>
+</main>
+<dialog><div class="row"><strong>全部评分</strong><button id="close">关闭</button></div><small>复制受限，请长按文本全选并复制。</small><textarea readonly aria-label="全部评分"></textarea><button id="select">全选</button></dialog>
+<script>
+'use strict';
+const clips=__CLIPS__;
+const $=s=>document.querySelector(s), number=i=>String(i+1).padStart(2,'0');
+const storageKey='motion-audition.v1.'+clips.map(c=>c.id).join('.');
+const results=clips.map(()=>({score:0,note:''}));
+let canStore=true;
+try{
+  const old=JSON.parse(localStorage.getItem(storageKey)||'[]');
+  results.forEach((e,i)=>{
+    if (Number.isInteger(old[i]?.score)&&old[i].score>=0&&old[i].score<=5) e.score=old[i].score;
+    if (typeof old[i]?.note==='string') e.note=old[i].note.slice(0,160);
+  });
+}catch{canStore=false}
+function save(){
+  try{localStorage.setItem(storageKey,JSON.stringify(results));canStore=true}catch{canStore=false}
+  $('#save').textContent=canStore?'已保存在本机':'仅本次有效，请复制评分';
+  $('#save').classList.toggle('warn',!canStore);
+}
+let index=0,revealed=false,loop=false,playing=false,offset=0,ctx,source,start=0,pending=0,frame;
+const cache=new Map(),seek=$('#seek'),canvas=$('canvas'),g=canvas.getContext('2d');
+const duration=()=>Number(seek.max);
+function current(){
+  if(!source)return offset;
+  const t=ctx.currentTime-start;
+  return loop?t%duration():Math.min(duration(),t);
+}
+function updateWave(){
+  const t=current(),pos=t/duration(),wave=clips[index].wave,w=canvas.width,h=canvas.height,d=w/wave.length;
+  seek.value=t;
+  $('#clock').textContent=t.toFixed(1)+' s';
+  g.clearRect(0,0,w,h);
+  for(let n=0;n<wave.length;n++){
+    const a=Math.max(.036,Math.min(1,wave[n]))*.9*h;
+    g.fillStyle=n/wave.length<pos?'#bdf779':'#64696a';
+    g.fillRect(d*n,h/2-a/2,d*.64,a);
+  }
+  if(pos>0){g.fillStyle='#e0fac6';g.fillRect(Math.round(pos*(w-2)),0,2,h)}
+}
+function resize(){
+  canvas.width=Math.round(canvas.clientWidth*devicePixelRatio);
+  canvas.height=Math.round(canvas.clientHeight*devicePixelRatio);
+  updateWave();
+}
+function tick(){updateWave();if(playing)frame=requestAnimationFrame(tick)}
+function transport(on){
+  playing=on;
+  $('#play').setAttribute('aria-label',on?'暂停':'播放');
+  $('#transport').setAttribute('d',on?'M5 4h5v16H5z M14 4h5v16h-5z':'M6 3L21 12 6 21Z');
+  cancelAnimationFrame(frame);tick();
+}
+function stop(){
+  if(!source)return;
+  const {node,gain}=source,now=ctx.currentTime;
+  node.onended=null;
+  const level=gain.gain.value;
+  gain.gain.cancelScheduledValues(now);
+  gain.gain.setValueAtTime(level,now);
+  gain.gain.setTargetAtTime(0,now,.002);
+  node.stop(now+.015);
+  source=null;
+}
+function pause(){
+  ++pending;
+  offset=current();stop();transport(false);
+}
+function load(i){
+  if(!cache.has(i)){
+    const raw=atob(clips[i].src.split(',')[1]);
+    const bytes=Uint8Array.from(raw,s=>s.charCodeAt(0));
+    cache.set(i,ctx.decodeAudioData(bytes.buffer));
+  }
+  return cache.get(i);
+}
+async function play(from){
+  const request=++pending,i=index;
+  $('#error').hidden=true;
+  try{
+    ctx??=new (window.AudioContext||window.webkitAudioContext)();
+    const resume=ctx.resume();
+    if(!source&&from!=null)offset=from;
+    transport(true);
+    const [buf]=await Promise.all([load(i),resume]);
+    if(request!==pending)return;
+    let p=from??current();
+    if(p>=buf.duration-.008)p=0;
+    stop();
+    seek.max=buf.duration;
+    $('#duration').textContent=buf.duration.toFixed(1)+' s';
+    const node=ctx.createBufferSource(),gain=ctx.createGain(),now=ctx.currentTime;
+    node.buffer=buf;node.loop=loop;
+    node.connect(gain).connect(ctx.destination);
+    gain.gain.setValueAtTime(0,now);gain.gain.linearRampToValueAtTime(1,now+.008);
+    node.onended=()=>{
+      if(source?.node!==node)return;
+      source=null;offset=0;
+      if(request===pending)transport(false);
+    };
+    start=now-p;source={node,gain};node.start(now,p);
+  }catch{
+    if(request!==pending)return;
+    pause();
+    $('#error').textContent='无法播放，请用 Chrome 或 Safari 打开下载的完整文件。';
+    $('#error').hidden=false;
+  }
+}
+function describe(){
+  const c=clips[index];
+  $('#num').textContent=number(index);
+  $('#name').textContent=revealed?c.name:'同一段旋律';
+  $('#key').textContent=revealed?c.family+' · '+c.id:'';
+  $('#desc').textContent=revealed?c.desc:'切换编号，在同一拍比较音色。';
+  $('#reveal span').textContent=revealed?'隐藏音色':'揭晓音色';
+  $('#reveal').setAttribute('aria-pressed',revealed);
+}
+function showRatings(){
+  $('#counter').textContent='已评 '+results.filter(r=>r.score).length+' / '+clips.length;
+  $('#rateTitle').textContent='给 '+number(index)+' 打分';
+  grid.forEach((b,i)=>{
+    b.setAttribute('aria-pressed',i===index);
+    b.classList.toggle('done',!!results[i].score);
+    b.setAttribute('aria-label','音色 '+number(i)+(results[i].score?'，已评 '+results[i].score+' 分':''));
+  });
+  stars.forEach((b,i)=>b.setAttribute('aria-pressed',i+1===results[index].score));
+}
+const grid=clips.map((c,i)=>{
+  const b=document.createElement('button');b.textContent=number(i);
+  b.onclick=()=>{
+    const same=i===index;
+    index=i;describe();showRatings();$('#note').value=results[i].note;
+    play(same?0:undefined);
+  };
+  $('#grid').append(b);return b;
+});
+const stars=Array.from({length:5},(_,i)=>{
+  const b=document.createElement('button');b.textContent=i+1;
+  b.setAttribute('aria-label',i+1+' 分');
+  b.onclick=()=>{const r=results[index];r.score=r.score===i+1?0:i+1;showRatings();save()};
+  $('#stars').append(b);return b;
+});
+$('#play').onclick=()=>playing?pause():play(offset);
+$('#restart').onclick=()=>play(0);
+$('#loop').onclick=()=>{
+  loop=!loop;
+  if(source){start=ctx.currentTime-(ctx.currentTime-start)%duration();source.node.loop=loop}
+  $('#loop').setAttribute('aria-pressed',loop);
+};
+$('#reveal').onclick=()=>{revealed=!revealed;describe()};
+seek.oninput=()=>{const t=+seek.value;if(playing)play(t);else{offset=t;updateWave()}};
+$('#note').oninput=e=>{results[index].note=e.target.value;save()};
+$('#note').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)e.target.blur()};
+const dialog=$('dialog'),box=$('textarea');
+$('#close').onclick=()=>dialog.close();
+$('#select').onclick=()=>{box.focus();box.select()};
+$('#copy').onclick=async()=>{
+  const report=['Motion Skills · 音色盲听（5 分制）',...results.map((r,i)=>
+    [number(i),revealed?clips[i].name:'',r.score?r.score+'/5':'未评分',r.note.trim()].filter(Boolean).join('  ')
+  )].join('\n');
+  try{
+    await navigator.clipboard.writeText(report);
+    $('#save').textContent='全部评分已复制';
+  }catch{
+    box.value=report;dialog.showModal();box.focus();box.select();
+  }
+};
+window.addEventListener('resize',resize);
+window.addEventListener('pagehide',pause);
+document.addEventListener('keydown',e=>{
+  if(e.code==='Space'&&e.target===document.body){e.preventDefault();$('#play').click()}
+});
+describe();showRatings();$('#note').value=results[0].note;
+$('#save').textContent=canStore?'评分自动保存在本机':'仅本次有效，请复制评分';
+$('#save').classList.toggle('warn',!canStore);
+resize();
+</script>
+</body>
+</html>
