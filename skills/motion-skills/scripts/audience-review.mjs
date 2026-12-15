@@ -1,5 +1,6 @@
 // Private review notes and human ballots are separate inputs. Neither approves an export.
 import { readFileSync } from 'node:fs';
+import { study } from './audience-study.mjs';
 
 const goals = ['like', 'save', 'replay'];
 const versions = ['baseline', 'change'];
@@ -151,6 +152,10 @@ export function pairs(rows) {
 }
 
 export function review([action, ...files]) {
+  if (action === 'study' && (files.length === 1 || files.length === 2)) {
+    const floor = files.length === 2 ? Number(files[1]) : 1000;
+    return study(read(files[0] === '-' ? 0 : files[0]), floor);
+  }
   if (action === 'new' && !files.length) return blank();
   if (action === 'pairs' && files.length === 1) return pairs(read(files[0]));
   if (action === 'card' && files.length === 1) return card(read(files[0]));
@@ -159,5 +164,5 @@ export function review([action, ...files]) {
     check(Array.isArray(data), 'Use ballot arrays');
     return data;
   }));
-  throw new Error('review new | review card NOTES.json | review pairs PAIRS.json | review fit BALLOT.json [BALLOT.json ...]');
+  throw new Error('review new | review study WORKS.json [MIN_LIKES] | review card NOTES.json | review pairs PAIRS.json | review fit BALLOT.json [BALLOT.json ...]');
 }

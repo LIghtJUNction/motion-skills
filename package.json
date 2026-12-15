@@ -34,7 +34,7 @@
     "readme:gallery": "node tools/gallery-readme.mjs",
     "publish:gallery": "python3 tools/publish-gallery.py",
     "check:audio": "python3 -B -m unittest discover -s skills/motion-sound-design/scripts -p 'test_*.py'",
-    "test:curation": "node --test tools/check-curation.test.mjs skills/motion-skills/scripts/audience-review.test.mjs",
+    "test:curation": "node --test tools/check-curation.test.mjs skills/motion-skills/scripts/audience-review.test.mjs skills/motion-skills/scripts/audience-study.test.mjs",
     "check:curation": "node tools/check-curation.mjs --plan studio/showreel/plan.json --review studio/showreel/curation.json --video dist/showreel/motion-skills-film.mp4",
     "check:soundtrack": "node --test skills/motion-soundtrack/scripts/render-score.test.mjs",
     "render:studies": "node tools/render-motion-studies.mjs",
