@@ -15,6 +15,30 @@ const available = catalog.skills.map(item => ({ id: item.id, installed: true, st
 const asset = (type, status = 'available') => ({ id: type, type, status });
 const route = brief => routeBrief(brief, catalog, available);
 
+function directorSectionIds(source) {
+  const ids = [];
+  let fence = null;
+  for (const line of source.split(/\r?\n/)) {
+    const marker = line.match(/^ {0,3}(`{3,}|~{3,})(.*)$/);
+    if (fence) {
+      if (marker && marker[1][0] === fence[0] && marker[1].length >= fence.length && !marker[2].trim()) fence = null;
+      continue;
+    }
+    if (marker) { fence = marker[1]; continue; }
+    const heading = line.match(/^#+ (.+)$/);
+    if (heading) ids.push(heading[1].toLowerCase().replace(/[^\p{L}\p{N} _-]/gu, '').replaceAll(' ', '-'));
+    const anchor = line.match(/^ {0,3}<a id=(["'])([^"']+)\1><\/a>[ \t]*$/);
+    if (anchor) ids.push(anchor[2]);
+  }
+  return ids;
+}
+
+test('director section validation accepts explicit anchors but not fenced examples', () => {
+  const source = "## Existing heading\n<a id=\"lyric-cues\"></a>\n<a id='groove'></a>\n```html\n<a id=\"example-only\"></a>\n## Example heading\n```\n~~~md\n<a id=\"tilde-example\"></a>\n~~~\n## After fence";
+  assert.deepEqual(directorSectionIds(source), ["existing-heading","lyric-cues","groove","after-fence"]);
+  assert(!directorSectionIds(source).includes('missing-section'));
+});
+
 test('open briefs avoid electric tech-blue cityscapes and retain explicit art direction', () => {
   for (const prompt of ['做一个酷炫的 MV', 'Make a spectacular music video', '重新做一遍']) {
     assert.match(route({prompt}).note, /tech-blue cityscapes unless explicitly requested/);
@@ -618,9 +642,8 @@ test('copying only the director supports listing, routing, helpers and all local
         assert(statSync(path), `${file}: missing packaged dependency: ${raw}`);
         // The director routes by section. A valid filename can still hide a stale destination.
         if ((file === join(installed, 'SKILL.md') || file === join(installed, 'references/index.md')) && raw.includes('.md#')) {
-          const headings = [...readFileSync(path, 'utf8').matchAll(/^#+ (.+)$/gm)]
-            .map(([, heading]) => heading.toLowerCase().replace(/[^\p{L}\p{N} _-]/gu, '').replaceAll(' ', '-'));
-          assert(headings.includes(decodeURIComponent(raw.split('#')[1])), `Missing director section: ${raw}`);
+          const sections = directorSectionIds(readFileSync(path, 'utf8'));
+          assert(sections.includes(decodeURIComponent(raw.split('#')[1])), `Missing director section: ${raw}`);
         }
       }
     }
