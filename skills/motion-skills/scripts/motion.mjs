@@ -10,6 +10,7 @@ import { searchCommons } from './source.mjs';
 import { normalize, records, root } from './collection.mjs';
 
 const help = `Motion Skills · Node 20+
+  astra COMMAND              Route video briefs, read pinned skills, or create a Blender city project
   find [words] [--json]      Match names, aliases, examples and filenames
   source TYPE words          Search Commons for video, audio or image metadata (online, JSON)
   review new                 Print a private audience review template
@@ -83,6 +84,10 @@ function demo(name, dir, draft) {
 
 async function main([command, ...args]) {
   if (!command || ['-h', '--help'].includes(command)) return console.log(help);
+  if (command === 'astra' || (command === 'show' && args[0]?.startsWith('astra:'))) {
+    const { astra } = await import('./astra.mjs');
+    return astra(command === 'astra' ? args : ['show', args[0].slice(6), ...args.slice(1)]);
+  }
   if (command === 'review') {
     return console.log(JSON.stringify(review(args), null, 2));
   }
@@ -110,6 +115,10 @@ async function main([command, ...args]) {
     const words = normalize(args.join(' ')).split(' ');
     const rows = records().filter(r => words.every(w => r.keywords.includes(w)))
       .map(({ id, zh, example, path }) => ({ id, zh, example, path }));
+    if (!rows.length && args.length) {
+      const { externalFind } = await import('./astra.mjs');
+      rows.push(...externalFind(args.join(' ')));
+    }
     if (json) return console.log(JSON.stringify(rows));
     for (const row of rows) console.log(row.id, '·', row.zh, '—', row.example);
     if (!rows.length) console.log('No matches.');

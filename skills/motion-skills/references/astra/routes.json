@@ -1,0 +1,942 @@
+[
+  {
+    "id": "ingest",
+    "name": "素材定位与拉片",
+    "terms": [
+      "拉片",
+      "粗筛",
+      "看素材",
+      "素材分析",
+      "长视频",
+      "参考片",
+      "拆镜",
+      "参考视频",
+      "片库",
+      "分段",
+      "source footage",
+      "ingest",
+      "video analysis",
+      "reference clip",
+      "long video"
+    ],
+    "start": [
+      "video-analyzer",
+      "astra-video-rough-cut-budget-guard",
+      "video-read"
+    ],
+    "local": "private-reference-boundary.md",
+    "do": "先记原片时间基、旋转、声轨与授权用途。代理片只记索引，按原片时间戳记录动作开始、受阻、结束和画外声。",
+    "check": "从代理片跳回原片复查同一事件前后。切点跨片段时合并重看，标明没看过的区间。",
+    "prefer": {
+      "astra-sports-forensics": [
+        "体育转播",
+        "球赛"
+      ],
+      "astra-video-rough-cut-budget-guard": [
+        "长视频",
+        "分段"
+      ],
+      "astra-av": [
+        "通话录音"
+      ],
+      "gpt-6-3-astra-cases": [
+        "案例库"
+      ]
+    }
+  },
+  {
+    "id": "story",
+    "name": "剧本、分镜与连续性",
+    "terms": [
+      "剧本",
+      "编剧",
+      "剧情",
+      "故事",
+      "连续性",
+      "短剧",
+      "分镜",
+      "无对白",
+      "无字片",
+      "叙事",
+      "因果",
+      "continuity",
+      "storyboard",
+      "screenplay",
+      "storytelling",
+      "short film",
+      "漫剧",
+      "动态漫画",
+      "漫画分镜"
+    ],
+    "start": [
+      "scene-continuity",
+      "vertical-video-script",
+      "vibe-video-pipeline"
+    ],
+    "local": "astra-production.md",
+    "do": "对每个镜头写入场状态、具体动作、结果和声音。上一镜散落的东西，下一镜由谁捡起？用 astra-plan.mjs 检查帧区间与衔接。",
+    "check": "交换两镜或遮住解释字幕重看。仍可随意交换就补出动作后果。时间跳跃须有观众可辨的连接物。",
+    "prefer": {
+      "opentv-comic-drama": [
+        "漫剧",
+        "动态漫画"
+      ],
+      "storyboard-script-breakdown": [
+        "拆分镜",
+        "剧本分镜"
+      ]
+    }
+  },
+  {
+    "id": "vertical",
+    "name": "竖屏短片、口播与实拍广告",
+    "terms": [
+      "短视频",
+      "竖屏",
+      "口播",
+      "播客",
+      "直播切片",
+      "竖版",
+      "抖音",
+      "带货",
+      "短广告",
+      "ugc",
+      "shorts",
+      "reels",
+      "9:16",
+      "portrait edit",
+      "tiktok",
+      "9 16",
+      "vertical video",
+      "竖屏口播",
+      "竖屏短剧",
+      "短剧口播"
+    ],
+    "start": [
+      "astra-ugc",
+      "astra-shoot",
+      "remotion-astra-vertical-shorts-qc"
+    ],
+    "local": "short-film.md",
+    "do": "标出开头承诺和兑现时刻。选一句完整口语作声音骨架，裁切时同时保留说话者、手和关键物体。",
+    "check": "在手机尺寸遮住平台控件区看一次。若口型、字幕、手势相争，先移切点或重选镜头，再调字。",
+    "prefer": {
+      "opentv-short-drama": [
+        "竖屏短剧",
+        "短剧"
+      ],
+      "astra-ad-study": [
+        "广告分析"
+      ],
+      "astra-shoot": [
+        "竖屏实拍"
+      ],
+      "astra-cut": [
+        "竖屏剪辑"
+      ]
+    }
+  },
+  {
+    "id": "launch",
+    "name": "产品发布、录屏与操作演示",
+    "terms": [
+      "发布片",
+      "软件演示",
+      "录屏",
+      "产品",
+      "宣传片",
+      "广告片",
+      "演示视频",
+      "launch",
+      "demo",
+      "saas",
+      "product film",
+      "screen recording",
+      "keynote"
+    ],
+    "start": [
+      "astra-animation",
+      "launch-film-director",
+      "launch-video"
+    ],
+    "local": "spectacle-promos.md",
+    "do": "从可重复的真实操作定镜。固定同一项目和输入，连续录到结果出现。再用放大或三维插镜解释实录看不清的细节。",
+    "check": "关标题和旁白。能指出输入、动作、结果，且插镜没有伪造功能或掩去必要等待。",
+    "prefer": {
+      "ffmpeg-screen-recording-zoom-polish": [
+        "录屏放大",
+        "点击放大"
+      ],
+      "explainer-video-render": [
+        "产品讲解"
+      ],
+      "launch-film-director": [
+        "软件演示",
+        "发布片"
+      ]
+    }
+  },
+  {
+    "id": "travel",
+    "name": "文旅、地形与地图镜头",
+    "terms": [
+      "文旅",
+      "旅行",
+      "风景",
+      "地图",
+      "地形",
+      "航线",
+      "地理",
+      "地标",
+      "城市宣传",
+      "旅游",
+      "travel",
+      "landscape",
+      "map",
+      "terrain",
+      "tourism"
+    ],
+    "start": [
+      "city-arc-film",
+      "geomotion",
+      "threejs-scenic-camera"
+    ],
+    "local": "landscape-windows.md",
+    "do": "在地图和实景各选一条可核对的岸线、路口或山脊。匹配轮廓的切线和运动方向，保留一次完整远景定位。",
+    "check": "回看落点是否真是目标地标。区分实拍、测绘和构想，竖屏若切掉目的地就重排构图。",
+    "prefer": {
+      "geomotion": [
+        "地图",
+        "航线"
+      ]
+    }
+  },
+  {
+    "id": "city",
+    "name": "建筑、城市航拍与实拍相机反求",
+    "terms": [
+      "城市",
+      "街区",
+      "航拍",
+      "航拍反求",
+      "楼顶",
+      "建筑",
+      "港口",
+      "码头",
+      "山村",
+      "雪村",
+      "镜头反求",
+      "相机反求",
+      "city",
+      "aerial",
+      "drone",
+      "architecture",
+      "matchmove",
+      "harbour",
+      "harbor",
+      "village",
+      "cinematic city blender",
+      "cinematic blender shots",
+      "街景",
+      "无人机",
+      "运河",
+      "航摄",
+      "相机跟踪",
+      "街道",
+      "street",
+      "city flythrough",
+      "街景航拍"
+    ],
+    "start": [
+      "cinematic-blender-shots",
+      "blender-lost-architecture",
+      "blender-studio"
+    ],
+    "local": "astra-city.md",
+    "do": "先用 city 命令创建工程。有素材时跟踪静止角点、校准地面尺度和投影方向，无素材时先摆灰模、相机与太阳。用同一近景屋角遮住远处地标再揭开。",
+    "check": "按同一机位对比首、中、尾帧的近中远视差、遮挡和阴影。漂移先修焦距或高度，逐层确认窗格、车轮和屋顶没有悬空。"
+  },
+  {
+    "id": "blender",
+    "name": "Blender 场景调度与镜头预演",
+    "terms": [
+      "blender",
+      "bpy",
+      "cycles",
+      "eevee",
+      "白模",
+      "灰模",
+      "三维预演",
+      "程序化场景",
+      "布景",
+      "场景搭建",
+      "电影级三维",
+      "3d animation",
+      "previs"
+    ],
+    "start": [
+      "blender-video-original",
+      "blender-film",
+      "gpt63-blender-render-rules"
+    ],
+    "local": "tool-selection.md",
+    "do": "按镜头拆成主体、可碰撞地面、前景和远景。先锁单位、镜头长度和动作范围，用灰模出遮挡最强的一段，按镜头可见面积分配细节。",
+    "check": "换侧视看穿插，再回实际镜头查轮廓和裁切。重开工程检查贴图、缓存及相机，空材质或失效路径先修复。",
+    "prefer": {
+      "gpt63-blender-render-rules": [
+        "cycles",
+        "6.3 blender"
+      ]
+    }
+  },
+  {
+    "id": "model",
+    "name": "建模、重建与可编辑资产",
+    "terms": [
+      "建模",
+      "重建",
+      "拓扑",
+      "几何节点",
+      "网格",
+      "模型制作",
+      "单图转三维",
+      "modeling",
+      "modelling",
+      "reconstruction",
+      "mesh",
+      "geometry nodes",
+      "image to 3d"
+    ],
+    "start": [
+      "blender-image-to-3d",
+      "reference-to-3d",
+      "blender-geometry-nodes"
+    ],
+    "local": "art-direction.md",
+    "do": "选一个可测尺寸作标尺，标出剪影转折和关节。先从相互垂直的视角对齐大形，重复件实例化，运动件保留独立枢轴。",
+    "check": "从未参与拟合的角度检查厚度、孔洞和法线。遮住贴图仍须显出必要结构。单视图猜测的背面另记。",
+    "prefer": {
+      "blender-geometry-nodes": [
+        "几何节点"
+      ],
+      "3d-asset-production": [
+        "资产制作"
+      ],
+      "blender-image-to-3d": [
+        "单图转三维"
+      ]
+    }
+  },
+  {
+    "id": "performance",
+    "name": "角色、绑定、动捕与接触",
+    "terms": [
+      "角色",
+      "表演",
+      "绑骨",
+      "绑定",
+      "动作捕捉",
+      "动捕",
+      "口型",
+      "骨架",
+      "步态",
+      "走路",
+      "动画人物",
+      "动作迁移",
+      "手指",
+      "character",
+      "mocap",
+      "rigging",
+      "retarget",
+      "mov2rig",
+      "lip sync",
+      "walk cycle",
+      "动捕重定向",
+      "重定向",
+      "动作重定向",
+      "角色动捕",
+      "人物动捕",
+      "角色设定",
+      "角色一致性",
+      "三视图"
+    ],
+    "start": [
+      "mov2rig",
+      "blender-character-workflow",
+      "gpt-3d-remake"
+    ],
+    "local": "character-direction.md",
+    "do": "在可用素材标足底着地、重心越过支点和离地帧。先转移骨盆与脊柱，再按角色比例解四肢。手碰物体前确定受力面和道具轨迹。",
+    "check": "切到侧面和固定机位看脚滑、穿模、手指接触及遮挡后的道具去向。动作端点到位后再加衣料和头发延迟。",
+    "prefer": {
+      "mov2rig": [
+        "动捕",
+        "重定向",
+        "动作捕捉"
+      ],
+      "character-bible-builder": [
+        "角色设定",
+        "角色一致性"
+      ],
+      "avatar-3d": [
+        "虚拟形象"
+      ],
+      "character-ik-lip-sync": [
+        "口型"
+      ],
+      "character-casting-turnaround": [
+        "三视图"
+      ]
+    }
+  },
+  {
+    "id": "cutaway",
+    "name": "三维剖面、机械与科普演示",
+    "terms": [
+      "剖面",
+      "剖视",
+      "解剖",
+      "科普",
+      "拆解",
+      "爆炸图",
+      "截面",
+      "内部结构",
+      "机械装配",
+      "教学动画",
+      "物理仿真",
+      "cutaway",
+      "anatomy",
+      "exploded",
+      "mechanism",
+      "simulation",
+      "cross section"
+    ],
+    "start": [
+      "astra-3d-cutaway-animation",
+      "blender-explainer-shots",
+      "assembly-choreography"
+    ],
+    "local": "explainer-production.md",
+    "do": "画出切面法线与行进方向，外壳和内部部件共用世界坐标。先演示完整结构如何运动，切开后追踪同一个接触点。",
+    "check": "停在切面穿过薄壁的帧，核对封口、厚度和运动方向。示意和可测事实分开，无法核实的机理不作结论。",
+    "prefer": {
+      "astra-3d-medical-animation": [
+        "解剖",
+        "医学动画"
+      ],
+      "assembly-choreography": [
+        "装配",
+        "爆炸图"
+      ]
+    }
+  },
+  {
+    "id": "camera",
+    "name": "焦距、机位与连续运镜",
+    "terms": [
+      "运镜",
+      "一镜到底",
+      "长镜头",
+      "焦距",
+      "摄影机",
+      "机位",
+      "推轨",
+      "绕拍",
+      "镜头语言",
+      "视差",
+      "走位",
+      "camera",
+      "lens",
+      "one take",
+      "dolly",
+      "parallax",
+      "cinematography"
+    ],
+    "start": [
+      "camera-composition",
+      "blender-cameras",
+      "camera-lens-anchoring"
+    ],
+    "local": "scene-direction.md",
+    "do": "用人物或物体的下一步动作决定移动终点。先定主体屏占比和消失点，再移动机位。长镜头记录每次改变关注对象的遮挡边。",
+    "check": "比较固定机位和移动机位能多看到什么。没有新信息就减速或固定。低动态版用同轴切换保留方位。",
+    "prefer": {
+      "cinematic-shot-designer": [
+        "镜头设计"
+      ],
+      "blender-cameras": [
+        "三维运镜"
+      ]
+    }
+  },
+  {
+    "id": "look",
+    "name": "灯光、材质与调色",
+    "terms": [
+      "布光",
+      "灯光",
+      "材质",
+      "调色",
+      "曝光",
+      "色温",
+      "反射",
+      "阴影",
+      "粗糙度",
+      "贴图",
+      "lighting",
+      "grade",
+      "grading",
+      "color",
+      "pbr",
+      "material",
+      "texture",
+      "lookdev"
+    ],
+    "start": [
+      "lighting-color-compositing",
+      "blender-lighting-lookdev",
+      "color-grade"
+    ],
+    "local": "reflective-object-staging.md",
+    "do": "锁白平衡和曝光，在同一光位比较中性灰、粗糙和光滑面。按实物磨损部位改变粗糙度，冷暖来源对应画内或画外光源。",
+    "check": "依次关环境光、主光和调色。检查掠射高光是否随视角滑动，暗部和高光能否分出材料。",
+    "prefer": {
+      "color-grade": [
+        "调色"
+      ],
+      "blender-lighting-lookdev": [
+        "灯光",
+        "布光"
+      ]
+    }
+  },
+  {
+    "id": "vfx",
+    "name": "特效、遮罩与合成",
+    "terms": [
+      "特效",
+      "合成镜头",
+      "跟踪",
+      "抠像",
+      "遮罩",
+      "粒子",
+      "烟雾",
+      "流体",
+      "高斯泼溅",
+      "着色器",
+      "vfx",
+      "nuke",
+      "houdini",
+      "after effects",
+      "compositing",
+      "shader",
+      "particle",
+      "splat",
+      "cinema 4d",
+      "cinema4d",
+      "c4d"
+    ],
+    "start": [
+      "blender-compositing",
+      "houdini-solaris-usd",
+      "vfx-shader-generation"
+    ],
+    "local": "vfx-compositing/production.md",
+    "do": "从逐帧遮挡关系拆前景、主体、阴影和背景。先验证运动模糊与遮罩的先后，再在线性色彩空间匹配亮度与颗粒。",
+    "check": "交替垫黑、白和原底，原速看边缘抖动、预乘黑边和接触阴影。删掉不影响动作的叠层。",
+    "prefer": {
+      "cinema4d-mcp": [
+        "cinema 4d",
+        "cinema4d",
+        "c4d"
+      ],
+      "houdini-solaris-usd": [
+        "houdini"
+      ],
+      "vfx-shader-generation": [
+        "着色器",
+        "shader"
+      ]
+    }
+  },
+  {
+    "id": "web3d",
+    "name": "网页三维与逐帧录制",
+    "terms": [
+      "网页三维",
+      "网页3d",
+      "三维网页",
+      "实时三维",
+      "点云",
+      "three.js",
+      "threejs",
+      "webgl",
+      "webgpu",
+      "babylon",
+      "r3f",
+      "3d web"
+    ],
+    "start": [
+      "threejs-procedural",
+      "web-cinema",
+      "threejs-engineering"
+    ],
+    "local": "temporal-review.md",
+    "do": "把场景时间显式设为帧号除以帧率，固定随机种子。等待模型、纹理和字体完成后，按相机轨迹离屏逐帧取样。",
+    "check": "在全新进程跳到同一帧，和顺序渲染比位置与光影。依赖历史的粒子先预滚或烘焙。",
+    "prefer": {
+      "threejs-animation": [
+        "three.js",
+        "threejs"
+      ]
+    }
+  },
+  {
+    "id": "code",
+    "name": "代码动画、动态图形与排版",
+    "terms": [
+      "代码艺术",
+      "代码视频",
+      "代码动画",
+      "动效",
+      "动态图形",
+      "动态图表",
+      "数学动画",
+      "排版",
+      "remotion",
+      "hyperframes",
+      "canvas",
+      "gsap",
+      "manim",
+      "motion graphics",
+      "motion design",
+      "code video",
+      "code art",
+      "kinetic type",
+      "lottie",
+      "c++"
+    ],
+    "start": [
+      "astra-motion",
+      "6-3-astra-code-video",
+      "code-to-video-cpp",
+      "hyperframes",
+      "remotion-best-practices"
+    ],
+    "local": "temporal-review.md",
+    "do": "从题材中找出可计算的关系。只改变一个变量观察结果，再把参数映到形变、构图和声音。每一帧按同一时间轴求值。",
+    "check": "替换主体再看。如果镜头毫无变化，重设运动原因。乱序取帧比顺序结果，确认无累积误差、字形跳变或首帧空白。",
+    "prefer": {
+      "remotion-best-practices": [
+        "remotion"
+      ],
+      "hyperframes": [
+        "hyperframes"
+      ],
+      "code-to-video-cpp": [
+        "c++"
+      ],
+      "6-3-astra-code-video": [
+        "代码艺术",
+        "代码视频",
+        "程序化 mv"
+      ],
+      "zappi-motion-system": [
+        "anime.js"
+      ]
+    }
+  },
+  {
+    "id": "illusion",
+    "name": "视觉错觉、时间切片与循环",
+    "terms": [
+      "错觉",
+      "视觉暂留",
+      "时间切片",
+      "视频立方体",
+      "循环",
+      "无缝",
+      "视错觉",
+      "光栅",
+      "illusion",
+      "loop",
+      "slit scan",
+      "2.5d"
+    ],
+    "start": [
+      "optical-illusion-video",
+      "blender-cinematic-loops",
+      "perfect-loop"
+    ],
+    "local": "surreal-geometry.md",
+    "do": "先找出静止与运动时的两种读法。体切片用同一坐标取样体素，改变观察面时核对交线颜色。循环按周期采样，终点帧只取一次。",
+    "check": "连续播放三个周期，比较首尾位置、速度与声音尾韵。检查平台压缩后是否还能看清，过快闪烁改为缓慢位移。",
+    "prefer": {
+      "perfect-loop": [
+        "无缝循环"
+      ]
+    }
+  },
+  {
+    "id": "gen",
+    "name": "生成式分镜与镜头提示词",
+    "terms": [
+      "视频模型",
+      "文生视频",
+      "图生视频",
+      "生成式",
+      "提示词",
+      "生成视频",
+      "视频生成",
+      "seedance",
+      "comfyui",
+      "kling",
+      "veo",
+      "prompt",
+      "generative video",
+      "image to video"
+    ],
+    "start": [
+      "astra-prompting",
+      "ai-camera-motion-prompt-director",
+      "cinematic-video-prompting"
+    ],
+    "local": "local-video-models.md",
+    "do": "给每镜写起始画面、一个主要动作、相机、结束姿势和固定物件。保持同一角色和光源的描述。先用本地白模验证动作起止。",
+    "check": "逐项核对身份、手数、道具和屏幕方向。只重做出错的区间。外传素材、付费请求与安装依赖各自确认授权范围。"
+  },
+  {
+    "id": "cut",
+    "name": "剪辑、选段与时间线交换",
+    "terms": [
+      "剪辑",
+      "粗剪",
+      "精剪",
+      "卡点",
+      "蒙太奇",
+      "转场",
+      "选段",
+      "剪映",
+      "达芬奇",
+      "时间线",
+      "混剪",
+      "剪法",
+      "剪片",
+      "edl",
+      "resolve",
+      "premiere",
+      "final cut",
+      "rough cut",
+      "montage",
+      "editing",
+      "match cut",
+      "timeline",
+      "edits",
+      "video editing",
+      "剪接",
+      "MV剪辑"
+    ],
+    "start": [
+      "astra-cutroom",
+      "astra-edl-to-resolve-premiere",
+      "jerryz01/astra-cut"
+    ],
+    "local": "match-joins.md",
+    "do": "保留原片时间基、源入出点和时间线帧区间。按动作发生和观众获知信息的位置切，给接点两端留余量。导出剪辑表时记录变速和音频偏移。",
+    "check": "回导后比对总帧数及每个切点左右的画面、声音。可变帧率源按时间戳校验，转场或变速丢失须单独标明。",
+    "prefer": {
+      "astra-edl-to-resolve-premiere": [
+        "达芬奇",
+        "premiere",
+        "edl",
+        "剪辑表",
+        "fcpxml"
+      ]
+    }
+  },
+  {
+    "id": "sound",
+    "name": "配乐、拟音与对白",
+    "terms": [
+      "配乐",
+      "歌曲",
+      "音乐",
+      "音效",
+      "拟音",
+      "声音",
+      "录音",
+      "配音",
+      "混音",
+      "节拍",
+      "伴奏",
+      "音乐视频",
+      "mv",
+      "music",
+      "foley",
+      "audio",
+      "sound",
+      "voice",
+      "beat",
+      "score",
+      "lufs",
+      "sfx",
+      "原声",
+      "音频",
+      "配唱",
+      "人声",
+      "旁白",
+      "bgm",
+      "MV剪辑",
+      "对白",
+      "配乐审听"
+    ],
+    "start": [
+      "astra-broll-beat-sync-director",
+      "ai-music-video-director",
+      "no-more-bells"
+    ],
+    "local": "sound-direction.md",
+    "do": "沿用已定音轨。标出呼吸、触碰和释放的时间，用帧号对齐画内拟音，用采样点保留瞬态。试一次错开强拍，保留有呼吸的版本。",
+    "check": "逐轨静音再闭眼听。声源离画后能否交代去向，旁白是否遮词，低音量下落点是否仍清楚。保留分轨。",
+    "prefer": {
+      "astra-voice-eval": [
+        "对白",
+        "对话录音"
+      ],
+      "music-mv-beat-storyboard": [
+        "mv 分镜"
+      ],
+      "three-kingdoms-music-review": [
+        "配乐审听"
+      ],
+      "ai-music-video-director": [
+        "音乐视频",
+        "mv"
+      ]
+    }
+  },
+  {
+    "id": "captions",
+    "name": "字幕打轴、本地化与歌词",
+    "terms": [
+      "字幕",
+      "歌词",
+      "打轴",
+      "翻译",
+      "本地化",
+      "双语",
+      "字幕条",
+      "逐字",
+      "字幕同步",
+      "captions",
+      "subtitle",
+      "karaoke",
+      "srt",
+      "lrc",
+      "localization",
+      "whisper",
+      "歌词视频",
+      "歌词MV"
+    ],
+    "start": [
+      "subtitle-timing",
+      "whisperx-diarized-captions",
+      "remotion-captions"
+    ],
+    "local": "kinetic-lyrics.md",
+    "do": "先从最终混音对齐说话人、语义停顿和歌词换气。按完整短语断行，给译文分配独立阅读时长，另存可编辑字幕轨。",
+    "check": "手机尺寸核对首句、快句、换人及最后一句。检查遮口型、出界、漏字与跨切点残留，逐字特效另关一次。",
+    "prefer": {
+      "suno-mcp-lyric-video": [
+        "歌词视频",
+        "歌词 mv",
+        "歌词同步"
+      ],
+      "whisperx-diarized-captions": [
+        "说话人",
+        "whisperx"
+      ]
+    }
+  },
+  {
+    "id": "finish",
+    "name": "渲染、编码与交付",
+    "terms": [
+      "渲染",
+      "批量",
+      "导出",
+      "交付",
+      "编码",
+      "转码",
+      "断点",
+      "输出",
+      "render",
+      "encode",
+      "ffmpeg",
+      "export",
+      "batch",
+      "delivery",
+      "4k",
+      "8k"
+    ],
+    "start": [
+      "gpt63-blender-render-rules",
+      "astra-persistent-batch-video-guard",
+      "ffmpeg-finishing"
+    ],
+    "local": "production-plan.md",
+    "do": "选最难一帧及邻帧计时，按实测估算帧序列、缓存和多通道空间。分片共用一条时钟，记录完成帧、缺帧与参数版本。",
+    "check": "从最终文件解码，核对尺寸、时间基、完整帧区间、声音和片尾。复看每个分片接缝，技术通过后仍需审片。",
+    "prefer": {
+      "astra-persistent-batch-video-guard": [
+        "分批",
+        "批量",
+        "断点"
+      ],
+      "ffmpeg-finishing": [
+        "ffmpeg",
+        "转码"
+      ]
+    }
+  },
+  {
+    "id": "qc",
+    "name": "观众审片与声画复核",
+    "terms": [
+      "审片",
+      "复看",
+      "复审",
+      "质检",
+      "验收",
+      "检查成片",
+      "成片检查",
+      "声画同步",
+      "回看",
+      "修片",
+      "返修",
+      "quality control",
+      "review",
+      "qc",
+      "qa",
+      "sync drift"
+    ],
+    "start": [
+      "astra-rendered-draft-av-review",
+      "video-frame-review",
+      "astra-replay"
+    ],
+    "local": "audience-review.md",
+    "do": "锁定导出版本，分别静音看、闭眼听、原速合看。写下想划走和回看的时间点、可保留的动作、一次能验证的改动。",
+    "check": "用 review new 建立观众记录。抽帧、结构和响度检测单列，未完整看听标待审。真人偏好没有票就留空。",
+    "prefer": {
+      "video-frame-review": [
+        "闪帧",
+        "停帧"
+      ],
+      "astra-rendered-draft-av-review": [
+        "黑帧",
+        "声画同步"
+      ]
+    }
+  }
+]

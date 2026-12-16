@@ -5,12 +5,14 @@
     {
       "id": "motion-skills",
       "name": "Motion Skills",
-      "version": "0.12.0",
+      "version": "0.13.0",
       "path": "skills/motion-skills",
-      "description": "Find editable vectors, local scripts and film examples. Render animation, mix sound and check exports.",
+      "description": "Find editable vectors, Astra video methods and film examples. Build Blender city shots, render animation, mix sound and check exports.",
       "tags": [
         "orchestrator",
         "manual",
+        "astra-video",
+        "cinematic-city-blender",
         "workflow",
         "production-plan",
         "short-film",

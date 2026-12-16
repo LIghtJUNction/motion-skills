@@ -1,6 +1,6 @@
 # Motion Skills
 
-[中文](README.zh-CN.md) · [Resources](docs/resources.md) · [Films](docs/gallery-index.md) · [Guide](docs/guide.md) · [Local video models](skills/motion-skills/references/local-video-models.md)
+[中文](README.zh-CN.md) · [Resources](docs/resources.md) · [Films](docs/gallery-index.md) · [Guide](docs/guide.md) · [Local video models](skills/motion-skills/references/local-video-models.md) · [Astra video skills](docs/astra-video-skills.md) · [Cinematic City Blender](skills/motion-skills/references/astra-city.md)
 
 Motion tools for coding agents. Browse 44 reference cards, edit 61 SVGs, or render a film and its score from source.
 
@@ -23,6 +23,14 @@ npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 For a rough cut, use [Audience review](skills/motion-skills/references/audience-review.md) to compare two edits and check what viewers would revisit. Open the [blind screening page](skills/motion-skills/references/blind-screen.html) locally.
 
 ## Run from the repository
+
+Search the [Astra 6.3 video index](skills/motion-skills/references/astra-video.md), open a pinned source or start an editable Blender street, harbour or village shot.
+
+```bash
+npm run motion -- astra route "Blender city aerial"
+npm run motion -- astra find --scope doc63
+npm run motion -- astra city /tmp/ms-harbour harbour
+```
 
 Search, the offline gallery and the score example need Node.js 20+. Umbra also uses Python 3, NumPy, SciPy, g++ with OpenMP and FFmpeg.
 

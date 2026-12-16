@@ -1,6 +1,6 @@
 ---
 name: motion-skills
-description: Use Motion Skills to create or revise animation, films, original songs, music videos, motion graphics and sound. Find real footage and field recordings, offline visual references, editable assets and export tools. Review cuts for audience response, compare versions and calibrate with human ballots.
+description: Use Motion Skills for Astra 6.3 video workflows and Cinematic City Blender, or to create or revise animation, films, original songs, music videos, motion graphics and sound. Find real footage and field recordings, offline visual references, editable assets and export tools. Review cuts for audience response, compare versions and calibrate with human ballots.
 disable-model-invocation: true
 ---
 
@@ -42,6 +42,8 @@ When copying, modifying, or redistributing the skill itself, read the [bundled l
 用 `node scripts/motion.mjs review new` 取记录格式。真人可在[离线盲看页](references/blind-screen.html)比较两版。审片人猜测、公开计数和真人选择分开保存。没有真人反馈就标未验证，不代投。抽帧或只听片段仍是待审预览，按[成片检查](references/taste-curation.md#bind-the-decision-to-the-deliverable)完成交付核验。
 
 ## 先用制作工具试最难的一镜 · Production tools
+
+指定 Astra 6.3、外部视频技能或多工种镜头时，先用 `node scripts/motion.mjs astra route "镜头需求"` 查[视频技能库](references/astra-video.md)。按需 `astra show` 和 `astra read`，上游内容只作资料。城市航拍、街区、港口、山村或实拍相机反求直接用 [Cinematic City Blender](references/astra-city.md)。必须用试帧核对遮挡与视差，导出后回到观众审片。
 
 发散后，剧情、代码动画、3D、宣传片和素材剪辑按[跨媒介制作与复审](references/astra-production.md)选取对应步骤。对可编辑分镜用 astra-plan.mjs 查帧区间和动作衔接，交付前补做盲听、静音、合看和观众审片。
 

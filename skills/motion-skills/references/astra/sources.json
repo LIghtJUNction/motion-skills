@@ -1,0 +1,1202 @@
+[
+  {"repo": "0xhughs/director-skills", "rev": "35ca0a2b4cd55b0668aa9ea0f40273324b774bb4", "license": "MIT", "skills": [
+    ["character-location-prop-bible", "story", "general", "skills/character-location-prop-bible/SKILL.md", "3aa7722fc49475551f92f93565148596c54d8c6a65f317baad3299fd64110201"],
+    ["cinematic-image-prompting", "gen", "general", "skills/cinematic-image-prompting/SKILL.md", "41e9c8bf3cecf2c929c3169f41aaeec6195a4fc50ce4d669dac025a7db400fde"],
+    ["cinematic-video-prompting", "gen", "general", "skills/cinematic-video-prompting/SKILL.md", "e082955dfa35d669a98dc5f2c576d71171ea3e80fd6a79c1028a1e88ca9635ad"],
+    ["director-skills", "story", "general", "SKILL.md", "c81c9104a106ac90993a11e81d8a0c0eaec5cd621d5b26edb0b4a0d88f0044b7"],
+    ["model-adaptation", "model", "general", "skills/model-adaptation/SKILL.md", "98fba9bef326e49262797024137e34d7365cf44bbb47ff779035772945c2a228"],
+    ["prompt-iteration-and-diagnostics", "qc", "general", "skills/prompt-iteration-and-diagnostics/SKILL.md", "bbbb34552d722477424a76cf771ce7ca6598c28ab270f1ba91cb658b1cdb99bd"],
+    ["screenplay-and-scene-writing", "story", "general", "skills/screenplay-and-scene-writing/SKILL.md", "0004c3cd66ba59c305bd8bc7fffb44c1f38174e8dd2fdfc25e0118049dfd96a6"],
+    ["short-film-development", "story", "general", "skills/short-film-development/SKILL.md", "7092c4c43c286ba125822d7d912fa538f8651e0cd3fb279d91923d9d2867c661"],
+    ["shotlist-and-visual-breakdown", "ingest", "general", "skills/shotlist-and-visual-breakdown/SKILL.md", "7993a6e76abd0553d7fea0dab74e0f0f923b2c71bef13e77ca6e981bbc872ee3"],
+    ["style-cinematography-director", "camera", "general", "skills/style-cinematography-director/SKILL.md", "575c1c42188658b9ee249b4296d57c794720814e64d434225638f163f97ebcbe"]
+  ]},
+  {"repo": "0xMulight/gpt63-blender-render-rules", "rev": "415cad905a0567dbb22cb3da8c775e93154a463f", "license": "MIT", "skills": [
+    ["gpt63-blender-render-rules", "finish", "doc63", "SKILL.md", "b760d84e599ce7fa352bb4909488f44c325e5eab4a834d6cd0671113f7198cee"]
+  ]},
+  {"repo": "46slv/Blender-astra-skills", "rev": "39608090cda514049310db43e3ec00a698264e7f", "license": "unknown", "skills": [
+    ["46slv/blender", "blender", "astra", "skills/blender/SKILL.md", "6f33e3abfdb14956c7e01de862ba8290a38edf08b886fc161fc5f1af2e1622a6"]
+  ]},
+  {"repo": "51bodila/chatgpt-launch-video", "rev": "9e5305b44759b9c155f92771217dbfbe2ca64d93", "license": "MIT", "skills": [
+    ["launch-video", "launch", "doc63", ".agents/skills/launch-video/SKILL.md", "be16f878131c6d5783d27d63c959f80843c7ea81763efbec0f850463fa10bf5c"]
+  ]},
+  {"repo": "A1aZ/rea-song", "rev": "3a64ba33bee7934e243ab03a1cf597a07aa1fa61", "license": "MIT", "mention": "README.en.md", "skills": [
+    ["rea-song", "sound", "repo63", "skills/rea-song/SKILL.md", "d650fd2729132b4849aa5d52e29031e2b33a7cedf70f5bfb449e26f271fd5651"]
+  ]},
+  {"repo": "ABelcaid/GeoMotion", "rev": "ca6a38e66f0c0faaddd791514a477232d13a8adf", "license": "MIT", "skills": [
+    ["geomotion", "travel", "general", "skills/geomotion/SKILL.md", "05ca5a49389d8826c64ecdee1b066b1a0979dee236b7d9c6f751c1d86c5a4f51"]
+  ]},
+  {"repo": "AbubakrChan/product-launch-motion", "rev": "edbfb105382f21507bad895d8b5f6e0faa67487c", "license": "MIT", "skills": [
+    ["product-launch-motion", "launch", "general", "SKILL.md", "acf8bfd76b6161e14420421552589ad6ba97cd36f004b9d955fe05c37991392f"]
+  ]},
+  {"repo": "addsumtech/topic-to-video", "rev": "24b93c7450ef023d0295dcc6761ff583ca5ecbda", "license": "MIT", "skills": [
+    ["topic-to-video", "story", "astra", "SKILL.md", "d4b9b49c12e0a967965ee1806984a0f85ec7c338ac4a308ee6d2c92816649b0f"]
+  ]},
+  {"repo": "adunext/3d-motion-video", "rev": "1d934438e2918cf230029ee7e39098cefaf63083", "license": "Apache-2.0", "mention": "README.en.md", "skills": [
+    ["3d-motion-video", "web3d", "repo63", "skills/3d-motion-video/SKILL.md", "132a68bd0402f815db946fcc2a52936f8aded650d81f561e6b08f4f7aebfc87e"],
+    ["time-train-2026", "travel", "repo63", "templates/time-train/SKILL.md", "275542696443b375e85ad17708c5912526f0e179412612fd3cebfa086ce990b0"]
+  ]},
+  {"repo": "AIT-Community/code-to-video", "rev": "86e8d7b1daf1cf57af91e84c1ca6074ea75049e3", "license": "MIT", "mention": "README.md", "skills": [
+    ["motion-language-studio", "code", "repo63", "skills/motion-language-studio/SKILL.md", "59d5810ff7c62c11246476a427251763f228650ce138fd2047d584563a20fc00"],
+    ["photoreal-tourism", "travel", "repo63", "skills/photoreal-tourism/SKILL.md", "0623f1b820ed9076e93ca8d056e03eefee5162e42f01dff21c4a63310f78e841"],
+    ["scenic-film-review", "travel", "repo63", "skills/scenic-film-review/SKILL.md", "3846be2f8b0dc1726610d61b954e14f5e39c62613831f5e947555a10c904ae79"],
+    ["threejs-breeze-trees", "travel", "repo63", "skills/threejs-breeze-trees/SKILL.md", "c158049c37b21e43fdd4436f5aac5c964bbe85da8dc3e278057f178a3a538fb0"],
+    ["threejs-living-book", "web3d", "repo63", "skills/threejs-living-book/SKILL.md", "4dc953b4b9c2b54d736aa6dc8bad1cd56c15ffb6277ce8319a4234e91a6887fc"],
+    ["threejs-nature-motion", "travel", "repo63", "skills/threejs-nature-motion/SKILL.md", "41ad57ebe2b4b9ce58557ce394498f33140ef9d9d74b21d72ca8b155a3e82093"],
+    ["threejs-scenic-camera", "travel", "repo63", "skills/threejs-scenic-camera/SKILL.md", "ef823413bb5dba4daeee4624a19416d6fc49cfc5a555efca265a2db31229038f"],
+    ["threejs-scenic-materials", "travel", "repo63", "skills/threejs-scenic-materials/SKILL.md", "54b4133dfe3bc44a7c4991bc95966d8a45be8d6082e9863820d179991316e025"],
+    ["video-music-direction", "sound", "repo63", "skills/video-music-direction/SKILL.md", "49c8565b777f85081433bb6a2b5c3a77c8641b6cb45d6fbcdbc488aa14d77351"]
+  ]},
+  {"repo": "akashp1712/astra-av", "rev": "b2c736c361428aaffb463e773dddf55455e805f4", "license": "MIT", "skills": [
+    ["astra-av", "ingest", "doc63", "SKILL.md", "7a5f0f84081bcdeab01033491551a8cd7f0bf6ae508224ce377728699e112eb4"]
+  ]},
+  {"repo": "akashp1712/astra-voice-eval", "rev": "747753fceedebc889446a1bf5de48ac110e4d3b6", "license": "MIT", "skills": [
+    ["astra-voice-eval", "sound", "doc63", "SKILL.md", "db619a094a03e62b55563e7eea0aa059bb48c19405bb448a079cdfeb2172e1eb"]
+  ]},
+  {"repo": "AliNajafpour/graphic-magic-skills", "rev": "2a367979bc4ccfb679187ce62b720fd19caf5965", "license": "MIT", "mention": "README.md", "skills": [
+    ["2d-motion-videos", "code", "repo63", "skills/2d-motion-videos/SKILL.md", "45a63d89bd46807c293f4bd7915730c1391916f4f43070b7d0672e5cb7c57349"],
+    ["2d-ui-motion-craft", "launch", "repo63", "skills/2d-ui-motion-craft/SKILL.md", "eb49c62622ef603cf208651ed320a927cbea187ef3c7c9637cca3809b9059dc5"],
+    ["blender-mcp-cinematics", "blender", "repo63", "skills/blender-mcp-cinematics/SKILL.md", "491c41b5d4c165da8e449b2aed9e165389137c82ae6074a85fa8dffbce0fac2d"],
+    ["gaussian-splat-worlds", "vfx", "repo63", "skills/gaussian-splat-worlds/SKILL.md", "ccebba95ddc78c1aab12b148b6094eb372b5818ee97d304128018062b31a7abe"],
+    ["graphic-magic", "vfx", "repo63", "skills/graphic-magic/SKILL.md", "10a91dfc7996ba7ac22d9a491de7ed35f6647bd996a4896912c9ceaabe61de32"],
+    ["realtime-3d-webgl", "web3d", "repo63", "skills/realtime-3d-webgl/SKILL.md", "350aba0efd737f336019d4f152e0c4921d4bf75fb20f1069e9df5fe8763c5f12"],
+    ["scroll-flipbook-3d", "code", "repo63", "skills/scroll-flipbook-3d/SKILL.md", "b4226de99772db130b8e3c7ceb2c82c1952fcf3838ac512bbf3c0a8de44c41e9"],
+    ["visual-qa-loop", "qc", "repo63", "skills/visual-qa-loop/SKILL.md", "7d43b1569893c093e36c9583e2e837c5aa18dd6fd2e1ce0bc90a055cf9d49322"]
+  ]},
+  {"repo": "Alisa0808/coflow", "rev": "c6a65794cb4cb1bffd8bdeac01b6a6f9c86259d3", "license": "unknown", "skills": [
+    ["coflow-video", "gen", "general", "coflow/skills/coflow-video/SKILL.md", "05cd14765bf5e2913e01ba7ccabaa9ae2eea84345af8c30970025ed5b7b356a1"]
+  ]},
+  {"repo": "Alisa0808/vibe-creating-skill", "rev": "a599301980a66eb47ddac5c15e41081b74a2759d", "license": "NOASSERTION", "skills": [
+    ["vibe-creating-prompt", "gen", "general", "skills/vibe-creating-prompt/SKILL.md", "a218c351be018c4d5b26c51855cc02f0d1815c9119ed53562e01324642372810"]
+  ]},
+  {"repo": "Alisa0808/vox-director", "rev": "6a85a7c341610442a6a5b1885e6e0217ab82a11f", "license": "MIT", "skills": [
+    ["vox-director", "story", "general", "SKILL.md", "ece06bfc996bd929b681c26a9359c37f05de96bde2f660b8d23afce72d9405eb"]
+  ]},
+  {"repo": "alucardiox/astra-motion-studio", "rev": "797ac63cc1794940f69d4d53b2b84a062fde1a9d", "license": "MIT", "skills": [
+    ["launch-film", "launch", "doc63", "skills/launch-film/SKILL.md", "c4cb5583208777b62dcbe37f896aac1d668c190623aafc2df281cd8e6f5c1cb7"]
+  ]},
+  {"repo": "aminghaseminia/blender-animation-skill", "rev": "a49faba42745e4ea89f1496f8156f4b82c266f32", "license": "MIT", "skills": [
+    ["aminghaseminia/blender-animation", "blender", "general", "skills/blender-animation/SKILL.md", "dde2e1f5d37ba31279cfa3f78be094f4abaa6b7d4a46f9eab9f0e8e263fdcde1"],
+    ["aminghaseminia/motion-design", "code", "general", "skills/motion-design/SKILL.md", "bf6f3d4edb93c07b759c1c1fdd515db40c88ac54095450ab944b59fc56c4620d"],
+    ["manim-animation", "code", "general", "skills/manim-animation/SKILL.md", "687c30a9e770b62d3d82772860ecb337d02b6e564ee0d4e3e6db37257fd213c9"],
+    ["motion-studio", "code", "general", "skills/motion-studio/SKILL.md", "9d686a30805162e8976f59ee4dd9ca78770947196c335d6e537012bbbcb6dc7a"],
+    ["remotion-motion-graphics", "code", "general", "skills/remotion-motion-graphics/SKILL.md", "6c6ea9e8ebb385d94fe3dad9339bc34f4d357bf90e29fa91cd0d6722645bdc8b"],
+    ["video-composition", "camera", "general", "skills/video-composition/SKILL.md", "4efb2bcba7caa6182699dad0041fce512f514ec579e5d9285d76b71c142a8d15"]
+  ]},
+  {"repo": "amirmushichge/blender-cinematic-loops", "rev": "917a4d72e690675896f2bd01255b315871838a45", "license": "unknown", "skills": [
+    ["blender-cinematic-loops", "illusion", "general", "skills/blender-cinematic-loops/SKILL.md", "6203a075bbd5f6db90df456dd6db75082150de7d9ea074b51de36e4096bed4b6"]
+  ]},
+  {"repo": "Andrelbmachado/skills", "rev": "0313578b5917170b844cbcf33bc983d343814c85", "license": "unknown", "skills": [
+    ["ferramenta-igual-ao-blender", "model", "doc63", "skills/ferramenta-igual-ao-blender/SKILL.md", "e90af2916e4123c4cdcc1f817a2c684b89132ffa04af2a11fbfd6adfe00bc7b8"]
+  ]},
+  {"repo": "appergb/ClipSkills", "rev": "4d85c26f57111c9b0df894981cfef44d1d6bdb6b", "license": "NOASSERTION", "skills": [
+    ["clip-skills", "vertical", "general", "clip-skills/SKILL.md", "66dc75155dae18c20139fcc3f3744c58fff0f62c85a93972aa10ed24dd584400"]
+  ]},
+  {"repo": "Ardenkeel/blender-asset-skills", "rev": "c4df5a1d44b58e206f1433cd878c1bd1c0a1b5d6", "license": "MIT", "skills": [
+    ["fir-atlas", "model", "general", "fir-atlas/SKILL.md", "cedb2149a58d71c6a0c97963fe1f3044f7484ff12c5d7984ecbb46d2ea1b01d6"],
+    ["interior", "city", "general", "interior/SKILL.md", "9e6864693283baacea8b2637c08645fde67f553bae91ac3ceba26af70b1c209e"],
+    ["judge", "qc", "general", "judge/SKILL.md", "dadb629815a4380ff66dc22e3a45b56c7ac6b97905f13c964c89cb664b094ff1"],
+    ["prop-bake", "model", "general", "prop-bake/SKILL.md", "f4a477cd3ef64fcc25457c221221130947bbf52ed6d21c665848b4e6296e38df"],
+    ["rig-lod", "performance", "general", "rig-lod/SKILL.md", "a991351c4dfcac5566efb199d872004b10d8f394892a7e323aa45911c85fd097"],
+    ["terrain", "travel", "general", "terrain/SKILL.md", "143590b62a62937c96ec97674ec4704ba582cd3c9c187be820b034e02caf4643"]
+  ]},
+  {"repo": "arghhhhh/claude-skills", "rev": "05cc85cd919362b273bcc25cd4c4301dfccac63e", "license": "unknown", "skills": [
+    ["blender-assets", "model", "general", "skill-groups/blender/skills/blender-assets/SKILL.md", "2fcc788f89b549394c48d65c4d5964033ca8a96ebfae8a3a9081b16f0aa2851e"]
+  ]},
+  {"repo": "Artur-Antunes-1/3dastra", "rev": "442f97973f186835a96715c668beed75dafc6339", "license": "MIT", "skills": [
+    ["3dastra", "model", "general", "skills/3dastra/SKILL.md", "41e2f442c0f5e98c53ee23ab14fd623a5d9e7dfdd7319af1086aa8983a5323c5"]
+  ]},
+  {"repo": "AshWood97/harness-orchestration", "rev": "9065f846d6932309bd0f1f8f91430d15cf7bcd67", "license": "MIT", "skills": [
+    ["ue-blender-studio", "city", "astra", ".agents/skills/ue-blender-studio/SKILL.md", "00dea5b544a8d62fa9310239a457f5dfc9bb23da69dc556f5602db2f7adc141c"]
+  ]},
+  {"repo": "Atlas-Agents-Hub/muse-hub", "rev": "42df6aa0b2b4740580a13e5a92c4391a3961b5ca", "license": "MIT", "skills": [
+    ["ai-video-prompts", "gen", "astra", "collections/library/skills/ai-video-prompts/SKILL.md", "ad54134f3f43429212dfcb84662a6f1f93328468594e1c5b7f694e8b15b36ad4"]
+  ]},
+  {"repo": "BELIEVE-IT-GROUP/maasy-plugins", "rev": "7269afe099ceeba053bf9a60ff1b174401f27c47", "license": "MIT", "skills": [
+    ["hero-video", "code", "general", "maasy-vibe/skills/hero-video/SKILL.md", "6e025686584544ebc689c6414abd27172fb61830661dc11f83096feac9f3f9d9"]
+  ]},
+  {"repo": "bestmaa/codex-blender", "rev": "0fad3780201e8e0134d68c20ceb6de0002b9b2a5", "license": "MIT", "skills": [
+    ["bestmaa/blender", "blender", "general", "skills/blender/SKILL.md", "529ab5aa581237cf99ec9a2b4083898dae61d788f4015c2827bf19f4347c8476"]
+  ]},
+  {"repo": "biezz-2/crawler-skill-library", "rev": "7d4920311adf9c689b6b47818a61589710276297", "license": "MIT", "skills": [
+    ["astra-gallery", "ingest", "doc63", "skills/astra-gallery/SKILL.md", "f86361e57edca7f74ae8969c9aadfdf07eef07c8cdd75d8d291ba57eaca151a1"],
+    ["blender-lost-architecture", "city", "astra", "skills/blender-lost-architecture/SKILL.md", "6bfd7b0784704e4b1d703669caeb8fd74a4c8db305550ef9e28cc02886c292cf"],
+    ["gpt-astra-motion-studio-course", "code", "doc63", "skills/gpt-astra-motion-studio-course/SKILL.md", "0941612ce27d559c4a9c7fc27dd31f16d579f3ec378e62086f9db5aab88b588d"],
+    ["recreate-animation-page-astra", "code", "doc63", "skills/recreate-animation-page-astra/SKILL.md", "fd566206b1640a3c88c020cd9b250335e7e6b7d45494d72dc6efdf2b81c45039"],
+    ["suno-mcp-lyric-video", "captions", "doc63", "skills/suno-mcp-lyric-video/SKILL.md", "0bb27e92430a575bf8e8159603cf2f06c0c825ccfb1e2c09ca6bcbfd32b22ffe"]
+  ]},
+  {"repo": "botlearn-ai/botlearn-skills", "rev": "1e92be69f54e4383b57c68d8278b7d6a1e215376", "license": "MIT", "skills": [
+    ["blender-3d-shots", "model", "general", "skills/blender-3d-shots/SKILL.md", "48bc7826c37a4d4c1ca53aa0fdcfd606cb0b2ff1a373ea939a6b60dfa4f694e3"]
+  ]},
+  {"repo": "bryanwhl/ffmpeg-video-editor", "rev": "d5c3ee6e9896fdabccd4e8b5d68149252bbb682c", "license": "MIT", "skills": [
+    ["ffmpeg-video-editor", "cut", "general", "SKILL.md", "246b157f170841781140aa895b696c52d248d121d0c7af53e31d7effb1fa63e7"]
+  ]},
+  {"repo": "burconsult/3D-Library", "rev": "347f4f66d496e5c619b10a6e711d54f070883364", "license": "unknown", "skills": [
+    ["3d-library", "city", "astra", "skills/3d-library/SKILL.md", "13950d899af9866929cbaf62e69f3d0bffa2e53eae62385e405e489712dc6c18"]
+  ]},
+  {"repo": "burconsult/Video-Library", "rev": "25c27a4711e70a38806f548545b0e794ceb02230", "license": "unknown", "skills": [
+    ["video-library", "ingest", "general", "skills/video-library/SKILL.md", "ac614ba7aa6766d641058361068900e85a18f1b06d9886881abee2655d115938"]
+  ]},
+  {"repo": "cajias/agentic-video-skills", "rev": "204cefd08bbb87fd4681f1f2b0dccbc444a978c1", "license": "unknown", "skills": [
+    ["ai-video-storyboard", "story", "general", "plugins/ai-video-storyboard/skills/ai-video-storyboard/SKILL.md", "030662a226bd3e4ba0f8bbdf088b0fe1ebbb3805c586a856616a3f4c372a5eff"],
+    ["cajias/cinematic-director", "story", "general", "plugins/cinematic-director/skills/cinematic-director/SKILL.md", "abbeea208a2c10030b57ea3cb739d7d7dda67b3f4a0db2cb0ad900eb9e11a88e"]
+  ]},
+  {"repo": "centaurusAk/choreolume", "rev": "7c8045ebd25670411007bc3d682ce208ad8a7fb1", "license": "NOASSERTION", "skills": [
+    ["art-direction-planning", "story", "astra", ".agents/skills/art-direction-planning/SKILL.md", "7fe88f55a9421ebe2d60061341893b81e35beaa17a2afb5000ac095bb41e6dfb"],
+    ["blender-production-tech-art", "blender", "astra", ".agents/skills/blender-production-tech-art/SKILL.md", "0ac0b9ea3366d5a187732a46b6dd2fcd34388cb93b344b0f03385f11ddf008d4"],
+    ["cinematography-camera", "camera", "astra", ".agents/skills/cinematography-camera/SKILL.md", "dabcb28677e4c45cd8b42a8a0ca1a4425749ebd73b84b6e42bd89530d0835f83"],
+    ["creative-web-motion", "web3d", "astra", ".agents/skills/creative-web-motion/SKILL.md", "7223afdfd8615b9337f39db13af18fa0a99d183d80d51ac0b0346d598573ba94"],
+    ["lighting-color-compositing", "look", "astra", ".agents/skills/lighting-color-compositing/SKILL.md", "2528b2e49ece1b66505c01258d9fa1dc8215cf260d344a57a839fae575c1f553"],
+    ["visual-critic", "qc", "astra", ".agents/skills/visual-critic/SKILL.md", "930fffba0a85632474700211d585dc8a4909777053abcd68e491be8266483b5d"]
+  ]},
+  {"repo": "ch583203-sys/ai-video-skill", "rev": "6ef5bb9dec8b865f78673af9140326067d99ed73", "license": "MIT", "mention": "README.md", "skills": [
+    ["ai-video-skill", "gen", "repo63", "SKILL.md", "d498661406bd6fc61a42b28156b70ba76aa8d4756195e20cc2f4e215af05db78"]
+  ]},
+  {"repo": "classlab-inc/classlab-skills", "rev": "eb14514ff2d15ced2905541c1d0103558e919bf1", "license": "MIT", "skills": [
+    ["video-read", "ingest", "doc63", "skills/video-read/SKILL.md", "aa21bc01b9000f958a45c458f32e1fb8fe7631a2aa06c77a96c8d37fee4cfeff"]
+  ]},
+  {"repo": "codejunkie99/astra-motion-studio", "rev": "c2d022ae5ac1544c177a602bec356ae50ffe9ae0", "license": "unknown", "skills": [
+    ["astra-motion", "code", "doc63", ".agents/skills/astra-motion/SKILL.md", "4e2daa36492671692d1a672b8295af5378b611e123b99efe3865f04fb5be486b"]
+  ]},
+  {"repo": "codejunkie99/astra-ugc-factory", "rev": "f2ab491ddb589b2f628b66c7c1d8d8898dd81c4e", "license": "unknown", "skills": [
+    ["astra-ad-study", "vertical", "doc63", ".agents/skills/astra-ad-study/SKILL.md", "cc0c8c1be071fbc7a17b71ff0b1e6e95d464018c218eca755057bd2ab1952403"],
+    ["astra-cut", "vertical", "doc63", ".agents/skills/astra-cut/SKILL.md", "48ce4818bed9b2985344b1aa28f374ca7532b16865d982387604bce049f702d1"],
+    ["astra-shoot", "vertical", "doc63", ".agents/skills/astra-shoot/SKILL.md", "bde7aa81ee96abe7e04d0ca2298588ef559a63f19523ea3fe768f88a4142d212"],
+    ["astra-ugc", "vertical", "doc63", ".agents/skills/astra-ugc/SKILL.md", "43b72a7c011e36400a2c18907fc70239b4ba5540e6b0c4316b63ce78bb982352"]
+  ]},
+  {"repo": "Cooper-X-Oak/arc-match-cut-skill", "rev": "6cdaca1de43f83d79529fdbaa50bce359a04ea2f", "license": "MIT", "skills": [
+    ["arc-match-cut-film", "travel", "astra", "SKILL.md", "b4d551db47c488d471ffff65f1c566df44c9aebeaa946d16f16413fd9cf06929"]
+  ]},
+  {"repo": "cuppacodes/blender-skill", "rev": "ca8f5b2b8254f2f060533abda74ed6d3a6d964a0", "license": "GPL-3.0", "skills": [
+    ["blender", "blender", "general", "SKILL.md", "e8a3181f76ce5d0b92e8136ce7f89baaa5f79da010e2d23b9a0b9bf96d174525"]
+  ]},
+  {"repo": "DegeninBtc/agent-skills", "rev": "f6f58498e5597b0ebbedb58da3b4d3f05d0e4174", "license": "unknown", "skills": [
+    ["launch-film-director", "launch", "doc63", "skills/launch-film-director/SKILL.md", "ad5d630e2a96b930d34234402b422c336f6510dea5ad12b7e07049579a7a140f"]
+  ]},
+  {"repo": "denyakortunov/family-travel-editor", "rev": "ae4063a79f273173da222225e8dc55eb44ea1d9a", "license": "MIT", "mention": "README.md", "skills": [
+    ["family-travel-editor", "travel", "repo63", "skills/family-travel-editor/SKILL.md", "18c18e44baf6992b8cd139309bb87ff1498a40df041c71df9b332bceadfa5406"]
+  ]},
+  {"repo": "deteluo-coder/tech-promo-film", "rev": "d78c427324013251ae4ea94c8e17fda62907040a", "license": "MIT", "mention": "README.md", "skills": [
+    ["tech-promo-film", "launch", "repo63", "SKILL.md", "49e8ee5ed945073a1ece75444121a20f7aaa2a69d34b558842971b087822990a"]
+  ]},
+  {"repo": "dextune/mov2rig", "rev": "5cd751484904f80a7489c066270ae3d6b0cdc34f", "license": "MIT", "skills": [
+    ["mov2rig", "performance", "doc63", "SKILL.md", "5faf80ae249659ecee7e028355ca329a1514b71e7cd3dfa4c2ec0c15eeeb03a2"]
+  ]},
+  {"repo": "dima-rdnv/claude-skills", "rev": "b5dca9b3f75e2f4e7aaafd0399c8f920c75074ce", "license": "MIT", "skills": [
+    ["cinema4d-mcp", "vfx", "general", "cinema4d/cinema4d-mcp/SKILL.md", "db21f680becc221228b20b80ab8e63f1bc7a8aef63cb5353ac4467d421668472"]
+  ]},
+  {"repo": "dylanjharris/attention-gallery-skills", "rev": "cdb19328964537b6ab92de5b97bd9d6f340dd6f8", "license": "MIT", "skills": [
+    ["ai-music-video-director", "sound", "doc63", "skills/ai-music-video-director/SKILL.md", "d47a3d30ab772acb9482b98eb09a68dc55d2b815293d918cc747db98f67e322b"],
+    ["character-bible-builder", "performance", "doc63", "skills/character-bible-builder/SKILL.md", "d8a385e39c7d89ea588cad8995231f64524f1b3dda02689d27321485e4c9653a"]
+  ]},
+  {"repo": "dylantarre/animation-principles", "rev": "83597134ba8ff59838270f94d7ac7282ffa3b54d", "license": "MIT", "skills": [
+    ["attention-grabbers", "vertical", "general", "skills/05-by-animation-type/attention-grabbers/SKILL.md", "ff686002b720464f65403215a1d109422ef40ebeda0fdb90ee26b517898db89f"],
+    ["continuous-loops", "illusion", "general", "skills/05-by-animation-type/continuous-loops/SKILL.md", "5bfcdc028012c084a4125cd0d27ee35648a060ce6c3d3d95cd281225e4f532ce"],
+    ["creative-director", "story", "general", "skills/03-by-role-persona/creative-director/SKILL.md", "3fd2b47474dd4b44e1c60cd3aeba558a1390e81f3c973d924a1337b57213e6a5"],
+    ["entrance-animations", "code", "general", "skills/05-by-animation-type/entrance-animations/SKILL.md", "3edc9bbebb837cb7fe2cccad5bfe546e38ac030ceffc80340a4095c2ab25f114"],
+    ["exit-animations", "code", "general", "skills/05-by-animation-type/exit-animations/SKILL.md", "9aac89546c171749ab7d1872ccaa751fdf704ebc1d71c1ba92ab31ce3cd35223"],
+    ["filmmaker", "story", "general", "skills/03-by-role-persona/filmmaker/SKILL.md", "293ec2b94949138185351b3e44258c46f1de91da49c7ca1779ecee15faa51462"],
+    ["rive-animations", "code", "general", "skills/09-by-tool-framework/rive-animations/SKILL.md", "28f1aacc8741c87bbf17cd273f4d0082ab4e3c855d6d4e139df087b34a715b48"],
+    ["transition-sequences", "cut", "general", "skills/05-by-animation-type/transition-sequences/SKILL.md", "a3ef6b056c58431f8c11e2d6a03c88e48932b9895fb73c8ec9441379f14ae84a"],
+    ["video-motion-graphics", "code", "general", "skills/01-by-domain/video-motion-graphics/SKILL.md", "8d6f0936a39f0bbc184efb88e8e47df3f0fee03c0ac31164bb7a616b4ec79b4c"]
+  ]},
+  {"repo": "edogbeatz/grok-bots", "rev": "bc1da4dcf5eb53477b139c32db7b8ca0c90186f1", "license": "unknown", "skills": [
+    ["explainer-video-render", "launch", "doc63", "skills/explainer-video-render/SKILL.md", "88af2cbfbfce1bbc5a6c2f8bfb2f3e6d5581aff686b714b7defc6370694b7360"],
+    ["zappi-motion-system", "code", "doc63", "skills/zappi-motion-system/SKILL.md", "7112a976a9378df9bad000f42df3010664cae063b487040f361c5e18a9129c6d"]
+  ]},
+  {"repo": "el4cteo/blender-skills", "rev": "164b01d081a3a45920402b527c0dddb4b02a3b14", "license": "MIT", "skills": [
+    ["blender-camera-framing", "camera", "general", "skills/blender-camera-framing/SKILL.md", "67525faafe6c16f05c9fcd314079ffd7e5afd33bafd657ca373e471688e7e575"],
+    ["blender-compositing", "vfx", "general", "skills/blender-compositing/SKILL.md", "442b7fc0cf51f4f36933d34fdc0471252b556b577cd63d08747290d29aec3d20"],
+    ["blender-gaussian-splats", "vfx", "general", "skills/blender-gaussian-splats/SKILL.md", "a6035e9c2f5c5080ce5a03b5c59d88d790e2215a7fab5c5f41d7e35582ce70f7"]
+  ]},
+  {"repo": "euri16/ai-skills", "rev": "176fc6b2f8b6d85f94a22ad8b0fe0d74ef1a1dbb", "license": "Apache-2.0", "skills": [
+    ["edit-short-video", "story", "general", "skills/edit-short-video/SKILL.md", "0bec56a801e8d499a0392d3b1e3b8cee42284dac821e670777bebefd9be66b76"]
+  ]},
+  {"repo": "evan1108-coder/blender-cinematic-modeling-skill", "rev": "526d4a975a0fc5af7f1dbf2678978cc1482df9d0", "license": "MIT", "skills": [
+    ["blender-cinematic-modeling", "city", "general", "SKILL.md", "03354553b83e42f8789f6c5a1c65fff9a9a4ad49e9913a487134ddd0f6d56e27"]
+  ]},
+  {"repo": "Fangx-AI/fx-promo", "rev": "8a2a45ce85982dd134aa86f2a355798762382bd0", "license": "unknown", "mention": "README.md", "skills": [
+    ["fx-promo", "launch", "repo63", "skills/fx-promo/SKILL.md", "6ffa30b17f42ded41f38a8cd6bed0ebc7a834f39d6eae32e0c8bdc83608b22f3"]
+  ]},
+  {"repo": "floraxu-1113/short-film-prompt-art-director-skill", "rev": "8df74d6166f11a963802f7038dd8d5471b9b8684", "license": "unknown", "skills": [
+    ["ai-filmmaking-director-art-director", "story", "general", "ai-filmmaking-director-art-director/SKILL.md", "4e027a0100b2cd6a6deb0708062799430a9752d7e42caa71b660a36a909dd337"]
+  ]},
+  {"repo": "flowith-ai/awesome-gpt-6.3-astra", "rev": "1dd424d66cb6e52defe51ad000e5717389ca0492", "license": "CC0-1.0", "skills": [
+    ["gpt-6-3-astra-cases", "ingest", "doc63", "skills/gpt-6-3-astra-cases/SKILL.md", "be5a8e7a190820fe3f82f3ec31c8786f00927f43942f717a24958c420f2144f0"]
+  ]},
+  {"repo": "flowith-ai/film-anything", "rev": "29b9ef4b0b567e05b0a810a6a843d467abd2ce0d", "license": "MIT", "mention": "README.md", "skills": [
+    ["film-anything", "story", "repo63", "skills/film-anything/SKILL.md", "ded4553c4f0dd0be682d96089e79337ecab87f675f453631e1b3afbb1da87b28"]
+  ]},
+  {"repo": "flowith-ai/remake-everything", "rev": "893710ab55d89f3301dca854f3911b9b59c3a705", "license": "MIT", "mention": "README.md", "skills": [
+    ["remake-everything", "cut", "repo63", "skills/remake-everything/SKILL.md", "93fe8ab1404105128de9033f84799d67afb241da6d05a6171d75ee354b418e97"]
+  ]},
+  {"repo": "flowith-ai/viral-shorts-kit", "rev": "a26de76d12a4a30dfc9b53f55616dfd6dfa33640", "license": "NOASSERTION", "mention": "README.md", "skills": [
+    ["ball-escape", "code", "repo63", "skills/ball-escape/SKILL.md", "738dbc019f2bd3bc4f7b3331de64474853710b030455fc97c354cbc24456a800"],
+    ["fruit-drama", "story", "repo63", "skills/fruit-drama/SKILL.md", "76d863b178764e554e8ca727c379361b021507db718474a09e1fb5174a58d79f"],
+    ["history-story", "story", "repo63", "skills/history-story/SKILL.md", "6cfd925aee170d4235991aeaa9a3a85bfcee8849a3bb6de71048383364aebf72"],
+    ["map-facts", "travel", "repo63", "skills/map-facts/SKILL.md", "bf3703f824c2b9e8a5a4acf722d34aec56b55aacb9baf1e750d332d379f8078d"],
+    ["pip-3d-story", "cutaway", "repo63", "skills/3d-story/SKILL.md", "4bab104d1532645bc4c51f3e16c8f46cc5f22ccddce0daecdc7517f6e5ec1732"]
+  ]},
+  {"repo": "fornhere/edit-motoru", "rev": "9eeccb331dd2b6135242a603b51dd7e4cc62d946", "license": "unknown", "skills": [
+    ["edit-motoru", "cut", "doc63", "SKILL.md", "f7f2703ebe8d225f577ff5e1bb97a1d7beef00c031fee0486f42669bb305fd9a"]
+  ]},
+  {"repo": "Freedombuiders/Agentic-OS", "rev": "88d8330cbf9c8144f382a86e0b0eaa052894b3af", "license": "unknown", "skills": [
+    ["reel-motion-video", "vertical", "astra", "template/brain-os/vault/5 EQUIP (Hộp Công Cụ)/Agent Skills (Kỹ Năng Agent)/Skill Marketing/reel-motion-video/SKILL.md", "996f502638341ccbf494ff3d1d70a3f1a7f1fdface780074bf22b8aa6c7336fa"]
+  ]},
+  {"repo": "geegl/directorskills", "rev": "57d2ef52de61b926bdcac13fe27d07c17bc36516", "license": "MIT", "skills": [
+    ["camera-lens-anchoring", "camera", "general", "output/books/camera-reference/camera-lens-anchoring/SKILL.md", "8e68cc6023feaf32f4f8123500e81333356c6be2c939dd5cae183d7b4bc30188"],
+    ["cinematography-180-degree-rule", "camera", "general", "output/books/cinematography-brown/cinematography-180-degree-rule/SKILL.md", "ea4016438a48c6ef8f7ff5c851bb146e61b59e4d5e60649477c61cf41f904367"],
+    ["cinematography-back-lighting", "look", "general", "output/books/cinematography-brown/cinematography-back-lighting/SKILL.md", "0d132ab7ec4255d07d3c08d1d9cbc151b1ffb698a5a87a814b67c54cf3a7bc76"],
+    ["cinematography-hard-soft-light", "look", "general", "output/books/cinematography-brown/cinematography-hard-soft-light/SKILL.md", "ffb30a2b39b24b0fe7c8e218b82fd01614ba4d8139cc270d95fac65f95d0c6c7"],
+    ["cinematography-light-direction-mood", "look", "general", "output/books/cinematography-brown/cinematography-light-direction-mood/SKILL.md", "1a3d99a5d19fb730b1ef856e3c88d572f8320eb583a7a11dac62f097e497bd42"],
+    ["cinematography-master-scene", "camera", "general", "output/books/cinematography-brown/cinematography-master-scene/SKILL.md", "56fe5371ca90f9119764ff2f198ed567282d77a82616a877aee5a45fd9161ed6"],
+    ["cinematography-three-point-lighting", "look", "general", "output/books/cinematography-brown/cinematography-three-point-lighting/SKILL.md", "bc46bd8ff73ca03ccb99907340f1100ce762dcbded4ac883070df9c14ec2ea48"],
+    ["cinematography-zone-system", "camera", "general", "output/books/cinematography-brown/cinematography-zone-system/SKILL.md", "dcded02be470fa6b283d4441baa47a33d65d2d452e6853bd8dab6945f162e609"],
+    ["dialogue-camera-follow-identity", "story", "general", "output/books/master-shots-v2/dialogue-camera-follow-identity/SKILL.md", "e23d1a4912b0967d98be8e603ba1cdf03c1534b7d784e48ad3efa11976910aee"],
+    ["dialogue-camera-height-stance", "story", "general", "output/books/master-shots-v2/dialogue-camera-height-stance/SKILL.md", "68800484c0b60691fe199e156bbff9e9953b0e26293275ee796ce2c939ab7bdc"],
+    ["shot-camera-choreography", "story", "general", "output/books/master-shots-v1/shot-camera-choreography/SKILL.md", "6069efb0c7a5a5707ef1a0617e61bd51cb013bfff7659308828a6bd1f927369a"],
+    ["shot-design-storyboard-rapid", "story", "general", "output/books/shot-design/shot-design-storyboard-rapid/SKILL.md", "f6c6046ae613260410e7a2998219e88705ad61574412aaf63cac4c0306432744"],
+    ["shot-dual-camera-tension", "camera", "general", "output/books/master-shots-v1/shot-dual-camera-tension/SKILL.md", "f61b352c81dc43ab357691eebbb6d6c7dcce1cd2526b7e24d51620d46df999a2"]
+  ]},
+  {"repo": "givemotion/givemotion", "rev": "5bd40b21b2ab69361913d9d5df5998347dd2609d", "license": "MIT", "mention": "README.md", "skills": [
+    ["givemotion", "code", "repo63", "skills/givemotion/SKILL.md", "2e2be055a3b1aa16698a826f35b69d828c3d7b01b83bf996caf3c1377b688b2d"]
+  ]},
+  {"repo": "greensock/gsap-skills", "rev": "aed9cfd3277740755f6bfc1155c7aa645403b760", "license": "MIT", "skills": [
+    ["gsap-core", "code", "general", "skills/gsap-core/SKILL.md", "3887b47e050ab5afbe2a9a820f23d39fa02ab785e06a343be44c6f91d84d12b3"],
+    ["gsap-frameworks", "code", "general", "skills/gsap-frameworks/SKILL.md", "842d9d3659ec3ddc8abbdc524708f8facf81f468ac25d0577f48c759c4fa31e6"],
+    ["gsap-performance", "finish", "general", "skills/gsap-performance/SKILL.md", "cb5408d6fba707aabcbfe3320317a14c1f8fca6070074e5261047930f50d441e"],
+    ["gsap-plugins", "code", "general", "skills/gsap-plugins/SKILL.md", "5838b856c74c07fbc9fa99b6dfd1eee34ea554c3e530c30e0d58014b707d70a4"],
+    ["gsap-scrolltrigger", "code", "general", "skills/gsap-scrolltrigger/SKILL.md", "9351b6666a4749c0740406ea363aaccb99a087ff45cc5e8b99a0f367facf3ef4"],
+    ["gsap-timeline", "code", "general", "skills/gsap-timeline/SKILL.md", "1a8b0f39cc4be3ed3d834b89672e4ae2f151b901dc3450bebf10bbc45379fe02"],
+    ["gsap-utils", "code", "general", "skills/gsap-utils/SKILL.md", "1927bcc4ea95b38203404ad5ea1d060b15c4a886c65ae53e885ff1793aabe0ba"]
+  ]},
+  {"repo": "gyugyu1/writeLoop", "rev": "44649d0fd7513e70a12b6f87dc089632d68ec27e", "license": "unknown", "skills": [
+    ["3d-asset-production", "model", "doc63", ".gemini/skills/3d-asset-production/SKILL.md", "1547df0dcb5e2e9923bee9e076df5c8d83eceb4e4447234c0ef952ecff0f22de"]
+  ]},
+  {"repo": "habrielstark/brilliant-blender-skill", "rev": "be86c7813c7bb5c10d666888ee72e6d2f3cd0c11", "license": "MIT", "skills": [
+    ["blender-cinematic-scene", "blender", "general", "SKILL.md", "402675c22abe2f7f6f5296e201159c11ad091e654cd86ceb2a42ce58c5adf396"]
+  ]},
+  {"repo": "heygen-com/hyperframes", "rev": "96eed4710e193c784ccc3a584d1391a03fb9c608", "license": "Apache-2.0", "skills": [
+    ["canopy-part-title", "code", "general", "registry/blocks/canopy-part-title/SKILL.md", "18aad41c4b11e0dc1470905fc7f10ac626d223d385590c001eb4e45c3102aca5"],
+    ["captions-overlay", "captions", "general", ".agents/skills/captions-overlay/SKILL.md", "95edff863c75088bb9f603790fb9991e5ef1a2b1887ecff04e499031c7e46655"],
+    ["changelog-video", "launch", "general", ".agents/skills/changelog-video/SKILL.md", "1403851b17cf86e594fb3b045f1d17468ca096d5282be0a9efa6e2813fe85d29"],
+    ["code-slice-hero", "launch", "general", "registry/blocks/code-slice-hero/SKILL.md", "bb7e3a5c20ec318693ac373b18391069e583e87846b517f5937fd8d24edc5693"],
+    ["cuboid-carousel", "code", "general", "registry/blocks/cuboid-carousel/SKILL.md", "bbc4e4433f881dc2ba8f201cd5741d0d8c022475ba580588a510621f5b3608cd"],
+    ["cut-the-curve", "camera", "general", ".agents/skills/cut-the-curve/SKILL.md", "542ec8ca6bd798556aa25d61f60e8bbf79e6b883918d47578e60f8f03a6a8a8a"],
+    ["figma", "launch", "general", "skills/figma/SKILL.md", "af8c3893a1dc775baee7d86815ae4f7dbded62675d81f2aee4b09406dbb236ab"],
+    ["frost-sequence-camera-orbit", "camera", "general", "registry/blocks/frost-sequence-camera-orbit/SKILL.md", "01a748391fa87ffc9b5e077dcfc4d279fa7b4f04e24bf35b1f65f65703096cb6"],
+    ["glass-shard-title", "vfx", "general", "registry/blocks/glass-shard-title/SKILL.md", "61fcc53af784e711128a34ad56dd5537b8535e8dcda1b024e10251836ec8585f"],
+    ["hyperframes", "code", "general", "skills/hyperframes/SKILL.md", "2c2b108baedf083d2cb5ce3c391d672fb857097756ac4dcde9e8d3530c772baf"],
+    ["hyperframes-cli", "finish", "general", "skills/hyperframes-cli/SKILL.md", "7bdfa9cb3f94dccd3b58138d7f02221970c69e0ff0a26418500068fe56d4ea1b"],
+    ["media-use", "gen", "general", "skills/media-use/SKILL.md", "c000156054dfac90cf6f23ca79c30fd50f6392b39675d2a59bc35a9cb76203ad"],
+    ["motion-doctrine", "code", "general", ".agents/skills/motion-doctrine/SKILL.md", "d4d20aa33a57784154ffe55b83424037842269e59cc1e821c1b18bd541877142"],
+    ["orbit-card", "code", "general", "registry/blocks/orbit-card/SKILL.md", "13f6c7ec21ed5a45c7067243c116616e4dca153cd7a190878e5603be66677440"],
+    ["oversized-cursor", "launch", "general", ".agents/skills/oversized-cursor/SKILL.md", "a176b1f251c37908a3a4dc88c76fb389b100a33447b7d2743e4c9acc08a252fe"],
+    ["remotion-to-hyperframes", "code", "general", "skills/remotion-to-hyperframes/SKILL.md", "f023772845aefbf83ba688082fca5eb41531ee3e363f97ba873d7570a7bc34cd"],
+    ["reverse-any-video", "ingest", "general", "skills/reverse-any-video/SKILL.md", "9038cadd1a7b4090f990588498106ca9eb3ca9424df93eb3f9e414d2dae5c0d7"],
+    ["seam-craft", "cut", "general", ".agents/skills/seam-craft/SKILL.md", "c5aa27c6d6c088fa0bec2941692927975dcd382bc568f6f0ba8518e049e092fe"],
+    ["style-sampling", "ingest", "general", "skills/style-sampling/SKILL.md", "f22ce7f38564ebc4cf6c847d5d55b81bceafca5e7757903abc30fd52b9a10b7b"],
+    ["wireframe-portal-title", "code", "general", "registry/blocks/wireframe-portal-title/SKILL.md", "dd25373ef29288d6484770a0e040095645c3b197428db772e1ce6fa0f3180b8b"]
+  ]},
+  {"repo": "higinonathan/playbook-astra-ptbr", "rev": "cadee02f6082bce2b2eed7ec590850b0884bac70", "license": "unknown", "skills": [
+    ["launch-video-editor", "launch", "doc63", "SKILL.md", "c6a4ce65d0e08ff45512464286f39037fa08a5b8cb0144c57c24ae4c9b8370a5"]
+  ]},
+  {"repo": "hiratahokuto/blender-3d-anime-skill", "rev": "9869eef62310c8d388a90689a3ef7ab3285a00c0", "license": "MIT", "skills": [
+    ["3d-anime", "model", "general", "skills/3d-anime/SKILL.md", "d1e1d8ff62f8881e2a4c7590942d5d546719b3b192f8223479d94a68539ccfa1"]
+  ]},
+  {"repo": "icesixgod/awesome-astra-blender-characters", "rev": "2b54222f8d39db7ba7ae7444d6fec985be7ad5b1", "license": "MIT", "skills": [
+    ["blender-character-workflow", "performance", "astra", "skills/blender-character-workflow/SKILL.md", "183122ea9b5b0bf5987425926fb905ebd10688b99353f34ce187eda9f03321a8"]
+  ]},
+  {"repo": "ifBars/blender-agent-studio", "rev": "3f4fc0a26825806beee455b7831ca56b3b70f045", "license": "MIT", "skills": [
+    ["blender-agent-studio", "blender", "general", "SKILL.md", "b3c6d1948fa9a01ef8329a1add5fd83ea28ea65a6c6f33ea492565904636e898"],
+    ["blender-animation-workflow", "blender", "astra", "plugins/blender-agent-studio/skills/blender-animation-workflow/SKILL.md", "d80c1c3a6c8fd1d9bbb6ad631ea02fab66a21ba0178ec2415f31b4bed4443220"],
+    ["blender-art-direction-intake", "story", "astra", "plugins/blender-agent-studio/skills/blender-art-direction-intake/SKILL.md", "e5a20758b4e4ac57a3e35175a811867ac911785ccd693f262b023efd14f2d130"],
+    ["blender-asset-validation", "qc", "astra", "plugins/blender-agent-studio/skills/blender-asset-validation/SKILL.md", "df47e9b0555193931ed9f2dccb186d9111a5a4524b65296e0e63aae266c77962"],
+    ["blender-iterative-refinement", "qc", "astra", "plugins/blender-agent-studio/skills/blender-iterative-refinement/SKILL.md", "dac9e0b93df5e0ad7ba3c802e791990c8f722c26b1fc5b3048942aef2c792ede"],
+    ["blender-modeling-workflow", "model", "astra", "plugins/blender-agent-studio/skills/blender-modeling-workflow/SKILL.md", "b78ed16e8cd77def931873cf74740d0353fbdc909d7e351c846469ff2333cb55"],
+    ["blender-procedural-workflow", "blender", "astra", "plugins/blender-agent-studio/skills/blender-procedural-workflow/SKILL.md", "5fc3669c437dfb29d1c5f4337447c21dc9e55b192e49849af980b025978a6b1a"],
+    ["blender-rendering-workflow", "finish", "astra", "plugins/blender-agent-studio/skills/blender-rendering-workflow/SKILL.md", "5633ed568c2bc72976b0add4d868f0e753d9664281c4b08ec3a8461fe496759a"],
+    ["blender-signage-workflow", "blender", "astra", "plugins/blender-agent-studio/skills/blender-signage-workflow/SKILL.md", "207227b18c30be028e8287c625202ecfb123b339ded8a8696db546443e021e89"],
+    ["blender-simulation-workflow", "cutaway", "astra", "plugins/blender-agent-studio/skills/blender-simulation-workflow/SKILL.md", "f99a135e1dbf23b5166ae20392a48c17a267ece96836e4e09cb7b1178445a295"],
+    ["ifbars/blender-character-workflow", "performance", "astra", "plugins/blender-agent-studio/skills/blender-character-workflow/SKILL.md", "a2a536d7bd0077ef5ca63acd2ebd9ae27a39531313723f9f71c516117989f0d2"]
+  ]},
+  {"repo": "IshaanKalra2103/creative-skills", "rev": "0ff554643924c03334b1d8f6f1c7774675210876", "license": "MIT", "skills": [
+    ["3d-deep-explainer", "cutaway", "general", "skills/3d-deep-explainer/SKILL.md", "2100027a685936250148e0a444b994fa79a918b4e37882483b933db4d0c87633"]
+  ]},
+  {"repo": "jack-reson8/pro-motion", "rev": "7bac2ea489b7fdc9451e78527c5ef00adc104f46", "license": "NOASSERTION", "mention": "README.md", "skills": [
+    ["pro-motion-3d", "code", "repo63", "plugins/pro-motion/skills/pro-motion-3d/SKILL.md", "fcb22ba1cc873bdfd792dd978bbb33dcd839ef610699b56587c93007c132a728"],
+    ["pro-motion-aigc", "gen", "repo63", "plugins/pro-motion/skills/pro-motion-aigc/SKILL.md", "201128d6c10d1dc050bf7a9af347ebbf8b37fb4763bf93eefa105174aa7c813b"],
+    ["pro-motion-mg", "code", "repo63", "plugins/pro-motion/skills/pro-motion-mg/SKILL.md", "dfaac11e006db6cb9d7c220776b49bf387ccb3e5e895f216b31996f66df6815d"],
+    ["pro-motion-p5", "code", "repo63", "plugins/pro-motion/skills/pro-motion-p5/SKILL.md", "26127b1f8595b17f3ba549e2ee177b85c6cc882594298f0da4167c262ff71c50"],
+    ["pro-motion-web", "web3d", "repo63", "plugins/pro-motion/skills/pro-motion-web/SKILL.md", "116ca9e3c98307ed5c7907c60695ca31f227a77ea5036cc10bc7c5f156865582"]
+  ]},
+  {"repo": "jamies-unhinged-designs/aiball3d", "rev": "42fb1f84b7fb6018a61583dd1cea9ace2235b415", "license": "GPL-3.0", "skills": [
+    ["blender-mesh-qa", "qc", "astra", "skills/blender-mesh-qa/SKILL.md", "cc1218416d7197427e12adcb9e2accca899de2474288c10a4ae4c62cfb61bedd"]
+  ]},
+  {"repo": "JasChiang/vrm-portrait-fit", "rev": "0506e49934e7f86489d32c259dc3c6b97049f7a9", "license": "unknown", "mention": "README.md", "skills": [
+    ["vrm-portrait-fit", "performance", "repo63", "share/single/vrm-portrait-fit/SKILL.md", "f6ad57029f0655efb5006b134386af58cd428e2dba20e6e7aa91245cbe863525"]
+  ]},
+  {"repo": "JerryZ01/astra-cut-video", "rev": "9acfb83ba6c7b134e0831ffa8ea7d53fa22a58e0", "license": "MIT", "skills": [
+    ["jerryz01/astra-cut", "cut", "astra", "SKILL.md", "b8c40ac3f8753cc15b8bbb43c20414c7dc9bf878c65050354126b20863f0dfac"]
+  ]},
+  {"repo": "jianjieyiban/JJYB-DirectorSKILL", "rev": "47db7d9b951a9f27f7b4b727a6ca0e01ab56f7c6", "license": "NOASSERTION", "skills": [
+    ["jianjieyiban/cinematic-director", "story", "general", "SKILL.md", "84bba03ba0c5dd479339d0377b5591c66766025b52440f5646ce3c0802edba13"]
+  ]},
+  {"repo": "John-owo/blender-3d-skill", "rev": "8d71253d127fac923f6305b15adf31b40a5df7df", "license": "MIT", "skills": [
+    ["blender-3d", "blender", "general", "SKILL.md", "050666e9ab0175eac81280b59c64941f5f07879c70afe2fda503421bbeda0862"]
+  ]},
+  {"repo": "jordanurbs/venice-video-harness", "rev": "6a9e7d7196eaa0697834af84b344e56d83023b25", "license": "MIT", "skills": [
+    ["burn-in-subtitles", "captions", "general", ".agents/skills/burn-in-subtitles/SKILL.md", "32e14a70eabc019241e288dc38f17c00ba2273bc94ede6b3b3ed21f777b66521"],
+    ["sd25-pe", "gen", "general", ".agents/skills/sd25-pe/SKILL.md", "9e453edabec5b7b494908bb1c2ee6f04e7544c1507a75f012c930b6cef65635c"],
+    ["venice-video-model-routing", "model", "general", ".agents/skills/venice-video-model-routing/SKILL.md", "0d5cdb0d37d956dd23eed51ca4cb8f4574092b58c28f9dce3fb8fea2ac3a01b2"],
+    ["video-editing", "cut", "general", ".agents/skills/video-editing/SKILL.md", "9a20aa3de157a2d10e0e845a7fb4bb78e24c743c48017b4952aa3da6469fa6e6"]
+  ]},
+  {"repo": "justifyman/gpt-js-animations", "rev": "a94847b4eb2919f43898261d53292a89029d0e6b", "license": "MIT", "skills": [
+    ["gpt-js-animations", "code", "astra", "SKILL.md", "f248694503e58999c9c72065b8b8a9421a8d0a4d841b0aeb8cbbc277b7326db9"]
+  ]},
+  {"repo": "KevinXu02/aha-3d", "rev": "8c1bfcbdf42d58ed8b4a25923cc3b226f5515f41", "license": "Apache-2.0", "mention": "README.md", "skills": [
+    ["aha3d-curate-scripts", "story", "repo63", ".agents/skills/aha3d-curate-scripts/SKILL.md", "3e88facded88cb49b23dd12cad5b68e1b4655162d76851e6062108374684ba4c"],
+    ["aha3d-demo-videos", "launch", "repo63", ".agents/skills/aha3d-demo-videos/SKILL.md", "db1c2f2b4d35d01b5c08cd4dc30b2a32fbfe83f9cc38ebad47779a5b583426ca"],
+    ["aha3d-minimum-tools", "model", "repo63", ".agents/skills/aha3d-minimum-tools/SKILL.md", "260065cc45e87bde6634c3993d763d4bbef80f7ab8784eb6963ced3c1fcc9817"],
+    ["aha3d-reconstruct", "model", "repo63", ".agents/skills/aha3d-reconstruct/SKILL.md", "85b218e5eb1fa96099698bbc332cdef212a9e6aca5af9cecdf9c5c3dec372c8e"]
+  ]},
+  {"repo": "Kohulan/orthonym-skills", "rev": "830f81500427d3c41f8adea74db4576194a95c8b", "license": "MIT", "skills": [
+    ["promo-video", "launch", "general", "skills/promo-video/SKILL.md", "1110916b73a93a82cff5c99764dd59dce93542b3a72fcc3149b6a42dec5a1df1"]
+  ]},
+  {"repo": "lan23333/blender-anime-skills", "rev": "8651f73e593901da3094e6ec67e1e5db54968775", "license": "unknown", "skills": [
+    ["lan23333/basics", "blender", "general", "plugins/blender-anime/skills/basics/SKILL.md", "e0491eb20375144c3be3b3b206107b428fdddf8a56059cec5a6d3175366ffb37"],
+    ["lan23333/character", "performance", "general", "plugins/blender-anime/skills/character/SKILL.md", "8e37fdbe5b613fb1b29abc5fdc9ef17a8d34bf0f6a4d26ab36f16b5f9e2256f5"],
+    ["lan23333/guide", "blender", "general", "plugins/blender-anime/skills/guide/SKILL.md", "9e8ea4e47d8106266ba4233f39d18a55e0c9b944b8cef7d645b158215ee5669a"],
+    ["lan23333/hair", "performance", "general", "plugins/blender-anime/skills/hair/SKILL.md", "9ab3b089e8868cdb1decc0528b8eda1e77fffc41332a23eab0b942a79c85135e"],
+    ["lan23333/motion", "code", "general", "plugins/blender-anime/skills/motion/SKILL.md", "3020b7a97ac1880c543140c2f4f1bbc13e58b0fb7b8b90acb0261cce7cebe547"],
+    ["lan23333/paint", "look", "general", "plugins/blender-anime/skills/paint/SKILL.md", "8b1b541f6dc35a649949719776a716a24af7c791cd995301746d9b31f333c355"],
+    ["lan23333/review", "qc", "general", "plugins/blender-anime/skills/review/SKILL.md", "b66c11b9d4eb85cc2df5629933a895c4d4f38199a2c9f74e721ad0159412498c"],
+    ["lan23333/shading", "look", "general", "plugins/blender-anime/skills/shading/SKILL.md", "b4423dcf20d155d0148be82b374be10cf9dfbb5ebd7cddfb4ea48cd6aed9cc1e"],
+    ["lan23333/turnaround", "performance", "general", "plugins/blender-anime/skills/turnaround/SKILL.md", "4ffc955f6168c6c45977c29069a313bcb50f126c762974d694d1f7f2b5ed09a3"],
+    ["lan23333/uv", "look", "general", "plugins/blender-anime/skills/uv/SKILL.md", "8bbf702e7e18c9b15ab33d0fce123feab3f045f41a1b2fcb5ede18c2a115b14d"],
+    ["lan23333/wardrobe", "performance", "general", "plugins/blender-anime/skills/wardrobe/SKILL.md", "759c5f7e1173e5409dc75432aa506333a584978af97687494501df158c8b12de"]
+  ]},
+  {"repo": "liamrjohnston/remotion-motion-graphics-skill", "rev": "b860c7921f2220b9e2a84e815ba0ae7b10858f08", "license": "MIT", "skills": [
+    ["article-highlights", "code", "general", "skills/article-highlights/SKILL.md", "5fbac00b48283e20d58063687d5b7b9ddf8f2a6d5c49164e1957e4a3db20f579"],
+    ["cinematic-camera", "camera", "general", "skills/cinematic-camera/SKILL.md", "cc970c456a4d77ca0e623585eff55055588fe2cfc96e9949e242a70fa1180c9c"],
+    ["motion-graphics", "code", "general", "skills/motion-graphics/SKILL.md", "d5e8f91176a6d8825f2ee435367503e9b56ed840d58fefb9685a689f5e421c24"],
+    ["terminal-inserts", "launch", "general", "skills/terminal-inserts/SKILL.md", "55b24ce680543eac0c8874477e0459bd7e5f483314f923cfd5020ec125a7bd6a"]
+  ]},
+  {"repo": "LottieFiles/motion-design-skill", "rev": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb", "license": "MIT", "skills": [
+    ["motion-design", "code", "general", "skills/motion-design/SKILL.md", "c639050706d07e62501db06c90c644d24d4815d5c05908b64771e1bf775778d7"]
+  ]},
+  {"repo": "lovstudio/skills", "rev": "25906469a22bf161cd0d8532ee847c13132ba8fe", "license": "MIT", "skills": [
+    ["lov-film-series", "story", "astra", "skills/film-series/SKILL.md", "b0f5f53e3662b7408e751833075b347d13bd652d8be83b87df885ebb1c1e5b33"]
+  ]},
+  {"repo": "LrkSeraph/skill-blender-ai-video-pipeline", "rev": "4c83fe9d9263622a83d1b37f81c6c4c4219051d0", "license": "MIT", "skills": [
+    ["blender-ai-video-pipeline", "finish", "general", "SKILL.md", "47359181648daae624b72cd33b893aaf441038d28409d033344295cfcd760f18"]
+  ]},
+  {"repo": "luvio-arlan/hometown-arc-film", "rev": "0a8e57b09f9fcb07cee3ca14c95b8ed91f54d61b", "license": "NOASSERTION", "mention": "README.md", "skills": [
+    ["hometown-arc-film", "travel", "repo63", "SKILL.md", "6c5b8b382ef719cb9ffecc49770303cdb838bac480a71ac3244706e82885b76c"]
+  ]},
+  {"repo": "ManagerZhang10/vibe-video-pipeline", "rev": "734ab1e571828fc841451fc39ac6a48cb357e518", "license": "MIT", "skills": [
+    ["vibe-video-pipeline", "story", "doc63", "skills/vibe-video-pipeline/SKILL.md", "2cbad9d7467e05cb41c553ef93233b099182d96884dd79d8b97247b116c2fda8"]
+  ]},
+  {"repo": "manfye/blender-film-making", "rev": "ab6335b5e6d7f5a86ab44d0e3ff544884200cf17", "license": "MIT", "skills": [
+    ["blender-film-making", "blender", "general", ".claude/skills/blender-film-making/SKILL.md", "f214dbb4a932a735b818c31f2ae902952556144055c368dfb993ac1f5723dab6"],
+    ["manfye/blender-film", "story", "general", ".claude/skills/blender-film/SKILL.md", "02c29042cbe753ec5b4385ca322b73f651942248f4ba035c1917e502d54df8ba"]
+  ]},
+  {"repo": "maobao-ai/gpt-3d-remake", "rev": "fb4eaf73778547e5972efad487bdc164154f3d10", "license": "Apache-2.0", "skills": [
+    ["gpt-3d-remake", "performance", "doc63", "SKILL.md", "2cded3b2f30969b17bdcdeed7ad8b6b846acfb7fdadee1deac21128b07761fd0"]
+  ]},
+  {"repo": "Mariposa-FLOA/6-3-astra-code-video", "rev": "f68fd781d94c67432fe12994b3fe65900868ea42", "license": "unknown", "skills": [
+    ["6-3-astra-code-video", "code", "doc63", "SKILL.md", "eab658da96ff99928a25e032ab99cec7d51c0b38dd6a029932badbe8c848f389"]
+  ]},
+  {"repo": "masterzhuyu-design/shotline-conductor", "rev": "3435319bd178413f6709bbb0310a003b5ef7e90a", "license": "MIT", "mention": "README.md", "skills": [
+    ["scene-continuity", "story", "repo63", "scene-continuity/SKILL.md", "8b17ecaf3afc0b76c7fcbbd6d3898045094d59f7c4c3eed228767cb6f96d0de9"]
+  ]},
+  {"repo": "MaverickChou/tokusatsu-blender-skill", "rev": "16cffc9ad1c011dbf102a70c53fde71053181386", "license": "MIT", "mention": "README.md", "skills": [
+    ["tokusatsu-blender-skill", "performance", "repo63", "SKILL.md", "d8a983d2c9ec2d6f2c56a3e4874d0da9338674d0b2e17bd4428a60c06e15a44a"]
+  ]},
+  {"repo": "Mistral-Yu/llm-assisted-3d-reconstruction-in-blender", "rev": "c3070d66b3c4471df8dda2a1664fef0edae07434", "license": "MIT", "skills": [
+    ["llm-assisted-3d-reconstruction", "model", "astra", "skills/llm-assisted-3d-reconstruction/SKILL.md", "ee31bc8df693200563543e81cba67410425585a000c6ad6c68159870d0715f73"]
+  ]},
+  {"repo": "miyamorikyu/film-dust-removal", "rev": "8b8b54df0632291dcf73e6383a77f83e94aa6268", "license": "MIT", "skills": [
+    ["film-dust-removal", "vfx", "general", "SKILL.md", "a54d38619a55f7964961387a9b92237ca3de332f3e4ae1914321ab7748d24390"]
+  ]},
+  {"repo": "modengsir/blender-video-workflows", "rev": "8dbcdc4b7d1f1d8b701e8de6e9258b63d63a5afb", "license": "MIT", "skills": [
+    ["blender-video-original", "story", "astra", "skills/blender-video-original/SKILL.md", "a4013642ffda70f289fd56cd085ad0e546ab70215b5a34beb6ba6454d4f0c5b9"],
+    ["blender-video-recreate", "cut", "astra", "skills/blender-video-recreate/SKILL.md", "2a5ea8112390dac13627ba3b0dfb98db75e1e88fc4b4b30796df5691d5830be3"]
+  ]},
+  {"repo": "MOMO0302-02/ai-video-production-skill", "rev": "0dfb5675eb92b4964e89826ac1184598a0ae7ce2", "license": "unknown", "mention": "README.md", "skills": [
+    ["ai-video-production", "gen", "repo63", "skill/ai-video-production/SKILL.md", "6b4c26656f02646e9dee5a4b5bd72f389d85881181882173920ca19913980c03"]
+  ]},
+  {"repo": "mr-bala-kavi/GPT-6.3-Astra-Video-Editing-Setup", "rev": "6977f7dbf572fe2816cb7a5a1af6552471adf15bf83de8e72d35cfa121e9ce17", "license": "unknown", "mention": "README.md", "skills": [
+    ["audio-mixing", "sound", "repo63", ".agents/skills/audio-mixing/SKILL.md", "66acde6cb9897be5e2ac83adc50239bad3bbadfba9998a7cb10ff0af140aa809"],
+    ["captions-subtitles", "captions", "repo63", ".agents/skills/captions-subtitles/SKILL.md", "f4a6cb4f0fedbb9e3a7a20f6d45ba7500be7cd32c50c1febef088c55bbe540f2"],
+    ["ffmpeg-essentials", "finish", "repo63", ".agents/skills/ffmpeg-essentials/SKILL.md", "87057a21ea007b579359a935efbcef10c93f700ae98e1413c1e93853a646017d"],
+    ["motion-design-craft", "code", "repo63", ".agents/skills/motion-design-craft/SKILL.md", "8cb3000ae80bd42604faf68b25d7cbaab89d6286af74f0859e8a50bec5f631de"],
+    ["moviepy-python-video", "finish", "repo63", ".agents/skills/moviepy-python-video/SKILL.md", "ae02773797c2f0912e6d9299b97ac0e4911585055ea13f92a6e8d9ac3751160a"],
+    ["platform-export", "finish", "repo63", ".agents/skills/platform-export/SKILL.md", "95e6a8c2a9a012ab0d33779ad8a296aa54670fa2ab29f7779d8962bb77fa51f8"],
+    ["remotion-programmatic-video", "code", "repo63", ".agents/skills/remotion-programmatic-video/SKILL.md", "163298e2b53b4eae2b90059245d1e1c672c324a8f8fd12a8b559316e0b12532a"],
+    ["screen-recording-demos", "launch", "repo63", ".agents/skills/screen-recording-demos/SKILL.md", "af5bef7837737baeb614da4d4c8006b156f2517b029c3e62b15e18d5b4b33f11"],
+    ["vertical-shorts", "vertical", "repo63", ".agents/skills/vertical-shorts/SKILL.md", "88ae5c254915dcc22c5d341d7b08e64046ea2f25f7ff6d2ab0ebfc0a58168996"],
+    ["video-editing-router", "cut", "repo63", ".agents/skills/video-editing-router/SKILL.md", "69ae09c5c45afb077aaff3f3ef52c3b6a40ae507f31282552e7fea21f86959de"],
+    ["video-planning", "story", "repo63", ".agents/skills/video-planning/SKILL.md", "6c33dcc14c278968c01a040007346e6f44edc4b61fd12f56872aac48f0b4ca0a"],
+    ["video-qa", "qc", "repo63", ".agents/skills/video-qa/SKILL.md", "7cf1825dd06897448c99baf9561f47564f0884793c9c3c8b44a5917d980a9571"],
+    ["voiceover-tts", "sound", "repo63", ".agents/skills/voiceover-tts/SKILL.md", "7b8e4cb45682454909dead69e4f1c6984563aa5d2b91665ac3501bd600d82d91"]
+  ]},
+  {"repo": "mromidev/claude-blender-skills", "rev": "567116bf3514ce0e469c2cb5cb04fa974fca217a", "license": "MIT", "skills": [
+    ["blender-car-film", "camera", "general", "skills/blender-car-film/SKILL.md", "c747b6b91e76e3e01ad306285a4b4142a272c7ca06057c792c7494fa626f8726"],
+    ["blender-film", "blender", "general", "skills/blender-film/SKILL.md", "fd8de7f0a276246b587ca41d7215b016af362d20cf0ebdc5bf457f2a93158a75"],
+    ["blender-forest", "city", "general", "skills/blender-forest/SKILL.md", "8106c4a167e29e71861846d078c42cf773c397037f263fe61bbb96145e3a20b9"]
+  ]},
+  {"repo": "msk-one/aivis", "rev": "55d410f3b55bbead4f7cb83665e40f7b1ba7a04b", "license": "Apache-2.0", "skills": [
+    ["aivis", "ingest", "doc63", "skills/aivis/SKILL.md", "ae47517c09a7e562555f39a626a01165d97917eba5f453130575852f3b68939e"]
+  ]},
+  {"repo": "nexu-io/opendesign-tv", "rev": "431c494e1f9742106199adde34bd20fc656db073", "license": "Apache-2.0", "mention": "README.md", "skills": [
+    ["action-choreography-director", "performance", "repo63", "skills/action-choreography-director/SKILL.md", "409e80194d86edc39e2eaca5182352c443570fcea129b9e8e25c58c772dace4c"],
+    ["anime-keyframe-motion-director", "performance", "repo63", "skills/anime-keyframe-motion-director/SKILL.md", "b90591fd1bc3cd790b407c10e6d954b236f9255a39fd016251dadeb2366c72ad"],
+    ["canvas-asset-wiring-auditor", "qc", "repo63", "skills/canvas-asset-wiring-auditor/SKILL.md", "4be4074e918fb7d56644581021e21fb4fc3d7052e967e05641ec0e890a7d7eaa"],
+    ["character-casting-turnaround", "performance", "repo63", "skills/character-casting-turnaround/SKILL.md", "ff50b7f81e750bf095f9d007d559d4ec1d6e8ea2761c38e62df32468bd6bf2b5"],
+    ["cinematic-shot-designer", "camera", "repo63", "skills/cinematic-shot-designer/SKILL.md", "2957c9c7c99fef1c1aa92e25c99dd43d28b364bbcb88a29e2a977a9e1afeb7e0"],
+    ["commerce-ugc-15s-ad", "vertical", "repo63", "skills/commerce-ugc-15s-ad/SKILL.md", "23422d20918555d8ecccadbed27088c1d1efeb15693d8754eb2d99507acaeac5"],
+    ["game-pv-trailer-builder", "launch", "repo63", "skills/game-pv-trailer-builder/SKILL.md", "1bf50287b02f1acbdcf7eb02a2e4b8a893237a699fe76d6d9b9bea519dc87754"],
+    ["music-mv-beat-storyboard", "sound", "repo63", "skills/music-mv-beat-storyboard/SKILL.md", "c2ae2c917d9bc18fc9580f8a438098e77da139ae2fafc9de6b5fb583b21830a4"],
+    ["opentv-3d-sculta", "model", "repo63", "skills/opentv-3d-sculta/SKILL.md", "9adf21f9325cf34070e0e75fa4409ec1e103fabc732e8e66b40169b9f82a670a"],
+    ["opentv-cli", "gen", "repo63", "skills/opentv-cli/SKILL.md", "c2535b1ed14358f4d09289dbac22b154668425eff42d81d7c2eb16f9b9562359"],
+    ["opentv-comic-drama", "story", "doc63", "skills/opentv-comic-drama/SKILL.md", "b0f1adce08c444ad4e85f7aced316320cc5f0ef60b21bb0ef5fc8ef6d0899465"],
+    ["opentv-director", "story", "repo63", "skills/opentv-director/SKILL.md", "c50bad56611976f0fd7f53f12b53c71a2d7ec9f53e82cd684dd028de98828c98"],
+    ["opentv-drama-adaptation", "story", "repo63", "skills/opentv-drama-adaptation/SKILL.md", "96451ce89a562f67d51e0284a68f1a5c63b04ae4981328e72162f4500ede0b98"],
+    ["opentv-short-drama", "vertical", "doc63", "skills/opentv-short-drama/SKILL.md", "01e447910c533185dfea4325020b3826a989ac14314c1dbee90abc4d506d63a4"],
+    ["product-hero-commercial", "launch", "repo63", "skills/product-hero-commercial/SKILL.md", "0c27c4bd7e31fded4915659f747b992fe7e3330c20c28d02d9a1ed759e7a15a2"],
+    ["prompt-diagnose-aspect-reframe", "gen", "repo63", "skills/prompt-diagnose-aspect-reframe/SKILL.md", "64716467b287d4e1813c0a8cd720fe3a16d90a048169a240cfa28d3030d9c3ef"],
+    ["short-drama-hook-rewriter", "vertical", "repo63", "skills/short-drama-hook-rewriter/SKILL.md", "71068df57eac6e6a0b2bb20d427a90eb574ec3f8905b8652b0a36350a054bc32"],
+    ["storyboard-script-breakdown", "story", "repo63", "skills/storyboard-script-breakdown/SKILL.md", "0e2464e65fef5bff1caab1a69772f88531f6b6b173a0a6f3988d1606761631b6"]
+  ]},
+  {"repo": "nikunjkothiya/gpt-6-astra-skills", "rev": "c9e2b62c00be395c96c93979193b020c92e763b4", "license": "unknown", "skills": [
+    ["assembly-choreography", "cutaway", "astra", "skills/assembly-choreography/SKILL.md", "0100f0bae9dcc5f81d1513ddc9cbdfbb2b8a82c5a0086408f2c3b10d4d2da6bf"],
+    ["award-craft", "look", "astra", "skills/award-craft/SKILL.md", "7bab5e5ba2d424fac96f6980a43a658bf8b75d3e1cd41ed2632569e45c856ee5"],
+    ["camera-composition", "camera", "astra", "skills/camera-composition/SKILL.md", "c1f7fadecb14c93b07be1c178bbf5507e14b6886d004c616f9b46ed463fd76ad"],
+    ["cinematic-web", "web3d", "astra", "skills/cinematic-web/SKILL.md", "073d3698e4582cfcecf0407326f38e6752d4c0a2c2e5e6e45ea17d8da41462b8"],
+    ["color-system", "look", "astra", "skills/color-system/SKILL.md", "aad2106901403d7bca8f0743cddfb6dd8e842070b2cd2ae069cfdcfe6de7b1d3"],
+    ["geometric-reasoning", "model", "astra", "skills/geometric-reasoning/SKILL.md", "2ff1f59eaf79e78282b9933a30865e76a34c44810c9a59055d6c4a7691bd02f9"],
+    ["interactive-motion", "code", "astra", "skills/interactive-motion/SKILL.md", "fab4b95661a554ffec8c00dee794e75c2c82f924159074be9909e45fd1a4612b"],
+    ["lighting-design", "look", "astra", "skills/lighting-design/SKILL.md", "84da802a306adf4178b7210b4018ba197f958c0cf8a79a5e4945da67731bd401"],
+    ["material-reasoning", "look", "astra", "skills/material-reasoning/SKILL.md", "812269ef3ae4c6b5bb6aee8edec0463272572954f364d412b4ff22c9c30aee0f"],
+    ["motion-engineering", "code", "astra", "skills/motion-engineering/SKILL.md", "72faa189375f8694b796ef90393b5d9c69f4cf731f135736631b6efc1a0d44be"],
+    ["motion-intelligence", "code", "astra", "skills/motion-intelligence/SKILL.md", "c3532da66f55d2318f06e92a0d20a18692178e572f786861a4911c0f7e4594b8"],
+    ["object-structure", "model", "astra", "skills/object-structure/SKILL.md", "f2fad221ae355bf43652dc32297ca8acfa2e276c8eed0a54e162130b4be489e1"],
+    ["procedural-webgl", "web3d", "astra", "skills/procedural-webgl/SKILL.md", "c9ccd4a6c22dbbdd8b997f7205fa95d9896750ae5fda8a05fc0a5a0f63f6b513"],
+    ["rendering-judgment", "qc", "astra", "skills/rendering-judgment/SKILL.md", "a2ab2cebd7b1a0742b1d3cf60ef8d6832c88ee93c6602318fa7702bd522c521b"],
+    ["spatial-reasoning", "camera", "astra", "skills/spatial-reasoning/SKILL.md", "4bdf8ea678bf7245b279f3c7652de5955868ef7ac5def3cb74d4cd475c8a081a"],
+    ["threejs-engineering", "web3d", "astra", "skills/threejs-engineering/SKILL.md", "361cd2c86869ec82f857fac54c60896866ee13757b15fe0cdd5d34536cb17274"],
+    ["typography-system", "code", "astra", "skills/typography-system/SKILL.md", "031e9664be521b79407bebd95de9864fa77ccb37eafc0787c1f409298a538303"],
+    ["visual-composition", "camera", "astra", "skills/visual-composition/SKILL.md", "66184df17d707fe7675313565fc0196020e5269bb78ba1a387feb500232e9aa4"],
+    ["visual-direction", "look", "astra", "skills/visual-direction/SKILL.md", "8194bf9cfdbbf4192e7581557f31b0c40f35f92e1d8dbfd0c5aaa471aabe71dd"],
+    ["visual-engineering-intelligence", "look", "astra", "skills/visual-engineering-intelligence/SKILL.md", "e7164699abd55c599b056913b7c25b1567522597c80cf2425032d5f21dddb8cd"],
+    ["visual-performance", "finish", "astra", "skills/visual-performance/SKILL.md", "2f9c2f5d63f487b9f7aadf660e2b9c036183b3da74ee3a0c2d3bb73100839fec"],
+    ["visual-qa", "qc", "astra", "skills/visual-qa/SKILL.md", "eea7b4939f27452685f532202ce1fe176adff867490feac01bac7e3ab6aaec91"],
+    ["visual-reconstruction", "model", "astra", "skills/visual-reconstruction/SKILL.md", "4a4b5224cc6d31741c2d6c23e07e5a9bec71406f9e46f2425c19182504e4d9b8"],
+    ["visual-storytelling", "story", "astra", "skills/visual-storytelling/SKILL.md", "d79da6a3b928fe9d013013e307a7f8417e67aa806f70e941fb027d5c33effb58"]
+  ]},
+  {"repo": "nonputtipong/video-inspect", "rev": "5229c65f3883034f202b2e41de5c1e3332a6db93", "license": "MIT", "skills": [
+    ["video-inspect", "qc", "doc63", "SKILL.md", "5e89a6f21779963244051f28fee1ee02ee227a8030f51cb89405b0da3ee731d7"]
+  ]},
+  {"repo": "nurdamiron/claude-skill-blender-3d-shorts", "rev": "bc213c300faf7ecbf3d37583ca05fbe470389348", "license": "MIT", "skills": [
+    ["blender-3d-shorts", "vertical", "general", "skills/blender-3d-shorts/SKILL.md", "f2ffbcf4844192c6c9cd1f75e5e891c90592edd6b826aaa2615d6a488ae12252"]
+  ]},
+  {"repo": "nutcelvischen-jpg/astra-sports-forensics", "rev": "cebd18eeb46040cf0a9637ac12f3d7c7db7c823e", "license": "MIT", "skills": [
+    ["astra-sports-forensics", "ingest", "doc63", "SKILL.md", "9d2ef7204790f4f31e26f0a4ed353196f6f205cb27a4fc1f4a096d9c916b74a7"]
+  ]},
+  {"repo": "oil-oil/oil-motion", "rev": "e89f2344c6f532d3da2c71e66ddf84c801cc1662", "license": "MIT", "skills": [
+    ["oil-motion", "code", "general", "SKILL.md", "1dabd41d950cba02921e198a47bb0fcc5c99e0d25a89a6905954618e0ae4dc56"]
+  ]},
+  {"repo": "oldcai/astra-replay-skill", "rev": "eaf5ef0a3783c4ded49744c633cb6c81aaa73369", "license": "MIT", "skills": [
+    ["astra-replay", "qc", "astra", "astra-replay/SKILL.md", "b68c44b5c197a43f22cc61511316db2d7002ed0dddffef124bf87d0d0d045852"]
+  ]},
+  {"repo": "omairtemurian/blender-shorts-skill", "rev": "54e946a50884c0c81e719bf14d866f28a56b3080", "license": "MIT", "skills": [
+    ["blender-shorts-skill", "vertical", "general", "SKILL.md", "78b081c45cc2cf0b5db2abee2706202e3e435dc74f634bf936bc3353bdd39999"]
+  ]},
+  {"repo": "OpenEyesAI/claude-blender-skills", "rev": "eb9eda72b9a1fa252b34b2a84c0f2462d296dbed", "license": "GPL-3.0", "skills": [
+    ["asset-brain", "city", "general", "skills/asset-brain/SKILL.md", "9f5ecd158497c210752e5505f020d4e00397a81bb9e88c6b8bb94b88403a213e"],
+    ["asset-brain-detailing", "city", "general", "skills/asset-brain-detailing/SKILL.md", "4d7efb5245dedb01d8f59c37a53241716e5e0eb448978faeb83691f9900faa16"],
+    ["asset-brain-gauntlet", "city", "general", "skills/asset-brain-gauntlet/SKILL.md", "b70691d08143b648abf4733715b8e7609bf6e3df64320f7acb6f8ab8999e2935"],
+    ["asset-brain-taste", "city", "general", "skills/asset-brain-taste/SKILL.md", "8cb20ad86556c4511a17defe2a0041ed62d3ee9cc2a74e118f6c9388ac86a532"]
+  ]},
+  {"repo": "openmontageinc/openmontage", "rev": "ee02317c6c3e8eb63239dabbe304fecdfeed8987", "license": "AGPL-3.0", "skills": [
+    ["ai-video-gen", "gen", "general", ".agents/skills/ai-video-gen/SKILL.md", "dc5b308a21e71ca74a4665ea896bdc0a39359294021180bd6e540b66898bb26e"],
+    ["avatar-video", "performance", "general", ".agents/skills/avatar-video/SKILL.md", "2bba4e8d4e67aac672c608f7e33272883deacb4bd6a0d677077e4eaf23c394b2"],
+    ["canvas-procedural-animation", "code", "general", ".agents/skills/canvas-procedural-animation/SKILL.md", "8bcfbc770b8d5a7ca31582d804821677ddc46e38df02f60166faf497df2b5c62"],
+    ["character-animation-qa", "performance", "general", ".agents/skills/character-animation-qa/SKILL.md", "5f53eb7125349c7fb62d30eb450cb887d0c0e0cc4ebdb47cccbca51146c76371"],
+    ["create-video", "code", "general", ".agents/skills/create-video/SKILL.md", "7018274f6e11127eb6eafaaf3513dc5183e986924e5c32de905170d5817ab14b"],
+    ["hyperframes-animation", "code", "general", ".agents/skills/hyperframes-animation/SKILL.md", "785cacfa594627f4f030edda802edbfd2d08f2653811cbce7ab1da8f0e7f93b0"],
+    ["music-to-video", "sound", "general", ".agents/skills/music-to-video/SKILL.md", "6187efb7b0f8ed52e1b3be6d3ca6d5ec7f08d8a816c083b8a81c83adf7c20b36"],
+    ["svg-character-animation", "performance", "general", ".agents/skills/svg-character-animation/SKILL.md", "b6c51f692d0afe547ebdda56c19d4e501664c169f42c96b9245c9d4a0bd95c3c"],
+    ["threejs-animation", "web3d", "general", ".agents/skills/threejs-animation/SKILL.md", "b24dc96c7a854ab97fa797a8e20d6bf981f155dfc625fd1ef347042395b7754c"],
+    ["video-edit", "cut", "general", ".agents/skills/video-edit/SKILL.md", "25a8a985c4ecc4ad4c32fe29f51d9122f02f149e641916e1709bee5dfaccb7f0"],
+    ["video-translate", "captions", "general", ".agents/skills/video-translate/SKILL.md", "3114c2b5e23e40e2abef74b2d2a5c854945de856023409f840d7425c4d79b3e9"],
+    ["video-understand", "ingest", "general", ".agents/skills/video-understand/SKILL.md", "3ae2a42d7eaec84b8f80c9b3f4b5a35c6e583c3d462d3cabdda585c55dba97f2"],
+    ["website-to-video", "launch", "general", ".agents/skills/website-to-video/SKILL.md", "6a7b874441346976395db3716f1a4934ef502c242e03a3b7c3a7e0957b49545c"]
+  ]},
+  {"repo": "p0page/video-editor-skill", "rev": "bc5c3c55b034becd22defeb5401fb1b9e5cdd87e", "license": "MIT", "skills": [
+    ["video-editor", "cut", "astra", "skills/video-editor/SKILL.md", "1b225d5a0291f78c3600bc6d270cbb9267b1a75bc37f9fc7787d9cc8484925e1"]
+  ]},
+  {"repo": "petergpt/cpp-3d-styles", "rev": "839fc738a85513fc7bd14fb36076029e3d6ac89f", "license": "MIT", "skills": [
+    ["code-to-video-cpp", "code", "doc63", "skills/code-to-video-cpp/SKILL.md", "fd826e3a0bcfc0e4e701a7559f351e45fd558945ce308772eee99b87950225ea"]
+  ]},
+  {"repo": "pixelbrook-lab/video-localization-kit", "rev": "5b8a6a2d00e0fa64193a51679c99bb2d86032ca6", "license": "unknown", "mention": "README.md", "skills": [
+    ["subtitle-timing", "captions", "repo63", "skills/subtitle-timing/SKILL.md", "7238fa9792406f4be184a9a850330f04eff18963b9c0dbd6e15cd6427f9e6549"],
+    ["video-localization", "captions", "repo63", "skills/video-localization/SKILL.md", "cbc19d6d91737b5d889a55047813116c3f36c89cdfdebead92739cb98c213e4e"]
+  ]},
+  {"repo": "pksmr/video-skills", "rev": "b957da53d8ae6541e3513abe4c858762c8d37942b7e6dccead82c52171184ca4", "license": "MIT", "skills": [
+    ["cinematic-product-filmmaking", "launch", "general", "skills/cinematic-product-filmmaking/SKILL.md", "0e3f6166806d89dcfc19a5f8e39f9f71cbfa0c020cf5b5ba9c031f8ce74a284f"]
+  ]},
+  {"repo": "Prithvi-Web/cinematic-city-blender", "rev": "8b8d66e5792df78ebb66903e53714f3e194b5532", "license": "MIT", "skills": [
+    ["cinematic-blender-shots", "city", "general", "skill/cinematic-blender-shots/SKILL.md", "d1ae14c57ba95768e9a1848c565532f197e72e811ea1838e3652cb746ce185cc"]
+  ]},
+  {"repo": "pritzvi/astra-video-workflow", "rev": "68ac43ec9cdc5d8b4b45af0b3ed744a4c1320894", "license": "unknown", "skills": [
+    ["pritzvi/blender-video-editing", "cut", "astra", "skills/blender-video-editing/SKILL.md", "08934b5b8688de1b0b894d41534d17a4b907615bab6b58a5723bf6e4bf6c2388"],
+    ["video-analyzer", "ingest", "astra", "skills/video-analyzer/SKILL.md", "bffdbcb8241382e1fd7fd08bdae2490f02b5fa99db0f9c2e2a5f4af35f728b6f"]
+  ]},
+  {"repo": "qianqiucn/chiakis-video-skill", "rev": "6ea59c6beec783535ec8f8a2355270b992db3a1d", "license": "MIT", "skills": [
+    ["chiaki", "blender", "general", "commands/chiaki/SKILL.md", "6fb15debb76b3d0bd69e32ebbbf6901a5abf90063d042fb90ef503f4d983c2c4"],
+    ["chiakis-video-skill", "blender", "general", "SKILL.md", "c9aebe7fdb1b10616663850efecc15627db3cd0fe877409f15beed3b47378a78"]
+  ]},
+  {"repo": "RaananW/Web3DSkills", "rev": "7c7973fca04a644c8c1b53fe6425978987ef50fb", "license": "Apache-2.0", "mention": "README.md", "skills": [
+    ["babylonjs-animation", "web3d", "repo63", "skills/babylonjs-animation/SKILL.md", "340eafb9c7e0d1e4c97713148e9230f53ff9beb47828a5b4a450954cac17e6b5"],
+    ["babylonjs-audio", "sound", "repo63", "skills/babylonjs-audio/SKILL.md", "565a030154c6e497bbe8aacea6056ad9f55da71a3184d415d272ed032c5127c6"],
+    ["babylonjs-materials-lighting", "look", "repo63", "skills/babylonjs-materials-lighting/SKILL.md", "ab31b18f7d5dd2f08a64dda222018e26376f56f4050754a9e89d8a23c9efa262"],
+    ["babylonjs-particles", "vfx", "repo63", "skills/babylonjs-particles/SKILL.md", "d01462abcf9fc91a2e2d867073c4c73285442d95ceded392c299e3460363fd4b"],
+    ["babylonjs-physics", "cutaway", "repo63", "skills/babylonjs-physics/SKILL.md", "601b3f78b3d98b375934bf2007366de2dda49f1c66be48a611d6a6a0a597cdef"],
+    ["babylonjs-postprocess", "vfx", "repo63", "skills/babylonjs-postprocess/SKILL.md", "618cacdc7b62bd2771063ec3cbb20ad5a7257ea1b00432d8ad90721f63c513b8"],
+    ["babylonjs-shaders-and-compute", "look", "repo63", "skills/babylonjs-shaders-and-compute/SKILL.md", "7aa4905eef80177812208cd737ba636253e2f19f542c5c6a8ddbc5d31e4dc930"],
+    ["lite-animation", "web3d", "repo63", "skills/lite-animation/SKILL.md", "c40d868aaa6765523abc35a075ff619361cfda30a495b4c16d6c8e40b14e6363"],
+    ["lite-audio", "sound", "repo63", "skills/lite-audio/SKILL.md", "477a5daeae8c24f1bf1d7890c5c210dda18a83ae79d552126e6feb6b64315676"],
+    ["lite-headless", "web3d", "repo63", "skills/lite-headless/SKILL.md", "2a05272c2b688ee0bff4b71ca7e3abb72ba435d517a2f74db2e5830a4d237a90"],
+    ["lite-lights-shadows", "look", "repo63", "skills/lite-lights-shadows/SKILL.md", "98232106e0c935ed85cea8ca5e018e56b5e8c1db97f02f5cf6b425832f529738"],
+    ["lite-particles", "vfx", "repo63", "skills/lite-particles/SKILL.md", "6147e2d5207d33c7be813fc8e5ab41bf39940796d628c65567388a0d5fa2ac7c"],
+    ["lite-physics", "cutaway", "repo63", "skills/lite-physics/SKILL.md", "6bbd28cdcc5268f7c63b15f55d73e02a0bd0f4fd71ca77766575b8d9dfd5edba"],
+    ["lite-postprocess", "vfx", "repo63", "skills/lite-postprocess/SKILL.md", "0a9dc0119faa2507378ef56c3b05b7ae03445a1782d4a8b6000d7a5fa1c7ff9e"],
+    ["lite-scene-composition", "camera", "repo63", "skills/lite-scene-composition/SKILL.md", "1ee34327cd039f4828cae641d79b9f6a54f3315cca297315ae775d2418040faa"],
+    ["lite-wgsl-shaders", "look", "repo63", "skills/lite-wgsl-shaders/SKILL.md", "29ee92da7345f69887ef9df104e044ae626301afeb9ddfa156fbad17869b0815"],
+    ["web-3d-controls-and-cameras", "camera", "repo63", "skills/web-3d-controls-and-cameras/SKILL.md", "ed51e00314e8a920a24ed6a36dd35674b720c35d0c21a254e4687844ac327eee"],
+    ["web-3d-large-worlds-and-crowds", "web3d", "repo63", "skills/web-3d-large-worlds-and-crowds/SKILL.md", "c624139e5c67e3092b63cfda63202d0f0a60809a9665d63d6074d45e17e48e25"],
+    ["web-3d-visual-polish", "look", "repo63", "skills/web-3d-visual-polish/SKILL.md", "147e4b98681b00e42cc41d95511d1aee316ca7a9e1a1b71ebf8ca9b7d61bbdb7"]
+  ]},
+  {"repo": "remi-kailli/blender-procedural-animation-skill", "rev": "0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede", "license": "NOASSERTION", "skills": [
+    ["procedural-blender-animation", "blender", "general", "skills/procedural-blender-animation/SKILL.md", "b2a47cae035ad56f3ad261f3a579adeee40bbb296ba7b427364e6a029556ee07"],
+    ["three-d-body-animation", "performance", "general", "skills/three-d-body-animation/SKILL.md", "48824355bcd06ec521dd2699efb36e6604309bc3605e838568323f5b5a5f97cf"],
+    ["three-d-finishing", "finish", "general", "skills/three-d-finishing/SKILL.md", "85b2e3e0e0e268bcb329617e17a4f1267c22b98ae0450b1ddbd6d9ae67dbd958"],
+    ["three-d-hands-contacts", "performance", "general", "skills/three-d-hands-contacts/SKILL.md", "dfdc34c1d860b29ce6f5de69d46f8d6b2520d44d1f5920985175ea5665d98168"],
+    ["three-d-lookdev", "look", "general", "skills/three-d-lookdev/SKILL.md", "910e4cf284b69ddb238175c5171eae868ef2a2dfb1f147b1fc3c746abf5c1d45"],
+    ["three-d-mise-en-scene", "story", "general", "skills/three-d-mise-en-scene/SKILL.md", "5b22e9b04fc15fd23c0734030932dca6e4d0e25117320ef0060ef0ba89cab41a"],
+    ["three-d-modeling", "model", "general", "skills/three-d-modeling/SKILL.md", "9b1f8a0c15880fe6c898b2d908896e3f961c8906b4b81d017c5a61fee47b3b13"],
+    ["three-d-quality-review", "qc", "general", "skills/three-d-quality-review/SKILL.md", "93e9f08256799625bb02e5229382daaec41db80dc390a30e5b0a986b7a065e04"],
+    ["three-d-rigging", "performance", "general", "skills/three-d-rigging/SKILL.md", "7efdea31c01e16f6069e9bd11807a06db81c5462bedd29c2de7fa3df51703f03"],
+    ["three-d-staging", "web3d", "general", "skills/three-d-staging/SKILL.md", "077b1042cae0063bd397fc31cd1d0a3e37f99702155b9a2bc02338fb1b7106c4"]
+  ]},
+  {"repo": "remotion-dev/skills", "rev": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a", "license": "unknown", "skills": [
+    ["remotion-best-practices", "code", "general", "skills/remotion-best-practices/SKILL.md", "78467079025caa1d3255a66f1a85270f531108f75477df472672650db872c43d"],
+    ["remotion-captions", "captions", "general", "skills/remotion-captions/SKILL.md", "85dba68d98cc62f8a3e82d16da53a96cd2a44f1516bda6de887dc2a1f8711dd2"],
+    ["remotion-create", "code", "general", "skills/remotion-create/SKILL.md", "f1a0220537d13cdb70b34c6347ca319214d7e87ed727108acb3e34155038fae2"],
+    ["remotion-elements", "code", "general", "skills/remotion-elements/SKILL.md", "a56da85eb555ffcaeab7fc3e8f99f51b45c7f04edcd8c9d436d7cf5f2c6eae39"],
+    ["remotion-interactivity", "code", "general", "skills/remotion-interactivity/SKILL.md", "20c9865072026b25a4dba5ddbe0287841a8aa91f6daffdd5809c3bca298717c8"],
+    ["remotion-maps", "travel", "general", "skills/remotion-maps/SKILL.md", "26bd8ae81af231498aa675888ecfbd436acde25421179a5e7c31066df6e045ae"],
+    ["remotion-markup", "code", "general", "skills/remotion-markup/SKILL.md", "026163f532aa7b59b1f5fc753075986dc0ac721232dd0d39215273b444306429"],
+    ["remotion-multimedia", "code", "general", "skills/remotion-multimedia/SKILL.md", "92b876954def9985546f1349c4381ab78c31ce9234f242559e9720c09c562c14"],
+    ["remotion-render", "finish", "general", "skills/remotion-render/SKILL.md", "b49eb3c4838f932b9227886a7f225ef0471c0196f5127faef858b3cc14c7c2f5"],
+    ["remotion-studio", "code", "general", "skills/remotion-studio/SKILL.md", "307da7ddde39bd0baad8c9adb9eddcd474ee496705019fef206453b75ec70d64"]
+  ]},
+  {"repo": "RetsardCo/blender-mech-skills", "rev": "f253855d43edba99956663dd5afda4962886ceba", "license": "NOASSERTION", "skills": [
+    ["blender-mech-engineering", "cutaway", "general", ".agents/skills/blender-mech-engineering/SKILL.md", "62f676d822fef8dc0a266be05fb5a7402d0bb8604ae01e3f6e73b0f1d8027883"]
+  ]},
+  {"repo": "rhinorescuejason-cpu/ai-video-agent-skills", "rev": "69334c81ce0abc84c2c63424c9c1e692b4fa5f56", "license": "MIT", "mention": "README.md", "skills": [
+    ["ai-camera-motion-prompt-director", "gen", "repo63", "skills/ai-camera-motion-prompt-director/SKILL.md", "076a8507a2311e35ba5b943b7686c79283f0740cf67fa06e38984295d7780946"],
+    ["astra-broll-beat-sync-director", "sound", "doc63", "skills/astra-broll-beat-sync-director/SKILL.md", "ddc0731681d62177b613a107c2f0f398daf60f8f470665a6cc894bf9e3970978"],
+    ["astra-edl-to-resolve-premiere", "cut", "doc63", "skills/astra-edl-to-resolve-premiere/SKILL.md", "9d8c906fbc87b00ba4091a385d74b9efb3d0d93f91df70c4d0ecd3f31a1b76a5"],
+    ["astra-persistent-batch-video-guard", "finish", "doc63", "skills/astra-persistent-batch-video-guard/SKILL.md", "c402c05404fd0cd20fd85f299a59b68969ecc1e26569770d8a22ebd0494d4d56"],
+    ["astra-rendered-draft-av-review", "qc", "doc63", "skills/astra-rendered-draft-av-review/SKILL.md", "17673db9c8cf2a83de10eba7afd492b2a141ee9e82c121fd495068b79e630285"],
+    ["astra-video-rough-cut-budget-guard", "ingest", "doc63", "skills/astra-video-rough-cut-budget-guard/SKILL.md", "1e1329d43fc0f867c1198102a8281ad46ee814e9bd6697d266f21eff346c696d"],
+    ["elevenlabs-voice-pacing-formatter", "sound", "repo63", "skills/elevenlabs-voice-pacing-formatter/SKILL.md", "6bdafc603c34683491d89a85d52102909f5a4d9f0b153033ed62a1aa6d570b4b"],
+    ["faceless-youtube-storyboard", "story", "repo63", "skills/faceless-youtube-storyboard/SKILL.md", "175818bcd8abe493110eecd11e2d960f372f69ec4b704851a2c5bc40d7cd2ed0"],
+    ["faster-whisper-karaoke-silence-cutter", "captions", "repo63", "skills/faster-whisper-karaoke-silence-cutter/SKILL.md", "6ea63a5f1974d0c6e3b619611cb2c5db88c925a467b3d7ca7d1bb97937776a1a"],
+    ["ffmpeg-bgm-auto-duck-loop", "sound", "repo63", "skills/ffmpeg-bgm-auto-duck-loop/SKILL.md", "58cc227fddd9c123f228b177a0a0daeaf15b689061c11badde060e66f0c8e7a1"],
+    ["ffmpeg-lufs-voiceover-mastering", "sound", "repo63", "skills/ffmpeg-lufs-voiceover-mastering/SKILL.md", "a4b0a272213a1aa94fffa6f0028747148e6286b5da11e29cf6c4150aa072e75a"],
+    ["ffmpeg-screen-recording-zoom-polish", "launch", "doc63", "skills/ffmpeg-screen-recording-zoom-polish/SKILL.md", "b2de12d545260f0bf95e649861bd9aa705eb56ad053358f7e7d7b5ba4f2db5eb"],
+    ["freefall-skydive-screen-tutorial-to-shorts", "launch", "repo63", "skills/freefall-skydive-screen-tutorial-to-shorts/SKILL.md", "0d34b4314851cd482bbbe7a775e5b0d1aed1f0cdc45768a6427cc5fcd4e91ea4"],
+    ["ghost-editor-talking-head-reels", "vertical", "repo63", "skills/ghost-editor-talking-head-reels/SKILL.md", "00698363a161759c0e1eed09f854c0843c3b52f80995e97c8e3f6ac54b51e2f8"],
+    ["hyperframes-agentic-video-editor", "cut", "repo63", "skills/hyperframes-agentic-video-editor/SKILL.md", "46e31c6f5fecd12a4bcaec9a8a638144702a0196fa446fdecfe5652b7e0bab82"],
+    ["instagram-reels-45-loop-packaging", "vertical", "repo63", "skills/instagram-reels-45-loop-packaging/SKILL.md", "92854da5e23daae82acfe46117ca35ba7f09cc70ad40721aed0cf718917eb722"],
+    ["jepa-video-keyframe-router", "ingest", "repo63", "skills/jepa-video-keyframe-router/SKILL.md", "efcd0525548d42c3f515879cba4cf3e86e5c9784851989ffb43c3749d8281635"],
+    ["local-video-multilang-dub-sync", "sound", "repo63", "skills/local-video-multilang-dub-sync/SKILL.md", "6845e96acc8c544f3e80dba1e3dad4e4b987c022f27c4fab5157eba85b0c5d9d"],
+    ["moneyprinterturbo-faceless-pipeline", "finish", "repo63", "skills/moneyprinterturbo-faceless-pipeline/SKILL.md", "83c787145220408c8dc1feea9a60bc799bec4cc068d27f604efc3f4d04cab794"],
+    ["one-to-ten-video-repurposing-engine", "vertical", "repo63", "skills/one-to-ten-video-repurposing-engine/SKILL.md", "c0cb0c81fa2154872dd25020644b32cdc5525b10cc038303d70e160e7743255e"],
+    ["openshorts-local-clip-pipeline", "vertical", "repo63", "skills/openshorts-local-clip-pipeline/SKILL.md", "199ef19814e42f2659be3c789c035344640c86a18ca01aad95804eb6dcd0b97b"],
+    ["podcast-splitscreen-916-reframe", "vertical", "repo63", "skills/podcast-splitscreen-916-reframe/SKILL.md", "3535cf7e004748bf930ca28395722f71d6d664668fe22df2c15df2c6fbbcafb6"],
+    ["podcast-to-shorts-clip-selector", "vertical", "repo63", "skills/podcast-to-shorts-clip-selector/SKILL.md", "3af41ca8ab08edde008e765883d7fa2cce4b1fd60c8933ab7cd99a4d79cd8e4d"],
+    ["remotion-astra-vertical-shorts-qc", "qc", "doc63", "skills/remotion-astra-vertical-shorts-qc/SKILL.md", "c1cd1f5291867470fb659abe0639959642b6f4372712e8ae0d0b31ec55551360"],
+    ["shorts-hook-retention-script", "vertical", "repo63", "skills/shorts-hook-retention-script/SKILL.md", "7e4d30c623d44cc02b7b352d52d430af38d81d90b98a8a7282285d9a5835a8c3"],
+    ["shorts-safezone-ass-caption-engine", "captions", "repo63", "skills/shorts-safezone-ass-caption-engine/SKILL.md", "6f79807b772f3d69ba505a110c4edc9efd6794fa60f2e7e9f0f6b1213c14918c"],
+    ["skydive-premiere-resolve-voice-editing", "sound", "repo63", "skills/skydive-premiere-resolve-voice-editing/SKILL.md", "ddf33cee39d346c2bfdc54824593c1cb430d796fd7f18bece9441cb5cdb2e361"],
+    ["stickman-video-director-faceless", "story", "repo63", "skills/stickman-video-director-faceless/SKILL.md", "0323fff1505542083dda4fc8aa2bf62cf261f626012e82a22e43fab7b8c2e307"],
+    ["ugc-product-ad-director", "vertical", "repo63", "skills/ugc-product-ad-director/SKILL.md", "5dae34b6f3e6f6c822deab57f14924c338d70ed79bf874464cf09c07f9c97699"],
+    ["voxcpm-local-voice-design-clone", "sound", "repo63", "skills/voxcpm-local-voice-design-clone/SKILL.md", "248a1cf72b0f4feb828ef9b2c1c014b6620bc1664212d479f27eb0aa963e89c5"],
+    ["whisperx-diarized-captions", "captions", "repo63", "skills/whisperx-diarized-captions/SKILL.md", "127282346f2ba9b6be366094fdfd59a382eb8da3d6ac5b13e33cf633d71c8445"],
+    ["youdub-sentence-voice-clone-dubbing", "sound", "repo63", "skills/youdub-sentence-voice-clone-dubbing/SKILL.md", "649008c71cc7d0144d6d60ffd54cffe1f40ce3558b560f3c4adf073415f0c491"],
+    ["youtube-shorts-originality-firstframe-audit", "qc", "repo63", "skills/youtube-shorts-originality-firstframe-audit/SKILL.md", "358a9e122e042d7c053a8bc271bc16bfc5d79fab3581a67acce44aa382629a44"]
+  ]},
+  {"repo": "rhinorescuejason-cpu/astra-video-guard", "rev": "1bce5287553965b7136d66c8aa73aaeffb15967a", "license": "MIT", "skills": [
+    ["astra-video-guard", "ingest", "doc63", "skills/astra-video-guard/SKILL.md", "a60b8a3a2374fdded796cd4d5af30bfc68f0c98e951a196284779df076bb3b9b"]
+  ]},
+  {"repo": "rhinorescuejason-cpu/shorts-explainer-kit", "rev": "e7f0e1a7bd7286c23bb97d4499b186af7698f182", "license": "MIT", "mention": "README.md", "skills": [
+    ["shorts-explainer-kit", "vertical", "repo63", "skills/shorts-explainer-kit/SKILL.md", "57408ccefde0050b63650e9dfaea614e0700bcfc300c3b129ede5f10f0fba363"]
+  ]},
+  {"repo": "RNGLILO02/thatswhy3d-video-kit-public", "rev": "9e8060d398c0a35ed7b740d3f9b70c26509b887b", "license": "MIT", "mention": "README.md", "skills": [
+    ["brief-writing", "story", "repo63", "skills/brief-writing/SKILL.md", "027977e24de66f0fefd31015de866c8609fed778b70240ef69c967656d6f490e"],
+    ["depth-parallax", "camera", "repo63", "skills/depth-parallax/SKILL.md", "2ce31efa721150d7fb490e4bfcab68078c6e48d0692aaf6a29e39aaf0809e4ee"],
+    ["ffmpeg-finishing", "finish", "repo63", "skills/ffmpeg-finishing/SKILL.md", "201932898323d2f379f5994d35c8bfb5b8a975e3f2c619fb0fce2b7571151523"],
+    ["image-prompting", "gen", "repo63", "skills/image-prompting/SKILL.md", "2064ffe4d64d7113ea02f88ddc6e4adeeab1637b1eb91935abe209b016aaccbf"],
+    ["music-sfx", "sound", "repo63", "skills/music-sfx/SKILL.md", "1ecb3c38be0b55340b09e647d8734edd108c674d2e1da7f0f2db0114dd1e3288"],
+    ["render-qa", "qc", "repo63", "skills/render-qa/SKILL.md", "60c63039554f257f9ba2fbd89b7748b7dc5a1a1f093a45ea157d78bf64a65ea4"],
+    ["shot-planning", "story", "repo63", "skills/shot-planning/SKILL.md", "cae0737faff621307e2c7eb6528456710726b80cc483c56b25113ed75562635f"],
+    ["threejs-procedural", "web3d", "repo63", "skills/threejs-procedural/SKILL.md", "295550cc239acaa470fbb1bbd32c331605ffbf72c62dbebd1ed1d0351d7363b1"]
+  ]},
+  {"repo": "RobLe3/cc-blender-skill", "rev": "a2634b588e80265e796aa53f8ab178d75105c2af", "license": "MIT", "skills": [
+    ["animation-quality-gate", "qc", "general", "plugin/skills/animation-quality-gate/SKILL.md", "86ffc68b672743e68a4be2f0341788aca937eac38016241a599ccb0f01c202c7"],
+    ["atlas-uv-fitting", "look", "general", "plugin/skills/atlas-uv-fitting/SKILL.md", "4fdf1d52c4112ae27c8442f5e80b2d24059da8e90af3384559b301fd4ebeeb7c"],
+    ["blender-cameras", "camera", "general", "plugin/skills/blender-cameras/SKILL.md", "2b6bd6ebeb20d0c69c6dfc38f7cbe1c77175d87e40bace458dcd14fdedf248bd"],
+    ["blender-export", "finish", "general", "plugin/skills/blender-export/SKILL.md", "56b21cd6876bbcd5dd23f10f7ef82f99942495ec36f57a7a429ff9aa1701d285"],
+    ["blender-lighting", "look", "general", "plugin/skills/blender-lighting/SKILL.md", "d7ff87caca03cb9ab0e7f7731a8753e5e0ca814b2862ae2bb91fc6b8e3cc2794"],
+    ["blender-materials", "look", "general", "plugin/skills/blender-materials/SKILL.md", "25839f9707b2239e9d45a9e3c8b2d38fddd88515ea81464306062e5524bed1b5"],
+    ["blender-modeling", "model", "general", "plugin/skills/blender-modeling/SKILL.md", "5ff43df5f31ef9189b23a9ddb074e58ecef49ef3723d150113e6eb0d66f95000"],
+    ["blender-pro-workflow", "blender", "general", "plugin/skills/blender-pro-workflow/SKILL.md", "94c6a59311d2833cfaeb1465d7b7ae1ff253eda50683be39d49e724de2d3e861"],
+    ["blender-uv-texturing", "look", "general", "plugin/skills/blender-uv-texturing/SKILL.md", "67c68827cb04c52bc7354fcf3b0bda717e192343def25998cdb64cbf1534cd1d"],
+    ["closed-surface-uv-coverage", "model", "general", "plugin/skills/closed-surface-uv-coverage/SKILL.md", "5a22881aba8d36ea40ffb8ae46c8fa6f41fcbf54f849d346975bc8f4d60d097f"],
+    ["contour-to-mesh", "model", "general", "plugin/skills/contour-to-mesh/SKILL.md", "44e4b708196467c1353f4feade4e1ff6a8299bfa2bbb5871083e5974b651d268"],
+    ["fit-repair-optimizer", "model", "general", "plugin/skills/fit-repair-optimizer/SKILL.md", "03c9616d397e3026a1617b3e20b663222f69c21136a97a3ca4c93de11afb10e1"],
+    ["landmark-fit-repair", "model", "general", "plugin/skills/landmark-fit-repair/SKILL.md", "f18155b8622fe802e4f5182abb14071c92544ea7a64d1b25afeb88e0edfe3056"],
+    ["mascot-logo-reconstruction", "performance", "general", "plugin/skills/mascot-logo-reconstruction/SKILL.md", "3e7d5eb434c2de40bfc710bd54ec5f5bebb9bd7478d248aa2eba5924bbcb6bcc"],
+    ["multiview-constraint-solver", "model", "general", "plugin/skills/multiview-constraint-solver/SKILL.md", "c69a29446c2423d3c849ba297cdfc26ede7e4c8e960e2c1ed777adcffdf55909"],
+    ["multiview-fit-loop", "model", "general", "plugin/skills/multiview-fit-loop/SKILL.md", "2880fbb6d24c995f681fc125e7032c0643a175be1e59f3a51db966304383ff9c"],
+    ["orbital-hud-motion", "code", "general", "plugin/skills/orbital-hud-motion/SKILL.md", "556b9395852f4e85f982206eb74ad5dfeba62a3952c361b7f47fd9b826a63e00"],
+    ["orthographic-registration", "model", "general", "plugin/skills/orthographic-registration/SKILL.md", "f1779cb4c5a5025eec30189f6054f42b5f8fd753f4cb7838bf2725ac02c3e3cd"],
+    ["quality-refinement-autoloop", "qc", "general", "plugin/skills/quality-refinement-autoloop/SKILL.md", "092ebc5546c05c9048e3edbb9c0b19835f9a4a01281e2b49e240717cc773a9c7"],
+    ["reference-analysis-validator", "ingest", "general", "plugin/skills/reference-analysis-validator/SKILL.md", "1b1786f0c50ec9c39dfc4e8ca95d36590df075ba7d1f61fba3c179535dc34862"],
+    ["reference-look-calibration", "look", "general", "plugin/skills/reference-look-calibration/SKILL.md", "131e80e3d927f3a9e6295f75bfef249317680752c2254e3a3e3fb34c223a5b44"],
+    ["reference-to-3d", "model", "general", "plugin/skills/reference-to-3d/SKILL.md", "135db337ac2453ee37cc0cc954b43c986a107209870b2f7e69e01e8a06f74ed5"],
+    ["roble3/blender-animation", "blender", "general", "plugin/skills/blender-animation/SKILL.md", "875301e83c751d0b71e7b7a5689d9f9c7854569bc2370a4265e35783f28f132d"],
+    ["roble3/blender-rendering", "finish", "general", "plugin/skills/blender-rendering/SKILL.md", "7699bab8a4e634d531c78bc4496837645c867c4070b4722a473fe6c180a29d70"],
+    ["source-part-segmentation", "model", "general", "plugin/skills/source-part-segmentation/SKILL.md", "ec45b5d5723eef927fe8dbbd8d149be29620d76ec5be90753a5b8dab2a743862"],
+    ["text-to-blender", "blender", "general", "plugin/skills/text-to-blender/SKILL.md", "be8b2f7726e217bf78e65a77dff99a983aa86823ece22c52b71048bae2e2289e"],
+    ["texture-driven-mesh-fitting", "look", "general", "plugin/skills/texture-driven-mesh-fitting/SKILL.md", "e142fab09e8c989d42ae0addba131f77e55ea7917f40d045eed782536cd3634b"],
+    ["texture-state-animation", "look", "general", "plugin/skills/texture-state-animation/SKILL.md", "d320e5aad5fe35b87bdfa8b31746200a20636e195293a987f9514dcbc5c6ef70"],
+    ["wireframe-to-3d", "model", "general", "skill/wireframe-to-3d/SKILL.md", "1c90d2187fdcbdb532e81d93bb55c900980c4dd5821ce01a0123b35700937c56"]
+  ]},
+  {"repo": "roguenealer/dual-vision-media-qa", "rev": "87adcf094d0582ccb4c79eb559944c49bf7099d6", "license": "MIT", "skills": [
+    ["dual-vision-media-qa", "qc", "astra", "SKILL.md", "69b14c3d0b5ffcbb036f4f41777848f242a982da81c90fa6e7a5e36f31047833"]
+  ]},
+  {"repo": "Rwijngaarden/blender_skills", "rev": "b1b21dfb73bc40b874ebf2aa12645931bfed3523", "license": "MIT", "skills": [
+    ["blender-animation", "blender", "general", "skills/blender-animation/SKILL.md", "f2ec65cdf89f36dbf4066223a68e29990d031f1f9bc3a99ec72f14b51c0861d5"],
+    ["blender-asset-qa", "qc", "general", "skills/blender-asset-qa/SKILL.md", "968e4435eeba040f0952cc335c8e9e7182e1d7008aa4295f202ddb836fa49ec9"],
+    ["blender-character-rigging", "performance", "general", "skills/blender-character-rigging/SKILL.md", "c10ccac932b023af9c3252e2a46b0bb9c8bb2cd706ecfcad0ae3ac8eba0a1a3d"],
+    ["blender-clothing", "performance", "general", "skills/blender-clothing/SKILL.md", "90d6d9704addb022b3f002eeec74c737ecf76d077c84a86b20d5d87ba411c85f"],
+    ["blender-core", "blender", "general", "skills/blender-core/SKILL.md", "85c6161bf7a8e648735bd04957caba76f5e9c7b8506b38afd8496cc795563789"],
+    ["blender-environment-kits", "city", "general", "skills/blender-environment-kits/SKILL.md", "11dbeb81d04722bee6413b796546da87761c7460299ab2fb8ae1027e35ec510a"],
+    ["blender-export-pipelines", "finish", "general", "skills/blender-export-pipelines/SKILL.md", "300f2f9d0632744ea73ce68eccd2fbdb485febef0d1743a773b34d2f13080c16"],
+    ["blender-facial-shapekeys", "performance", "general", "skills/blender-facial-shapekeys/SKILL.md", "8d86473487e06ddc97a745baa794573a2cc36319c28a426079fd328e0c35b7ea"],
+    ["blender-geometry-nodes", "model", "general", "skills/blender-geometry-nodes/SKILL.md", "64cf885688c36a25ae00d8cf7bed2a0ae4c1641f46a16f5904856fbd67818b06"],
+    ["blender-hair-grooming", "performance", "general", "skills/blender-hair-grooming/SKILL.md", "4708ab11848b8f3a7fbf2ec887174d0db2a1756a2db718dee831c6e7236569a9"],
+    ["blender-hardsurface-modeling", "model", "general", "skills/blender-hardsurface-modeling/SKILL.md", "558d18dc0641975d45f80f48c9371c2c0bef1f3c087a2da38cd2738a9659498f"],
+    ["blender-lighting-lookdev", "look", "general", "skills/blender-lighting-lookdev/SKILL.md", "adce74e508559230cd078bf658374a66ed1faa8a975eccfa196ea6d5a59e1e54"],
+    ["blender-pbr-materials", "look", "general", "skills/blender-pbr-materials/SKILL.md", "6c02bc13dc33e71d816dc6b498bf38312ed7e17aa2bfcc57446a45efc7c1f318"],
+    ["blender-pipeline-automation", "finish", "general", "skills/blender-pipeline-automation/SKILL.md", "1b59d80395ebb270347c64f3e148f873a782c2ff68c64e2239720517c15e8abb"],
+    ["blender-rendering", "finish", "general", "skills/blender-rendering/SKILL.md", "0c1a3b2c9537868dda84d981f26060eeeb159d26769c6344f608641ac6fc1b6f"],
+    ["blender-retopology-uv", "look", "general", "skills/blender-retopology-uv/SKILL.md", "54c4ff16de9873c819ff4ab60dee3b10a2e0bf2c29301a1b2ff1575b5abd7e06"],
+    ["blender-scene-setup", "camera", "general", "skills/blender-scene-setup/SKILL.md", "fbfc9b4fb42fd3434d4112700eeda86049908cd65e5f9d939f043e5358d69a25"],
+    ["blender-sculpting", "model", "general", "skills/blender-sculpting/SKILL.md", "cc5fe10def24140f78a0911b5338c87c489cf38fe6c735385c64330705e1c738"],
+    ["blender-simulation", "cutaway", "general", "skills/blender-simulation/SKILL.md", "b4c80843a7bbc5e6e31266837f16cab973ed7d4cab45d204d8a7dedb9114f5ce"],
+    ["blender-stylized-npr", "look", "general", "skills/blender-stylized-npr/SKILL.md", "78042e1fbfc1e095767e6c84657668c6e051014ab544d595e12016451e8746dd"],
+    ["blender-texture-baking", "look", "general", "skills/blender-texture-baking/SKILL.md", "bf94f8054b6a9483214d2ceb3e160e44d2593b51154c553defa190272431ccb4"],
+    ["blender-texturing", "look", "general", "skills/blender-texturing/SKILL.md", "d1df25354626165849dbaa8905715192318f6044bcdb82381aa4355d602e655d"],
+    ["blender-time-of-day", "look", "general", "skills/blender-time-of-day/SKILL.md", "f85d1ca60f764cdab11845679fda5cb22190ea1353bf09a03256fb8b8ca6d7f9"],
+    ["blender-video-editing", "cut", "general", "skills/blender-video-editing/SKILL.md", "aa8c6d53e47b17666383f91497ba1564b5b2537dbca71880619c9ff81e0b82b4"],
+    ["blender-weather-fx", "travel", "general", "skills/blender-weather-fx/SKILL.md", "7fa1633e5cfa5f183a6d5a451f9b021a305c53e5d14071708a503ecdac687dc7"],
+    ["blender-workflow-recipes", "finish", "general", "skills/blender-workflow-recipes/SKILL.md", "94de00b0a0a7284cd9d997924478be5cc7a8c7e4d26cbdac56adc86634d15324"]
+  ]},
+  {"repo": "sahilstha0007/ai-content-creation", "rev": "2a8c7b230ed230de8193c8b9c09f5e2b65826054", "license": "unknown", "skills": [
+    ["astra-edits", "cut", "astra", "kits/astra-edits/SKILL.md", "32c5cd3c5433bbed10ab4514f91e4df1779ba76bd08c3f5a962eb6a3b5c8ae77"]
+  ]},
+  {"repo": "SaifullahFayyaz12300/filmmaking-skills", "rev": "8fa81a57c7204b40dcca0072c4353f09b0dbfe8f", "license": "MIT", "skills": [
+    ["code-video", "code", "astra", "skills/code-video/SKILL.md", "d864f85881e50a7be6a36aa9310707589305ca5a03f92a872416bdad770017b8"],
+    ["color-grade", "look", "astra", "skills/color-grade/SKILL.md", "9d8d94988fd807c08cd50606f3979cafb22f65d50ae1a41fea09392b9206d31b"],
+    ["continuity-supervisor", "story", "astra", "skills/continuity-supervisor/SKILL.md", "5fc1241842aa35117ff5129549f5d6bf96801a33a01254f09669df316d0eba4d"],
+    ["hollywood-character", "performance", "astra", "skills/hollywood-character/SKILL.md", "c2b8037708b9aefaeea6ffa3da04e040ba2d92cff4194b409401a8acea90d93d"],
+    ["hook-writing", "vertical", "astra", "skills/hook-writing/SKILL.md", "a42f2bac2df74cd0f1c9b93d34d5d309573ad50eb60602d270c285a0dd1a4418"],
+    ["script-doctor", "story", "astra", "skills/script-doctor/SKILL.md", "472284af78ac214ea0a24189a0cbbae3bbe6dda4a586ce2d68ebda55afa2431f"],
+    ["sound-design", "sound", "astra", "skills/sound-design/SKILL.md", "0a1a77a982a8e58327770bf0e4565ee3be229b23f89107341e57b7a5a567bf71"],
+    ["streaming-editor", "cut", "astra", "skills/streaming-editor/SKILL.md", "063402bdf6b7b4d672fcd059cefffe3e11f41b6b690f906c9052b0698287107a"],
+    ["studio", "story", "astra", "skills/studio/SKILL.md", "4bdf82bfb53ec2c371a7590672bcf46dbfdacc77d75961cf7fff2e25234e756d"],
+    ["vertical-framing", "vertical", "astra", "skills/vertical-framing/SKILL.md", "6e5e81167d63b125311ddc7016b9b7ca1159ee02cd68c71e903266a9043ee2cd"],
+    ["vision-editor", "cut", "astra", "skills/vision-editor/SKILL.md", "d7496ce1b9c2dc41a0be894bf43d508e382edf2ab61cad4879162c84611954bb"],
+    ["voice-direction", "sound", "astra", "skills/voice-direction/SKILL.md", "20691d6ede7dfc8927a91fb60504a0c6448dc06f757eab1b3d14bf7b95a0462a"]
+  ]},
+  {"repo": "saphid/no-more-bells", "rev": "c070958b2ffec0de70de69ca0414fdf079edd8c4", "license": "unknown", "mention": "README.md", "skills": [
+    ["no-more-bells", "sound", "repo63", "skills/no-more-bells/SKILL.md", "d6643cb92ea1b68b11128cb78fbdeffdc6f9f068d726d993907b857f685d0a8b"]
+  ]},
+  {"repo": "sarthakrawool/avatar", "rev": "cd7b6794c0c74d03711bdcdcb536232bb1cec26e", "license": "unknown", "skills": [
+    ["astra-version", "vertical", "astra", "astra-version/SKILL.md", "7b16e82cbfd37e37ac68cb02091c278cb25d3c1582e4aad179c9229110d152d6"],
+    ["avatar-reel", "performance", "astra", "avatar-reel/SKILL.md", "c6fef24107856bc3013671033c532bbbc6cd54ead3bab2d1118c4db48562598f"]
+  ]},
+  {"repo": "scenario-labs/skills", "rev": "ba5474f9524b504f77834029e88bc6eac863325d", "license": "MIT", "skills": [
+    ["scenario-3d", "gen", "general", "skills/scenario-3d/SKILL.md", "fdb71eec338574b209aaa1a6a3dc3979f8e69b02bb29ffbbc3672c46c6814000"],
+    ["scenario-3d-worlds", "web3d", "general", "skills/scenario-3d-worlds/SKILL.md", "78b07dc27c1c56f216607cb9e349059e01d49b5b8e3b9d2d7af6d8b90c1db275"],
+    ["scenario-3dsmax-animation-rigging", "performance", "general", "skills/dcc/3dsmax/scenario-3dsmax-animation-rigging/SKILL.md", "1437a31dddf71495f987cd0f5e913e9617c5f92fc90943554ad5aeb5806c2e66"],
+    ["scenario-3dsmax-archviz", "city", "general", "skills/dcc/3dsmax/scenario-3dsmax-archviz/SKILL.md", "9e01e6b776e53a6a782f780bb15c48195db26af544149b9d2a1fc11121880855"],
+    ["scenario-3dsmax-fx", "vfx", "general", "skills/dcc/3dsmax/scenario-3dsmax-fx/SKILL.md", "5adc3bc846f5b6dbae66e158d82cc42ec3c198b9fc8ce5811e1eed68d03eb2c0"],
+    ["scenario-3dsmax-lighting-rendering", "look", "general", "skills/dcc/3dsmax/scenario-3dsmax-lighting-rendering/SKILL.md", "000af69ee485a7db7aea589a1e7918187cf964f0c443f971456032a7099240b9"],
+    ["scenario-3dsmax-materials", "look", "general", "skills/dcc/3dsmax/scenario-3dsmax-materials/SKILL.md", "e11ac12b2796dcf1fb3fa79d73675e5f57c60ef69b6aed3dfab9942269b46eb2"],
+    ["scenario-3dsmax-modeling", "model", "general", "skills/dcc/3dsmax/scenario-3dsmax-modeling/SKILL.md", "a896c13d1933c5163a4a0e8349ad654015fca78716c1c32ee7eb9aa75de67663"],
+    ["scenario-after-effects-3d", "vfx", "general", "skills/dcc/after-effects/scenario-after-effects-3d/SKILL.md", "62c6a35ab2dbe49fe69cfd0849ba546b7283ba1e64e0a1cfe1d7bbe9a1479689"],
+    ["scenario-after-effects-animation", "vfx", "general", "skills/dcc/after-effects/scenario-after-effects-animation/SKILL.md", "8d3e93ee32ba91cc0980253998a7cd7dd59e64a6bdea4b7e2ae4e05b45bcd372"],
+    ["scenario-after-effects-motion-production", "vfx", "general", "skills/dcc/after-effects/scenario-after-effects-motion-production/SKILL.md", "65a80a88e219ff8cf41b9b22fce0e807c02bf2c70877764743cbca6ef141c9b4"],
+    ["scenario-after-effects-vfx", "vfx", "general", "skills/dcc/after-effects/scenario-after-effects-vfx/SKILL.md", "7747c35cc365b9fdf7feae00aee19dc9a162fe8636d4db922d58e3701d92c366"],
+    ["scenario-audio", "sound", "general", "skills/scenario-audio/SKILL.md", "f0f1aca91dcfa6c085188f74e7bc5a16fc65db6292eaf389fdc709cf7935f96d"],
+    ["scenario-blender-2d-animation", "blender", "general", "skills/scenario-blender-2d-animation/SKILL.md", "8651b9eea4a5009f1ed6d2ab62f747d4c1424df537d35a63bcd59ed2a24c4067"],
+    ["scenario-blender-animation", "blender", "general", "skills/dcc/blender/scenario-blender-animation/SKILL.md", "ddfd6ab0de644cd6d86919e11752616bddbcb18948410daf71c1e8dc77fec747"],
+    ["scenario-blender-blockout", "camera", "general", "skills/dcc/blender/scenario-blender-blockout/SKILL.md", "051a1630c63f35cd86a1f5373c94423bfe880b7cc4d162b81b5cd2def3cbc0f4"],
+    ["scenario-blender-expert", "blender", "general", "skills/dcc/blender/scenario-blender-expert/SKILL.md", "f7041b37f713e1e0942ce8b60f08d6f771d9ad19e27f8231f9ff487ec1ced843"],
+    ["scenario-blender-export", "finish", "general", "skills/dcc/blender/scenario-blender-export/SKILL.md", "b0c5a6775ba4e0f2bdfab9695b1b4803fd8558a04e9fb8d503cf9984c43a4bd5"],
+    ["scenario-blender-geometry-nodes", "model", "general", "skills/dcc/blender/scenario-blender-geometry-nodes/SKILL.md", "2cac914718e24041734a15fa54b0cb1bd2d5a3e9a19570fd6ac34dc507722b7e"],
+    ["scenario-blender-grease-pencil", "blender", "general", "skills/dcc/blender/scenario-blender-grease-pencil/SKILL.md", "507f60992492c9d63b498494aaeab2f0a76ca35d92e31c18e1ce29470d36169d"],
+    ["scenario-blender-hair", "performance", "general", "skills/dcc/blender/scenario-blender-hair/SKILL.md", "2cb34c57d4b8cb4f6e8154e5d337a308ecb66df52cab4b16ba49e9a26caf5e3b"],
+    ["scenario-blender-hard-surface", "model", "general", "skills/dcc/blender/scenario-blender-hard-surface/SKILL.md", "2bfcc5fbab235b0aa6f94d73d9c01521b0143c89a5dc7ba994fa49ee0f3d2510"],
+    ["scenario-blender-lighting-rendering", "look", "general", "skills/dcc/blender/scenario-blender-lighting-rendering/SKILL.md", "2d428bcf7d7af12be58a680dc670fb965335b742bb7fa69fc560870a7a45403a"],
+    ["scenario-blender-previs-storyboard", "story", "general", "skills/dcc/blender/scenario-blender-previs-storyboard/SKILL.md", "6cd8d335f2c98d05d2a03f1440224531c8ac082ad1b21ac5ab513d926b261d22"],
+    ["scenario-blender-retopology", "model", "general", "skills/dcc/blender/scenario-blender-retopology/SKILL.md", "2578f4de892cd107df8aefa8892ccf1b348a1720a6ae2e9798b6ae0120362f08"],
+    ["scenario-blender-rigging", "performance", "general", "skills/dcc/blender/scenario-blender-rigging/SKILL.md", "63b4522bffd878d4333577392880c72b2a786cb5f99b13ebe272bffccb548344"],
+    ["scenario-blender-sculpting", "model", "general", "skills/dcc/blender/scenario-blender-sculpting/SKILL.md", "7ac5f27f2ddd320f38f9d47993eedaa8f0e5988b0004ef64ea7d1e188bbdb699"],
+    ["scenario-blender-texturing-shading", "look", "general", "skills/dcc/blender/scenario-blender-texturing-shading/SKILL.md", "a178cdb8cee1e0406d0eacd577aa9fcc3bce5766abcf8fba274f55b8c4aebe3a"],
+    ["scenario-blender-uv-baking", "look", "general", "skills/dcc/blender/scenario-blender-uv-baking/SKILL.md", "46896959cd9220989eae6ec253c19c8733d5dd587011ccda7f75ddd11a288a61"],
+    ["scenario-godot-3d-world", "web3d", "general", "skills/game-engines/godot/scenario-godot-3d-world/SKILL.md", "9cde05115a591005139e170835a83f309b701b8346aa59e2abbf56366767c8e9"],
+    ["scenario-godot-animation", "gen", "general", "skills/game-engines/godot/scenario-godot-animation/SKILL.md", "1d90f363619d1bd6fe34ccb996657be4db941188928fd5a0d2bfbd954170afc8"],
+    ["scenario-godot-audio", "sound", "general", "skills/game-engines/godot/scenario-godot-audio/SKILL.md", "194576739ea275ecca5ecaddc9dbef9c27c1547a581b2a7da1e79cc3f9ce8a12"],
+    ["scenario-godot-rendering-lighting", "look", "general", "skills/game-engines/godot/scenario-godot-rendering-lighting/SKILL.md", "51344d2494ebeffdf5c617698a99dbe23009a1e9b6d11313f79e20aa4d24f4ac"],
+    ["scenario-godot-vfx", "vfx", "general", "skills/game-engines/godot/scenario-godot-vfx/SKILL.md", "c34faab38c69c8e6844f3935f26f512ff5bdd3c57728b4518cdf84f20fbded27"],
+    ["scenario-grok-imagine-video", "gen", "general", "skills/scenario-grok-imagine-video/SKILL.md", "e0df1570e1265d7d65183613299e743a99aefaaccdb662ab7332563f06a9132c"],
+    ["scenario-happywan-films", "story", "general", "skills/scenario-happywan-films/SKILL.md", "d30ac23be8b14ff88b5e23fe2eca628884c6166dd6adbf179147c61c6d27e96b"],
+    ["scenario-kinetic-film", "story", "general", "skills/scenario-kinetic-film/SKILL.md", "b4324ab14ffe0cf6e2b004bc34e493f96c6af7c3094f94e2c25152d6795850a7"],
+    ["scenario-kinetic-music-video", "sound", "general", "skills/scenario-kinetic-music-video/SKILL.md", "fd19b4f423160340819809a2e84e98e6d95185892c48457ffa8908c1c6307072"],
+    ["scenario-luma-video", "gen", "general", "skills/scenario-luma-video/SKILL.md", "eaec52d7964e7acbb5a5dd3620a050cf82fc1cf44f5bc5e58fe7cbc8ae2345a5"],
+    ["scenario-maya-animation", "blender", "general", "skills/dcc/maya/scenario-maya-animation/SKILL.md", "d267fbd44af6ca8cfb90bca24b53617faea6ff33335caa96720453972e706d21"],
+    ["scenario-maya-lighting-rendering", "look", "general", "skills/dcc/maya/scenario-maya-lighting-rendering/SKILL.md", "b40a851b246ed47f98a20fe74c6fd85eb92daea15837f65e84e2c53de7deaf31"],
+    ["scenario-minimax-video", "gen", "general", "skills/scenario-minimax-video/SKILL.md", "86f436744e767524c1e48e028fe7fe2512ffd0f6c5c09407a67f7219fd2c073c"],
+    ["scenario-motion-loops", "illusion", "general", "skills/scenario-motion-loops/SKILL.md", "dfcbccdae2f0d3822639f8e75be566eb08c51e3d910aa86e1beefffde441a3a9"],
+    ["scenario-roblox-animation", "gen", "general", "skills/game-engines/roblox/scenario-roblox-animation/SKILL.md", "3e6516918e0cfbfa055208c533cd83b4e3e27675d428099e9301dcdad65971ca"],
+    ["scenario-roblox-vfx-audio", "sound", "general", "skills/game-engines/roblox/scenario-roblox-vfx-audio/SKILL.md", "b66ba4967097df949ef56e3130ee6cde183e160fe92b718b1793093f76f8b9f9"],
+    ["scenario-seedance-music-video", "sound", "general", "skills/scenario-seedance-music-video/SKILL.md", "28a76ba83426bde3f10f277e5264da85a9f0a3cf80ecea396b0868dbdb683155"],
+    ["scenario-sparc3d", "gen", "general", "skills/scenario-sparc3d/SKILL.md", "a161f6442f1958b8101f985349b989238c15fbed0d91522f5e674dc1c9c0a0fb"],
+    ["scenario-sprite-animation", "illusion", "general", "skills/scenario-sprite-animation/SKILL.md", "774b922929a0eea50f17df60350b9c3e41f99b745cbf00934723df952418d9c2"],
+    ["scenario-unity-animation", "gen", "general", "skills/game-engines/unity/scenario-unity-animation/SKILL.md", "c913fecfcdcf785904f8f87139337dc1fbbe88b9cdfeda565446b9414f54ea3d"],
+    ["scenario-unity-rendering-lighting", "look", "general", "skills/game-engines/unity/scenario-unity-rendering-lighting/SKILL.md", "b2aba55a1a7c4931637d93b6b864f68f1675c6ef90d3eebce99f552014b4b7ef"],
+    ["scenario-unity-vfx", "vfx", "general", "skills/game-engines/unity/scenario-unity-vfx/SKILL.md", "f9426cc0522cd94c97cfc57b27f4ab61f2c7ed02689f150cebf64dad57952af5"],
+    ["scenario-unreal-animation", "blender", "general", "skills/game-engines/unreal/scenario-unreal-animation/SKILL.md", "7b1b14549f899d29d1386d66be6abf2099d66705af0dec612ac64aa90e56a40f"],
+    ["scenario-unreal-cinematics", "blender", "general", "skills/game-engines/unreal/scenario-unreal-cinematics/SKILL.md", "865ad3e0aa1fcc2d3f1feda9335c7c917647d53caaa8fb2c3d0f008ef3d963b9"],
+    ["scenario-unreal-lighting-rendering", "look", "general", "skills/game-engines/unreal/scenario-unreal-lighting-rendering/SKILL.md", "d3519350998d8326d7e851bd47cbc0c14e9426b33d1f3c08776729e649c73022"],
+    ["scenario-unreal-vfx", "vfx", "general", "skills/game-engines/unreal/scenario-unreal-vfx/SKILL.md", "d123197c86100a482e2f11f7490670cfa9b2230f7d9740596242aac908b6c1e0"],
+    ["scenario-video", "gen", "general", "skills/scenario-video/SKILL.md", "95031c3c62c63d67cd60226e7498546caa3df22ac7e696605f85994cf39fb059"],
+    ["scenario-video-ads", "gen", "general", "skills/scenario-video-ads/SKILL.md", "86d8eaf1f10e7a90ac7c992010947dc1a83ffc42b92d1df6c56cac215be50330"],
+    ["scenario-video-assembly", "gen", "general", "skills/scenario-video-assembly/SKILL.md", "f8cb1ba3976b2e7b6e391772a178466e7e505f5d6d7aee82b450a0f4f76941ad"],
+    ["scenario-video-color-grade", "look", "general", "skills/scenario-video-color-grade/SKILL.md", "42b687324a386a2f8b32e2234d71d5f0ed03d0c6cfcd95f13a0f263ca6e7ccb1"],
+    ["scenario-video-editing", "cut", "general", "skills/scenario-video-editing/SKILL.md", "8ebd558aa6828821a755809d79770c26015f6604181d499ea58be57ba75d3bd4"],
+    ["scenario-video-to-motion", "gen", "general", "skills/scenario-video-to-motion/SKILL.md", "9a1199eac6150c7dee04bf2c8dba3894d5d169dc6cb37e2c5847a003a15bf4a9"]
+  ]},
+  {"repo": "seanfillmore/blogpostworkflow", "rev": "ac4b1d8f4eb828841ba8ef18c9f5614d058f9669", "license": "unknown", "skills": [
+    ["marketing-ai-motion-graphics-editing", "cut", "astra", ".claude/skills/marketing-ai-motion-graphics-editing/SKILL.md", "a88876162dddc0b68151b37779f199b8fbcbfaf094e151958a8f898d9cab1002"]
+  ]},
+  {"repo": "sharbelxyz/video-editor", "rev": "64d26dd3e031f907ed74b5697d5f870bb10c39f3", "license": "MIT", "skills": [
+    ["sharbelxyz/video-editor", "cut", "astra", "SKILL.md", "37d1a3cff8569f3d35627272985f871330cef740dae2f444abcdd24d12b25c6c"]
+  ]},
+  {"repo": "shines77/optical-illusion-video", "rev": "4d6bc3659e8562ec0ca19a95c75f94ec384194de", "license": "MIT", "skills": [
+    ["optical-illusion-video", "illusion", "doc63", "skills/optical-illusion-video/SKILL.md", "44e67b5203e14c4ad6b76cd39e3214dfc35615f0386bad504fe5566960eb6c33"]
+  ]},
+  {"repo": "Shiroizx/remotion-animasi-paper-lightbox", "rev": "902e4297567b24dec3ff1505ab69cc95d846cdb6", "license": "MIT", "skills": [
+    ["remotion-animasi-paper-lightbox-id", "code", "general", "skills/remotion-animasi-paper-lightbox-id/SKILL.md", "e5cc95b2b7e2d35598bcb8d11a30e5751f0164793809259cdc5dfa0ad5ed32ce"]
+  ]},
+  {"repo": "sideshowroberto/vfx-agent-toolkit", "rev": "1d8776b07da996d10c1866d9c8c711acd3d1720d", "license": "MIT", "skills": [
+    ["blender-controlnet-passes", "vfx", "general", "plugins/blender-vfx/skills/blender-controlnet-passes/SKILL.md", "c3e96442620d46f582d9d2c4d0ae6b70362d428a7e72f09e2319618493baf328"],
+    ["blender-grease-pencil", "blender", "general", "plugins/blender-vfx/skills/blender-grease-pencil/SKILL.md", "53819302d94ca9fba35e4f54d56a7cf954ad99fee5bd2a40c970ade38f38322f"],
+    ["blender-materials-shaders", "look", "general", "plugins/blender-vfx/skills/blender-materials-shaders/SKILL.md", "ab5acee5cc46c791570066b0726e8597f988a3a1a02f9f644236f815b1308430"],
+    ["blender-physics-simulation", "cutaway", "general", "plugins/blender-vfx/skills/blender-physics-simulation/SKILL.md", "6a9483fc7fc0b4387868ba098f3005fc474b031c089ab92a1fa787570e560476"],
+    ["comfyui-workflow-analysis", "gen", "general", "plugins/comfyui-vfx/skills/comfyui-workflow-analysis/SKILL.md", "87131e0eabd69d800c2ab840a9dcb6865de306a55194017fed9d96cddc3937b7"],
+    ["houdini-hda-creation", "vfx", "general", "plugins/houdini-vfx/skills/houdini-hda-creation/SKILL.md", "ddd7c23b0aecb1e70e68924ebcfd50c77bd03eb7c700d33296b9f6a0777a7678"],
+    ["houdini-python-automation", "vfx", "general", "plugins/houdini-vfx/skills/houdini-python-automation/SKILL.md", "f292eed2407cd637822d1c9a82a40596c3f7e55289bc3f8c7cace243f1b15e20"],
+    ["houdini-solaris-usd", "vfx", "general", "plugins/houdini-vfx/skills/houdini-solaris-usd/SKILL.md", "fa974937fea0bc78b396142593fb981909c1a05d5361041a53e0dc7607a50a11"],
+    ["houdini-vex-programming", "vfx", "general", "plugins/houdini-vfx/skills/houdini-vex-programming/SKILL.md", "ef0efc9ea4dd7a85f1a00432864c50f66b49051622d92d2698e0577980a2aab5"],
+    ["maya-materials", "look", "general", "plugins/maya-vfx/skills/maya-materials/SKILL.md", "b4ba8df08025fe570b6c9bba9ca6c42780ddc56818868412110789a031f2d7cd"],
+    ["maya-scene", "blender", "general", "plugins/maya-vfx/skills/maya-scene/SKILL.md", "868a38c8ad5d85c39a7e4cd9f945e9eefbd6aeb2b18b2d3395b1df6c3e4f180e"],
+    ["nuke-blinkscript", "story", "general", "plugins/nuke-vfx/skills/nuke-blinkscript/SKILL.md", "214c470dfebd0d2cdce186e0952ede556123ec424e711b35d21c418e6e3b8d84"],
+    ["nuke-cattery-inference", "vfx", "general", "plugins/nuke-vfx/skills/nuke-cattery-inference/SKILL.md", "ea15858c30b91ab91d373f321eba697fdca054af598b24be6d7d51d1e809fdd5"],
+    ["nuke-node-tree-patterns", "vfx", "general", "plugins/nuke-vfx/skills/nuke-node-tree-patterns/SKILL.md", "a113aa6b5de0b0fc683ce2117d5bac8ce7bf79b26bf335efd1168fc561d9f7f2"],
+    ["nuke-particle-blinkscript", "story", "general", "plugins/nuke-vfx/skills/nuke-particle-blinkscript/SKILL.md", "e4d66b96df1daa7b742a74124b2be06846767fbc5c630983591ff048a44d6297"],
+    ["nuke-python-scripting", "story", "general", "plugins/nuke-vfx/skills/nuke-python-scripting/SKILL.md", "146d30a74a88b895144a7dc4573fd6ea329c3475d60a890fccb449e97e008a71"],
+    ["previs-anchor-keyframes", "story", "general", "plugins/comfyui-vfx/skills/previs-anchor-keyframes/SKILL.md", "8b8508a66819d95d1827c982eac0148f9d016d5f5ae883b51b1cb867f2627144"],
+    ["seedance-20", "gen", "general", "plugins/seedance-vfx/skills/seedance-20/SKILL.md", "4fea1373d7dce670619bd3b4e40ddc83495529858bf70b519a889a3e35e2d262"],
+    ["seedance-antislop", "gen", "general", "plugins/seedance-vfx/skills/seedance-antislop/SKILL.md", "3c08e93766a70d2a1e1ae1b7b3450d119ce3b38a589e748d3c7a94afe87ffe4c"],
+    ["seedance-camera", "camera", "general", "plugins/seedance-vfx/skills/seedance-camera/SKILL.md", "132168bb3ff416d53b54b3323f85fca2774b5dfed9542aa17a06ac2e490fbda5"],
+    ["seedance-characters", "performance", "general", "plugins/seedance-vfx/skills/seedance-characters/SKILL.md", "9072b52fc1661f0a21041be9d85b67e9f13ae00f8d11a4a2d8a0577bb0bb086a"],
+    ["seedance-interview", "gen", "general", "plugins/seedance-vfx/skills/seedance-interview/SKILL.md", "d068ddabfda9ffaa9d927dfb9e7ca062d923133100f6c75421c4673c0148c2d2"],
+    ["seedance-interview-short", "gen", "general", "plugins/seedance-vfx/skills/seedance-interview-short/SKILL.md", "e42b6346641ea4a2e2091807550a3cfa596699751c2ab2a456ff095f6aeabd18"],
+    ["seedance-lighting", "look", "general", "plugins/seedance-vfx/skills/seedance-lighting/SKILL.md", "632960bed746691fc878429d1995ebe0b7174dedceab53d1f68a0177336c04f5"],
+    ["seedance-motion", "gen", "general", "plugins/seedance-vfx/skills/seedance-motion/SKILL.md", "b2e4057e246395cca54e462333aaa40c06589ca94011896cc5f011237c1412c0"],
+    ["seedance-pipeline", "finish", "general", "plugins/seedance-vfx/skills/seedance-pipeline/SKILL.md", "16dd819d0b1f63734f3414ebf237f0fd304858d0f9fe7b820479abc97d908eea"],
+    ["seedance-prompt", "gen", "general", "plugins/seedance-vfx/skills/seedance-prompt/SKILL.md", "9086a0e58442dfcf141df5762011dd7837cdac5c939ecb23a645b9440c98ec2c"],
+    ["seedance-prompt-short", "gen", "general", "plugins/seedance-vfx/skills/seedance-prompt-short/SKILL.md", "10f5a2e99178e40235fcfd2ffe636b04822ea9835a4854fea34dda0f693ec08e"],
+    ["seedance-recipes", "gen", "general", "plugins/seedance-vfx/skills/seedance-recipes/SKILL.md", "aae9f2cb29f54565799b753dc0d16db937598b6debd20ef553557bf07ff78560"],
+    ["seedance-style", "gen", "general", "plugins/seedance-vfx/skills/seedance-style/SKILL.md", "28cf91e192d9895cba737fc8dc67368464c251e84cb31ed68c9c02ba69a1cb53"],
+    ["seedance-troubleshoot", "gen", "general", "plugins/seedance-vfx/skills/seedance-troubleshoot/SKILL.md", "17dc9f3bd0f5fa16aad15190cf90f63b7dc3eb3d8a32cf6d76c54ad194a05546"],
+    ["seedance-vfx", "vfx", "general", "plugins/seedance-vfx/skills/seedance-vfx/SKILL.md", "ec18ca95fb6bb0b724f2c9d77b9195944cc1dea6908d030ac8b167dae4c00d70"],
+    ["sideshowroberto/blender-animation", "blender", "general", "plugins/blender-vfx/skills/blender-animation/SKILL.md", "bccd75c2fee156df1077bd3a6b77d5af4c8d1a51b01d5ca5d6d60cb88207712b"],
+    ["sideshowroberto/blender-compositing", "vfx", "general", "plugins/blender-vfx/skills/blender-compositing/SKILL.md", "c3fc149e24ca8909f6a8fb68b2fe5150baa398b5eb516d86597772cac829bb79"],
+    ["sideshowroberto/blender-geometry-nodes", "model", "general", "plugins/blender-vfx/skills/blender-geometry-nodes/SKILL.md", "e2122ba15b0172d1e254fe1b0fd7a8f88177bb50ece599bb988e112ab7f363be"],
+    ["sideshowroberto/blender-rendering", "finish", "general", "plugins/blender-vfx/skills/blender-rendering/SKILL.md", "5a5028182c5489201c49fe4383e497d91276bbb8c5faa51f69190244b8e780f9"],
+    ["sideshowroberto/blender-sculpting", "model", "general", "plugins/blender-vfx/skills/blender-sculpting/SKILL.md", "713f3079897276403c04cc9d402dcd727e10ed5f8de52158df98ab5a7d15e40b"],
+    ["unreal-pcg-automation", "blender", "general", "plugins/unreal-vfx/skills/unreal-pcg-automation/SKILL.md", "b3f66b79c3c9f5475fd88d0c9d56c5b65df0bd1267a1152172c0af0960b3bdc7"],
+    ["unreal-sequencer-automation", "blender", "general", "plugins/unreal-vfx/skills/unreal-sequencer-automation/SKILL.md", "3d052aeb9bb0ef4a7e57cf8edfdef1de0f16a75fafaeef51533ea797396a53f7"],
+    ["vfx-plan", "vfx", "general", "plugins/vfx-core/skills/vfx-plan/SKILL.md", "cd95f84f425e5e0818576015dcb341c115618de12de6b0c1d10156bd997c68a5"],
+    ["vfx-workflow", "vfx", "general", "plugins/vfx-core/skills/vfx-workflow/SKILL.md", "e0f423a092b483d82714ce53e5463af589793935f6c647f48217980cec23e214"]
+  ]},
+  {"repo": "Somiona/OpenVibeModel", "rev": "7b5bf8af8d3b6189adbd0bad1058e39c91b8e728", "license": "MIT", "mention": "README.md", "skills": [
+    ["ovm-body-wardrobe", "performance", "repo63", "skills/ovm-body-wardrobe/SKILL.md", "67bb847f9b231d6647ffe315317182b30eb1f5711ecaa9eea3c6347e53a76eb3"],
+    ["ovm-head-face", "performance", "repo63", "skills/ovm-head-face/SKILL.md", "f2a901b6ef5bad476052c4b0c4007e99793710d0b81b53b4077e1160ccbe933f"],
+    ["ovm-native", "performance", "repo63", "skills/ovm-native/SKILL.md", "21072025871f1635b987595afaaa60ecb28ad8069d313e9f195dbaa0eb9d7286"],
+    ["ovm-native-mesh", "performance", "repo63", "skills/ovm-native-mesh/SKILL.md", "3fde80c9092a16e9e8d2c7e21084048cb910cf1207fcc86abd31c4cc330e4ec5"],
+    ["ovm-review", "performance", "repo63", "skills/ovm-review/SKILL.md", "4bc9c51baad607b68c03238d3245c69aeec279e55fd59e129c9b715f1b2780c5"],
+    ["ovm-rig-deform", "performance", "repo63", "skills/ovm-rig-deform/SKILL.md", "d8481eb0727efe736992fc8efb8ee482662b4aa2f4d99506675bfe7893612d8e"],
+    ["ovm-teach", "performance", "repo63", "skills/ovm-teach/SKILL.md", "e0e9a95e7fe4c4afed07fa3c2e60196a021b290b286382a1297d168afe36d207"]
+  ]},
+  {"repo": "StarboundFang/ai-video-skills", "rev": "d906860c004aabd52566434e242ca9212672a45e", "license": "MIT", "mention": "README.md", "skills": [
+    ["ai-beauty-tiktok", "vertical", "repo63", "skills/ai-beauty-tiktok/SKILL.md", "8ca2fd84b68dc043ac40ae5ffce466d7aa1078ef85fdd221935139c94e51316d"],
+    ["ai-video-forms-guide", "gen", "repo63", "skills/ai-video-forms-guide/SKILL.md", "18939280ab1c05f8a726bfe5c352a90162f839667a09d8efa50b1044e7cada23"],
+    ["anti-plastic-realism", "look", "repo63", "skills/anti-plastic-realism/SKILL.md", "54f9e18cafbccf2397b8d5ca9be2d2fa70e18a1c6203ded0daef07e3f1cd2bd3"],
+    ["astra-prompting", "gen", "doc63", "skills/astra-prompting/SKILL.md", "2b6e0bd78db2fdae947c0bec58b0c1b84fad8812039146dec5847e8ce6b27a26"],
+    ["digital-human-delivery", "performance", "repo63", "skills/digital-human-delivery/SKILL.md", "98b5f2c7d40a16285dd7e6bc6c61a07eeca2be30f42ea6751cfe185d80333162"],
+    ["gym-mannequin-videos", "vertical", "repo63", "skills/gym-mannequin-videos/SKILL.md", "486729bdfc905ce44e1840674ed584edbeba7caffd6a0aec92f3772f08fa5674"],
+    ["kling45-anime-action", "gen", "repo63", "skills/kling45-anime-action/SKILL.md", "abb592ee5277cf10c6846b1afe66ae0e135a07127a610ef590844d5aced4226c"],
+    ["livestream-clipping", "vertical", "repo63", "skills/livestream-clipping/SKILL.md", "c9e7f33f20b651e04ea91eccb0ae92fb862773e0b24ca15923cdfbd83785400f"],
+    ["minimax-h3-local", "gen", "repo63", "skills/minimax-h3-local/SKILL.md", "6f91d9d752022c9999516692771f3a1ce2b907730dde15fedf894a511a20b27e"],
+    ["outfit-change-benchmark", "qc", "repo63", "skills/outfit-change-benchmark/SKILL.md", "71b37a56d4b05b5f1a394bf26dc32312cedb7c4cdf406b0a91cb8a41abb58130"],
+    ["realistic-six-slot", "look", "repo63", "skills/realistic-six-slot/SKILL.md", "3f284620708a375a68cbdfe497af50f5d6bc887411839be151175bbbac0c550c"],
+    ["story-studio-pipeline", "story", "repo63", "skills/story-studio-pipeline/SKILL.md", "d510d306693955c0e1f7f01b4dd0a967b7396a6afafbb4141b47928f40de2118"]
+  ]},
+  {"repo": "stephanie-yuanyuan/astra-tennis-replay", "rev": "60c75765e5275318c39cfae9757b793faa097b8d", "license": "unknown", "skills": [
+    ["astra-tennis-replay", "ingest", "astra", "SKILL.md", "1565df25cd346fe435224e570a81b221b9ceb998c6bb800bd3c3c10dd1e8c318"]
+  ]},
+  {"repo": "subclip-app/community-video-editing-skills", "rev": "e4939894b19978707e70addbe6ce8db9d90e0bec", "license": "MIT", "skills": [
+    ["3d-family-moment-shorts", "vertical", "general", "skills/3d-family-moment-shorts/SKILL.md", "143a9756824b9e367b435efe7c0ab3daa259bf395e80ddec49b8e94ea953fc3c"],
+    ["3d-myth-short", "model", "general", "skills/3d-myth-short/SKILL.md", "174aa7a4ef81da082ff9d97448cbca7d0d2045d28dba6340b8eefc55f3af9a46"],
+    ["ai-ad-formats", "vertical", "general", "skills/ai-ad-formats/SKILL.md", "09a34e5e4201569e9dd99a2b8765ba0de49318e97165ba314528ae959e1a31b1"],
+    ["ai-camera-shots", "camera", "general", "skills/ai-camera-shots/SKILL.md", "2c55ec624e90484da935e5a91fb410bfe8984e8f5f84a2bfbdbf0bc2a43415da"],
+    ["ai-edit-battle", "cut", "astra", "skills/ai-edit-battle/SKILL.md", "f216e72d540d7f32ee3b7cf368f205cc85c4518146d226fabba020e4acc792e5"],
+    ["ai-illustration-styles", "gen", "general", "skills/ai-illustration-styles/SKILL.md", "5bb73b9b073dc84232aa2b30611eeb157e8608e04ba866d0b1fe3ef64427b353"],
+    ["ai-reaction-hooks", "vertical", "general", "skills/ai-reaction-hooks/SKILL.md", "eb6d240e73f2b1de484b3ce494ad3a5fe54b572b41d864c1493dcd38a31744d6"],
+    ["ai-style-atlas", "look", "general", "skills/ai-style-atlas/SKILL.md", "554f77fda17d625a708471b6ef8c096b1ffe27f49ad962baf7443dfda4bbb7c6"],
+    ["ai-video-editor-cooked", "cut", "general", "skills/ai-video-editor-cooked/SKILL.md", "e8428e65df1388ac4cdb3aec41407cc6b959653a98f93cd003ea57dfd9cf6219"],
+    ["anatomy", "cutaway", "general", "skills/anatomy/SKILL.md", "d7c08f6323b78f6373a6cbbc052a745458bd5fc0bd58e9c9a3748ea9e382544d"],
+    ["anatomy-animation-builder", "cutaway", "general", "skills/astra-3d-medical-animation/playbook/skills/anatomy-animation-builder/SKILL.md", "7a4effba81b5d4f9dc142cb3051fe35cbb672b096d21dcc5b94057e4c77781a0"],
+    ["anatomy-reveal", "cutaway", "general", "skills/anatomy-reveal/SKILL.md", "72dfeb4d23321fc36869e30dfd2af0ff486b9710a1172f1bea5f07d692887cf8"],
+    ["animate", "code", "general", "skills/motion-polish/animate/SKILL.md", "b97d4d8ce346ce7e3f2995dc57b5782530d67d004c18bde98a0bf198b8115003"],
+    ["animation-builder", "cutaway", "general", "skills/astra-3d-cutaway-animation/playbook/skills/animation-builder/SKILL.md", "9eb2a8454c8b1685a0f1276c99071f3e7e1cf834e581f634b6f2af75890682bd"],
+    ["animation-vocabulary", "code", "general", "skills/motion-polish/animation-vocabulary/SKILL.md", "e807ae2a95a8bf7942374a25f9a26b0cdf30e974efee1bb3362acf716b69f910"],
+    ["anime-anatomy", "cutaway", "general", "skills/anime-anatomy/SKILL.md", "0546212daf35eedd7799f33b08a0f84bd8e9a3a82ef053a8f2812adff4766e3e"],
+    ["archify", "city", "general", "skills/archify/SKILL.md", "5f2f1ae777bdd335a2ec51ad7e168a376da3cba76e3a813aca4280f555e47c9b"],
+    ["astra-3d-cutaway-animation", "cutaway", "astra", "skills/astra-3d-cutaway-animation/SKILL.md", "f8dd4e590d496dd551248ca2f66c2f880039cbe1ac2135f3e77a0be382f968dc"],
+    ["astra-3d-medical-animation", "cutaway", "astra", "skills/astra-3d-medical-animation/SKILL.md", "c8772b35be0ef6ca662cd17e2a110fd681bcf99edd7a15057ea3d76d31c3082d"],
+    ["audio-jingle", "sound", "general", "skills/open-design-motion/audio-jingle/SKILL.md", "538888c24d8e5505de9cfa777e701caeff3151af49b8404dcb5333b9ccb2704e"],
+    ["bang-motion", "code", "general", "skills/bang-motion/SKILL.md", "3594e8760c408c779378c1fc919b0faf833362382d30ff0180be88ba684a46cf"],
+    ["bean-head-2-5d-shorts", "vertical", "general", "skills/bean-head-2-5d-shorts/SKILL.md", "642941f02df56c925097190a23a68ebf307bbd065576c664dcee4b1e307b1306"],
+    ["blender-explainer-shots", "cutaway", "general", "skills/blender-explainer-shots/SKILL.md", "d71e9df467926c346917c01ee9ea0ef921fc8565892505a7554f335976089a7a"],
+    ["blender-procedural-shot", "blender", "general", "skills/blender-procedural-shot/SKILL.md", "268c0aef865e7f6a14d4bdf9d9989f0a76863ccc406183e30f16bd5af85689f3"],
+    ["blender-scene-from-code", "blender", "general", "skills/blender-scene-from-code/SKILL.md", "0779aa58ed988ebafed211746f8299d4af852a14077586bb661fccec77272bc7"],
+    ["blender-to-subclip", "blender", "general", "skills/blender-to-subclip/SKILL.md", "88b9e6e1537395b20a531a33636e427c1fe1a1810008d7b53a4b32d3308ea381"],
+    ["camera-angle-prompts-guide", "camera", "general", "skills/camera-angle-prompts-guide/SKILL.md", "0fd67864d86678b783d919fc5aba5b0ce497e9c7a5f513a27f205a32cbfc9527"],
+    ["cartoon-animation", "code", "general", "skills/cartoon-animation/SKILL.md", "b244f9351a3337bcf2639c9fa2e35c6d0b5e46a49a4e5fe92164d9b240b2302e"],
+    ["cartoon-episodes", "code", "general", "skills/cartoon-episodes/SKILL.md", "db97052a13813143409b4c11965846acdb94b5e8085c81ff3eb70c89598e4b6d"],
+    ["case-file-doc", "story", "general", "skills/case-file-doc/SKILL.md", "36d178e3ff4d0b53df84ca1114047f6ee2c972b0bb30919a31a357d73177e3ce"],
+    ["code-animation-styles-remotion", "code", "general", "skills/code-animation-styles-remotion/SKILL.md", "c027cecb00fdb5c3157462fb3a56225bbb1274b2b14ff210f97ae0119791148c"],
+    ["code-motion-styles", "code", "general", "skills/code-motion-styles/SKILL.md", "baab3e820c168e4d7acb2ce22e41b60182e20a1bc24d39be6f6c1d64019f6d71"],
+    ["code-video-recipes", "code", "general", "skills/code-video-recipes/SKILL.md", "576b2ec1fca411a61d1973c36caa738f4a2a5d91ece894168d41ce6fe31d8d97"],
+    ["commercial-pipeline", "launch", "general", "skills/commercial-pipeline/SKILL.md", "841b84b6cecbd3faa6a2c395538591abd951a695957f212e0bf1972ccbf79793"],
+    ["cut-to-the-beat", "sound", "general", "skills/cut-to-the-beat/SKILL.md", "477670eb163581b1c16c53dfe336264b9f4c468a2927409fbd73d500f7457f1d"],
+    ["dark-story-reels", "vertical", "general", "skills/dark-story-reels/SKILL.md", "f549c6aa8009d14d391915fa8842d66c57e2fcca23bc4d07ade5b526d4bae055"],
+    ["documentary-case-file", "story", "general", "skills/documentary-case-file/SKILL.md", "67436ed122fc409177e558d1b23f21f65439b4586d6210c1b39458889c433e7f"],
+    ["earshot", "sound", "general", "skills/earshot/SKILL.md", "7aafc81f0138087a8e78d6ce230bb4f7357a4719450c68d382fda57b47d2bca4"],
+    ["explainer-reel-studio", "vertical", "general", "skills/explainer-reel-studio/SKILL.md", "52700b4efc82d5dc3e3df37f3419bd7c0cea6dbb29e710c56b77db542e16bbce"],
+    ["faceless-channel-video", "vertical", "general", "skills/faceless-channel-video/SKILL.md", "f4c530fd0306bfdec40e6d3f540f0bef0bf16371324bc59c74deb2f66da4630e"],
+    ["fern-animation-3d-documentary", "story", "general", "skills/fern-animation-3d-documentary/SKILL.md", "55e5654765fd3748d61af439ffa8e109784424dfd0ea17e747fe8d8e3da0ce6d"],
+    ["figma-to-motion", "launch", "general", "skills/figma-to-motion/SKILL.md", "8989c6b789e8a6f57e547300dc95d07efadde4fb844b0896818edbc754ad30b6"],
+    ["gbro-collage-broll", "cut", "general", "skills/gbro-collage-broll/SKILL.md", "28591afbd916352d1db3664549e8dbbe14ce13f027fb87a511d4c4f0d25e3e80"],
+    ["higgsfield-to-subclip", "gen", "general", "skills/higgsfield-to-subclip/SKILL.md", "5868a3f6a11f03e11f752667411363d8cc32aa204e0a2d3cc0dab58f656bda89"],
+    ["history-i-guess", "story", "general", "skills/history-i-guess/SKILL.md", "08c744fccd98398445d31ba151c9c8066a443b2a53494813dc140d22d37c8384"],
+    ["huashu-art-motion", "code", "general", "skills/huashu-art-motion/SKILL.md", "78832eb62ad4f31268b7b2434f0464bc7cf6a1a2b69c9c91f11ff600a5930e85"],
+    ["huashu-motion", "code", "general", "skills/huashu-motion/SKILL.md", "9d2a7958b814af7071a48848c82259d5545afff7d710f850fc0786b955213ea4"],
+    ["hyperframes-motion-layers", "code", "general", "skills/hyperframes-motion-layers/SKILL.md", "1b4e643d9414d64f9c83b118593b41011af7e45a84dd30c579dbb29d159e4d1a"],
+    ["improve-animations", "qc", "general", "skills/motion-polish/improve-animations/SKILL.md", "d73e8db7a95d398f7bf43ec0d80986797a3ad3fc7fa4a2d1f3efabb2eabb461a"],
+    ["ink-true-story-shorts", "vertical", "general", "skills/ink-true-story-shorts/SKILL.md", "bd1dd6672c5edd6da5c70d66f2c8a33bc42f896af653c96320294bc6e9d3cacf"],
+    ["long-to-shorts", "vertical", "general", "skills/long-to-shorts/SKILL.md", "f48c7f8a912f663026ead3368f49fb489d82f38f9864016be3aadf326c6093f8"],
+    ["manim-composer", "code", "general", "skills/manim-composer/SKILL.md", "39ca2c78fcc8398719fd4d9534a6d4946d38dff5297b137a4a8f055836eef3b8"],
+    ["mg-styles-15", "code", "general", "skills/mg-styles-15/SKILL.md", "db4815dc49bbc6bd87578133309ffda5eed15fe9a88d0fd2f32eec7783f894f1"],
+    ["mockup-device-3d", "launch", "general", "skills/open-design-motion/mockup-device-3d/SKILL.md", "13fcfc7524065fe7990ae50ee33a9b5de8ef4dad446ce60a3061a87bc4f3206b"],
+    ["moment-reel", "vertical", "general", "skills/moment-reel/SKILL.md", "ea3d67e3b476bc5d3c56a5222e7009b9ad3cd5be00831fc68f539cab7d38c342"],
+    ["motion-design-principles", "code", "general", "skills/motion-design-principles/SKILL.md", "8922b4e8c83a9f409b11b8571824aa693cdef8ade982af6535b2dc0466337c8c"],
+    ["motion-design-studio", "code", "general", "skills/motion-design-studio/SKILL.md", "2dbb243d630a7fd2bd8a8eb203695ac5db0f13b69b75e1da222209d0042d5b2b"],
+    ["motion-frames", "code", "general", "skills/open-design-motion/motion-frames/SKILL.md", "f83b423f1f2315ce5f4ea2129d893ff3959b7a23993b1e3b2054fffc2194ff7d"],
+    ["motion-graphics-skills-pack", "code", "general", "skills/motion-graphics-skills-pack/SKILL.md", "aa98658d2e9109a47f1b2ef7bff836ac812e436d6588fccf945d301017468180"],
+    ["motion-polish", "code", "general", "skills/motion-polish/SKILL.md", "00dbae4861b0968cd7ac0aa4cfcc4ab8ad07aabc00d3cbcc84cf2d7238b71385"],
+    ["motion-reel-studio", "vertical", "general", "skills/motion-reel-studio/SKILL.md", "e213b8801a6c60cb733d573539d95d0569235e23ff9f2ada30b4487a595699ca"],
+    ["motionmaxxing", "code", "general", "skills/motionmaxxing/SKILL.md", "7aa89565948c8e2def64d4abdddb3381508a436bfe8a7b0a56170af622ff5038"],
+    ["old-problem-short", "story", "general", "skills/old-problem-short/SKILL.md", "dbda58aec9f5f3824b4803bf0994df386e6a4760687c2e008439fbe8bce7b4a8"],
+    ["open-design-motion", "code", "general", "skills/open-design-motion/SKILL.md", "51d192aa2e121f22c13b31bd6a7f4eb20f82709d6372d09c62155b99f625a59a"],
+    ["paper-cut-motion", "code", "general", "skills/paper-cut-motion/SKILL.md", "79ba74d37784c440ead7a8a935e3dcde562129bec702e337984161f8d4fb3d68"],
+    ["perfect-loop", "illusion", "general", "skills/perfect-loop/SKILL.md", "d658ef4ee6ceb5962ee88a79bda62a3ac41ea771e25a2de79665976087dde806"],
+    ["pixelfx", "vfx", "general", "skills/pixelfx/SKILL.md", "8b44a2c493cbe3e3f576c47b80ff84f200456d867e78c33546b9d60709ab0172"],
+    ["popup-book-studio", "code", "general", "skills/popup-book-studio/SKILL.md", "84f9cc9e754b5a5bff5c397850e5e5745a02a71521adfe628b602d8037d6ac80"],
+    ["pr-to-video", "launch", "general", "skills/pr-to-video/SKILL.md", "0b3ccdf8514f4e501804c09bdfab0a3f1f9a1a14525695eb9466b2f107d9c3b7"],
+    ["ps2-sitcom-shorts", "vertical", "general", "skills/ps2-sitcom-shorts/SKILL.md", "6e2cb8b72e427ba6f43b1d89fbfd9bebe966d2e4ea3ff1a6416c7054ffa4f308"],
+    ["r3f-physics-and-effects", "cutaway", "general", "skills/r3f-physics-and-effects/SKILL.md", "827b3c088cc50c1780abf8703b9a64b6f51008fd3bbc2cc1b73d89b12764ddba"],
+    ["reanimate", "code", "general", "skills/reanimate/SKILL.md", "9b79bc11f4d6ff776c197fade74732054e9556c222ab8a3ba85c586ee79eca64"],
+    ["remotion-motion-layers", "code", "general", "skills/remotion-motion-layers/SKILL.md", "1a04557d61f4ff290ba61e1474a8ea3e7020a347f132b778b0886a6176ca0f8b"],
+    ["review-animations", "qc", "general", "skills/motion-polish/review-animations/SKILL.md", "5b41985704716bff3ed8d780339a932788b30fbcab899131b15bd0c3c257adc8"],
+    ["riddle-studio", "story", "general", "skills/riddle-studio/SKILL.md", "7e4756d93a9033635a24537513aefec85835a09268a77f4cd65257b744969217"],
+    ["rough-sketch", "cut", "general", "skills/rough-sketch/SKILL.md", "46c5a51023ef5ca4094dee51b7b373f9ba6e1bdd326cbd8c7c9b605cf314a3a7"],
+    ["science-shorts-studio", "vertical", "general", "skills/science-shorts-studio/SKILL.md", "adec756dc5bbbecd68fe5bea45441354c660136083fc2cd1da508ded675520b8"],
+    ["screen-recording-polish", "launch", "general", "skills/screen-recording-polish/SKILL.md", "d5807407b1c950fa76ea73c5a5ceda1e54bddaa1063690da785a29a7b960d06b"],
+    ["sprite-animation", "illusion", "general", "skills/open-design-motion/sprite-animation/SKILL.md", "131641805839777f58da70ac4a9d3121c71f3126fea7ce1ae49c1ba406c516a3"],
+    ["stickfit-reel", "vertical", "general", "skills/stickfit-reel/SKILL.md", "5469c3c31953149166a6605c4a7b90cb1c4a6e9deb712ca57308f303929c22cf"],
+    ["stickman-video-director", "story", "general", "skills/stickman-video-director/SKILL.md", "c4f56c3b0efbc811612832d181fd653cd250572eaf1975a5f061e721cfabd8b5"],
+    ["stickman-whatif-studio", "story", "general", "skills/stickman-whatif-studio/SKILL.md", "fd8a22932077d2006b18857bc7fe9041018bf135ce952a830d2de48231476c4b"],
+    ["story-video-studio", "story", "general", "skills/story-video-studio/SKILL.md", "dc9d410daaf36f4d3cc31a4249c186baca859818b3117e66c6b378d100051f74"],
+    ["threejs-3d-scenes", "web3d", "general", "skills/threejs-3d-scenes/SKILL.md", "0cc2c8a8ce202821ecf386987c1915e98b377ef341dcb8a2546290ce0ac358e8"],
+    ["transitions-dev", "cut", "general", "skills/transitions-dev/SKILL.md", "dc3ab5cf84be94c63785943be2124e12e3d5e179938262a6467d0165906eabb8"],
+    ["trendjack-animator", "code", "general", "skills/trendjack-animator/SKILL.md", "5bfc3163cfef45b73ac5aa3eff8b0f333e5c271871cc6a6460f63b27f4b7b21e"],
+    ["tvhead-story-looks", "story", "general", "skills/tvhead-story-looks/SKILL.md", "b9e6a4615c853bab9acd9b29362508b8e55caa311dd9e1e351974d4a2a7398dc"],
+    ["ugc-ad-director", "vertical", "general", "skills/ugc-ad-director/SKILL.md", "16008bec782ad68bf599fbd687b6a107ea5aca471ae4d5dbaff30f4ed2f8aa69"],
+    ["ugc-ad-engine", "vertical", "general", "skills/ugc-ad-engine/SKILL.md", "b7ddc55f686a9600512bc99c83f567dc9c2c43bf34a88e351bdf7b0b5b8311d8"],
+    ["video-breakdown-remake", "ingest", "general", "skills/video-breakdown-remake/SKILL.md", "175b66345f434f179ced04ec002a3c0222bcda3bd4795610018af4551e99d75b"],
+    ["video-explainer", "story", "general", "skills/video-explainer/SKILL.md", "3270ce2d76a07e7374849f63b29752005af7a3fac9d29b4efe4619f95bdfb505"],
+    ["video-hyperframes", "code", "general", "skills/open-design-motion/video-hyperframes/SKILL.md", "80572c58f1d793039f0c36dbb4a177660f92f350159ff3f3d5ce7c2f9b290395"],
+    ["video-shortform", "vertical", "general", "skills/open-design-motion/video-shortform/SKILL.md", "434562315f1f8b0869356bb90a739b13995f5a1b7f81ab1d5ba5596eea2c3b20"],
+    ["vox-explainer", "story", "general", "skills/vox-explainer/SKILL.md", "0a8b484116dd968dc7e770d78976279d2431b3ca9987d815e659f3b6dc979673"],
+    ["vox-map-animation", "travel", "general", "skills/vox-map-animation/SKILL.md", "703777571fe47ce03fca69a066ef1cbd95964f7d840f722f46bf87ae4b742bb4"],
+    ["wan-animation-styles", "code", "general", "skills/wan-animation-styles/SKILL.md", "46ac974e4125b8b7e661c4ebb8ca59a7b6775f3fbdea5008fbfeb0cc1ec7a612"],
+    ["whatif-3d-studio", "code", "general", "skills/whatif-3d-studio/SKILL.md", "6db4d9830e82649ff72e1b99e9098dad71a194ae7ff56c850145290e5c94d919"],
+    ["zack-d-films-ai-video", "gen", "general", "skills/zack-d-films-ai-video/SKILL.md", "76783130e8b701350cc254ccee33548ef9846aedcf5899622e5febf2ab21caf7"]
+  ]},
+  {"repo": "sunxiayi/make-blender-education-video-skill", "rev": "8fcc2095d0b55a9fef06d920457a9fa32a4cf568", "license": "MIT", "skills": [
+    ["make-blender-education-video", "cutaway", "general", "skills/make-blender-education-video/SKILL.md", "e378de9906b46902096259825f2bf9faf6bfec7d6c702549a7ed37813c17f2f7"]
+  ]},
+  {"repo": "supplefrog/agent-sync", "rev": "d6a92213b9d49032cfeb416e86b5def5a12956d6", "license": "MIT", "skills": [
+    ["sequence-director", "cut", "doc63", "skills/sequence-director/SKILL.md", "cbb77986cda0c35ddb0525f6b9febbcc9bd139832eb354632bee90595068ff2c"]
+  ]},
+  {"repo": "systoai-design/astra-animation", "rev": "5edb3b06d7ddf9f2731733c50473e9e07e21ff61", "license": "NOASSERTION", "skills": [
+    ["astra-animation", "launch", "doc63", "SKILL.md", "4a86939e188b8d255135153a8306100375ed0f124d438a7435bf7aa85741fb26"]
+  ]},
+  {"repo": "Tes-90/Cinematic-3D-Skill", "rev": "88ecaec87cb011ef41916a96a7a5c50585fb8485", "license": "ISC", "mention": "README.md", "skills": [
+    ["web-cinema", "web3d", "repo63", "skills/web-cinema/SKILL.md", "c96160e9abe45eeb47d926fd567c66e4f020ac7e661370eaa62f10c04b8ef716"]
+  ]},
+  {"repo": "ThaddeusHackz/THE-AI-VIDEO-EDITOR", "rev": "45ca100fb0f185cffa33df0450d3ba4c96795111", "license": "Apache-2.0", "skills": [
+    ["character-ik-lip-sync", "performance", "general", "skills/character-ik-lip-sync/SKILL.md", "86cd1cf0c0e8c24fef321c012b14144ac230bad23caed4fd87cc6768ffeebf30"],
+    ["cinema-studio-4-camera-craft", "camera", "general", "skills/cinema-studio-4-camera-craft/SKILL.md", "c0fb0863ec553e8b0ecd43738479fd96129e4b8d3419e7fc81f5d2bd8b5cbf7c"],
+    ["cinema-studio-4-presets", "camera", "general", "skills/cinema-studio-4-presets/SKILL.md", "78e63e37f6e43d01f7d3ba8fa4a31cdb76736b70796787db3408da0ca1feb6df"],
+    ["cinematic-3d-vfx-cgi", "vfx", "general", "skills/cinematic-3d-vfx-cgi/SKILL.md", "6369e75f7d432223409a4b53689f7517a3812910bf87dd1f047c869d288560ee"],
+    ["embedded-captions", "captions", "general", "skills/embedded-captions/SKILL.md", "983a4e61310d05c4a5c5a4fff2262c24ef1929478831e3afb76b0ab584b09bce"],
+    ["floorplan-walkthrough", "city", "general", "skills/floorplan-walkthrough/SKILL.md", "895949eb3ce9643711af98f55a14a674f24b910df6d65088e4a9ede69728ae75"],
+    ["hyperframes-audio", "sound", "general", "skills/hyperframes-audio/SKILL.md", "daf3250390426ef096a7d2f71082919418099decbd1f31288640a43b43c7e293"],
+    ["hyperframes-keyframes", "code", "general", "skills/hyperframes-keyframes/SKILL.md", "d6484e8367ed522f2a89af9ec30ae3cd86ae243b5a23c5ab00a7a682e3d1a791"],
+    ["motion-quality-gates", "qc", "general", "skills/motion-quality-gates/SKILL.md", "a10bdd59d5154611b1d68ee1dff4c7c57db48f4fb51662b9edea9269998914c4"],
+    ["nle-video-editor-pro", "cut", "general", "skills/nle-video-editor-pro/SKILL.md", "e1a9a1758a11e9f0eb512f261c26785f39d3f6c7767ef6e841e959c7bcf2af64"],
+    ["nle-video-editor-pro-additions", "cut", "general", "skills/nle-video-editor-pro-additions/SKILL.md", "05f4e5a18a45a9b5b65c22a219847d7c324e12914e605d517289367da5a67dd9"]
+  ]},
+  {"repo": "TheAngryPit/TheAngrySkills", "rev": "3a884cc8b984dcf61566fdf1e45c504b10563607", "license": "MIT", "skills": [
+    ["video-frame-review", "qc", "doc63", "skills/engineering/video-frame-review/SKILL.md", "60a6977e277b0f9cd584fe09e0eb92fc5bfb2e712d54a21d2a23c01a2a85d873"]
+  ]},
+  {"repo": "theheavenlyd3mon/hermes-profiles", "rev": "848635cc85293d0f30027d2f4c261aa095b2d51f", "license": "unknown", "skills": [
+    ["blender-automation", "blender", "general", "profiles/creative/skills/creative/blender-automation/SKILL.md", "386d6e45a467447645bd24aeccccc3e442890efdc08ee999573c1fab6fc913ea"]
+  ]},
+  {"repo": "TheMarco/claude-music-video", "rev": "91f2d7c9e5ad8f7af3c6504f64d104c4488ebf0a", "license": "MIT", "skills": [
+    ["music-video", "sound", "astra", "plugins/music-video-generator/skills/music-video/SKILL.md", "4d7b2df0249083b2e508db8382fa483717749f65a5d4de5d80149783d35491a4"]
+  ]},
+  {"repo": "theSamPadilla/montaj", "rev": "a14f9841b2807895f784b25f35ee7431235ecb61", "license": "MIT", "skills": [
+    ["ai-video-generate", "gen", "general", "skills/ai-video-generate/SKILL.md", "d591d59df9becf8c02b0dc281f4f1b5c08748591babd97b88c2efd127cb0cf49"],
+    ["ai-video-plan", "gen", "general", "skills/ai-video-plan/SKILL.md", "68e272b2d390dec7b1903f9cc81005a1a16854f35d884d6470ee0e5ba8a6d07c"],
+    ["camera-vocabulary", "camera", "general", "skills/camera-vocabulary/SKILL.md", "ef92bd60197c022ae4437edfeedc44bd36502fa6215338f15a67584fde518541"],
+    ["edit-session", "cut", "general", "skills/edit-session/SKILL.md", "0f7d12d887018449ad3c9ac3f980ff8fa8084c8d8237a7d95dd6e3748f8b6dd1"],
+    ["editable-text", "cut", "general", "skills/editable-text/SKILL.md", "0f92f0202f7d436f53d38097f7356e417b511c018f5feb1ee984bc0367dcdd89"],
+    ["montaj", "cut", "general", "skills/SKILL.md", "6c0e0a6a546fceda8ab9aae2bac5c5de953befc58a464611f8666f2d7e8c7660"],
+    ["overlay", "cut", "general", "skills/overlay/SKILL.md", "fdb4c6e5aa82af16dc07c5f90c6c647eea680b600c9b8c23d2e06b71b9c7846d"],
+    ["select-takes", "cut", "general", "skills/select-takes/SKILL.md", "a164c46c4bac2b32ba9c4ff70e3cf8e83cef9ea6f7a18d4cbc561167edb3760b"],
+    ["speech-edit", "sound", "general", "skills/speech-edit/SKILL.md", "ce4844b12d10fb6700ee962b501265fbffaacc699dcc9c5bab376dcd3333cee6"]
+  ]},
+  {"repo": "tinchak0207/Eimu", "rev": "9c3e58ceec890f26e266ca9c573821df5e8eac13", "license": "AGPL-3.0", "skills": [
+    ["astra-ad-studio", "vertical", "astra", "skills/astra-ad-studio/SKILL.md", "78d6da80bb5a7e3b19f7f388893dc3a4ae01b5206c6fc4837feb6453fe5cb149"],
+    ["blender-director", "blender", "astra", "skills/blender-director/SKILL.md", "f8eb13eb410a94387c64135d83213a5458deaefdc4cf78cf3757d5b82ce5a679"],
+    ["editor-audio-first", "sound", "general", "skills/editor/audio-first/SKILL.md", "16c7e64fa91070438df102621f99d905ce3ad34be70b1f2a85ac390804466aa2"]
+  ]},
+  {"repo": "TomGranot/faceless-channel-factory", "rev": "2ac9756965fe6ec5cc31f7a5a406ac6d09cc5eb8", "license": "MIT", "skills": [
+    ["create-faceless-channel", "vertical", "general", ".agents/skills/create-faceless-channel/SKILL.md", "343811dfa0bc5ccc9b42aa840f0830477105b534e008e81816c1ec0621a55def"]
+  ]},
+  {"repo": "travisebill/minimax-plugins", "rev": "4b23c02cfa2be3f11511a080381cbf0dfcafd7a0", "license": "unknown", "skills": [
+    ["three-kingdoms-music-review", "sound", "doc63", "codex/marketplace/plugins/three-kingdoms-focus-studio/skills/three-kingdoms-music-review/SKILL.md", "bb8e4c3b83cd06fa083892ae5c01ca885f5f2f513536c45d090c67a42fd9f24a"]
+  ]},
+  {"repo": "Triple0cta/image-to-3d-blender-skill", "rev": "4b778947a018de608550dcd04e6a18fe49c40847", "license": "MIT", "skills": [
+    ["3d-reconstruction", "model", "general", "skills/3d-reconstruction/SKILL.md", "bad07fe6367a07da95a13a2150c55cc18df22bf1f110584418179a4721651fa9"]
+  ]},
+  {"repo": "TripoGrowthLab/vibe-3d-router", "rev": "ce982d523c6a48bbfbbd5e5319e38c4d59cdb3f8", "license": "MIT", "mention": "README.md", "skills": [
+    ["vibe-3d-router", "model", "repo63", "skills/vibe-3d-router/SKILL.md", "e6c4da8a554b3f16aa97cc2d1f00f1fcb3cf281eadc9f0388ef755bd9383e44f"]
+  ]},
+  {"repo": "tue0111/code-motion-video-skill", "rev": "831a9670a92c401cb7638d8ac9222cdeebb730c1", "license": "unknown", "skills": [
+    ["code-motion-video", "code", "astra", "skills/code-motion-video/SKILL.md", "5d8e87dde7f927a8436b746723cd052e5ed42c013c78cf86ceeb0e1d98fd3689"],
+    ["film-craft", "story", "astra", "skills/film-craft/SKILL.md", "57f9e82aeca98f47c341cafb3e2a8b9a54bc8cd03a26173bfcc1d0be40dcf183"],
+    ["t1to9-film", "story", "astra", "skills/t1to9-film/SKILL.md", "88d6bd0c6ba92ab9ce111aed586098cd71c19a7b7596521f730e7ab2f374bd8e"]
+  ]},
+  {"repo": "universal-ai-film/universal-ai-film-director", "rev": "052d6cf731f31a9ea2e37f6b6174feb5bb5cd662", "license": "NOASSERTION", "skills": [
+    ["film-cinematography", "story", "general", "skills/film-cinematography/SKILL.md", "be46a04d36c08f38b6cc27fe2ae8e413f65da9af54d5ef6d2fdf2ddea3012dc3"],
+    ["film-continuity-qa", "qc", "general", "skills/film-continuity-qa/SKILL.md", "fd476473e9c91c2e071e86ae86d8d1839c5b0c54f188bb49a15dcfe1eec2fc78"],
+    ["film-sound-direction", "sound", "general", "skills/film-sound-direction/SKILL.md", "5ba8a5f27285dd6d6d30e7b2c5829be99ea48ff7ef466a6bbd3c5fcb4d719692"],
+    ["film-storytelling", "story", "general", "skills/film-storytelling/SKILL.md", "4f0f26e0f142e128c6f96e9e5a67b40c8ca2b1706bdae144d746cec7bdf50296"],
+    ["film-video-production", "story", "general", "skills/film-video-production/SKILL.md", "45124a94b031501f2ad22a8b487ff063da5d7c3a96ca5d3424d6283c9438ab1f"],
+    ["film-visual-direction", "story", "general", "skills/film-visual-direction/SKILL.md", "42e9a6557d2fda1bf7f22efba05302473db0c277349cf5d7514142278dffb39c"],
+    ["universal-ai-film-director", "story", "general", "skills/universal-ai-film-director/SKILL.md", "52fb96611d2908ab06193ef29e72d5641c568400d778f6bbd2e87a4321320511"]
+  ]},
+  {"repo": "usedhonda/blender-image-to-3d", "rev": "9d6d85e173d9ca2838fd6d038f17cf1543d02591", "license": "MIT", "skills": [
+    ["blender-image-to-3d", "model", "astra", "skills/blender-image-to-3d/SKILL.md", "ab5e4be7da85f14fd6597816a1d5fe1db4d8186354234f4138b1b2fb9cd62576"]
+  ]},
+  {"repo": "vaportown/vapor-content", "rev": "43643825909d603c3e4f06f1e9ec85eca18a7c12", "license": "NOASSERTION", "skills": [
+    ["vapor-video-explainer", "story", "astra", "skills/vapor-video-explainer/SKILL.md", "235125d6d83a2a49803ffcd21537390ab56f268851406401b8e32f30c5043ab9"]
+  ]},
+  {"repo": "victortassinari/claude-skills", "rev": "00fec44254630ae66af02974e640bc093cdc0a70", "license": "unknown", "skills": [
+    ["avatar-3d", "performance", "doc63", "avatar-3d/SKILL.md", "3bdd2d1f9ed0e5eba119466542e0b15f1395e0f85d07e1c55e92333703cac4e9"]
+  ]},
+  {"repo": "viewgum/gpt-6.3-video-script-skill", "rev": "0bef131e1112eab65acf2534a88e66456a5120c5", "license": "CC-BY-4.0", "skills": [
+    ["vertical-video-script", "story", "doc63", "skills/vertical-video-script/SKILL.md", "8c813170a5379acbc9171c8208f328956e0708a810f15801601f2db13d29af7a"]
+  ]},
+  {"repo": "viewgum/skills", "rev": "88f75b83ff38e69446d8ea131d1fd174fba395b3", "license": "MIT", "mention": "README.md", "skills": [
+    ["deslop-script", "story", "repo63", "skills/deslop-script/SKILL.md", "db05ea9dd54c79e45c2c8a2a8d9be22028d7a06eab341d6ec8c736d6262e7d10"],
+    ["hook-check", "vertical", "repo63", "skills/hook-check/SKILL.md", "63a55d056e7b9059205a8bc63534fd1c46559357e655ebf54f98c1d3847cf77e"]
+  ]},
+  {"repo": "Vincentwei1021/video-shotcraft", "rev": "16e66b021d9d33096c06a45afcfe5615e581dc72", "license": "Apache-2.0", "skills": [
+    ["video-shotcraft", "story", "general", "SKILL.md", "22be36b6b58a2a9c7af041179b5fa1af4aa89e89e255a9683cc2f5b7ed966dba"]
+  ]},
+  {"repo": "Vincentwei1021/video-talkcraft", "rev": "7fa5bccc20acbd34407733c5c94224068bde26f3", "license": "NOASSERTION", "skills": [
+    ["video-talkcraft", "story", "general", "SKILL.md", "f813fdeb45ec61e7b453e2f51205f6eb9a1e29a8999cbd6f5b47907fefbe390c"]
+  ]},
+  {"repo": "visualxintelligence/motion-tools-and-skills", "rev": "a3aa6c9f6bec217d75f8028e56e47ef68f6effea", "license": "MIT", "skills": [
+    ["ai-cinematic-broll", "cut", "general", "starters/marketing-videos/.claude/skills/ai-cinematic-broll/SKILL.md", "91762437f5bdf3f25d1b1c876b549b97dac5f626aa7e44cbeac2c5b2d57a0dd4"],
+    ["animate-human-and-robot-hands", "performance", "general", "skills/procedural-film/animate-human-and-robot-hands/SKILL.md", "939cbd321c97da3ccd7f0d90c2911ddcb04354108f61c8a06d8143899b40ae17"],
+    ["block-first-person-camera-motion", "camera", "general", "skills/procedural-film/block-first-person-camera-motion/SKILL.md", "cb5a1421d72986148c5571b334e4a727b256add15275f77ac8ffdfd7e9c92729"],
+    ["build-sequence-film", "cutaway", "general", "engineering/skills/build-sequence-film/SKILL.md", "ef0f995c549cb17bc8366a94a1d9af279b9ae47552d93938c627077c4e4aa8c4"],
+    ["camera-cinematography", "camera", "general", "skills/blender-art-direction/skills/camera-cinematography/SKILL.md", "0838fe51a882af69b47d598b09ef3c921852e498a394d35b793d607826e43ece"],
+    ["cinematic-previs", "story", "general", "skills/ai-camera-control/skills/cinematic-previs/SKILL.md", "d89a98c711b0fd33bce4bd68231673f8a9a63111182673fa3d43d0e6568f98b3"],
+    ["cinematic-video", "story", "general", "skills/cinematic-video/SKILL.md", "ff9e3be55d6a31229085d174e947de9bf81f644bf3ac2059f8c52af21c5fdeb6"],
+    ["control-camera-lenses", "camera", "general", "skills/threejs-scene-fx/control-camera-lenses/SKILL.md", "1fbe61783d1d09401999b8e6132ac60db9bd8fcf8545e3b9f4d4421de25bb53f"],
+    ["design-motion-for-shot-transitions", "camera", "general", "skills/procedural-film/design-motion-for-shot-transitions/SKILL.md", "142e561398721d0e2b5a634a5fee8fc171cafe43983367c656bdde0da8018716"],
+    ["design-spatial-ar-readouts", "camera", "general", "skills/procedural-film/design-spatial-ar-readouts/SKILL.md", "64396de97f76fb9c288ee0b545824908bc12b2345bfb94778d4ff73639e05ef7"],
+    ["device-3d-stage", "launch", "general", "starters/marketing-videos/.claude/skills/device-3d-stage/SKILL.md", "10ce4035b72f127bae7f65366bb39cd8af40a2b310b94a9da02c60da3154d19d"],
+    ["diagram-animation", "code", "general", "docs/guides/iart-motion-fundamentals/diagram-animation/SKILL.md", "eb4aebe125e1f70608cf365670a618907d5c8f1229e184cdd4e32fdc34a7a8fb"],
+    ["direct-procedural-short-films", "story", "general", "skills/procedural-film/direct-procedural-short-films/SKILL.md", "5242fe87fd5e593b64b000ece980b9646b3c38a5d92f2cb6190cd992430dd423"],
+    ["edit-video", "cut", "general", "starters/herk-edit-kit/.claude/skills/edit-video/SKILL.md", "ec14d6c9dafc58a965ec12754f8f6c9f59cc8504afe64fbbcdb2a01a031bf897"],
+    ["evidence-story-script", "story", "general", "skills/video-production-skills/skills/evidence-story-script/SKILL.md", "61b2b5305b09a9554ef4dc51a86674bb4165594c8726fcc15b70682970b6159e"],
+    ["explainer-motion", "story", "general", "skills/video-production-skills/skills/explainer-motion/SKILL.md", "63c44e7162c3f32193ac25c5785038fd68590fa9ae465d3edc5ebd5af90c067d"],
+    ["explainer-video", "story", "general", "skills/explainer-video/SKILL.md", "7171d653640d722139f234890e51aa3544d14a39175c0120f29b662dc4abc75f"],
+    ["generated-broll", "cut", "general", "skills/video-production-skills/skills/generated-broll/SKILL.md", "872806c794860b2231d35d32a3f2cba6915e7dd3bbc65c530b668803d424b43a"],
+    ["html-explainer-video", "story", "general", "skills/html-explainer-video/SKILL.md", "19520ea21b06b7039e44e97832b26fe1fdf0c799a119c55f622e333d9d2c584a"],
+    ["hyperframes-video-beats", "code", "general", "starters/herk-edit-kit/.claude/skills/hyperframes-video-beats/SKILL.md", "c0f13d7b38581cdacf27a453f8f2b9e9021b9fa069931b57c1055ba5ba8ac2c3"],
+    ["isometric-animation", "camera", "general", "docs/guides/iart-motion-fundamentals/isometric-animation/SKILL.md", "7ef259e68a5167463ec991417ad6ce86d5aa056a9cd32bfc3ded6c484afdbf77"],
+    ["light-photorealistic-threejs-sets", "look", "general", "skills/procedural-film/light-photorealistic-threejs-sets/SKILL.md", "65dcc06c09fefe1cd46d070e59efeb304c80bb25412cf45731fa4d2adfbb6199"],
+    ["make-a-video", "code", "general", "starters/herk-edit-kit/.claude/skills/make-a-video/SKILL.md", "ea1cf3faabea38f11b122324fe13f53b73ec8b3c06a793d084c5294e17fcf9c1"],
+    ["motion-from-reference", "code", "general", "starters/marketing-videos/.claude/skills/motion-from-reference/SKILL.md", "9aefc0d7ba6a0b41e4d72d39d882d9d1bf59c25322baf6ae79ebe73c5cfa8cf3"],
+    ["motion-graphics-music-video", "sound", "general", "skills/motion-graphics-music-video/SKILL.md", "b29b9ca9eb7b9a8c81d14b71b66d876c3263f86c6ab781f03ba8f58cfa47d933"],
+    ["painted-animation", "code", "general", "skills/painted-animation/SKILL.md", "c14428f8293bf78cb885b4df5531f1268c7dc4aa137aee608d10e2353405dbc3"],
+    ["project-surface-dot-grids", "look", "general", "skills/procedural-film/project-surface-dot-grids/SKILL.md", "766924eeebd99d74483a4840a7a135befc8b93e46e7281948e7ca821031aee81"],
+    ["remotion-marketing-video", "code", "general", "starters/marketing-videos/.claude/skills/remotion-marketing-video/SKILL.md", "b13fa94f1f2137ee06be8d531a7ad89fd200c3459c623480094ba23f637c0be9"],
+    ["render-eyewear-and-lens-distortion", "camera", "general", "skills/procedural-film/render-eyewear-and-lens-distortion/SKILL.md", "58086d0c58b14e3b33c1b64995b0336a08714e3c49338adbf4e060f856fd6dfe"],
+    ["saas-motion-video", "launch", "general", "skills/saas-motion-video/SKILL.md", "bbed3fd512fa697de372ce4ed4be471fbe7801da2a7d5817daad732c4c173fbd"],
+    ["video-audio-stack", "sound", "general", "starters/marketing-videos/.claude/skills/video-audio-stack/SKILL.md", "131ba9b63b6cdb230ffd34af28a20010eeea081b250da8d9f8adfc7c16b8f4ea"],
+    ["video-reference-study", "ingest", "general", "skills/video-production-skills/skills/video-reference-study/SKILL.md", "52bcd378c6dbcd48541ddd8e2a5b6cf3628fad8b4e6fca950eec684d471b643a"],
+    ["video-release-qa", "qc", "general", "skills/video-production-skills/skills/video-release-qa/SKILL.md", "a230273746419c964c9f481b3c746af8509e4fa13e0dc1cbc8d17ad1d6d31987"],
+    ["video-shot-planner", "story", "general", "skills/video-production-skills/skills/video-shot-planner/SKILL.md", "fdbd8fa01fe3bb46fe672032958819470a3a95a07e06e4726a1064cb4b73401e"],
+    ["video-source-index", "ingest", "general", "skills/video-production-skills/skills/video-source-index/SKILL.md", "6abf1cad402983dba46b9c51456b35631a9cdc6b02ae4bb2aacb1a2177eae7e1"],
+    ["video-storytelling", "story", "general", "starters/herk-edit-kit/.claude/skills/video-storytelling/SKILL.md", "83c3f54825fcad42f946bb8af28d7ea540c065e67e22f2b63962cc8056441129"],
+    ["video-workflow", "code", "general", "skills/video-production-skills/skills/video-workflow/SKILL.md", "873078a9460a295982492c936b58d470c6460da5e0868da93a2a918cf0eba26a"],
+    ["visualxintelligence/animation-vocabulary", "code", "general", "docs/guides/emil-kowalski/animation-vocabulary/SKILL.md", "203cad38a023f45a72cb071878405bc17ed40aee964ee643c227609c5ef08afe"],
+    ["visualxintelligence/blender-director", "blender", "general", "skills/blender-art-direction/skills/blender-director/SKILL.md", "ba10ae3243590f94fb114b6cb1e476f8f0510f0a99de100e8c14651d081bc008"],
+    ["voice-subtitle-sync", "sound", "general", "skills/video-production-skills/skills/voice-subtitle-sync/SKILL.md", "b8ff9ea1af20146554cd8caf52427b28ec9df98928007f77336fddccdd64d7df"]
+  ]},
+  {"repo": "volcengine/mediakit-cli", "rev": "c22061de2d74c6abaed775f88debdb1eceb45c96", "license": "MIT", "skills": [
+    ["byted-mediakit-audio", "sound", "general", "skills/byted-mediakit-audio/SKILL.md", "7de60d523ba0111455d92d8917052dc9b5489216156073222136400b3b4782ff"],
+    ["byted-mediakit-editing", "cut", "general", "skills/byted-mediakit-editing/SKILL.md", "670e02da6df088460472fb8fbdac118c17f8933dad3fd68c5623cec75d4dc34e"],
+    ["byted-mediakit-video", "code", "general", "skills/byted-mediakit-video/SKILL.md", "96f5018dcce6993ef2f35f503cfea78d6008b5475181eb2739cd3c2fe3b5a439"]
+  ]},
+  {"repo": "walm00/turntable-25d", "rev": "5bf1980b6af652c81c968d1e44c96ef3438456b9", "license": "MIT", "skills": [
+    ["bake-25d", "illusion", "astra", "plugins/turntable/skills/bake-25d/SKILL.md", "171166adbc7b6b63693c3971927dc771ba6f4033567dca0cc0fb8f899c8592f6"],
+    ["blender-25d", "illusion", "astra", "plugins/turntable/skills/blender-25d/SKILL.md", "26bdee57a8b3b6ff648d58696ea76d72dfd9311f9758207f55e7fcd1e7bcb153"],
+    ["character-25d", "performance", "astra", "plugins/turntable/skills/character-25d/SKILL.md", "f12facf0f9895ed1a785300953217971d6e92efb8e2ddc2e9893f4e95d1a4897"],
+    ["images-25d", "illusion", "astra", "plugins/turntable/skills/images-25d/SKILL.md", "70689dd998a0761215ff55c375b661e18e6b4f808ea75dc5c277f5da45c69b07"],
+    ["integrate-25d", "illusion", "astra", "plugins/turntable/skills/integrate-25d/SKILL.md", "a60a50a04bd982ba02df7300774d21d4911a15f5a784d9ea585c971b9ff8cbe0"],
+    ["meshy-25d", "illusion", "astra", "plugins/turntable/skills/meshy-25d/SKILL.md", "68030ce5dab0175e47ad49e7a8bc8160b3cc37ead8d396d6ba0fe45d27b0afd4"],
+    ["motion-25d", "illusion", "astra", "plugins/turntable/skills/motion-25d/SKILL.md", "6016a345efa05ae24376b5a21fdff1cdafd4bfc797e4918737dd3b002cb402ed"],
+    ["parallax-25d", "camera", "astra", "plugins/turntable/skills/parallax-25d/SKILL.md", "28c7f08f601de3c75252adebc3aee99c904fc9835e837e490782ae6a91ec1e7c"],
+    ["turntable-25d", "illusion", "astra", "plugins/turntable/skills/turntable-25d/SKILL.md", "7c91a2f4ab3979aef37ab629ccbcdab09ab8151b1c331f193a93415ac487dd42"]
+  ]},
+  {"repo": "wubo0927/xiaoyou-aigc-cinematic-director", "rev": "13686c146c98b3e2af3b44423472e1e59af4ae92", "license": "unknown", "skills": [
+    ["wubo0927/cinematic-director", "story", "general", "cinematic-director/SKILL.md", "bd62c62632a19aaeacdd19fcd7d6edf4bf8b56161698941d6b88148e02a31e86"]
+  ]},
+  {"repo": "wuwangzhang1216/directorskill", "rev": "c65ae0d14457053efb1e354c7e7f7e120d97fad1", "license": "MIT", "skills": [
+    ["cinematic-director", "story", "general", "SKILL.md", "543be6ece626beaa7dbc36b8225dcdc0b763d8044563189e842b306bb5cfd792"]
+  ]},
+  {"repo": "wuyangmiemiecheng-hue/blender-studio-skill", "rev": "148b7e1a7937c26fc385b10c160ce66173aaff14", "license": "MIT", "skills": [
+    ["blender-studio", "city", "general", "skills/blender-studio/SKILL.md", "87472902c7bc8356557caf53d0f7a7df178e57485c8f95c348a15509db8d4fe6"]
+  ]},
+  {"repo": "Xiaoman521/DexGuitar", "rev": "acf9e1593a957335ce9cc9717a52f90a2b81d0c1", "license": "AGPL-3.0", "mention": "README.en.md", "skills": [
+    ["dexguitar", "performance", "repo63", "skills/dexguitar/SKILL.md", "09e20b18422922156eaf2ceedffc54c38feba843da4418b329561aeeb7b83e4f"]
+  ]},
+  {"repo": "yangfei1223/VFX-Agent", "rev": "459d94c29c5848ed55ec3068bc1abff49be5b50b", "license": "unknown", "skills": [
+    ["vfx-shader-generation", "vfx", "general", "backend/app/skills/vfx-shader/SKILL.md", "984a90bf4eefa08550dd24b9d5201bd6870fec4c3fcb053259c9398889d69284"]
+  ]},
+  {"repo": "yhyu13/AgentSkillsVault", "rev": "956cb928b792ac83bef17de4e981c5ca5c1873b4", "license": "unknown", "skills": [
+    ["video-to-deck-reel", "launch", "astra", "SKILL/video/tier0/video-to-deck-reel/SKILL.md", "64a7a3f7926282e8f0452699f8d94acf7bf57b3c046d2c177ec75afa6e01b673"]
+  ]},
+  {"repo": "yoruuuchan/create-blender-story-video", "rev": "ac5a9d56f147cf449df5028e7da1a51a6e624f2d", "license": "MIT", "skills": [
+    ["create-blender-story-video", "story", "general", "skills/create-blender-story-video/SKILL.md", "4e08dac1f097d91332b4ce0c61cbb91669996b434c3f699c7a82e1daecef0df4"]
+  ]},
+  {"repo": "yz0ii3/city-arc-film", "rev": "07047d3181e9e48fb86007d9166c0b12e08cb13f", "license": "unknown", "skills": [
+    ["city-arc-film", "travel", "doc63", "skills/city-arc-film/SKILL.md", "70ccaa121ef7ba39f797ca094aa9549953759a49b16aa6489a7af01ea4f8a2a7"]
+  ]},
+  {"repo": "zappurenfuro/master-blender-skill", "rev": "e02c3406ab975f3394fbc2ac89b8cc5e84b601f7", "license": "unknown", "skills": [
+    ["master-blender-skill", "blender", "general", "skills/master-blender-skill/SKILL.md", "3505c2b99f134adadd2ad72eb2725b8396008a8aa7f61bc9d366010c200308fd"]
+  ]},
+  {"repo": "Zenowk/MothMan-Cafe", "rev": "68ad71e871b977a29ed336b80fd9439006c3f9d5", "license": "unknown", "skills": [
+    ["animation-craft", "performance", "general", ".agents/skills/animation-craft/SKILL.md", "7e869dc771a7cc6552320265c952ba9493c5ee9f246d2e1a3df93f633b95c658"],
+    ["animation-library", "performance", "general", ".agents/skills/animation-library/SKILL.md", "2bcf26d544e254cf5ba68b5539ac301483b82cca54489b95815428ab9487f2f5"],
+    ["animation-qa", "qc", "general", ".agents/skills/animation-qa/SKILL.md", "86558f1fa1918fb24b73688e9adf3e54779f8a57babd6859cd91e25a91580d54"],
+    ["creature-animation", "performance", "general", ".agents/skills/creature-animation/SKILL.md", "db11efbdd020a7a8fe1a443286a10ab3c4f41d880ae91f77f0a4ae4c89977049"],
+    ["creature-foundry", "performance", "general", ".agents/skills/creature-foundry/SKILL.md", "b47e09c335b0fb9e4b31b77336cf27504a5de12c3465647dfb7394f4f38d15e3"],
+    ["directing-craft", "vertical", "general", ".agents/skills/directing-craft/SKILL.md", "9cdb1a1e5966d7842ff7c5bed4b97cc762afd1fbdaa02ba6a223c52f919ad0f3"],
+    ["lowpoly-analog-horror", "look", "general", ".agents/skills/lowpoly-analog-horror/SKILL.md", "034f209925ac443e20717d6dff24818e2099ff90bdd03b42ca6433012a7b8f5c"],
+    ["motion-reference-researcher", "ingest", "general", ".agents/skills/motion-reference-researcher/SKILL.md", "064fdc03f9497a4be1adf076f13da66327b437cc376e144d5e549c8522cc98d0"],
+    ["video-critic", "qc", "general", ".agents/skills/video-critic/SKILL.md", "7596de66afaf0cc631acf11958fdebf00e37056bb0006c63ddc20f546012699d"]
+  ]},
+  {"repo": "zenstory-ai/drama-skills", "rev": "9b25bffe7b40afc7b6f166fc6732cb63b7785ee1", "license": "MIT", "skills": [
+    ["short-drama", "story", "general", "skills/short-drama/SKILL.md", "07fd66778be86be4eb9b5dc8f52ed6962ba90d55aaae0d5f0fcfa8c3bcd556b7"],
+    ["short-drama-assets", "story", "general", "skills/short-drama-assets/SKILL.md", "050bbbba6452a35e01e0d0360d2aae650b541db1ec5280d5d368fa16af0fa344"],
+    ["short-drama-breakdown", "ingest", "general", "skills/short-drama-breakdown/SKILL.md", "72f93b0d0d7188a0c8b9a376fc54b2d4ecb183d53432b8a3895cfa6df8243635"],
+    ["short-drama-develop", "story", "general", "skills/short-drama-develop/SKILL.md", "e72a5dd0ecab7714e40c0a2c2a1ecb43d1258fbaa51b51123e4b5118a3fd238f"],
+    ["short-drama-edit", "story", "general", "skills/short-drama-edit/SKILL.md", "690dc996090e8bbac8444a6d99da6c5f974dfd93cf7aa44d08589124281811fa"],
+    ["short-drama-image-prompts", "story", "general", "skills/short-drama-image-prompts/SKILL.md", "ad0694970d6101bde13fda24d7edd572935fea8fd014fbfa6d80b5daab7d0c94"],
+    ["short-drama-knowhow", "story", "general", "maintainers/skills/short-drama-knowhow/SKILL.md", "cb5dc6f6acabb14d2360781624585956e7e816f4da55d90d737fd34d887fb7b7"],
+    ["short-drama-novel-analyze", "story", "general", "skills/short-drama-novel-analyze/SKILL.md", "13fc22af1e5251c5ee74bf47a6ee91466f8527200d6b387592f72cc6cc591b8b"],
+    ["short-drama-produce", "story", "general", "skills/short-drama-produce/SKILL.md", "b4c0765d066791f3da4ae5450345499c8dca282ff9d8bfb11895cb78475c21f3"],
+    ["short-drama-review", "qc", "general", "skills/short-drama-review/SKILL.md", "e6e19374e281fa191672e922ce343bcb094862b747e551056aa76da02f840c0d"],
+    ["short-drama-storyboard", "story", "general", "skills/short-drama-storyboard/SKILL.md", "8871d78f22f06b0e27d5cad227a5763852d9fa1d55be795bbf88f69f3394141a"],
+    ["short-drama-video-prompts", "story", "general", "skills/short-drama-video-prompts/SKILL.md", "ee49301f8d0724e74d7bbebe178da2321add80ff7361e09e04046cdc22e7093c"],
+    ["short-drama-write", "story", "general", "skills/short-drama-write/SKILL.md", "f8930a8b0215464d163871b9d2c2013a96ace9676bef2fcfb0995fbbecadbb03"]
+  ]},
+  {"repo": "Zhehao-w/astra-cutroom", "rev": "427e0f206c880ddbba3c7ceb9c8cb422c2c808e6", "license": "unknown", "skills": [
+    ["astra-cutroom", "cut", "astra", "SKILL.md", "73b188102ea015df7e36a0d19032fd43afc2283e7acd146f5acce183fcc7cc7b"]
+  ]}
+]
