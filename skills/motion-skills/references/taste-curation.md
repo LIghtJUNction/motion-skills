@@ -18,6 +18,8 @@ Record the user's accepted and rejected examples with the scope of their feedbac
 
 Write the experience the audience should have in one sentence. Use the project’s [visual direction](art-direction.md) to judge framing, material, typography, motion and sound together. Give each proposed shot a job in that change: introduce, demonstrate, complicate, compare, resolve or deliberately pause. A purely sensory film can use tension, contrast and release as its jobs. Do not substitute an effect count for an editorial purpose.
 
+For a character moving between physical media, give [material performance](material-performance.md) priority when it fits the brief. The [strong feedback](feedback/material-performance.json) concerns the effect in a private reference. Compare a surface-only change with a take in which resistance changes the action. Watch the same point of contact in both. Evaluate the new film independently.
+
 ## Compare sound-led cuts
 
 The [strong preference for real material](feedback/sound-led-montage.json) gives [sound-led montage](../resources/techniques/adaptive-video-art/references/sound-led-montage.md) first consideration for compatible briefs. Favor a cut where a small, audible action opens up a larger scene. If a stock view could replace that scene without changing what the audience learns or feels, look for an action specific to the place. Compare the edit with and without the effect, at matched volume. Keep the version where the connection reads most clearly.
