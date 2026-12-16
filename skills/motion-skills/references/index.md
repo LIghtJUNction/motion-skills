@@ -9,6 +9,7 @@
 | Picture | [Art direction](art-direction.md) · [Styles](style-directions.md) · [Combinations](style-combinations.md) · [Camera and staging](scene-direction.md) · [Match cuts](match-joins.md) |
 | Promos | [Showreels](spectacle-promos.md) · [Software](scene-direction.md#direct-a-software-feature-tour) · [Explainers](explainer-production.md) · [Making-of](../resources/techniques/process-to-film/REFERENCE.md) |
 | Game prototype news and commentary | [游戏原型快报](game-prototype-brief.md) |
+| Character and craft | [角色变换材质](material-performance.md) |
 | Frontal staging and match cuts | [正面调度与分区换景](axis-montage.md) |
 | Live-action foregrounds | [实物蒙版与前后景交换](foreground-swap.md) |
 | Landscape montage | [风景切片与音乐休止 · Landscape windows](landscape-windows.md) |

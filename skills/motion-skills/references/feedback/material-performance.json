@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "material-performance-2026-12-16",
+  "classification": "positive-example",
+  "status": "approved",
+  "recommendation_eligible": true,
+  "feedback_date": "2026-12-16",
+  "timezone": "Asia/Taipei",
+  "artifact_scope": "Visual effect in a private reference only. No derivative has been rated.",
+  "owner_feedback": {
+    "creative_decision": "approved",
+    "preference": "strong",
+    "scope": "Strong positive preference for the visual effect. Prioritize it for compatible character and craft briefs.",
+    "numeric_rating": null
+  },
+  "assistant_diagnosis": [
+    "Keep a recognizable gesture in progress as the character changes material. Use the new material to alter what the character can do.",
+    "Track a point of contact, a change in resistance and the response that follows. Test whether the action still reads without colour and sound."
+  ],
+  "review_boundary": "This is a personal preference. Review every new performance independently. Do not count it as an audience ballot."
+}

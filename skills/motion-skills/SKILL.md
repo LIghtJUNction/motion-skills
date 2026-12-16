@@ -71,6 +71,8 @@ When a shot has a specific defect or needs a mask, use the [local video model re
 
 ## Choose the treatment
 
+做小动物、手工艺或无字追逐片，角色要从一种材料进入另一种时，优先试[角色变换材质](references/material-performance.md)。保住一个能认出它的动作。接触处先变，再看新的材质怎样改变它的下一步。
+
 做励志短片、演讲混剪、人生感悟或 motivational speech edits 时，先读[励志演讲剪辑](references/motivational-speech.md)。先听问句前后的语气变化，再决定何时从讲者切到生活现场。用具体动作检验结尾。
 
 游戏资讯、AI 做游戏或可玩原型解说，见[游戏原型快报](references/game-prototype-brief.md)。用一个动作提出疑问，给出处，留出连续实机画面让观众判断。
