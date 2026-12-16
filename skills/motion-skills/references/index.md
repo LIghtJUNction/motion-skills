@@ -10,6 +10,7 @@
 | Promos | [Showreels](spectacle-promos.md) · [Software](scene-direction.md#direct-a-software-feature-tour) · [Explainers](explainer-production.md) · [Making-of](../resources/techniques/process-to-film/REFERENCE.md) |
 | Game prototype news and commentary | [游戏原型快报](game-prototype-brief.md) |
 | Frontal staging and match cuts | [正面调度与分区换景](axis-montage.md) |
+| Live-action foregrounds | [实物蒙版与前后景交换](foreground-swap.md) |
 | Landscape montage | [风景切片与音乐休止 · Landscape windows](landscape-windows.md) |
 | Instrumental performance | [独奏的优雅感 · Solo performance](solo-performance.md) |
 | Footage and sound | [Find real material](installation.md#source-real-material) · [实拍选材与查重](installation.md#screen-footage) · [艺术字幕与代码合成](kinetic-lyrics.md#art-captions) · [声画蒙太奇](../resources/techniques/adaptive-video-art/references/sound-led-montage.md) · [Kinetic lyrics · 动态歌词](kinetic-lyrics.md) · [Engraved music videos](../resources/techniques/abstract-field-sculpture/references/engraved-mv.md) · [Video art](../resources/techniques/adaptive-video-art/REFERENCE.md) · [Live-action music videos](../resources/techniques/adaptive-video-art/references/live-action-mv.md) · [Sound and music](sound-direction.md) |
