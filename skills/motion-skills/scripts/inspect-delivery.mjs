@@ -11,12 +11,13 @@ const execute = promisify(execFile);
 const help = `Inspect an encoded film against its production plan.
 
 Usage:
-  node inspect-delivery.mjs --video FILE --plan PLAN --out DIR [--probe-only]
+  node inspect-delivery.mjs --video FILE --plan PLAN --out DIR [--probe-only] [--strict-timing]
 
 Writes report.json, sampled PNGs and contact-sheet.html into DIR.
 Measures whole-frame change across native timestamps and within each planned shot.
 Existing output files are never replaced. Choose a fresh directory for another run.
 --probe-only checks encoded metadata and explicitly leaves sampling undone.
+--strict-timing requires the exact encoded frame count and video-track duration.
 FFPROBE_PATH / FFMPEG_PATH can select the corresponding executables.
 Visual, playback and audio-sync review always remain not-reviewed.
 `;
@@ -82,7 +83,7 @@ function durationOf(stream, { format, packets }, fps = null) {
 }
 
 /** Compare real ffprobe JSON with a compiled plan. No processes or file writes. */
-export function evaluateProbe(probe, compiled) {
+export function evaluateProbe(probe, compiled, { strictTiming = false } = {}) {
   const checks = [];
   const check = (name, passed, expected, actual, detail) => checks.push({ name, passed, expected, actual, ...(detail ? { detail } : {}) });
   const expected = compiled?.video;
@@ -143,6 +144,19 @@ export function evaluateProbe(probe, compiled) {
     `Tolerance ${fpsTolerance}; average frame rate is preferred.`);
   check('duration', duration.value !== null && duration.value > 0 && Math.abs(duration.value - encodedDuration) <= durationTolerance,
     encodedDuration, duration.value, `Tolerance ${durationTolerance}s (one frame); source: ${duration.source}.`);
+  if (strictTiming) {
+    check('exact-frame-count', actual.frame_count === frameCount, frameCount, actual.frame_count,
+      'Reported stream.nb_frames is required.');
+    // Use the native clock, not rounded decimal time, container length or a
+    // duration calculated from the frame count that we just checked.
+    const tick = rate(video.time_base), ticks = finite(video.duration_ts);
+    const timed = tick !== null && Number.isSafeInteger(ticks) && ticks > 0 ? ticks * tick : null;
+    const trackDuration = Number.isFinite(timed) ? timed : null;
+    const arithmeticNoise = Number.EPSILON * Math.max(encodedDuration, trackDuration ?? 0) * 8;
+    check('exact-video-duration',
+      trackDuration !== null && tick < 0.5 / fps && Math.abs(trackDuration - encodedDuration) <= tick + arithmeticNoise,
+      encodedDuration, trackDuration, 'Requires stream.duration_ts and time_base; one tick of tolerance on a clock finer than half a frame.');
+  }
   if (expected.codec !== undefined) check('codec', actual.codec === expected.codec, expected.codec, actual.codec);
   if (expected.pixel_format !== undefined) check('pixel-format', actual.pixel_format === expected.pixel_format, expected.pixel_format, actual.pixel_format);
   check('audio-policy', expected.audio === 'optional' || (expected.audio === 'required' ? audio.length > 0 : audio.length === 0),
@@ -161,11 +175,12 @@ export function evaluateProbe(probe, compiled) {
 }
 
 function parseArgs(argv) {
-  const opts = { probeOnly: false };
+  const opts = { probeOnly: false, strictTiming: false };
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i];
     if (arg === '--help' || arg === '-h') return { help: true };
     if (arg === '--probe-only') { opts.probeOnly = true; continue; }
+    if (arg === '--strict-timing') { opts.strictTiming = true; continue; }
     if (!['--video', '--plan', '--out'].includes(arg)) throw new Error(`Unknown option: ${arg}`);
     const key = arg.slice(2), value = argv[++i];
     if (!value || value.startsWith('--')) throw new Error(`Missing value for ${arg}.`);
@@ -375,7 +390,7 @@ export async function inspectDelivery(argv = process.argv.slice(2)) {
       '-read_intervals', '%+#32', '-show_entries', 'packet=stream_index,pts_time', '-of', 'json', opts.video]);
     let probe;
     try { probe = JSON.parse(stdout); } catch { throw new Error('ffprobe returned invalid JSON.'); }
-    report.technical = evaluateProbe(probe, compiled);
+    report.technical = evaluateProbe(probe, compiled, { strictTiming: opts.strictTiming });
     if (report.technical.status !== 'passed') {
       if (!opts.probeOnly) report.sampling = { ...report.sampling, status: 'blocked', reason: 'Technical contract did not pass.' };
     } else {
