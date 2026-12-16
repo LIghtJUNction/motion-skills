@@ -16,7 +16,7 @@ const measures = {
   savesPer100Likes: r => 100 * r.saves / r.likes,
   sharesPer100Likes: r => 100 * r.shares / r.likes
 };
-const keys = ['pooled', 'genre', 'feature'];
+const practiceGroup = r => ({...r, feature:r.feature === '实操' ? '实操' : '其余'});
 const round = x => Number(x.toFixed(5));
 const mean = xs => xs.reduce((a,b) => a + b, 0) / xs.length;
 function median(xs) {
@@ -61,15 +61,22 @@ function model(rows, get) {
 }
 function evaluate(rows, measure) {
   const get = r => Math.log1p(measure(r));
+  const labels = new Set(rows.map(r => r.feature));
+  const checkPractice = labels.has('实操') && labels.size > 2;
+  const keys = ['pooled', 'genre', 'feature'];
+  if (checkPractice) keys.push('binary');
   const folds = [];
   for (let i=0; i<5; i++) {
     const train = rows.filter(r => r.fold !== i);
     const hold = group(rows.filter(r => r.fold === i),'author');
     if (!hold.size || !train.length) continue;
     const fitted = model(train,get);
+    // Collapse labels without changing the training authors or the held-out works.
+    const binary = checkPractice ? model(train.map(practiceGroup),get) : null;
     const errors = [...hold.values()].map(part => {
       const residuals = part.map(r => {
         const predicted = fitted.predict(r);
+        if (binary) predicted.binary = binary.predict(practiceGroup(r)).feature;
         return keys.map(k => Math.abs(get(r) - predicted[k]));
       });
       return keys.map((_,j) => mean(residuals.map(x => x[j])));
@@ -97,6 +104,11 @@ function evaluate(rows, measure) {
   return {
     logMAE: Object.fromEntries(keys.map(k=>[k,round(all[k])])),
     genreVsPooled:genre, featureVsGenre:incremental, combinedVsPooled:combined,
+    ...(checkPractice ? {practiceCheck:{
+      binaryVsGenre:compare('binary','genre'),
+      binaryVsPooled:compare('binary','pooled'),
+      detailVsBinary:compare('feature','binary')
+    }} : {}),
     nextCheck:useFeatures ? 'genre+feature' : genre.suggest ? 'genre' : 'none',
     genreCenters:genre.suggest || useFeatures ? describe(fit.genres,Math.expm1) : [],
     onePlusFactors:useFeatures ? describe(fit.features,Math.exp) : []

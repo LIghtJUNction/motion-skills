@@ -74,3 +74,21 @@ test('single-source caption coding and manual features cannot be mixed', () => {
   assert.throws(()=>study([captions[0],data[1]]),/caption/);
   assert.throws(()=>study([{...data[0],caption:'hello'}]),/caption/);
 });
+
+test('compare detailed labels to one cue on identical held-out authors', () => {
+  const rows = data.map((r,i) => ({...r, genre:'craft',
+    feature:['实操','表演','情境'][i%3], saves:i%3 ? 20 : 900}));
+  const collapsed = rows.map(r => ({...r,feature:r.feature==='实操' ? '实操' : '其余'}));
+  const simple = study(collapsed).metrics.savesPer100Likes;
+  assert.equal(simple.practiceCheck,undefined);
+  const full = study(rows).metrics.savesPer100Likes;
+  assert.equal(full.logMAE.binary,simple.logMAE.feature);
+  assert.deepEqual(full.practiceCheck.binaryVsGenre,simple.featureVsGenre);
+  assert.deepEqual(full.practiceCheck.binaryVsPooled,simple.combinedVsPooled);
+  assert.equal(full.practiceCheck.binaryVsGenre.suggest,true);
+  assert.equal(full.practiceCheck.detailVsBinary.suggest,false);
+  const distinct = rows.map(r => r.feature==='情境' ? {...r,saves:220} : r);
+  assert.equal(study(distinct).metrics.savesPer100Likes.practiceCheck.detailVsBinary.suggest,true);
+  const filtered = rows.map(r => r.feature==='实操' ? {...r,likes:1} : r);
+  assert.equal(study(filtered).metrics.savesPer100Likes.practiceCheck,undefined);
+});
