@@ -14,6 +14,7 @@ import { createCanvas } from '@napi-rs/canvas';
 import { compositeCaption } from '../skills/motion-skills/scripts/caption-cue.mjs';
 import { motionTrack } from '../skills/motion-skills/scripts/motion-track.mjs';
 import { readControl, drawControlledScene } from '../skills/layered-mask-reveal/scripts/scene-control.mjs';
+import { maskTrack, paintMaskBeat } from '../skills/layered-mask-reveal/scripts/mask-beats.mjs';
 import { revealAlpha, halfPlaneCoverage, rotatingSweep, longestClearHold, projectPoint as maskPoint, unprojectPoint } from '../skills/layered-mask-reveal/scripts/coverage.mjs';
 import { polarityCoverage } from '../skills/figure-ground-inversion/scripts/polarity.mjs';
 
@@ -203,6 +204,46 @@ test('closed coverage cannot leak content and softened boundaries preserve alpha
   assert.throws(() => revealAlpha(1, -0.1, 1), /coverage/);
   assert.throws(() => halfPlaneCoverage([0, 0], { normal: [0, 0] }), /normal/);
   assert.throws(() => unprojectPoint([0, 0], [1, 2, 2, 4, 0, 0]), /degenerate/);
+});
+
+test('mask cues hold until the next attack, seek independently and group sub-frame hits', () => {
+  const cues = [[0.116, ['left']], [0.202, ['right']], [0.45, ['right', 'left']], [0.7, []], [1, 'full']];
+  const at = maskTrack(cues, 30);
+  assert.deepEqual(at(2), []);
+  assert.deepEqual(at(3), ['left']);
+  assert.deepEqual(at(5), ['left']);
+  assert.deepEqual(at(6), ['right']);
+  assert.deepEqual(at(14), ['right', 'left']);
+  assert.deepEqual(at(21), []);
+  assert.equal(at(300), 'full');
+  assert.deepEqual(at(6), ['right']);
+  assert.equal(maskTrack(cues, 30, { reducedMotion: true })(0), 'full');
+  assert.throws(() => maskTrack([[0.1, ['a']], [0.105, ['b']]], 30), /share a frame/);
+  assert.throws(() => maskTrack([[0.1, []], [0, []]], 30), /Order/);
+  assert.throws(() => maskTrack(cues, 0), /frame rate/);
+  assert.throws(() => at(-1), /index/);
+});
+
+test('mask beats restore the previous region, preserve occluders and blend shared soft edges once', () => {
+  const ctx = createCanvas(4, 1).getContext('2d');
+  const plate = (rgb, alpha = [255, 255, 255, 255]) => {
+    const image = ctx.createImageData(4, 1);
+    alpha.forEach((value, i) => image.data.set([...rgb, value], 4 * i));
+    return image;
+  };
+  const gray = [20, 20, 20], red = [220, 10, 0];
+  const base = plate(gray), color = plate(red), output = ctx.createImageData(4, 1);
+  const masks = new Map([['a', plate(gray, [255, 128, 0, 0])], ['b', plate(red, [0, 128, 255, 0])]]);
+  const draw = show => paintMaskBeat(output, { base, color, masks }, show).data;
+  assert.deepEqual(draw(['a']).slice(0, 4), color.data.slice(0, 4));
+  assert.deepEqual(draw(['b']).slice(0, 4), base.data.slice(0, 4));
+  assert.deepEqual([...draw(['a', 'b'])], [...red, 255, 120, 15, 10, 255, ...red, 255, ...gray, 255]);
+  assert.deepEqual(draw('full'), color.data);
+  assert.deepEqual(draw([]), base.data);
+  masks.set('wrong crop', ctx.createImageData(2, 2));
+  assert.throws(() => draw(['wrong crop']), /matching/);
+  assert.throws(() => draw(['unknown']), /unknown/);
+  assert.throws(() => paintMaskBeat(base, { base, color, masks }, ['a']), /separate/);
 });
 
 test('a rotating mask follows its pivot, separates rays and closes on the requested cycle', () => {

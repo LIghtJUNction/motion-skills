@@ -1,4 +1,4 @@
 interface:
   display_name: "Layered Mask Reveal"
-  short_description: "Reveal useful content with coherent layer coverage"
-  default_prompt: "Use $layered-mask-reveal to explain hidden product content with explicit aperture, coverage and camera ownership."
+  short_description: "Reveal detail with a sweep, scene control or beat-synced masks"
+  default_prompt: "Use $layered-mask-reveal to direct attention with registered layers. Choose a boundary that fits my subject and time its reveal to the action or musical phrase."

@@ -101,6 +101,10 @@ Treat “less is more” as direction for any passage. Apply [the simpler treatm
 
 A learning reference alone supplies none of these production assets. A request to improve these methods stays in `create-skill` mode.
 
+## Beat-synced masks
+
+For 蒙版卡点、遮罩卡点、分区显色, `beat-synced masks` or `mask beats`, use [蒙版卡点](../resources/techniques/layered-mask-reveal/references/mask-beats.md) with `layer-reveal`. Inspect the two treatments of one shot and their region masks before marking `layered-content` ready. Listen to the chosen track before timing the changes. For an inset that previews the next shot, see [landscape windows](landscape-windows.md).
+
 ## Light sweep posters
 
 For 控件与实景联动、实景交互、滑杆变景、昼夜切换、日夜切换, `scene control` or `day-night slider`, use [scene control](../resources/techniques/layered-mask-reveal/references/scene-control.md) with `layer-reveal`. Inspect the registered states, depth cutouts and control path before marking `layered-content` ready. Keep feature demonstrations tied to verified UI behavior.

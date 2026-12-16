@@ -557,9 +557,9 @@
     {
       "id": "layered-mask-reveal",
       "name": "Layered Mask Reveal",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "path": "skills/layered-mask-reveal",
-      "description": "Expose hidden layers through apertures, moving covers or a shared light sweep.",
+      "description": "Reveal detail through apertures, moving covers, light sweeps or masks timed to musical accents.",
       "tags": [
         "mask",
         "reveal",
@@ -569,6 +569,8 @@
         "控件联动",
         "分层抠像",
         "遮挡合成",
+        "局部上色",
+        "隔位补齐",
         "slider"
       ],
       "style_aliases": [
@@ -583,7 +585,12 @@
         "昼夜切换",
         "日夜切换",
         "scene control",
-        "day-night slider"
+        "day-night slider",
+        "蒙版卡点",
+        "遮罩卡点",
+        "分区显色",
+        "beat-synced masks",
+        "mask beats"
       ],
       "preview": "skills/layered-mask-reveal/assets/templates/reference.svg",
       "kind": "visual",
@@ -599,7 +606,7 @@
         "role": "primary"
       },
       "zh": "遮罩与扫光",
-      "example": "Sweep light across a poster or drag a slider to change the light behind a cutout."
+      "example": "Sweep light across a poster, move a day-night slider or bring back the colors of a woven motif on musical accents."
     },
     {
       "id": "subject-registered-overlays",
