@@ -43,6 +43,8 @@ When copying, modifying, or redistributing the skill itself, read the [bundled l
 
 ## 先用制作工具试最难的一镜 · Production tools
 
+发散后，剧情、代码动画、3D、宣传片和素材剪辑按[跨媒介制作与复审](references/astra-production.md)选取对应步骤。对可编辑分镜用 astra-plan.mjs 查帧区间和动作衔接，交付前补做盲听、静音、合看和观众审片。
+
 新片、重做和镜头精修都先读[工具选择与试片](references/tool-selection.md)。在上面第 4 步做短样时就用拟投入成片的工具。可以沿用这段短样，无需另做一轮。单纯转码或修正时间码直接用对应工具。
 
 1. **按难点选工具。** 先说清观众要看见或听见什么，再查[现有工程与脚本](references/installation.md)、本机软件和插件。优先实际调用能解决该问题的成熟工具。材质和光影可用 Blender/Cycles，流体可用 Houdini，跟踪遮罩可用 Fusion、Nuke 或 After Effects，剪辑和混音分别用剪辑时间线和音频工作站。程序化画面可直接用着色器或矢量引擎。按需组合，保留可编辑工程和分轨。
