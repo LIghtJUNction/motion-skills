@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogDigest": "26247c68f6d800e6a2e483dcf1e6193295f256f79232388dd8fcf219c07c151a",
+  "catalogDigest": "2463430b43b333bb7145e983b53c4f14d75ce9ab8e7c0990d178b09e1cf9231e",
   "techniques": [
     {
       "id": "adaptive-video-art",
@@ -910,7 +910,7 @@
     },
     {
       "id": "layered-mask-reveal",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "entry": "techniques/layered-mask-reveal/REFERENCE.md",
       "files": [
         {
@@ -938,6 +938,12 @@
           "sourceSha256": "f5ccaf6643937f468ca474db5335b1ff95695bcb60f9badb8fe8b88736bef87f"
         },
         {
+          "path": "references/mask-beats.md",
+          "sha256": "da3686f22104ca332cf299b3e7a48951c2c6e092d1b761bde408a633f077df7b",
+          "source": "references/mask-beats.md",
+          "sourceSha256": "da3686f22104ca332cf299b3e7a48951c2c6e092d1b761bde408a633f077df7b"
+        },
+        {
           "path": "references/material-peel.md",
           "sha256": "e1dc681ad21be28e46791c13d2f8fa2e4a83fff82df080c64efa51cc35a175b6",
           "source": "references/material-peel.md",
@@ -962,6 +968,12 @@
           "sourceSha256": "49047173d562815711243e833a47db85e4a8d11f718eabce7121a8a7147c5bc8"
         },
         {
+          "path": "scripts/mask-beats.mjs",
+          "sha256": "2cbfbed412ac563890ee96700b501634461ba01df393ee5cfab7bebd0687a335",
+          "source": "scripts/mask-beats.mjs",
+          "sourceSha256": "2cbfbed412ac563890ee96700b501634461ba01df393ee5cfab7bebd0687a335"
+        },
+        {
           "path": "scripts/scene-control.mjs",
           "sha256": "810b25fcd9cfca313998162282f10fa3dc2fb4fb99301ff15a5b9a95cd2d8d6e",
           "source": "scripts/scene-control.mjs",
@@ -969,9 +981,9 @@
         },
         {
           "path": "REFERENCE.md",
-          "sha256": "9b59d9e9ed7fa7f70a3c63357468bafe33adfbd0093f5318c16ca0fc90dc4ae7",
+          "sha256": "ba8a907f699593ddf273f65032e26bd2a6ff1582c3431537b8f2109202a71645",
           "source": "SKILL.md",
-          "sourceSha256": "5ff122a1fd378b21953a069cc9c67a95483d2a67883731e1b8a41a70a142c0fa"
+          "sourceSha256": "b9ee554783000fe55867a27e428cb1d6f03451db22446cc08b8f53542ebe2161"
         }
       ]
     },
