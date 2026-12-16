@@ -20,6 +20,20 @@ Write the experience the audience should have in one sentence. Use the projectâ€
 
 For a character moving between physical media, give [material performance](material-performance.md) priority when it fits the brief. The [strong feedback](feedback/material-performance.json) concerns the effect in a private reference. Compare a surface-only change with a take in which resistance changes the action. Watch the same point of contact in both. Evaluate the new film independently.
 
+## Test the opening in the feed
+
+Cut two entries into the same action. Start A just before the cause and B on the first visible consequence. For pottery, start A on the thumb meeting the rim and B on the rim beginning to flare. Join both to the same next shot. Keep the rest of the edit, crop, and mix fixed.
+
+Watch each once at phone size, muted, with the target player's caption and button areas masked. Before the first cut, name what's changing and what the viewer would look for next. After the cut, check whether the next shot answers that question. If the rim hides under a player button, reframe. If B gives away the transformation, keep A. In a slow film, a moving shadow can direct the eye.
+
+## Check the effect where it touches the shot
+
+Pick one visible cause and check the adjacent frames just before contact, at contact, and just after separation. Step through the encoded version. Is the effect absent before the cause, behind the correct foreground edge during contact, and anchored to the same surface as it trails off? At a hard cut, reset shot-local tracking and particles unless you deliberately carry the same action across. Compare at normal speed against the no-effect cut. Keep the effect only if it makes the event easier to read.
+
+Restore audio at matched playback volume. Try one accented event with the bed pulled back. Keep location tone so the space doesn't disappear. If several shots demand the same accent, remove all but the one that changes what the viewer notices. Avoid drawing retention predictions from this comparison.
+
+If studying a reference, distinguish watched motion, heard audio, stills, and description-only evidence. When a video is inaccessible, test the hypothesis on your own footage and mark the reference unverified. Keep reference-specific notes and assets private under the [reference boundary](private-reference-boundary.md).
+
 ## Compare sound-led cuts
 
 The [strong preference for real material](feedback/sound-led-montage.json) gives [sound-led montage](../resources/techniques/adaptive-video-art/references/sound-led-montage.md) first consideration for compatible briefs. Favor a cut where a small, audible action opens up a larger scene. If a stock view could replace that scene without changing what the audience learns or feels, look for an action specific to the place. Compare the edit with and without the effect, at matched volume. Keep the version where the connection reads most clearly.
