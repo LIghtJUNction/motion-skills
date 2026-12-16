@@ -12,6 +12,7 @@ import { fitBounds, cameraAt, projectPoint as atlasPoint } from '../skills/seman
 import { selectionAt, waveAt, fieldAt } from '../skills/reactive-icon-field/scripts/reactive-field.mjs';
 import { createCanvas } from '@napi-rs/canvas';
 import { compositeCaption } from '../skills/motion-skills/scripts/caption-cue.mjs';
+import { drawForegroundSwap } from '../skills/motion-skills/scripts/foreground-swap.mjs';
 import { motionTrack } from '../skills/motion-skills/scripts/motion-track.mjs';
 import { readControl, drawControlledScene } from '../skills/layered-mask-reveal/scripts/scene-control.mjs';
 import { maskTrack, paintMaskBeat } from '../skills/layered-mask-reveal/scripts/mask-beats.mjs';
@@ -659,4 +660,75 @@ test('caption light stays inside the ink and the timed hold survives random seek
   assert.equal(layer.globalCompositeOperation,'source-over');
   assert.equal(frame.globalAlpha,1);
   assert.throws(()=>compositeCaption(frame,frame,cue,3,paintType), /separate/);
+});
+
+test('foregrounds exchange depth at the cut without doubling the subject or fading the plate', () => {
+  const ctx = createCanvas(4, 1).getContext('2d');
+  const layer = (background, subject, left) => {
+    const c = createCanvas(4, 1).getContext('2d');
+    if (background) {
+      c.fillStyle = background;
+      c.fillRect(0, 0, 4, 1);
+    }
+    c.fillStyle = subject;
+    c.fillRect(left, 0, 2, 1);
+    return c.canvas;
+  };
+  const frames = {
+    current: layer('black', 'red', 0), next: layer('white', 'blue', 1),
+    incoming: layer(null, 'blue', 1), outgoing: layer(null, 'red', 0),
+  };
+  const cue = { enter: 1, cut: 2, release: 3, end: 4 };
+  ctx.translate(1, 0);
+  ctx.globalAlpha = 0.25;
+  const row = (t, plan = cue) => {
+    drawForegroundSwap(ctx, frames, t, plan);
+    return Array.from({length: 4}, (_, x) => [...ctx.getImageData(x, 0, 1, 1).data]);
+  };
+  const r = [255,0,0,255], b = [0,0,255,255], w = [255,255,255,255], k = [0,0,0,255];
+  assert.deepEqual(row(0), [r,r,k,k]);
+  assert.deepEqual(row(1), [r,b,b,k]);
+  assert.deepEqual(row(2), [r,r,b,w]);
+  assert.deepEqual(row(3), [r,r,b,w]);
+  const half = row(3.5);
+  assert.ok(Math.abs(half[1][0] - 128) <= 1 && Math.abs(half[1][2] - 128) <= 1);
+  assert.deepEqual(half.slice(2), [b,w]);
+  assert.deepEqual(row(4), [w,b,b,w]);
+  assert.deepEqual(row(2 - 1/30), [r,b,b,k]);
+  assert.deepEqual(row(2, {enter: 1, cut: 2}), [w,b,b,w]);
+  assert.deepEqual(row(1, {enter: 2, cut: 2}), [r,r,k,k]);
+  assert.equal(ctx.getTransform().e, 1);
+  assert.ok(Math.abs(ctx.globalAlpha - 0.25) < 0.005);
+  assert.throws(() => row(1, {...cue, release: 5}), RangeError);
+  assert.throws(() => row(NaN), RangeError);
+  for (const incoming of [null, ctx.canvas, frames.current, createCanvas(1, 1)]) {
+    assert.throws(() => drawForegroundSwap(ctx, {...frames, incoming}, 1, cue), TypeError);
+  }
+});
+
+test('an antialiased edge is composited once on both sides of the cut', () => {
+  const ctx = createCanvas(2, 1).getContext('2d');
+  const paint = (subject, x) => {
+    const c = createCanvas(2, 1).getContext('2d');
+    c.fillStyle = subject;
+    c.fillRect(x, 0, 1, 1);
+    return c.canvas;
+  };
+  const incoming = paint('rgba(255,255,255,0.5)', 1);
+  const outgoing = paint('rgba(255,255,255,0.5)', 0);
+  const plate = subject => {
+    const c = createCanvas(2, 1).getContext('2d');
+    c.fillRect(0, 0, 2, 1);
+    c.drawImage(subject, 0, 0);
+    return c.canvas;
+  };
+  const frames = { current: plate(outgoing), next: plate(incoming), incoming, outgoing };
+  const cue = { enter: 0, cut: 1, release: 2, end: 2 };
+  for (const t of [1, 0, 1.5]) {
+    drawForegroundSwap(ctx, frames, t, cue);
+    const pixels = ctx.getImageData(0, 0, 2, 1).data;
+    assert.ok(Math.abs(pixels[0] - 128) <= 1 && pixels[0] === pixels[4]);
+  }
+  drawForegroundSwap(ctx, frames, 2, cue);
+  assert.equal(ctx.getImageData(0, 0, 1, 1).data[0], 0);
 });

@@ -93,6 +93,8 @@ When a shot has a specific defect or needs a mask, use the [local video model re
 
 正面居中、对称构图、冷面喜剧或分区换景，见[正面调度与分区换景](references/axis-montage.md)。先对齐两镜中的实物，再决定由哪条边揭开变化。
 
+生活碎片、实拍混剪里，下一镜的物件要提前入画时，见[实物蒙版与前后景交换](references/foreground-swap.md)。先看两件东西在哪儿相交。换景那一帧对调谁挡住谁，旧物多留一瞬再退出。
+
 深蓝风景、音乐切片、局部先露再切全景或节拍画中画，见[风景切片与音乐休止](references/landscape-windows.md)。短音露出局部，落点打开全景，休止留给景物运动。
 
 同一画面随音乐分区显色，见[蒙版卡点](resources/techniques/layered-mask-reveal/references/mask-beats.md)。沿实物轮廓拆块，按起音决定前一块熄灭还是保留。试着隔位点亮，在重音上补齐空位。
