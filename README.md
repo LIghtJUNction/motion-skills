@@ -5,12 +5,12 @@
 Motion tools for coding agents. Browse 44 reference cards, edit 61 SVGs, or render a film and its score from source.
 
 <!-- github-gif-gallery:start -->
-<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/umbra-2026-12-13/Umbra.mp4">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/umbra-2026-12-13/Umbra.gif" alt="A blue butterfly crosses the sun. The corona turns into a pair of wings. Watch Umbra with sound (28 seconds)." width="100%" />
+<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills.mp4">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills.gif" alt="The letters in “motion skills” stretch. A red dot becomes a sun over paper mountains and a pixel city, then an eye. Watch the 20-second film with sound." width="100%" />
 </a>
 <!-- github-gif-gallery:end -->
 
-[**Umbra** · 28 s with sound](https://github.com/LIghtJUNction/motion-skills/releases/download/umbra-2026-12-13/Umbra.mp4)　[Download project](https://github.com/LIghtJUNction/motion-skills/releases/download/umbra-2026-12-13/Umbra-Source.zip)　[View source](skills/motion-skills/assets/umbra/)
+[**The Wandering Dot** · 20 s with sound](https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills.mp4)　[Download project](https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills-Source.zip)　[Scenes and source](studio/tittle/)
 
 ## Install
 
@@ -18,7 +18,7 @@ Motion tools for coding agents. Browse 44 reference cards, edit 61 SVGs, or rend
 npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 ```
 
-> Use $motion-skills to film an eclipse. Let us mistake a gold ring for the sun until the camera pulls back and we see the wing it belongs to.
+> Use $motion-skills to stretch the letters in “motion skills”. Send the dot over the first i across paper mountains and a pixel city as the sun. Turn it into an eye, then scatter the iris into points that spell the name again.
 
 For a rough cut, use [Audience review](skills/motion-skills/references/audience-review.md) to compare two edits and check what viewers would revisit. Open the [blind screening page](skills/motion-skills/references/blind-screen.html) locally.
 

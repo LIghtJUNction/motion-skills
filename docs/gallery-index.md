@@ -2,6 +2,8 @@
 
 [Back to Motion Skills](../README.md) · [中文](gallery-index.zh-CN.md)
 
+[**The Wandering Dot**](https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills.mp4) · 20 s · [GIF](https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills.gif) · [Source](https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills-Source.zip)
+
 [**Umbra**](https://github.com/LIghtJUNction/motion-skills/releases/download/umbra-2026-12-13/Umbra.mp4) · 28 s · [GIF](https://github.com/LIghtJUNction/motion-skills/releases/download/umbra-2026-12-13/Umbra.gif) · [Source](https://github.com/LIghtJUNction/motion-skills/releases/download/umbra-2026-12-13/Umbra-Source.zip)
 
 [**Take Flight**](https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Take-Flight.mp4) · 40 s · [GIF](https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Take-Flight.gif) · [Source](https://github.com/LIghtJUNction/motion-skills/releases/download/take-flight-2026-12-12/Take-Flight-Source.zip)

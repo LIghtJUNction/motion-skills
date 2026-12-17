@@ -5,12 +5,12 @@
 给编程助手用的动效工具。44 张参考卡，61 份可编辑 SVG，画面和声音都能用代码重做。
 
 <!-- github-gif-gallery:start -->
-<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/umbra-2026-12-13/Umbra.mp4">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/umbra-2026-12-13/Umbra.gif" alt="蓝蝶飞过太阳，日冕散成鳞片，重新聚成双翼。点击观看 28 秒有声短片《蝶蚀》。" width="100%" />
+<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills.mp4">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills.gif" alt="「motion skills」的字母依次拉伸。红点变成纸山和像素城上空的太阳，又化作一只眼睛。点击观看 20 秒有声短片《出走的点》。" width="100%" />
 </a>
 <!-- github-gif-gallery:end -->
 
-[**蝶蚀** · 28 秒有声版](https://github.com/LIghtJUNction/motion-skills/releases/download/umbra-2026-12-13/Umbra.mp4)　[下载工程](https://github.com/LIghtJUNction/motion-skills/releases/download/umbra-2026-12-13/Umbra-Source.zip)　[查看源码](skills/motion-skills/assets/umbra/)
+[**出走的点** · 20 秒有声版](https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills.mp4)　[下载工程](https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills-Source.zip)　[分镜与源码](studio/tittle/)
 
 ## 安装
 
@@ -18,7 +18,7 @@
 npx skills add LIghtJUNction/motion-skills --skill motion-skills --global
 ```
 
-> 用 $motion-skills 拍一次日食。先让人以为眼前是太阳，等镜头拉远，才看出那是蝶翼上的一圈金斑。
+> 用 $motion-skills 把「motion skills」的字母依次拉长。第一个 i 上的点跳出来，变成纸山和像素城上空的太阳。太阳眨了一下眼，虹膜散成光点，重新排出片头的字。
 
 用[观众审片](skills/motion-skills/references/audience-review.md)找出最想划走和最值得回看的时刻。用浏览器在本地打开[两版盲看页](skills/motion-skills/references/blind-screen.html)，分别收集点赞、收藏和重播意愿。
 

@@ -356,28 +356,39 @@
   },
   "showcase": {
     "titles": [
-      "Umbra",
-      "蝶蚀"
+      "The Wandering Dot",
+      "出走的点"
     ],
-    "seconds": 28,
+    "seconds": 20,
     "alt": [
-      "A blue butterfly crosses the sun. The corona turns into a pair of wings. Watch Umbra with sound (28 seconds).",
-      "蓝蝶飞过太阳，日冕散成鳞片，重新聚成双翼。点击观看 28 秒有声短片《蝶蚀》。"
+      "The letters in “motion skills” stretch. A red dot becomes a sun over paper mountains and a pixel city, then an eye. Watch the 20-second film with sound.",
+      "「motion skills」的字母依次拉伸。红点变成纸山和像素城上空的太阳，又化作一只眼睛。点击观看 20 秒有声短片《出走的点》。"
     ],
-    "release": "umbra-2026-12-13",
-    "asset": "Umbra.gif",
-    "film": "Umbra.mp4",
-    "source": "Umbra-Source.zip",
-    "width": 640,
-    "height": 320,
-    "fps": 16,
-    "duration": 7.75,
-    "colors": 112,
+    "release": "tittle-2026-12-17",
+    "asset": "Motion-Skills.gif",
+    "film": "Motion-Skills.mp4",
+    "source": "Motion-Skills-Source.zip",
+    "width": 576,
+    "height": 288,
+    "fps": 12,
+    "duration": 20,
+    "colors": 88,
     "max_bytes": 10000000,
     "href": "docs/gallery-index.md",
     "href_zh": "docs/gallery-index.zh-CN.md"
   },
   "showcaseArchive": [
+    {
+      "titles": [
+        "Umbra",
+        "蝶蚀"
+      ],
+      "seconds": 28,
+      "release": "umbra-2026-12-13",
+      "film": "Umbra.mp4",
+      "asset": "Umbra.gif",
+      "source": "Umbra-Source.zip"
+    },
     {
       "titles": [
         "Take Flight",
