@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "video": {
+    "width": 1920,
+    "height": 960,
+    "fps": 24,
+    "duration": 20,
+    "audio": "required",
+    "codec": "h264",
+    "pixel_format": "yuv420p"
+  },
+  "shots": [
+    {
+      "id": "letters",
+      "start": 0,
+      "end": 2.5,
+      "purpose": "Stretch the letterforms and release the first tittle.",
+      "focal_subject": "The red dot over the first i.",
+      "camera_reason": "Hold a shared baseline while the strokes spring."
+    },
+    {
+      "id": "paper",
+      "start": 2.5,
+      "end": 5.625,
+      "purpose": "Trade the baseline for a horizon.",
+      "focal_subject": "The folded crane and vermilion sun.",
+      "camera_reason": "Separate the cut edges and the tree line with parallax."
+    },
+    {
+      "id": "pixels",
+      "start": 5.625,
+      "end": 8.75,
+      "purpose": "Carry the sun onto the pixel grid.",
+      "focal_subject": "The sun over the harbour.",
+      "camera_reason": "Slide past poles faster than windows and towers."
+    },
+    {
+      "id": "print",
+      "start": 8.75,
+      "end": 12.5,
+      "purpose": "Frame the landscape in an eye.",
+      "focal_subject": "The closing lids and the dot inside.",
+      "camera_reason": "Follow the gaze before moving into the iris."
+    },
+    {
+      "id": "fibers",
+      "start": 12.5,
+      "end": 16.5,
+      "purpose": "Unwind the engraved ring into strands.",
+      "focal_subject": "A revolving shell of coloured fibers.",
+      "camera_reason": "Keep the dot fixed as the shell turns out of plane."
+    },
+    {
+      "id": "points",
+      "start": 16.5,
+      "end": 20,
+      "purpose": "Gather the cloud into the original lettering.",
+      "focal_subject": "The dot finding the first i.",
+      "camera_reason": "Hold the same word in positive and negative space."
+    }
+  ],
+  "events": [
+    {
+      "id": "wave",
+      "at": 0.5,
+      "kind": "action"
+    },
+    {
+      "id": "launch",
+      "at": 1.67,
+      "kind": "action"
+    },
+    {
+      "id": "wings",
+      "at": 4.92,
+      "kind": "action"
+    },
+    {
+      "id": "match",
+      "at": 5.625,
+      "kind": "action"
+    },
+    {
+      "id": "reflection",
+      "at": 7.5,
+      "kind": "action"
+    },
+    {
+      "id": "switch",
+      "at": 9.38,
+      "kind": "action"
+    },
+    {
+      "id": "blink",
+      "at": 11.04,
+      "kind": "action"
+    },
+    {
+      "id": "turn",
+      "at": 14.79,
+      "kind": "action"
+    },
+    {
+      "id": "cloud",
+      "at": 16.63,
+      "kind": "action"
+    },
+    {
+      "id": "form",
+      "at": 18.12,
+      "kind": "action"
+    },
+    {
+      "id": "land",
+      "at": 18.96,
+      "kind": "action"
+    },
+    {
+      "id": "loop",
+      "at": 19.75,
+      "kind": "action"
+    }
+  ],
+  "sound_cues": [],
+  "text": [
+    {
+      "id": "opener",
+      "text": "motion skills",
+      "enter": 0,
+      "readable_from": 0,
+      "readable_until": 1.5,
+      "exit": 2.63,
+      "min_hold": 1,
+      "bounds": {
+        "x": 15,
+        "y": 52,
+        "width": 1890,
+        "height": 690
+      }
+    },
+    {
+      "id": "closer",
+      "text": "motion skills",
+      "enter": 17.65,
+      "readable_from": 18.75,
+      "readable_until": 20,
+      "exit": 20,
+      "min_hold": 1,
+      "bounds": {
+        "x": 20,
+        "y": 204,
+        "width": 1880,
+        "height": 550
+      }
+    }
+  ]
+}
