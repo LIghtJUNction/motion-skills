@@ -92,3 +92,30 @@ test('compare detailed labels to one cue on identical held-out authors', () => {
   const filtered = rows.map(r => r.feature==='实操' ? {...r,likes:1} : r);
   assert.equal(study(filtered).metrics.savesPer100Likes.practiceCheck,undefined);
 });
+
+test('held-out genre diagnostics separate direction from error size and suppress small cells', () => {
+  const rows = data.map((r,i) => ({...r,genre:'common',feature:'one',
+    saves:i===0 ? 0 : i===1 ? 600 : 100}));
+  // Each training fold has the same median. One author has two opposite errors.
+  rows.push({...rows[0],id:'second',saves:200});
+  for (let i=0;i<4;i++) rows.push({...rows[i],genre:'rare',id:'rare'+i,saves:100});
+  const m = study(rows).metrics.savesPer100Likes;
+  assert.equal(m.byGenre.length,1);
+  const {name,authors,over,under,tied,logMAE} = m.byGenre[0];
+  assert.deepEqual([name,authors,over,under,tied],['common',300,1,1,298]);
+  const expected = (Math.log(11)/2 + Math.log(31/6))/300;
+  assert.equal(logMAE.feature,Number(expected.toFixed(5)));
+  assert.equal(logMAE.feature,logMAE.genre);
+  assert.equal(logMAE.genre,logMAE.pooled);
+  assert.doesNotMatch(JSON.stringify(m.byGenre),/name0|second|rare/);
+});
+
+test('genre error uses the same unseen authors and models as the overall comparison', () => {
+  const rows = data.map((r,i) => ({...r,genre:'single',
+    feature:['实操','other','live'][i%3],saves:i*7}));
+  const m = study(rows).metrics.savesPer100Likes;
+  assert.deepEqual(m.byGenre[0].logMAE,m.logMAE);
+  assert.ok(Object.hasOwn(m.byGenre[0].logMAE,'binary'));
+  const sparse = rows.map(r => ({...r,genre:r.author}));
+  assert.deepEqual(study(sparse).metrics.savesPer100Likes.byGenre,[]);
+});

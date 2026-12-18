@@ -59,13 +59,31 @@ function model(rows, get) {
     }
   };
 }
+// Use signed out-of-fold residuals for direction, absolute ones for size.
+function genreDiagnostics(held, keys) {
+  const result = [];
+  for (const [name,rows] of group(held,'genre')) {
+    const authors = [...group(rows,'author').values()];
+    if (authors.length < 5) continue;
+    const direction = authors.map(part => round(mean(part.map(r => r.delta.feature))));
+    const logMAE = Object.fromEntries(keys.map(k => [k,
+      round(mean(authors.map(part => mean(part.map(r => Math.abs(r.delta[k]))))))
+    ]));
+    result.push({name,authors:authors.length,
+      over:direction.filter(x => x > 0).length,
+      under:direction.filter(x => x < 0).length,
+      tied:direction.filter(x => x === 0).length,
+      logMAE});
+  }
+  return result.sort((a,b) => a.name < b.name ? -1 : a.name > b.name ? 1 : 0);
+}
 function evaluate(rows, measure) {
   const get = r => Math.log1p(measure(r));
   const labels = new Set(rows.map(r => r.feature));
   const checkPractice = labels.has('实操') && labels.size > 2;
   const keys = ['pooled', 'genre', 'feature'];
   if (checkPractice) keys.push('binary');
-  const folds = [];
+  const folds = [], held = [];
   for (let i=0; i<5; i++) {
     const train = rows.filter(r => r.fold !== i);
     const hold = group(rows.filter(r => r.fold === i),'author');
@@ -77,7 +95,10 @@ function evaluate(rows, measure) {
       const residuals = part.map(r => {
         const predicted = fitted.predict(r);
         if (binary) predicted.binary = binary.predict(practiceGroup(r)).feature;
-        return keys.map(k => Math.abs(get(r) - predicted[k]));
+        const observed = get(r);
+        const delta = Object.fromEntries(keys.map(k => [k,predicted[k] - observed]));
+        held.push({author:r.author, genre:r.genre, delta});
+        return keys.map(k => Math.abs(delta[k]));
       });
       return keys.map((_,j) => mean(residuals.map(x => x[j])));
     });
@@ -103,6 +124,7 @@ function evaluate(rows, measure) {
     ({name,authors,estimate:round(fn(value))})).sort((a,b)=>b.estimate-a.estimate);
   return {
     logMAE: Object.fromEntries(keys.map(k=>[k,round(all[k])])),
+    byGenre:genreDiagnostics(held,keys),
     genreVsPooled:genre, featureVsGenre:incremental, combinedVsPooled:combined,
     ...(checkPractice ? {practiceCheck:{
       binaryVsGenre:compare('binary','genre'),
