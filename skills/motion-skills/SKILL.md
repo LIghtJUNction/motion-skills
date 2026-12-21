@@ -131,6 +131,8 @@ When a shot has a specific defect or needs a mask, use the [local video model re
 
 ## Choose the treatment
 
+用户明确说「ssmcp风格宣传片」「SSMCP 风格宣传片」或 “SSMCP-style promo” 时，读[ssmcp风格宣传片](references/ssmcp-promo.md)。首帧和第一句介绍项目，再跟着同一个对象看一次操作及其结果。黑底艺术字、曲线路径和无旁白的公式段见[可运行示例](scripts/ssmcp_promo.py)。宣传对象由当前任务决定。
+
 用户说「做Ada风格宣传片」或 “Ada-style promo” 时，读[Ada 风格宣传片](references/ada-promo.md)。选一个真实可改的量，让平面上的操作、空间里的变化和音乐重音落在同一个动作上。宣传对象由当前简报决定。
 
 做小动物、手工艺或无字追逐片，角色要从一种材料进入另一种时，优先试[角色变换材质](references/material-performance.md)。保住一个能认出它的动作。接触处先变，再看新的材质怎样改变它的下一步。

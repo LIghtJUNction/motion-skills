@@ -23,6 +23,7 @@ const help = `Motion Skills · Node 20+
   footage check FILE.json    Screen and rank local footage without recording it
   footage record FILE.json   Remember only the originals in a locked cut
   show ID [--json]           List editable assets, scripts and notes
+  ssmcp [OPTIONS]            Render a type and signal study with video-shell (Python, Skia)
   instruments COMMAND        List, play, compare or export instruments (Python, NumPy, SciPy)
   songs BOOK.json NEW_DIR    Check toplines, export guide scores, LRC and a listening ballot
   board NEW.html             Browse local files without a server
@@ -97,6 +98,10 @@ async function main([command, ...args]) {
     }
     return console.log(JSON.stringify(review(args), null, 2));
   }
+  if (command === 'ssmcp') {
+    execFileSync('python3', ['-B', join(root, 'scripts/ssmcp_promo.py'), ...args], { stdio: 'inherit' });
+    return;
+  }
   if (command === 'instruments') {
     execFileSync('python3', ['-B', join(root, 'scripts/instruments.py'), ...args], { stdio: 'inherit' });
     return;
@@ -117,6 +122,21 @@ async function main([command, ...args]) {
   const json = ['find', 'show'].includes(command) && args.at(-1) === '--json';
   if (json) args.pop();
   const [id, file, out] = args;
+  // A named treatment belongs to the director, not the registered technique catalog.
+  const query = normalize(args.join(' ')).replaceAll(' ', '');
+  const named = ['ssmcp', 'ssmcp风格宣传片', 'ssmcpstylepromo', 'ssmcppromo'].includes(query);
+  if (named && (command === 'find' || command === 'show')) {
+    const row = {
+      id: 'ssmcp-promo', zh: 'ssmcp风格宣传片', kind: 'treatment',
+      example: '首帧介绍项目，用一个动作带出结果，最后以无旁白图解解释原理。',
+      path: join(root, 'references/ssmcp-promo.md'),
+      scripts: ['scripts/ssmcp_promo.py'], notes: ['references/ssmcp-promo.md'], assets: []
+    };
+    if (json) console.log(JSON.stringify(command === 'find' ? [row] : row));
+    else console.log(row.id, '·', row.zh, '—', row.example, '\n' + row.path,
+      '\nnode scripts/motion.mjs ssmcp --help');
+    return;
+  }
   if (command === 'find') {
     const words = normalize(args.join(' ')).split(' ');
     const rows = records().filter(r => words.every(w => r.keywords.includes(w)))
