@@ -356,28 +356,51 @@
   },
   "showcase": {
     "titles": [
-      "The Wandering Dot",
-      "出走的点"
+      "What Does a Line Sound Like?",
+      "一条线的声音"
     ],
-    "seconds": 20,
+    "seconds": 52,
     "alt": [
-      "The letters in “motion skills” stretch. A red dot becomes a sun over paper mountains and a pixel city, then an eye. Watch the 20-second film with sound.",
-      "「motion skills」的字母依次拉伸。红点变成纸山和像素城上空的太阳，又化作一只眼睛。点击观看 20 秒有声短片《出走的点》。"
+      "A gold ball plays a melody on glass bars. A cursor stretches the last arc before the splash. Watch Motion Skills with sound.",
+      "金球沿玻璃琴键跳出一串音符。光标拉长最后一道弧线，落水的一拍也随之推迟。点击观看 Motion Skills 有声宣传片。"
     ],
-    "release": "tittle-2026-12-17",
-    "asset": "Motion-Skills.gif",
-    "film": "Motion-Skills.mp4",
-    "source": "Motion-Skills-Source.zip",
+    "release": "ada-promo-2026-12-22",
+    "asset": "Motion-Skills-Ada.gif",
+    "film": "Motion-Skills-Ada.mp4",
+    "source": "Motion-Skills-Ada-Source.zip",
     "width": 576,
-    "height": 288,
+    "height": 324,
     "fps": 12,
-    "duration": 20,
-    "colors": 88,
+    "duration": 12,
+    "colors": 128,
     "max_bytes": 10000000,
     "href": "docs/gallery-index.md",
     "href_zh": "docs/gallery-index.zh-CN.md"
   },
   "showcaseArchive": [
+    {
+      "titles": [
+        "The Wandering Dot",
+        "出走的点"
+      ],
+      "seconds": 20,
+      "alt": [
+        "The letters in “motion skills” stretch. A red dot becomes a sun over paper mountains and a pixel city, then an eye. Watch the 20-second film with sound.",
+        "「motion skills」的字母依次拉伸。红点变成纸山和像素城上空的太阳，又化作一只眼睛。点击观看 20 秒有声短片《出走的点》。"
+      ],
+      "release": "tittle-2026-12-17",
+      "asset": "Motion-Skills.gif",
+      "film": "Motion-Skills.mp4",
+      "source": "Motion-Skills-Source.zip",
+      "width": 576,
+      "height": 288,
+      "fps": 12,
+      "duration": 20,
+      "colors": 88,
+      "max_bytes": 10000000,
+      "href": "docs/gallery-index.md",
+      "href_zh": "docs/gallery-index.zh-CN.md"
+    },
     {
       "titles": [
         "Umbra",

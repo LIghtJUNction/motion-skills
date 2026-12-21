@@ -5,12 +5,12 @@
 Motion tools for coding agents. Browse 44 reference cards, edit 61 SVGs, or render a film and its score from source.
 
 <!-- github-gif-gallery:start -->
-<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills.mp4">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills.gif" alt="The letters in “motion skills” stretch. A red dot becomes a sun over paper mountains and a pixel city, then an eye. Watch the 20-second film with sound." width="100%" />
+<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/ada-promo-2026-12-22/Motion-Skills-Ada.mp4">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/ada-promo-2026-12-22/Motion-Skills-Ada.gif" alt="A gold ball plays a melody on glass bars. A cursor stretches the last arc before the splash. Watch Motion Skills with sound." width="100%" />
 </a>
 <!-- github-gif-gallery:end -->
 
-[**The Wandering Dot** · 20 s with sound](https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills.mp4)　[Download project](https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills-Source.zip)　[Scenes and source](studio/tittle/)
+[**What Does a Line Sound Like?** · 52 s with sound](https://github.com/LIghtJUNction/motion-skills/releases/download/ada-promo-2026-12-22/Motion-Skills-Ada.mp4)　[Download project](https://github.com/LIghtJUNction/motion-skills/releases/download/ada-promo-2026-12-22/Motion-Skills-Ada-Source.zip)　[Ada style guide](skills/motion-skills/references/ada-promo.md)
 
 ## Install
 

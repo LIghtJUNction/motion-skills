@@ -2,6 +2,8 @@
 
 [Back to Motion Skills](../README.md) · [中文](gallery-index.zh-CN.md)
 
+[**What Does a Line Sound Like?**](https://github.com/LIghtJUNction/motion-skills/releases/download/ada-promo-2026-12-22/Motion-Skills-Ada.mp4) · 52 s · [GIF](https://github.com/LIghtJUNction/motion-skills/releases/download/ada-promo-2026-12-22/Motion-Skills-Ada.gif) · [Source](https://github.com/LIghtJUNction/motion-skills/releases/download/ada-promo-2026-12-22/Motion-Skills-Ada-Source.zip)
+
 [**The Wandering Dot**](https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills.mp4) · 20 s · [GIF](https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills.gif) · [Source](https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills-Source.zip)
 
 [**Umbra**](https://github.com/LIghtJUNction/motion-skills/releases/download/umbra-2026-12-13/Umbra.mp4) · 28 s · [GIF](https://github.com/LIghtJUNction/motion-skills/releases/download/umbra-2026-12-13/Umbra.gif) · [Source](https://github.com/LIghtJUNction/motion-skills/releases/download/umbra-2026-12-13/Umbra-Source.zip)

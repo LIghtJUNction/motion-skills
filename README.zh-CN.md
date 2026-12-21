@@ -5,12 +5,12 @@
 给编程助手用的动效工具。44 张参考卡，61 份可编辑 SVG，画面和声音都能用代码重做。
 
 <!-- github-gif-gallery:start -->
-<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills.mp4">
-  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills.gif" alt="「motion skills」的字母依次拉伸。红点变成纸山和像素城上空的太阳，又化作一只眼睛。点击观看 20 秒有声短片《出走的点》。" width="100%" />
+<a href="https://github.com/LIghtJUNction/motion-skills/releases/download/ada-promo-2026-12-22/Motion-Skills-Ada.mp4">
+  <img src="https://github.com/LIghtJUNction/motion-skills/releases/download/ada-promo-2026-12-22/Motion-Skills-Ada.gif" alt="金球沿玻璃琴键跳出一串音符。光标拉长最后一道弧线，落水的一拍也随之推迟。点击观看 Motion Skills 有声宣传片。" width="100%" />
 </a>
 <!-- github-gif-gallery:end -->
 
-[**出走的点** · 20 秒有声版](https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills.mp4)　[下载工程](https://github.com/LIghtJUNction/motion-skills/releases/download/tittle-2026-12-17/Motion-Skills-Source.zip)　[分镜与源码](studio/tittle/)
+[**一条线的声音** · 52 秒有声宣传片](https://github.com/LIghtJUNction/motion-skills/releases/download/ada-promo-2026-12-22/Motion-Skills-Ada.mp4)　[下载工程](https://github.com/LIghtJUNction/motion-skills/releases/download/ada-promo-2026-12-22/Motion-Skills-Ada-Source.zip)　[Ada 风格制作指南](skills/motion-skills/references/ada-promo.md)
 
 ## 安装
 
