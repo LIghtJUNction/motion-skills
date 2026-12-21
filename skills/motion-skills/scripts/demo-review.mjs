@@ -39,6 +39,58 @@ export function template(media) {
   };
 }
 
+// Check the editor's observations against explicit directions. No OCR or speech inference.
+function checkBrief(media, note, pending, revise) {
+  const brief = note.brief;
+  if (brief === undefined) return;
+  const keys = ['opening','noNarration','speech'];
+  ensure(brief && typeof brief === 'object' && !Array.isArray(brief) &&
+    Object.keys(brief).every(k => keys.includes(k)) && ('opening' in brief || 'noNarration' in brief),
+    'Specify an opening or a noNarration interval');
+  const range = (v, name) => ensure(Array.isArray(v) && v.length === 2 &&
+    validTime(v[0], media.seconds) && Number.isFinite(v[1]) && v[0] < v[1] && v[1] <= media.seconds,
+    'Invalid ' + name + ' interval');
+  if ('opening' in brief) {
+    const o = brief.opening;
+    ensure(o && present(o.subject) && validTime(o.by,media.seconds) &&
+      typeof o.speakFirst === 'boolean', 'Define the opening subject, deadline and speech requirement');
+    const matches = (s, first) => {
+      const name = o.subject.normalize('NFKC').trim();
+      if (/^[a-z0-9]+$/i.test(name)) {
+        // Allow initials spelled aloud, but distinguish two titles that differ by a suffix.
+        const left = first ? '^[\\s\\p{P}]*' : '(?:^|[^a-z0-9])';
+        return new RegExp(left + [...name].join('\\s*') + '(?![a-z0-9])', 'iu').test(s.normalize('NFKC'));
+      }
+      return compact(s).toLowerCase()[first ? 'startsWith' : 'includes'](compact(name).toLowerCase());
+    };
+    if (o.firstVisible === null) pending.push('opening picture not checked');
+    else {
+      ensure(validTime(o.firstVisible,media.seconds) && present(o.visibleText), 'Record the first visible title');
+      if (o.firstVisible > o.by || !matches(o.visibleText, false)) revise.push('opening title');
+    }
+    if (o.speakFirst) {
+      if (!media.audio) revise.push('missing spoken opening');
+      else if (!note.listened || !present(o.firstLine)) pending.push('first spoken line not checked');
+      else if (!matches(o.firstLine, true)) revise.push('first spoken line');
+    }
+  }
+  if ('speech' in brief) {
+    ensure(Array.isArray(brief.speech), 'Expected narration intervals');
+    for (const pair of brief.speech) range(pair,'speech');
+  }
+  if ('noNarration' in brief) {
+    ensure(Array.isArray(brief.noNarration) && brief.noNarration.length, 'Specify a noNarration interval');
+    for (const [i, pair] of brief.noNarration.entries()) {
+      range(pair,'noNarration');
+      const overlaps = ([a,b]) => a < pair[1] && b > pair[0];
+      const id = 'noNarration ' + (i + 1);
+      if (media.audio && (!note.listened || !brief.speech)) pending.push(id + ' check voice track');
+      if (brief.speech?.some(overlaps)) revise.push(id + ' speech overlap');
+      if (note.cues.some(overlaps)) revise.push(id + ' narration caption overlap');
+    }
+  }
+}
+
 export function assess(media, note) {
   ensure(media.seconds > 0 && Number.isFinite(media.seconds) && /^[a-f0-9]{64}$/.test(media.sha256), 'Invalid film');
   for (const k of ['sha256', 'seconds', 'audio']) ensure(note[k] === media[k], 'Cut changed. Review the new export.');
@@ -75,6 +127,7 @@ export function assess(media, note) {
     if (han / (end - start) > 7) flags.push('caption ' + i + ' exceeds 7 Han characters/s');
     if (/(赋能|极致体验|颠覆性|一站式|保驾护航|全方位提升)/u.test(compact(line))) flags.push('caption ' + i + ' may need a specific observable result');
   }
+  checkBrief(media, note, pending, revise);
   return { scope: 'editor observations, no audience vote or aesthetic score', ...media, cases: note.cases.length,
     captions: note.cues.length, status: revise.length ? 'rework' : pending.length ? 'pending' : 'observations recorded',
     revise, pending, flags };

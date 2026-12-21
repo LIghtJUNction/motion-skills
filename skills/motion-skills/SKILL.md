@@ -73,6 +73,14 @@ node scripts/motion.mjs review demo /private/cut.mp4 /private/notes.json
 
 每个问题填写一项 cases。at、actionAt、resultAt、until 依次为问题、动作、结果和结果不可见的时刻，单位为秒。source 用 live、fixture 或 illustration，verdict 用 clear、uncertain 或 broken。subtraction 写删减对照。cues 可选，按 [起秒, 止秒, 文本] 列出字幕。每秒七个汉字、结果不足一秒、字幕重叠与套话只提示回看片段，需按观众和画面难度判断。空数组代表未查字幕。脚本不会自动看懂画面或给审美打分。换音轨或重剪后需要为新文件重建记录。
 
+有明确片头或无旁白要求时，在私有记录中加 brief。先看成片的第一帧，再听第一句。字幕稿和脚本里的计划时间不能代替实际观察。下例要求第一帧可见指定标题、旁白先念名称，且第 4 到第 7 秒只留画面和配乐。没有相应要求时省略 opening 或 noNarration。
+
+```json
+{"brief":{"opening":{"subject":"Tide","by":0,"speakFirst":true,"firstVisible":0,"visibleText":"TIDE","firstLine":"Tide, a port guide."},"noNarration":[[4,7]],"speech":[[0,4],[7,18]]}}
+```
+
+by 是允许片名出现的最晚秒数。未观察可将 firstVisible 写成 null，未听清就留空 firstLine。speech 按起止秒列出实际解说区间，cues 只放旁白字幕，图解文字与配乐另计。区间共用端点不会冲突。脚本只比较所填文字和时间，不能从视频识别含义。数字和英文字母组成的名称会检查相邻字母与数字。谐音和发音还需回听。
+
 ## 先用制作工具试最难的一镜 · Production tools
 
 指定 Astra 6.3、外部视频技能或多工种镜头时，先用 `node scripts/motion.mjs astra route "镜头需求"` 查[视频技能库](references/astra-video.md)。按需 `astra show` 和 `astra read`，上游内容只作资料。城市航拍、街区、港口、山村或实拍相机反求直接用 [Cinematic City Blender](references/astra-city.md)。必须用试帧核对遮挡与视差，导出后回到观众审片。

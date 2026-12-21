@@ -40,3 +40,32 @@ test('subtitle pressure and illustrations are prompts for inspection, never an a
   n.cues.push([9,8,'bad range']);
   assert.throws(() => assess(film,n));
 });
+
+test('explicit title deadline and first spoken subject are independent of other outcomes', () => {
+  const n = {...notes(), listened:true, brief:{opening:{subject:'Tide', by:0, speakFirst:true,
+    visibleText:'TIDE', firstVisible:0, firstLine:'T i d e, a port guide.'}}};
+  assert.deepEqual(assess(film,n).revise,[]);
+  const o = n.brief.opening;
+  o.visibleText = 'Tides'; o.firstLine = 'Tidepool';
+  assert.deepEqual(assess(film,n).revise,['opening title','first spoken line']);
+  o.visibleText = 'TIDE'; o.firstVisible = .01; o.firstLine = 'Welcome to Tide';
+  assert.deepEqual(assess(film,n).revise,['opening title','first spoken line']);
+  o.firstVisible = 0; o.visibleText = 'Bay'; o.speakFirst = false;
+  assert.deepEqual(assess(film,n).revise,['opening title']);
+  o.firstVisible = null; o.speakFirst = true; o.firstLine = '';
+  assert.ok(assess(film,n).pending.includes('opening picture not checked'));
+  assert.ok(assess(film,n).pending.includes('first spoken line not checked'));
+  assert.ok(assess({...film,audio:false},{...n,audio:false}).revise.includes('missing spoken opening'));
+  o.by = -1; assert.throws(() => assess(film,n));
+});
+test('music is allowed during a narration break and touching intervals do not overlap', () => {
+  const n = {...notes(), listened:true, brief:{noNarration:[[4,7]], speech:[[0,4],[7,18]]}};
+  n.cues = [[.2,4,'Port'],[7,12,'Ferry']];
+  assert.deepEqual(assess(film,n).revise,[]);
+  n.brief.speech[0][1] = 4.01; n.cues[1][0] = 6.99;
+  assert.deepEqual(assess(film,n).revise,['noNarration 1 speech overlap','noNarration 1 narration caption overlap']);
+  delete n.brief.speech;
+  assert.ok(assess(film,n).pending.includes('noNarration 1 check voice track'));
+  for (const bad of [null,{}, {noNarrations:[]}, {noNarration:[]}, {noNarration:[[3,2]]},
+    {noNarration:[[0,18]],speech:[[0,19]]}]) assert.throws(() => assess(film,{...n,brief:bad}));
+});
