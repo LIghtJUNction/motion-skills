@@ -65,6 +65,16 @@ def face(pattern):
     return obj
 
 
+def covering_font(pattern, text):
+    """Check the actual glyph set, including when fontconfig substitutes a family."""
+    candidates = [pattern, "monospace:charset=0394 00d7", "DejaVu Sans", "sans:charset=0394 00d7"]
+    for name in candidates:
+        font = face(name)
+        if 0 not in skia.Font(font, 48).textToGlyphs(text):
+            return font
+    raise ValueError("Install a font covering the formula, including Δ and ×")
+
+
 def family(choice, fallback):
     if not choice:
         return face(fallback)
@@ -86,9 +96,11 @@ class Picture:
         self.title = args.title or self.title
         self.alias = args.alias
         self.fonts = {
-            "title": family(args.serif, "Bodoni Moda:style=Bold"),
+            "title": family(args.serif, "Bodoni Moda,serif:style=Bold"),
             "ink": family(args.brush, "Noto Serif CJK SC:style=Bold"),
-            "code": face("DejaVu Sans Mono"),
+            "code": covering_font(
+                "DejaVu Sans Mono", "".join(self.words[3:5]) + (self.alias or "")
+            ),
         }
         self.meter = args.study == "meter"
 
