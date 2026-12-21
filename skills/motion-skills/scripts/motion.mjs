@@ -15,6 +15,8 @@ const help = `Motion Skills · Node 20+
   source TYPE words          Search Commons for video, audio or image metadata (online, JSON)
   review new                 Print a private audience review template
   review card FILE.json      Check timestamped observations and viewing scope
+  review demo-new FILM.mp4   Bind private demonstration notes to a local MP4
+  review demo FILM.mp4 FILE  Check observations, picture and caption timing
   review pairs PAIRS.json    Compare hidden-count predictions with public counts
   review study FILE [MIN]    Check public signals across unseen authors (JSON or -)
   review fit BALLOT.json ... Compare human preferences across held-out films
@@ -89,6 +91,10 @@ async function main([command, ...args]) {
     return astra(command === 'astra' ? args : ['show', args[0].slice(6), ...args.slice(1)]);
   }
   if (command === 'review') {
+    if (args[0] === 'demo-new' || args[0] === 'demo') {
+      const { demo } = await import('./demo-review.mjs');
+      return console.log(JSON.stringify(await demo(args), null, 2));
+    }
     return console.log(JSON.stringify(review(args), null, 2));
   }
   if (command === 'instruments') {

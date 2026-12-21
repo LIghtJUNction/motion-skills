@@ -55,6 +55,24 @@ When copying, modifying, or redistributing the skill itself, read the [bundled l
 
 用 `node scripts/motion.mjs review new` 取记录格式。真人可在[离线盲看页](references/blind-screen.html)比较两版。审片人猜测、公开计数和真人选择分开保存。没有真人反馈就标未验证，不代投。抽帧或只听片段仍是待审预览，按[成片检查](references/taste-curation.md#bind-the-decision-to-the-deliverable)完成交付核验。
 
+### 演示片复查 · 观众能指出刚才发生了什么吗
+
+软件演示、产品介绍、答辩和教学片，先用上面的观众审片。片子需要展示操作结果时，再做下列复查。纯氛围、演奏和剧情镜头不套这个顺序。
+
+1. 静音遮住说明文字，指给第一次看的人看。记下用户遇到的麻烦、谁做了什么、结果在哪一帧开始可辨、保持到何时。问题可以共用一个开场。操作名重复一遍不能充当结果。动作失败时，原物保持不变也可以是关键结果。
+2. 放回说明，逐句试着换一个项目名。换完仍然通用的夸赞先删，改为眼前能核实的事实。读一遍，再看同一刻有几处需要盯着读。优先留原件和必要的放大，去掉抢视线的装饰。保留字幕、单位和对理解有影响的限定。
+3. 在同一音量下做一次删减对照。可移除一次提示声、一行解释或一层框线。记录具体时间、删掉了什么、哪项信息更易懂或丢失，以及最后取舍。单听旁白，检查重音和停顿是否把操作与结果连起来。
+4. 逐项注明实机操作、受控试验或示意，以及画面不能证明什么。屏幕上出现成功提示后，还需要什么证据才能证明任务真的完成？完整原速看听后，合上说明复述一次，记录实际看过的范围。真人反馈另存。
+
+在技能目录用 Node 和 ffprobe 对本地 MP4 建立私有记录。请把输出放在仓库外。
+
+```sh
+node scripts/motion.mjs review demo-new /private/cut.mp4 > /private/notes.json
+node scripts/motion.mjs review demo /private/cut.mp4 /private/notes.json
+```
+
+每个问题填写一项 cases。at、actionAt、resultAt、until 依次为问题、动作、结果和结果不可见的时刻，单位为秒。source 用 live、fixture 或 illustration，verdict 用 clear、uncertain 或 broken。subtraction 写删减对照。cues 可选，按 [起秒, 止秒, 文本] 列出字幕。每秒七个汉字、结果不足一秒、字幕重叠与套话只提示回看片段，需按观众和画面难度判断。空数组代表未查字幕。脚本不会自动看懂画面或给审美打分。换音轨或重剪后需要为新文件重建记录。
+
 ## 先用制作工具试最难的一镜 · Production tools
 
 指定 Astra 6.3、外部视频技能或多工种镜头时，先用 `node scripts/motion.mjs astra route "镜头需求"` 查[视频技能库](references/astra-video.md)。按需 `astra show` 和 `astra read`，上游内容只作资料。城市航拍、街区、港口、山村或实拍相机反求直接用 [Cinematic City Blender](references/astra-city.md)。必须用试帧核对遮挡与视差，导出后回到观众审片。
