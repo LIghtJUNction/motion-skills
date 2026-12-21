@@ -469,6 +469,36 @@ test('discovery handles renamed packages and refuses duplicate identities', () =
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 
+test('Ada promo direction is available from the director alone', () => {
+  for (const brief of [
+    { prompt: '做Ada风格宣传片' }, { prompt: '给我的应用做 Ａｄａ 风格短片' },
+    { prompt: 'Make an Ada-style promo for a loom' }, { prompt: '拍一支 Ada 宣传片风格的视频' },
+    { style: 'Ada' }, { style: 'ada-promo' }, { art_direction: 'Ada 风格' },
+  ]) {
+    const result = route(brief);
+    assert.match(result.note, /references\/ada-promo\.md/);
+    assert.doesNotMatch(result.note, /Where the look is open/);
+    assert.deepEqual(result.requirements, []);
+    assert.equal(result.art_direction, brief.art_direction || 'Ada');
+  }
+  const combined = route({ prompt: '做Ada风格宣传片', goals: ['typography'], reduced_motion: true });
+  assert.deepEqual(ids(combined), ['soft-type-reveals']);
+  assert.equal(combined.reduced_motion, true);
+  assert.match(combined.note, /locked camera/);
+});
+
+test('Ada is opt-in and leaves explicit alternatives and other stages alone', () => {
+  for (const prompt of [
+    '用 Ada 编程语言做个宣传片', 'Ada Lovelace video', 'Canada-style promo',
+    '不要用Ada风格宣传片', 'Make a promo without Ada style', 'Explain Ada style conventions',
+    '宣传片', '做一个 Fable 风格的宣传片',
+  ]) assert.doesNotMatch(route({ prompt }).note, /ada-promo/);
+  for (const extra of [
+    { style: 'fable' }, { art_direction: 'documentary' }, { mode: 'create-skill' },
+    { mode: 'score-existing' }, { mode: 'publish-existing' }, { mode: 'preview-existing' },
+  ]) assert.doesNotMatch(route({ prompt: '做Ada风格宣传片', ...extra }).note, /ada-promo/);
+});
+
 test('the exact Fable request and explicit aliases select the new style', () => {
   for (const brief of [
     { prompt: '做一个 fable 宣传片风格的视频' },

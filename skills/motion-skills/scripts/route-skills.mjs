@@ -41,6 +41,19 @@ function requestsFableStyle(brief) {
     /\bfable\b\s*(?:promo(?:tional)?(?:\s+(?:film|video))?|launch[- ]film)\s*(?:style|风格)/i.test(prompt);
 }
 
+// Ada lives in the director's references. It needs no extra child package.
+function requestsAdaDirection(brief) {
+  const alias = /^(?:ada(?:[- ](?:style|promo))?|ada[- ]style[- ]promo|ada\s*(?:宣传片\s*)?风格(?:宣传片)?)$/i;
+  if (brief.style?.trim()) return alias.test(brief.style.normalize('NFKC').trim());
+  const text = (brief.art_direction || brief.prompt || '').normalize('NFKC').trim();
+  if (brief.art_direction && alias.test(text)) return true;
+  const style = /\bada\b\s*(?:[-–—]\s*)?(?:(?:宣传片\s*)?风格|(?:promo(?:tional)?\s+)?style\b)/i;
+  if (!style.test(text)) return false;
+  const negated = /(?:不要|不用|别|避免|不想|无需|去掉|取消|排除|改掉|\b(?:not|no|don't|without|avoid|skip|instead of)\b)[^，。！？,.;!?\n]{0,24}\bada\b/i;
+  if (negated.test(text)) return false;
+  return Boolean(brief.art_direction) || /宣传片|短片|视频|片子|微电影|\b(?:promo(?:tional)?|trailer|film|video)\b/i.test(text);
+}
+
 // A named treatment can add advice, never a primary technique or an asset.
 function pictureAdvice(brief, avoided) {
   const text = [brief.prompt, brief.art_direction].join('\n').normalize('NFKC');
@@ -128,7 +141,8 @@ export function routeBrief(brief, catalog, availability) {
   if (!['produce', 'list', 'publish-existing', 'preview-existing', 'create-skill', 'score-existing'].includes(mode)) throw new Error(`Unknown mode: ${mode}`);
   const styleMatches = matchStyle(brief, catalog);
   const hasStyle = Boolean(brief.style?.trim());
-  const artDirection = mode === 'produce' ? brief.art_direction?.trim() : undefined;
+  const ada = mode === 'produce' && !styleMatches.length && requestsAdaDirection(brief);
+  const artDirection = mode === 'produce' ? brief.art_direction?.trim() || (ada ? 'Ada' : undefined) : undefined;
   if (mode === 'produce') {
     if (styleMatches.length === 1) {
       // Several looks can use the same acting technique. Keep a declared
@@ -241,7 +255,11 @@ export function routeBrief(brief, catalog, availability) {
   result.note += ' First, say in one conversational sentence what changes in the viewer’s understanding or feelings and which detail causes it. Rework any cut that loses the thought or the emotional thread. Make spoken lines clear on first hearing. Drop effects that add nothing. See references/expression-review.md#emotion.';
   const finish = pictureAdvice(brief, avoided);
   result.note += finish.note;
-  if (hasStyle && styleMatches.length !== 1) {
+  if (ada) {
+    result.note += ' Read references/ada-promo.md. Follow one editable point into a material change and score its consequence.';
+    if (brief.reduced_motion) result.note += ' Use a locked camera and a local change.';
+  }
+  if (hasStyle && !ada && styleMatches.length !== 1) {
     result.requirements.push(styleMatches.length
       ? `Ambiguous explicit style: ${brief.style}. Use a unique skill id.`
       : `Unknown explicit style: ${brief.style}. Resolve it to a registered style or an original art direction.`);

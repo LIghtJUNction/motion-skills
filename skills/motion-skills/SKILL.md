@@ -123,6 +123,8 @@ When a shot has a specific defect or needs a mask, use the [local video model re
 
 ## Choose the treatment
 
+用户说「做Ada风格宣传片」或 “Ada-style promo” 时，读[Ada 风格宣传片](references/ada-promo.md)。选一个真实可改的量，让平面上的操作、空间里的变化和音乐重音落在同一个动作上。宣传对象由当前简报决定。
+
 做小动物、手工艺或无字追逐片，角色要从一种材料进入另一种时，优先试[角色变换材质](references/material-performance.md)。保住一个能认出它的动作。接触处先变，再看新的材质怎样改变它的下一步。
 
 做励志短片、演讲混剪、人生感悟或 motivational speech edits 时，先读[励志演讲剪辑](references/motivational-speech.md)。先听问句前后的语气变化，再决定何时从讲者切到生活现场。用具体动作检验结尾。
