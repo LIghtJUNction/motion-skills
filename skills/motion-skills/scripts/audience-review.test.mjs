@@ -49,6 +49,25 @@ test('sampled scopes remain pending and an explicit rejection survives', () => {
   assert.throws(() => card({...cut(), sound:'guessed'}));
   assert.throws(() => card({...cut(), beats:Array(3).fill(cut().beats[0])}));
 });
+test('record sparse observation gaps and bounded audio analysis without granting playback', () => {
+  const report = card({...cut(), sampleTimes:[0,0.5,3,7.5], sound:'measured', audioMeasuredRange:[0,7.8]});
+  assert.deepEqual(report.coverage.sampleTimes,[0,0.5,3,7.5]);
+  assert.equal(report.coverage.largestUnobservedGap,4.5);
+  assert.deepEqual(report.coverage.audioMeasuredRange,[0,7.8]);
+  assert.deepEqual(report.pending,['playback','listening']);
+  for (const sampleTimes of [[2,1],[1,1],[-1],[8],[NaN], '0,1']) {
+    assert.throws(() => card({...cut(),sampleTimes}));
+  }
+  for (const audioMeasuredRange of [[0,9],[2,2],[-1,2],[0,NaN]]) {
+    assert.throws(() => card({...cut(),sound:'measured',audioMeasuredRange}));
+  }
+  assert.throws(() => card({...cut(),audioMeasuredRange:[0,2]}));
+  const full = {...cut(), picture:'full', sound:'full'};
+  assert.deepEqual(card(full).pending,['sync']);
+  assert.equal(card({...full,sync:'checked'}).status,'reviewed');
+  assert.throws(() => card({...cut(),sync:'checked'}));
+  assert.throws(() => card({...full,sync:'maybe'}));
+});
 test('reject duplicate, contradictory and non-human ballots', () => {
   assert.throws(() => fit([]));
   assert.throws(() => fit([...set,set[0]]),/Duplicate/);

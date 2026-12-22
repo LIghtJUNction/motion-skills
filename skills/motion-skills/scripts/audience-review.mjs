@@ -15,6 +15,7 @@ const labels = (row, keys) => {
 export function blank() {
   return {
     cut: '', context: '', goal: '', seconds: null, picture: 'unseen', sound: 'unheard',
+    sampleTimes: [], audioMeasuredRange: null, sync: 'unverified',
     expectation: '', beats: ['stay', 'risk', 'payoff'].map(role => ({ role, at: null, observed: '' })),
     hypotheses: { like: '', save: '', replay: '' },
     keep: '', change: '', measure: '', revertIf: '', rework: false
@@ -35,12 +36,37 @@ export function card(row) {
     labels(beat, ['observed']);
     check(Number.isFinite(beat.at) && beat.at >= 0 && beat.at < row.seconds, 'Invalid time for ' + role);
   }
+  const coverage = { picture: row.picture, sound: row.sound };
+  if (row.sampleTimes !== undefined) {
+    const times = row.sampleTimes;
+    check(Array.isArray(times), 'Expected sample times');
+    check(times.every((t, i) => Number.isFinite(t) && t >= 0 && t < row.seconds &&
+      (i === 0 || t > times[i - 1])), 'Sample times must increase within runtime');
+    if (times.length) {
+      const bounds = [0, ...times, row.seconds];
+      coverage.sampleTimes = [...times];
+      coverage.largestUnobservedGap = Math.max(...bounds.slice(1).map((t, i) => t - bounds[i]));
+    }
+  }
+  if (row.audioMeasuredRange != null) {
+    const span = row.audioMeasuredRange;
+    check(row.sound === 'measured' && Array.isArray(span) && span.length === 2 &&
+      span.every(Number.isFinite) && span[0] >= 0 && span[0] < span[1] && span[1] <= row.seconds,
+      'Invalid measured audio interval');
+    coverage.audioMeasuredRange = [...span];
+  }
+  const sync = row.sync ?? 'unverified';
+  check(['unverified', 'checked'].includes(sync), 'Unknown sync scope');
+  check(sync !== 'checked' || (row.picture === 'full' && row.sound === 'full'),
+    'Sync check requires full playback and listening');
+  if (row.picture === 'full' && row.sound === 'full') coverage.sync = sync;
   const pending = [];
   if (row.picture !== 'full') pending.push('playback');
   if (!['full', 'silent'].includes(row.sound)) pending.push('listening');
+  if (row.picture === 'full' && row.sound === 'full' && sync !== 'checked') pending.push('sync');
   return {
     scope: 'editor-hypothesis', status: row.rework ? 'rework' : pending.length ? 'pending' : 'reviewed',
-    pending, coverage: { picture: row.picture, sound: row.sound },
+    pending, coverage,
     cut: row.cut, context: row.context, goal: row.goal, expectation: row.expectation,
     timeline: [...row.beats].sort((a, b) => a.at - b.at),
     hypotheses: Object.fromEntries(goals.map(k => [k, row.hypotheses[k]])),
