@@ -38,6 +38,11 @@ test('sampled scopes remain pending and an explicit rejection survives', () => {
   assert.deepEqual(sample.timeline.map(x=>x.at),[0,4,7]);
   assert.equal(card({...cut(),picture:'full',sound:'silent'}).status,'reviewed');
   assert.equal(card({...cut(),picture:'full',sound:'sample'}).status,'pending');
+  const measured = card({...cut(),picture:'full',sound:'measured'});
+  assert.equal(measured.status,'pending');
+  assert.deepEqual(measured.pending,['listening']);
+  assert.deepEqual(measured.coverage,{picture:'full',sound:'measured'});
+  assert.deepEqual(card({...cut(),sound:'measured'}).pending,['playback','listening']);
   assert.equal(card({...cut(),rework:true}).status,'rework');
   assert.throws(() => card(blank()));
   assert.throws(() => card({...cut(), seconds:7}));

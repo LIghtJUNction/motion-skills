@@ -27,7 +27,7 @@ export function card(row) {
   check(goals.includes(row.goal), 'Choose like, save or replay');
   check(Number.isFinite(row.seconds) && row.seconds > 0, 'Invalid runtime');
   check(['sample', 'full'].includes(row.picture), 'Inspect the image first');
-  check(['unheard', 'sample', 'full', 'silent'].includes(row.sound), 'Unknown sound scope');
+  check(['unheard', 'measured', 'sample', 'full', 'silent'].includes(row.sound), 'Unknown sound scope');
   check(typeof row.rework === 'boolean', 'Declare rework');
   check(Array.isArray(row.beats) && row.beats.length === 3, 'Need stay, risk and payoff beats');
   for (const role of ['stay', 'risk', 'payoff']) {
@@ -40,7 +40,8 @@ export function card(row) {
   if (!['full', 'silent'].includes(row.sound)) pending.push('listening');
   return {
     scope: 'editor-hypothesis', status: row.rework ? 'rework' : pending.length ? 'pending' : 'reviewed',
-    pending, cut: row.cut, context: row.context, goal: row.goal, expectation: row.expectation,
+    pending, coverage: { picture: row.picture, sound: row.sound },
+    cut: row.cut, context: row.context, goal: row.goal, expectation: row.expectation,
     timeline: [...row.beats].sort((a, b) => a.at - b.at),
     hypotheses: Object.fromEntries(goals.map(k => [k, row.hypotheses[k]])),
     test: { keep: row.keep, change: row.change, measure: row.measure, revertIf: row.revertIf }
