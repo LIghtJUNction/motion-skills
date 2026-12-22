@@ -6,6 +6,8 @@
 
 Slide a drawer, catch it on a stop and let the contents rattle. Run `node scripts/sound-smoke.cjs mix` for editable cues and stems. Replace flat reads and weak effects at the source. Use authorized voices, keep samples private and distinguish listening from signal checks.
 
+中文对白先按[自然配音返工](references/natural-mandarin-direction.md)试两组表演。把追问、短答和连续叙述串起来盲听，淘汰逐字等重、固定停顿和播报式收尾。已被否决的表演仅供对照。核对角色声线与原文，复听混音后再交付。
+
 禁止使用连续的“叮叮叮”。逐层排除提示铃、金属或玻璃连击、重复电子短音和延迟回声，检查与音乐叠加后的节奏。用动作本身的摩擦、重量和停顿定位。
 
 **检查无来由的沙沙声。** 《门缝》的铅笔声按固定间隔循环，抬笔时也可能响。先标出落笔、拖动、停顿和离纸，再对照原速画面剪真实笔触或重做拟音。单听摩擦轨，再连同前后镜头听一次。画外声可以先到，但要让后续动作、空间或人物反应交代来源。关掉这一层反而更清楚，就保留安静。不能用循环滤波噪声填满空隙，也不能仅凭响度合格断言声画吻合。

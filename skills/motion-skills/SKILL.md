@@ -193,6 +193,8 @@ When a gesture can carry a cut to its result, try [stepped montage · 抽帧蒙�
 
 For short showcases and live-action edits, [start with recorded sound](references/sound-direction.md#recorded-sound). Reserve a fully code-synthesized backing track for an explicit sound experiment.
 
+中文对白先做[角色盲听](references/sound-direction.md#role-listening)。用户反馈机械时，淘汰旧表演，重新选角并复听整场。
+
 做中文视频配音，先听人声怎样跟画面和音乐接话。轻喜剧、角色短句和音乐卡点优先试[带拍子的配音](references/sound-direction.md#voice-on-beat)。讲解保留自然语气，已有主唱时给原唱留位置。
 
 Give showcase films room for the picture and sound. Omit recurring labels and narration unless requested. Replace lifeless reads or interchangeable effects at the source. [Sound examples](references/sound-direction.md)
